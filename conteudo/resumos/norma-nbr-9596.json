@@ -1,0 +1,90 @@
+{
+ "id": "NBR-9596",
+ "titulo": "ABNT NBR 9596 (set/1986) — Equipamentos de levantamento e movimentação de cargas — Comissionamento",
+ "secoes": [
+  {
+   "titulo": "Objetivo e condições gerais",
+   "item": "1 a 4",
+   "texto": "Testes de comissionamento de equipamentos de levantamento após a montagem (não vale para talhas nem guindastes sobre pneus/esteiras). Carga de teste inclui lingas e acessórios. O cliente fornece cargas e instrumentos, executa logo após a montagem e antes da operação, com autorização e supervisão do fornecedor; inspeção visual prévia e caminho de rolamento conforme NBR 8475. Movimentos nas posições mais desfavoráveis, carga perto do piso; cotas medidas na sela do gancho.",
+   "valores": [
+    {
+     "parametro": "Sequência de testes",
+     "valor": "sem carga, 50 % da carga útil, carga útil e sobrecarga",
+     "item": "4.13"
+    }
+   ],
+   "figuras": [
+    "esquemas/ponte-rolante-comissionamento.svg"
+   ]
+  },
+  {
+   "titulo": "Verificações paradas e sem carga",
+   "item": "5, 6",
+   "texto": "Elétrica (instalações, relés, isolamento, tensões, proteções) e mecânica (lubrificação, cabos, freios, alinhamento de rodas, folgas para o edifício). Sem carga: sentidos de comando, intertravamentos, fins de curso (inclusive o 2º superior), tensão/corrente/rotação, velocidades, enrolamento no tambor e cotas do gancho; translação até os batentes medindo a aproximação.",
+   "valores": [
+    {
+     "parametro": "Variação da velocidade máxima (sem carga e 50 %)",
+     "valor": "± 15 % da curva do motor",
+     "item": "6.1.2.4, 7.1.2.4"
+    },
+    {
+     "parametro": "Cota máxima do gancho",
+     "valor": "do piso ao ponto de referência, no fim de curso superior",
+     "item": "6.1.2.8",
+     "cota": "esquemas/ponte-rolante-comissionamento.svg#elevacao-maxima"
+    },
+    {
+     "parametro": "Cota mínima do gancho",
+     "valor": "do piso ao ponto de referência, no fim de curso inferior",
+     "item": "6.1.2.9",
+     "cota": "esquemas/ponte-rolante-comissionamento.svg#elevacao-maxima"
+    },
+    {
+     "parametro": "Aproximação máxima do gancho",
+     "valor": "medida com o carro/equipamento no batente",
+     "item": "6.2.2.5",
+     "cota": "esquemas/ponte-rolante-comissionamento.svg#aproximacao"
+    }
+   ]
+  },
+  {
+   "titulo": "Com carga útil e sobrecarga",
+   "item": "8, 9, 10",
+   "texto": "Com 100 %: velocidades, frenagem, inching, temperatura do óleo e flecha medida com teodolito no centro do vão (carro no meio), conferindo retorno ao zero. Sobrecarga: limitador, dinâmico e estático. Termo de conclusão com irregularidades a corrigir.",
+   "valores": [
+    {
+     "parametro": "Variação da velocidade (carga útil)",
+     "valor": "± 10 %",
+     "item": "8.1.2.2, 8.2.2.2"
+    },
+    {
+     "parametro": "Percurso de frenagem",
+     "valor": "medir ao frear com carga útil",
+     "item": "8.1.2.3",
+     "cota": "esquemas/ponte-rolante-comissionamento.svg#frenagem"
+    },
+    {
+     "parametro": "Flecha",
+     "valor": "no centro do vão com carga útil; retorno ao zero",
+     "item": "8.1.2.8",
+     "cota": "esquemas/ponte-rolante-comissionamento.svg#flecha"
+    },
+    {
+     "parametro": "Limitador de sobrecarga",
+     "valor": "carga de no máx. 110 %",
+     "item": "9.1"
+    },
+    {
+     "parametro": "Teste dinâmico",
+     "valor": "120 % da carga útil",
+     "item": "9.2.1"
+    },
+    {
+     "parametro": "Teste estático",
+     "valor": "carga útil + 40 % (total 140 %), sem choque",
+     "item": "9.3"
+    }
+   ]
+  }
+ ]
+}

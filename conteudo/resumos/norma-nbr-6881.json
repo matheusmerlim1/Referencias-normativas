@@ -1,0 +1,72 @@
+{
+ "id": "NBR-6881",
+ "titulo": "ABNT NBR 6881 (2ª ed., 20.10.2010) — Fios e cabos elétricos de potência, controle e instrumentação — Ensaio de tensão elétrica",
+ "secoes": [
+  {
+   "titulo": "Escopo e aparelhagem",
+   "item": "1, 4.1",
+   "texto": "Ensaio de tensão elétrica alternada ou contínua em fios e cabos de potência, controle e instrumentação. CA por transformador ou gerador (mono ou trifásico) com controle da taxa de subida; CC por bateria, gerador eletrostático ou retificador.",
+   "valores": [
+    {
+     "parametro": "Potência mínima da fonte CA",
+     "valor": "5 kVA",
+     "item": "4.1.1.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/cabo-ensaio-tensao-coroas.svg"
+   ]
+  },
+  {
+   "titulo": "Forma de onda e ligações",
+   "item": "4.2.1, 4.2.2, Anexo A",
+   "texto": "Onda quase senoidal. Unipolar sem blindagem: imerso em água e tensão condutor–água. Veias blindadas: condutor–blindagem. 2 a 4 veias: cada condutor contra os demais (e contra a blindagem). 5 ou mais veias: pares × ímpares de cada coroa, coroas pares × ímpares, coroa externa × blindagem; coroas com nº ímpar de veias também 1º × último condutor (dispensável com trifásico). Pares/ternas: primeiro dentro do grupo, depois como veias.",
+   "valores": [
+    {
+     "parametro": "Frequência CA",
+     "valor": "48 Hz a 62 Hz",
+     "item": "4.2.1.2"
+    },
+    {
+     "parametro": "Ondulação CC",
+     "valor": "< 5 %",
+     "item": "4.2.1.3"
+    },
+    {
+     "parametro": "Imersão prévia (unipolar sem blindagem)",
+     "valor": "≥ 1 h",
+     "item": "4.2.2.1",
+     "cota": "esquemas/cabo-ensaio-tensao-coroas.svg#imersao"
+    },
+    {
+     "parametro": "Núcleo central",
+     "valor": "coroa zero",
+     "item": "4.2.2.5, nota",
+     "cota": "esquemas/cabo-ensaio-tensao-coroas.svg#coroa"
+    }
+   ]
+  },
+  {
+   "titulo": "Aplicação da tensão e resultado",
+   "item": "4.2.3, 4.3",
+   "texto": "Subir a partir de ≤ 20 % da tensão nominal U, uniformemente; manter o tempo da norma do produto; descer até ≤ 20 % de U, desligar e aterrar. Com trifásico, tensão entre fases = 1,73 × a especificada. CA em valor eficaz, CC em valor médio. Não pode haver perfuração do dielétrico.",
+   "valores": [
+    {
+     "parametro": "Tensão inicial / final",
+     "valor": "≤ 20 % de U",
+     "item": "4.2.3.1, 4.2.3.3"
+    },
+    {
+     "parametro": "Tempo de subida",
+     "valor": "10 s a 60 s",
+     "item": "4.2.3.1"
+    },
+    {
+     "parametro": "Interrupção do ensaio",
+     "valor": "+20 % do tempo total por interrupção",
+     "item": "4.2.3.4"
+    }
+   ]
+  }
+ ]
+}

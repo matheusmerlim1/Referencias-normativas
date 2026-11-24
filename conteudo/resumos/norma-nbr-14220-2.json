@@ -1,0 +1,102 @@
+{
+ "id": "NBR-14220-2",
+ "titulo": "ABNT NBR 14220-2 (1998) — Mancais de deslizamento — Buchas formadas — Parte 2: Especificação em desenho para a medição dos diâmetros externo e interno",
+ "secoes": [
+  {
+   "titulo": "Objetivo e regra do desenho",
+   "item": "1, 3",
+   "texto": "Dados de ensaio no desenho para medir d2 e d1 de buchas formadas (base ISO/DIS 3547-2). Livre, a bucha não é estável; só com padrões especiais se verifica d2 e d1. O desenho traz d2 + s3 ou d2 + d1, nunca s3 e d1 juntos como dimensões controladas. A parede, medida livre, não pede dados especiais; medir longe de depressões, furos e canais.",
+   "valores": [
+    {
+     "parametro": "Combinação no desenho",
+     "valor": "d2 + s3, ou d2 + d1 (nunca s3 + d1)",
+     "item": "3",
+     "cota": "esquemas/bucha-formada-dimensoes.svg#s3"
+    }
+   ],
+   "figuras": [
+    "esquemas/bucha-formada-medicao.svg",
+    "esquemas/bucha-formada-dimensoes.svg"
+   ]
+  },
+  {
+   "titulo": "Método A — bloco de inspeção",
+   "item": "4.1, 6, Tabelas 1 a 3",
+   "texto": "Bucha no bloco de inspeção bipartido de Ø Q, apertada com a carga F; zera-se com núcleo de ajuste. d2 = Q + v + Δz/π. Q = d2 máx − v. F = Acal × fator/Q (fatores 1 500, 3 000, 6 000 ou 12 000 N/mm, conforme faixa de d2), arredondada. Acal depende do material (b × s1 no aço/Pb, Sn, plástico; fórmulas próprias para cobre e alumínio); canais que reduzam > 10 % entram no cálculo. Limites de Δz: 0 e −T·π/2.",
+   "valores": [
+    {
+     "parametro": "Desvio do núcleo de ajuste (± IT3) — d2 18 a 50",
+     "valor": "± 0,004 mm",
+     "item": "Tabela 1",
+     "cota": "esquemas/bucha-formada-medicao.svg#Q"
+    },
+    {
+     "parametro": "Redução elástica v — d2 ≤ 6 / 6–12 / 12–80 / 80–180",
+     "valor": "0,003 / 0,006 / 0,013 / 0,025 mm",
+     "item": "Tabela 2",
+     "cota": "esquemas/bucha-formada-medicao.svg#Q"
+    },
+    {
+     "parametro": "Q",
+     "valor": "d2 máx − v",
+     "item": "6.2.2",
+     "cota": "esquemas/bucha-formada-medicao.svg#Q"
+    },
+    {
+     "parametro": "Limites de Δz",
+     "valor": "superior 0; inferior −T × π/2 (arredondado a 0,005 mm)",
+     "item": "6.2.4",
+     "cota": "esquemas/bucha-formada-medicao.svg#z"
+    },
+    {
+     "parametro": "Exemplo 30A 34 × 30 - S3",
+     "valor": "Q = 34,072 mm; F = 9 500 N; Δz = 0 a −0,065 mm",
+     "item": "6.2.5",
+     "cota": "esquemas/bucha-formada-medicao.svg#F"
+    },
+    {
+     "parametro": "Redução de seção por canais",
+     "valor": "considerar se > 10 %",
+     "item": "6.2.3"
+    }
+   ]
+  },
+  {
+   "titulo": "Métodos B, C e D",
+   "item": "7 a 9",
+   "texto": "B: dois anéis-padrão ('passa' e 'não passa', de diâmetros obtidos empiricamente); a bucha deve passar pelo primeiro e não pelo segundo com força manual. Método A é preferido (ovalização e partição aberta afetam o B). C: bucha prensada em anel-padrão (Tabela 5 da Parte 1) e d1,p medido com instrumento de 3 pontos ou calibrador passa/não passa. D: fita de precisão 360° em buchas grandes, calibrada num mandril; d2 = mandril + ΔzD/π.",
+   "valores": [
+    {
+     "parametro": "Força manual máxima (método B)",
+     "valor": "250 N",
+     "item": "7.1",
+     "cota": "esquemas/bucha-formada-medicao.svg#forca-mao"
+    },
+    {
+     "parametro": "Exemplo método B (34 mm)",
+     "valor": "anel passa 34,095 mm; não passa 34,045 mm",
+     "item": "7.2",
+     "cota": "esquemas/bucha-formada-medicao.svg#anel-passa"
+    },
+    {
+     "parametro": "Exemplo método C",
+     "valor": "anel-padrão 34,013 ± 0,002 mm; d1,p 30 +0,052/0 mm",
+     "item": "8.2",
+     "cota": "esquemas/bucha-formada-medicao.svg#anel-c"
+    },
+    {
+     "parametro": "Método D — cálculo",
+     "valor": "d2 = Ø do mandril + ΔzD/π",
+     "item": "9.1",
+     "cota": "esquemas/bucha-formada-medicao.svg#d2-fita"
+    },
+    {
+     "parametro": "Exemplo método D",
+     "valor": "200A 205 × 100 - S3: d2 205 +0,225/+0,125 mm",
+     "item": "9.2",
+     "cota": "esquemas/bucha-formada-medicao.svg#fita"
+    }
+   ]
+  }
+ ]
+}

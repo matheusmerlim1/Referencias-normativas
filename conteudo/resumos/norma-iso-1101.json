@@ -1,0 +1,152 @@
+{
+ "id": "ISO-1101",
+ "titulo": "ISO 1101 (2005 (BS EN ISO 1101:2005 + A1)) — Geometrical Product Specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and run-out (BS EN ISO 1101)",
+ "secoes": [
+  {
+   "titulo": "Conceitos e zona de tolerância",
+   "item": "1, 3, 4, 8",
+   "texto": "Base do tolerânciamento geométrico (forma, orientação, posição e batimento). Tolerância conforme a função; não impõe processo nem método de medição. A tolerância define uma zona, onde o elemento pode ter qualquer forma/orientação, valendo na extensão inteira do elemento; tolerâncias em relação a referência não limitam a forma da própria referência. Largura da zona normal à geometria, salvo indicação; na circularidade, sempre num plano perpendicular ao eixo. 'CZ' = zona comum a vários elementos.",
+   "valores": [
+    {
+     "parametro": "Tipos de zona",
+     "valor": "círculo; 2 círculos concêntricos; 2 linhas equidistantes/paralelas; cilindro; 2 cilindros coaxiais; 2 superfícies equidistantes/planos paralelos; esfera",
+     "item": "4.4",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#planicidade"
+    },
+    {
+     "parametro": "Direção da largura da zona",
+     "valor": "normal à geometria especificada, salvo indicação (ângulo indicado mesmo se 90°)",
+     "item": "8.1",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#inclinacao"
+    }
+   ],
+   "figuras": [
+    "esquemas/tolerancia-geometrica-zonas.svg",
+    "esquemas/tolerancia-geometrica-quadro.svg"
+   ]
+  },
+  {
+   "titulo": "Símbolos e quadro",
+   "item": "5, 6, 7, 9, Tabelas 1 e 2",
+   "texto": "Forma: retitude, planicidade, circularidade, cilindricidade, perfil de linha e de superfície (sem referência). Orientação: paralelismo, perpendicularidade, inclinação, perfis (com referência). Posição: posição, concentricidade/coaxialidade, simetria, perfis. Batimento: circular e total (com referência). Quadro: símbolo, valor (com Ø se a zona é circular/cilíndrica, SØ se esférica) e letras de referência; nº de elementos + '×' acima do quadro. Seta no contorno = superfície; seta no prolongamento da linha de cota = eixo/plano médio. Referência: triângulo + letra em quadro (ISO 5459).",
+   "valores": [
+    {
+     "parametro": "Ø antes do valor",
+     "valor": "zona circular ou cilíndrica",
+     "item": "6.1",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#retitude"
+    },
+    {
+     "parametro": "Ordem no quadro",
+     "valor": "característica → valor → referência(s)",
+     "item": "6.1",
+     "cota": "esquemas/tolerancia-geometrica-quadro.svg#terceiro"
+    }
+   ]
+  },
+  {
+   "titulo": "Indicações complementares",
+   "item": "10 a 16",
+   "texto": "'Todo o contorno' para perfis; roscas: tolerância no eixo do cilindro primitivo salvo MD/LD; TED em moldura, sem tolerância; tolerância em comprimento restrito (valor/comprimento) ou em parte do elemento (linha traço-ponto larga cotada); zona projetada Ⓟ (ISO 10578); máximo material Ⓜ e mínimo material Ⓛ (ISO 2692); estado livre Ⓕ (ISO 10579).",
+   "valores": [
+    {
+     "parametro": "Dimensão teoricamente exata (TED)",
+     "valor": "em moldura, nunca tolerada",
+     "item": "11",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#posicao"
+    },
+    {
+     "parametro": "Comprimento restrito",
+     "valor": "valor / comprimento após a tolerância",
+     "item": "12.1",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#paralelismo"
+    }
+   ]
+  },
+  {
+   "titulo": "Definições por característica",
+   "item": "18",
+   "texto": "Cada característica tem sua zona: retitude (2 retas paralelas no plano, 2 planos, ou cilindro Ø t se precedido de Ø); planicidade (2 planos a t); circularidade (2 círculos concêntricos na seção, Δr = t); cilindricidade (2 cilindros coaxiais); perfis (envoltórias de círculos/esferas Ø t); paralelismo, perpendicularidade e inclinação (planos ou cilindro em relação à referência); posição (esfera, planos ou cilindro na posição exata); coaxialidade (cilindro Ø t no eixo de referência); simetria (2 planos simétricos ao plano médio de referência); batimento circular radial/axial e total.",
+   "valores": [
+    {
+     "parametro": "Retitude de eixo",
+     "valor": "cilindro de diâmetro t (valor com Ø)",
+     "item": "18.1",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#retitude"
+    },
+    {
+     "parametro": "Planicidade",
+     "valor": "2 planos paralelos a distância t",
+     "item": "18.2",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#planicidade"
+    },
+    {
+     "parametro": "Circularidade",
+     "valor": "2 círculos concêntricos com diferença de raio t, na seção",
+     "item": "18.3",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#circularidade"
+    },
+    {
+     "parametro": "Cilindricidade",
+     "valor": "2 cilindros coaxiais com diferença de raio t",
+     "item": "18.4",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#cilindricidade"
+    },
+    {
+     "parametro": "Perfil de linha / superfície",
+     "valor": "envoltórias de círculos / esferas de Ø t",
+     "item": "18.5, 18.7",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#perfil"
+    },
+    {
+     "parametro": "Paralelismo de superfície",
+     "valor": "2 planos a t, paralelos à referência",
+     "item": "18.9.6",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#paralelismo"
+    },
+    {
+     "parametro": "Perpendicularidade de superfície",
+     "valor": "2 planos a t, perpendiculares à referência",
+     "item": "18.10.5",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#perpendicularidade"
+    },
+    {
+     "parametro": "Inclinação",
+     "valor": "2 planos a t, no ângulo teoricamente exato à referência",
+     "item": "18.11",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#angulo-ted"
+    },
+    {
+     "parametro": "Posição de linha (com Ø)",
+     "valor": "cilindro Ø t com eixo na posição teórica",
+     "item": "18.12.2",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#posicao"
+    },
+    {
+     "parametro": "Coaxialidade",
+     "valor": "cilindro Ø t coaxial à referência",
+     "item": "18.13.2",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#coaxialidade"
+    },
+    {
+     "parametro": "Simetria",
+     "valor": "2 planos a t simétricos ao plano médio de referência",
+     "item": "18.14",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#simetria"
+    },
+    {
+     "parametro": "Batimento radial",
+     "valor": "2 círculos concêntricos Δr = t em cada seção, na rotação",
+     "item": "18.15.1",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#batimento-radial"
+    },
+    {
+     "parametro": "Batimento axial",
+     "valor": "2 círculos na seção cilíndrica, afastados t axialmente",
+     "item": "18.15.2",
+     "cota": "esquemas/tolerancia-geometrica-zonas.svg#batimento-axial"
+    }
+   ]
+  }
+ ]
+}

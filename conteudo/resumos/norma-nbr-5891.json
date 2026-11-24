@@ -1,0 +1,36 @@
+{
+ "id": "NBR-5891",
+ "titulo": "ABNT NBR 5891 (dez/1977) — Regras de arredondamento na numeração decimal",
+ "secoes": [
+  {
+   "titulo": "Objetivo e regras",
+   "item": "1, 2",
+   "texto": "Regras para arredondar números decimais, olhando o algarismo imediatamente seguinte ao último que se conserva.",
+   "valores": [
+    {
+     "parametro": "Seguinte < 5",
+     "valor": "último conservado não muda (1,333 3 → 1,3)",
+     "item": "2.1"
+    },
+    {
+     "parametro": "Seguinte > 5, ou 5 seguido de algarismo ≠ 0",
+     "valor": "último conservado +1 (1,666 6 → 1,7; 4,850 5 → 4,9)",
+     "item": "2.2"
+    },
+    {
+     "parametro": "Seguinte = 5 seguido só de zeros, último ímpar",
+     "valor": "sobe para o par (4,550 0 → 4,6)",
+     "item": "2.3"
+    },
+    {
+     "parametro": "Seguinte = 5 seguido só de zeros, último par",
+     "valor": "fica como está (4,850 0 → 4,8)",
+     "item": "2.4"
+    }
+   ],
+   "figuras": [
+    "esquemas/arredondamento-decimal.svg"
+   ]
+  }
+ ]
+}

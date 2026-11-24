@@ -1,0 +1,78 @@
+{
+ "id": "NBR-8993",
+ "titulo": "ABNT NBR 8993 (ago/1985) — Representação convencional de partes roscadas em desenhos técnicos",
+ "secoes": [
+  {
+   "titulo": "Objetivo",
+   "item": "1",
+   "texto": "Representação convencional simplificada de partes roscadas, qualquer que seja o tipo de rosca (base ISO 6410); tipo e dimensões vêm das normas de rosca. Figuras no 1º diedro, mas vale para outros métodos.",
+   "valores": [],
+   "figuras": [
+    "esquemas/rosca-representacao-desenho.svg"
+   ]
+  },
+  {
+   "titulo": "Roscas visíveis e encobertas",
+   "item": "3.1, 3.2",
+   "texto": "Visível: crista em linha contínua larga (tipo A da NBR 8403), raiz em linha contínua estreita (tipo B). Encoberta: crista e raiz tracejadas (tipo E ou F, um só tipo por desenho).",
+   "valores": [
+    {
+     "parametro": "Linha da crista (visível)",
+     "valor": "contínua larga (tipo A)",
+     "item": "3.1.1",
+     "cota": "esquemas/rosca-representacao-desenho.svg#crista"
+    },
+    {
+     "parametro": "Linha da raiz (visível)",
+     "valor": "contínua estreita (tipo B)",
+     "item": "3.1.1",
+     "cota": "esquemas/rosca-representacao-desenho.svg#raiz"
+    },
+    {
+     "parametro": "Afastamento entre linhas de crista e raiz",
+     "valor": "de preferência = profundidade real da rosca; nunca menor que o maior entre 2 × a linha larga e 0,7 mm",
+     "item": "3.1.2",
+     "cota": "esquemas/rosca-representacao-desenho.svg#espacamento"
+    },
+    {
+     "parametro": "Rosca encoberta",
+     "valor": "crista e raiz tracejadas (tipo E ou F)",
+     "item": "3.2",
+     "cota": "esquemas/rosca-representacao-desenho.svg#encoberta"
+    }
+   ]
+  },
+  {
+   "titulo": "Cortes, vista de topo e limites",
+   "item": "3.3 a 3.6",
+   "texto": "Em corte, a hachura vai até a linha da crista. Na vista de topo, a raiz é um arco de cerca de ¾ de circunferência (estreito se visível, tracejado se encoberto). O fim do comprimento útil é linha larga (ou tracejada se encoberto) até o diâmetro maior; a rosca incompleta além dele só aparece quando for funcional.",
+   "valores": [
+    {
+     "parametro": "Raiz na vista de topo",
+     "valor": "arco de ≈ 3/4 da circunferência",
+     "item": "3.4.1",
+     "cota": "esquemas/rosca-representacao-desenho.svg#arco-raiz"
+    },
+    {
+     "parametro": "Limite do comprimento útil",
+     "valor": "linha contínua larga (ou tracejada se encoberto)",
+     "item": "3.5",
+     "cota": "esquemas/rosca-representacao-desenho.svg#comprimento-util"
+    }
+   ]
+  },
+  {
+   "titulo": "Montagens",
+   "item": "3.7",
+   "texto": "Na montagem a parte com rosca externa cobre a interna e nunca é escondida por ela. Em conjuntos complexos pode-se desenhar o perfil (profundidade correta, sem passo nem perfil exatos), útil em ilustrações.",
+   "valores": [
+    {
+     "parametro": "Rosca externa em montagem",
+     "valor": "desenhada cobrindo a interna",
+     "item": "3.7.1",
+     "cota": "esquemas/rosca-representacao-desenho.svg#encoberta"
+    }
+   ]
+  }
+ ]
+}

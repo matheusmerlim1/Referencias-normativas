@@ -319,8 +319,13 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    N-1644, N-1852, N-2860 (+6 cotas em mobiliario-recepcao-bancadas), N-2200 (marco, +3 cotas). Erros da própria norma anotados
    (N-2377 18 °C, N-2934 1200 rpm e 50,8 mm², N-2935 10.2.3 g). EM ABERTO: N-2001 "20 °C" sem sinal (provável −20 °C),
    N-2200 demais placas do Anexo A, N-1728 altura da tela 19/25 mm; não vistos N-2911, 2913, 2918, 2939.
-   ACERVO T: BLOCO A EM ANDAMENTO (19/nov): ABNT/MTE/API/ISO/NORSOK/DNV → ferramentas/docs_acervo_a.py + normas.json
-   (+92 até agora); depois resumos por lote (agentes em paralelo). Depois: SSPC (175), ASME restante (~95), ASTM (~880).
+   ACERVO T: BLOCO A IMPORTADO (23/nov, commit e97e9eb): 215 normas (ABNT 154, API 27, NORSOK 13, NR 9, DNV 6+GLND, ISO 4,
+   IEC 1) em ferramentas/docs_acervo_a.py (10 fichas-fonte); 132 com OCR (NBR-10443/11389/5884/6148/NB-1367 de texto ruim).
+   No acervo há edições mais novas de ISO 4014, API RP 520 I e API 653 (não trocadas).
+   >>> RETOMAR AQUI (24/nov: usuário pediu 1 agente por vez → A1, depois A2, A3, A4 em sequência): RESUMOS do bloco A em 4 lotes (pararam no limite da API 23/nov 10h): A1 = desenho-mecanica
+   + materiais-ensaios + gestao (único que edita SVG existente/cotas_dispensadas); A2 = civil + gas-fluidos; A3 = eletrica +
+   seguranca-incendio + nr; A4 = api + offshore. Dispensas de A2–A4 em scratchpad/dispensas/A*.json (juntar). Ver quais ids de
+   docs_acervo_a.py ainda não têm conteudo/resumos/norma-<id>.json. Depois: SSPC (175), ASME restante (~95), ASTM (~880).
    Commit + push ao fim de cada lote (só caminhos próprios).
 4. Backlog antigo (baixa prioridade; detalhes em HISTORICO.md): ficha vaso-pressao migrar de VIII-1 2001 para 2007; UCS-66, UG-37;
    B16.9/B16.11/B36.19M; NR-13 tubulações; ISO 4759/4042; MSS SP-44, API 6AF; NBR 6409/ISO 1302; IPE/W/cantoneiras; composição
