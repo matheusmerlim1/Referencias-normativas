@@ -1,0 +1,80 @@
+{
+ "id": "NBR-6814",
+ "titulo": "NBR 6814 (mar/1986) — Fios e cabos elétricos — Ensaio de resistência elétrica",
+ "secoes": [
+  {
+   "titulo": "Objetivo e aparelhagem",
+   "item": "1, 4",
+   "texto": "Método para medir a resistência elétrica em corrente contínua do condutor de fios e cabos. Resistências abaixo de 1 Ω pedem ponte dupla (Kelvin) ou potenciômetro; de 1 Ω para cima, a ponte de Wheatstone serve.",
+   "valores": [
+    {
+     "parametro": "Instrumento para R < 1 Ω",
+     "valor": "ponte dupla Kelvin ou potenciômetro",
+     "item": "4.1"
+    },
+    {
+     "parametro": "Instrumento para R ≥ 1 Ω",
+     "valor": "ponte de Wheatstone admitida",
+     "item": "4.1.1"
+    },
+    {
+     "parametro": "Resolução do termômetro",
+     "valor": "0,2 °C",
+     "item": "4.2",
+     "cota": "esquemas/cabo-ensaio-resistencia-condutor.svg#temperatura"
+    }
+   ],
+   "figuras": [
+    "esquemas/cabo-ensaio-resistencia-condutor.svg"
+   ]
+  },
+  {
+   "titulo": "Execução",
+   "item": "5",
+   "texto": "Mede-se à temperatura ambiente, depois de condutor e ambiente se igualarem, e corrige-se para a temperatura especificada. A corrente de medição é baixa e curta para não aquecer o condutor; fazem-se duas leituras, com corrente direta e invertida, e a superfície de contato fica limpa. Em cabos telefônicos mede-se cada condutor do par.",
+   "valores": [
+    {
+     "parametro": "Precisão da medição",
+     "valor": "± 0,15 % (cabos telefônicos: ± 1 %)",
+     "item": "5.1",
+     "nota": "o texto extraído mostra '11%' para telefônicos — leitura provável ± 1 %; conferir"
+    },
+    {
+     "parametro": "Distância contato de potencial ↔ contato de corrente",
+     "valor": "≥ 1,5 × o perímetro da seção do condutor",
+     "item": "5.3",
+     "cota": "esquemas/cabo-ensaio-resistencia-condutor.svg#contato-potencial"
+    },
+    {
+     "parametro": "Amostra de fio telefônico em carretel",
+     "valor": "1,0 m de cada carretel/rolo",
+     "item": "5.8",
+     "cota": "esquemas/cabo-ensaio-resistencia-condutor.svg#comprimento"
+    }
+   ]
+  },
+  {
+   "titulo": "Resultados",
+   "item": "6, Tabela",
+   "texto": "A resistência medida é corrigida para a temperatura especificada com o coeficiente de temperatura a 20 °C e para o comprimento de referência; o valor corrigido não pode passar o da norma do produto. A Tabela dá o coeficiente conforme a condutividade (% IACS) do cobre, alumínio, ligas de alumínio e bronze.",
+   "valores": [
+    {
+     "parametro": "Coeficiente a 20 °C — cobre 100 % IACS",
+     "valor": "0,00393 /°C",
+     "item": "Tabela"
+    },
+    {
+     "parametro": "Coeficiente a 20 °C — alumínio 61 % IACS",
+     "valor": "0,00403 /°C",
+     "item": "Tabela",
+     "nota": "leitura do OCR da tabela — conferir"
+    },
+    {
+     "parametro": "Coeficientes para cabos telefônicos",
+     "valor": "cobre nu/estanhado/liga de cobre 0,00393; liga de alumínio 0,00403; copperweld 0,00378 (/°C)",
+     "item": "6.3"
+    }
+   ]
+  }
+ ]
+}

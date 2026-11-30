@@ -1,0 +1,87 @@
+{
+ "id": "NBR-6813",
+ "titulo": "NBR 6813 (s/d (ver o PDF)) — Fios e cabos elétricos — Ensaio de resistência de isolamento",
+ "secoes": [
+  {
+   "titulo": "Objetivo e aparelhagem",
+   "item": "1, 4",
+   "texto": "Método do ensaio de resistência de isolamento de fios e cabos: fonte de tensão contínua estável, cronômetro e termômetro (na água ou no ambiente).",
+   "valores": [
+    {
+     "parametro": "Tensão contínua de ensaio",
+     "valor": "300 V a 500 V",
+     "item": "4.1, 5.1.1",
+     "cota": "esquemas/cabo-ensaio-resistencia-isolamento.svg#tensao"
+    },
+    {
+     "parametro": "Tempo de aplicação",
+     "valor": "até leitura estável, entre 1 min e 5 min",
+     "item": "5.1.1",
+     "cota": "esquemas/cabo-ensaio-resistencia-isolamento.svg#tensao"
+    },
+    {
+     "parametro": "Resolução do termômetro",
+     "valor": "0,5 °C",
+     "item": "4.4",
+     "cota": "esquemas/cabo-ensaio-resistencia-isolamento.svg#temperatura-agua"
+    }
+   ],
+   "figuras": [
+    "esquemas/cabo-ensaio-resistencia-isolamento.svg"
+   ]
+  },
+  {
+   "titulo": "Ensaio em cabo pronto e em amostra",
+   "item": "5.2–5.3",
+   "texto": "Cabo pronto: lance inteiro à temperatura ambiente; com blindagem por veia, tensão entre condutor e blindagem; singelo sem blindagem, imerso em água e tensão entre condutor e água; multipolar sem blindagem por veia, cada condutor contra os demais e a blindagem/armação. Amostra: comprimento pela norma do produto, veias retiradas e imersas ou envoltas em capa metálica. Para temperatura acima da ambiente, aquece-se em água, estufa ou por corrente na blindagem. O condutor sob ensaio vai ao terminal negativo.",
+   "valores": [
+    {
+     "parametro": "Imersão do cabo singelo sem blindagem (cabo pronto)",
+     "valor": "≥ 1 h antes de medir",
+     "item": "5.2.3",
+     "cota": "esquemas/cabo-ensaio-resistencia-isolamento.svg#L"
+    },
+    {
+     "parametro": "Temperatura da água (cabo pronto)",
+     "valor": "10 °C a 30 °C",
+     "item": "5.2.3 Nota"
+    },
+    {
+     "parametro": "Imersão das veias (amostra) / permanência na temperatura de ensaio",
+     "valor": "≥ 2 h",
+     "item": "5.3.3, 5.3.4"
+    }
+   ]
+  },
+  {
+   "titulo": "Resultados",
+   "item": "6, Anexo",
+   "texto": "A resistência medida pode ser corrigida a 20 °C pelo fator da norma do material. Calculam-se a resistividade volumétrica (com R, comprimento L, diâmetro D sobre e d sob a isolação) e a constante de isolamento ki (MΩ·km), que têm de atender à norma do produto. O Anexo determina os fatores de correção com três amostras em banho de água, subindo e descendo a temperatura.",
+   "valores": [
+    {
+     "parametro": "Diâmetros nas fórmulas",
+     "valor": "D sobre a isolação e d sob a isolação, em mm; L em cm (resistividade) ou km (ki)",
+     "item": "6.2–6.3",
+     "cota": "esquemas/cabo-ensaio-resistencia-isolamento.svg#D"
+    },
+    {
+     "parametro": "Amostras do Anexo",
+     "valor": "3 amostras, isolação de 0,80 mm, condutor de 1,50 mm²",
+     "item": "A-1",
+     "cota": "esquemas/cabo-ensaio-resistencia-isolamento.svg#d"
+    },
+    {
+     "parametro": "Pontas das amostras fora da água",
+     "valor": "≥ 0,5 m",
+     "item": "A-1.2",
+     "cota": "esquemas/cabo-ensaio-resistencia-isolamento.svg#ponta-fora"
+    },
+    {
+     "parametro": "Temperaturas do banho (Anexo)",
+     "valor": "10, 15, 20, 25, 30 e 35 °C e volta a 10 °C; ≥ 16 h prévias na água",
+     "item": "A-1.3, A-1.5"
+    }
+   ]
+  }
+ ]
+}

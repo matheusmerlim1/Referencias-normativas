@@ -1,0 +1,112 @@
+{
+ "id": "NBR-10151",
+ "titulo": "NBR 10151 (jun/2000) — Acústica — Avaliação do ruído em áreas habitadas, visando o conforto da comunidade — Procedimento",
+ "secoes": [
+  {
+   "titulo": "Objetivo e grandezas",
+   "item": "1, 3",
+   "texto": "Avalia se o ruído é aceitável na comunidade, com ou sem reclamação: mede o nível de pressão sonora equivalente LAeq em dB(A), aplica correções se o ruído tiver características especiais e compara o nível corrigido Lc com o nível de critério NCA. Ruído impulsivo = picos de menos de 1 s repetidos a intervalos maiores que 1 s (martelagem, bate-estaca, explosão); tonal = tons puros (apito, zumbido); ruído ambiente Lra = nível sem a fonte em estudo.",
+   "valores": [],
+   "figuras": [
+    "esquemas/ruido-medicao-comunidade.svg"
+   ]
+  },
+  {
+   "titulo": "Equipamentos",
+   "item": "4",
+   "texto": "Medidor tipo 0, 1 ou 2 (IEC 60651), de preferência integrador (IEC 60804); calibrador classe 2 ou melhor (IEC 60942); certificado RBC/INMETRO; verificação com o calibrador antes e depois de cada medição.",
+   "valores": [
+    {
+     "parametro": "Renovação da calibração",
+     "valor": "no mínimo a cada 2 anos",
+     "item": "4.3"
+    }
+   ]
+  },
+  {
+   "titulo": "Medição",
+   "item": "5",
+   "texto": "Fora da propriedade da fonte (ou onde o reclamante indicar), sem chuva forte ou trovão, com protetor de vento; valores arredondados ao inteiro. Tempo de medição suficiente para caracterizar o ruído.",
+   "valores": [
+    {
+     "parametro": "Altura do microfone (exterior)",
+     "valor": "≈ 1,2 m do piso",
+     "item": "5.2.1–5.2.2",
+     "cota": "esquemas/ruido-medicao-comunidade.svg#altura-microfone"
+    },
+    {
+     "parametro": "Afastamento do limite da propriedade e de superfícies refletoras",
+     "valor": "≥ 2 m",
+     "item": "5.2.1–5.2.2",
+     "cota": "esquemas/ruido-medicao-comunidade.svg#afastamento-limite"
+    },
+    {
+     "parametro": "Interior — afastamento de paredes, teto, piso e móveis",
+     "valor": "≥ 1 m",
+     "item": "5.3",
+     "cota": "esquemas/ruido-medicao-comunidade.svg#afastamento-interno"
+    },
+    {
+     "parametro": "Interior — posições de medição",
+     "valor": "média de ≥ 3 posições, afastadas ≥ 0,5 m entre si",
+     "item": "5.3",
+     "cota": "esquemas/ruido-medicao-comunidade.svg#entre-posicoes"
+    }
+   ]
+  },
+  {
+   "titulo": "Correções e avaliação",
+   "item": "5.4, 6, Tabela 1",
+   "texto": "Sem impulso nem tom, Lc = LAeq; com impulso, Lc = máximo em resposta rápida + 5 dB(A); com tom, LAeq + 5 dB(A); com os dois, o maior resultado. Compara-se Lc com o NCA da Tabela 1 por tipo de área e período; se o ruído ambiente passar da tabela, o NCA passa a ser o próprio Lra. No interior, NCA da tabela menos 10 dB(A) com janela aberta ou menos 15 dB(A) com janela fechada. Anexo A: LAeq calculado com leituras em resposta rápida a cada 5 s.",
+   "valores": [
+    {
+     "parametro": "Correção para impulsivo / tonal",
+     "valor": "+ 5 dB(A)",
+     "item": "5.4.2–5.4.3"
+    },
+    {
+     "parametro": "NCA diurno — sítios e fazendas",
+     "valor": "40 dB(A)",
+     "item": "Tabela 1",
+     "nota": "coluna noturna não legível no texto/recorte disponível — conferir"
+    },
+    {
+     "parametro": "NCA diurno — residencial urbana, hospitais, escolas",
+     "valor": "50 dB(A)",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "NCA diurno — mista predominantemente residencial",
+     "valor": "55 dB(A)",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "NCA diurno — mista comercial/administrativa",
+     "valor": "60 dB(A)",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "NCA diurno — mista recreacional",
+     "valor": "65 dB(A)",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "NCA diurno — predominantemente industrial",
+     "valor": "70 dB(A)",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "Período noturno",
+     "valor": "começa no máximo às 22 h e termina no mínimo às 7 h (9 h se o dia seguinte for domingo ou feriado)",
+     "item": "6.2.2"
+    },
+    {
+     "parametro": "Correção para ambiente interno",
+     "valor": "− 10 dB(A) janela aberta; − 15 dB(A) janela fechada",
+     "item": "6.2.3",
+     "cota": "esquemas/ruido-medicao-comunidade.svg#janela"
+    }
+   ]
+  }
+ ]
+}

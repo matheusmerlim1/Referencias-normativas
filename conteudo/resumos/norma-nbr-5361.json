@@ -1,0 +1,69 @@
+{
+ "id": "NBR-5361",
+ "titulo": "NBR 5361 (s/d (ver o PDF)) — Disjuntores de baixa tensão",
+ "secoes": [
+  {
+   "titulo": "Objetivo e características",
+   "item": "1, 5",
+   "texto": "Disjuntores de baixa tensão em caixa moldada: tensão, frequência e corrente nominais, capacidades de interrupção e de estabelecimento em curto-circuito, categorias de desempenho (P-1, P-2) e ciclos de operação. Edição do acervo com OCR em colunas.",
+   "valores": [
+    {
+     "parametro": "Capacidade de interrupção",
+     "valor": "valor eficaz simétrico declarado; categoria P-1 ou P-2",
+     "item": "5.3, 5.5",
+     "cota": "esquemas/disjuntor-bt-calibracao.svg#instantaneo"
+    }
+   ],
+   "figuras": [
+    "esquemas/disjuntor-bt-calibracao.svg"
+   ]
+  },
+  {
+   "titulo": "Calibração do disparador",
+   "item": "7, 10, 13",
+   "texto": "Ensaios de calibração a 25 °C em múltiplos da corrente nominal do disparador série: perto da nominal não pode desligar no tempo convencional; em sobrecarga deve desligar dentro do tempo da tabela.",
+   "valores": [
+    {
+     "parametro": "Corrente de 105 % da nominal",
+     "valor": "não pode desligar em menos de 1 h",
+     "item": "7",
+     "cota": "esquemas/disjuntor-bt-calibracao.svg#nao-atua",
+     "nota": "texto do acervo com OCR ruim — conferir"
+    },
+    {
+     "parametro": "Corrente de 135 % da nominal",
+     "valor": "deve desligar dentro do tempo da tabela",
+     "item": "7",
+     "cota": "esquemas/disjuntor-bt-calibracao.svg#atua",
+     "nota": "texto do acervo com OCR ruim — conferir"
+    },
+    {
+     "parametro": "Corrente de 200 % da nominal",
+     "valor": "ensaio de calibração a 25 °C",
+     "item": "10.1",
+     "cota": "esquemas/disjuntor-bt-calibracao.svg#calibracao-alta"
+    },
+    {
+     "parametro": "Condição ambiente de serviço",
+     "valor": "≤ 40 °C, umidade ≤ 50 % a 40 °C",
+     "item": "4",
+     "cota": "esquemas/disjuntor-bt-calibracao.svg#ambiente",
+     "nota": "texto do acervo com OCR ruim — conferir"
+    }
+   ]
+  },
+  {
+   "titulo": "Construção e ensaios",
+   "item": "8, 13–19",
+   "texto": "Materiais resistentes à umidade e à chama, terminais que fixam o condutor sem deslocar, distâncias de isolação e escoamento amplas; ensaios de elevação de temperatura, sobrecarga, durabilidade elétrica e mecânica, curto-circuito e dielétricos; amostras por programa (nove peças); ensaios de rotina (operações, calibração, dielétrico).",
+   "valores": [
+    {
+     "parametro": "Terminais",
+     "valor": "fixação firme sem deslocamento do condutor",
+     "item": "8.3.1",
+     "cota": "esquemas/disjuntor-bt-calibracao.svg#terminais"
+    }
+   ]
+  }
+ ]
+}

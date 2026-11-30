@@ -1,0 +1,120 @@
+{
+ "id": "NBR-IEC-60079-0",
+ "titulo": "ABNT NBR IEC 60079-0 (2ª ed., 03.11.2008) — Atmosferas explosivas — Parte 0: Equipamentos — Requisitos gerais",
+ "secoes": [
+  {
+   "titulo": "Escopo, EPL e grupos",
+   "item": "1, 3, 4",
+   "texto": "Requisitos gerais de construção, ensaio e marcação de equipamentos e componentes Ex para atmosferas explosivas de gás e de poeira, completados pelas partes específicas de cada tipo de proteção. Nível de proteção do equipamento (EPL): Ma/Mb (minas com grisu), Ga/Gb/Gc (gás), Da/Db/Dc (poeira). Grupo I = minas com grisu; Grupo II = gás (IIA, gás típico propano; IIB; IIC); Grupo III = poeira (IIIA fibras, IIIB poeira não condutora, IIIC condutora).",
+   "valores": [
+    {
+     "parametro": "Grupo II — subdivisões",
+     "valor": "IIA (propano), IIB, IIC",
+     "item": "4.2",
+     "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#grupo",
+     "nota": "gases típicos de IIB/IIC não lidos no texto extraído — conferir"
+    },
+    {
+     "parametro": "Grupo III — subdivisões",
+     "valor": "IIIA fibras; IIIB poeira não condutora; IIIC poeira condutora",
+     "item": "4.3",
+     "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#grupo"
+    }
+   ],
+   "figuras": [
+    "esquemas/ex-involucro-prova-explosao.svg",
+    "esquemas/ex-marcacao-temperatura-superficie.svg"
+   ]
+  },
+  {
+   "titulo": "Temperaturas",
+   "item": "5",
+   "texto": "A temperatura máxima de superfície (determinada pelo ensaio de 26.5.1) não pode passar a classe T ou o valor atribuído, nem a temperatura de ignição do gás específico. Grupo III: valor sem poeira e, se aplicável, com camada de poeira de espessura TL. Componentes pequenos têm regra própria.",
+   "valores": [
+    {
+     "parametro": "Faixa normal de temperatura ambiente",
+     "valor": "− 20 °C a + 40 °C (fora dela, marcar a faixa: Ta/Tamb)",
+     "item": "5.1.1, Tabela 1",
+     "cota": "esquemas/ex-involucro-prova-explosao.svg#temp-ambiente"
+    },
+    {
+     "parametro": "Máxima temperatura de superfície (grupo II)",
+     "valor": "≤ classe T atribuída (Tabela 2) ou valor atribuído",
+     "item": "5.3.2.2",
+     "cota": "esquemas/ex-involucro-prova-explosao.svg#temp-superficie"
+    },
+    {
+     "parametro": "Grupo III — camada de poeira",
+     "valor": "temperatura também pode ser dada para espessura TL de camada",
+     "item": "5.3.2.3.2",
+     "cota": "esquemas/ex-involucro-prova-explosao.svg#camada-poeira"
+    }
+   ]
+  },
+  {
+   "titulo": "Construção",
+   "item": "6–23",
+   "texto": "Resistência mecânica, tempos de abertura (para invólucros que retêm calor ou carga), vedações retidas, limites para fontes de RF, laser e ultrassom; invólucros não metálicos (resistência térmica, à luz, carga eletrostática), metálicos (limites de Mg/Ti/Zr), fixadores e capuzes, intertravamentos, buchas, selagem, componentes Ex, terminais com distâncias de isolamento, entradas de cabos e eletrodutos, máquinas rotativas, conjuntos de manobra, fusíveis, plugues, luminárias, baterias.",
+   "valores": [
+    {
+     "parametro": "Fixadores e acessos",
+     "valor": "fechos especiais/capuzes protetores onde exigido",
+     "item": "9",
+     "cota": "esquemas/ex-involucro-prova-explosao.svg#capuz"
+    },
+    {
+     "parametro": "Entradas de cabos",
+     "valor": "direta ou indireta, com prensa-cabos e acessórios Ex",
+     "item": "16",
+     "cota": "esquemas/ex-involucro-prova-explosao.svg#entrada",
+     "nota": "item conforme sumário — conferir"
+    }
+   ]
+  },
+  {
+   "titulo": "Ensaios de tipo",
+   "item": "26",
+   "texto": "Ensaios de invólucro: impacto, queda, grau de proteção (IP), torção de buchas, resistência térmica ao calor e ao frio, temperatura de superfície, choque térmico de vidros, continuidade de aterramento, resistência superficial e capacitância de partes não metálicas.",
+   "valores": [
+    {
+     "parametro": "Ensaio de impacto",
+     "valor": "massa de 1 kg caindo de altura h conforme a Tabela 12 (risco alto ou baixo)",
+     "item": "26.4.2",
+     "cota": "esquemas/ex-involucro-prova-explosao.svg#altura-impacto",
+     "nota": "alturas da Tabela 12 ilegíveis no OCR — conferir; baixo risco de dano → marcação 'X'"
+    },
+    {
+     "parametro": "Temperatura do ensaio de impacto",
+     "valor": "(20 ± 5) °C, ou menor se o material perder tenacidade no frio",
+     "item": "26.4.2"
+    },
+    {
+     "parametro": "Grau de proteção",
+     "valor": "ensaio IP do invólucro conforme exigido pelo tipo de proteção",
+     "item": "26.4.5",
+     "cota": "esquemas/ex-involucro-prova-explosao.svg#ip",
+     "nota": "item conforme sumário — conferir"
+    }
+   ]
+  },
+  {
+   "titulo": "Marcação",
+   "item": "29",
+   "texto": "Marcação visível na parte principal, antes da instalação: fabricante, modelo, número de série (salvo acessórios e equipamentos muito pequenos), certificado, símbolo Ex, tipo(s) de proteção, grupo, classe de temperatura ou máxima temperatura, EPL, faixa de ambiente quando não normal, sufixo X ou U, advertências.",
+   "valores": [
+    {
+     "parametro": "Marcação Ex",
+     "valor": "Ex + tipo(s) de proteção + grupo + classe T + EPL (+ X/U)",
+     "item": "29.3",
+     "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#tipo-protecao"
+    },
+    {
+     "parametro": "Certificado",
+     "valor": "organismo e nº do certificado com X (condições especiais) ou U (componente)",
+     "item": "29.2",
+     "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#certificado"
+    }
+   ]
+  }
+ ]
+}

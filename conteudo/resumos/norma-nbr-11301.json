@@ -1,0 +1,68 @@
+{
+ "id": "NBR-11301",
+ "titulo": "NBR 11301 (s/d (ver o PDF)) — Cálculo da capacidade de condução de corrente de cabos isolados em regime permanente (fator de carga 100 %)",
+ "secoes": [
+  {
+   "titulo": "Objetivo",
+   "item": "1, 4",
+   "texto": "Método de cálculo da capacidade de condução de corrente de cabos isolados em regime permanente (fator de carga 100 %), equivalente à IEC 287: a corrente admissível resulta do balanço entre perdas (condutor, dielétrico, blindagem/capa, armação) e resistências térmicas até o ambiente. Texto com OCR ruim; fórmulas e tabelas devem ser lidas na norma.",
+   "valores": [
+    {
+     "parametro": "Fator de carga",
+     "valor": "100 % (regime permanente)",
+     "item": "1"
+    },
+    {
+     "parametro": "Circuito térmico",
+     "valor": "T1 isolação, T2 entre capa e armação, T3 cobertura, T4 meio externo",
+     "item": "4.3",
+     "cota": "esquemas/cabo-ampacidade-circuito-termico.svg#circuito"
+    }
+   ],
+   "figuras": [
+    "esquemas/cabo-ampacidade-circuito-termico.svg"
+   ]
+  },
+  {
+   "titulo": "Perdas",
+   "item": "5–8",
+   "texto": "Resistência em CA do condutor com efeitos pelicular e de proximidade; perdas dielétricas; fatores de perda λ1 na blindagem/capa (correntes circulantes e parasitas; aterramento nas duas pontas, numa ponta ou cross-bonded) e λ2 na armação (magnética ou não).",
+   "valores": [
+    {
+     "parametro": "Aterramento das blindagens",
+     "valor": "influi nas perdas λ1 (duas pontas, uma ponta, cross-bonded)",
+     "item": "7",
+     "cota": "esquemas/cabo-ampacidade-circuito-termico.svg#aterramento"
+    }
+   ]
+  },
+  {
+   "titulo": "Resistências térmicas externas",
+   "item": "9",
+   "texto": "T4 depende do meio: ao ar (convecção e radiação) ou enterrado (resistividade térmica do solo ρ, profundidade L, espaçamento e agrupamento, trifólio), com aquecimento mútuo entre cabos.",
+   "valores": [
+    {
+     "parametro": "Profundidade de instalação L",
+     "valor": "medida até o eixo do cabo",
+     "item": "9",
+     "cota": "esquemas/cabo-ampacidade-circuito-termico.svg#profundidade",
+     "nota": "texto do acervo com OCR ruim — conferir"
+    },
+    {
+     "parametro": "Espaçamento entre cabos",
+     "valor": "entra no cálculo do aquecimento mútuo",
+     "item": "9",
+     "cota": "esquemas/cabo-ampacidade-circuito-termico.svg#espacamento",
+     "nota": "texto do acervo com OCR ruim — conferir"
+    },
+    {
+     "parametro": "Resistividade térmica do solo",
+     "valor": "ρ em K·m/W, sensível à umidade",
+     "item": "9",
+     "cota": "esquemas/cabo-ampacidade-circuito-termico.svg#temp-ambiente",
+     "nota": "texto do acervo com OCR ruim — conferir"
+    }
+   ]
+  }
+ ]
+}

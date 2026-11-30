@@ -1,0 +1,95 @@
+{
+ "id": "IEC-61000-4-3",
+ "titulo": "IEC 61000-4-3 (ed. 3.2, 2010-04) — Electromagnetic compatibility (EMC) — Part 4-3: Radiated, radio-frequency, electromagnetic field immunity test",
+ "secoes": [
+  {
+   "titulo": "Escopo e níveis",
+   "item": "1, 5, Tabela 1",
+   "texto": "Ensaio de imunidade de equipamentos elétricos e eletrônicos a campo eletromagnético de RF irradiado (radiotransmissores, telefones digitais, outras fontes), normalmente de 80 MHz a 1 000 MHz, com portadora modulada em amplitude. Abaixo de 80 MHz vale a IEC 61000-4-6.",
+   "valores": [
+    {
+     "parametro": "Nível 1 / 2 / 3 / 4",
+     "valor": "1 / 3 / 10 / 30 V/m (nível x a definir na norma de produto)",
+     "item": "Tabela 1",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#nivel"
+    },
+    {
+     "parametro": "Modulação",
+     "valor": "AM 80 % com seno de 1 kHz",
+     "item": "5",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#nivel"
+    },
+    {
+     "parametro": "Faixa de frequência usual",
+     "valor": "80 MHz a 1 000 MHz, sem lacunas",
+     "item": "5.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/emc-imunidade-irradiada.svg"
+   ]
+  },
+  {
+   "titulo": "Instalação de ensaio e calibração do campo",
+   "item": "6",
+   "texto": "Câmara semianecoica com absorvedores; campo calibrado sem o EUT num plano vertical hipotético (UFA) dividido em grade; campo uniforme se ao menos 75 % dos pontos ficarem na tolerância.",
+   "valores": [
+    {
+     "parametro": "Distância antena → UFA",
+     "valor": "3 m (preferida)",
+     "item": "6.2",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#distancia-antena"
+    },
+    {
+     "parametro": "UFA — tamanho mínimo e altura",
+     "valor": "1,5 m × 1,5 m (mínimo absoluto 0,5 m × 0,5 m), borda inferior a 0,8 m do piso",
+     "item": "6.2",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#ufa"
+    },
+    {
+     "parametro": "Borda inferior da UFA",
+     "valor": "0,8 m acima do piso",
+     "item": "6.2",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#ufa-base"
+    },
+    {
+     "parametro": "Grade de calibração",
+     "valor": "passo de 0,5 m; ≥ 12 dos 16 pontos da UFA 1,5 × 1,5 m dentro de 0 a + 6 dB",
+     "item": "6.2",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#grade"
+    }
+   ]
+  },
+  {
+   "titulo": "Arranjo do EUT",
+   "item": "7",
+   "texto": "Equipamento de mesa sobre mesa não condutora; de piso sobre suporte isolante; cabos dispostos para expor o trecho especificado ao campo, excesso enrolado de forma não indutiva.",
+   "valores": [
+    {
+     "parametro": "Mesa para equipamento de mesa",
+     "valor": "não condutora, 0,8 m de altura",
+     "item": "7.1",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#mesa"
+    },
+    {
+     "parametro": "Suporte para equipamento de piso",
+     "valor": "isolante, 0,05 m a 0,15 m acima do plano",
+     "item": "7.2",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#mesa"
+    },
+    {
+     "parametro": "Cabos expostos",
+     "valor": "1 m de cabo exposto ao campo",
+     "item": "7.3",
+     "cota": "esquemas/emc-imunidade-irradiada.svg#cabo-exposto"
+    }
+   ]
+  },
+  {
+   "titulo": "Procedimento e resultados",
+   "item": "8–10",
+   "texto": "Varredura em passos com tempo de permanência suficiente para o EUT responder, nas quatro faces e nas duas polarizações; resultado classificado de desempenho normal a perda de função, e relatório.",
+   "valores": []
+  }
+ ]
+}
