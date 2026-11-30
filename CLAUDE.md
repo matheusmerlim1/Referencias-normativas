@@ -328,7 +328,7 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    14473, 11768, 5884, 14787, 13231) e API/NORSOK com cópia ruim (API 526/598/12F/12J, RP 550/552, M-101, DNV-ST-N001 DAF);
    NBR 7501 −150 °C (sinal perdido); NR-30-A2 "2,40 m (dois metros e sessenta)" erro da norma. Detalhe = nota de cada valor.
    SSPC IMPORTADO (30/nov, 645f23b): 170 normas (PDFs escaneados → OCR local; texto em 2 colunas intercalado) em docs_sspc.py.
-   >>> RETOMAR AQUI: resumos SSPC, 1 agente por vez — S1 FEITO (33, +18 SVG sspc-*; erros da norma anotados em SP-8, AB-1, GUIDE-9, TU-2, SP-COM), S2 tintas (37), S3 sistemas (45),
+   >>> RETOMAR AQUI: resumos SSPC, 1 agente por vez — S1 FEITO (33, +18 SVG sspc-*; erros da norma anotados em SP-8, AB-1, GUIDE-9, TU-2, SP-COM), S2 FEITO (37, +4 SVG; lido por palavras-chave → itens às vezes genéricos; erros de conversão nas Paints 26/29/32/33), S3 sistemas (45),
    S4 gpp-manual (55). Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
    (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
    depois resumos por lote, 1 agente por vez.
