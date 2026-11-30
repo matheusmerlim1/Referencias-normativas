@@ -1,0 +1,77 @@
+{
+ "id": "NBR-6401",
+ "titulo": "ABNT NBR 6401 (dez/1980) — Instalações centrais de ar-condicionado para conforto — Parâmetros básicos de projeto",
+ "secoes": [
+  {
+   "titulo": "Condições de conforto e de projeto",
+   "item": "2, 3; Tabelas 1 a 7",
+   "texto": "Parâmetros para projeto de ar-condicionado central de conforto: condições internas de verão e inverno por tipo de recinto (Tabelas 1 e 2), condições externas de verão por cidade (TBS, TBU, umidade — Tabela 7), filtragem (o ar insuflado é todo filtrado e parcialmente renovado; aplicações por eficiência na Tabela 3), ar exterior de renovação por pessoa (Tabela 4), níveis de ruído por recinto (Tabela 5). Dados de entrada: ar exterior, orientação, ocupação, iluminação e equipamentos, fontes de calor.",
+   "valores": [
+    {
+     "parametro": "Velocidade do ar na zona ocupada",
+     "valor": "0,025 m/s a 0,25 m/s (valores médios)",
+     "item": "2.2",
+     "cota": "esquemas/ar-condicionado-central-sistema.svg#velocidade-ar"
+    },
+    {
+     "parametro": "Altura de medição da velocidade",
+     "valor": "1,5 m do piso",
+     "item": "2.2",
+     "cota": "esquemas/ar-condicionado-central-sistema.svg#altura-medicao"
+    },
+    {
+     "parametro": "Exemplo de condição externa de verão — Rio de Janeiro / São Paulo",
+     "valor": "TBS 35 °C, TBU 26,5 °C / TBS 31 °C, TBU 24,0 °C",
+     "item": "Tabela 7",
+     "nota": "conferir: colunas da Tabela 7 fragmentadas na extração"
+    }
+   ],
+   "figuras": [
+    "esquemas/ar-condicionado-central-sistema.svg"
+   ]
+  },
+  {
+   "titulo": "Cargas térmicas",
+   "item": "4; Tabelas 8 a 11",
+   "texto": "Calcular por recinto e separar verão e inverno: transmissão por paredes, pisos, tetos e vidros; insolação; infiltração (Tabela 8: por metro de fresta e por pessoa que passa em porta giratória ou de vaivém); ocupação (m²/pessoa, Tabela 9) e calor sensível/latente por pessoa conforme atividade (Tabela 10; criança = 0,75 × adulto); iluminação (incluindo reatores) e equipamentos (Tabela 11); ganhos em dutos e tubulações; margem a critério do projetista. Zonear os recintos termicamente.",
+   "valores": [
+    {
+     "parametro": "Infiltração mínima no resfriamento",
+     "valor": "1,5 renovações de ar por hora",
+     "item": "Tabela 8, nota",
+     "cota": "esquemas/ar-condicionado-central-sistema.svg#infiltracao"
+    }
+   ],
+   "figuras": [
+    "esquemas/ar-condicionado-central-sistema.svg"
+   ]
+  },
+  {
+   "titulo": "Instalações, dutos e tubulações",
+   "item": "6–8; Tabelas 12 a 15",
+   "texto": "Sistemas de expansão direta ou indireta (água gelada); condensação a ar (temperatura do ar acima da TBS de projeto), a água ou evaporativa (base: TBU). Dutos de baixa, média ou alta pressão; velocidades recomendadas e máximas por trecho e tipo de prédio (Tabela 13), bitolas de chapa para dutos de baixa pressão (Tabela 14), vazão, velocidade e perda máximas em tubulações de água (Tabela 15); válvulas de balanceamento e bloqueio em cada aparelho a água.",
+   "valores": [
+    {
+     "parametro": "Duto de baixa pressão",
+     "valor": "pressão estática ≤ 500 Pa e velocidade ≤ 10 m/s",
+     "item": "7.1 a)",
+     "cota": "esquemas/ar-condicionado-central-sistema.svg#velocidade-duto"
+    },
+    {
+     "parametro": "Duto de média/alta pressão",
+     "valor": "velocidade acima de 10 m/s (detalhes pelo guia ASHRAE)",
+     "item": "7.1",
+     "cota": "esquemas/ar-condicionado-central-sistema.svg#velocidade-duto"
+    }
+   ],
+   "figuras": [
+    "esquemas/ar-condicionado-central-sistema.svg"
+   ]
+  },
+  {
+   "titulo": "Especificação e garantias",
+   "item": "9, 10",
+   "texto": "Especificar equipamentos, controles e proteções. Garantias do instalador: em funcionamento só de verão, limitar a TBS máxima e a umidade especificadas, desde que o ar exterior esteja nas condições de projeto; com inverno, também limitar temperatura e umidade mínimas; evitar ruído, temperatura, umidade e velocidade de ar que prejudiquem a vizinhança."
+  }
+ ]
+}

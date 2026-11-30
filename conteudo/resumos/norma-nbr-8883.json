@@ -1,0 +1,65 @@
+{
+ "id": "NBR-8883",
+ "titulo": "ABNT NBR 8883 (1994) — Cálculo de comportas hidráulicas",
+ "secoes": [
+  {
+   "titulo": "Cargas",
+   "item": "4.1",
+   "texto": "Hidrostáticas, hidrodinâmicas (de ensaio ou experiência), peso próprio (incluindo pintura e água retida), empuxo, atrito de vedações e apoios, forças de acionamento (comporta que fecha por peso deve ter preponderância comprovada), vento horizontal sobre a projeção exposta, temperatura, ondas, impacto de embarcações em eclusas, recalques, sismo (massa × aceleração), gelo e trânsito. Combinações em casos de carga normal, ocasional e excepcional, só quando simultâneas forem possíveis.",
+   "valores": [
+    {
+     "parametro": "Densidade de massa média — alumínio / borracha natural",
+     "valor": "2,70 / 0,93 kg/dm³",
+     "item": "4.1.2.3.4"
+    },
+    {
+     "parametro": "Peso da pintura anticorrosiva",
+     "valor": "10 N/m² da área pintada (sem outra indicação)",
+     "item": "4.1.2.3.2"
+    },
+    {
+     "parametro": "Comporta de eclusa — acréscimo na coluna d'água",
+     "valor": "+ 0,25 m",
+     "item": "4.1.2.9.2",
+     "cota": "esquemas/comporta-hidraulica-pecas-fixas.svg#coluna-agua"
+    }
+   ],
+   "figuras": [
+    "esquemas/comporta-hidraulica-pecas-fixas.svg"
+   ]
+  },
+  {
+   "titulo": "Verificação estrutural",
+   "item": "4.2",
+   "texto": "Memória de cálculo com croquis, materiais, cargas e combinações, método e resultados. Tensões normais, de cisalhamento e de torção (perfis fechados de parede fina e abertos), comparação de tensões; tensões admissíveis por caso de carga a partir do escoamento (ou 0,2 % sem patamar; coeficientes não valem acima de 80 % de σe/σr); estabilidade pela DIN 4114; deformações limitadas; largura útil de chapas que colaboram como mesa; chapas curvas e placas sob pressão pela teoria das placas.",
+   "valores": [
+    {
+     "parametro": "Furos não preenchidos na seção",
+     "valor": "aumentar as tensões calculadas em 10 %",
+     "item": "4.2.4.6.3"
+    }
+   ]
+  },
+  {
+   "titulo": "Peças embutidas, mecânica e fadiga",
+   "item": "4.3, 4.4",
+   "texto": "Peças fixas no concreto calculadas com módulo do concreto quando há colaboração comprovada; caminhos de rolamento por pressão de contato; rodas, eixos, mancais e olhais dimensionados; fadiga obrigatória para elementos mecânicos com muitos ciclos (não exigida para o caso excepcional).",
+   "valores": [
+    {
+     "parametro": "Afastamento mínimo da superfície de transmissão à face do concreto",
+     "valor": "e ≥ 15 cm",
+     "item": "4.3.5.2",
+     "cota": "esquemas/comporta-hidraulica-pecas-fixas.svg#afastamento-concreto"
+    },
+    {
+     "parametro": "Verificação à fadiga",
+     "valor": "elementos mecânicos com > 5,0 × 10⁵ ciclos na vida útil",
+     "item": "4.4.5.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/comporta-hidraulica-pecas-fixas.svg"
+   ]
+  }
+ ]
+}

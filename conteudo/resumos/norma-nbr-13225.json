@@ -1,0 +1,220 @@
+{
+ "id": "NBR-13225",
+ "titulo": "ABNT NBR 13225 (nov/1994) — Medição de vazão de fluidos em condutos forçados utilizando placas de orifício e bocais em configurações especiais",
+ "secoes": [
+  {
+   "titulo": "Objetivo e furos de dreno",
+   "item": "1, 3, 4.1",
+   "texto": "Complementa a NBR ISO 5167-1 para casos fora dela: furo de dreno no elemento, tubos abaixo de 50 mm, entrada ou saída em compartimento de grande volume, placas de entrada cônica, de quarto de círculo e excêntricas. Com furo de dreno, os coeficientes da ISO 5167-1 só valem nas condições abaixo, com tomadas entre 90° e 180° do dreno e incerteza adicional igual a 100 % da correção do dreno.",
+   "valores": [
+    {
+     "parametro": "Placa com dreno — diâmetro do tubo",
+     "valor": "D > 100 mm",
+     "item": "4.1.1.2.1 a)",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#D-tubo"
+    },
+    {
+     "parametro": "Diâmetro do furo de dreno",
+     "valor": "≤ 0,1 d",
+     "item": "4.1.1.2.1 b); 4.1.1.3.1 b)",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#dreno"
+    },
+    {
+     "parametro": "Posição do dreno",
+     "valor": "fora do círculo concêntrico de diâmetro (D − 0,2d), o mais perto possível da parede",
+     "item": "4.1.1.2.1 b)",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#dreno"
+    },
+    {
+     "parametro": "Bocal ISA 1932 com dreno",
+     "valor": "β < 0,625",
+     "item": "4.1.1.3.1 a)"
+    }
+   ],
+   "figuras": [
+    "esquemas/placa-orificio-configuracoes-especiais.svg"
+   ]
+  },
+  {
+   "titulo": "Tubos de 25 a 50 mm",
+   "item": "4.2",
+   "texto": "Placa de canto vivo com tomadas de canto em tubos de superfície interna de alta qualidade (cobre ou latão trefilados, vidro, plástico, aço trefilado ou usinado; inox com fluidos corrosivos). Coeficiente pela equação de Stolz para tomadas de canto, com incerteza adicional de 1,0 %.",
+   "valores": [
+    {
+     "parametro": "Faixa de diâmetro",
+     "valor": "25 mm < D < 50 mm",
+     "item": "4.2",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#pequeno-diametro"
+    },
+    {
+     "parametro": "Reynolds mínimo",
+     "valor": "ReD > 40 000 β² (0,23 < β < 0,5); ReD > 10 000 (0,5 < β < 0,7)",
+     "item": "4.2.3.1"
+    },
+    {
+     "parametro": "Rugosidade equivalente do tubo",
+     "valor": "k < 0,03 mm",
+     "item": "4.2.2 a)",
+     "nota": "conferir: valor truncado na extração",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#pequeno-diametro"
+    }
+   ],
+   "figuras": [
+    "esquemas/placa-orificio-configuracoes-especiais.svg"
+   ]
+  },
+  {
+   "titulo": "Sem tubo a montante ou a jusante",
+   "item": "4.3",
+   "texto": "Grande volume a montante: nenhuma parede a menos de 4d do eixo ou da face de entrada e velocidade desprezível; tomada a montante na parede do compartimento, a jusante como tomada de canto. Placa de canto vivo: C = 0,596 (incerteza 1 %); bocal ISA/Venturi: C = 0,99 (1 %); fatores de expansão válidos para p2/p1 > 0,75. Saída em grande volume: parede a mais de 4d, tubo a montante > 2,5d (β < 0,4).",
+   "valores": [
+    {
+     "parametro": "Distância livre de paredes (grande volume)",
+     "valor": "> 4 d do eixo ou da face do elemento",
+     "item": "4.3.2.1.1 a); 4.3.3.1",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#parede-4d"
+    },
+    {
+     "parametro": "Placa de canto vivo vindo de grande volume",
+     "valor": "d > 6 mm; β < 0,125 a montante; 0,2 < β < 0,5 a jusante",
+     "item": "4.3.2.2.2",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#d"
+    },
+    {
+     "parametro": "Bocal ISA/Venturi vindo de grande volume",
+     "valor": "d > 11,5 mm; mesmos limites de β",
+     "item": "4.3.2.3.2",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#d"
+    },
+    {
+     "parametro": "Saída para grande volume — placa, 25 < D < 50 mm",
+     "valor": "0,4 < β < 0,7",
+     "item": "4.3.4.2"
+    },
+    {
+     "parametro": "Saída para grande volume — placa, 50 < D < 1 000 mm",
+     "valor": "0,4 < β < 0,8",
+     "item": "4.3.4.3"
+    },
+    {
+     "parametro": "Bocal com saída para grande volume — tomada a jusante",
+     "valor": "a > 5 d da linha de centro",
+     "item": "4.3.5.3",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#tomada-5d"
+    }
+   ],
+   "figuras": [
+    "esquemas/placa-orificio-configuracoes-especiais.svg"
+   ]
+  },
+  {
+   "titulo": "Placa de entrada cônica",
+   "item": "4.4; Tabela 2; Figura 1",
+   "texto": "Placa circular concêntrica, faces planas e paralelas (deformação ≤ 1 %), face a montante com Ra ≤ 0,0001 d num círculo ≥ 1,5 d, bordas H e I sem arredondar e sem rebarba; d = média de ≥ 4 medidas, tomadas de canto. C = 0,734 (incerteza 2 %); ε = média entre placa de canto vivo e bocal ISA 1932.",
+   "valores": [
+    {
+     "parametro": "Limites",
+     "valor": "d > 6 mm; D < 500 mm (D mínimo pela rugosidade — Tabela 2)",
+     "item": "4.4.2",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#d-conica"
+    },
+    {
+     "parametro": "Espessura da entrada cônica e1",
+     "valor": "0,084 d ± 0,003 d",
+     "item": "4.4.3.4.1",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#e1"
+    },
+    {
+     "parametro": "Espessura E1 (até 1,0 d do centro)",
+     "valor": "≤ 0,105 d; variação ≤ 0,001 D",
+     "item": "4.4.3.4.2, 4.4.3.4.4",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#E1"
+    },
+    {
+     "parametro": "Espessura E (além de 1,0 d)",
+     "valor": "≤ 0,1 D, acréscimo na face a jusante; variação ≤ 0,005 D",
+     "item": "4.4.3.4.3, 4.4.3.4.5",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#E1"
+    },
+    {
+     "parametro": "Orifício paralelo — comprimento axial",
+     "valor": "0,021 d ± 0,003 d; paralelo ao eixo em ± 0,5°",
+     "item": "4.4.3.6",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#e-paralelo"
+    },
+    {
+     "parametro": "Ângulo do cone de entrada",
+     "valor": "conforme 4.4.3.5",
+     "item": "4.4.3.5",
+     "nota": "conferir: valor do ângulo não extraído do texto (Figura 1)",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#cone"
+    },
+    {
+     "parametro": "Tolerância do diâmetro do orifício",
+     "valor": "nenhuma medida difere > 0,05 % da média",
+     "item": "4.4.3.8.1",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#d-conica"
+    }
+   ],
+   "figuras": [
+    "esquemas/placa-orificio-configuracoes-especiais.svg"
+   ]
+  },
+  {
+   "titulo": "Placa de quarto de círculo",
+   "item": "4.5; Tabelas 3 e 4",
+   "texto": "Perfil de entrada circular de raio r com centro na face a jusante; tangente no bordo de saída perpendicular à face (± 1°); bordo de saída vivo; d = média de ≥ 4 medidas (± 0,1 %). Tomadas de canto até 40 mm de diâmetro; acima, de canto ou nos flanges. C = 0,73823 + 0,3309β − 1,1615β² + 1,5084β³ (incerteza 2 % se β > 0,316; 2,5 % abaixo); ε = 1 − (0,41 + 0,35β⁴)·Δp/(k·p1), para p2/p1 ≥ 0,75.",
+   "valores": [
+    {
+     "parametro": "Limites",
+     "valor": "d > 15 mm; 0,245 < β < 0,6 (D mínimo e ReD mínimo pela Tabela 3 e equação)",
+     "item": "4.5.2",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#d"
+    },
+    {
+     "parametro": "Raio do perfil",
+     "valor": "r/d = 3,17×10⁻⁶·e^(16,8β) + 0,0554·e^(1,016β) + 0,029 (± 0,05 r)",
+     "item": "4.5.3.5.2",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#r"
+    },
+    {
+     "parametro": "Espessura do orifício e",
+     "valor": "2,5 mm ≤ e ≤ 0,1 D (se r > 0,1 D, rebaixar a face a montante)",
+     "item": "4.5.3.4",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#e-quarto"
+    }
+   ],
+   "figuras": [
+    "esquemas/placa-orificio-configuracoes-especiais.svg"
+   ]
+  },
+  {
+   "titulo": "Placa excêntrica",
+   "item": "4.6; Figura 3",
+   "texto": "Orifício tangente à parede interna, para não reter gás, líquido ou sedimentos; instalada e usada pelos itens pertinentes da ISO 5167-1; marca visível da face a montante.",
+   "valores": [
+    {
+     "parametro": "Limite de diâmetro do orifício",
+     "valor": "d > 50 mm",
+     "item": "4.6.2 a)",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#excentrica-e"
+    },
+    {
+     "parametro": "Espessura do orifício e",
+     "valor": "0,005 D a 0,02 D; variação ≤ 0,001 D",
+     "item": "4.6.3.4.1, 4.6.3.4.2",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#excentrica-e"
+    },
+    {
+     "parametro": "Espessura da placa E",
+     "valor": "entre e e 0,05 D",
+     "item": "4.6.3.4.3",
+     "cota": "esquemas/placa-orificio-configuracoes-especiais.svg#excentrica-e"
+    }
+   ],
+   "figuras": [
+    "esquemas/placa-orificio-configuracoes-especiais.svg"
+   ]
+  }
+ ]
+}

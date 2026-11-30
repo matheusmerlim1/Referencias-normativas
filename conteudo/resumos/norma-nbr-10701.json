@@ -1,0 +1,123 @@
+{
+ "id": "NBR-10701",
+ "titulo": "ABNT NBR 10701 (jul/1989) — Determinação de pontos de amostragem em dutos e chaminés de fontes estacionárias",
+ "secoes": [
+  {
+   "titulo": "Aplicação e seção de amostragem",
+   "item": "1, 3.1",
+   "texto": "Escolha e localização dos pontos de amostragem ou de medição de velocidade numa seção transversal de dutos e chaminés, para fluxo não ciclônico. Seção num trecho reto, afastada das singularidades (curva, joelho, contração, expansão, chama visível). Seção retangular usa diâmetro equivalente Deq = 2·C·L/(C + L).",
+   "valores": [
+    {
+     "parametro": "Diâmetro interno mínimo",
+     "valor": "≥ 0,30 m (ou seção ≥ 0,070 m²)",
+     "item": "1.2 b)",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#diametro"
+    },
+    {
+     "parametro": "Trecho reto mínimo entre singularidades",
+     "valor": "≥ 2,5 diâmetros internos (ou equivalentes)",
+     "item": "1.2 c)",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#trecho-reto"
+    },
+    {
+     "parametro": "Distância a jusante da singularidade anterior",
+     "valor": "≥ 8 D (se impraticável, ≥ 2 D)",
+     "item": "3.1.1",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#jusante"
+    },
+    {
+     "parametro": "Distância a montante da singularidade seguinte",
+     "valor": "≥ 2 D (se impraticável, ≥ 0,5 D)",
+     "item": "3.1.1",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#montante"
+    },
+    {
+     "parametro": "Diâmetro equivalente (seção retangular)",
+     "valor": "Deq = 2·C·L / (C + L)",
+     "item": "3.1.2",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#ret-c"
+    }
+   ],
+   "figuras": [
+    "esquemas/chamine-pontos-amostragem.svg"
+   ]
+  },
+  {
+   "titulo": "Número de pontos",
+   "item": "3.2, 3.3; Figuras 1 e 2",
+   "texto": "Quando a seção atende ao critério de 8 D e 2 D, o número é fixo; fora disso, sai das Figuras 1 (material particulado) e 2 (velocidade), entrando com as distâncias a jusante e a montante em diâmetros e adotando o maior dos dois valores.",
+   "valores": [
+    {
+     "parametro": "Seção circular, D de 0,30 a 0,60 m",
+     "valor": "8 pontos",
+     "item": "3.2.1.1 a)",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#diametro"
+    },
+    {
+     "parametro": "Seção circular, D > 0,60 m",
+     "valor": "12 pontos",
+     "item": "3.2.1.1 b)",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#diametro"
+    },
+    {
+     "parametro": "Seção retangular, Deq de 0,30 a 0,60 m / > 0,60 m",
+     "valor": "9 / 12 pontos",
+     "item": "3.2.2.1",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#ret-c"
+    },
+    {
+     "parametro": "Seção circular — múltiplo",
+     "valor": "número de pontos sempre múltiplo de 4",
+     "item": "3.2.1.3 Nota"
+    }
+   ],
+   "figuras": [
+    "esquemas/chamine-pontos-amostragem.svg"
+   ]
+  },
+  {
+   "titulo": "Distribuição dos pontos",
+   "item": "3.4; Tabelas 1 e 2; Figuras 3 e 4",
+   "texto": "Circular: metade dos pontos em cada um de dois diâmetros perpendiculares, posições pela Tabela 1 (% do diâmetro a partir da parede); para particulado, um dos diâmetros no plano de maior variação de concentração; pontos coincidentes contam como distintos. Retangular: matriz da Tabela 2 — dividir o lado maior pelo 1º número e o menor pelo 2º, ponto no centro de cada retângulo (ex. matriz 4 × 3 para 12 pontos); pode-se acrescentar divisões.",
+   "valores": [
+    {
+     "parametro": "Posição dos pontos (12 pontos, 6 por diâmetro)",
+     "valor": "4,4 %; 14,6 %; 29,6 %; 70,4 %; 85,4 %; 95,6 % do diâmetro, a partir da parede",
+     "item": "Tabela 1",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#ponto-posicao"
+    },
+    {
+     "parametro": "Distância mínima à parede — D > 0,60 m",
+     "valor": "≥ 2,5 cm (ou ≥ Ø interno da boquilha, se maior)",
+     "item": "3.4.1.3",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#parede"
+    },
+    {
+     "parametro": "Distância mínima à parede — D < 0,60 m",
+     "valor": "≥ 1,5 cm (ou ≥ Ø interno da boquilha, se maior)",
+     "item": "3.4.1.3",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#parede"
+    }
+   ],
+   "figuras": [
+    "esquemas/chamine-pontos-amostragem.svg"
+   ]
+  },
+  {
+   "titulo": "Verificação de fluxo ciclônico",
+   "item": "3.5",
+   "texto": "Pitot S ligado a manômetro nivelado e zerado; em cada ponto, referência 0° com as aberturas perpendiculares à seção; se a leitura não for zero, girar o Pitot até zerar e anotar o ângulo (1°). Média dos valores absolutos de todos os ângulos (inclusive os zeros).",
+   "valores": [
+    {
+     "parametro": "Critério de fluxo ciclônico",
+     "valor": "média dos ângulos > 10°",
+     "item": "3.5 d)",
+     "cota": "esquemas/chamine-pontos-amostragem.svg#angulo"
+    }
+   ],
+   "figuras": [
+    "esquemas/chamine-pontos-amostragem.svg"
+   ]
+  }
+ ]
+}
