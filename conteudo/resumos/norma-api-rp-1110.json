@@ -1,0 +1,79 @@
+{
+ "id": "API-RP-1110",
+ "titulo": "API RP 1110 (s/d (adoção DoD out/1994)) — Teste de pressão de oleodutos de petróleo líquido",
+ "secoes": [
+  {
+   "titulo": "Escopo e requisitos de código",
+   "item": "1, 3.1, 3.2",
+   "texto": "Teste de pressão de oleodutos novos e existentes (não trata teste pneumático de baixa pressão): pressão interna acima da de operação, sem fluxo, por tempo fixo, com líquido. Construção nova, trechos substituídos, requalificação para pressão maior ou para continuar operando seguem a ASME B31.4, o 49 CFR 195 e regulamentos locais (B31.8 ap. N também aceito para requalificar).",
+   "valores": [],
+   "figuras": [
+    "esquemas/duto-teste-pressao-perfil.svg"
+   ]
+  },
+  {
+   "titulo": "Fluido de teste",
+   "item": "3.3",
+   "texto": "Teste com água; petróleo líquido de baixa pressão de vapor só se: duto não for offshore, fora de áreas ambientalmente sensíveis, fora de cidades/áreas populosas (para operação acima de 275 psig), edificações próximas desocupadas enquanto a tensão circunferencial de teste for alta, vigilância com rádio, equipamento de contenção de derrame posicionado e regras locais atendidas.",
+   "valores": [
+    {
+     "parametro": "Pressão de vapor Reid do líquido de teste alternativo",
+     "valor": "< 7 psia",
+     "item": "3.3"
+    },
+    {
+     "parametro": "Edificações a desocupar",
+     "valor": "dentro de 300 ft (92 m) do trecho, com tensão de teste ≥ 50 % do SMYS",
+     "item": "3.3 d",
+     "cota": "esquemas/duto-teste-pressao-perfil.svg#faixa-edificacao"
+    }
+   ],
+   "figuras": [
+    "esquemas/duto-teste-pressao-perfil.svg"
+   ]
+  },
+  {
+   "titulo": "Equipamentos",
+   "item": "3.4",
+   "texto": "Bomba de alta vazão para encher e mover pigs; filtro no suprimento; bomba de injeção de inibidor/corante; medidor de enchimento; bomba volumétrica de velocidade variável com volume por golpe conhecido e contador; válvula de alívio; tanque para excesso e reposição; manômetro com escala adequada; manômetro de peso morto calibrado; registradores contínuos de pressão e temperatura; termômetro do fluido; proteção dos instrumentos; pigs e esferas; manifolds temporários; comunicação; peças de reposição. Tampões de gelo com cuidados (tenacidade, transição dúctil-frágil).",
+   "valores": [
+    {
+     "parametro": "Manômetro de peso morto — resolução",
+     "valor": "≤ 1 psi (6,7 kPa); calibração com menos de 1 ano",
+     "item": "3.4 i"
+    },
+    {
+     "parametro": "Termômetro do fluido — leitura",
+     "valor": "incrementos de 0,1 °F (0,05 °C)",
+     "item": "3.4 k",
+     "cota": "esquemas/duto-teste-pressao-perfil.svg#termometro"
+    }
+   ],
+   "figuras": [
+    "esquemas/duto-teste-pressao-perfil.svg"
+   ]
+  },
+  {
+   "titulo": "Plano e procedimento",
+   "item": "3.5–3.9",
+   "texto": "Considerar a pressão máxima de operação da vida do duto, evitando tensão próxima do SMYS (se houver, controlar por gráfico pressão-volume para não escoar); composição dos tubos e o componente que limita a pressão; classes de válvulas e flanges (sem passar o máximo do fabricante); temperaturas e estabilização (perigo de congelamento); fontes e descarte da água. Procedimento escrito com diagrama, enchimento, isolamento (raquetes, retificadores de PC desligados), duração mínima, critérios de aceitação de prova e de estanqueidade e plano de falhas (preservar a fratura). A pressão de teste especificada vale no ponto mais alto do trecho e é corrigida pela diferença de cota até o instrumento; verificar o perfil para não sobrepressurizar os pontos baixos. Tomadas de registro a alguns pés do ponto de injeção da bomba. Antes do enchimento, passar pig calibrador/de geometria.",
+   "valores": [
+    {
+     "parametro": "Ponto de referência da pressão de teste",
+     "valor": "ponto mais alto do trecho (corrigir a cota do manômetro)",
+     "item": "3.6",
+     "cota": "esquemas/duto-teste-pressao-perfil.svg#desnivel-teste"
+    },
+    {
+     "parametro": "Tomadas de registro",
+     "valor": "afastadas alguns pés do ponto de injeção, fora da linha de enchimento AP",
+     "item": "3.6 a",
+     "cota": "esquemas/duto-teste-pressao-perfil.svg#tomada-registro"
+    }
+   ],
+   "figuras": [
+    "esquemas/duto-teste-pressao-perfil.svg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "DNV-ST-N001",
+ "titulo": "DNVGL-ST-N001 (set/2018, emenda jan/2020) — Operações marítimas e garantia marítima (marine warranty)",
+ "secoes": [
+  {
+   "titulo": "Escopo e planejamento",
+   "item": "1, 2",
+   "texto": "Requisitos para planejamento, projeto e execução de operações marítimas — load-out, transporte e reboque, amarração, posicionamento, içamento, instalação submarina e de jaquetas, dutos e risers, eólicas offshore, descomissionamento — e para aprovação pela empresa de vistoria de garantia (MWS). Documentação técnica, gestão de risco, critérios de projeto e de operação, previsão do tempo, organização e monitoração. Operação com período de referência TR = período planejado TPOP + contingências; operações restritas ao tempo têm critério operacional OPLIM reduzido por fator alfa (incerteza da previsão) para obter o critério de previsão OPWF; tabelas alfa próprias para ASD/WSD (menores que as LRFD).",
+   "valores": [],
+   "figuras": [
+    "esquemas/icamento-offshore-folgas.svg"
+   ]
+  },
+  {
+   "titulo": "Load-out e transporte",
+   "item": "10, 11",
+   "texto": "Folgas mínimas (inclusive sob a água) definidas por cálculo e levantamento antes e durante a operação; nada de soldar itens de última hora sem rechecar folgas. Rebocados com pontos de amarração e reboque, bombas portáteis e cabos de amarração adequados; amarração de carga (seafastening) com estabilidade e verificação de solda.",
+   "valores": [
+    {
+     "parametro": "Folga sob a quilha no load-out",
+     "valor": "normalmente ≥ 1,0 m",
+     "item": "10.7.3.2",
+     "cota": "esquemas/icamento-offshore-folgas.svg#folga-quilha"
+    },
+    {
+     "parametro": "Cabos de amarração do rebocado",
+     "valor": "≥ 4 cabos; típicos 50 a 75 mm (PP ou náilon), 60 a 90 m",
+     "item": "11.16.7.3",
+     "cota": "esquemas/lingadas-acessorios-diametro-cabo.svg#d"
+    },
+    {
+     "parametro": "Bombas de esgoto do rebocado",
+     "valor": "72 h de operação contínua",
+     "item": "11.15.3"
+    }
+   ],
+   "figuras": [
+    "esquemas/icamento-offshore-folgas.svg",
+    "esquemas/lingadas-acessorios-diametro-cabo.svg"
+   ]
+  },
+  {
+   "titulo": "Içamento — fatores",
+   "item": "16.2, 16.4, Tabelas 16-1 e 16-3",
+   "texto": "DAF por análise específica ou modelo; na falta, mínimos da Tabela 16-1 (guindaste em terra ou flutuante) ou 16-2 (jack-up elevado) para gancho único ao ar sem tempo adverso. Itens com menos de 3 t calculados como 3 t. Fatores de terminação de lingas (Tabela 16-3) e de dobra não se somam: vale o mais severo.",
+   "valores": [
+    {
+     "parametro": "DAF — 3 < carga ≤ 100 t (terra)",
+     "valor": "1,10",
+     "item": "Tabela 16-1",
+     "nota": "colunas inshore/offshore desta faixa ilegíveis na cópia digital; conferir"
+    },
+    {
+     "parametro": "DAF — 100 < carga ≤ 300 t (terra / inshore / offshore)",
+     "valor": "1,05 / 1,12 / 1,25",
+     "item": "Tabela 16-1"
+    },
+    {
+     "parametro": "DAF — 300 < carga ≤ 1000 t",
+     "valor": "1,05 / 1,10 / 1,20",
+     "item": "Tabela 16-1"
+    },
+    {
+     "parametro": "DAF — 1000 < carga ≤ 2500 t",
+     "valor": "1,03 / 1,08 / 1,15",
+     "item": "Tabela 16-1"
+    },
+    {
+     "parametro": "DAF — carga > 2500 t",
+     "valor": "1,03 / 1,05 / 1,10",
+     "item": "Tabela 16-1"
+    },
+    {
+     "parametro": "Fator de terminação — emenda manual em cabo / prensado / soquete fundido ou resina",
+     "valor": "1,25 / 1,12 / 1,00",
+     "item": "Tabela 16-3"
+    },
+    {
+     "parametro": "Fator de terminação — emenda manual em cable-laid / fibra (poliéster, HMPE)",
+     "valor": "1,33 / 1,00",
+     "item": "Tabela 16-3"
+    }
+   ],
+   "figuras": [
+    "esquemas/icamento-offshore-folgas.svg"
+   ]
+  },
+  {
+   "titulo": "Içamento — cordame e olhais",
+   "item": "16.9, 16.10, 16.12",
+   "texto": "Olhais projetados para a carga máxima da linga, todos os ângulos possíveis e efeitos locais (EF ou cálculo manual), sem falhar com pequenos desvios de direção; chapa carregada no sentido de laminação (senão, propriedades Z). Lingas emendadas extremo a extremo por manilhas (nunca de torção oposta), manilhas ligadas arco com arco. Validade de certificados/inspeções de manilhas, placas, lingas e acessórios conforme a tabela de 16.12 (ex.: lingas < 12 meses).",
+   "valores": [],
+   "figuras": [
+    "esquemas/icamento-offshore-folgas.svg"
+   ]
+  }
+ ]
+}

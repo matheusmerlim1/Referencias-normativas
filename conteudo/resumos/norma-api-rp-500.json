@@ -1,0 +1,85 @@
+{
+ "id": "API-RP-500",
+ "titulo": "API RP 500 (2ª ed., nov/1997 (errata ago/1998)) — Classificação de áreas para instalações elétricas em instalações de petróleo — Classe I, Divisões 1 e 2",
+ "secoes": [
+  {
+   "titulo": "Escopo e critérios",
+   "item": "1–6",
+   "texto": "Base para classificar locais de refinarias, plantas, terminais, oleodutos e produção onde gás ou vapor inflamável pode existir, para escolher equipamento elétrico (Classe I, Divisão 1 ou 2; grupos A a D). Não cobre poeiras e fibras. Divisão 1: concentração inflamável em operação normal, em manutenção/vazamento frequente ou por falha que também gere ignição; Divisão 2: só em condição anormal. Alguns locais podem ser não classificados por a liberação ser muito rara (ex.: tubulação toda soldada). As distâncias das figuras são típicas e exigem julgamento.",
+   "valores": [],
+   "figuras": [
+    "esquemas/area-classificada-api500-505.svg",
+    "esquemas/area-classificada-zonas.svg"
+   ]
+  },
+  {
+   "titulo": "Ventilação",
+   "item": "6.3, 6.4",
+   "texto": "Ventilação adequada (natural ou forçada) impede acúmulo acima de 25 % do limite inferior de inflamabilidade (LII), exceto em condição anormal. Ar de ventilação não deve vir de área Divisão 1 (de preferência de área não classificada). Edificação com paredes cobrindo no máximo 50 % da área vertical possível, ou sem piso/teto que retenha gás, é considerada adequadamente ventilada. Ambiente fechado ao lado de área classificada, separado por barreira estanque a vapor, é não classificado quanto à fonte externa.",
+   "valores": [
+    {
+     "parametro": "Concentração máxima com ventilação adequada",
+     "valor": "25 % do LII",
+     "item": "6.3.2.1"
+    },
+    {
+     "parametro": "Renovação de ar por cálculo (com fator 2)",
+     "valor": "12 trocas por hora (uma troca a cada 5 min)",
+     "item": "6.3.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/area-classificada-api500-505.svg"
+   ]
+  },
+  {
+   "titulo": "Extensões típicas",
+   "item": "8–10, Figuras 6, 21, 22; Anexo D",
+   "texto": "Fonte de gás mais pesado que o ar em edificação mal ventilada: Divisão 1 no interior e Divisão 2 fora até a maior entre a distância horizontal a partir da fonte e uma faixa além do perímetro (nada além de parede estanque sem aberturas). Tanque de teto fixo: Divisão 1 dentro e junto aos suspiros, Divisão 2 em volta e no dique. Instrumentos a gás inflamável: o entorno próximo das superfícies classificado. Anexo D dá raios de risco por tipo de fonte (bombas, compressores, suspiros, flanges).",
+   "valores": [
+    {
+     "parametro": "Gás pesado em edificação — extensão externa",
+     "valor": "15 m (50 ft) da fonte ou 3 m (10 ft) além do perímetro (o maior)",
+     "item": "Figura 22",
+     "nota": "nota da figura correspondente na RP 505; conferir a da RP 500",
+     "cota": "esquemas/area-classificada-api500-505.svg#edif-fonte"
+    },
+    {
+     "parametro": "Tanque de teto fixo sem dique nem bacia remota",
+     "valor": "Divisão 2 até 3 m (10 ft) do costado",
+     "item": "Figura 6 nota 3",
+     "cota": "esquemas/area-classificada-api500-505.svg#tanque-raio"
+    },
+    {
+     "parametro": "Tanque com dique — Divisão 2",
+     "valor": "até o topo do dique; 3 m (10 ft) em volta e 0,6 m (2 ft) sobre o solo no percurso de drenagem",
+     "item": "Figura 6",
+     "nota": "lido de figura com cópia digital ruim; conferir",
+     "cota": "esquemas/area-classificada-api500-505.svg#dique-altura"
+    },
+    {
+     "parametro": "Instrumentos operados a gás inflamável — entorno classificado",
+     "valor": "450 mm (18 pol) das superfícies",
+     "item": "10.11",
+     "cota": "esquemas/area-classificada-api500-505.svg#bandeja-pingo"
+    },
+    {
+     "parametro": "Compressor com gás pesado — raio de risco",
+     "valor": "50 ft; 25 ft se < 20 bar(a) e eixo ≤ 2 pol; diafragma 10 ft",
+     "item": "D.5.5",
+     "cota": "esquemas/area-classificada-api500-505.svg#raio-compressor"
+    },
+    {
+     "parametro": "Flanges e válvulas bem mantidos — raio de risco",
+     "valor": "3 ft da periferia",
+     "item": "Anexo D",
+     "cota": "esquemas/area-classificada-api500-505.svg#raio-flange"
+    }
+   ],
+   "figuras": [
+    "esquemas/area-classificada-api500-505.svg",
+    "esquemas/area-classificada-zonas.svg"
+   ]
+  }
+ ]
+}

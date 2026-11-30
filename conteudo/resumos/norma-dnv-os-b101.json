@@ -1,0 +1,106 @@
+{
+ "id": "DNV-OS-B101",
+ "titulo": "DNV-OS-B101 (jan/2001) — Materiais metálicos para estruturas offshore",
+ "secoes": [
+  {
+   "titulo": "Escopo e certificação",
+   "item": "Cap. 1",
+   "texto": "Requisitos de aços laminados estruturais, tubos estruturais, forjados, fundidos e alumínio forjado para estruturas e equipamentos offshore (cobre e ferro fundido pelas regras de navios). Especificações próprias aceitas se equivalentes. Pré-qualificação de materiais e fabricantes, marcação e certificados conforme a especificação.",
+   "valores": [],
+   "figuras": [
+    "esquemas/asme-ii-chapa-vaso.svg",
+    "esquemas/asme-ii-tracao-espessura-z.svg"
+   ]
+  },
+  {
+   "titulo": "Designação dos aços estruturais",
+   "item": "Cap. 2 Sec. 1 A, Tabela A1",
+   "texto": "Grau NV + letra da temperatura do Charpy (A, B, D, E, F) + W (soldabilidade melhorada) + número do grupo de resistência + Z (propriedades na espessura). Grupos: NS (resistência normal, 235 N/mm²), HS (alta: 27, 32, 36, 40) e EHS (extra-alta: 420 a 690). Nos graus W, o escoamento mínimo cai com a espessura.",
+   "valores": [
+    {
+     "parametro": "Temperatura do Charpy — A / B / D / E / F",
+     "valor": "+0 °C (B), −20 °C (D), −40 °C (E), −60 °C (F); A sem exigência em NS",
+     "item": "Tabela A1",
+     "nota": "leitura da tabela; letra A é testada a 0 °C em HS/EHS — conferir"
+    },
+    {
+     "parametro": "Escoamento mínimo — NS / HS 27 / 32 / 36 / 40",
+     "valor": "235 / 265 / 315 / 355 / 390 N/mm²",
+     "item": "Tabela A1"
+    },
+    {
+     "parametro": "Escoamento mínimo — EHS 420 a 690",
+     "valor": "420 / 460 / 500 / 550 / 620 / 690 N/mm²",
+     "item": "Tabela A1"
+    },
+    {
+     "parametro": "Charpy no grau B",
+     "valor": "exigido acima de 25 mm (até 25 mm por acordo)",
+     "item": "Tabela A1 nota 2",
+     "cota": "esquemas/asme-ii-charpy-expansao-lateral.svg#expansao-lateral"
+    }
+   ],
+   "figuras": [
+    "esquemas/asme-ii-chapa-vaso.svg",
+    "esquemas/asme-ii-charpy-expansao-lateral.svg"
+   ]
+  },
+  {
+   "titulo": "Propriedades na espessura (Z) e ensaios",
+   "item": "Sec. 1 E 400, Tabela E1",
+   "texto": "Graus de soldabilidade melhorada exigem ductilidade na espessura; graus normais quando especificado, marcados com sufixo Z (ex. NV DZ, NV E36Z). Aço Z com ultrassom por norma acordada (ex. EN 10160). Extensão do Charpy por lote (Tabela E1): NS A até 50 mm dispensado; graus E e F a cada peça.",
+   "valores": [
+    {
+     "parametro": "Redução de área no ensaio Z — média de 3 (soldabilidade normal / melhorada)",
+     "valor": "≥ 25 % / ≥ 35 %; um valor isolado ≥ 20 %",
+     "item": "E 402",
+     "cota": "esquemas/asme-ii-tracao-espessura-z.svg#t"
+    },
+    {
+     "parametro": "Reteste (6 corpos) — média",
+     "valor": "≥ 25 % (35 % nos graus W); até 2 valores < 25 % e só 1 < 20 %",
+     "item": "E 403",
+     "cota": "esquemas/asme-ii-tracao-espessura-z.svg#t"
+    },
+    {
+     "parametro": "Lote do Charpy — graus B, D (chapas)",
+     "valor": "50 t",
+     "item": "Tabela E1",
+     "cota": "esquemas/asme-ii-chapa-vaso.svg#t"
+    },
+    {
+     "parametro": "Lote do Charpy — graus E, F",
+     "valor": "cada peça (25 t em perfis)",
+     "item": "Tabela E1",
+     "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"
+    }
+   ],
+   "figuras": [
+    "esquemas/asme-ii-tracao-espessura-z.svg",
+    "esquemas/asme-ii-chapa-vaso.svg"
+   ]
+  },
+  {
+   "titulo": "Inspeção e reparo de superfície",
+   "item": "Sec. 1 E 500, F 100",
+   "texto": "O fabricante responde por inspeção superficial, dimensões e ausência de defeitos internos; aço extra-alta resistência com visual nos dois lados e END quando necessário. Tolerâncias de tubos estruturais sem costura (diâmetro, parede, ovalização) acordadas antes da produção. Defeitos de superfície podem ser removidos por esmerilhamento local, com limites; áreas esmerilhadas mais próximas que a sua largura média contam como uma só.",
+   "valores": [
+    {
+     "parametro": "Esmerilhamento — espessura remanescente",
+     "valor": "≥ 93 % da nominal e redução ≤ 3 mm",
+     "item": "F 101",
+     "cota": "esquemas/asme-ii-chapa-vaso.svg#t"
+    },
+    {
+     "parametro": "Esmerilhamento — área total",
+     "valor": "≤ 10 % da área considerada",
+     "item": "F 101",
+     "cota": "esquemas/asme-ii-chapa-vaso.svg#largura"
+    }
+   ],
+   "figuras": [
+    "esquemas/asme-ii-chapa-vaso.svg"
+   ]
+  }
+ ]
+}

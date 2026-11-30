@@ -1,0 +1,75 @@
+{
+ "id": "API-2000",
+ "titulo": "API 2000 (6ª ed., nov/2009) — Ventilação de tanques atmosféricos e de baixa pressão (ISO 28300)",
+ "secoes": [
+  {
+   "titulo": "Respiração normal",
+   "item": "4.3.2",
+   "texto": "Respiração por movimentação de líquido e por efeito térmico. Entrada de ar (inspiração) igual à vazão máxima de esvaziamento; expiração pela vazão de enchimento (maior para líquidos voláteis). A parcela térmica depende do volume do tanque, de um fator C (pressão de vapor, temperatura média, latitude) e de um fator de isolamento. Consideram-se também transferência pressurizada com ruptura de vapor no fim e blanketing com gás inerte.",
+   "valores": [
+    {
+     "parametro": "Inspiração por esvaziamento (unidades USC)",
+     "valor": "8,02 × vazão de descarga (gpm) em ft³/h de ar",
+     "item": "4.3.2.2.2"
+    },
+    {
+     "parametro": "Condições normais (SI)",
+     "valor": "101,325 kPa e 0 °C",
+     "item": "Anexo D.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-ventilacao-api2000.svg"
+   ]
+  },
+  {
+   "titulo": "Respiração de emergência (fogo)",
+   "item": "4.3.3",
+   "texto": "Para exposição a fogo, a capacidade de alívio vem do calor absorvido pela área molhada, do calor latente e massa molar do líquido e de um fator ambiental F (crédito por isolamento, drenagem, água — só um). Fluidos parecidos com hexano podem usar as Tabelas 5 a 8. Pode ser atendida por válvulas maiores, alívio de emergência ou teto frangível.",
+   "valores": [
+    {
+     "parametro": "Área molhada — esferas e esferoides",
+     "valor": "55 % da área total ou área até 9,14 m acima do solo (a maior)",
+     "item": "Tabela 7 nota a",
+     "cota": "esquemas/tanque-ventilacao-api2000.svg#area-molhada"
+    },
+    {
+     "parametro": "Área molhada — tanques horizontais",
+     "valor": "75 % da área total ou área até 9,14 m acima do solo (a maior)",
+     "item": "Tabela 7 nota a",
+     "cota": "esquemas/tanque-ventilacao-api2000.svg#area-molhada"
+    },
+    {
+     "parametro": "Base das tabelas de emergência (hexano)",
+     "valor": "calor latente 144 Btu/lb; massa molar 86,17; vapor a 60 °F",
+     "item": "4.3.3.3"
+    },
+    {
+     "parametro": "Referência térmica do anexo (maior tanque)",
+     "valor": "≈ 0,61 m³/h de ar por m² de superfície exposta (2 ft³/h por ft²)",
+     "item": "Anexo (base térmica)",
+     "nota": "base da antiga fórmula térmica; conferir a seção do anexo"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-ventilacao-api2000.svg"
+   ]
+  },
+  {
+   "titulo": "Dispositivos",
+   "item": "4.4–5",
+   "texto": "Válvulas de pressão e vácuo, respiros abertos (com ou sem corta-chamas), alívio de emergência e tetos frangíveis. A abertura dos dispositivos não pode exceder a pressão de projeto do tanque; o vácuo de abertura não pode passar do vácuo de projeto. Corta-chamas onde a atmosfera puder ser inflamável, considerando a perda de carga.",
+   "valores": [
+    {
+     "parametro": "Isolamento térmico do tanque",
+     "valor": "reduz a vazão térmica e a de fogo (fator F)",
+     "item": "4.3",
+     "cota": "esquemas/tanque-ventilacao-api2000.svg#isolamento"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-ventilacao-api2000.svg"
+   ]
+  }
+ ]
+}

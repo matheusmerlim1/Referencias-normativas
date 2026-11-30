@@ -1,0 +1,86 @@
+{
+ "id": "API-RP-2201",
+ "titulo": "API RP 2201 (4ª ed., set/1995) — Procedimentos para soldagem ou trepanação (hot tapping) em equipamentos em operação",
+ "secoes": [
+  {
+   "titulo": "Escopo e planejamento",
+   "item": "1, 2, 4",
+   "texto": "Práticas seguras para soldar e trepanar tubulações e equipamentos em serviço, inclusive tanques, com bloqueio/etiquetagem quando aplicável. Plano escrito, análise de riscos do processo, pessoal qualificado e avaliação de toxicidade. A máquina de trepanação deve ser adequada à pressão, temperatura e fluido, e a ligação projetada pelo código aplicável (reforço ou apoio auxiliar se a parede não sustentar a máquina).",
+   "valores": [],
+   "figuras": [
+    "esquemas/trepanacao-hot-tap.svg"
+   ]
+  },
+  {
+   "titulo": "Metalurgia, parede e fluxo",
+   "item": "3",
+   "texto": "Metal-base sem laminações, ataque por hidrogênio ou corrosão sob tensão (avaliação de engenharia se houver imperfeições); espessura medida e suficiente para pressão/vácuo, temperatura e peso da máquina. Composição e metalurgia de solda, peça e eletrodo compatíveis; TTAT e temperatura do metal avaliados. Fluxo no tubo remove calor: algum fluxo reduz superaquecimento, perfuração e expansão térmica; avaliar transferência de calor e velocidade de resfriamento (aporte baixo aumenta risco de trinca em alto CE). Evitar: misturas na faixa inflamável, hidrogênio (salvo revisão), hidrocarbonetos insaturados que se decompõem (etileno), revestimentos internos (vidro, chumbo, refratário, clad), e trepanar a montante de equipamentos sensíveis a cavacos.",
+   "valores": [
+    {
+     "parametro": "Distância a flange ou conexão roscada a evitar",
+     "valor": "≈ 18 pol (46 cm)",
+     "item": "3.8",
+     "cota": "esquemas/trepanacao-hot-tap.svg#dist-flange"
+    },
+    {
+     "parametro": "Distância a costura soldada (inclusive longitudinal) a evitar",
+     "valor": "≈ 3 pol (7 cm)",
+     "item": "3.8",
+     "cota": "esquemas/trepanacao-hot-tap.svg#dist-solda"
+    },
+    {
+     "parametro": "1º passe em parede < 1/4 pol (6,4 mm)",
+     "valor": "eletrodo de 3/32 pol (2,4 mm) ou menor",
+     "item": "3.2",
+     "cota": "esquemas/trepanacao-hot-tap.svg#eletrodo"
+    },
+    {
+     "parametro": "Passes seguintes (parede ≤ 1/2 pol)",
+     "valor": "eletrodo de 1/8 pol (3,2 mm) ou menor",
+     "item": "3.2",
+     "cota": "esquemas/trepanacao-hot-tap.svg#eletrodo"
+    },
+    {
+     "parametro": "Parede > 1/2 pol (12,7 mm) sem risco de perfuração",
+     "valor": "eletrodos maiores permitidos",
+     "item": "3.2",
+     "cota": "esquemas/trepanacao-hot-tap.svg#espessura"
+    },
+    {
+     "parametro": "Parede < 1/4 pol (6,4 mm)",
+     "valor": "manter algum fluxo durante a trepanação",
+     "item": "3.3",
+     "cota": "esquemas/trepanacao-hot-tap.svg#espessura"
+    }
+   ],
+   "figuras": [
+    "esquemas/trepanacao-hot-tap.svg"
+   ]
+  },
+  {
+   "titulo": "Tanques em serviço",
+   "item": "5.1–5.5",
+   "texto": "Solda externa em tanque em serviço só com controles que impeçam vapor inflamável na área, com monitoração do ar e parada imediata se houver vapor. Nunca trepanar ou soldar acima do nível do líquido em tanque atmosférico de petróleo (risco do espaço de vapor); medir o nível com trena manual. Convés de teto flutuante e trabalhos acima/abaixo do solo com cuidados próprios; espaço confinado pela OSHA.",
+   "valores": [
+    {
+     "parametro": "Nível de líquido acima do ponto de trabalho no tanque",
+     "valor": "≥ 3 ft (1 m)",
+     "item": "5.1",
+     "cota": "esquemas/trepanacao-hot-tap.svg#nivel-tanque"
+    }
+   ],
+   "figuras": [
+    "esquemas/trepanacao-hot-tap.svg"
+   ]
+  },
+  {
+   "titulo": "Execução",
+   "item": "6",
+   "texto": "Procedimentos preliminares (permissões, verificação do fluido e da pressão, espessura), soldagem da conexão, inspeção da solda (visual, PM/LP, ensaio de pressão da conexão), instalação e teste da máquina e válvula, corte e retirada do cupom (retido pela máquina), fechamento da válvula e remoção da máquina.",
+   "valores": [],
+   "figuras": [
+    "esquemas/trepanacao-hot-tap.svg"
+   ]
+  }
+ ]
+}

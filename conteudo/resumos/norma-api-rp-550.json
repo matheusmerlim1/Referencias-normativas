@@ -1,0 +1,112 @@
+{
+ "id": "API-RP-550",
+ "titulo": "API RP 550 (4ª ed., mar/1986) — Instalação de instrumentos de refinaria — Parte I, Seção 1: Vazão",
+ "secoes": [
+  {
+   "titulo": "Medidores e escopo",
+   "item": "1.1–1.2",
+   "texto": "Práticas de instalação de medidores de vazão: pressão diferencial (placa de orifício, bocal, Venturi, tubo de vazão, Pitot, tomadas em curva), área variável (rotâmetro), força/alvo, deslocamento positivo, turbina, magnético, vórtice e sônicos. Pitot quando não se admite perda de carga (água de resfriamento); tomada em curva quando a precisão não é crítica mas a repetibilidade importa.",
+   "valores": [
+    {
+     "parametro": "Tomada em curva — referência",
+     "valor": "água a 5 m/s gera ≈ 2500 mm de coluna diferencial",
+     "item": "1.2.1.6"
+    }
+   ],
+   "figuras": [
+    "esquemas/instrumentacao-vazao-sinais-ar.svg",
+    "esquemas/orificio-placa-tomadas.svg"
+   ]
+  },
+  {
+   "titulo": "Placa de orifício",
+   "item": "1.2.1.1, Figura 1-1",
+   "texto": "Aresta de montante viva (não se vê reflexo de luz sem lente) e mantida assim; face de montante plana. Chanfro ou rebaixo no canto de jusante quando a placa é espessa. Plaqueta com dados no lado de montante. Furo de dreno (gás ou HC com água, no fundo) ou de suspiro (líquido com gás, no topo) em linhas horizontais.",
+   "valores": [
+    {
+     "parametro": "Raio da aresta de montante",
+     "valor": "≤ 0,0004 × d",
+     "item": "1.2.1.1",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#aresta-viva"
+    },
+    {
+     "parametro": "Planicidade da face de montante",
+     "valor": "≤ 0,1 mm (0,0040 pol)",
+     "item": "Figura 1-1",
+     "nota": "lido de figura com cópia digital ruim; conferir",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#espessura-placa"
+    },
+    {
+     "parametro": "Espessura da borda do orifício",
+     "valor": "≤ D/50, ≤ d/8 e ≤ (D − d)/8",
+     "item": "Figura 1-1",
+     "nota": "lido da figura",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#espessura-placa"
+    },
+    {
+     "parametro": "Furo de dreno/suspiro na placa",
+     "valor": "≈ 3 mm (1/8 pol)",
+     "item": "Figura 1-1",
+     "nota": "lido da figura; conferir",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#furo-dreno-placa"
+    }
+   ],
+   "figuras": [
+    "esquemas/instrumentacao-vazao-sinais-ar.svg"
+   ]
+  },
+  {
+   "titulo": "Trechos retos",
+   "item": "1.3.5, Tabela 1-2, Figura 1-9",
+   "texto": "Comprimentos mínimos (em diâmetros nominais) entre acessórios e a placa conforme a razão d/D e o arranjo a montante (casos A a J da Fig. 1-9); aumentar se possível. Recomenda-se projetar o trecho para d/D = 0,70 mesmo com razão menor. Com tomadas de tubo (pipe taps), +2 D a montante e +8 D a jusante. Retificadores de fluxo devem ser evitados (sujam e se soltam); se usados, seguir a API 2530.",
+   "valores": [
+    {
+     "parametro": "d/D = 0,70 — trechos A / B / C / E / F / G / H / J",
+     "valor": "14 / 19 / 23 / 31 / 9 / 39 / 5 / 13 D",
+     "item": "Tabela 1-2",
+     "nota": "letras = casos da Fig. 1-9; conferir o caso aplicável",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#trecho-montante"
+    },
+    {
+     "parametro": "d/D = 0,50 — trechos A / B / C / E / F / G / H / J",
+     "valor": "8 / 10 / 17 / 21 / 7 / 25 / 5 / 8 D",
+     "item": "Tabela 1-2",
+     "nota": "letras = casos da Fig. 1-9",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#trecho-montante"
+    },
+    {
+     "parametro": "d/D = 0,80 — trechos A / B / C / E / F / G / H / J",
+     "valor": "20 / 25 / 33 / 40 / 14 / 50 / 5 / 15 D",
+     "item": "Tabela 1-2",
+     "nota": "letras = casos da Fig. 1-9",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#trecho-montante"
+    },
+    {
+     "parametro": "Acréscimo com tomadas de tubo (pipe taps)",
+     "valor": "+2 D a montante; +8 D a jusante",
+     "item": "1.3.5",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#trecho-jusante"
+    }
+   ],
+   "figuras": [
+    "esquemas/instrumentacao-vazao-sinais-ar.svg"
+   ]
+  },
+  {
+   "titulo": "Linhas de ligação",
+   "item": "1.5, figuras de arranjo",
+   "texto": "Lado de alta do instrumento na tomada de montante. Medidor acima das tomadas em gás (dreno natural de volta à linha) e abaixo em líquido e vapor; em vapor, potes de condensado nas duas linhas na mesma cota da tomada superior. Em líquido em linha vertical, preferir fluxo ascendente.",
+   "valores": [
+    {
+     "parametro": "Caimento das linhas de impulso",
+     "valor": "≥ 1/12 em todos os trechos (sem bolsões)",
+     "item": "1.5",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#impulso-inclinacao"
+    }
+   ],
+   "figuras": [
+    "esquemas/instrumentacao-vazao-sinais-ar.svg"
+   ]
+  }
+ ]
+}

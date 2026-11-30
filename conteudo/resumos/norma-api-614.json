@@ -1,0 +1,192 @@
+{
+ "id": "API-614",
+ "titulo": "API 614 (5ª ed., abr/2008 + errata mai/2008) — Sistemas de lubrificação, selagem de eixo e óleo de controle (ISO 10438)",
+ "secoes": [
+  {
+   "titulo": "Escopo e partes",
+   "item": "Parte 1, 1",
+   "texto": "Requisitos gerais para sistemas de lubrificação, selagem de eixo a óleo, selos secos a gás e óleo de controle de compressores, engrenagens, bombas e acionadores. Parte 2: sistemas para serviço especial; parte 3: lubrificação de uso geral; parte 4: selos secos a gás. Tubulação de óleo pela parte 1 cláusula 5 (ISO 15649); vasos e acumuladores pelo código de pressão (carimbo se pedido).",
+   "valores": [],
+   "figuras": [
+    "esquemas/console-oleo-lubrificacao-api614.svg"
+   ]
+  },
+  {
+   "titulo": "Reservatório — serviço especial",
+   "item": "Parte 2, 4.3",
+   "texto": "Reservatório que decanta água e sujeira, comporta o retorno (rundown) de todo o sistema, elimina ar e reduz a migração de sujeira para a sucção; visor tipo reflex com almofada soldada. Alarme de nível baixo no nível mínimo de operação. Aquecedor quando a mínima do local é menor que a de partida do óleo (água temperada no resfriador é alternativa); aquecedor elétrico de imersão termostatizado, removível em operação, intertravado com nível baixo, sem cobre em contato com o óleo.",
+   "valores": [
+    {
+     "parametro": "Capacidade de trabalho (mín. de operação → perda de sucção)",
+     "valor": "≥ 5 min de vazão normal",
+     "item": "4.3.6.3",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#capacidade-trabalho"
+    },
+    {
+     "parametro": "Capacidade de retenção",
+     "valor": "8 min de vazão normal",
+     "item": "4.3.6.4",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#retencao"
+    },
+    {
+     "parametro": "Capacidade de rundown",
+     "valor": "todo o óleo que drena de volta + ≥ 10 % para a tubulação do comprador",
+     "item": "4.3.6.5"
+    },
+    {
+     "parametro": "Faixa entre níveis mín. e máx. de operação (selo de óleo)",
+     "valor": "≥ 50 mm de altura e ≥ 3 dias sem completar óleo",
+     "item": "4.3.6.6",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#faixa-operacao"
+    },
+    {
+     "parametro": "Superfície livre do óleo",
+     "valor": "≥ 60 cm² por l/min (0,25 ft² por gpm) de vazão normal",
+     "item": "4.3.6",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#superficie-livre"
+    },
+    {
+     "parametro": "Aquecimento da carga de óleo",
+     "valor": "do mínimo do local à temperatura de partida em ≤ 12 h",
+     "item": "4.3.7.5"
+    },
+    {
+     "parametro": "Densidade de potência do aquecedor",
+     "valor": "≤ 2,32 W/cm² (15 W/pol²) em contato direto; 2 W/cm² em outras partes da norma",
+     "item": "4.3.7.5",
+     "nota": "a norma usa 2 e 2,32 W/cm² para o mesmo 15 W/pol²",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#aquecedor"
+    },
+    {
+     "parametro": "Ligação para condicionador de óleo (se pedida)",
+     "valor": "25 mm (1 pol), flangeada, com válvula e flange cego, abaixo do nível mínimo",
+     "item": "4.3.10.1",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#quebra-sifao"
+    },
+    {
+     "parametro": "Furo quebra-sifão do laço interno",
+     "valor": "Ø ≤ 6 mm; nível não cai mais de 50 mm abaixo do mínimo",
+     "item": "4.3.10.2",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#quebra-sifao"
+    },
+    {
+     "parametro": "Degaseificador de óleo de selo",
+     "valor": "retenção pelo vazamento garantido do selo interno, ou ≥ 60 l por corpo de compressor",
+     "item": "4.11.5"
+    }
+   ],
+   "figuras": [
+    "esquemas/console-oleo-lubrificacao-api614.svg"
+   ]
+  },
+  {
+   "titulo": "Reservatório — uso geral",
+   "item": "Parte 3, 4.4",
+   "texto": "Reservatório separado ou integrado à base, rígido; componentes sobre almofadas, sem furos atravessando a parede; estanque a sujeira e água. Isolamento e conexões extras se pedidos; guarda-corpo e piso antiderrapante no teto se pedidos; teto usado como acesso projetado para carga de pessoa.",
+   "valores": [
+    {
+     "parametro": "Capacidade de trabalho (uso geral)",
+     "valor": "≥ 3 min de vazão normal",
+     "item": "4.4.6.2 a",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#capacidade-trabalho"
+    },
+    {
+     "parametro": "Aberturas no teto — elevação",
+     "valor": "≥ 6 mm",
+     "item": "4.4.2",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#abertura-topo"
+    },
+    {
+     "parametro": "Conexão extra tamponada acima do nível de rundown",
+     "valor": "≥ DN 25 (NPS 1)",
+     "item": "4.4.9",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#abertura-topo"
+    },
+    {
+     "parametro": "Carga viva no teto do reservatório (acesso)",
+     "valor": "1 100 N (250 lbf) sem deformação permanente",
+     "item": "4.4.10.5"
+    }
+   ],
+   "figuras": [
+    "esquemas/console-oleo-lubrificacao-api614.svg"
+   ]
+  },
+  {
+   "titulo": "Bombas, filtros, resfriadores e válvulas",
+   "item": "Parte 2, 4.4–4.8; Parte 3",
+   "texto": "Bombas principal e reserva com sucção afogada, bloqueios e retenção; acoplamentos com fator de serviço ≥ 1,5. Filtro duplo de fluxo total com elementos trocáveis e válvula de transferência de seis vias de fluxo contínuo. Resfriadores fora do reservatório, dimensionados para a carga total, com by-pass controlado por temperatura (o óleo nunca contorna o filtro).",
+   "valores": [
+    {
+     "parametro": "Filtro — eficiência",
+     "valor": "≥ 90 % de partículas de 10 µm (β10 ≥ 10) e ≥ 99,5 % de 15 µm (β15 ≥ 200), ISO 16889",
+     "item": "Parte 2, 4.7.1",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#filtro-beta"
+    },
+    {
+     "parametro": "Temperatura de suprimento do óleo",
+     "valor": "≤ 50 °C",
+     "item": "4.5.1.10"
+    },
+    {
+     "parametro": "Resfriador (lado água) — velocidade",
+     "valor": "1,5 a 2,5 m/s",
+     "item": "Parte 3, resfriador"
+    },
+    {
+     "parametro": "Resfriador — PMTA / teste / Δp",
+     "valor": "≥ 690 kPa / ≥ 1,5 × PMTA (≥ 1,03 MPa) / ≤ 103 kPa",
+     "item": "Parte 3, resfriador"
+    },
+    {
+     "parametro": "Resfriador — água entrada / saída / elevação",
+     "valor": "≤ 30 °C / ≤ 50 °C / 10 a 20 K",
+     "item": "Parte 3, resfriador"
+    },
+    {
+     "parametro": "Resfriador — fouling e corrosão",
+     "valor": "0,35 m²·K/kW; 1,5 mm no aço-carbono",
+     "item": "Parte 3, resfriador",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#filtro-beta"
+    },
+    {
+     "parametro": "Alinhamento do acoplamento das bombas",
+     "valor": "superfícies concêntricas dentro de 13 µm (TIR)",
+     "item": "4.4.31",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#filtro-beta"
+    }
+   ],
+   "figuras": [
+    "esquemas/console-oleo-lubrificacao-api614.svg"
+   ]
+  },
+  {
+   "titulo": "Tubulação de retorno",
+   "item": "Parte 2, 5.2",
+   "texto": "Drenos de retorno dimensionados para escoar no máximo meio cheios na temperatura normal e vazão máxima, considerando espuma; derivações (no máximo uma por plano) entrando no coletor a 45° no sentido do fluxo. Sem anéis de backing nem juntas de luva. Retorno ao reservatório por tubo calmante.",
+   "valores": [
+    {
+     "parametro": "Caimento contínuo dos trechos horizontais",
+     "valor": "≥ 40 mm/m (1/2 pol/ft) para o reservatório",
+     "item": "5.2.1",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#dreno-inclinacao"
+    },
+    {
+     "parametro": "Diâmetro mínimo de drenos de óleo",
+     "valor": "DN 40 (NPS 1 1/2); dreno do selo interno DN 25 (NPS 1)",
+     "item": "5.2.1",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#dreno-diametro"
+    },
+    {
+     "parametro": "Enchimento máximo do dreno",
+     "valor": "meio cheio",
+     "item": "5.2.1",
+     "cota": "esquemas/console-oleo-lubrificacao-api614.svg#meio-cheio"
+    }
+   ],
+   "figuras": [
+    "esquemas/console-oleo-lubrificacao-api614.svg"
+   ]
+  }
+ ]
+}

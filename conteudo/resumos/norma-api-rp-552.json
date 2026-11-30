@@ -1,0 +1,101 @@
+{
+ "id": "API-RP-552",
+ "titulo": "API RP 552 (1ª ed., out/1994) — Sistemas de transmissão (sinais elétricos e pneumáticos)",
+ "secoes": [
+  {
+   "titulo": "Escopo e interferência",
+   "item": "1, 5, 6",
+   "texto": "Projeto e instalação dos sistemas de transmissão entre instrumentos de campo e painel/SDCD: fios e cabos (tipos API I a VII pela Tabela 1), redução de ruído (acoplamento capacitivo, indutivo, por fuga, por laço de terra e por retorno comum), eletrodutos, bandejas, aterramento e tubulação pneumática. Sinais analógicos 4–20 mA em pares trançados; blindagem aterrada num só ponto; retorno comum entre circuitos não recomendado.",
+   "valores": [
+    {
+     "parametro": "Agrupamento — sinal CC/CA baixo",
+     "valor": "0 a 100 mV",
+     "item": "Tabela 5"
+    },
+    {
+     "parametro": "Agrupamento — médio / alto",
+     "valor": "100 mV a 5 V / 5 a 75 V",
+     "item": "Tabela 5"
+    },
+    {
+     "parametro": "Agrupamento — corrente CC",
+     "valor": "0 a 50 mA",
+     "item": "Tabela 5"
+    }
+   ],
+   "figuras": [
+    "esquemas/instrumentacao-vazao-sinais-ar.svg"
+   ]
+  },
+  {
+   "titulo": "Separação de cabos de sinal e de potência",
+   "item": "Tabela 3, 9.2",
+   "texto": "Afastamentos válidos para trechos paralelos até 500 ft; mais longos, aumentar proporcionalmente. Circuitos de 120 V de alarmes e solenoides tratados como potência; agrupar do mais fraco (longe da potência) ao mais forte. Bandejas empilhadas: sinais em cima, depois potência leve, alimentadores de média tensão e, embaixo, alta tensão.",
+   "valores": [
+    {
+     "parametro": "Eletrodutos de aço separados, sinal blindado — baixo nível (mV) até potência ≤ 125 V / 125–500 V / > 500 V",
+     "valor": "4 / 12 / 36 pol",
+     "item": "Tabela 3",
+     "nota": "tabela da cópia digital desalinhada; conferir",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#separacao-eletroduto"
+    },
+    {
+     "parametro": "Eletrodutos de aço separados, sinal blindado — 4–20 mA (mesmas faixas)",
+     "valor": "nenhuma / 6 / 18 pol",
+     "item": "Tabela 3",
+     "nota": "conferir na tabela",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#separacao-eletroduto"
+    },
+    {
+     "parametro": "Mesma bandeja, sinal blindado (ou com barreira) — baixo nível",
+     "valor": "30 / 60 / 180 pol",
+     "item": "Tabela 3",
+     "nota": "conferir na tabela",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#separacao-bandeja"
+    },
+    {
+     "parametro": "Mesma bandeja — 4–20 mA",
+     "valor": "15 / 30 / 96 pol",
+     "item": "Tabela 3",
+     "nota": "conferir na tabela",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#separacao-bandeja"
+    }
+   ],
+   "figuras": [
+    "esquemas/instrumentacao-vazao-sinais-ar.svg"
+   ]
+  },
+  {
+   "titulo": "Aterramento e ar de instrumento",
+   "item": "20, 21, 22",
+   "texto": "Terras de instrumento num só potencial de referência (malha da planta), procurando menos de 1 Ω. Ar seco e limpo (pós-resfriador, separador, reservatório, pré-filtro coalescente/adsorvente de óleo, secador e pós-filtro), com filtro-regulador por instrumento. Tubulação pneumática em feixes por bandeja/cabo mensageiro aéreo ou enterrada em trincheira de areia/eletroduto, protegida contra dano e fogo.",
+   "valores": [
+    {
+     "parametro": "Ponto de orvalho do ar (na pressão de distribuição)",
+     "valor": "≥ 8 °C (18 °F) abaixo da mínima registrada no local",
+     "item": "21.2"
+    },
+    {
+     "parametro": "Queda de pressão no tratamento (resfriador → pós-filtro)",
+     "valor": "≤ 100 kPa (15 psi)",
+     "item": "21.2.10"
+    },
+    {
+     "parametro": "Queda na distribuição até o consumidor mais distante",
+     "valor": "≤ 35 kPa (5 psi) com todos no consumo máximo",
+     "item": "21.2.11"
+    },
+    {
+     "parametro": "Tomada para consumidor individual",
+     "valor": "mínimo 1/2 pol NPS (12 mm)",
+     "item": "21.2.11",
+     "nota": "fração ilegível na cópia digital ('X inch'); 12 mm indica 1/2 pol — conferir",
+     "cota": "esquemas/instrumentacao-vazao-sinais-ar.svg#tomada-ar"
+    }
+   ],
+   "figuras": [
+    "esquemas/instrumentacao-vazao-sinais-ar.svg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "API-620",
+ "titulo": "API 620 (10ª ed., fev/2002 + Addendum 1 (jun/2004)) — Projeto e construção de grandes tanques soldados de baixa pressão",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1.1–1.3",
+   "texto": "Tanques aéreos soldados de grande porte, de eixo vertical e forma de revolução, com metal até 250 °F e pressão no espaço de vapor de até 15 psig. Regras básicas para mínima diária média de −50 °F. Anexos: R (refrigerados de +40 a −60 °F), Q (gases liquefeitos até −270 °F), S (inox à temperatura ambiente). Tanques de fundo plano: o levantamento pela pressão sob o teto com vento (ou sismo) não pode superar o peso que segura, senão contrapeso/ancoragem.",
+   "valores": [
+    {
+     "parametro": "Pressão máxima no espaço de vapor",
+     "valor": "15 psig",
+     "item": "1.2.2"
+    },
+    {
+     "parametro": "Temperatura máxima do metal",
+     "valor": "250 °F",
+     "item": "1.2.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-api650-620-detalhes.svg",
+    "esquemas/tanque-atmosferico-projeto.svg"
+   ]
+  },
+  {
+   "titulo": "Projeto",
+   "item": "5",
+   "texto": "Análise por corpo livre das cascas (Tabela 5-5 dá R1/R2 de tetos e fundos elipsoidais); margem entre a pressão normal do vapor e o ajuste das válvulas. Sobre-espessura de corrosão onde houver corrosão. Região do anel de compressão (junção teto/costado ou fundo/costado) verificada à compressão com as larguras participantes wh e wc (Eqs. 24–27). Cisalhamento em soldas de bocais ≤ 80 % da tração admissível.",
+   "valores": [
+    {
+     "parametro": "Espessura nominal mínima do costado — raio ≤ 25 ft",
+     "valor": "3/16 pol",
+     "item": "Tabela 5-6",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#costado-t"
+    },
+    {
+     "parametro": "Raio > 25 a 60 ft / > 60 a 100 ft / > 100 ft",
+     "valor": "1/4 / 5/16 / 3/8 pol",
+     "item": "Tabela 5-6",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#costado-t"
+    },
+    {
+     "parametro": "Subespessura admitida em chapa da Tabela 5-6",
+     "valor": "≤ 0,01 pol",
+     "item": "5.10.4",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#costado-t"
+    },
+    {
+     "parametro": "Mínimo absoluto das paredes",
+     "valor": "3/16 pol + corrosão (ou cálculo, ou Tabela 5-6)",
+     "item": "5.10.4.1",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#espessura-teto-min"
+    },
+    {
+     "parametro": "Região do anel de compressão",
+     "valor": "larguras wh (teto/fundo) e wc (costado) pelas Eqs. 24–27",
+     "item": "5.12.4",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#anel-compressao"
+    },
+    {
+     "parametro": "Levantamento (uplift) de fundo plano",
+     "valor": "1,25 × pressão interna de projeto + vento",
+     "item": "5.11.2",
+     "nota": "combinação de cálculo da ancoragem"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-api650-620-detalhes.svg"
+   ]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "7.18",
+   "texto": "Preliminares: soldas de bocais e reforços testadas com bolha. Hidropneumático: PSV bloqueadas, tanque cheio d'água até o nível de projeto com topo ventilado, depois pressão de ar no espaço de vapor. Vácuo parcial: retirando água com tudo fechado e manômetro. Ao final, verificar a abertura das válvulas de pressão e vácuo.",
+   "valores": [
+    {
+     "parametro": "Pressão de ensaio do espaço de vapor",
+     "valor": "1,25 × pressão de projeto, mantida ≥ 1 h",
+     "item": "7.18.3.4"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-api650-620-detalhes.svg"
+   ]
+  }
+ ]
+}

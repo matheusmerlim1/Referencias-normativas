@@ -1,0 +1,261 @@
+{
+ "id": "NORSOK-M-102",
+ "titulo": "NORSOK M-102 (Rev. 1, set/1997) — Fabricação de estruturas de alumínio offshore",
+ "secoes": [
+  {
+   "titulo": "Escopo e qualificação",
+   "item": "1, 4",
+   "texto": "Fabricação e inspeção de estruturas de alumínio em instalações offshore. WPS pela EN 288-2, com liga, têmpera e tempo máximo entre limpeza e soldagem; qualificação pela EN 288-4 (dispensada na categoria D). Requalificam: aporte térmico fora da faixa, troca de extrudado para laminado/forjado, liga do grupo 23 de resistência maior, mudança de arco, passe único → multipasse e variação do ângulo de chanfro. Dobramento guiado envolvente a 180°; macro/micro com aumento ≥ 20×, sem microtrincas.",
+   "valores": [
+    {
+     "parametro": "Requalificação — variação do aporte térmico",
+     "valor": "fora de +15 % / −20 %",
+     "item": "4.3 a)"
+    },
+    {
+     "parametro": "Requalificação — variação do ângulo de chanfro",
+     "valor": "fora de −5° / +20°",
+     "item": "4.3 f)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#chanfro-k"
+    },
+    {
+     "parametro": "Filete qualificado vale para todas as espessuras",
+     "valor": "chapa ≥ 20 mm",
+     "item": "4.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#garganta-a"
+    },
+    {
+     "parametro": "Dobramento — mandril mínimo",
+     "valor": "60 mm (grupos 21 e 22a); 70 mm (22b e 23)",
+     "item": "4.4",
+     "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/asme-ii-dobramento-cp.svg"
+   ]
+  },
+  {
+   "titulo": "Fabricação e soldagem",
+   "item": "5",
+   "texto": "Soldagem conforme EN 1011-4, com sistema de qualidade EN 729/EN 719 e numeração de soldas nos desenhos. Limpeza mecânica do óxido seguida de solvente; consumíveis pela M-121 (Tabela 5.1), com teste por lote (Anexo B: química incluindo Fe, Cu, Si, Zn; tração e porosidade). Topo sem mata-junta soldado dos dois lados quando possível. Acessórios temporários removidos (salvo indicação), cortados acima da chapa e esmerilhados. Esmerilhamento por procedimento (Anexo A). Tolerâncias pelo desenho ou BS 8118-2 Anexo A.",
+   "valores": [
+    {
+     "parametro": "Recorte provisório — raio de canto",
+     "valor": "≥ 100 mm",
+     "item": "5.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#raio-recorte"
+    },
+    {
+     "parametro": "Intervalo entre limpeza e soldagem",
+     "valor": "≤ 4 h",
+     "item": "5.2"
+    },
+    {
+     "parametro": "Pré-aquecimento",
+     "valor": "evitar acima de 50 °C",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Interpasse máximo (sem outro valor na WPS)",
+     "valor": "100 °C na borda do chanfro",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Corte de acessório temporário",
+     "valor": "≥ 3 mm acima da chapa, depois esmerilhar",
+     "item": "5.5",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#corte-acessorio"
+    },
+    {
+     "parametro": "Arestas a pintar — raio",
+     "valor": "≈ 2 mm",
+     "item": "5.6",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#aresta-pintura"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Extensão de END",
+   "item": "8.1–8.7, Tabela 8.1",
+   "texto": "Categoria de inspeção definida pelo projetista (N-001). Visual 100 % em todas; categoria A: RT 10 % no topo e UT/LP 100 %; B: RT por amostragem e UT/LP 100 %; C: UT/LP 20 %; D: LP por amostragem. Início da fabricação: UT e LP da categoria C em dobro. RT pela EN 444 ou ASME V art. 2 (IQI de fio, EN 462-3 classe A); UT pela ASME V art. 5 com blocos da Tabela 8.2 na liga representativa (extrudados: blocos paralelos e perpendiculares à extrusão); LP pela ASME V art. 6. UT normalmente só a partir de 10 mm e RT até 40 mm.",
+   "valores": [
+    {
+     "parametro": "Amostragem ('spot')",
+     "valor": "≈ 5 %",
+     "item": "Tabela 8.1"
+    },
+    {
+     "parametro": "Redução à metade (estrutura em ambiente interno)",
+     "valor": "taxa UT ≤ 5,0 %, RT ≤ 2,0 %, LP < 0,2 % nos últimos 100 m",
+     "item": "Tabela 8.1 nota 1"
+    },
+    {
+     "parametro": "Aumento para 100 % (categoria C)",
+     "valor": "taxa UT > 5,0 %, RT > 2,0 %, LP > 0,2 % nos últimos 100 m",
+     "item": "Tabela 8.1 nota 2"
+    },
+    {
+     "parametro": "UT — registro de indicações",
+     "valor": "investigar > 20 % DAC; registrar > 50 % DAC com dimensão > 5 mm; curva útil até 25 % da tela",
+     "item": "8.6",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "Bloco de referência UT — furo",
+     "valor": "Ø 3 mm ± 0,2 (10–100 mm); Ø 6 mm ± 0,2 (acima); furos a t/2 e t/4",
+     "item": "Tabela 8.2",
+     "nota": "tabela desalinhada na cópia digital — conferir faixas",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/end-ultrassom.svg"
+   ]
+  },
+  {
+   "titulo": "Critérios de aceitação",
+   "item": "8.8, Tabelas 8.3–8.5",
+   "texto": "Primeiro valor = categorias A/B, segundo = C/D. Trincas e dobras frias nunca. Falta de penetração em solda de um lado: inaceitável em A/B; em C/D até t/2 e 10 mm. Indicação linear de LP (> 3 × largura e > 1,5 mm) não é aceita. Reforços localizados maiores são aceitos.",
+   "valores": [
+    {
+     "parametro": "Mordedura",
+     "valor": "prof. ≤ 0,03t e comprimento ≤ 10 mm / prof. ≤ 0,1t",
+     "item": "Tabela 8.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#mordedura"
+    },
+    {
+     "parametro": "Raiz côncava",
+     "valor": "≤ 0,5 mm com transição suave",
+     "item": "Tabela 8.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#mordedura"
+    },
+    {
+     "parametro": "Porosidade superficial — poro isolado / soma em 100 mm",
+     "valor": "0,01t e 0,05t / 0,03t e 0,15t",
+     "item": "Tabela 8.3"
+    },
+    {
+     "parametro": "Reforço de topo e excesso de raiz C",
+     "valor": "3 mm ou 0,1t (o maior) / 6 mm ou 0,2t",
+     "item": "Tabela 8.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#reforco-c"
+    },
+    {
+     "parametro": "Rugosidade do cordão U",
+     "valor": "2 mm / 4 mm",
+     "item": "Tabela 8.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#rugosidade-u"
+    },
+    {
+     "parametro": "Desalinhamento de topo M",
+     "valor": "3 mm / 6 mm",
+     "item": "Tabela 8.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#desalinhamento-m"
+    },
+    {
+     "parametro": "Reforço de filete C",
+     "valor": "3 mm / 6 mm",
+     "item": "Tabela 8.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#filete-c"
+    },
+    {
+     "parametro": "Simetria do filete (b − h) — a ≤ 6 / 7–12 / ≥ 13 mm",
+     "valor": "3 / 5 / 8 mm",
+     "item": "Tabela 8.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#filete-b"
+    },
+    {
+     "parametro": "RT — poro isolado",
+     "valor": "< 1,0 mm / < t/4, máx. 3 mm",
+     "item": "Tabela 8.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "RT — porosidade acumulada",
+     "valor": "melhor que IIW marca 4 / marca 3",
+     "item": "Tabela 8.4"
+    },
+    {
+     "parametro": "RT — óxidos/inclusões",
+     "valor": "inaceitável / largura < t/4 ou 3 mm, comprimento ≤ 2t ou 50 mm",
+     "item": "Tabela 8.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "UT — falta de fusão (categoria C)",
+     "valor": "comprimento ≤ 2t por 100 mm",
+     "item": "Tabela 8.5",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "UT — óxidos/inclusões (categoria C)",
+     "valor": "comprimento ≤ 2t ou 50 mm",
+     "item": "Tabela 8.5",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/end-ultrassom.svg"
+   ]
+  },
+  {
+   "titulo": "Reparo e esmerilhamento",
+   "item": "9, Anexo A",
+   "texto": "Trinca só se repara depois de achada a causa. Defeito totalmente removido e confirmado por LP antes de ressoldar, com WPS qualificada. Esmerilhamento de pé (Anexo A): rebaixar abaixo da superfície com fresa rotativa, marcas perpendiculares ao cordão, 100 % visual e LP no fim.",
+   "valores": [
+    {
+     "parametro": "Escavação de reparo — comprimento mínimo",
+     "valor": "50 mm",
+     "item": "9.2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#escavacao"
+    },
+    {
+     "parametro": "Defeitos próximos reparados como um só",
+     "valor": "espaçamento < 100 mm",
+     "item": "9.2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#escavacao"
+    },
+    {
+     "parametro": "END após reparo",
+     "valor": "área reparada + ≥ 100 mm de cada lado",
+     "item": "9.2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#faixa-end"
+    },
+    {
+     "parametro": "Reparos no mesmo local",
+     "valor": "no máximo 2",
+     "item": "9.2"
+    },
+    {
+     "parametro": "Esmerilhamento do pé — profundidade",
+     "valor": "≥ 0,5 mm abaixo do fundo da mordedura",
+     "item": "Anexo A nota 2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#esmeril-profundidade"
+    },
+    {
+     "parametro": "Esmerilhamento do pé — raio mínimo",
+     "valor": "10 mm",
+     "item": "Anexo A nota 3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#raio-pe"
+    },
+    {
+     "parametro": "Aprofundamento máximo (T2/T4)",
+     "valor": "2 mm ou 0,05 × espessura (o menor)",
+     "item": "Anexo A",
+     "nota": "lido da figura",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#esmeril-profundidade"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  }
+ ]
+}

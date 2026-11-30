@@ -1,0 +1,109 @@
+{
+ "id": "API-12J",
+ "titulo": "API 12J (7ª ed., out/1989) — Separadores óleo-gás",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 2",
+   "texto": "Projeto, fabricação e teste em oficina de separadores óleo-gás e óleo-gás-água de campo, entre a cabeça de poço e o duto; verticais, esféricos ou horizontais de um ou dois corpos. O escopo termina no vaso de pressão da ASME VIII div. 1. Fora: separadores centrífugos, filtro-separadores e desareadores. Separador bifásico remove o líquido total; trifásico também separa a água livre. Scrubber trata correntes com razão gás/líquido muito alta; knockout de água livre ou de líquido total. Pressão de operação abaixo da PMTA, com folga para o ajuste das válvulas de alívio.",
+   "valores": [],
+   "figuras": [
+    "esquemas/separador-oleo-gas-api12j.svg"
+   ]
+  },
+  {
+   "titulo": "Tamanhos e pressões padronizados",
+   "item": "4.1, Tabelas 4.1–4.3",
+   "texto": "PMTA padronizadas (psig a 100 °F): 125, 230, 600, 1000, 1200, 1440 e 2000. Diâmetros nominais de 12 1/2 (horizontal) ou 16 (vertical) a 60 pol; esféricos de 24 a 60 pol. Outras medidas por acordo.",
+   "valores": [
+    {
+     "parametro": "Incremento do comprimento do costado",
+     "valor": "2 1/2 ft (típicos 5, 7 1/2 e 10 ft), costura a costura",
+     "item": "Tabelas 4.1/4.2 nota a",
+     "cota": "esquemas/separador-oleo-gas-api12j.svg#comprimento-costura"
+    },
+    {
+     "parametro": "Relação L/D mínima usual",
+     "valor": "2,0",
+     "item": "Tabelas 4.1/4.2 nota a",
+     "cota": "esquemas/separador-oleo-gas-api12j.svg#comprimento-horizontal"
+    },
+    {
+     "parametro": "Incremento do diâmetro",
+     "valor": "6 pol; medida pelo DE até 24 pol, DE ou DI acima",
+     "item": "Tabelas 4.1/4.2 nota b",
+     "cota": "esquemas/separador-oleo-gas-api12j.svg#diametro-sep"
+    }
+   ],
+   "figuras": [
+    "esquemas/separador-oleo-gas-api12j.svg"
+   ]
+  },
+  {
+   "titulo": "Materiais, fabricação e marcação",
+   "item": "3, 5, 6",
+   "texto": "Materiais pela ASME; seleção para fluidos corrosivos pelas publicações API/NACE (perda de massa, SSC, trinca por cloreto); corrosão de internos por acordo. Fabricação, teste e carimbo ASME na oficina; primer externo; com revestimento interno, soldar estanque os internos fixos e pintar o aviso 'INTERNAL COATING — DO NOT WELD'. Placa com 'Spec 12J', fabricante, série, ano, peso vazio, DE × comprimento e PMTA na temperatura de projeto.",
+   "valores": [],
+   "figuras": [
+    "esquemas/separador-oleo-gas-api12j.svg"
+   ]
+  },
+  {
+   "titulo": "Seções e controles do separador",
+   "item": "Anexo A",
+   "texto": "Quatro seções: primária (defletor de entrada que tira as golfadas e o momento), secundária (decantação por gravidade, às vezes com placas contra turbulência e espuma), acúmulo de líquido (tempo de retenção, quebra-vórtice na saída) e extrator de névoa (aletas, tela ou centrífugo). Controle de pressão por válvula de contrapressão; controle de nível (dois no trifásico, com vertedores); visores, manômetro e poço de termômetro. Todo separador tem proteção contra sobrepressão pela ASME (PSV na PMTA, disco de ruptura acima).",
+   "valores": [
+    {
+     "parametro": "Extrator de névoa — gotas removidas",
+     "valor": "até ≈ 10 µm",
+     "item": "A.2.4",
+     "cota": "esquemas/separador-oleo-gas-api12j.svg#extrator-nevoa"
+    },
+    {
+     "parametro": "Arraste de líquido",
+     "valor": "< 0,1 gal por MMSCF",
+     "item": "A.2.4"
+    }
+   ],
+   "figuras": [
+    "esquemas/separador-oleo-gas-api12j.svg"
+   ]
+  },
+  {
+   "titulo": "Dimensionamento e corrosão",
+   "item": "Anexos B, C, D",
+   "texto": "Velocidade máxima do gás por fator K (Tabela C.1) e densidades; capacidade de líquido pelo volume de decantação e tempo de retenção. Retenção de até 15 min para óleos espumantes. Corrosão: água livre com O₂, CO₂ ou H₂S é corrosiva; H₂S sempre exige considerar a NACE MR0175; TTAT recomendado para aço-carbono em gás ácido.",
+   "valores": [
+    {
+     "parametro": "Retenção mínima bifásico (óleo > 35° API)",
+     "valor": "1 min (exemplo do Anexo D)",
+     "item": "Anexo D"
+    },
+    {
+     "parametro": "Retenção trifásico — óleo acima de 35° API",
+     "valor": "3 a 5 min",
+     "item": "C.2",
+     "nota": "faixas da tabela de retenção parcialmente ilegíveis; conferir"
+    },
+    {
+     "parametro": "O₂ em salmoura — não corrosivo / corrosivo",
+     "valor": "< 0,005 ppm / > 0,025 ppm",
+     "item": "B.1.2"
+    },
+    {
+     "parametro": "CO₂ em salmoura — não corrosivo / corrosivo",
+     "valor": "< 600 ppm / > 1200 ppm",
+     "item": "B.1.2"
+    },
+    {
+     "parametro": "Fora da MR0175 (SSC)",
+     "valor": "pressão total < 65 psia ou pressão parcial de H₂S < 0,05 psi",
+     "item": "B.1.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/separador-oleo-gas-api12j.svg"
+   ]
+  }
+ ]
+}

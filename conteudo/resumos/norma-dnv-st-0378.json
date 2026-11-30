@@ -1,0 +1,92 @@
+{
+ "id": "DNV-ST-0378",
+ "titulo": "DNVGL-ST-0378 (mai/2016) — Aparelhos de içamento offshore e de plataforma (tradução)",
+ "secoes": [
+  {
+   "titulo": "Escopo e cargas",
+   "item": "1, 4.1",
+   "texto": "Guindastes offshore e de plataforma, guinchos, sistemas de lançamento e recuperação (sinos de mergulho, ROV) e acessórios em unidades offshore e embarcações em mar aberto. Fator dinâmico de projeto em geral referido a águas paradas para fixar o SWL, podendo referir-se a uma Hs. Inclinações mínimas da unidade (banda e trim) somadas às cargas, salvo evidência estatística de valores menores.",
+   "valores": [
+    {
+     "parametro": "Banda / trim mínimos — navios e cascos tipo navio",
+     "valor": "5° / 2°",
+     "item": "Tabela 4-1",
+     "cota": "esquemas/guindaste-ponte-rolante-offlead-sidelead.svg#Htip"
+    },
+    {
+     "parametro": "Banda / trim — barcaças curtas e catamarãs",
+     "valor": "3° / 2°",
+     "item": "Tabela 4-1",
+     "cota": "esquemas/guindaste-ponte-rolante-offlead-sidelead.svg#Htip"
+    },
+    {
+     "parametro": "Banda / trim — semissubmersíveis",
+     "valor": "3° / 3°",
+     "item": "Tabela 4-1",
+     "cota": "esquemas/guindaste-ponte-rolante-offlead-sidelead.svg#Htip"
+    },
+    {
+     "parametro": "Banda / trim — submersíveis e jack-ups",
+     "valor": "1° / 1°",
+     "item": "Tabela 4-1",
+     "cota": "esquemas/guindaste-ponte-rolante-offlead-sidelead.svg#Htip"
+    }
+   ],
+   "figuras": [
+    "esquemas/guindaste-ponte-rolante-offlead-sidelead.svg",
+    "esquemas/guindaste-ponte-rolante-guindaste-pedestal.svg"
+   ]
+  },
+  {
+   "titulo": "Critérios de resistência",
+   "item": "4.3, Tabelas 4-2 e 4-3",
+   "texto": "Tensão equivalente de von Mises; picos locais em descontinuidades avaliados caso a caso. Se o escoamento passar de 0,8 da resistência última, usar 0,8 · σu. Flambagem com fatores próprios da Tabela 4-3.",
+   "valores": [
+    {
+     "parametro": "Fator de segurança — análise elástica (casos I / II / III)",
+     "valor": "1,50 / 1,33 / 1,10",
+     "item": "Tabela 4-2"
+    },
+    {
+     "parametro": "Fator de segurança — análise plástica",
+     "valor": "1,69 / 1,51 / 1,25",
+     "item": "Tabela 4-2"
+    },
+    {
+     "parametro": "Estados-limite — fatores de carga / material",
+     "valor": "1,30 / 1,16 / 0,96 e γm = 1,15 (elástica) ou 1,30 (plástica)",
+     "item": "Tabela 4-2"
+    }
+   ],
+   "figuras": [
+    "esquemas/guindaste-ponte-rolante-guindaste-pedestal.svg"
+   ]
+  },
+  {
+   "titulo": "Guindastes de abastecimento e sistemas especiais",
+   "item": "8.3.5, 12, 13",
+   "texto": "Guindastes de abastecimento de barco/barcaça com potência para as velocidades mínimas de içamento, giro e raio; equipamentos elétricos essenciais (RU SHIP Pt.4 Ch.8), com alarme e desligamento por temperatura nos motores de içamento e lança. Sistemas de sino e ROV seguem a seção de guindastes offshore. Soquetes de cabo por norma reconhecida, com certificado (fabricante, tipo, série, método, diâmetro, carga de prova).",
+   "valores": [
+    {
+     "parametro": "Velocidade de giro mín. a 3/4 do raio máx. (gancho vazio)",
+     "valor": "2 m/s",
+     "item": "8.3.5.2"
+    },
+    {
+     "parametro": "Velocidade radial mín. a 3/4 do raio — Hs 2 / 4 / 6 m",
+     "valor": "0,16 / 0,28 / 0,4 m/s",
+     "item": "8.3.5.2"
+    },
+    {
+     "parametro": "Teste funcional do sistema de sino/ROV",
+     "valor": "1,25 × peso de trabalho na posição mais desfavorável",
+     "item": "12"
+    }
+   ],
+   "figuras": [
+    "esquemas/guindaste-ponte-rolante-guindaste-pedestal.svg",
+    "esquemas/guindaste-ponte-rolante-offlead-sidelead.svg"
+   ]
+  }
+ ]
+}

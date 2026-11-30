@@ -1,0 +1,127 @@
+{
+ "id": "API-RP-582",
+ "titulo": "API RP 582 (2ª ed., dez/2009) — Diretrizes de soldagem para as indústrias química, de petróleo e gás",
+ "secoes": [
+  {
+   "titulo": "Escopo e processos",
+   "item": "1, 5",
+   "texto": "Complementa os códigos na fabricação, reparo e modificação em oficina e campo de equipamentos pressurizados (vasos, trocadores, tubulação, tubos de forno, carcaças de máquinas e acessórios soldados), tanques, internos não removíveis e estruturas ligadas. Trata processos, consumíveis, metais dissimilares, preaquecimento, interpasse, TTAT, limpeza, revestimentos (overlay e back cladding), acessórios temporários, solda de pinos e dureza.",
+   "valores": [],
+   "figuras": [
+    "esquemas/solda-preaquecimento-medicao.svg",
+    "esquemas/vaso-revestimento-metalico.svg"
+   ]
+  },
+  {
+   "titulo": "Consumíveis e metais dissimilares",
+   "item": "6, Tabela 3",
+   "texto": "Consumível especificado na WPS pela classificação ASME II-C/AWS (fora dela, com aprovação e ensaio). Ferríticos P-1 a P-5 entre si: composição de um dos metais-base ou intermediária; acessório não pressurizado com composição do componente pressurizado. Com inox ou ligas de Ni: consumíveis de níquel conforme a temperatura de projeto e presença de enxofre (Tabela 3). Arame tubular rutílico (E71T-1) com Charpy exige a marca qualificada no PQR.",
+   "valores": [
+    {
+     "parametro": "Aço-carbono isento de Charpy — tenacidade do metal de solda",
+     "valor": "≥ 27 J (20 ft·lb) a −18 °C ou na MDMT (a menor)",
+     "item": "6.1.4"
+    },
+    {
+     "parametro": "ENiCrFe-3 — temperatura máx. sem / com enxofre",
+     "valor": "540 °C / 370 °C",
+     "item": "Tabela 3"
+    },
+    {
+     "parametro": "ERNiCr-3, ENiCrFe-2 — sem / com enxofre",
+     "valor": "760 °C / 400 °C",
+     "item": "Tabela 3"
+    },
+    {
+     "parametro": "Ferrita do depósito austenítico (geral)",
+     "valor": "3 FN mínimo (347: 5 FN; 16-8-2: 1 a 5 FN), medido antes do TTAT",
+     "item": "6.4.2"
+    },
+    {
+     "parametro": "Ferrita máx. com TTAT ou alta temperatura",
+     "valor": "10 FN",
+     "item": "6.4.2.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/vaso-revestimento-metalico.svg"
+   ]
+  },
+  {
+   "titulo": "Preaquecimento, interpasse e TTAT",
+   "item": "8, 9, Tabela 4",
+   "texto": "Preaquecimento (inclusive para ponteamento e corte térmico) pelo código aplicável (ASME VIII ap. R, B31.3 Tab. 330.1.1, API 934-A/C, AWS D1.1 Anexo XI), conferido por termopar, lápis térmico ou pirômetro. Interpasse máximo na WPS/PQR para inox, duplex e não ferrosos, e quando há Charpy. WPS com TTAT indica taxa de aquecimento, faixa e tempo de patamar e taxa de resfriamento.",
+   "valores": [
+    {
+     "parametro": "Faixa preaquecida (e mantida até o TTAT em baixa liga)",
+     "valor": "toda a espessura e ≥ 75 mm (3 pol) de cada lado",
+     "item": "8.2",
+     "cota": "esquemas/solda-preaquecimento-medicao.svg#faixa-seca"
+    },
+    {
+     "parametro": "Interpasse máx. — P-1, P-3, P-4, P-5 e P-6 (410)",
+     "valor": "315 °C (600 °F)",
+     "item": "Tabela 4"
+    },
+    {
+     "parametro": "Interpasse máx. — P-7 / P-8 / P-10H duplex",
+     "valor": "260 °C / 175 °C / 150 °C",
+     "item": "Tabela 4"
+    },
+    {
+     "parametro": "Preaquecimento 149 °C mantido até completar",
+     "valor": "13 mm (1/2 pol) de solda",
+     "item": "6.1.3",
+     "nota": "condição de aplicação (caso específico de 6.1.3) — conferir o contexto",
+     "cota": "esquemas/solda-preaquecimento-medicao.svg#espessura-junta"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-preaquecimento-medicao.svg"
+   ]
+  },
+  {
+   "titulo": "Itens diversos e dureza",
+   "item": "12",
+   "texto": "Martelamento só com aprovação e nunca na raiz nem no último passe. Overlay e restauração de clad qualificados pela IX com faixas de composição na WPS (Anexo B). Acessórios temporários compatíveis, soldados com WPS e removidos por goivagem/esmerilhamento, com PM/LP no local, antes do TTAT e do teste. Solda de pinos pela VIII UW-27/28/29 ou D1.1 seção 7. Passe único proibido em conexões pressurizadas (encaixe, sobreposto). Dureza de produção (quando pedida) após TTAT, pela NACE RP0472 com durômetro portátil (ASTM A833), no lado do processo.",
+   "valores": [
+    {
+     "parametro": "Dureza no PQR — P-1 em ambiente que induz trinca",
+     "valor": "≤ 248 HV10",
+     "item": "12.6.1.3"
+    },
+    {
+     "parametro": "Dureza máx. de produção — P-1, P-3, P-4",
+     "valor": "225 HB",
+     "item": "12.6.2.5 a"
+    },
+    {
+     "parametro": "Dureza máx. — P-1 em ambiente que induz trinca (RP0472)",
+     "valor": "200 HB",
+     "item": "12.6.2.5 b"
+    },
+    {
+     "parametro": "Dureza máx. — P-5B grupo 1 / P-6 e P-7 (410S)",
+     "valor": "241 HB / 241 HB",
+     "item": "12.6.2.5"
+    },
+    {
+     "parametro": "Espaçamento mínimo das indentações HV10 na ZTA",
+     "valor": "1 mm (0,04 pol)",
+     "item": "12.6.2.5 nota",
+     "cota": "esquemas/solda-preaquecimento-medicao.svg#medicao"
+    },
+    {
+     "parametro": "Remoção de acessório temporário",
+     "valor": "goivar/esmerilhar, restaurar o metal-base e inspecionar por PM/LP",
+     "item": "12.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#corte-acessorio"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-preaquecimento-medicao.svg",
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "DNV-ST-0377",
+ "titulo": "DNV-ST-0377 (fev/2022) — Aparelhos de içamento de bordo (navios)",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1.1",
+   "texto": "Certificação e verificação de aparelhos de içamento de bordo e industriais que movimentam carga dentro e fora do navio no porto ou águas abrigadas, e dentro do navio no mar (fora do navio em mar aberto e em unidades offshore: DNV-ST-0378). Cobre projeto, materiais, fabricação, instalação, testes, marcação (SWL por faixa de raio, operação com caçamba, guindastes em tandem) e certificados (incl. regras ILO 152 para paus de carga).",
+   "valores": [],
+   "figuras": [
+    "esquemas/guindaste-ponte-rolante-guindaste-pedestal.svg",
+    "esquemas/guindaste-ponte-rolante-offlead-sidelead.svg"
+   ]
+  },
+  {
+   "titulo": "Cargas de projeto e materiais",
+   "item": "4, Tabelas 3-1, 4-1, 4-3",
+   "texto": "Combinações de carga com fatores parciais (peso próprio, carga de trabalho com coeficiente de içamento, vento, neve/gelo, cargas de movimento). Resistência de cálculo limita o escoamento a 0,83 × resistência à tração quando a razão é alta. Coeficientes de forma do vento: 1,6 para perfis laminados e vigas-caixão.",
+   "valores": [
+    {
+     "parametro": "Temperatura de projeto — aparelhos em geral",
+     "valor": "−10 °C (menor temperatura de serviço aceitável −30 °C)",
+     "item": "Tabela 4-1"
+    },
+    {
+     "parametro": "Vento em operação — porto / mar",
+     "valor": "20 m/s / 25 m/s; fora de operação 50 m/s",
+     "item": "Tabela 4-3",
+     "cota": "esquemas/guindaste-ponte-rolante-vento-membros.svg#D"
+    },
+    {
+     "parametro": "Escoamento de cálculo (aço)",
+     "valor": "fyr = 0,83 · Rm ≤ ReH",
+     "item": "4.3.3.2.2"
+    },
+    {
+     "parametro": "Charpy de aço estrutural soldado — 355 (long./transv.)",
+     "valor": "34 J / 24 J (média de 3; um valor ≥ 70 %)",
+     "item": "Tabela 3-1"
+    },
+    {
+     "parametro": "Charpy — 235 / 690 (long.)",
+     "valor": "27 J / 69 J",
+     "item": "Tabela 3-1"
+    }
+   ],
+   "figuras": [
+    "esquemas/guindaste-ponte-rolante-vento-membros.svg",
+    "esquemas/guindaste-ponte-rolante-guindaste-pedestal.svg"
+   ]
+  },
+  {
+   "titulo": "Acessórios de carga (loose gear) e cabos",
+   "item": "7.2, 3.10, Tabela 3-9",
+   "texto": "Equipamento de manuseio de carga com estabilidade positiva (centro de gravidade abaixo da suspensão). Diâmetros de polias e tambores revistos (8.2.4.3); ganchos de carga com trava de segurança; arame galvanizado com ensaio de enrolamento (zinco aderente após ≥ 10 voltas no mandril).",
+   "valores": [
+    {
+     "parametro": "Abertura máx. das pernas de cabo ou corrente",
+     "valor": "120°",
+     "item": "7.2.2.1.3",
+     "cota": "esquemas/lingadas-acessorios-angulo-perna-carga.svg#beta"
+    },
+    {
+     "parametro": "Abertura máx. em gancho de dois bicos (ramshorn)",
+     "valor": "90°",
+     "item": "7.2.2.1.3",
+     "cota": "esquemas/lingadas-acessorios-gancho-angulos-remocao.svg#angulo-incluido"
+    },
+    {
+     "parametro": "Impacto lateral em quadros/spreaders",
+     "valor": "1/10 da carga vertical máxima",
+     "item": "7.2.3"
+    },
+    {
+     "parametro": "Mandril do ensaio de enrolamento — galvanização total (d < 1,5 / ≥ 1,5 mm)",
+     "valor": "4 d / 6 d",
+     "item": "Tabela 3-9",
+     "cota": "esquemas/lingadas-acessorios-cabo-raio-dobra.svg#raio"
+    },
+    {
+     "parametro": "Mandril — galvanização normal (d < 1,5 / ≥ 1,5 mm)",
+     "valor": "2 d / 3 d",
+     "item": "Tabela 3-9",
+     "cota": "esquemas/lingadas-acessorios-cabo-raio-dobra.svg#raio"
+    }
+   ],
+   "figuras": [
+    "esquemas/lingadas-acessorios-angulo-perna-carga.svg",
+    "esquemas/lingadas-acessorios-gancho-angulos-remocao.svg",
+    "esquemas/lingadas-acessorios-cabo-raio-dobra.svg"
+   ]
+  }
+ ]
+}

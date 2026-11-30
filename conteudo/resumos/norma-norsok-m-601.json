@@ -1,0 +1,402 @@
+{
+ "id": "NORSOK-M-601",
+ "titulo": "NORSOK M-601 (Rev. 4, jul/2004) — Soldagem e inspeção de tubulação",
+ "secoes": [
+  {
+   "titulo": "Escopo e materiais",
+   "item": "1, 3.1",
+   "texto": "Requisitos adicionais e opcionais à ASME B31.3 para soldagem e inspeção de tubulação escolhida pela L-001, em toda fabricação (pré-fabricação, módulos, pacotes/skids, campo). Aceita a série EN ISO 15614 / EN 287 / EN 473 como alternativa à ASME IX/V. Atende à diretiva europeia de equipamentos sob pressão (PED). Tipos de material: aço-carbono 235 (sem Charpy), 235LT e 360LT (Charpy a −46 °C), aço 3,5 Ni, inox 316, 6Mo (PRE > 40), duplex 22Cr e superduplex 25Cr (PRE > 40); PRE = %Cr + 3,3 × %Mo + 16 × %N.",
+   "valores": [
+    {
+     "parametro": "Aço-carbono 235LT / 360LT — escoamento mínimo",
+     "valor": "≥ 220 MPa / ≥ 350 MPa (Charpy a −46 °C)",
+     "item": "3.1.6, 3.1.7"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Qualificação — ensaios mecânicos e de corrosão",
+   "item": "4.1–4.3, Tabelas 1 e 2",
+   "texto": "Procedimentos qualificados pela ASME IX ou EN ISO 15614-1/-5; cobre e cladeados só pela ASME IX; categorias PED II e III com aprovação de organismo notificado. END da solda de teste pela EN ISO 15614-1, após o TTAT. Reteste: dois conjuntos do mesmo cupom. Charpy em corpo inteiro sempre que possível (cada lado de solda dissimilar atende ao seu material); macrografia em todas as soldas. Corrosão (6Mo, 25Cr, ligas de Ni) pela ASTM G48 método A. Duplex: micrografia a 400×, sem precipitação contínua nos contornos de grão.",
+   "valores": [
+    {
+     "parametro": "Charpy — aço-carbono 235 (PED I–III)",
+     "valor": "27 J na MDT ou abaixo; entalhes no centro da solda, linha de fusão, LF+2 e LF+5 mm",
+     "item": "Tabela 1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "Charpy — 235LT / 360LT",
+     "valor": "27 J / 36 J a −46 °C",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "Charpy — aços com SMYS > 360 MPa",
+     "valor": "42 J na MDT ou abaixo",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "Charpy — 3,5 Ni",
+     "valor": "27 J a −101 °C",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "316, 6Mo e ligas de Ni (só se projeto < −101 °C)",
+     "valor": "expansão lateral ≥ 0,38 mm (centro e linha de fusão)",
+     "item": "Tabela 1",
+     "cota": "esquemas/asme-ii-charpy-expansao-lateral.svg#expansao-lateral"
+    },
+    {
+     "parametro": "Duplex 22Cr / 25Cr",
+     "valor": "27 J ou expansão lateral ≥ 0,38 mm a −46 °C ou na MDT",
+     "item": "Tabela 1",
+     "cota": "esquemas/asme-ii-charpy-expansao-lateral.svg#expansao-lateral"
+    },
+    {
+     "parametro": "Charpy dispensado",
+     "valor": "parede < 6 mm",
+     "item": "Tabela 1 nota a",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "Charpy — valor individual / corpos reduzidos",
+     "valor": "≥ 70 % da média; 7,5 mm → 5/6, 5 mm → 2/3",
+     "item": "Tabela 1 notas d, e"
+    },
+    {
+     "parametro": "Dureza máx. HV10 — aço-carbono",
+     "valor": "350 (serviço ácido: 250 na raiz, 275 no acabamento)",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "Dureza máx. HV10 — 3,5 Ni",
+     "valor": "320 (não aceito em serviço ácido)",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "Dureza máx. HV10 — duplex 22Cr / 25Cr",
+     "valor": "350 / 350 (serviço ácido: 310 ≈ 28 HRC / 330 ≈ 32 HRC)",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "Titânio grau 2 — dureza da solda e ZTA",
+     "valor": "≤ metal-base + 50 HV10",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "Ensaio ASTM G48 A — corpo de prova",
+     "valor": "espessura total × 25 mm ao longo × 50 mm através da solda; decapagem 20 % HNO₃ + 5 % HF, 60 °C, 5 min",
+     "item": "4.3.5",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "Ensaio ASTM G48 A — condição e aceitação",
+     "valor": "24 h a 40 °C; sem pites a 20×; perda de massa ≤ 4,0 g/m²",
+     "item": "4.3.5"
+    },
+    {
+     "parametro": "Duplex — fases intermetálicas, nitretos e carbonetos",
+     "valor": "≤ 0,5 % no total",
+     "item": "4.3.6"
+    },
+    {
+     "parametro": "Duplex — ferrita na raiz e no último passe (ASTM E562)",
+     "valor": "30 % a 70 %",
+     "item": "4.3.6"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/asme-ii-charpy-expansao-lateral.svg"
+   ]
+  },
+  {
+   "titulo": "Variáveis essenciais adicionais",
+   "item": "4.4",
+   "texto": "Além das da EN ISO 15614 / ASME IX: espessura fora das Tabelas 5 e 6 da EN ISO 15614-1; troca 22Cr ↔ 25Cr; qualquer material → 6Mo; troca de UNS no 25Cr; 25Cr com parede ≤ 7 mm qualifica-se na menor espessura; marca de consumível quando há Charpy ou corrosão; aumento do eletrodo no passe de raiz de solda de um lado (SMAW/FCAW, exceto com cobre-junta cerâmico); vertical ascendente ↔ descendente; multipasse → passe único (com Charpy); dois lados → um lado; gás fora do admitido pela ASME IX.",
+   "valores": [
+    {
+     "parametro": "Aço-carbono em serviço ácido — aumento de CE",
+     "valor": "> 0,03 (CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15)",
+     "item": "4.4.2"
+    },
+    {
+     "parametro": "Superduplex 25Cr — qualificação na menor espessura",
+     "valor": "parede ≤ 7 mm",
+     "item": "4.4.2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "Inox — variação de aporte térmico",
+     "valor": "± 15 %",
+     "item": "4.4.4"
+    },
+    {
+     "parametro": "Redução do ângulo de chanfro que requalifica",
+     "valor": "> 10° (para chanfros < 60°)",
+     "item": "4.4.7",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#chanfro-k"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Requisitos de soldagem e consumíveis",
+   "item": "5",
+   "texto": "Toda soldagem pela EN 729-2, com WPS para cada junta. Raiz com metal de adição em 6Mo, 25Cr e ligas de Ni para água do mar; processo sem escória na raiz de solda de um lado em inox, Ni, Ti e aço-carbono que exige limpeza (compressão de gás). Filetes em tubo pressurizado sempre contínuos; nada de solda em região deformada a frio; oficina exclusiva para inox/Cu/Ti/Ni; sem contaminação por metais de baixo ponto de fusão (Cu, Zn). Consumíveis marcados individualmente, com certificado 3.1B nos casos críticos. Duplex: consumível com Ni enriquecido; Ti grau 2: ERTi-1/ERTi-2; inox 316 em aço-carbono: E309Mo/ER309L ou liga de Ni no amanteigamento. Cladeado: aço-carbono todo soldado antes do clad. O-let com chanfro totalmente preenchido e transição suave.",
+   "valores": [
+    {
+     "parametro": "Hidrogênio difusível — SMYS 420 MPa",
+     "valor": "HDM ≤ 5 ml/100 g",
+     "item": "5.3.2"
+    },
+    {
+     "parametro": "Hidrogênio difusível — demais soldas com Charpy",
+     "valor": "HDM ≤ 10 ml/100 g",
+     "item": "5.3.2"
+    },
+    {
+     "parametro": "Injeção de água — raiz e passe quente",
+     "valor": "consumível com 0,8–1,0 % Ni, ou 0,4–0,8 % Cu + 0,5–1,0 % Ni",
+     "item": "5.3.2"
+    },
+    {
+     "parametro": "Consumível para 6Mo",
+     "valor": "Mo ≥ 8 %, Cr ≥ 15 %, Mo + Cr ≥ 28 %, C ≤ 0,03 %, S ≤ 0,020 %",
+     "item": "5.3.3"
+    },
+    {
+     "parametro": "Interpasse máximo",
+     "valor": "250 °C (aço-carbono); 150 °C (inox e ligas de Ni)",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Gás de purga (inox e não ferrosos)",
+     "valor": "mantido no mínimo nos 3 primeiros passes (e no ponteamento)",
+     "item": "5.5",
+     "cota": "esquemas/solda-raiz-purga-reparo.svg#purga-deposito"
+    },
+    {
+     "parametro": "Titânio — proteção gasosa até",
+     "valor": "solda e metal-base abaixo de 400 °C (Ar, He ou mistura)",
+     "item": "5.5"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/solda-raiz-purga-reparo.svg"
+   ]
+  },
+  {
+   "titulo": "END — grupos e extensão",
+   "item": "6.1–6.5, Tabelas 3–6",
+   "texto": "Grupo 1: fluidos não inflamáveis e não tóxicos, classe 150, −29 a 185 °C (aço-carbono e 316; e drenos abertos); grupo 2: demais sistemas classe 150 e 300; grupo 3: classe 600 e acima. Visual 100 % em todos (incluindo suportes soldados). Grupo 2: RT e PM/LP 10 % por WPS (com progressão da B31.3 341.3.4; ao menos uma solda de cada diâmetro a 100 %); grupo 3: 100 %. Derivações angulares como topo; encaixe, O-lets e acessórios com inspeção de superfície na mesma extensão. MIG/MAG sem pulso: UT extra contra falta de fusão lateral. UT de inox austenítico e duplex com procedimento e blocos próprios e operadores treinados.",
+   "valores": [
+    {
+     "parametro": "Extensão — grupo 2 (PED I–III)",
+     "valor": "visual 100 %; RT 10 %; PM/LP 10 %",
+     "item": "Tabela 4"
+    },
+    {
+     "parametro": "Extensão — grupo 3 (PED II e III)",
+     "valor": "visual, RT e PM/LP 100 %",
+     "item": "Tabela 4"
+    },
+    {
+     "parametro": "UT no lugar de RT (aço-carbono/baixa liga)",
+     "valor": "permitido para T > 10 mm; preferido para T > 40 mm",
+     "item": "Tabela 4 nota f",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "Sensibilidade RT — raios X",
+     "valor": "2,0 % (T > 3 mm); 3,0 % (T ≤ 3 mm)",
+     "item": "Tabela 5",
+     "cota": "esquemas/radiografia-espessura-tubulacao.svg#espessura-imagem"
+    },
+    {
+     "parametro": "Sensibilidade RT — raios gama",
+     "valor": "2,0 % (T > 5 mm); 3,0 % (T ≤ 5 mm)",
+     "item": "Tabela 5",
+     "cota": "esquemas/radiografia-espessura-tubulacao.svg#espessura-imagem"
+    },
+    {
+     "parametro": "UT — limites de uso",
+     "valor": "não usar abaixo de 10 mm; não recomendado em DE ≤ 101,6 mm (4\")",
+     "item": "6.5",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "UT — investigar indicações / alcance da DAC",
+     "valor": "> 20 % DAC; curva útil até 25 % da tela",
+     "item": "6.5"
+    },
+    {
+     "parametro": "Bloco de referência — furo lateral",
+     "valor": "Ø 3 ± 0,2 mm (10 < t ≤ 100); Ø 6 ± 0,2 mm (t > 100); a t/2 e t/4; bloco 40/75/125/175/225/275 mm ou t",
+     "item": "Tabela 6",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/end-ultrassom.svg",
+    "esquemas/radiografia-espessura-tubulacao.svg"
+   ]
+  },
+  {
+   "titulo": "Aceitação, oxidação, reparo e PMI",
+   "item": "6.6, 7, 8",
+   "texto": "Aceitação pela B31.3 cap. VI (serviço normal) e IX (alta pressão, acima da classe 2500), ou pelo Anexo A. PM/LP pela ASME VIII ap. 6 e 8. Inox, Ni e Ti: oxidação interna e externa marrom-clara a marrom aceita; faixa estreita marrom-escura com pontos azuis aceita; mais escuro → remover química ou mecanicamente (titânio: cortar e refazer). PMI em sistemas instalados de inox e ligas de Ni antes do teste de pressão ou pintura, sem marcas de queima.",
+   "valores": [
+    {
+     "parametro": "Reparos na mesma área",
+     "valor": "no máximo 2 (6Mo e 25Cr: só 1)",
+     "item": "7"
+    },
+    {
+     "parametro": "PMI — extensão geral",
+     "valor": "10 % dos componentes e soldas",
+     "item": "8"
+    },
+    {
+     "parametro": "PMI — água do mar, MDT < −50 °C ou submarino",
+     "valor": "100 %",
+     "item": "8"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Anexo A — critérios alternativos (RT e UT)",
+   "item": "Anexo A, Tabelas A.1 e A.2",
+   "texto": "Grupos 2 e 3. Trinca e falta de fusão nunca. Porosidade interna pela ASME VIII ap. 4 (×1,5 para t > 6 mm). Mordedura e raiz côncava: espessura restante com reforço maior que a parede. No UT, eco > 20 % e ≤ 100 % só reprova trinca, falta de fusão/penetração; acesso por um lado → alturas aceitas caem 50 %.",
+   "valores": [
+    {
+     "parametro": "RT — falta de penetração (comprimento acumulado)",
+     "valor": "≤ 38 mm a cada 150 mm de solda",
+     "item": "Tabela A.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "RT — escória/tungstênio (individual)",
+     "valor": "comprimento ≤ 2t; largura ≤ 3 mm ou t/2 (o menor); acumulado ≤ 4t em 150 mm",
+     "item": "Tabela A.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "UT — escória/poro com eco > 100 % (t até 19 mm)",
+     "valor": "comprimento > 6,4 mm reprova",
+     "item": "Tabela A.2",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "UT — escória/poro com eco > 100 % (t 19 a 57 mm)",
+     "valor": "comprimento > t/3 reprova",
+     "item": "Tabela A.2",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "UT — escória/poro com eco > 100 % (t > 57 mm)",
+     "valor": "comprimento > 19 mm reprova",
+     "item": "Tabela A.2",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/end-ultrassom.svg"
+   ]
+  },
+  {
+   "titulo": "Anexo A — visual, PM e LP",
+   "item": "Tabela A.3, Figs. A.1–A.4",
+   "texto": "Primeiro valor = grupos 1 e 2; grupo 3 entre parênteses quando diferente. Porosidade superficial também pode ser regida pela especificação de pintura.",
+   "valores": [
+    {
+     "parametro": "Falta de penetração (grupos 1 e 2)",
+     "valor": "prof. ≤ 1 mm ou 0,2t; acumulado ≤ 38 mm em 150 mm (grupo 3: inaceitável)",
+     "item": "Tabela A.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#mordedura"
+    },
+    {
+     "parametro": "Mordedura",
+     "valor": "prof. ≤ 1 mm ou t/4 (grupo 3: 0,3 mm); individual ≤ t/2; acumulado ≤ t em 300 mm",
+     "item": "Tabela A.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#mordedura"
+    },
+    {
+     "parametro": "Porosidade superficial (grupos 1 e 2, t > 5 mm)",
+     "valor": "poro ≤ t/4 e 2 mm; soma ≤ 10 mm em 10 × 150 mm (t ≤ 5 mm e grupo 3: inaceitável)",
+     "item": "Tabela A.3",
+     "cota": "esquemas/solda-estrutural-aceitacao-visual.svg#poro"
+    },
+    {
+     "parametro": "Reforço/protrusão interna",
+     "valor": "1,5 mm (parede ≤ 6 mm); 3 mm (> 6 mm), com transição suave",
+     "item": "Tabela A.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#reforco-c"
+    },
+    {
+     "parametro": "Desalinhamento de topo M",
+     "valor": "≤ 0,15t ou 4 mm (o menor)",
+     "item": "Tabela A.3, Fig. A.2",
+     "cota": "esquemas/tubulacao-processo-b31-3-desalinhamento.svg#desalinhamento"
+    },
+    {
+     "parametro": "Simetria do filete (b − h) — a ≤ 6 / 6–13 / > 13 mm",
+     "valor": "3 / 5 / 8 mm",
+     "item": "Tabela A.3, Fig. A.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#filete-b"
+    },
+    {
+     "parametro": "Reforço de filete c — a ≤ 10 / 10–15 / 15–25 / > 25 mm",
+     "valor": "2 / 3 / 4 / 5 mm",
+     "item": "Tabela A.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#filete-c"
+    },
+    {
+     "parametro": "Reforço de topo c — t ≤ 10 / 10–25 / 25–50 / > 50 mm",
+     "valor": "2 / 3 / 4 / 5 mm",
+     "item": "Tabela A.3, Fig. A.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#reforco-c"
+    },
+    {
+     "parametro": "Rugosidade do cordão U",
+     "valor": "< 2,0 mm, fundo não abaixo do metal-base",
+     "item": "Tabela A.3, Fig. A.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#rugosidade-u"
+    },
+    {
+     "parametro": "Esmerilhamento de abertura de arco/acessório",
+     "valor": "≤ 7 % da parede ou 3 mm",
+     "item": "Tabela A.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#corte-acessorio"
+    },
+    {
+     "parametro": "Arestas vivas (linhas pintadas)",
+     "valor": "raio ≥ 2 mm",
+     "item": "Tabela A.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#aresta-pintura"
+    },
+    {
+     "parametro": "Corte de acessório temporário",
+     "valor": "≥ 3 mm acima do metal-base, esmerilhado e inspecionado (visual + PM/LP)",
+     "item": "Tabela A.3 nota b",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#corte-acessorio"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/tubulacao-processo-b31-3-desalinhamento.svg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "API-RP-505",
+ "titulo": "API RP 505 (1ª ed., nov/1997 (reafirmada 2002)) — Classificação de áreas para instalações elétricas em instalações de petróleo — Classe I, Zonas 0, 1 e 2",
+ "secoes": [
+  {
+   "titulo": "Escopo, zonas e graus de liberação",
+   "item": "1–6, Tabelas 1–3",
+   "texto": "Mesma finalidade da RP 500, no sistema de zonas (NEC 505/IEC). Zona 0: atmosfera inflamável contínua ou por longos períodos (ex.: interior de tanque). Zona 1: provável em operação normal (ex.: entorno de suspiro). Zona 2: só em condição anormal e por pouco tempo. Grau de liberação contínuo/primário/secundário leva normalmente a Zona 0/1/2, mas ventilação ruim pode agravar e ventilação alta pode abrandar. Grupos de gás: IIC (acetileno, hidrogênio), IIB (etileno), IIA (propano).",
+   "valores": [
+    {
+     "parametro": "Liberação contínua",
+     "valor": "mistura presente ≥ 1000 h/ano",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "Liberação primária",
+     "valor": "10 a 1000 h/ano",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "Liberação secundária",
+     "valor": "< 10 h/ano",
+     "item": "Tabela 2"
+    }
+   ],
+   "figuras": [
+    "esquemas/area-classificada-api500-505.svg",
+    "esquemas/area-classificada-zonas.svg"
+   ]
+  },
+  {
+   "titulo": "Suspiros e instrumentos",
+   "item": "8.2.3, Figuras 15 e 16",
+   "texto": "Suspiros atmosféricos (cumeeira e teto de edificações, suspiros de tanque) de áreas Zona 0 são cercados por camadas concêntricas de zonas; se não descarregam continuamente, começa-se pela Zona 1. Ambientes fechados com respiros de instrumentos a gás são Zona 0 em todo o volume.",
+   "valores": [
+    {
+     "parametro": "Suspiro de área Zona 0 — envoltória Zona 0",
+     "valor": "50 cm (18 pol)",
+     "item": "8.2.3.3.1",
+     "cota": "esquemas/area-classificada-api500-505.svg#raio-zona0"
+    },
+    {
+     "parametro": "Envoltória Zona 1 seguinte",
+     "valor": "1 m (3 ft)",
+     "item": "8.2.3.3.1",
+     "cota": "esquemas/area-classificada-api500-505.svg#raio-zona1"
+    },
+    {
+     "parametro": "Envoltória Zona 2 seguinte",
+     "valor": "1,5 m (5 ft)",
+     "item": "8.2.3.3.1",
+     "cota": "esquemas/area-classificada-api500-505.svg#raio-zona2"
+    },
+    {
+     "parametro": "Bandeja de pingos — faixa classificada",
+     "valor": "0,5 m (18 pol) do perímetro",
+     "item": "10.10",
+     "cota": "esquemas/area-classificada-api500-505.svg#bandeja-pingo"
+    }
+   ],
+   "figuras": [
+    "esquemas/area-classificada-api500-505.svg"
+   ]
+  },
+  {
+   "titulo": "Edificações e perfuração",
+   "item": "9.2, 11.6, Figuras 21 e 22",
+   "texto": "Fonte de gás pesado em local mal ventilado: zona interna mais severa e Zona 2 externa. Em sondas, espaços com sistema de lama aberto antes do degaseificador são classificados; locais que seriam Zona 2 mas com poços, dutos ou estruturas que impedem a dispersão sobem de categoria.",
+   "valores": [
+    {
+     "parametro": "Gás pesado em edificação mal ventilada — extensão horizontal",
+     "valor": "15 m (50 ft) da fonte ou 3 m (10 ft) além do perímetro (o maior); nada além de parede estanque sem aberturas",
+     "item": "Figura 22 nota 2",
+     "cota": "esquemas/area-classificada-api500-505.svg#edif-fonte"
+    },
+    {
+     "parametro": "Mesma situação — faixa além do perímetro",
+     "valor": "3 m (10 ft)",
+     "item": "Figura 22 nota 2",
+     "cota": "esquemas/area-classificada-api500-505.svg#edif-perimetro"
+    },
+    {
+     "parametro": "Sonda — Zona 1 junto a aberturas do sistema de lama, saídas de ventilação e acessos de espaços Zona 1",
+     "valor": "1,5 m (5 ft) das bordas",
+     "item": "11.6.2.1.4",
+     "cota": "esquemas/area-classificada-api500-505.svg#raio-zona2"
+    }
+   ],
+   "figuras": [
+    "esquemas/area-classificada-api500-505.svg"
+   ]
+  }
+ ]
+}

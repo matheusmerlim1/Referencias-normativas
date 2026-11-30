@@ -1,0 +1,108 @@
+{
+ "id": "API-598",
+ "titulo": "API 598 (9ª ed., set/2009) — Inspeção e ensaio de válvulas",
+ "secoes": [
+  {
+   "titulo": "Escopo e inspeção",
+   "item": "1, 4",
+   "texto": "Inspeção, exame, exames suplementares e ensaios de pressão de válvulas gaveta, globo, macho, esfera, retenção e borboleta, com sede resiliente, não metálica (ex.: cerâmica) ou metal–metal. Ensaios previstos: casco, contrassede (backseat), fechamento em baixa e em alta pressão, fechamento de bloqueio duplo e dreno (DBB), exame visual de fundidos (MSS SP-55) e casco pneumático em alta pressão. Exames suplementares (PM, RT, LP, UT) pela B16.34 parte 8, só se pedidos.",
+   "valores": [
+    {
+     "parametro": "Aviso ao comprador antes dos ensaios",
+     "valor": "5 dias úteis",
+     "item": "4.3"
+    }
+   ],
+   "figuras": [
+    "esquemas/valvulas-api-dimensoes-ensaios.svg"
+   ]
+  },
+  {
+   "titulo": "Ensaios exigidos",
+   "item": "5.1–5.5, Tabelas 1 e 2",
+   "texto": "O dispositivo de ensaio não pode aplicar forças externas que ajudem a vedação (fixação pelas extremidades só para wafer). A Tabela 1 vale para válvulas até DN 100 (NPS 4) e classe ≤ 1500 e para maiores com classe ≤ 600; a Tabela 2 para as demais (classes mais altas). Contrassede obrigatório onde houver o recurso (exceto fole). Válvula DBB exige fechamento em alta pressão; macho lubrificado também. Vazamento de válvula com passagem reduzida avaliado pelo DN da válvula.",
+   "valores": [
+    {
+     "parametro": "Fechamento em alta pressão de globo com atuador/redutor",
+     "valor": "110 % do diferencial de projeto do atuador",
+     "item": "Tabelas 1/2 nota",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#manometro"
+    },
+    {
+     "parametro": "Casco pneumático em alta pressão (opcional)",
+     "valor": "110 % da pressão máx. admissível a 38 °C, após o casco hidrostático; sem vazamento visível",
+     "item": "5.5",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#manometro"
+    },
+    {
+     "parametro": "Ensaio de fechamento em alta pressão (Tabela 4)",
+     "valor": "110 % da pressão máx. admissível a 38 °C",
+     "item": "Tabela 4 nota b",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#manometro"
+    },
+    {
+     "parametro": "Casco — válvula classe 800",
+     "valor": "1,5 × pressão a 38 °C, arredondada para o bar (25 psig) seguinte",
+     "item": "Tabela 3 nota c",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#manometro"
+    }
+   ],
+   "figuras": [
+    "esquemas/valvulas-api-dimensoes-ensaios.svg"
+   ]
+  },
+  {
+   "titulo": "Fluido de ensaio e procedimentos",
+   "item": "5.6–6.6",
+   "texto": "Casco, contrassede e fechamento em alta: ar, gás inerte, querosene, água ou líquido não corrosivo de viscosidade ≤ à da água; baixa pressão: ar ou gás inerte. Água pode ter inibidor ou óleo solúvel; agente umectante se pedido. Com líquido, válvula sem ar preso; pintura só depois do ensaio. Contrassede com extremos fechados, válvula toda aberta e gaxeta solta. Casco com extremos fechados, válvula parcialmente aberta e gaxeta apertada. Fechamento com sedes limpas (no máximo filme de óleo leve), cavidade cheia e pressurizada; pressão aplicada de cada lado nas bidirecionais; globo por baixo do disco; força de fechamento sem exagero (MSS SP-91).",
+   "valores": [
+    {
+     "parametro": "Temperatura do fluido de ensaio",
+     "valor": "5 °C a 50 °C",
+     "item": "5.6.1"
+    },
+    {
+     "parametro": "Água para inox austenítico — cloretos",
+     "valor": "≤ 100 ppm",
+     "item": "5.6.4"
+    },
+    {
+     "parametro": "Contrassede combinado com o casco",
+     "valor": "permitido até DN 100 (NPS 4) com medição volumétrica",
+     "item": "6.2.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/valvulas-api-dimensoes-ensaios.svg"
+   ]
+  },
+  {
+   "titulo": "Critérios de vazamento",
+   "item": "5.9, Tabela 6",
+   "texto": "Casco e juntas fixas: nenhum vazamento visível (líquido: sem gotas nem molhamento; gás: nada pelo método de detecção). Gaxeta ajustável pode vazar no ensaio de casco, desde que retenha a pressão a 38 °C; vedação fixa (O-ring) não. No fechamento, nada através do disco, por trás dos anéis ou pelo eixo, e sem dano estrutural; vazamento na interface de sede limitado pela Tabela 6 (sede resiliente: zero). Sede cerâmica tem o limite da metálica equivalente. Borbulhador acima de DN 50 só com acordo; dispositivos volumétricos calibrados com o mesmo fluido e temperatura.",
+   "valores": [
+    {
+     "parametro": "Equivalência no ensaio com líquido",
+     "valor": "1 ml = 16 gotas",
+     "item": "Tabela 6 nota a"
+    },
+    {
+     "parametro": "'Zero' vazamento",
+     "valor": "líquido: nenhuma gota visível; gás: menos de 1 bolha no tempo mínimo",
+     "item": "Tabela 6 nota b",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#bolhas"
+    },
+    {
+     "parametro": "Retenção metálica DN 1200 (NPS 48) — líquido / gás",
+     "valor": "144 cm³/min / 72 ft³/h (metálicas não retenção: 96 gotas / 192 bolhas por min)",
+     "item": "Tabela 6",
+     "nota": "só esta linha da tabela saiu legível na cópia digital; conferir as demais",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#bolhas"
+    }
+   ],
+   "figuras": [
+    "esquemas/valvulas-api-dimensoes-ensaios.svg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "API-609",
+ "titulo": "API 609 (5ª ed., mai/1997) — Válvulas borboleta de duplo flange, lug e wafer",
+ "secoes": [
+  {
+   "titulo": "Escopo e categorias",
+   "item": "1, 3",
+   "texto": "Projeto, materiais, face a face, classes e ensaios de válvulas borboleta (ferro fundido, dúctil, bronze, aço, ligas de Ni) de vedação estanque, aptas a regular vazão, entre flanges B16.1, B16.5, B16.24, B16.42, B16.47 e MSS SP-44. Categoria A: pressão de trabalho a frio (CWP) do fabricante, em geral disco concêntrico, NPS 2 a 48, furação classe 125/150. Categoria B: classe P–T, sede deslocada e disco excêntrico ou concêntrico, NPS 3 a 24, classes 150–600 (sede pode ter classe menor que o corpo). Classe da válvula = menor entre casco, sede e diferencial.",
+   "valores": [],
+   "figuras": [
+    "esquemas/valvulas-api-dimensoes-ensaios.svg"
+   ]
+  },
+  {
+   "titulo": "Projeto",
+   "item": "4.1–4.4",
+   "texto": "Categoria B atende à B16.34 (esta norma prevalece em conflito). À prova de fogo pela API 607 quando pedido. Indicação de posição integral ao eixo; alavanca sempre mostrando a posição. Parede mínima pela norma B16 do material. Wafer se centra pelos parafusos ou guias. Flanges de duplo flange integrais (soldados só com acordo). Face a face de lug e wafer pelas Tabelas 1 e 2A (medida comprimida quando há revestimento que veda contra o flange); duplo flange longo (2-B) ou curto (2-C). O disco aberto projeta-se além das faces: o comprador deve conferir interferência com a tubulação (Anexo A).",
+   "valores": [
+    {
+     "parametro": "Dispositivo de travamento — cadeado aceito",
+     "valor": "haste Ø 5/16 pol (8 mm), comprimento ≤ 4 pol (100 mm)",
+     "item": "4.1.3",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#cadeado"
+    },
+    {
+     "parametro": "Face a face",
+     "valor": "Tabelas 1 e 2A (lug/wafer), 2-B e 2-C (duplo flange)",
+     "item": "4.3",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#face-a-face-borboleta"
+    },
+    {
+     "parametro": "Folga do disco",
+     "valor": "conforme classe, DI do tubo/flange e Anexo A",
+     "item": "4.4",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#folga-disco"
+    }
+   ],
+   "figuras": [
+    "esquemas/valvulas-api-dimensoes-ensaios.svg"
+   ]
+  },
+  {
+   "titulo": "Eixo, furos, retentor e serviço de ponta morta",
+   "item": "4.5–4.7",
+   "texto": "Eixo não pode ser expulso pela pressão se a ligação disco–eixo falhar; ligação sem afrouxar por vibração; vedação do eixo (cat. B) reapertável sob pressão. Lugs com furos roscados (até 1\" UNC; maiores série 8). Retentor de sede preso mecanicamente, fixadores rebaixados; interrupções sob junta espiral (NPS 6 a 24) pela Figura 2, menores ≤ 50 % da largura. Ponta morta (dead-end): lug e duplo flange bidirecionais projetados para o diferencial; ensaio de protótipo nos dois sentidos até 1,1 × a pressão nominal, com jusante livre, e marcação da pressão máxima.",
+   "valores": [
+    {
+     "parametro": "Resistência à torção do eixo interno e ligação ao disco",
+     "valor": "≥ 20 % acima da do eixo na conexão do atuador",
+     "item": "4.5.1"
+    },
+    {
+     "parametro": "Acabamento do eixo na gaxeta / caixa de gaxeta (cat. B)",
+     "valor": "Ra ≤ 0,80 µm (32 µpol) / Ra ≤ 3,2 µm (125 µpol)",
+     "item": "4.5.4"
+    },
+    {
+     "parametro": "Engate de rosca em furo de lug",
+     "valor": "≥ diâmetro nominal do parafuso (67 % junto ao eixo)",
+     "item": "4.6.3",
+     "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#face-a-face-borboleta"
+    },
+    {
+     "parametro": "Pressão máx. de ponta morta marcada",
+     "valor": "90 % da menor pressão do ensaio de protótipo",
+     "item": "4.7.4"
+    }
+   ],
+   "figuras": [
+    "esquemas/valvulas-api-dimensoes-ensaios.svg"
+   ]
+  },
+  {
+   "titulo": "Acionamento, continuidade e materiais",
+   "item": "4.8, 4.9, 5",
+   "texto": "Alavanca, redutor e atuador travam a posição do disco (inclusive em estrangulamento); fecha girando no sentido horário. Torque avaliado pelo fabricante com as condições do comprador. Materiais do corpo pela norma ASME do Section 2; cat. B duplo flange só forjado ou fundido. Sem solda de trim em ferro. Retentor do mesmo material do corpo; parafusos de sobreposta de resistência intermediária (B16.5). Exame e ensaios pela API 598.",
+   "valores": [
+    {
+     "parametro": "Esforço no volante do redutor",
+     "valor": "MSS SP-91 com multiplicador 0,5, no máximo 80 lb (336 N)",
+     "item": "4.8.4"
+    },
+    {
+     "parametro": "Continuidade elétrica (quando pedida)",
+     "valor": "≤ 10 Ω, medida com fonte CC ≤ 12 V após 5 ciclos",
+     "item": "4.9"
+    },
+    {
+     "parametro": "Alavanca e mecanismo — fusão mínima",
+     "valor": "1 400 °F (760 °C)",
+     "item": "5.6"
+    }
+   ],
+   "figuras": [
+    "esquemas/valvulas-api-dimensoes-ensaios.svg"
+   ]
+  }
+ ]
+}

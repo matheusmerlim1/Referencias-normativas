@@ -1,0 +1,182 @@
+{
+ "id": "NORSOK-L-002",
+ "titulo": "NORSOK L-002 (Rev. 2, set/1997) — Projeto, arranjo e análise de tensões de tubulação",
+ "secoes": [
+  {
+   "titulo": "Escopo e base de projeto",
+   "item": "1, 4.1–4.4",
+   "texto": "Base de projeto e arranjo de tubulação de processo, perfuração e utilidades de instalações offshore de óleo e gás (pode ser usada também em sala de controle, laboratório e heliponto). Fora do escopo: tubing de instrumento após a última válvula de bloqueio, risers e linhas submarinas, sanitários e tubulação de PRFV (M-621). Condições de projeto pela ASME B31.3, salvo onde esta norma é mais exigente. Fontes de vazamento (flanges) ficam dentro das áreas classificadas; proteger contra queda de objetos. A tubulação não pode invadir rotas de fuga nem áreas de remoção de equipamentos, bocas de visita, pontes rolantes etc.",
+   "valores": [
+    {
+     "parametro": "Folga vertical entre a base do skid e o piso (recomendada)",
+     "valor": "40 mm",
+     "item": "4.4",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#folga-skid"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-layout-offshore-norsok.svg"
+   ]
+  },
+  {
+   "titulo": "Encaminhamento e válvulas",
+   "item": "4.5, 4.6",
+   "texto": "Tubos em racks horizontais com elevações definidas, trocando de elevação ao mudar de direção (sem formar bolsões). Nada de tubulação dentro de salas elétricas/de controle, exceto a de incêndio que as atende; tubulação de ponte com liras para o movimento relativo das plataformas na tormenta de projeto. Linhas quentes não isoladas acima das frias; linhas sujeitas a gelo nunca sobre passarelas; liras na borda do rack; linhas pesadas longe do centro do rack; coletores de utilidades no topo do rack; linhas inclinadas (flare, dreno) definidas cedo. Válvulas operadas em rotina ou emergência acessíveis de piso/plataforma; PSV acessível, removível e com haste vertical (outras válvulas podem inclinar, mas a haste fica acima da horizontal). Retenção em linha vertical só com fluxo para cima. Válvula de controle perto do equipamento, à vista do controlador local, e encostada na redução quando a linha aumenta a jusante; carretéis longos o bastante para tirar os parafusos.",
+   "valores": [],
+   "figuras": [
+    "esquemas/tubulacao-layout-offshore-norsok.svg"
+   ]
+  },
+  {
+   "titulo": "Drenos, amostragem e tubulação de equipamentos",
+   "item": "4.7, 4.8",
+   "texto": "Drenos inclinados até o ralo mais próximo, longe de áreas de passagem; ponta aberta bem dentro do tundish. Amostra de gás ligada ao flare para purga, logo após a saída do separador (de preferência depois da 1ª curva em trecho vertical); amostra de óleo em trecho vertical. Tubulação de máquinas sem juntas flexíveis nem pré-tensionamento a frio; suportes no prolongamento da estrutura do equipamento, não na base. Sucção de bomba curta, sem bolsões, com redução excêntrica (lado plano para cima se puder juntar gás, para baixo caso contrário) e concêntrica em trecho vertical. Sucção de compressor com caimento contínuo do resfriador ao vaso depurador, filtro temporário perto do compressor e retenção junto ao bocal de descarga. Exaustão de turbina para área não classificada. Nada de tubo sobre motor diesel.",
+   "valores": [
+    {
+     "parametro": "Bomba de dupla sucção — curva a montante do flange de sucção (sem redução)",
+     "valor": "trecho reto ≥ 5 diâmetros",
+     "item": "4.8.2",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#trecho-reto-sem-redutor"
+    },
+    {
+     "parametro": "Bomba de dupla sucção — com redução entre curva e flange",
+     "valor": "trecho reto ≥ 2 diâmetros (do diâmetro maior); a redução junto ao flange vale 3 diâmetros maiores",
+     "item": "4.8.2",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#redutor"
+    },
+    {
+     "parametro": "Tanque diário de diesel — nível mínimo de operação",
+     "valor": "300 mm acima da entrada da bomba injetora",
+     "item": "4.8.5",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#nivel-tanque-diario"
+    },
+    {
+     "parametro": "Termopoço — imersão mínima no bocal do trocador",
+     "valor": "90 mm (senão, termopoço na tubulação adjacente)",
+     "item": "4.8.7",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#termopoco-imersao"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-layout-offshore-norsok.svg"
+   ]
+  },
+  {
+   "titulo": "Lançadores/recebedores de pig e área de poços",
+   "item": "4.8.8, 4.8.9",
+   "texto": "Prever talha ou acesso de empilhadeira, pontos de guincho, armazenagem e berço para o pig. Tampa do recebedor voltada para o mar; lançador vertical em área externa ventilada; indicador de pressão visível de quem opera a tampa; raio de curva entre riser e lançador conforme o fornecedor do pig instrumentado; junção que impeça o pig de entrar na linha de produção; câmara inclinada para a tampa, com bandeja de contenção drenada. Em manifolds, preferir derivações extrudadas e extremidades flangeadas ou com hub para limpeza.",
+   "valores": [
+    {
+     "parametro": "Trecho reto entre o tê de esfera/barras e a válvula ESD do duto",
+     "valor": "≥ 2 m (para esfera de solda inflável — isolamento duplo)",
+     "item": "4.8.8",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#trecho-esfera-esd",
+     "nota": "aplicável quando o riser não é flexível"
+    },
+    {
+     "parametro": "Carretel de erosão a jusante de cada choke",
+     "valor": "≈ 2 m",
+     "item": "4.8.9",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#carretel-erosao"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-layout-offshore-norsok.svg"
+   ]
+  },
+  {
+   "titulo": "Sistemas: ar, vapor, utilidades, alívio, dreno, incêndio",
+   "item": "4.9",
+   "texto": "Ar com drenagem nos pontos baixos e derivações por cima; coletor de ar de instrumento sem ponta morta (com flange cego). Vapor sem bolsões, purgadores nos pontos baixos. Estações de utilidades numeradas no piso de trabalho; nitrogênio nunca em área fechada e com engate diferente do de ar. Linha de entrada da PSV o mais curta possível; descarga para o flare sem reter líquido, coletores com caimento para o vaso de knock-out (considerando flecha do convés e inclinação da plataforma). Coletores de dilúvio com derivação fora do fundo; evitar pontas mortas. Óleo de lubrificação/selagem com flanges nas pontas para decapagem e flushing.",
+   "valores": [
+    {
+     "parametro": "Descarga de PSV para a atmosfera — topo da linha",
+     "valor": "tipicamente 3000 mm acima dos equipamentos vizinhos (fora da pluma); furo de dreno no ponto baixo",
+     "item": "4.9.4",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#psv-altura"
+    },
+    {
+     "parametro": "Derivações em sistemas de alívio e despressurização",
+     "valor": "a 90° com o coletor (45° só se indicado no P&ID)",
+     "item": "4.9.4",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#ramal-alivio-90"
+    },
+    {
+     "parametro": "Derivações de dreno aberto",
+     "valor": "45°; avaliar flushing quando a mudança total de direção passar de 135°",
+     "item": "4.9.5",
+     "cota": "esquemas/tubulacao-layout-offshore-norsok.svg#ramal-dreno-45"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-layout-offshore-norsok.svg"
+   ]
+  },
+  {
+   "titulo": "Acessórios, raquetes e filtros",
+   "item": "4.10–4.13",
+   "texto": "Sem curvas de raio curto nem curvas de redução; foles e acoplamentos flexíveis só com aprovação escrita; com areia, preferir tê cego ou curva de raio longo. Raquete entre par de flanges (um pode ser válvula flangeada não wafer), de preferência em trecho horizontal, com flexibilidade para abrir a junta (e tirar o anel RTJ). Carretéis isolantes contra corrosão galvânica. Placas de orifício pela ISO 5167, nunca em trecho vertical com líquido. A Tabela 1 diz quais instrumentos precisam de acesso por escada ou plataforma fixa.",
+   "valores": [
+    {
+     "parametro": "Filtro (strainer) — área livre da tela",
+     "valor": "250 % da área de escoamento da linha",
+     "item": "4.10.4"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-layout-offshore-norsok.svg"
+   ]
+  },
+  {
+   "titulo": "Análise de tensões — linhas selecionadas",
+   "item": "5.1, 5.2",
+   "texto": "Análise pela ASME B31.3 (319.4). Seleção para análise detalhada, como guia: além dos limites de temperatura abaixo, entram linhas de 3\" ou mais com parede > 10 % do diâmetro externo, de 20\" ou mais com parede < 1 % do DE, linhas de 3\" ou mais ligadas a máquinas, linhas com vibração (pulsação, golfadas), todas as de alívio, blowdown de 2\" ou mais, tubulação ao longo da torre de perfuração e do flare, linhas verticais longas (típ. ≥ 20 m), PRFV de 3\" ou mais, manifolds de produção e injeção e linhas sujeitas a movimentos externos.",
+   "valores": [
+    {
+     "parametro": "Temperatura de projeto que exige análise — qualquer diâmetro",
+     "valor": "> 180 °C",
+     "item": "5.2"
+    },
+    {
+     "parametro": "Temperatura de projeto que exige análise — NPS ≥ 4",
+     "valor": "> 130 °C",
+     "item": "5.2"
+    },
+    {
+     "parametro": "Temperatura de projeto que exige análise — NPS ≥ 16",
+     "valor": "> 105 °C",
+     "item": "5.2"
+    },
+    {
+     "parametro": "Linhas frias (projeto < −30 °C) — diferença entre máx. e mín. de projeto",
+     "valor": "> 190 °C (todas); > 140 °C (NPS ≥ 4); > 115 °C (NPS ≥ 16)",
+     "item": "5.2",
+     "nota": "limites supõem temperatura de projeto 30 °C acima da máxima de operação; se não for o caso, subtrair 30 °C"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-layout-offshore-norsok.svg"
+   ]
+  },
+  {
+   "titulo": "Análise de tensões — temperaturas, cargas e juntas",
+   "item": "5.3–5.12",
+   "texto": "Tensão de expansão pela diferença entre a mínima e a máxima de projeto (a máxima não menor que a ambiente máxima). Vácuo total quando houver pressão abaixo da atmosférica. Considerar vibração (inclusive induzida acusticamente), neve, gelo, vento, deslocamentos da estrutura, golpe, golfadas, reação de PSV e explosão. Avaliar momento fletor em flanges e válvulas. Juntas flexíveis e pré-tensionamento a frio em geral não são aceitos; molas no mínimo. Tubulação de bombas e compressores equilibrada pelos suportes (cheia de líquido), com carga mínima nos bocais; cargas admissíveis pela R-001.",
+   "valores": [
+    {
+     "parametro": "Linha sem isolamento exposta ao sol — temperatura de cálculo",
+     "valor": "60 °C (se maior que a de projeto)",
+     "item": "5.3"
+    },
+    {
+     "parametro": "Temperaturas ambientes padrão (se o projeto não definir)",
+     "valor": "instalação 4 °C; mínima −7 °C; máxima 22 °C",
+     "item": "5.4"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-layout-offshore-norsok.svg"
+   ]
+  }
+ ]
+}

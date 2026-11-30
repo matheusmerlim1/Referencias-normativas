@@ -1,0 +1,134 @@
+{
+ "id": "API-521",
+ "titulo": "API 521 (6ª ed., jan/2014) — Sistemas de alívio de pressão e despressurização",
+ "secoes": [
+  {
+   "titulo": "Escopo e causas de sobrepressão",
+   "item": "1, 4.1–4.4, Tabela 1",
+   "texto": "Sistemas de alívio de pressão e despressurização de vapor em refinarias, petroquímicas, plantas de gás, GNL e produção de óleo e gás: escolha do sistema conforme o risco, cálculo das vazões de alívio e projeto da disposição (flare, queima fechada, atmosfera). A Tabela 1 lista as contingências: saída bloqueada, falha de utilidades (água, energia, ar), refluxo, sobre-enchimento, falha de controles, calor anormal, ruptura de tubo de trocador, reações, expansão térmica de líquido e fogo externo. Simulação dinâmica pode reduzir cargas conservadoras, com hipóteses conservadoras e análise de sensibilidade. Vácuo: equipamento grande de baixa pressão é o mais vulnerável.",
+   "valores": [],
+   "figuras": [
+    "esquemas/alivio-pressao-fogo-flare-api521.svg",
+    "esquemas/valvula-alivio-psv.svg"
+   ]
+  },
+  {
+   "titulo": "Fogo externo",
+   "item": "4.4.13.2, Tabelas 4 e 5",
+   "texto": "Calor absorvido pela superfície molhada até uma altura limite acima da base do fogo em poça (nível do solo ou outro piso onde se mantenha uma poça); acima disso a chama não atinge por muito tempo. Com combate a incêndio e drenagem: Q = C1·F·Aws^0,82 (C1 = 43 200 em SI); sem drenagem a constante é maior. F é o fator ambiental (isolamento: condutividade na média entre ≈ 904 °C e a temperatura de alívio). Tanques de baixa pressão (< 103 kPa) seguem a API 2000.",
+   "valores": [
+    {
+     "parametro": "Altura considerada para área molhada (fogo em poça)",
+     "valor": "7,6 m (25 ft) acima da base do fogo",
+     "item": "4.4.13.2.2",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#altura-fogo"
+    },
+    {
+     "parametro": "Vasos cheios de líquido (tratadores)",
+     "valor": "todo o líquido até 7,6 m",
+     "item": "Tabela 4",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#area-molhada-521"
+    },
+    {
+     "parametro": "Vasos de surge, knockout e de processo",
+     "valor": "nível normal de operação até 7,6 m",
+     "item": "Tabela 4",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#nivel-operacao"
+    },
+    {
+     "parametro": "Torres de fracionamento",
+     "valor": "nível do fundo + líquido de todos os pratos, até 7,6 m (refervedor integral incluído)",
+     "item": "Tabela 4",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#area-molhada-521"
+    },
+    {
+     "parametro": "Esferas e esferoides",
+     "valor": "até o diâmetro horizontal máximo ou 7,6 m (o maior)",
+     "item": "Tabela 4",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#altura-fogo"
+    },
+    {
+     "parametro": "Constante C1 da equação de fogo (com drenagem)",
+     "valor": "43 200 (SI) / 21 000 (USC)",
+     "item": "4.4.13.2.4.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/alivio-pressao-fogo-flare-api521.svg"
+   ]
+  },
+  {
+   "titulo": "Despressurização",
+   "item": "5.5",
+   "texto": "Despressurizar reduz o risco de ruptura do vaso aquecido por fogo e de alimentar o incêndio. O critério clássico vale para aço-carbono de parede ≈ 25,4 mm; paredes mais finas precisam de taxa maior; para outros casos, cálculo específico (A.3.5.4.6, fogo em poça e em jato). Com líquido, soma-se o vapor gerado pelo fogo.",
+   "valores": [
+    {
+     "parametro": "Critério de despressurização no fogo",
+     "valor": "até 50 % da pressão de projeto em ≈ 15 min (aço-carbono ≈ 25,4 mm)",
+     "item": "5.5",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#pressao-alvo"
+    },
+    {
+     "parametro": "Critério para vazamento/falha (comum)",
+     "valor": "até 690 kPa (100 psi) em 15 min",
+     "item": "5.5",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#tempo-desp"
+    }
+   ],
+   "figuras": [
+    "esquemas/alivio-pressao-fogo-flare-api521.svg"
+   ]
+  },
+  {
+   "titulo": "Linhas e radiação do flare",
+   "item": "5.5–5.7, Tabelas 8, 9 e 12",
+   "texto": "Ramais de PRV dimensionados pela capacidade nominal (PRV de mola ou piloto pop) ou pela vazão requerida (piloto modulante, disco, pino), e coletores pela vazão requerida (Tabela 8); perda de carga com K de acessórios (Tabela 9: globo aberta 9,7; retenção basculante 2,3; tê pela derivação 1,72). Radiação no ponto a distância D do epicentro: K = τ·F·Q/(4π·D²). Projeto mecânico do flare pela API 537.",
+   "valores": [
+    {
+     "parametro": "Radiação máx. — ação de emergência urgente",
+     "valor": "9,46 kW/m² (3000 Btu/h·ft²), poucos segundos",
+     "item": "Tabela 12",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#zona-radiacao"
+    },
+    {
+     "parametro": "Radiação máx. — ações de até 30 s sem abrigo",
+     "valor": "6,31 kW/m² (2000 Btu/h·ft²)",
+     "item": "Tabela 12",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#zona-radiacao"
+    },
+    {
+     "parametro": "Radiação máx. — ações de 2 a 3 min",
+     "valor": "4,73 kW/m² (1500 Btu/h·ft²)",
+     "item": "Tabela 12",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#zona-radiacao"
+    },
+    {
+     "parametro": "Radiação máx. — exposição contínua (roupa adequada)",
+     "valor": "1,58 kW/m² (500 Btu/h·ft²)",
+     "item": "Tabela 12",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#distancia-epicentro"
+    }
+   ],
+   "figuras": [
+    "esquemas/alivio-pressao-fogo-flare-api521.svg"
+   ]
+  },
+  {
+   "titulo": "Vaso de knockout",
+   "item": "5.7.9, Anexo C",
+   "texto": "Separa as gotas do gás aliviado pela velocidade terminal de queda (coeficiente de arrasto pela Fig. 12) e retém o líquido da maior contingência por um tempo definido, além do volume de slop/dreno, com instrumento de nível.",
+   "valores": [
+    {
+     "parametro": "Exemplo do Anexo C — gota de projeto / retenção",
+     "valor": "300 µm; 30 min da maior contingência + 1,89 m³ de slop",
+     "item": "Anexo C (exemplo)",
+     "nota": "valores de exemplo de cálculo, não exigência",
+     "cota": "esquemas/alivio-pressao-fogo-flare-api521.svg#gotas-ko"
+    }
+   ],
+   "figuras": [
+    "esquemas/alivio-pressao-fogo-flare-api521.svg"
+   ]
+  }
+ ]
+}

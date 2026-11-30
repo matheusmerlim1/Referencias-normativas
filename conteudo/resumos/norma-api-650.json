@@ -1,0 +1,173 @@
+{
+ "id": "API-650",
+ "titulo": "API 650 (11ª ed., jun/2007 + Addenda 1–3 (efetiva fev/2012)) — Tanques soldados para armazenamento de petróleo",
+ "secoes": [
+  {
+   "titulo": "Fundo e chapa anular",
+   "item": "5.4, 5.5",
+   "texto": "Fundo com chapas retangulares e de recorte de largura nominal mínima, soldadas por sobreposição ou topo. Chapa anular de topo obrigatória quando o 1º anel usa materiais dos grupos IV a VI (salvo tensões baixas), com largura radial maior se o cálculo pedir e espessura pela Tabela 5-1 (H × G ≤ 23 m; acima, análise elástica).",
+   "valores": [
+    {
+     "parametro": "Espessura do fundo (corroída)",
+     "valor": "≥ 6 mm",
+     "item": "5.4.1",
+     "cota": "esquemas/tanque-atmosferico-projeto.svg#espessura-fundo"
+    },
+    {
+     "parametro": "Largura nominal das chapas do fundo",
+     "valor": "≥ 1800 mm",
+     "item": "5.4.1",
+     "cota": "esquemas/tanque-atmosferico-projeto.svg#largura-chapa-fundo"
+    },
+    {
+     "parametro": "Projeção do fundo além do costado",
+     "valor": "≥ 50 mm",
+     "item": "5.4.2",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#anular-projecao"
+    },
+    {
+     "parametro": "Chapa anular — largura radial interna",
+     "valor": "≥ 600 mm até a 1ª junta sobreposta (ou 215·tb/(H·G)^0,5, o maior)",
+     "item": "5.5.2",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#anular-largura"
+    },
+    {
+     "parametro": "Anular — 1º anel t ≤ 19 mm (tensão ≤ 190 / 210 / 220 / 250 MPa)",
+     "valor": "6 / 6 / 7 / 9 mm",
+     "item": "Tabela 5-1a",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#espessura-anular"
+    },
+    {
+     "parametro": "Anular — 1º anel 25 < t ≤ 32 mm",
+     "valor": "6 / 9 / 12 / 14 mm",
+     "item": "Tabela 5-1a",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#espessura-anular"
+    },
+    {
+     "parametro": "Sobreposta soldada (tack) — transpasse",
+     "valor": "≥ 5 × espessura da chapa fina (≤ 50 mm em solda dupla, ≤ 25 mm em solda simples)",
+     "item": "5.1.3.5",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#transpasse"
+    },
+    {
+     "parametro": "Dispensa de anular de topo (grupos IV–VI)",
+     "valor": "tensão de produto ≤ 160 MPa ou de teste ≤ 171 MPa no 1º anel",
+     "item": "5.5.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-api650-620-detalhes.svg",
+    "esquemas/tanque-atmosferico-projeto.svg"
+   ]
+  },
+  {
+   "titulo": "Costado",
+   "item": "5.6",
+   "texto": "Espessura requerida = maior entre a de projeto (com corrosão) e a de teste hidrostático, pelo método de 1 pé, do ponto de projeto variável ou análise elástica; nunca abaixo da mínima construtiva. Diâmetro nominal = linha de centro das chapas do 1º anel. Tensões de cada anel ≤ admissível do material.",
+   "valores": [
+    {
+     "parametro": "Espessura mínima — D < 15 m",
+     "valor": "5 mm (6 mm no 1º anel se D > 3,2 m)",
+     "item": "5.6.1.1",
+     "cota": "esquemas/tanque-atmosferico-projeto.svg#espessura-costado"
+    },
+    {
+     "parametro": "Espessura mínima — 15 a < 36 m",
+     "valor": "6 mm",
+     "item": "5.6.1.1",
+     "cota": "esquemas/tanque-atmosferico-projeto.svg#espessura-costado"
+    },
+    {
+     "parametro": "Espessura mínima — 36 a 60 m",
+     "valor": "8 mm",
+     "item": "5.6.1.1",
+     "cota": "esquemas/tanque-atmosferico-projeto.svg#espessura-costado"
+    },
+    {
+     "parametro": "Espessura mínima — D > 60 m",
+     "valor": "10 mm",
+     "item": "5.6.1.1",
+     "cota": "esquemas/tanque-atmosferico-projeto.svg#espessura-costado"
+    },
+    {
+     "parametro": "Largura nominal mínima das chapas do costado",
+     "valor": "1800 mm",
+     "item": "5.6.1.2",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#largura-chapa-costado"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-api650-620-detalhes.svg",
+    "esquemas/tanque-atmosferico-projeto.svg"
+   ]
+  },
+  {
+   "titulo": "Teto",
+   "item": "5.2.1, 5.10",
+   "texto": "Teto frangível (junta teto–costado rompe antes da costado–fundo) exige inclinação ≤ 2:12 junto à cantoneira, caibros soltos da chapa e solda só por cima. Elementos de suporte comprimidos contraventados à parte (a chapa não os trava).",
+   "valores": [
+    {
+     "parametro": "Chapa do teto — espessura nominal mínima",
+     "valor": "5 mm (3/16 pol) ou chapa 7-gauge",
+     "item": "5.10.2.2",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#espessura-teto-min"
+    },
+    {
+     "parametro": "Inclinação de teto cônico suportado",
+     "valor": "≥ 1:16",
+     "item": "5.10.4.1",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#teto-inclinacao"
+    },
+    {
+     "parametro": "Teto cônico autoportante — ângulo",
+     "valor": "9,5° (2:12) ≤ θ ≤ 37° (9:12); corroída ≤ 13 mm",
+     "item": "5.10.5.1",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#teto-inclinacao"
+    },
+    {
+     "parametro": "Pressão externa de projeto mínima",
+     "valor": "0,25 kPa (1 pol de água)",
+     "item": "5.2.1 b"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-api650-620-detalhes.svg"
+   ]
+  },
+  {
+   "titulo": "Montagem — teste hidrostático e tolerâncias",
+   "item": "7.3.6, 7.5",
+   "texto": "Teste hidrostático antes de ligar a tubulação externa; acessórios a 1 m ou mais acima da água e do teto podem ser soldados durante o enchimento; soldas acima do nível de teste verificadas por óleo penetrante, vácuo ou outro método. Tolerâncias geométricas exigem fundação plana.",
+   "valores": [
+    {
+     "parametro": "Prumo do costado (topo × base)",
+     "valor": "≤ 1/200 da altura total (idem colunas e guias internas)",
+     "item": "7.5.2",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#prumo"
+    },
+    {
+     "parametro": "Peaking em junta vertical",
+     "valor": "≤ 13 mm, com gabarito horizontal de 900 mm no raio nominal",
+     "item": "7.5.4 a",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#peaking"
+    },
+    {
+     "parametro": "Banding em junta horizontal",
+     "valor": "≤ 13 mm, com régua vertical de 900 mm",
+     "item": "7.5.4 b",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#banding"
+    },
+    {
+     "parametro": "Circularidade — altura de medição do raio",
+     "valor": "0,3 m acima da solda do canto do fundo",
+     "item": "7.5.3",
+     "nota": "tolerâncias por diâmetro na tabela da norma",
+     "cota": "esquemas/tanque-api650-620-detalhes.svg#raio-0-3"
+    }
+   ],
+   "figuras": [
+    "esquemas/tanque-api650-620-detalhes.svg"
+   ]
+  }
+ ]
+}

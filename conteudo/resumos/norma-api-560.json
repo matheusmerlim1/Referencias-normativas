@@ -1,0 +1,255 @@
+{
+ "id": "API-560",
+ "titulo": "API 560 (4ª ed., ago/2007) — Fornos para serviço geral de refinaria (ISO 13705)",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1",
+   "texto": "Projeto, materiais, fabricação, inspeção, testes, preparação para embarque e montagem de fornos (fired heaters), preaquecedores de ar, ventiladores e queimadores de refinaria. Não se aplica a reformadores a vapor nem a fornos de pirólise.",
+   "valores": [],
+   "figuras": [
+    "esquemas/forno-api560-detalhes.svg",
+    "esquemas/forno-tubular.svg"
+   ]
+  },
+  {
+   "titulo": "Tubos e superfície estendida",
+   "item": "7, Tabelas 1–3",
+   "texto": "Tubos sem costura, sem soldas circunferenciais para compor comprimento (salvo aprovação; nunca solda flash); parede média só com tolerância que garanta a mínima. Tubos de choque em serviço igual aos radiantes, do mesmo material. Materiais pela Tabela 3 (aço-carbono A106 B/A192 até 9Cr-1Mo, inox). Superfície estendida (pinos ou aletas) com temperatura de ponta limitada pelo material.",
+   "valores": [
+    {
+     "parametro": "DE padronizados dos tubos",
+     "valor": "2,375; 2,875; 3,50; 4,00; 4,50; 5,563; 6,625; 8,625; 10,75 pol",
+     "item": "7.1.6",
+     "cota": "esquemas/forno-api560-detalhes.svg#tubo-od"
+    },
+    {
+     "parametro": "Pinos — Ø mín. / altura máx.",
+     "valor": "12,5 mm / 25 mm (gás e óleo)",
+     "item": "Tabela 2",
+     "cota": "esquemas/forno-api560-detalhes.svg#pino-diametro"
+    },
+    {
+     "parametro": "Aletas (gás) — espessura mín. / altura máx. / nº máx.",
+     "valor": "1,3 mm / 25,4 mm / 197 por m",
+     "item": "Tabela 2",
+     "cota": "esquemas/forno-api560-detalhes.svg#aleta-passo"
+    },
+    {
+     "parametro": "Aletas (óleo) — espessura mín. / altura máx. / nº máx.",
+     "valor": "2,5 mm / 19,1 mm / 118 por m",
+     "item": "Tabela 2",
+     "cota": "esquemas/forno-api560-detalhes.svg#aleta-espessura"
+    },
+    {
+     "parametro": "Temperatura máx. de ponta — aço-carbono (pino / aleta)",
+     "valor": "510 °C / 454 °C",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "Temperatura máx. de ponta — 18Cr-8Ni / 25Cr-20Ni",
+     "valor": "815 °C / 982 °C",
+     "item": "Tabela 1"
+    }
+   ],
+   "figuras": [
+    "esquemas/forno-api560-detalhes.svg"
+   ]
+  },
+  {
+   "titulo": "Curvas, cabeçotes e cargas nos terminais",
+   "item": "8, 9, Tabelas 4 e 6",
+   "texto": "Cabeçotes de curvas soldadas ou de tampão (em caixa de cabeçote, mesma pressão de projeto da serpentina), com corrosão ≥ à dos tubos; sem conexões com costura longitudinal. Flanges dos terminais de pescoço; tubulação externa pela ISO 15649 (= B31.3). Terminais suportam as forças e momentos da Tabela 6.",
+   "valores": [
+    {
+     "parametro": "Centro a centro — tubo 60,3 mm (2,375 pol)",
+     "valor": "101,6 mm (4,00 pol)",
+     "item": "Tabela 4",
+     "cota": "esquemas/forno-api560-detalhes.svg#centro-centro"
+    },
+    {
+     "parametro": "Centro a centro — tubo 114,3 mm (4,50 pol)",
+     "valor": "203,2 mm (8,00 pol)",
+     "item": "Tabela 4",
+     "cota": "esquemas/forno-api560-detalhes.svg#centro-centro"
+    },
+    {
+     "parametro": "Centro a centro — tubo 168,3 mm (6,625 pol)",
+     "valor": "304,8 mm (12,00 pol)",
+     "item": "Tabela 4",
+     "cota": "esquemas/forno-api560-detalhes.svg#centro-centro"
+    },
+    {
+     "parametro": "Centro a centro — tubo 219,1 mm (8,625 pol)",
+     "valor": "406,4 mm (16,00 pol)",
+     "item": "Tabela 4",
+     "cota": "esquemas/forno-api560-detalhes.svg#centro-centro"
+    },
+    {
+     "parametro": "Carga admissível no terminal DN 100 (Fx / Fy / Fz)",
+     "valor": "890 / 1 779 / 1 779 N",
+     "item": "Tabela 6"
+    },
+    {
+     "parametro": "Momento admissível no terminal DN 100 (Mx / My / Mz)",
+     "valor": "813 / 610 / 610 N·m",
+     "item": "Tabela 6"
+    }
+   ],
+   "figuras": [
+    "esquemas/forno-api560-detalhes.svg"
+   ]
+  },
+  {
+   "titulo": "Suportes de tubos",
+   "item": "10",
+   "texto": "Cargas calculadas como viga contínua sobre vários apoios, com atrito de todos os tubos dilatando no mesmo sentido. Material pela Tabela 10; acima de 650 °C com combustível com V + Na > 100 mg/kg, detalhes especiais contra ataque de cinzas.",
+   "valores": [
+    {
+     "parametro": "Temperatura de projeto — suportes radiantes e de choque",
+     "valor": "gás de combustão + 100 °C, mínimo 870 °C",
+     "item": "10.1.1 a",
+     "cota": "esquemas/forno-api560-detalhes.svg#suporte-tubo"
+    },
+    {
+     "parametro": "Temperatura de projeto — suportes da convecção",
+     "valor": "gás em contato + 55 °C",
+     "item": "10.1.1 b",
+     "cota": "esquemas/forno-api560-detalhes.svg#suporte-tubo"
+    },
+    {
+     "parametro": "Coeficiente de atrito nas cargas",
+     "valor": "≥ 0,30",
+     "item": "10.2.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/forno-api560-detalhes.svg"
+   ]
+  },
+  {
+   "titulo": "Refratário e isolamento",
+   "item": "11, Tabela 11",
+   "texto": "Blocos de queimador para pelo menos 1 650 °C; parede-alvo com chama dos dois lados em tijolo refratário de alta qualidade (≥ 1 540 °C); juntas de dilatação ao redor de blocos e tijolos; portas de acesso protegidas da radiação. Bloco isolante (silicato de cálcio ou lã mineral, ≥ 938 °C) só como camada de fundo e nunca com enxofre alto no combustível. Âncora do piso dispensável.",
+   "valores": [
+    {
+     "parametro": "Concreto refratário em duas camadas — camada quente",
+     "valor": "≥ 75 mm",
+     "item": "11.3.2",
+     "cota": "esquemas/forno-api560-detalhes.svg#camada-quente"
+    },
+    {
+     "parametro": "Penetração da âncora (concreto > 50 mm)",
+     "valor": "≥ 70 % da camada ancorada",
+     "item": "11.3.3",
+     "cota": "esquemas/forno-api560-detalhes.svg#ancoragem-penetracao"
+    },
+    {
+     "parametro": "Folga da âncora à face quente",
+     "valor": "≥ 12 mm",
+     "item": "11.3.3",
+     "cota": "esquemas/forno-api560-detalhes.svg#ancoragem-face"
+    },
+    {
+     "parametro": "Manta cerâmica — âncora até a borda",
+     "valor": "≤ 75 mm",
+     "item": "11.4.4",
+     "cota": "esquemas/forno-api560-detalhes.svg#manta-borda"
+    },
+    {
+     "parametro": "Manta em abóbada — malha de âncoras (manta de 300 / 600 / 900 mm)",
+     "valor": "150 × 225 / 225 × 225 / 225 × 250 mm",
+     "item": "11.4.5",
+     "cota": "esquemas/forno-api560-detalhes.svg#manta-borda"
+    },
+    {
+     "parametro": "Ponta de âncora — aço-carbono / 304 e 316 / 310",
+     "valor": "455 / 760 / 927 °C",
+     "item": "Tabela 11"
+    }
+   ],
+   "figuras": [
+    "esquemas/forno-api560-detalhes.svg",
+    "esquemas/refratario-ancoragens-grampos-malha.svg"
+   ]
+  },
+  {
+   "titulo": "Estrutura, chaminé e dutos",
+   "item": "12, 13, 16.2",
+   "texto": "Cargas de vento e sismo pela norma estrutural (não simultâneas), incluindo embarque e montagem; guarda-corpos em plataformas, passarelas e escadas, removíveis onde atrapalham a retirada de tubos. Aço especial abaixo de −30 °C. Acessórios externos da chaminé com solda de vedação; ligação chaminé–duto não soldada; tampa metálica no topo do revestimento.",
+   "valores": [
+    {
+     "parametro": "Chapa mínima da chaminé (com corrosão)",
+     "valor": "6 mm",
+     "item": "13.2.15",
+     "cota": "esquemas/forno-api560-detalhes.svg#chamine-chapa"
+    },
+    {
+     "parametro": "Sobre-espessura de corrosão — chaminé revestida / sem revestimento",
+     "valor": "1,6 mm / 3,2 mm",
+     "item": "13.2.15",
+     "cota": "esquemas/forno-api560-detalhes.svg#chamine-chapa"
+    },
+    {
+     "parametro": "Chumbadores da chaminé",
+     "valor": "no mínimo 8",
+     "item": "13.2.16",
+     "cota": "esquemas/forno-api560-detalhes.svg#chumbadores"
+    },
+    {
+     "parametro": "Temperatura máx. do concreto sob chaminé/duto",
+     "valor": "150 °C",
+     "item": "13.2.5",
+     "cota": "esquemas/forno-api560-detalhes.svg#concreto-temp"
+    },
+    {
+     "parametro": "Flecha de dutos — com concreto refratário / outros",
+     "valor": "vão/360 / vão/240",
+     "item": "13.2.20",
+     "cota": "esquemas/forno-api560-detalhes.svg#duto-flecha"
+    },
+    {
+     "parametro": "Soldas externas chapa–perfil (estrutura)",
+     "valor": "filete contínuo por cima + filetes de 50 mm a cada 225 mm",
+     "item": "16.2.1 c",
+     "nota": "trecho interrompido na cópia digital; conferir",
+     "cota": "esquemas/forno-api560-detalhes.svg#chamine-chapa"
+    }
+   ],
+   "figuras": [
+    "esquemas/forno-api560-detalhes.svg"
+   ]
+  },
+  {
+   "titulo": "Queimadores, ventiladores e instrumentação",
+   "item": "14, 15, Anexo E",
+   "texto": "Queimadores dimensionados e espaçados para não haver chama nos tubos nem saindo da radiação, com combustão completa. Tomadas de pressão de gás na radiação, na saída da convecção e no ponto de menor tiragem; amostragem na saída da radiação, da convecção e na chaminé.",
+   "valores": [
+    {
+     "parametro": "Piloto contínuo — calor liberado nominal",
+     "valor": "22 kW (75 000 Btu/h)",
+     "item": "14.1.10 a"
+    },
+    {
+     "parametro": "Tomadas de pressão na radiação",
+     "valor": "2 por seção, 300 a 600 mm acima do refratário do piso",
+     "item": "15.1.2.1",
+     "cota": "esquemas/forno-api560-detalhes.svg#tomada-piso"
+    },
+    {
+     "parametro": "Ventilador — vibração no teste (mancal)",
+     "valor": "≤ 5 mm/s não filtrada ou 2,5 mm/s na rotação; ≤ 6 mm/s no trip",
+     "item": "E.2.8"
+    },
+    {
+     "parametro": "Óleo de mancal (anel/salpico)",
+     "valor": "≤ 82 °C com ambiente de 43 °C",
+     "item": "E.2.9"
+    }
+   ],
+   "figuras": [
+    "esquemas/forno-api560-detalhes.svg"
+   ]
+  }
+ ]
+}

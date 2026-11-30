@@ -1,0 +1,116 @@
+{
+ "id": "GLND-0027",
+ "titulo": "GL Noble Denton 0027/ND (Rev. 10 (22/jun/2013)) — Diretrizes para operações marítimas de içamento e descida (GL Noble Denton 0027/ND)",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1",
+   "texto": "Projeto e aprovação de içamentos marítimos por guindastes flutuantes (barcaças, navios, semissubmersíveis e jack-ups de guindaste), incluindo instalações submarinas por guindaste, guincho ou torre (exceto dutos e linhas), e içamentos de load-out por guindastes em terra. Base para aprovação de vistoria de garantia (warranty). Fluxograma do cálculo: peso bruto/NTE → fatores (DAF, SKL, CoG, 2 ganchos) → cargas nos pontos de içamento → lingas, manilhas, olhais e estrutura.",
+   "valores": [],
+   "figuras": [
+    "esquemas/icamento-offshore-folgas.svg"
+   ]
+  },
+  {
+   "titulo": "Geometria e fatores de carga",
+   "item": "5.4–5.9, Tabela 5-1",
+   "texto": "Carga básica de cada ponto pela distância do CoG; com pontos em cotas diferentes, resolver as forças no ponto de interseção das lingas, cobrindo o envelope do CoG. Peso do cordame não entra na carga do olhal.",
+   "valores": [
+    {
+     "parametro": "Inclinação máxima da estrutura içada",
+     "valor": "2° (maior só em casos especiais: flares, módulos em balanço)",
+     "item": "5.4.1",
+     "cota": "esquemas/icamento-offshore-folgas.svg#inclinacao"
+    },
+    {
+     "parametro": "Ângulo da linga com a horizontal",
+     "valor": "normalmente ≥ 60°",
+     "item": "5.6.2",
+     "cota": "esquemas/lingadas-acessorios-angulo-perna-carga.svg#beta"
+    },
+    {
+     "parametro": "DAF ao ar — W ≤ 100 t (offshore / inshore flutuante / terra móvel / estático)",
+     "valor": "1,30 / 1,15 / 1,15 / 1,10",
+     "item": "Tabela 5-1",
+     "nota": "colunas reconstituídas da tabela; conferir"
+    },
+    {
+     "parametro": "DAF offshore — 100 < W ≤ 500 / 500–1000 / 1000–2500 / 2500–10 000 t",
+     "valor": "1,25 / 1,20 / 1,15 / 1,10",
+     "item": "Tabela 5-1",
+     "nota": "conferir colunas"
+    },
+    {
+     "parametro": "Fator de carga desigual (skew) mínimo — 4 lingas sem pares casados",
+     "valor": "1,25",
+     "item": "5.8.6"
+    },
+    {
+     "parametro": "Dois ganchos — deslocamento de CoG / inclinação / guinada (2 lingas por gancho)",
+     "valor": "1,03 / 1,03 / 1,05",
+     "item": "5.9.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/icamento-offshore-folgas.svg",
+    "esquemas/lingadas-acessorios-angulo-perna-carga.svg"
+   ]
+  },
+  {
+   "titulo": "Lingas e grommets",
+   "item": "5.12",
+   "texto": "Fatores de terminação e de dobra não se aplicam juntos: vale o que dá a menor carga de ruptura. Evitar dobra junto às emendas; verificar perda por dobra do olhal em pinos pequenos.",
+   "valores": [
+    {
+     "parametro": "Diâmetro mínimo de contato da linga/grommet",
+     "valor": "≥ 1,0 d (nunca em superfície de diâmetro menor)",
+     "item": "5.12.5",
+     "cota": "esquemas/lingadas-acessorios-cabo-raio-dobra.svg#raio"
+    }
+   ],
+   "figuras": [
+    "esquemas/lingadas-acessorios-cabo-raio-dobra.svg"
+   ]
+  },
+  {
+   "titulo": "Folgas",
+   "item": "9.2",
+   "texto": "Folgas mínimas durante o içamento (podem ser reduzidas com guias e batentes projetados para isso).",
+   "valores": [
+    {
+     "parametro": "Objeto içado ↔ lança do guindaste",
+     "valor": "3 m (incluindo spreaders e olhais)",
+     "item": "9.2.1",
+     "cota": "esquemas/icamento-offshore-folgas.svg#carga-lanca"
+    },
+    {
+     "parametro": "Vertical sob o objeto ↔ estruturas já instaladas",
+     "valor": "3 m (1,5 m junto à área de pouso ou guia)",
+     "item": "9.2.2",
+     "cota": "esquemas/icamento-offshore-folgas.svg#movimento-vertical"
+    },
+    {
+     "parametro": "Objeto ↔ outras estruturas na mesma barcaça",
+     "valor": "5 m (salvo batentes e guias para o lift-off)",
+     "item": "9.2.3",
+     "cota": "esquemas/icamento-offshore-folgas.svg#carga-estrutura"
+    },
+    {
+     "parametro": "Horizontal ↔ estruturas já instaladas",
+     "valor": "3 m (salvo guias/batentes)",
+     "item": "9.2.4",
+     "cota": "esquemas/icamento-offshore-folgas.svg#carga-estrutura"
+    },
+    {
+     "parametro": "Curso restante entre moitão e bloco fixo (cota máxima, embarcação no LAT)",
+     "valor": "3 m",
+     "item": "9.2.5",
+     "cota": "esquemas/icamento-offshore-folgas.svg#movimento-vertical"
+    }
+   ],
+   "figuras": [
+    "esquemas/icamento-offshore-folgas.svg"
+   ]
+  }
+ ]
+}

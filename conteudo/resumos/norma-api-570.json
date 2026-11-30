@@ -1,0 +1,118 @@
+{
+ "id": "API-570",
+ "titulo": "API 570 (2ª ed., out/1998 + Addenda 1–4 (jun/2006)) — Código de inspeção de tubulação — inspeção, reparo, alteração e reclassificação de tubulações em serviço",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 3",
+   "texto": "Inspeção, reparo, alteração e reclassificação de tubulações metálicas em serviço de refino e química (aplicável a outras), por organizações com agência de inspeção autorizada, organização de reparo e engenheiro de tubulação. Código de referência em geral a ASME B31.3. Ponto de injeção: onde se injeta produto em quantidade pequena (cloro no reformador, água no topo, polissulfeto, antiespumante, inibidores, neutralizantes) — não inclui tês de mistura de duas correntes.",
+   "valores": [
+    {
+     "parametro": "Circuito do ponto de injeção — limite a montante",
+     "valor": "12 pol (300 mm) ou 3 diâmetros antes do ponto (o maior)",
+     "item": "5.3.1",
+     "cota": "esquemas/tubulacao-api570-circuitos.svg#injecao-montante"
+    },
+    {
+     "parametro": "Circuito do ponto de injeção — limite a jusante",
+     "valor": "2ª mudança de direção ou 25 ft (7,6 m) após a 1ª (o menor)",
+     "item": "5.3.1",
+     "cota": "esquemas/tubulacao-api570-circuitos.svg#injecao-jusante"
+    },
+    {
+     "parametro": "Interface solo–ar (S/A)",
+     "valor": "de 12 pol (305 mm) abaixo a 6 pol (150 mm) acima da superfície do solo",
+     "item": "3.42",
+     "cota": "esquemas/tubulacao-api570-circuitos.svg#sa-abaixo"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-api570-circuitos.svg"
+   ]
+  },
+  {
+   "titulo": "Classes de serviço e intervalos",
+   "item": "6.2, 6.3, Tabelas 6-1 e 6-2",
+   "texto": "Classe 1: vazamento gera emergência imediata (inflamáveis que autorrefrigeram, gases que vaporizam rápido, H₂S, HF, tubulação sobre ou junto a água/vias públicas). Classe 2: a maioria das linhas de processo (hidrocarbonetos que vaporizam devagar, hidrogênio, gás combustível, ácidos e soda fortes). Classe 3: inflamáveis que não vaporizam muito e fora de áreas movimentadas. Intervalo de medição de espessura = menor entre metade da vida remanescente e o máximo da Tabela 6-1; RBI pode alterar, revisto nos intervalos da tabela.",
+   "valores": [
+    {
+     "parametro": "Classe 1 — espessura / visual externa",
+     "valor": "5 anos / 5 anos",
+     "item": "Tabela 6-1"
+    },
+    {
+     "parametro": "Classe 2 — espessura / visual externa",
+     "valor": "10 anos / 5 anos",
+     "item": "Tabela 6-1"
+    },
+    {
+     "parametro": "Classe 3 — espessura / visual externa",
+     "valor": "10 anos / 10 anos",
+     "item": "Tabela 6-1"
+    },
+    {
+     "parametro": "Pontos de injeção — espessura",
+     "valor": "3 anos",
+     "item": "Tabela 6-1",
+     "cota": "esquemas/tubulacao-api570-circuitos.svg#tml-injecao"
+    },
+    {
+     "parametro": "CUI — exame complementar em isolamento danificado / em áreas suspeitas (classe 1)",
+     "valor": "75 % / 50 %",
+     "item": "Tabela 6-2"
+    },
+    {
+     "parametro": "CUI — classe 2 / classe 3",
+     "valor": "50 % e 33 % / 25 % e 10 %",
+     "item": "Tabela 6-2"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-api570-circuitos.svg",
+    "esquemas/tubulacao-inspecao-espessura.svg"
+   ]
+  },
+  {
+   "titulo": "Vida remanescente e espessura requerida",
+   "item": "7",
+   "texto": "Vida remanescente = (t atual − t requerida) / taxa de corrosão (longo ou curto prazo, a mais representativa). Espessura requerida = maior entre a de projeto à pressão e a mínima estrutural; em serviço de alto risco, considerar margem extra. PMTA reclassificada com o conceito de meia-vida de corrosão (exemplos na Tabela 7-1).",
+   "valores": [
+    {
+     "parametro": "Intervalo de inspeção de espessura",
+     "valor": "≤ metade da vida remanescente (e ≤ Tabela 6-1)",
+     "item": "6.3",
+     "cota": "esquemas/tubulacao-inspecao-espessura.svg#t-minima"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-inspecao-espessura.svg"
+   ]
+  },
+  {
+   "titulo": "Reparos e tubulação enterrada",
+   "item": "8, 9, Tabela 9-1",
+   "texto": "Reparo temporário (inclusive em operação): luva bipartida de abrangência total ou caixa projetada pelo engenheiro; trincas longitudinais só se não forem propagar. Corrosão localizada (pites, furos) em aço com SMYS ≤ 40 000 psi: luva de acoplamento ou remendo soldado em filete, com análise de adequação ao uso (Anexo C). Após solda, teste de pressão se praticável (ou END substituto). Tubulação enterrada sem proteção catódica eficaz inspecionada conforme a resistividade do solo; vazamento por métodos alternativos (emissão acústica, traçador); revestimento removido é refeito.",
+   "valores": [
+    {
+     "parametro": "SMYS máximo para remendo em corrosão localizada",
+     "valor": "40 000 psi (275 800 kPa)",
+     "item": "8.1.3.1",
+     "cota": "esquemas/tubulacao-api570-circuitos.svg#remendo"
+    },
+    {
+     "parametro": "Enterrada sem PC — solo < 2 000 Ω·cm",
+     "valor": "a cada 5 anos",
+     "item": "Tabela 9-1"
+    },
+    {
+     "parametro": "Enterrada sem PC — solo 2 000 a 10 000 Ω·cm",
+     "valor": "a cada 10 anos",
+     "item": "Tabela 9-1"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubulacao-api570-circuitos.svg"
+   ]
+  }
+ ]
+}

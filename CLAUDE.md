@@ -322,10 +322,14 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    ACERVO T: BLOCO A IMPORTADO (23/nov, commit e97e9eb): 215 normas (ABNT 154, API 27, NORSOK 13, NR 9, DNV 6+GLND, ISO 4,
    IEC 1) em ferramentas/docs_acervo_a.py (10 fichas-fonte); 132 com OCR (NBR-10443/11389/5884/6148/NB-1367 de texto ruim).
    No acervo há edições mais novas de ISO 4014, API RP 520 I e API 653 (não trocadas).
-   >>> RETOMAR AQUI (24/nov: usuário pediu 1 agente por vez → A1, depois A2, A3, A4 em sequência): RESUMOS do bloco A em 4 lotes (pararam no limite da API 23/nov 10h): A1 = desenho-mecanica
-   + materiais-ensaios + gestao (único que edita SVG existente/cotas_dispensadas); A2 = civil + gas-fluidos; A3 = eletrica +
-   seguranca-incendio + nr; A4 = api + offshore. Dispensas de A2–A4 em scratchpad/dispensas/A*.json (juntar). Ver quais ids de
-   docs_acervo_a.py ainda não têm conteudo/resumos/norma-<id>.json. Depois: SSPC (175), ASME restante (~95), ASTM (~880).
+   BLOCO A COMPLETO (30/nov): 215/215 resumos — A1 56 (f50985d, +33 SVG), A2 57 (f7a8b08, +31), A3 55 (9339750, +52),
+   A4 47 (+25). 1281 resumos, 582 SVG, cotas_pendentes = 0, --svg vazio. 1 agente por vez (pedido 24/nov).
+   "conferir": sobretudo tabelas ilegíveis de ABNT escaneadas (NBR 10443, 11389, 9191, 6323, 15708-6, 12712, 13133, PE 14463–
+   14473, 11768, 5884, 14787, 13231) e API/NORSOK com cópia ruim (API 526/598/12F/12J, RP 550/552, M-101, DNV-ST-N001 DAF);
+   NBR 7501 −150 °C (sinal perdido); NR-30-A2 "2,40 m (dois metros e sessenta)" erro da norma. Detalhe = nota de cada valor.
+   >>> RETOMAR AQUI: próximo bloco do acervo T: SSPC (175, pintura), depois ASME restante (~95), ASTM (~880) — mesmo pipeline
+   (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
+   depois resumos por lote, 1 agente por vez.
    Commit + push ao fim de cada lote (só caminhos próprios).
 4. Backlog antigo (baixa prioridade; detalhes em HISTORICO.md): ficha vaso-pressao migrar de VIII-1 2001 para 2007; UCS-66, UG-37;
    B16.9/B16.11/B36.19M; NR-13 tubulações; ISO 4759/4042; MSS SP-44, API 6AF; NBR 6409/ISO 1302; IPE/W/cantoneiras; composição

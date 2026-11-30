@@ -1,0 +1,510 @@
+{
+ "id": "NORSOK-M-101",
+ "titulo": "NORSOK M-101 (Rev. 4, dez/2000) — Fabricação de estruturas de aço offshore",
+ "secoes": [
+  {
+   "titulo": "Escopo, aços e qualificação de procedimentos",
+   "item": "1, 4, 5.1–5.3",
+   "texto": "Fabricação e inspeção de estruturas de aço offshore com escoamento mínimo < 500 MPa e temperatura mínima de projeto até −14 °C (aços até 690 MPa em aplicações especiais, com exigências extras). O projetista define a classe de projeto e o nível de qualidade do aço (SQL I–IV, Anexo B relaciona com as MDS da M-120); usar aço melhor que o exigido não endurece a fabricação. WPS pela EN 288-2 e qualificação pela EN 288-3 (SQL I e II; SQL III com 355 MPa). Variáveis que pedem requalificação além da EN 288-3: aumento de Pcm/CE acima do qualificado (Pcm > 0,21 ou C ≥ 0,13 %), troca entre laminado e fundido, troca de condição de fornecimento ou de microliga, variação do ângulo de chanfro; filete qualificado em chapa ≥ 30 mm vale para todas as espessuras.",
+   "valores": [
+    {
+     "parametro": "Requalificação — aumento de carbono equivalente (SMYS < 500 MPa)",
+     "valor": "> 0,02 Pcm ou > 0,03 CE (IIW)",
+     "item": "5.3.1 b)"
+    },
+    {
+     "parametro": "Requalificação — aumento de carbono equivalente (SMYS > 500 MPa)",
+     "valor": "> 0,03 Pcm ou > 0,04 CE (IIW)",
+     "item": "5.3.2 d)"
+    },
+    {
+     "parametro": "Requalificação — variação do ângulo de chanfro",
+     "valor": "fora de +20° / −10°",
+     "item": "5.3.1 f)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#chanfro-k"
+    },
+    {
+     "parametro": "Filete qualificado em chapa espessa vale para todas as espessuras",
+     "valor": "chapa ≥ 30 mm",
+     "item": "5.3.1 g)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#garganta-a"
+    },
+    {
+     "parametro": "CTOD no procedimento (SQL I e II; SQL III com SMYS > 400 MPa)",
+     "valor": "espessura > 50 mm (> 30 mm se SMYS > 500 MPa)",
+     "item": "5.3.1 h), 5.3.2 b)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Ensaios do corpo de prova de qualificação",
+   "item": "5.4",
+   "texto": "Tipos e quantidades pela Tabela 5.1; a solda de teste recebe END 100 % (superfície e volume). Dobramento: face + raiz até 20 mm, dois laterais acima. Charpy pela EN 875 com entalhe a 2 mm da superfície, em centro da solda, linha de fusão e ZTA a 2 e 5 mm da linha de fusão; em juntas de 50 mm ou mais, dois conjuntos extras na raiz. Tração transversal rompendo fora da solda. CTOD pela BS 7448-1 (corpo B×2B), 3 corpos válidos por posição, na ZTA de grão grosseiro e no metal de solda.",
+   "valores": [
+    {
+     "parametro": "Charpy — posições do entalhe na ZTA",
+     "valor": "linha de fusão, +2 mm e +5 mm",
+     "item": "5.4.2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "Charpy — valor individual mínimo",
+     "valor": "≥ 70 % da média mínima; corpos reduzidos 7,5 mm → 5/6, 5 mm → 2/3",
+     "item": "Tabela 5.2 nota 1"
+    },
+    {
+     "parametro": "Tração transversal — fração da fratura no metal de solda/ZTA",
+     "valor": "≤ 20 %",
+     "item": "5.4.3"
+    },
+    {
+     "parametro": "Temperatura do ensaio CTOD (projeto até −14 °C)",
+     "valor": "−10 °C (zona de respingo ou acima); 0 °C (partes submersas)",
+     "item": "5.4.4"
+    },
+    {
+     "parametro": "Dureza máx. — estruturas submersas com proteção catódica",
+     "valor": "350 HV10 (400 HV10 para SMYS 690 MPa)",
+     "item": "Tabela 5.1 nota 5"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Conformação, montagem e preparo",
+   "item": "6.2–6.5",
+   "texto": "Conformação a frio (abaixo de 250 °C) dentro da faixa do fabricante do aço; acima do limite, tratar termicamente ou fazer ensaio de envelhecimento por deformação (deformar, envelhecer 1 h a 250 °C, Charpy não mais que 25 % abaixo do original). Em nós tubulares, soldas longitudinais e circunferenciais do tubo não entram nas faixas da Fig. 6.1. Emendas fora das áreas restritas; furos de parafuso por furadeira; compartimentos inacessíveis selados; perfis ocos ventilados para galvanização; acessórios a remover sob a água ou na zona de respingo sobre chapa dobradora. Sem mata-junta permanente salvo no desenho.",
+   "valores": [
+    {
+     "parametro": "Deformação a frio sem documentar propriedades (SQL I e II)",
+     "valor": "5 % (deformação = espessura / diâmetro médio × 100 %)",
+     "item": "6.2"
+    },
+    {
+     "parametro": "Faixa proibida W1 (solda longitudinal junto ao brace)",
+     "valor": "75 mm ou 2 × espessura do chord (o maior)",
+     "item": "6.3.1, Fig. 6.1",
+     "nota": "leitura da figura: 'ou mín.'",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#w1"
+    },
+    {
+     "parametro": "Faixa proibida W2",
+     "valor": "150 mm ou D/4 (o maior)",
+     "item": "6.3.1, Fig. 6.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#w2"
+    },
+    {
+     "parametro": "Faixa proibida W3",
+     "valor": "600 mm ou D (o maior)",
+     "item": "6.3.1, Fig. 6.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#w3"
+    },
+    {
+     "parametro": "Transição de espessura (sem outra exigência)",
+     "valor": "1:4",
+     "item": "6.3.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "Solda de selagem — garganta mínima",
+     "valor": "3 mm",
+     "item": "6.3.5",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#garganta-a"
+    },
+    {
+     "parametro": "Recorte provisório — raio de canto",
+     "valor": "≥ 100 mm",
+     "item": "6.3.6",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#raio-recorte"
+    },
+    {
+     "parametro": "Desempeno a quente — temperatura máxima",
+     "valor": "600 °C (ou menos, se o fabricante do aço indicar)",
+     "item": "6.3.7"
+    },
+    {
+     "parametro": "Arestas a pintar — raio",
+     "valor": "≈ 2 mm",
+     "item": "6.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#aresta-pintura"
+    },
+    {
+     "parametro": "Amanteigamento — espessura a evitar",
+     "valor": "> 20 mm",
+     "item": "6.5",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Consumíveis, pré-aquecimento e soldagem",
+   "item": "6.7–6.12",
+   "texto": "Consumíveis com propriedades confirmadas por lote (Anexo D) ou por folha de dados certificada (Anexo C) — Anexo D obrigatório acima de 500 MPa; todos marcados individualmente. Pré-aquecimento acima de 50 °C por resistência elétrica (maçarico proibido); interpasse nunca abaixo do pré-aquecimento. Topo em SQL I e II soldado dos dois lados sempre que possível; solda após TTAT obriga repetir o TTAT. Acessórios temporários cortados acima da chapa, esmerilhados e inspecionados (visual + PM). TTAT por procedimento, com registro contínuo. Esmerilhamento e martelamento (peening) por procedimento detalhado (Anexo A).",
+   "valores": [
+    {
+     "parametro": "Hidrogênio difusível (exceto arame sólido)",
+     "valor": "HDM ≤ 5 ml/100 g (≤ 8 ml/100 g para arame tubular autoprotegido, com cuidados)",
+     "item": "6.7",
+     "nota": "a extração do PDF mostra 'Sml' — leitura 5 ml; conferir"
+    },
+    {
+     "parametro": "Interpasse máximo (sem outro valor na WPS)",
+     "valor": "250 °C na borda do chanfro",
+     "item": "6.8"
+    },
+    {
+     "parametro": "Pré-aquecimento no reparo",
+     "valor": "≥ 50 °C acima do usado na solda original",
+     "item": "6.8"
+    },
+    {
+     "parametro": "Chanfro K e meio-V em categoria A — ângulo da face reta",
+     "valor": "≥ 10° (salvo UT comprovadamente capaz)",
+     "item": "6.9.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#chanfro-k"
+    },
+    {
+     "parametro": "Corte de acessório temporário",
+     "valor": "≥ 3 mm acima da chapa, depois esmerilhar",
+     "item": "6.9.2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#corte-acessorio"
+    },
+    {
+     "parametro": "TTAT obrigatório (SQL I/II, ou SQL III com Re > 400 MPa)",
+     "valor": "espessura nominal > 50 mm (salvo tenacidade comprovada como soldado)",
+     "item": "6.10",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "TTAT — diferença de temperatura no patamar",
+     "valor": "≤ 30 °C na área aquecida",
+     "item": "6.10"
+    },
+    {
+     "parametro": "Martelamento com agulhas — cobertura",
+     "valor": "≥ 200 %; sulco prévio ≈ 0,5 mm com esmeril de 6–8 mm (martelo simples) ou 10–12 mm (agulhas)",
+     "item": "Anexo A.2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#esmeril-profundidade"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Extensão de END e níveis de gatilho",
+   "item": "9.1–9.3, Tabela 9.1",
+   "texto": "Categoria de inspeção definida pelo projetista (N-004). A taxa de defeitos é registrada semanalmente por área de produção e método. Categoria A: visual, UT e PM em 100 % (filetes sem UT); categorias B, C e D com extensões menores (B: topo UT 50 %; C: 20 %; D: amostragem). Início da fabricação: UT e PM das categorias B e C em dobro. Em A e B: um filme em cada ponta de solda longitudinal de tubo; UT e RT não se sobrepõem (salvo UT 100 %); UT normalmente só a partir de 10 mm e RT até 40 mm; PM por fora e por dentro quando acessível. UT para trinca transversal em topo > 25 mm, em ≥ 5 % das soldas SAW/FCAW de categoria A e B.",
+   "valores": [
+    {
+     "parametro": "Espera para inspeção final/END",
+     "valor": "48 h após terminar (24 h para SMYS ≤ 355 MPa, ou ≤ 420 MPa com t < 40 mm, sem histórico de trinca retardada)",
+     "item": "9.1"
+    },
+    {
+     "parametro": "Gatilho 1 — taxa semanal de defeitos",
+     "valor": "> 10 % → END 100 % nas soldas envolvidas",
+     "item": "9.1, Tabela 9.1 nota 1"
+    },
+    {
+     "parametro": "Gatilho 2 — passo 1",
+     "valor": "> 5 % (PM > 1 %) → extensão em dobro; amostragem vira 20 %",
+     "item": "9.1"
+    },
+    {
+     "parametro": "Gatilho 2 — passo 2",
+     "valor": "> 5 % na extensão ampliada → 100 %",
+     "item": "9.1"
+    },
+    {
+     "parametro": "Redução da extensão para 50 %",
+     "valor": "taxa UT/RT < 2,0 % e PM < 0,2 % nos últimos 100 m de solda",
+     "item": "Tabela 9.1 nota 2"
+    },
+    {
+     "parametro": "Amostragem ('spot')",
+     "valor": "2 a 5 %",
+     "item": "Tabela 9.1"
+    },
+    {
+     "parametro": "RT com raios gama — sensibilidade",
+     "valor": "≤ 2 %",
+     "item": "9.5"
+    },
+    {
+     "parametro": "UT — investigar indicações",
+     "valor": "> 20 % da DAC; curva útil até cair a 25 % da altura de tela",
+     "item": "9.6",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "Bloco de referência UT — furo lateral",
+     "valor": "Ø 3 mm ± 0,2 (10–50 mm); Ø 6 mm ± 0,2 a partir de 100 mm; furos a t/2 e t/4",
+     "item": "Tabela 9.2",
+     "nota": "tabela do OCR incompleta — conferir faixas intermediárias",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/end-ultrassom.svg"
+   ]
+  },
+  {
+   "titulo": "Critérios de aceitação — visual e PM",
+   "item": "9.8, Tabela 9.3",
+   "texto": "Trincas nunca. Falta de fusão/penetração inaceitável em A e B; em C e D (solda de um lado só) até t/2 e 10 mm. Porosidade superficial inaceitável em A/B. Indicação linear em PM/LP (comprimento > 3 × largura e > 1,5 mm) não é aceita: esmerilhar e reexaminar.",
+   "valores": [
+    {
+     "parametro": "Mordedura — categorias A e B / C e D",
+     "valor": "≤ 0,5 mm / ≤ 0,75 mm (contínua não permitida)",
+     "item": "Tabela 9.3",
+     "nota": "colunas do OCR; conferir",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#mordedura"
+    },
+    {
+     "parametro": "Porosidade superficial (C e D)",
+     "valor": "soma dos diâmetros ≤ 15 mm em área 10 × 150 mm; poro isolado ≤ t/4 ou 4 mm",
+     "item": "Tabela 9.3",
+     "cota": "esquemas/solda-estrutural-aceitacao-visual.svg#poro"
+    },
+    {
+     "parametro": "Raiz côncava",
+     "valor": "≤ 0,5 mm com transição suave",
+     "item": "Tabela 9.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#mordedura"
+    },
+    {
+     "parametro": "Reforço de topo C — t ≤ 10 / 10–25 / 25–50 / > 50 mm",
+     "valor": "2 / 3 / 4 / 5 mm",
+     "item": "Tabela 9.3, Fig. 3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#reforco-c"
+    },
+    {
+     "parametro": "Reforço de filete/penetração parcial C — a ≤ 10 / 10–15 / 15–25 / > 25 mm",
+     "valor": "2 / 3 / 4 / 5 mm",
+     "item": "Tabela 9.3, Fig. 4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#filete-c"
+    },
+    {
+     "parametro": "Simetria do filete (b − h) — a ≤ 6 / 6–13 / > 13 mm",
+     "valor": "3 / 5 / 8 mm",
+     "item": "Tabela 9.3, Fig. 5",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#filete-b"
+    },
+    {
+     "parametro": "Esmerilhamento de abertura de arco/remoção de acessório",
+     "valor": "≤ 7 % da espessura ou 3 mm",
+     "item": "Tabela 9.3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#corte-acessorio"
+    },
+    {
+     "parametro": "Junta cruciforme — excentricidade da chapa descontínua",
+     "valor": "≤ t/2, máx. 5 mm (t < 20 mm) ou 8 mm (t ≥ 20 mm)",
+     "item": "E.4.8 b)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#excentricidade-e"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Critérios de aceitação — RT e UT",
+   "item": "Tabelas 9.4 e 9.5",
+   "texto": "Primeira coluna = categoria A/B, segunda = C. Defeitos alinhados mais próximos que o maior deles contam como um só. No UT, comprimento pela queda de 6 dB; com acesso por um lado só, alturas de eco aceitas caem de 100 % para 50 % e de 50 % para 20 % da curva; defeito 'interno' está a mais de 6 mm da superfície.",
+   "valores": [
+    {
+     "parametro": "RT — poro isolado",
+     "valor": "t/4, máx. 6 mm / t/3, máx. 6 mm",
+     "item": "Tabela 9.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "RT — agrupamento: diâmetro do poro",
+     "valor": "3 mm / 4 mm",
+     "item": "Tabela 9.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "RT — porosidade espalhada (soma em 10 × 150 mm)",
+     "valor": "20 mm / 25 mm",
+     "item": "Tabela 9.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "RT — escória: largura / comprimento",
+     "valor": "t/4, máx. 6 mm e 2t, máx. 50 mm / t/3, máx. 6 mm e 4t, máx. 100 mm",
+     "item": "Tabela 9.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "RT — falta de fusão/penetração (comprimento)",
+     "valor": "t, máx. 25 mm / 2t, máx. 50 mm",
+     "item": "Tabela 9.4",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#t-chapa"
+    },
+    {
+     "parametro": "UT — tipo incerto: reparar se",
+     "valor": "comprimento > 10 mm e eco acima da curva de referência",
+     "item": "Tabela 9.5",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "UT — falta de fusão interna com eco > curva",
+     "valor": "t, máx. 25 mm / 2t, máx. 50 mm",
+     "item": "Tabela 9.5",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "UT — falta de fusão com eco entre 50 e 100 % da curva",
+     "valor": "2t, máx. 50 mm / 4t, máx. 100 mm",
+     "item": "Tabela 9.5",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    },
+    {
+     "parametro": "UT — escória com eco > curva",
+     "valor": "2t, máx. 50 mm / 4t, máx. 100 mm",
+     "item": "Tabela 9.5",
+     "cota": "esquemas/end-ultrassom.svg#espessura"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/end-ultrassom.svg"
+   ]
+  },
+  {
+   "titulo": "Reparo",
+   "item": "10",
+   "texto": "Trincas só se reparam depois de achada a causa (cratera pode ser esmerilhada e ressoldada). Defeito removido só por esmerilhamento: superfície suave e espessura restante medida. Antes de ressoldar, defeito totalmente removido e confirmado por PM/LP; repetir TTAT se a solda original tinha. Esmerilhamento de pé para fadiga (Anexo A.1): abaixo da superfície, marcas perpendiculares ao cordão, 100 % visual e PM.",
+   "valores": [
+    {
+     "parametro": "Escavação de reparo — comprimento mínimo",
+     "valor": "50 mm (medido na profundidade do defeito)",
+     "item": "10.3.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#escavacao"
+    },
+    {
+     "parametro": "Defeitos próximos reparados como um só",
+     "valor": "espaçamento < 100 mm",
+     "item": "10.3.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#escavacao"
+    },
+    {
+     "parametro": "END após reparo",
+     "valor": "área reparada + ≥ 100 mm de cada lado",
+     "item": "10.3.1",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#faixa-end"
+    },
+    {
+     "parametro": "Reparos no mesmo local",
+     "valor": "no máximo 2",
+     "item": "10.3.1"
+    },
+    {
+     "parametro": "Esmerilhamento do pé — profundidade",
+     "valor": "≥ 0,5 mm abaixo do fundo da mordedura visível",
+     "item": "Anexo A.1 nota 2",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#esmeril-profundidade"
+    },
+    {
+     "parametro": "Esmerilhamento do pé — raio mínimo",
+     "valor": "10 mm",
+     "item": "Anexo A.1 nota 3",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#raio-pe"
+    },
+    {
+     "parametro": "Esmerilhamento — aprofundamento máximo (T2/T4)",
+     "valor": "2 mm ou 0,05 × espessura (o menor)",
+     "item": "Anexo A.1",
+     "nota": "lido da figura",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#esmeril-profundidade"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg"
+   ]
+  },
+  {
+   "titulo": "Tolerâncias de fabricação — tubos soldados",
+   "item": "Anexo E (E.4, E.5.3, E.5.7)",
+   "texto": "Tolerâncias valem para a estrutura pronta e não podem se acumular; vale a mais restrita em caso de conflito. Sistema de referência topográfico amarrado ao grid da plataforma (norte positivo para o norte da plataforma ou proa); temperatura de referência +20 °C; responsável pelo controle dimensional com ≥ 5 anos de experiência. Para tubos soldados (não sem costura):",
+   "valores": [
+    {
+     "parametro": "Sistema de referência topográfico",
+     "valor": "±3 mm (seções/estrutura completa)",
+     "item": "E.4.6.1"
+    },
+    {
+     "parametro": "Circunferência externa — junto às juntas (zona A, ±610 mm)",
+     "valor": "± espessura nominal (fração conforme o texto) ou ±10 mm, o menor; +50 % no resto do tubo",
+     "item": "E.5.3 a)",
+     "nota": "a extração do PDF omitiu a fração da espessura — conferir",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#zona-a"
+    },
+    {
+     "parametro": "Ovalização (Dmáx − Dmín)",
+     "valor": "≤ 1 % do DE nominal ou 8 mm (o menor)",
+     "item": "E.5.3 b)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#ovalizacao"
+    },
+    {
+     "parametro": "Circularidade (raio real − médio)",
+     "valor": "≤ 0,25 % do DE",
+     "item": "E.5.3 c)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#ovalizacao"
+    },
+    {
+     "parametro": "Retilineidade",
+     "valor": "3 mm em qualquer 3 m; 0,001 × L, máx. 10 mm até 12 m e 12 mm acima",
+     "item": "E.5.3 d)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#retilineidade"
+    },
+    {
+     "parametro": "Comprimento",
+     "valor": "+25 mm (pontas sem chanfro); ±5 mm (chanfradas)",
+     "item": "E.5.3 e)",
+     "cota": "esquemas/tolerancias-fabricacao-estrutural-estacas.svg#comprimento"
+    },
+    {
+     "parametro": "Esquadro da ponta",
+     "valor": "5 mm (sem chanfro); 3 mm (chanfrada)",
+     "item": "E.5.3 f)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#esquadro-ponta"
+    },
+    {
+     "parametro": "Ovalização local (arco de 20°)",
+     "valor": "≤ 0,002 × DE",
+     "item": "E.5.3 g)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#ovalizacao"
+    },
+    {
+     "parametro": "Retilineidade local da chapa (L = 3 m; DE > 2000 mm ou D/t > 65)",
+     "valor": "≤ 20 % da espessura",
+     "item": "E.5.3 h)",
+     "cota": "esquemas/solda-estrutural-norsok-fabricacao.svg#retilineidade"
+    },
+    {
+     "parametro": "Nó tubular — eixo do stub / posição no encontro",
+     "valor": "±0,2° do ângulo de projeto; ±6 mm",
+     "item": "E.5.7",
+     "cota": "esquemas/tolerancias-fabricacao-estrutural-no-tubular.svg#stub"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-estrutural-norsok-fabricacao.svg",
+    "esquemas/tolerancias-fabricacao-estrutural-no-tubular.svg"
+   ]
+  }
+ ]
+}

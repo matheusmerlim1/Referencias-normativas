@@ -1,0 +1,217 @@
+{
+ "id": "NORSOK-N-001",
+ "titulo": "NORSOK N-001 (Ed. 5 (ver o PDF)) — Integridade de estruturas offshore",
+ "secoes": [
+  {
+   "titulo": "Escopo e princípios gerais",
+   "item": "1, 4",
+   "texto": "Princípios para projeto, avaliação e verificação de estruturas portantes e sistemas marítimos de instalações de petróleo, fixas ou flutuantes, de aço, concreto, alumínio etc.: subestruturas, topsides, cascos, fundações, amarração, equipamentos submarinos, pedestais de guindaste, acomodações, helideques, MSF e baleeiras — da construção (fabricação, transporte, instalação) à operação e ao descomissionamento. Exige documento de premissas de projeto, responsável técnico com experiência, análise de risco e avaliação de robustez (dano local não pode ter consequência inaceitável). Instalação existente é reavaliada após dano/degradação, extensão de vida ou mudanças (lotação, cargas, ambiente, recalque/socavação, borda livre insuficiente), pela N-006.",
+   "valores": [],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  },
+  {
+   "titulo": "Verificação",
+   "item": "5.2",
+   "texto": "A verificação é responsabilidade do operador e não pode ser delegada a quem fez o trabalho; independência organizacional entre projeto e verificação, com cálculos independentes (de preferência com outro programa e modelo próprio) para partes importantes. No projeto, checar especificações, qualificação, cargas, cargas acidentais versus análise de risco, validação de software, simplificações conservadoras, contorno, metoceano, desenhos x cálculos, corrosão. Na fabricação/instalação, procedimentos, qualificação, dimensões, tolerâncias, operações de load-out/transporte/içamento e desvios. Unidades móveis podem usar certificados de bandeira/classe, conferindo exigências nacionais mais restritivas.",
+   "valores": [],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  },
+  {
+   "titulo": "Fatores parciais de ação",
+   "item": "6.2, Tabela 1",
+   "texto": "Fatores por estado-limite para ações permanentes (G), variáveis (Q), ambientais (E) e deformações impostas (D, só concreto). Onde for mais desfavorável, usar 1,0 para G e Q. Sismo entra como ação ambiental. Peso do solo com fator 1,0.",
+   "valores": [
+    {
+     "parametro": "ELU combinação a — G / Q / E / D",
+     "valor": "1,3 / 1,3 / 0,7 / 1,0",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "ELU combinação b — G / Q / E / D",
+     "valor": "1,0 / 1,0 / 1,3 / 1,0",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "ELS, ELF e ELA — todos os fatores",
+     "valor": "1,0",
+     "item": "Tabela 1"
+    },
+    {
+     "parametro": "ELA — probabilidade anual das ações",
+     "valor": "10⁻⁴ (efeito anormal); ambiental 10⁻² no estado danificado",
+     "item": "Tabela 1 notas b, c"
+    },
+    {
+     "parametro": "Pressão hidrostática externa (ELU a, G)",
+     "valor": "pode cair para 1,2 se calculada com precisão normal (1,3 se nível d'água incerto ou 2ª ordem importante)",
+     "item": "6.2.2"
+    },
+    {
+     "parametro": "Onda, corrente e vento em instalação desabitada na tormenta (ELU b)",
+     "valor": "1,15 em vez de 1,3, com probabilidade de pessoas a bordo < 10⁻⁴/ano",
+     "item": "6.2.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  },
+  {
+   "titulo": "Considerações especiais de ações",
+   "item": "6.4",
+   "texto": "O topside deve ter folga acima da crista da onda de projeto (ISO 19901-1); sem folga, projetar para onda e corrente e verificar impacto, de preferência com ensaio em modelo. Considerar fadiga do topside por interação com subestrutura, movimentos do flutuante e slamming (flare, torre, pontes, pedestais). Peso e CG controlados em todas as fases (ISO 19901-5); prova de inclinação após completar o topside (antes do reboque) e após grandes conversões; prova de deslocamento após conversões offshore. Limitar e documentar amarração de embarcações à instalação. Considerar incêndio, explosão, impacto, alagamento e perda de aproamento; ringing/springing em TLP e gravidade.",
+   "valores": [
+    {
+     "parametro": "Folga do convés",
+     "valor": "acima da crista da onda de projeto (senão, projetar para a carga de onda)",
+     "item": "6.4.1",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#folga-conves"
+    }
+   ],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  },
+  {
+   "titulo": "Estados-limite e fatores de material",
+   "item": "7.1–7.2.4, Tabela 2",
+   "texto": "Projeto por estados-limite (ISO 19900), com comportamento dúctil, caminho de carga claro, acesso para inspeção e reparo; tensões admissíveis só se provadamente a favor da segurança. Fadiga por curvas S-N com resistência característica no fractil de 2,3 %. ELS: flechas, vibrações e deformações definidas nas premissas; sem elas, valem os limites da Tabela 2 (fator de material 1,0). δmáx = δ1 + δ2 − δ0.",
+   "valores": [
+    {
+     "parametro": "Fator de material ELU — aço / alumínio",
+     "valor": "1,15 / 1,2",
+     "item": "7.2.3"
+    },
+    {
+     "parametro": "Fator de material ELU — concreto armado / armadura e protensão",
+     "valor": "1,25 / 1,15",
+     "item": "7.2.3"
+    },
+    {
+     "parametro": "Fator de material — geotecnia / estacas e âncoras (grupo)",
+     "valor": "≥ 1,25 / 1,3",
+     "item": "7.2.3"
+    },
+    {
+     "parametro": "Flecha de viga de convés — δmáx / δ2",
+     "valor": "L/200 / L/300",
+     "item": "Tabela 2",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#flecha-max"
+    },
+    {
+     "parametro": "Flecha de viga com acabamento frágil ou divisórias rígidas — δmáx / δ2",
+     "valor": "L/250 / L/350",
+     "item": "Tabela 2",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#flecha-variavel"
+    },
+    {
+     "parametro": "Vão L de balanço",
+     "valor": "2 × comprimento em balanço",
+     "item": "Tabela 2",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#vao-l"
+    }
+   ],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  },
+  {
+   "titulo": "Fadiga (DFF) e zona de respingo",
+   "item": "7.2.5, Tabela 3",
+   "texto": "Fatores de fadiga de projeto (DFF) mínimos conforme consequência do dano e acesso para inspeção/reparo (programa da N-005). 'Consequência substancial' = risco à vida, poluição significativa ou grande perda financeira. Unidade móvel com docagem a cada 5 anos pode ser toda tratada como acima da zona de respingo.",
+   "valores": [
+    {
+     "parametro": "DFF — consequência substancial: sem acesso ou zona de respingo / abaixo da zona / acima ou interno",
+     "valor": "10 / 3 / 2",
+     "item": "Tabela 3",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#zona-respingo"
+    },
+    {
+     "parametro": "DFF — sem consequência substancial (mesmas colunas)",
+     "valor": "3 / 2 / 1",
+     "item": "Tabela 3",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#zona-respingo"
+    },
+    {
+     "parametro": "Zona de respingo de estrutura fixa — limite inferior",
+     "valor": "4 m abaixo da maré mais baixa",
+     "item": "7.2.5",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#respingo-abaixo"
+    },
+    {
+     "parametro": "Zona de respingo de estrutura fixa — limite superior",
+     "valor": "5 m acima da maré mais alta",
+     "item": "7.2.5",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#respingo-acima"
+    }
+   ],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  },
+  {
+   "titulo": "Estado-limite acidental (ALS)",
+   "item": "7.2.6",
+   "texto": "Fator de material 1,0. Passo 1: a estrutura resiste às ações acidentais definidas. Passo 2: após o dano local, resiste às condições ambientais sem colapso extenso, deriva, emborcamento, naufrágio ou grande dano ambiental. Pode ser dispensado se o colapso total não trouxer risco à vida, poluição significativa nem grande perda financeira (ex.: boias de carregamento, flare isolado, instalações submarinas).",
+   "valores": [],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  },
+  {
+   "titulo": "Materiais, corrosão, alumínio e concreto",
+   "item": "7.3–7.8, Tabela 4",
+   "texto": "Seleção de material pela M-001; corrosão pela M-001/M-501/M-503, com atenção a tanques de lastro e de óleo em unidades móveis. Monitoração pela N-005 e resumo DFI pela Z-001. Aço pela N-004 e M-101/M-120; alumínio pela EN 1999 (sem rótulas plásticas junto a soldas) com fatores desta norma e fabricação pela M-102; concreto pela ISO 19903 e NS 3473. Categorias de inspeção de soldas de alumínio (Tabela 4): consequência substancial A (fadiga alta) / B (tração alta) / C (tração baixa); com reserva B/C/D; não substancial C/D/D.",
+   "valores": [
+    {
+     "parametro": "Alta utilização à fadiga (Tabela 4)",
+     "valor": "vida calculada < 3 × vida requerida (vida de projeto × DFF)",
+     "item": "Tabela 4 nota c"
+    },
+    {
+     "parametro": "Tensão de tração alta (Tabela 4)",
+     "valor": "> 0,75 da tensão de cálculo (ELU)",
+     "item": "Tabela 4 nota d"
+    }
+   ],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  },
+  {
+   "titulo": "Solo, estabilidade, ancoragem e operações marítimas",
+   "item": "7.9–7.12",
+   "texto": "Investigação de solo por toda a profundidade e área afetadas (ISO 19901-4, NORSOK G-001), avaliando gás raso; estabilidade de talude global e local. Compartimentação, estabilidade e borda livre pelo código MODU; FPSO/FSO com proteção contra poluição (MEPC.139(53)) e casco duplo em todo o comprimento dos tanques na plataforma continental norueguesa; lastro protegido de vazamento de óleo. Ancoragem pela ISO 19901-7, com análise dinâmica; catenária intacta = ELU; no ELA, falha de 1–2 linhas. Operações marítimas pelo vistoriador de garantia ou regras DNV.",
+   "valores": [
+    {
+     "parametro": "Colisão — embarcação à deriva que permite usar a extensão de dano do regulamento",
+     "valor": "deslocamento ≤ 5 000 t",
+     "item": "7.10 d)"
+    },
+    {
+     "parametro": "Parede de concreto junto ao mar (falha com consequência grave)",
+     "valor": "Δp ≥ 1,0 MPa (no ELA) e espessura ≥ 0,5 m",
+     "item": "7.10 e)",
+     "cota": "esquemas/estrutura-offshore-integridade.svg#parede-concreto"
+    },
+    {
+     "parametro": "Ancoragem — ELA com falha de linhas",
+     "valor": "probabilidade anual 10⁻⁴ ou ≥ 2 linhas rompidas; ambiente 10⁻² (10⁻¹ no geotécnico com 2 linhas, fator de material 1,25)",
+     "item": "7.11"
+    },
+    {
+     "parametro": "Amarras com mais de 20 anos sem análise de fadiga",
+     "valor": "inspeção anual por partículas magnéticas",
+     "item": "7.11"
+    }
+   ],
+   "figuras": [
+    "esquemas/estrutura-offshore-integridade.svg"
+   ]
+  }
+ ]
+}

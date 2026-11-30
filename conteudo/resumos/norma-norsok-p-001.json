@@ -1,0 +1,384 @@
+{
+ "id": "NORSOK-P-001",
+ "titulo": "NORSOK P-001 (Ed. 5 (ver o PDF)) — Projeto de processo (pressão/temperatura de projeto, dimensionamento de linhas, isolamento)",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1, 3.1",
+   "texto": "Critérios para tubulação e equipamentos de processo do topside de instalações de produção offshore: pressão e temperatura de projeto, proteção secundária de pressão por sistema instrumentado, dimensionamento de linhas, isolamento de sistemas e equipamentos, isolamento térmico e traço de aquecimento. Vale para processo, suporte ao processo e utilidades. Define pressão máxima de operação (inclui partida, parada e distúrbios), settle-out (equilíbrio após parada do compressor) e shut-in (vazão nula, saída bloqueada).",
+   "valores": [],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  },
+  {
+   "titulo": "Pressão de projeto",
+   "item": "4.2, Tabela 1, Figura 1",
+   "texto": "Ordem crescente: operação estável → máxima de operação → alarme de alta → trip de alta → ajuste da PSV (≤ pressão de projeto). A margem entre trip e ajuste da PSV evita abertura indevida (sem trip, a margem vale entre a máxima de operação e o ajuste). Em vasos depuradores e resfriadores da sucção de compressor, a máxima de operação é o settle-out com os trips de sucção e descarga. Disco de ruptura com margem contra ruptura indevida e para garantir a proteção. Evitar pressão de projeto maior que o necessário (afeta material e classe); sistemas com pressões parecidas devem ter a mesma pressão de projeto. Vácuo pleno ou quebra-vácuo onde resfriamento, condensação, drenagem ou bombeamento puderem baixar a pressão.",
+   "valores": [
+    {
+     "parametro": "Margem mínima trip de alta → ajuste da PSV — trip de 0 a 35 barg",
+     "valor": "3,5 bar",
+     "item": "Tabela 1",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#margem-psv"
+    },
+    {
+     "parametro": "Margem mínima trip de alta → ajuste da PSV — trip acima de 35 barg",
+     "valor": "10 % do ajuste da PSV",
+     "item": "Tabela 1",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#margem-psv"
+    },
+    {
+     "parametro": "Shut-in de compressor centrífugo (sem dado preciso)",
+     "valor": "sucção máx. de operação + 1,3 × diferencial normal",
+     "item": "4.2.1"
+    },
+    {
+     "parametro": "Shut-in de bomba centrífuga (sem dado preciso)",
+     "valor": "sucção na condição de alívio + 1,25 × diferencial normal",
+     "item": "4.2.1"
+    },
+    {
+     "parametro": "Tanque atmosférico — projeto mínimo",
+     "valor": "cheio até o ponto mais alto do ladrão + 0,07 bar (ou suspiro cheio até o pescoço de ganso se o ladrão puder bloquear)",
+     "item": "4.2.1"
+    },
+    {
+     "parametro": "Vaso de knock-out do flare",
+     "valor": "pressão de projeto pode ser igual à máxima de operação (com margem de incerteza)",
+     "item": "4.2.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  },
+  {
+   "titulo": "Temperatura de projeto",
+   "item": "4.3",
+   "texto": "Se a máxima de operação é conhecida com precisão (ex.: temperatura do reservatório na chegada), usá-la sem margem. Trip de alta temperatura (ISO 10418/RP 14C) pode limitar a máxima. Vasos e instrumentos sujeitos a vaporização (steam-out) projetados para essa temperatura. Trocadores: os dois lados com a mesma máxima, a do fluido mais quente. Retorno de água do mar calculado na vazão mínima (água mais fria, trocador limpo). A mínima de projeto é a mais severa entre operação, ambiente e despressurização (com transferência de calor fluido–parede e partindo da PSV após resfriar ao ambiente); pode ser limitada iniciando a despressurização mais quente ou retardando a partida, com aprovação.",
+   "valores": [
+    {
+     "parametro": "Margem na máxima de projeto (sem cálculo preciso)",
+     "valor": "operação + 30 °C",
+     "item": "4.3.1.1"
+    },
+    {
+     "parametro": "Equipamento à temperatura ambiente (Mar do Norte)",
+     "valor": "50 °C (água do mar: menos, se calculado)",
+     "item": "4.3.1.1, 4.3.1.2"
+    },
+    {
+     "parametro": "Descarga de compressor — máxima de operação sem curva",
+     "valor": "+15 °C sobre o ponto de projeto",
+     "item": "4.3.1.3"
+    },
+    {
+     "parametro": "Descarga de compressor — máxima de projeto",
+     "valor": "máxima de operação + 15 °C + 10 °C",
+     "item": "4.3.1.3"
+    },
+    {
+     "parametro": "Mínima de projeto — margem sobre operação e despressurização",
+     "valor": "5 °C",
+     "item": "4.3.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  },
+  {
+   "titulo": "Proteção secundária instrumentada (HIPPS)",
+   "item": "5",
+   "texto": "PSV mecânica é a solução preferida. Sistema instrumentado só para: substituir PSV na proteção de duto (quebra de especificação a jusante da válvula do riser, com PSV se o vazamento pelas válvulas for crítico); reduzir a vazão de alívio evitando queima simultânea de trens paralelos; reduzir a vazão de alívio quando várias alimentações entram no mesmo equipamento (dimensionar para a falha da maior alimentação, dentro da pressão de projeto do flare e da radiação da RP 521). Projeto pela IEC 61508/61511 (guia OLF 070), considerando erosão, hidrato, viscosidade, parafina, falhas de modo comum e golpe de aríete.",
+   "valores": [
+    {
+     "parametro": "Intervalo de teste funcional",
+     "valor": "no mínimo anual; se precisar de teste mais frequente que trimestral, o sistema não é robusto",
+     "item": "5.2"
+    },
+    {
+     "parametro": "Teste de vazamento das válvulas (quando crítico)",
+     "valor": "anual",
+     "item": "5.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  },
+  {
+   "titulo": "Dimensionamento — geral e líquidos",
+   "item": "6.1, 6.2, Tabela 2",
+   "texto": "Considerar capacidade, forças do escoamento, ruído/vibração, golpe, erosão/corrosão/cavitação, golfadas e acúmulo de areia; em modificações pode-se aceitar mais velocidade se a integridade for demonstrada. Dimensionar em geral pela ISO 13703. Tubing só para ar, óleo hidráulico e fluidos não combustíveis/não perigosos. Ladrão de tanque atmosférico ≥ maior entrada. Sucção de bomba pelo NPSH; linha de entrada de válvula de controle mantém líquido monofásico.",
+   "valores": [
+    {
+     "parametro": "Diâmetro mínimo geral (processo, suporte e utilidades)",
+     "valor": "DN 50 (2 in), salvo menor protegido/apoiado",
+     "item": "6.1",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Coletor de esgoto e dreno aberto / subcoletor — mínimo",
+     "valor": "DN 100 (4 in) / DN 80 (3 in)",
+     "item": "6.1",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#coletor-dreno"
+    },
+    {
+     "parametro": "Rugosidade — aço-carbono novo / corroído",
+     "valor": "0,05 mm / 0,5 mm",
+     "item": "6.1",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#rugosidade"
+    },
+    {
+     "parametro": "Rugosidade — inox, titânio, CuNi / PRFV / PE e PVC",
+     "valor": "0,05 mm / 0,02 mm / 0,005 mm",
+     "item": "6.1",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#rugosidade"
+    },
+    {
+     "parametro": "Rugosidade — mangueira flexível com carcaça de aço (estimativa)",
+     "valor": "DI/20 mm (DI em polegadas); 0,005 mm com revestimento plástico",
+     "item": "6.1 nota",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#rugosidade"
+    },
+    {
+     "parametro": "Velocidade máx. — líquidos (aço-carbono / CuNi / PRFV)",
+     "valor": "6 / 3 / 6 m/s (inox e titânio: limitado pelo sistema; 7 m/s como partida)",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "Velocidade máx. — líquido com areia (CS / inox-Ti / PRFV)",
+     "valor": "5 / 7 / 6 m/s",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "Velocidade máx. — água do mar não tratada (CS / inox-Ti / CuNi / PRFV)",
+     "valor": "3 / 7 / 3 / 6 m/s",
+     "item": "Tabela 2"
+    },
+    {
+     "parametro": "CuNi — velocidade mínima",
+     "valor": "1,0 m/s",
+     "item": "Tabela 2 nota c"
+    },
+    {
+     "parametro": "Sucção de bomba centrífuga — perda de carga máx.",
+     "valor": "0,25 bar/100 m (sub-resfriado, ≥ 15 °C abaixo da ebulição); 0,05 bar/100 m (em ebulição)",
+     "item": "6.2.2"
+    },
+    {
+     "parametro": "Descarga de bomba — perda de carga orientativa",
+     "valor": "até 0,9 bar/100 m",
+     "item": "6.2.2"
+    },
+    {
+     "parametro": "Água de incêndio a montante dos skids de dilúvio",
+     "valor": "≤ 10 m/s (mais, se as reações forem aceitáveis)",
+     "item": "6.2.6"
+    },
+    {
+     "parametro": "Água oleosa (preservar gotas)",
+     "valor": "≤ 3 m/s",
+     "item": "6.2.7"
+    }
+   ],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  },
+  {
+   "titulo": "Linhas por gravidade",
+   "item": "6.2.5, Tabela 3",
+   "texto": "Ladrões, drenos (sanitário, fechado, aberto) e linhas em que o líquido corre por gravidade. Em flutuantes, caimento conforme o trim previsto. Tubo cheio sem exigência de caimento: dimensionar pela carga estática e velocidades máximas. Tubo quase horizontal não cheio: capacidade pela Tabela 3 (Manning, enchimento de 75 %), com a entrada nos 10 primeiros diâmetros em um diâmetro acima e redução excêntrica. Linha vertical/caisson de descarte com número de Froude < 0,3, entrada tangencial inclinada e suspiro no topo (vazão de ar = vazão de líquido, perda ≤ 0,005 bar). Dreno de dilúvio vertical dimensionado com 50 % da carga disponível.",
+   "valores": [
+    {
+     "parametro": "Caimento mínimo (instalação fixa)",
+     "valor": "1:100 (com lama ou areia: 1:50)",
+     "item": "6.2.5",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#inclinacao"
+    },
+    {
+     "parametro": "Enchimento admitido no cálculo (Manning)",
+     "valor": "75 %",
+     "item": "Tabela 3 nota",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#enchimento"
+    },
+    {
+     "parametro": "Capacidade — DN 50 (2 in), caimento 1:50 / 1:100",
+     "valor": "3,7 / 2,6 m³/h",
+     "item": "Tabela 3",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Capacidade — DN 100 (4 in)",
+     "valor": "24 / 17 m³/h",
+     "item": "Tabela 3",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Capacidade — DN 150 (6 in)",
+     "valor": "70 / 49 m³/h",
+     "item": "Tabela 3",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Capacidade — DN 200 (8 in)",
+     "valor": "150 / 106 m³/h",
+     "item": "Tabela 3",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Capacidade — DN 250 (10 in)",
+     "valor": "271 / 192 m³/h",
+     "item": "Tabela 3",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Capacidade — DN 300 (12 in)",
+     "valor": "441 / 312 m³/h",
+     "item": "Tabela 3",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Capacidade — DN 350 (14 in)",
+     "valor": "665 / 471 m³/h",
+     "item": "Tabela 3",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Capacidade — DN 400 (16 in)",
+     "valor": "950 / 672 m³/h",
+     "item": "Tabela 3",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Trecho de entrada com diâmetro maior",
+     "valor": "primeiros 10 diâmetros",
+     "item": "6.2.5",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#entrada-ampliada"
+    },
+    {
+     "parametro": "Linha vertical por gravidade (caisson)",
+     "valor": "Froude = V/√(g·D) < 0,3",
+     "item": "6.2.5",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#caisson-d"
+    },
+    {
+     "parametro": "Suspiro da linha vertical — perda de carga",
+     "valor": "≤ 0,005 bar",
+     "item": "6.2.5",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#vent-caisson"
+    }
+   ],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  },
+  {
+   "titulo": "Gás, bifásico, flare e suspiro",
+   "item": "6.3–6.5, Tabela 4",
+   "texto": "Gás no ponto de orvalho ou com gotas é dimensionado como gás. Bifásico/multifásico: considerar golfadas, geometria, areia e material; manter velocidade suficiente para escoamento homogêneo quando a perda de carga permitir. Flare: considerar fadiga acústica (Δp relativo, temperatura, massa molar, diâmetro, espessura, vazão). Na PSV com saída mais rápida, ampliar logo após a válvula e checar contrapressão.",
+   "valores": [
+    {
+     "parametro": "Gás — velocidade máx. contra ruído",
+     "valor": "V = 175 × (1/ρ)^0,43 m/s, no máximo 60 m/s (anti-surge em distúrbio: constante 200)",
+     "item": "6.3.2"
+    },
+    {
+     "parametro": "Gás — perda de carga recomendada",
+     "valor": "0–35 barg: 0,001–0,11 bar/100 m; 35–138 barg: 0,11–0,27; > 138 barg: P/500 (P em bara)",
+     "item": "Tabela 4"
+    },
+    {
+     "parametro": "Bifásico — velocidade máx. (guia)",
+     "valor": "V = 183 × (1/ρmist)^0,5 m/s",
+     "item": "6.4"
+    },
+    {
+     "parametro": "Bifásico — não corrosivo / aço-carbono corrosivo",
+     "valor": "≤ 25 m/s (areia < 30 mg/l) / ≤ 10 m/s",
+     "item": "6.4"
+    },
+    {
+     "parametro": "Flare — critério de momento",
+     "valor": "ρV² < 200 000 kg/(m·s²)",
+     "item": "6.5.1"
+    },
+    {
+     "parametro": "Coletores e subcoletores de flare",
+     "valor": "≤ Mach 0,6",
+     "item": "6.5.2"
+    },
+    {
+     "parametro": "Saída de PSV até o 1º subcoletor / despressurização",
+     "valor": "< Mach 0,7",
+     "item": "6.5.3, 6.5.5"
+    },
+    {
+     "parametro": "Queima controlada (a jusante de válvula de controle)",
+     "valor": "≤ Mach 0,5",
+     "item": "6.5.4"
+    },
+    {
+     "parametro": "Linhas de suspiro — contrapressão máx.",
+     "valor": "0,07 barg",
+     "item": "6.5.7"
+    }
+   ],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  },
+  {
+   "titulo": "Isolamento de sistemas e conexões a flare, suspiro e dreno",
+   "item": "7, Anexo A",
+   "texto": "Nível de isolamento definido pelo risco da intervenção (entrada em equipamento, fluido, pressão, temperatura, volume, duração, frequência). Separação física (raquete, figura 8, carretel removido + flange cego) é o mais alto padrão; níveis em ordem: separação física com bloqueio duplo e dreno, com bloqueio simples e dreno, bloqueio duplo e dreno, bloqueio duplo, bloqueio simples. Válvula única só vale como bloqueio duplo se a vedação independe da pressão do sistema, tem dreno entre sedes e trava fechada. Vasos com entrada de pessoas: separação física em todos os bocais (inclusive PSV), junto ao bocal. Borboleta wafer com flange extra para tirar o carretel. Blowdown: BDV no ponto alto + orifício, com bloqueio para testar sem queimar e cuidado com baixa temperatura antes do orifício (creep-back). Suspiro de fonte perigosa ao sistema de suspiro atmosférico; não perigosa direto à atmosfera; ligação permanente a suspiro comum com bloqueio e orifício. Dreno fechado com bloqueio duplo; trecho até o tê no coletor com a pressão do sistema drenado. Suspiro no ponto alto e dreno no ponto baixo, com válvula e flange cego.",
+   "valores": [
+    {
+     "parametro": "Separação física de vaso com entrada de pessoas",
+     "valor": "em todos os bocais, o mais perto possível (normalmente no próprio bocal)",
+     "item": "7.1.2",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#raquete-bocal"
+    },
+    {
+     "parametro": "Conexão para limpeza química de trocador",
+     "valor": "mínimo DN 80 (3 in), sem exceder a linha; entre bocal e bloqueio",
+     "item": "7.2.4 c)",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    }
+   ],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  },
+  {
+   "titulo": "Isolamento térmico e traço de aquecimento",
+   "item": "8, Tabelas 5 e 6",
+   "texto": "Evitar isolamento (corrosão sob isolamento); quando necessário, pela R-004, S-001 e S-002. Traço de aquecimento onde houver hidrato ou solidificação: a montante de PSV e BDV, instrumentos e linhas de impulso, e contra aumento de viscosidade. Linhas de água com vazão contínua ou autodrenantes não precisam de proteção contra congelamento; com água parada, calcular o tempo até congelar.",
+   "valores": [
+    {
+     "parametro": "Traço de aquecimento — margem sobre hidrato/solidificação",
+     "valor": "≥ 5 °C",
+     "item": "8.2"
+    },
+    {
+     "parametro": "Vazão mínima contra congelamento (até 50 m, ambiente −10 °C) — linha < 3 in / ≥ 3 in",
+     "valor": "0,02 / 0,10 m³/h (proporcional acima de 50 m)",
+     "item": "Tabela 5",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    },
+    {
+     "parametro": "Água do mar parada (até −10 °C) — < 3 in / 3–10 in / > 10 in",
+     "valor": "traço + isolamento / só isolamento / nada",
+     "item": "Tabela 6",
+     "cota": "esquemas/processo-offshore-pressoes-linhas.svg#dn-min"
+    }
+   ],
+   "figuras": [
+    "esquemas/processo-offshore-pressoes-linhas.svg"
+   ]
+  }
+ ]
+}
