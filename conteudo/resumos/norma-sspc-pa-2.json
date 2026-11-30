@@ -1,0 +1,133 @@
+{
+ "id": "SSPC-PA-2",
+ "titulo": "SSPC-PA 2 (1º jun. 1996) — Medição de espessura seca com medidores magnéticos",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1–2",
+   "texto": "Procedimento para medir a espessura seca de revestimento não magnético sobre substrato magnético com medidores comerciais e para decidir se uma área extensa atende aos limites mínimo e máximo; complementa as instruções do fabricante. Leitura = um valor num ponto. Spot = média de pelo menos três leituras dentro de um círculo pequeno. Tipo 1 (arrancamento): ímã permanente puxado por mola calibrada — 1A 'banana' (braço basculante com mola helicoidal) e 1B 'lápis' (mola perpendicular à superfície); escala não linear. Tipo 2 (sonda de pressão constante): circuito eletrônico converte o sinal em espessura. Medidores de correntes parasitas ficam fora.",
+   "valores": [
+    {
+     "parametro": "Círculo do spot",
+     "valor": "Ø 1,5 in (4 cm)",
+     "item": "2.1.2",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#spot-diametro"
+    },
+    {
+     "parametro": "Leituras por spot",
+     "valor": "no mínimo 3 (descartar leitura anômala que não se repete)",
+     "item": "4.1.2",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#spot-diametro"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-espessura-pa2-medicao.svg"
+   ]
+  },
+  {
+   "titulo": "Calibração, verificação e medição",
+   "item": "4",
+   "texto": "Rugosidade, forma, espessura e composição do aço afetam a leitura: medir o aço nu (antes de pintar, mascarando pequenas áreas, ou removendo a tinta com removedor sem alterar o perfil) ou usar painéis de referência equivalentes, grandes o bastante para evitar efeito de borda. Tipo 1: calibrar com blocos de revestimento rastreáveis (não usar calços plásticos, salvo acordo das partes), verificar no início e no fim de cada turno e após queda; medir o aço nu em vários pontos (BMR) e subtrair da leitura. Tipo 2: calibrar conforme o fabricante e verificar com padrões ou calços no início e no fim do turno. Se a verificação do fim do turno falhar, todas as medições desde a anterior ficam suspeitas.",
+   "valores": [
+    {
+     "parametro": "Espessura do revestimento",
+     "valor": "leitura − leitura no metal base (BMR)",
+     "item": "4.2.6",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#espessura"
+    },
+    {
+     "parametro": "Leitura no metal base (BMR)",
+     "valor": "média de vários pontos no aço nu",
+     "item": "4.2.4",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#bmr"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-espessura-pa2-medicao.svg"
+   ]
+  },
+  {
+   "titulo": "Número de medições e aceitação",
+   "item": "5",
+   "texto": "Cinco spots ao acaso em cada área de controle de 10 m² (100 ft²); mais spots só por acordo. Estruturas pequenas: todas as áreas; médias: três áreas sorteadas; grandes: os primeiros 100 m² como as médias e mais uma área sorteada a cada 100 m² adicionais. A média dos 5 spots de cada área não pode ficar abaixo do mínimo nem acima do máximo especificado, e nenhum spot isolado pode sair da faixa de 80 % do mínimo a 120 % do máximo; se a média atende mas um spot não, fazem-se medições extras para delimitar a região não conforme. Deve-se especificar mínimo e máximo; sem máximo explícito, o valor dado é mínimo.",
+   "valores": [
+    {
+     "parametro": "Área de controle",
+     "valor": "10 m² (100 ft²), com 5 spots",
+     "item": "5.1"
+    },
+    {
+     "parametro": "Estrutura até 30 m² (300 ft²)",
+     "valor": "medir todas as áreas de 10 m²",
+     "item": "5.1.1"
+    },
+    {
+     "parametro": "Estrutura até 100 m² (1 000 ft²)",
+     "valor": "3 áreas de 10 m² sorteadas",
+     "item": "5.1.2"
+    },
+    {
+     "parametro": "Estrutura acima de 100 m²",
+     "valor": "os primeiros 100 m² como acima + 1 área de 10 m² por 100 m² adicionais",
+     "item": "5.1.3"
+    },
+    {
+     "parametro": "Spot isolado — limite inferior",
+     "valor": "≥ 80 % do mínimo especificado",
+     "item": "5.2.1",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#espessura"
+    },
+    {
+     "parametro": "Spot isolado — limite superior",
+     "valor": "≤ 120 % do máximo especificado",
+     "item": "5.2.2",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#espessura"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-espessura-pa2-medicao.svg"
+   ]
+  },
+  {
+   "titulo": "Exatidão do medidor",
+   "item": "6",
+   "texto": "Para se qualificar, o medidor precisa de exatidão mínima.",
+   "valores": [
+    {
+     "parametro": "Exatidão do medidor",
+     "valor": "±10 %; abaixo de 25 µm (1 mil), ±2,5 µm (0,1 mil)",
+     "item": "6.1",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#espessura"
+    }
+   ]
+  },
+  {
+   "titulo": "Fatores que afetam a medição (notas)",
+   "item": "8",
+   "texto": "O medidor só sente a distância da ponta ao aço. Rugosidade: leituras repetidas variam; não zerar Tipo 1 no aço nu. Película suja, pegajosa ou mole: limpar a ponta; película mole pode ser medida com um calço por cima (descontando-o). Aços de alta liga: recalibrar sobre o mesmo aço. Bordas, furos e cantos alteram a leitura. Outra massa de aço próxima afeta Tipo 2 antigos de ímã permanente. Curvatura: calibrar em superfície igualmente curva. Inclinação da sonda, campos magnéticos fortes (solda, linhas de energia), magnetismo residual, temperaturas extremas e vibração (Tipo 1) também interferem. Os 80 %/120 % absorvem a incerteza do medidor e dos padrões. Padrões NIST: placas de aço cromado de 2,86 × 2,86 cm.",
+   "valores": [
+    {
+     "parametro": "Distância mínima a bordas e furos",
+     "valor": "2,5 cm (1 in), salvo medidor verificado para isso",
+     "item": "8.7",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#distancia-borda"
+    },
+    {
+     "parametro": "Influência de outra massa de aço (Tipo 2 com ímã)",
+     "valor": "até 7,6 cm (3 in) do corpo do medidor",
+     "item": "8.8",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#massa-aco"
+    },
+    {
+     "parametro": "Placa-padrão NIST",
+     "valor": "2,86 cm × 2,86 cm (1,125 in × 1,125 in)",
+     "item": "8.15",
+     "cota": "esquemas/sspc-espessura-pa2-medicao.svg#padrao-lado"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-espessura-pa2-medicao.svg"
+   ]
+  }
+ ]
+}
