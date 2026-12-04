@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-E618",
+ "titulo": "ASTM E618-81 — Usinabilidade de metais ferrosos em torno automático (screw machine)",
+ "secoes": [
+  {
+   "titulo": "Princípio",
+   "item": "1, 4, 5",
+   "texto": "Mede o desempenho de usinagem de um metal ferroso pela MAIOR taxa de produção de peças de ensaio que um torno automático consegue manter por um tempo definido (vida média de 8 h da ferramenta de forma) sem sair dos limites de rugosidade e de dimensão — e pela velocidade de corte e avanço usados para isso. Ferramentas padronizadas em sequência fixa: brocas e ferramentas de forma cortam ao mesmo tempo. Velocidade e avanço variam de corrida para corrida. Só se comparam metais em condições que deem peças de mesma qualidade pelo mesmo tempo.",
+   "valores": [],
+   "figuras": ["esquemas/usinabilidade-torno-automatico-peca.svg"]
+  },
+  {
+   "titulo": "Termos",
+   "item": "3",
+   "texto": "Tempo de ciclo: segundos por peça, de avanço de barra a avanço de barra (ou de corte a corte), em operação contínua. Taxa horária calculada = 3 600 ÷ tempo de ciclo. Velocidade superficial = perímetro da barra original × rpm. Avanço = deslocamento da ferramenta ÷ voltas do fuso. Rugosidade de cada superfície = maior Ra lido em pelo menos quatro pontos igualmente espaçados na circunferência. Vida da ferramenta de forma = horas de máquina até o primeiro ponto em que a média de rugosidade ou de aumento de diâmetro passa do limite.",
+   "valores": [],
+   "figuras": ["esquemas/usinabilidade-torno-automatico-peca.svg"]
+  },
+  {
+   "titulo": "Equipamento e ferramentas",
+   "item": "6, 8.3–8.6",
+   "texto": "Torno automático de múltiplos fusos (ou de um fuso, com sequência alternativa) capaz de usinar barra redonda de aço de corte fácil, ligado ou de alta resistência em todos os fusos. Aço rápido sugerido: M7 nas brocas, M2 nas ferramentas de forma. Sequência: broca de centro (opcional); forma de desbaste + broca maior; forma de acabamento + 1ª broca menor; 2ª broca menor atravessando o corte; separação. Rugosímetro de apalpador (Ra, cutoff padronizado) e micrômetro.",
+   "valores": [
+    {"parametro": "Barra de ensaio (padrão)", "valor": "1 in de diâmetro", "item": "6.1.2, 7", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#D-barra"},
+    {"parametro": "Brocas", "valor": "duas de 3/8 in (9,52 mm) e uma de 5/8 in (15,88 mm); centro ≥ 3/4 in a 90°", "item": "6.2.1, 6.2.2", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#furo-maior"},
+    {"parametro": "Profundidade de cada furo de 3/8 in", "valor": "11/32 in (8,73 mm)", "item": "8.3.3, 8.3.4", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#furo-menor"},
+    {"parametro": "Ferramenta de forma de acabamento — largura mín.", "valor": "9/16 in (14,29 mm)", "item": "6.2.4", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#largura-forma"},
+    {"parametro": "Ø menor (forma de desbaste)", "valor": "0,615 a 0,620 in (15,62 a 15,75 mm)", "item": "8.4.1", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#D-desbaste"},
+    {"parametro": "Ø maior — desbastado / acabado (remove 0,030 in)", "valor": "0,900–0,905 in / 0,870–0,875 in (22,10–22,22 mm)", "item": "8.4.2", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#D-acabado"},
+    {"parametro": "Ferramenta de forma — ângulo de ataque efetivo / folga frontal / folga lateral (desbaste)", "valor": "10° / 5 a 12° / 2 a 4°", "item": "8.4.3", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#angulos-forma"},
+    {"parametro": "Ferramenta de forma — dureza mín.", "valor": "63 HRC", "item": "8.4.5"},
+    {"parametro": "Ângulo de ponta da broca — geral / inox e alta resistência", "valor": "118° / 135° (com ponta dividida)", "item": "8.6.2", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#ponta-broca"},
+    {"parametro": "Rugosímetro — cutoff / curso mín. do traço", "valor": "0,030 in (0,8 mm) / 0,150 in (3,81 mm)", "item": "6.3.1, 6.3.2", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#rugosidade"}
+   ],
+   "figuras": ["esquemas/usinabilidade-torno-automatico-peca.svg"]
+  },
+  {
+   "titulo": "Execução e limites",
+   "item": "9",
+   "texto": "Antes, ensaio de capacidade da máquina (Apêndice X1). Conjunto de amostras = uma peça de cada fuso numa volta do carro (ou 6 peças seguidas no torno de um fuso), tiradas a intervalos de no máximo 1 h; peças entre conjuntos são descartadas. Em cada peça, rugosidade em ≥ 4 pontos de cada superfície formada e diâmetro em 2 pontos a 90°. Não se reajustam as ferramentas durante o ensaio. Fluido de corte em abundância. Gasta-se de centenas a milhares de quilos de material.",
+   "valores": [
+    {"parametro": "Rugosidade máx. recomendada — superfície acabada / desbastada", "valor": "150 µin Ra / 300 µin Ra", "item": "9.7.1", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#rugosidade"},
+    {"parametro": "Aumento máx. de Ø — maior (acabado) / menor (desbaste)", "valor": "0,003 in (0,08 mm) / 0,005 in (0,13 mm)", "item": "9.7.2", "cota": "esquemas/usinabilidade-torno-automatico-peca.svg#D-acabado"},
+    {"parametro": "Intervalo máx. entre conjuntos de amostras", "valor": "1 h", "item": "9.4"},
+    {"parametro": "Vida média da ferramenta de forma no critério", "valor": "8 h", "item": "9.2"}
+   ],
+   "figuras": ["esquemas/usinabilidade-torno-automatico-peca.svg"]
+  }
+ ]
+}

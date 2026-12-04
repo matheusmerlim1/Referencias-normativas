@@ -1,0 +1,97 @@
+{
+ "id": "ASTM-F1852",
+ "titulo": "ASTM F1852-98 — Conjuntos parafuso/porca/arruela de controle de tração tipo \"twist-off\" (120/105 ksi)",
+ "secoes": [
+  {
+   "titulo": "Escopo e conceito",
+   "item": "1, 3",
+   "texto": "Conjunto (\"set\") de parafuso estrutural com ponta estriada além da rosca, porca e arruela. Aperta-se com chave elétrica de dois soquetes: o interno segura a ponta estriada e o externo gira a porca; quando o torque atinge o valor de projeto, a ponta se rompe na ranhura de cisalhamento e o parafuso fica com a tração mínima prevista. Cabeça redonda (botão/domo), sextavada pesada estrutural ou de desenho alternativo. Parafusos TC feitos e marcados pela A325 e com as dimensões desta norma são alternativa aceita. Uso em ligações pela especificação RCSC.",
+   "valores": [
+    {"parametro": "Faixa de diâmetro", "valor": "1/2 a 1 1/8 in", "item": "1.4", "cota": "esquemas/parafuso-tc-twist-off.svg#D"}
+   ],
+   "figuras": ["esquemas/parafuso-tc-twist-off.svg"]
+  },
+  {
+   "titulo": "Tipos, porcas e arruelas",
+   "item": "4, 6.6",
+   "texto": "Tipo 1 em aço carbono, carbono-boro ou liga; Tipo 3 em aço patinável. Cada conjunto = 1 parafuso, 1 porca sextavada pesada lubrificada e uma ou mais arruelas circulares temperadas F436, com acabamento compatível.",
+   "valores": [
+    {"parametro": "Porca — Tipo 1 sem revestimento", "valor": "A563 DH ou C, ou A194 2H", "item": "6.6.3"},
+    {"parametro": "Porca — Tipo 1 zincado mecânico", "valor": "A563 DH zincada", "item": "6.6.3"},
+    {"parametro": "Porca — Tipo 3", "valor": "A563 DH3 ou C3", "item": "6.6.3"},
+    {"parametro": "Arruela", "valor": "F436 Tipo 1 (ou Tipo 3 no patinável)", "item": "6.6.3"}
+   ],
+   "figuras": ["esquemas/parafusos-porcas-arruelas-arruela-f436.svg"]
+  },
+  {
+   "titulo": "Fabricação, revestimento e lubrificação",
+   "item": "6",
+   "texto": "Têmpera e revenimento (aço liga em óleo); rosca laminada. Zincagem só mecânica, em todos os componentes; galvanização a quente proibida. Toda porca vem lubrificada de fábrica (lubrificante limpo e seco ao tato) e NÃO se pode lubrificar mais nada, porque o tipo e a quantidade de lubrificante definem a tração obtida. Qualquer reprocessamento de um lote de componentes exige reensaio; reprocessar um lote montado é proibido.",
+   "valores": [
+    {"parametro": "Revenimento mín. — aço liga", "valor": "800 °F (425 °C)", "item": "6.1.2"},
+    {"parametro": "Zinco mecânico mín.", "valor": "B695 classe 50 tipo 1", "item": "6.3.1"},
+    {"parametro": "Galvanização a quente", "valor": "não permitida", "item": "6.3.2"}
+   ]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "7, Tabelas 1 e 2",
+   "texto": "Tipo 1 por uma de três composições (carbono, carbono-boro, liga); boro só é admitido no carbono-boro. Tipo 3 por uma das classes A a F, a critério do fabricante. Proibida adição intencional de bismuto, selênio, telúrio ou chumbo.",
+   "valores": [
+    {"parametro": "Carbono — Tipo 1 (corrida)", "valor": "0,30 a 0,52 %", "item": "Tabela 1"},
+    {"parametro": "Boro — carbono-boro (corrida)", "valor": "0,0005 a 0,003 %", "item": "Tabela 1"},
+    {"parametro": "Cromo — Tipo 3 classe A (corrida)", "valor": "0,45 a 0,65 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "8, Tabelas 3 e 4",
+   "texto": "Dureza pela Tabela 3 (mínimo só nos curtos). Parafusos com comprimento ≥ 3 D são ensaiados à tração em tamanho real (com cunha, F606) e à carga de prova; os de 2 D a 3 D podem ser, havendo equipamento; mais curtos que isso, não. Em conflito, a tração prevalece sobre dureza baixa.",
+   "valores": [
+    {"parametro": "Dureza — 1/2 a 1 in, comprimento < 3 D", "valor": "HRC 25–34 (HB 253–319)", "item": "Tabela 3", "cota": "esquemas/parafuso-tc-twist-off.svg#L"},
+    {"parametro": "Dureza — 1 1/8 in, comprimento < 3 D", "valor": "HRC 19–30 (HB 223–286)", "item": "Tabela 3", "cota": "esquemas/parafuso-tc-twist-off.svg#L"},
+    {"parametro": "Tração em tamanho real obrigatória", "valor": "comprimento ≥ 3 D (permitida ≥ 2 D)", "item": "8.2.1, 8.2.3", "cota": "esquemas/parafuso-tc-twist-off.svg#L"},
+    {"parametro": "Base de cálculo 1/2 a 1 in — tração / prova / prova alternativa", "valor": "120 000 / 85 000 / 92 000 psi", "item": "Tabela 4, nota B"},
+    {"parametro": "Base de cálculo 1 1/8 in — tração / prova / prova alternativa", "valor": "105 000 / 74 000 / 81 000 psi", "item": "Tabela 4, nota B"},
+    {"parametro": "Tração mín. — 3/4-10 UNC", "valor": "40 100 lbf (prova 28 400 lbf)", "item": "Tabela 4"},
+    {"parametro": "Tração mín. — 5/8-11 UNC", "valor": "27 100 lbf", "item": "Tabela 4", "nota": "Erro da norma: a área resistente impressa para 5/8 in é 0,266 in², mas 27 100 lbf / 120 000 psi = 0,226 in² (valor correto, o mesmo da A490)."}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Ensaio de tração do conjunto (lote montado)",
+   "item": "9, 14.4, Tabela 5",
+   "texto": "Monta-se o conjunto num medidor de tração calibrado, sem impedir a cabeça de girar, com arruelas espaçadoras sob a porca de modo que fiquem de 3 a 5 fios entre a face da porca e a cabeça. Dá-se um pré-aperto manual até a tração de assentamento e completa-se com a chave estriada até a ponta romper. A ruptura tem de ocorrer na ranhura de cisalhamento (falha na rosca reprova). A tração registrada após a ruptura tem de atingir o mínimo de aceitação, que é 5 % acima da tração mínima RCSC (70 % da resistência do A325).",
+   "valores": [
+    {"parametro": "Temperatura do ensaio", "valor": "50–90 °F (10–32 °C)", "item": "14.4.1"},
+    {"parametro": "Fios entre a face da porca e a cabeça", "valor": "3 a 5", "item": "14.4.3.2", "cota": "esquemas/parafuso-tc-twist-off.svg#fios-junta"},
+    {"parametro": "Tração de assentamento — 3/4 in / 1 in", "valor": "3–5 / 5–7 kips", "item": "14.4.3.3"},
+    {"parametro": "Tração mín. de aceitação — 3/4-10 UNC", "valor": "29 000 lb (RCSC 28 kips)", "item": "Tabela 5"},
+    {"parametro": "Tração mín. de aceitação — 7/8-9 / 1-8 UNC", "valor": "41 000 / 54 000 lb", "item": "Tabela 5"},
+    {"parametro": "Tração mín. de aceitação — 1 1/8-7 UNC", "valor": "59 000 lb", "item": "Tabela 5"},
+    {"parametro": "Local da ruptura da ponta", "valor": "na ranhura de cisalhamento", "item": "14.4.3.6", "cota": "esquemas/parafuso-tc-twist-off.svg#ranhura"},
+    {"parametro": "Calibração do medidor", "valor": "≥ 1 vez por ano; divisões de 1 000 lb", "item": "14.4.2"}
+   ],
+   "figuras": ["esquemas/parafuso-tc-twist-off.svg"]
+  },
+  {
+   "titulo": "Dimensões",
+   "item": "10, Fig. 1",
+   "texto": "Corpo e comprimento de rosca de parafuso sextavado pesado estrutural (ANSI B18.2.1); ponta estriada e cabeça redonda pelas dimensões da Fig. 1; qualquer cabeça tem de ter área de apoio e altura no mínimo iguais às da sextavada pesada. O comprimento pedido NÃO inclui a ponta estriada. Rosca UNC 2A (antes do zinco, quando a porca é sobremedida A563).",
+   "valores": [
+    {"parametro": "Comprimento nominal", "valor": "sob a cabeça até a ponta da rosca, sem a parte estriada", "item": "5.1.2", "cota": "esquemas/parafuso-tc-twist-off.svg#L"},
+    {"parametro": "Área de apoio e altura da cabeça redonda", "valor": "≥ as da sextavada pesada estrutural", "item": "10.1.3", "cota": "esquemas/parafuso-tc-twist-off.svg#cabeca"}
+   ],
+   "figuras": ["esquemas/parafuso-tc-twist-off.svg"]
+  },
+  {
+   "titulo": "Inspeção e marcação",
+   "item": "12, 13, 19",
+   "texto": "Inspeção visual de estouros na cabeça por lote (F788): na sextavada, estouro na face que avance até a coroa chanfrada ou até a face de apoio reprova. Amostragem de tração, prova e dureza pela F1470. Relatório por lote com corridas, ensaios, espessura de zinco e números de lote. Marcação no topo da cabeça: \"A325TC\" (Tipo 1, opcionalmente com três traços radiais a 120°) ou \"A325TC\" sublinhado (Tipo 3).",
+   "valores": [
+    {"parametro": "Marcação Tipo 1 / Tipo 3", "valor": "A325TC / A325TC sublinhado", "item": "19.2"}
+   ],
+   "figuras": ["esquemas/parafusos-porcas-arruelas-marcacao-classe.svg"]
+  }
+ ]
+}

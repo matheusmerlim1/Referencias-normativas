@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="Descontinuidades de superfície em parafusos e porcas — trinca de têmpera, estouro, costura, dobra, vazio e marca de ferramenta">
+<title>Descontinuidades de superfície em parafusos e porcas — trinca de têmpera, estouro, costura, dobra, vazio e marca de ferramenta (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .w{fill:#fff;stroke:#666;stroke-width:2}
+  .k{fill:none;stroke:#b03a2e;stroke-width:2.4}
+  .kf{fill:#b03a2e;fill-opacity:.55;stroke:#b03a2e;stroke-width:1}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Descontinuidades de superfície — onde ocorrem e o que se mede</text>
+
+<!-- parafuso -->
+<text class="b" x="300" y="62">parafuso / screw / estojo</text>
+<rect class="s" x="60" y="90" width="80" height="160"/>
+<rect class="s" x="140" y="140" width="380" height="60"/>
+<path class="e" d="M380,140 L388,200 M400,140 L408,200 M420,140 L428,200 M440,140 L448,200 M460,140 L468,200 M480,140 L488,200 M500,140 L508,200"/>
+<line class="c" x1="40" y1="170" x2="540" y2="170"/>
+<g id="cota-Dc" class="cota"><line class="e" x1="58" y1="90" x2="30" y2="90"/><line class="e" x1="58" y1="250" x2="30" y2="250"/><line class="d" x1="36" y1="90" x2="36" y2="250" marker-start="url(#a)" marker-end="url(#a)"/><text x="12" y="276">Dc (Ø cabeça/flange)</text></g>
+<path class="k" d="M60,110 L72,104 L64,98"/>
+<g id="cota-estouro" class="cota"><line class="d" x1="120" y1="72" x2="66" y2="100" marker-end="url(#a)"/><text x="124" y="76">estouro (largura)</text></g>
+<path class="k" d="M100,90 L110,130 L104,170"/>
+<g id="cota-trinca" class="cota"><line class="d" x1="210" y1="96" x2="112" y2="120" marker-end="url(#a)"/><text x="214" y="100">trinca de têmpera / forjamento</text></g>
+<line class="k" x1="200" y1="200" x2="330" y2="200"/>
+<g id="cota-costura" class="cota"><line class="d" x1="260" y1="250" x2="260" y2="204" marker-end="url(#a)"/><text x="200" y="268">costura (profundidade)</text></g>
+<path class="kf" d="M140,140 L150,140 L140,150 z"/>
+<g id="cota-dobra" class="cota"><line class="d" x1="190" y1="122" x2="148" y2="141" marker-end="url(#a)"/><text x="300" y="126">dobra no canto interno</text><line class="e" x1="190" y1="122" x2="298" y2="122"/></g>
+<ellipse class="kf" cx="140" cy="225" rx="4" ry="7"/>
+<g id="cota-vazio" class="cota"><line class="d" x1="200" y1="300" x2="144" y2="230" marker-end="url(#a)"/><text x="150" y="318">vazio na face de apoio (profundidade, área)</text></g>
+<path class="e" d="M60,240 L140,240 M60,232 L140,232"/>
+<g id="cota-marca-ferramenta" class="cota"><line class="d" x1="40" y1="350" x2="80" y2="240" marker-end="url(#a)"/><text x="20" y="368">marca de ferramenta (rugosidade)</text></g>
+
+<!-- porca -->
+<text class="b" x="620" y="62">porca (vista e corte)</text>
+<path class="s" d="M760,90 L830,130 L830,210 L760,250 L690,210 L690,130 z"/>
+<circle class="w" cx="760" cy="170" r="40"/>
+<path class="k" d="M830,150 L816,156 L830,164"/>
+<g id="cota-porca-estouro" class="cota"><line class="d" x1="900" y1="120" x2="828" y2="155" marker-end="url(#a)"/><text x="850" y="112">estouro</text></g>
+<line class="k" x1="700" y1="140" x2="726" y2="155"/>
+<g id="cota-porca-trinca" class="cota"><line class="d" x1="640" y1="110" x2="708" y2="144" marker-end="url(#a)"/><text x="590" y="100">trinca na face (largura)</text></g>
+<g id="cota-porca-D" class="cota"><line class="d" x1="722" y1="170" x2="798" y2="170" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="760" y="164">D</text></g>
+<rect class="s" x="690" y="300" width="60" height="70"/>
+<rect class="s" x="770" y="300" width="60" height="70"/>
+<path class="e" d="M750,306 L742,312 L750,318 L742,324 L750,330 L742,336 L750,342 L742,348 L750,354 L742,360 L750,366"/>
+<path class="e" d="M770,306 L778,312 L770,318 L778,324 L770,330 L778,336 L770,342 L778,348 L770,354 L778,360 L770,366"/>
+<line class="k" x1="830" y1="315" x2="830" y2="360"/>
+<g id="cota-porca-costura" class="cota"><line class="d" x1="880" y1="390" x2="832" y2="345" marker-end="url(#a)"/><text x="745" y="408">costura na face da chave</text></g>
+<path class="k" d="M744,312 L736,320"/>
+<g id="cota-porca-trava" class="cota"><line class="d" x1="660" y1="420" x2="737" y2="320" marker-end="url(#a)"/><text x="600" y="440">trinca no elemento de trava / rosca interna</text></g>
+<g id="cota-porca-face" class="cota"><line class="e" x1="690" y1="372" x2="690" y2="470"/><line class="e" x1="830" y1="372" x2="830" y2="470"/><line class="d" x1="690" y1="462" x2="830" y2="462" marker-start="url(#a)" marker-end="url(#a)"/><text x="840" y="468">face de apoio</text></g>
+
+<text class="n" x="20" y="490">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

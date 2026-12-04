@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="Ensaio de fragilização por hidrogênio — barra quadrada entalhada em flexão a 4 pontos">
+<title>Ensaio de fragilização por hidrogênio — barra quadrada entalhada em flexão a 4 pontos (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .p{fill:#fff;stroke:#666;stroke-width:2}
+  .k{fill:none;stroke:#b03a2e;stroke-width:2.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Fragilização por hidrogênio — barra quadrada entalhada, flexão a 4 pontos</text>
+
+<!-- barra em vista lateral -->
+<path class="s" d="M100,160 L460,160 L472,230 L478,230 L490,160 L850,160 L850,260 L100,260 z"/>
+<line class="c" x1="475" y1="120" x2="475" y2="300"/>
+<!-- pinos de carga (topo, internos) e apoio (base, externos) -->
+<circle class="p" cx="330" cy="148" r="12"/>
+<circle class="p" cx="620" cy="148" r="12"/>
+<circle class="p" cx="160" cy="272" r="12"/>
+<circle class="p" cx="790" cy="272" r="12"/>
+<g id="cota-carga" class="cota"><line class="d" x1="330" y1="80" x2="330" y2="134" marker-end="url(#a)"/><line class="d" x1="620" y1="80" x2="620" y2="134" marker-end="url(#a)"/><text class="m" x="475" y="74">carga em degraus (deslocamento controlado)</text></g>
+<g id="cota-apoios" class="cota"><line class="e" x1="160" y1="286" x2="160" y2="340"/><line class="e" x1="790" y1="286" x2="790" y2="340"/><line class="d" x1="160" y1="332" x2="790" y2="332" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="475" y="352">vão entre apoios externos</text></g>
+<g id="cota-entalhe" class="cota"><line class="e" x1="490" y1="230" x2="560" y2="230"/><line class="e" x1="850" y1="160" x2="890" y2="160"/><line class="d" x1="540" y1="160" x2="540" y2="230" marker-start="url(#a)" marker-end="url(#a)"/><text x="548" y="200">profundidade do entalhe</text></g>
+<g id="cota-raio" class="cota"><line class="d" x1="420" y1="300" x2="472" y2="234" marker-end="url(#a)"/><text x="330" y="316">raio no fundo do entalhe</text></g>
+<g id="cota-W" class="cota"><line class="e" x1="850" y1="260" x2="900" y2="260"/><line class="d" x1="884" y1="160" x2="884" y2="260" marker-start="url(#a)" marker-end="url(#a)"/><text x="892" y="215">W</text></g>
+<path class="k" d="M475,230 L475,246"/>
+<text class="n" x="486" y="252">trinca (início = queda de carga)</text>
+
+<!-- seção -->
+<text class="b" x="40" y="392">seção quadrada W × W</text>
+<rect class="s" x="230" y="372" width="50" height="50"/>
+<g id="cota-secao" class="cota"><line class="d" x1="230" y1="432" x2="280" y2="432" marker-start="url(#a)" marker-end="url(#a)"/><text x="290" y="436">W</text></g>
+<text x="380" y="392">CP revestido junto com o lote de fixadores;</text><text x="380" y="414">limiar comparado com a resistência do CP nu</text>
+
+<text class="n" x="20" y="452">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

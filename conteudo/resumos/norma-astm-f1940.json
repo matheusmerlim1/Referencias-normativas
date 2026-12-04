@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-F1940",
+ "titulo": "ASTM F1940-99 — Verificação do controle de processo contra fragilização por hidrogênio em fixadores revestidos",
+ "secoes": [
+  {
+   "titulo": "Escopo e princípio",
+   "item": "1, 4, 5",
+   "texto": "Ensaio para qualificar (e auditar periodicamente) um processo de banho ou revestimento quanto à fragilização por hidrogênio INTERNA (do processo, não do ambiente — esta fica com a F1624). Uma barra quadrada entalhada, temperada e com sensibilidade comprovada, passa pelo processo junto com os fixadores e é ensaiada em flexão a 4 pontos com carga em degraus sob deslocamento controlado (método F1624, ≤ 24 h). Flexão porque gera no entalhe tensão local até 2,3 vezes o escoamento — caso de fixador fletido na montagem. Se o limiar (carga no início da trinca, marcado por queda de 5 % da carga) passar de 75 % da resistência do CP nu, o processo é considerado não fragilizante para todos os lotes feitos no período.",
+   "valores": [
+    {"parametro": "Critério de aprovação do processo", "valor": "limiar ≥ 75 % NFS(B) F1624 (ou sem fratura retardada ≥ 12 h)", "item": "4.3, 10.1"},
+    {"parametro": "Início da trinca", "valor": "queda de carga de 5 % sob deslocamento constante", "item": "3.1.7, 9.2.3", "cota": "esquemas/fixador-hidrogenio-flexao-4-pontos.svg#carga"},
+    {"parametro": "Peça real duvidosa (F1624)", "valor": "limiar ≥ 90 % da resistência à flexão do fixador", "item": "10.2"}
+   ],
+   "figuras": ["esquemas/fixador-hidrogenio-flexao-4-pontos.svg"]
+  },
+  {
+   "titulo": "Corpo de prova 0.4W-SqB(B)",
+   "item": "8, Fig. 1, Tabela 1",
+   "texto": "Barra quadrada com entalhe de 0,4 W (forma da F519 tipo 1e, com raio maior para acomodar revestimentos), entalhe na orientação LS. Dimensões finais feitas depois de temperar; lado retificado com baixa tensão; entalhe desbastado por eletroerosão a fio e retificado até a profundidade final; nenhuma limpeza química ou mecânica depois da usinagem, nem desempeno após o tratamento. Protegido contra corrosão até o banho. Lote = mesma corrida, orientação e tratamento.",
+   "valores": [
+    {"parametro": "Profundidade do entalhe", "valor": "0,4 W", "item": "8.1", "cota": "esquemas/fixador-hidrogenio-flexao-4-pontos.svg#entalhe"},
+    {"parametro": "Lado da seção (retificado)", "valor": "0,40 in (10 mm)", "item": "8.4.3", "cota": "esquemas/fixador-hidrogenio-flexao-4-pontos.svg#W"},
+    {"parametro": "Eletroerosão até antes da profundidade final", "valor": "0,020 in (0,5 mm)", "item": "8.4.3", "cota": "esquemas/fixador-hidrogenio-flexao-4-pontos.svg#entalhe"},
+    {"parametro": "Dureza do CP", "valor": "50–52 HRC (arredondado: 49,6–52,5)", "item": "8.4.1"},
+    {"parametro": "Acabamento — entalhe / demais faces", "valor": "16 RMS / 32 RMS ou melhor", "item": "8.4.2", "cota": "esquemas/fixador-hidrogenio-flexao-4-pontos.svg#raio"},
+    {"parametro": "Fator de concentração Kt", "valor": "3,1 ± 0,2", "item": "8.3"}
+   ],
+   "figuras": ["esquemas/fixador-hidrogenio-flexao-4-pontos.svg"]
+  },
+  {
+   "titulo": "Sensibilidade do lote de CPs e ensaio",
+   "item": "8.6–8.7, 9, Tabelas 2–4",
+   "texto": "Cada lote de CPs prova que é sensível: 3 nus ensaiados ao ar e 3 em meio fragilizante (NaCl 3,5 % com potencial imposto). Resistência do CP nu medida em flexão a 4 pontos com taxa de 50 a 250 ksi/min. No processo: um ou mais CPs por processo e período, usados uma só vez (proibido decapar e reutilizar), dimensões nominais nos cálculos.",
+   "valores": [
+    {"parametro": "Sensibilidade — CP nu em NaCl 3,5 % a −1,2 V (ECS)", "valor": "fratura em < 5 h", "item": "8.7.3"},
+    {"parametro": "Sensibilidade — CP nu ao ar", "valor": "limiar ≥ 85 % NFS(B)", "item": "Tabela 3"},
+    {"parametro": "Sensibilidade — CP no meio fragilizante", "valor": "limiar ≤ 50 % NFS(B)", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/fixador-hidrogenio-flexao-4-pontos.svg"]
+  }
+ ]
+}

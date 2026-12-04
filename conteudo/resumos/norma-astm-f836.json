@@ -1,0 +1,47 @@
+{
+ "id": "ASTM-F836",
+ "titulo": "ASTM F836M-98 — Porcas métricas estilo 1 de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo e classes",
+   "item": "1, Tabela 1",
+   "texto": "Porcas métricas de inox em oito grupos de liga — austeníticos A1 (303…), A2 (304, 304L, 305, 384, XM7, 321, 347), A4 (316, 316L); ferrítico F1 (430); martensíticos C1 (410), C3 (431), C4 (416); endurecível por precipitação P1 (630) — e 17 classes de propriedade. Baseada na ISO 3506 (13 das 16 classes ISO são idênticas); acrescenta classes A-70/A-80 acima de M20 e as não-ISO C1-110, C4-110, C3-120 e P1-90. Parafusos compatíveis: F738M, da mesma classe salvo outra indicação. Exemplo de pedido: porca sextavada B18.2.4.1M, M6 × 1, classe A2-70.",
+   "valores": [
+    {"parametro": "Faixa de rosca", "valor": "M1,6 a M36", "item": "Tabela 2", "cota": "esquemas/parafusos-porcas-arruelas-porca-sextavada-iso.svg#s"}
+   ],
+   "figuras": ["esquemas/parafusos-porcas-arruelas-porca-sextavada-iso.svg", "esquemas/parafusos-porcas-arruelas-marcacao-classe.svg"]
+  },
+  {
+   "titulo": "Condições e tratamento térmico",
+   "item": "5, 6",
+   "texto": "Condição por classe (Tabela 2): A ou AF nas -50 e F1-45, CW nas -70, SH nas -80, H/HT nos martensíticos, AH no P1. Limpeza e decapagem pela A380.",
+   "valores": [
+    {"parametro": "Solubilização — austeníticos AF", "valor": "1040 ± 30 °C", "item": "6.1.2"},
+    {"parametro": "Ferrítico F1 — recozimento", "valor": "790 ± 30 °C", "item": "6.2.1"},
+    {"parametro": "Martensíticos — austenitização / revenimento HT", "valor": "1010 ± 30 °C / ≥ 275 °C por 1 h", "item": "6.3"},
+    {"parametro": "P1 — solubilização / envelhecimento", "valor": "1040 ± 15 °C / 620 ± 10 °C por 4 h", "item": "6.4"}
+   ]
+  },
+  {
+   "titulo": "Tensão de prova e dureza",
+   "item": "9, Tabela 2",
+   "texto": "Cada classe tem marcação (F836A…T), tensão de prova e faixa de dureza. Nas -70 e -80 a tensão cai com o diâmetro. Porcas até M4 e porcas com carga de prova acima de 530 kN são aceitas por dureza, salvo pedido de carga de prova; as demais têm de suportar a carga de prova da Tabela 4 (ensaio pela F606M, com velocidade de travessa limitada).",
+   "valores": [
+    {"parametro": "A2-50 (A/AF), M1,6–M36 — prova / dureza", "valor": "500 MPa / 155–220 HV", "item": "Tabela 2"},
+    {"parametro": "A2-70 (CW) — prova até M20 / acima de M20", "valor": "700 / 550 MPa", "item": "Tabela 2", "cota": "esquemas/parafusos-porcas-arruelas-porca-sextavada-iso.svg#s"},
+    {"parametro": "A4-80 (SH) — prova até M20 / M20–M24 / M24–M30 / M30–M36", "valor": "800 / 700 / 650 / 600 MPa", "item": "Tabela 2", "cota": "esquemas/parafusos-porcas-arruelas-porca-sextavada-iso.svg#s"},
+    {"parametro": "C3-120 (HT) — prova / dureza", "valor": "1200 MPa / 380–480 HV", "item": "Tabela 2"},
+    {"parametro": "P1-90 (AH) — prova / dureza", "valor": "900 MPa / 285–370 HV", "item": "Tabela 2"},
+    {"parametro": "Aceitação só por dureza", "valor": "≤ M4 ou carga de prova > 530 kN", "item": "9.2", "cota": "esquemas/parafusos-porcas-arruelas-porca-sextavada-iso.svg#s"}
+   ]
+  },
+  {
+   "titulo": "Rosca, corrosão e lote",
+   "item": "10, 11",
+   "texto": "Rosca métrica grossa, tolerância 6H. Austeníticos ensaiados quanto à precipitação de carbonetos quando pedido (um por lote). Lote para ensaios adicionais (S1) = mesmo tipo, estilo, diâmetro, passo, liga, classe e acabamento.",
+   "valores": [
+    {"parametro": "Tolerância de rosca", "valor": "6H (B1.13M)", "item": "10.2"}
+   ]
+  }
+ ]
+}

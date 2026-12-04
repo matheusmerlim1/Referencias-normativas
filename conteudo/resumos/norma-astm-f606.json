@@ -1,0 +1,119 @@
+{
+ "id": "ASTM-F606",
+ "titulo": "ASTM F606-98 — Métodos de ensaio mecânico de fixadores roscados, arruelas e rebites",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1",
+   "texto": "Procedimentos para determinar as propriedades mecânicas de parafusos e estojos (dureza, carga de prova por três métodos, tração em tamanho real axial e com cunha, corpo de prova usinado, alongamento total na ruptura, cisalhamento simples), de porcas (dureza, carga de prova, carga de prova com cone), de arruelas e indicadores de tração direta (dureza), de rebites (dureza) e de fragilização de fixadores com revestimento metálico. Os valores exigidos ficam na especificação de cada produto; se ela pedir algo diferente, vale a do produto. A versão métrica é a F606M.",
+   "valores": []
+  },
+  {
+   "titulo": "Dureza de parafusos e estojos",
+   "item": "3.1",
+   "texto": "A dureza é medida depois de remover óxido, descarbonetação e revestimento; mínimo de três leituras por peça no laboratório, e a média vale como dureza da peça. Locais de rotina: faces da chave, topo da cabeça, corpo liso ou ponta. Para arbitragem, mede-se a meio raio de uma seção transversal na rosca, a cerca de um diâmetro da ponta.",
+   "valores": [
+    {"parametro": "Brinell só para diâmetro acima de", "valor": "1 1/2 in", "item": "3.1.1.4", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#diametro"},
+    {"parametro": "Arbitragem — posição radial", "valor": "r/2 (meio raio)", "item": "3.1.3", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#meio-raio"},
+    {"parametro": "Arbitragem — distância da ponta", "valor": "≈ 1 diâmetro", "item": "3.1.3", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#distancia-ponta"},
+    {"parametro": "Método 3 (dureza uniforme) — diferença meio raio × núcleo", "valor": "≤ 3 HRC", "item": "3.2.5"}
+   ],
+   "figuras": ["esquemas/fixador-dureza-locais-ensaio.svg"]
+  },
+  {
+   "titulo": "Carga de prova e tração em tamanho real",
+   "item": "3.2–3.4",
+   "texto": "Carga de prova = a peça aguenta a carga especificada sem deformação permanente mensurável. Método 1 mede o comprimento entre marcas cônicas antes e depois (é o de arbitragem); Método 2 determina o escoamento; Método 3 usa dureza uniforme. Monta-se a peça deixando roscas completas livres entre as garras. Peças curtas demais (Tabela 1) são aceitas só por dureza. A carga de ruptura axial é a carga máxima antes da fratura, comparada com a área resistente As = 0,7854 [D − 0,9743/n]².",
+   "valores": [
+    {"parametro": "Roscas livres entre garras (Métodos 1 e 2, tração)", "valor": "6 fios (4 no sextavado pesado estrutural)", "item": "3.2.2, 3.4.1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#roscas-livres"},
+    {"parametro": "Método 1 — tolerância de leitura do comprimento", "valor": "0,0005 in", "item": "3.2.3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "Reensaio do Método 1", "valor": "carga 3 % maior", "item": "3.2.3"},
+    {"parametro": "Comprimento mín. para tração — 1/2 in / 3/4 in", "valor": "1 1/8 in / 1 3/4 in", "item": "Tabela 1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "Comprimento mín. para tração — ≥ 7/8 in", "valor": "3 diâmetros", "item": "Tabela 1, 3.3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Tração com cunha",
+   "item": "3.5, Tabelas 2 e 3",
+   "texto": "Igual à tração axial, mas com uma cunha endurecida sob a cabeça, o que verifica a ductilidade da transição cabeça-corpo. Se a peça também passa pela carga de prova, usam-se as mesmas peças. A fratura tem de ocorrer no corpo ou na rosca — fratura na junção cabeça-corpo é proibida em qualquer carga. No estojo, a cunha é roscada (classe 3B) e rebaixada para facilitar a retirada.",
+   "valores": [
+    {"parametro": "Dureza mín. da cunha", "valor": "45 HRC", "item": "3.5.1"},
+    {"parametro": "Espessura da cunha no lado fino do furo (parafuso)", "valor": "= 1/2 diâmetro", "item": "Fig. 3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#espessura-cunha"},
+    {"parametro": "Ângulo — parafusos 1/4 a 1 in / acima de 1 in", "valor": "10° / 6°", "item": "Tabela 2", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#angulo-cunha"},
+    {"parametro": "Ângulo — estojos e parafusos de flange 1/4 a 1 in / acima", "valor": "6° / 4°", "item": "Tabela 2", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#angulo-cunha"},
+    {"parametro": "Ângulo — parafuso temperado com rosca a ≤ 1 D da cabeça", "valor": "6° (1/4–3/4 in); 4° (> 3/4 in)", "item": "Tabela 2, nota A", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#angulo-cunha"},
+    {"parametro": "Folga do furo / raio do canto — 1/4 a 1/2 in", "valor": "0,030 / 0,030 in", "item": "Tabela 3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#folga-furo"},
+    {"parametro": "Folga do furo / raio do canto — 7/8 a 1 in", "valor": "0,060 / 0,060 in", "item": "Tabela 3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#folga-furo"},
+    {"parametro": "Folga do furo / raio do canto — 1 3/8 a 1 1/2 in", "valor": "0,094 / 0,125 in", "item": "Tabela 3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#raio-furo"},
+    {"parametro": "Folga do furo / raio do canto — 2 1/4 a 3 in", "valor": "0,125 / 0,256 in", "item": "Tabela 3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#raio-furo"}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Corpo de prova usinado",
+   "item": "3.6",
+   "texto": "Quando não dá para ensaiar em tamanho real, usina-se o corpo de prova conforme a E8. O escoamento é obtido por queda do ponteiro, diagrama autográfico, extensão total sob carga ou deslocamento (offset) de 0,2 %. Elongação e estricção medidas juntando as partes rompidas.",
+   "valores": [
+    {"parametro": "Até 9/16 in — CP concêntrico, base de medida", "valor": "4 × diâmetro do CP", "item": "3.6.1.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "5/8 a 1 1/4 in — corpo rebaixado; arbitragem a meio raio", "valor": "eixo do CP entre centro e superfície", "item": "3.6.1.2"},
+    {"parametro": "≥ 1 3/8 in — CP padrão", "valor": "Ø 0,500 in, base 2 in, a meio raio", "item": "3.6.1.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Extensão total sob carga (escoamento ≤ 80 000 psi)", "valor": "0,005 in/in da base de medida", "item": "Nota 6"},
+    {"parametro": "Ampliação mín. do extensômetro (offset)", "valor": "250 : 1 (classe B1)", "item": "3.6.3.1"},
+    {"parametro": "Leitura do alongamento (base ≤ 2 in)", "valor": "0,01 in", "item": "3.6.5.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Alongamento total na ruptura e cisalhamento simples",
+   "item": "3.7, 3.8",
+   "texto": "Para inox e não ferrosos: marca-se e mede-se o comprimento total L1, rosqueia-se a peça um diâmetro no adaptador, rompe-se e mede-se L2 com as partes encostadas; AL = L2 − L1 tem de atingir o mínimo da especificação. O cisalhamento simples (usado sobretudo nos parafusos de torre A394) usa chapas endurecidas grossas o bastante para não esmagar.",
+   "valores": [
+    {"parametro": "Precisão da medida de L1 e L2", "valor": "0,010 in", "item": "3.7.2.1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "Engajamento no adaptador", "valor": "1 diâmetro", "item": "3.7.3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#engajamento"},
+    {"parametro": "Furo das chapas de cisalhamento", "valor": "Ø nominal + 1/16 in", "item": "3.8.1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#furo-cisalhamento"},
+    {"parametro": "Chanfro do furo das chapas", "valor": "0,010 in", "item": "3.8.1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#chanfro-furo"}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Porcas",
+   "item": "4",
+   "texto": "Dureza na face de apoio (a meio caminho entre o diâmetro maior da rosca e um canto; média de duas leituras a 180°) ou nas faces da chave. Na arbitragem, corta-se a porca a meia altura: sem tratamento térmico, duas leituras no núcleo; temperada, duas séries de três leituras (junto ao furo, no núcleo, junto ao canto). Carga de prova em mandril endurecido (método de tração é o de arbitragem), mantida 10 s. O ensaio com cone (arruela cônica) verifica o efeito de trincas de forjamento em porcas temperadas até 1 1/2 in: CPL = (1 − 0,30 D) · f · As.",
+   "valores": [
+    {"parametro": "Leitura junto ao furo — afastamento mín.", "valor": "2 1/2 × Ø da impressão", "item": "4.1.3.3", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#posicoes-porca"},
+    {"parametro": "Porca grande demais para ensaio (opção do fabricante)", "valor": "carga de prova > 160 000 lb", "item": "4.1.4"},
+    {"parametro": "Dureza mín. do mandril", "valor": "45 HRC", "item": "4.2.2"},
+    {"parametro": "Diâmetro maior máx. do mandril", "valor": "mín. 3A + 0,002 in (ou 0,25 × tolerância 3A, o maior)", "item": "4.2.2", "cota": "esquemas/parafusos-porcas-arruelas-rosca-area-resistente.svg#d"},
+    {"parametro": "Tempo sob carga de prova", "valor": "≥ 10 s", "item": "4.2.3, 4.3"},
+    {"parametro": "Ensaio com cone — diâmetro máx. da porca", "valor": "1 1/2 in", "item": "4.3", "cota": "esquemas/parafusos-porcas-arruelas-porca-sextavada-iso.svg#s"}
+   ],
+   "figuras": ["esquemas/fixador-dureza-locais-ensaio.svg", "esquemas/parafusos-porcas-arruelas-porca-sextavada-iso.svg"]
+  },
+  {
+   "titulo": "Arruelas, indicadores de tração e rebites",
+   "item": "5, 6",
+   "texto": "Só Rockwell, com bigorna pequena; nada de leitura sobre a marcação; arbitragem com duas leituras a 180° numa face. Dureza superficial em área plana levemente lixada; dureza de núcleo após retirar material. Em arruela cementada, o núcleo é medido abaixo da camada e a profundidade da camada numa seção pela borda atacada. No DTI, núcleo a meio caminho entre a saliência e o diâmetro externo. Rebite: dureza a meio raio numa seção a um diâmetro da ponta.",
+   "valores": [
+    {"parametro": "Bigorna de ponto (spot anvil)", "valor": "≤ 1/4 in (6 mm)", "item": "5.1.2", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#bigorna"},
+    {"parametro": "Profundidade mín. para dureza de núcleo (temperada, inox, DTI)", "valor": "0,015 in (0,38 mm)", "item": "5.2.2, 5.4.2, 5.5.2", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#profundidade-nucleo"},
+    {"parametro": "Rebite — local", "valor": "meio raio, a 1 diâmetro da ponta", "item": "6.1", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#distancia-ponta"}
+   ],
+   "figuras": ["esquemas/fixador-dureza-locais-ensaio.svg"]
+  },
+  {
+   "titulo": "Fragilização de fixador com revestimento metálico",
+   "item": "7, Tabela 4",
+   "texto": "A peça é montada com a cabeça sobre uma cunha endurecida, chapas e arruela F436, apertada só pela porca até a carga indicada e deixada assim; depois examina-se se a cabeça caiu e, desmontada, procura-se trinca com lupa. No reaperto, o torque com a porca em movimento tem de ser quase o inicial. Cuidado: cabeças fragilizadas podem saltar como projétil.",
+   "valores": [
+    {"parametro": "Tempo apertado", "valor": "≥ 48 h", "item": "7.2.1"},
+    {"parametro": "Ampliação no exame", "valor": "≥ 20 ×", "item": "7.2.2"},
+    {"parametro": "Torque de reaperto mín. / perda de carga máx.", "valor": "90 % do inicial / 10 %", "item": "7.2.3, 7.2.4"},
+    {"parametro": "Fios completos dentro da junta", "valor": "≥ 3", "item": "7.3.2", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#roscas-livres"},
+    {"parametro": "Ângulo da cunha — 1/4 a 3/4 in (parte lisa < 2 D / ≥ 2 D)", "valor": "4° / 6°", "item": "Tabela 4", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#angulo-cunha"},
+    {"parametro": "Ângulo da cunha — > 3/4 a 1 1/2 in (parte lisa < 2 D / ≥ 2 D)", "valor": "0° / 4°", "item": "Tabela 4", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#angulo-cunha"}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  }
+ ]
+}

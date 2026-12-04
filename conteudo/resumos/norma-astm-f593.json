@@ -1,0 +1,77 @@
+{
+ "id": "ASTM-F593",
+ "titulo": "ASTM F593-98 — Parafusos, parafusos sextavados (cap screws) e estojos de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo e grupos de liga",
+   "item": "1, 6.1",
+   "texto": "Fixadores roscados externos de inox para serviço que pede resistência à corrosão e ao calor. As ligas são agrupadas por equivalência química; pedindo por grupo, o fabricante escolhe a liga dentro dele (com o requisito S4 o comprador fixa a liga). Grupos: 1 = 304, 304L, 305, 384, XM7 (303, 303Se ou XM1 se aprovado); 2 = 316, 316L; 3 = 321, 347; 4 = 430 ferrítico (430F se aprovado); 5 = 410 martensítico (416, 416Se se aprovado); 6 = 431; 7 = 630 (17-4 PH). As porcas adequadas estão na F594.",
+   "valores": [
+    {"parametro": "Faixa de diâmetro", "valor": "0,25 a 1,50 in", "item": "1.1", "cota": "esquemas/parafusos-porcas-arruelas-parafuso-sextavado-iso.svg#d"}
+   ],
+   "figuras": ["esquemas/parafusos-porcas-arruelas-parafuso-sextavado-iso.svg"]
+  },
+  {
+   "titulo": "Condições de fornecimento e tratamento",
+   "item": "4.2, 5",
+   "texto": "Padrão: CW (encabeçado e laminado de material recozido, com encruamento) nos grupos 1 a 4; H (temperado e revenido alto) nos grupos 5 e 6; AH (solubilizado e envelhecido) no grupo 7. Opcionais: A (usinado de barra recozida ou forjado a quente e recozido), AF (recozido depois de toda a conformação), SH (encruado para propriedades específicas) e HT (revenido baixo, mais duro). Peças de 0,75 in ou mais podem ser trabalhadas a quente e solubilizadas.",
+   "valores": [
+    {"parametro": "Solubilização — austeníticos (grupos 1–3)", "valor": "1900 ± 50 °F (1038 ± 28 °C)", "item": "5.1.1"},
+    {"parametro": "Recozimento — ferríticos (grupo 4)", "valor": "1450 ± 50 °F (788 ± 28 °C)", "item": "5.2.1"},
+    {"parametro": "Austenitização — martensíticos (grupos 5 e 6)", "valor": "1850 ± 50 °F (1010 ± 28 °C), ≥ 1/2 h", "item": "5.3"},
+    {"parametro": "Revenimento mín. — condição H / HT", "valor": "1050 °F (565 °C) / 525 °F (274 °C)", "item": "4.2"},
+    {"parametro": "Solubilização — 630 (grupo 7)", "valor": "1900 ± 25 °F (1038 ± 14 °C), ≥ 1/2 h", "item": "5.5.1"},
+    {"parametro": "Trabalho a quente permitido (CW)", "valor": "diâmetro ≥ 0,75 in", "item": "4.2", "cota": "esquemas/parafusos-porcas-arruelas-parafuso-sextavado-iso.svg#d"}
+   ]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "6.2, Tabela 1",
+   "texto": "Limites por liga na Tabela 1; pedindo liga específica, ela tem de ser atendida. Análise de produto, quando feita, em pelo menos uma peça acabada por lote; o fabricante pode usar o certificado da usina.",
+   "valores": [
+    {"parametro": "304 — C máx. / Cr / Ni", "valor": "0,08 % / 18,0–20,0 % / 8,0–10,5 %", "item": "Tabela 1"},
+    {"parametro": "316 — C máx. / Cr / Ni", "valor": "0,08 % / 16,0–18,0 % / 10,0–14,0 %", "item": "Tabela 1"},
+    {"parametro": "410 — C máx. / Cr", "valor": "0,15 % / 11,5–13,5 %", "item": "Tabela 1"},
+    {"parametro": "630 — Cr / Ni / Cu / Cb+Ta", "valor": "15,0–17,5 / 3,0–5,0 / 3,0–5,0 / 0,15–0,45 %", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas e ensaios",
+   "item": "7, 15.2, Tabelas 2 e 3",
+   "texto": "Resistência, escoamento, dureza e marcação por grupo e condição estão na Tabela 2. Peças longas o bastante são ensaiadas em tamanho real (tração com cunha nos parafusos, axial nos estojos, mais escoamento); peças curtas, com cabeça furada ou corpo reduzido, só por dureza; se a carga de ruptura passa de 120 000 lbf, ensaia-se em tamanho real ou em corpo de prova usinado. Dureza com no mínimo duas leituras por amostra.",
+   "valores": [
+    {"parametro": "Comprimento mín. para tração — Ø ≤ 0,75 in", "valor": "2,25 D", "item": "7.2", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "Comprimento mín. para tração — Ø > 0,75 in", "valor": "3 D", "item": "7.2", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "Carga de ruptura que libera CP usinado", "valor": "> 120 000 lbf (535 kN)", "item": "7.3"},
+    {"parametro": "Ângulo da cunha — Ø ≤ 0,750 in / > 0,750 in", "valor": "10° / 6°", "item": "15.2.2", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#angulo-cunha"}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Corrosão (precipitação de carbonetos)",
+   "item": "8, 12.1.2",
+   "texto": "Barra, fio e vergalhão austeníticos (exceto 303 e 303Se) têm de passar no ensaio de suscetibilidade intergranular da A262 (Prática A como triagem; reprovando, Prática E). Peças trabalhadas a quente são solubilizadas e ensaiadas, no mínimo uma vez por lote.",
+   "valores": []
+  },
+  {
+   "titulo": "Dimensões e acabamento",
+   "item": "9, 10",
+   "texto": "Parafuso sextavado acabado (cap screw) pela B18.2.1, salvo outra indicação; estojos (inclusive os de interferência) conforme o comprador. Rosca UNC classe 2A. Ponta plana chanfrada ou arredondada. Peças decapadas/limpas pela A380 e sem acabamento químico ou metálico adicionado, salvo pedido.",
+   "valores": [
+    {"parametro": "Classe de rosca", "valor": "2A (B1.1)", "item": "9.3"},
+    {"parametro": "Ponta", "valor": "plana com chanfro ou arredondada", "item": "9.4", "cota": "esquemas/fixadores-pontas-rosca.svg#z"}
+   ],
+   "figuras": ["esquemas/fixadores-pontas-rosca.svg"]
+  },
+  {
+   "titulo": "Lote, rejeição, marcação e suplementares",
+   "item": "11, 16, 18, S1–S8",
+   "texto": "Lote = mesmo tipo, liga/condição, diâmetro, rosca, comprimento, corrida e tratamento. Rejeição comunicada ao fabricante em prazo. Marca do fabricante e marca de liga/propriedade (Tabela 2) em todas as peças, exceto estojos pequenos. Suplementares: S1 ensaio por lote de embarque; S3 inspeção na fábrica; S4 liga fixa; S5 controle de corrida; S6 permeabilidade magnética dos austeníticos recozidos; S8 passivação.",
+   "valores": [
+    {"parametro": "Prazo para comunicar rejeição", "valor": "30 dias úteis", "item": "16.1"},
+    {"parametro": "S6 — permeabilidade máx. (grupos 1–3, condição A ou AF)", "valor": "1,5 a 100 Oe", "item": "S6.1"}
+   ],
+   "figuras": ["esquemas/parafusos-porcas-arruelas-marcacao-classe.svg"]
+  }
+ ]
+}

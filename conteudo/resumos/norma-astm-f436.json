@@ -1,0 +1,81 @@
+{
+ "id": "ASTM-F436",
+ "titulo": "ASTM F436-93 — Arruelas de aço endurecido",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e formatos",
+   "item": "1",
+   "texto": "Requisitos químicos, mecânicos e dimensionais de arruelas endurecidas para uso mecânico e estrutural geral com parafusos, porcas e estojos (A325, A490 e outros). Tipo 1 = aço carbono; Tipo 3 = aço patinável (resistência atmosférica comparável à A588/A709). Formatos: circular; chanfrada quadrada ou retangular (face inclinada para apoiar em mesas de vigas e perfis U americanos); recortada (circular ou chanfrada com um lado cortado onde falta espaço). A versão métrica é a F436M.",
+   "valores": [
+    {"parametro": "Faixa de parafuso — circular", "valor": "1/4 a 4 in", "item": "1.1, 1.2.2.1", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#ID"},
+    {"parametro": "Faixa de parafuso — chanfrada", "valor": "1/2 a 1 1/2 in", "item": "1.2.2.2", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#ID-q"},
+    {"parametro": "Inclinação da face chanfrada", "valor": "1 : 6", "item": "1.2.2.2, Tabela 4", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#inclinacao"}
+   ],
+   "figuras": ["esquemas/parafusos-porcas-arruelas-arruela-f436.svg"]
+  },
+  {
+   "titulo": "Fabricação e zincagem",
+   "item": "4",
+   "texto": "Até 1 1/2 in a arruela é temperada em toda a seção; acima disso pode ser temperada ou cementada, a critério do fabricante. Se pedida zincada, o comprador indica o processo: a quente (A153 classe C) ou mecânico (B695 classe 50); sem preferência, vale qualquer um, mas parafuso e porca do conjunto devem ter o mesmo processo. Tratamento térmico feito por terceiro volta ao fabricante para ensaio antes do embarque.",
+   "valores": [
+    {"parametro": "Temperada em toda a seção até", "valor": "parafuso 1 1/2 in", "item": "4.2", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#ID"},
+    {"parametro": "Zinco a quente / mecânico", "valor": "A153 classe C / B695 classe 50", "item": "4.3"}
+   ]
+  },
+  {
+   "titulo": "Composição e dureza",
+   "item": "5, 6, Tabela 1",
+   "texto": "O Tipo 3 tem cromo, níquel, cobre e silício em faixas que dão a patina (pode ser feito também dos aços patináveis da A325). A galvanização a quente reduz o mínimo de dureza permitido. Arruela cementada tem camada mínima e dureza superficial em escala A ou 15N, e dureza de núcleo mínima.",
+   "valores": [
+    {"parametro": "Dureza — temperada", "valor": "38–45 HRC", "item": "6.1"},
+    {"parametro": "Dureza — temperada e zincada a quente", "valor": "26–45 HRC", "item": "6.1"},
+    {"parametro": "Profundidade mín. da camada cementada", "valor": "0,015 in", "item": "6.2", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#profundidade-nucleo"},
+    {"parametro": "Dureza superficial — cementada", "valor": "69–73 HRA ou 79–83 HR15N (zincada a quente: 63–73 HRA ou 73–83 HR15N)", "item": "6.2"},
+    {"parametro": "Dureza mín. do núcleo — cementada", "valor": "30 HRC ou 65 HRA", "item": "6.3"},
+    {"parametro": "P máx. corrida — Tipo 1 / Tipo 3", "valor": "0,040 % / 0,040 %", "item": "Tabela 1"},
+    {"parametro": "Cr / Ni / Cu — Tipo 3 (corrida)", "valor": "0,45–0,65 / 0,25–0,45 / 0,25–0,45 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/fixador-dureza-locais-ensaio.svg"]
+  },
+  {
+   "titulo": "Dimensões (exemplos)",
+   "item": "7, Tabelas 2 e 4",
+   "texto": "Circulares e circulares recortadas pela Tabela 2; chanfradas pela Tabela 4 (a retangular pode ter um lado maior que A). No formato recortado, a borda cortada não pode chegar mais perto do centro que 7/8 do diâmetro do parafuso. Sem outra indicação, fornece-se a circular sem revestimento.",
+   "valores": [
+    {"parametro": "Parafuso 1/2 in — OD / ID", "valor": "1 1/16 / 17/32 in", "item": "Tabela 2", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#OD"},
+    {"parametro": "Parafuso 1/2 in — espessura T", "valor": "0,097 a 0,177 in", "item": "Tabela 2", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#T"},
+    {"parametro": "Parafuso 3/4 in — OD / ID", "valor": "1 15/32 / 13/16 in", "item": "Tabela 2", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#OD"},
+    {"parametro": "Parafuso 3/4 in — espessura T", "valor": "0,122 a 0,177 in", "item": "Tabela 2", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#T"},
+    {"parametro": "Parafusos 1/4 a 7/16 in — espessura T", "valor": "0,051 a 0,080 in", "item": "Tabela 2", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#T"},
+    {"parametro": "Borda recortada E — distância mín. ao centro", "valor": "7/8 do Ø do parafuso", "item": "Tabelas 2 e 4, nota", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#E"},
+    {"parametro": "Chanfrada 1/2 a 1 in — lado mín. A / espessura média T", "valor": "1 3/4 / 5/16 in", "item": "Tabela 4", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#A"},
+    {"parametro": "Chanfrada 1 1/8 e 1 1/4 in — lado mín. A", "valor": "2 1/4 in", "item": "Tabela 4", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#A"}
+   ],
+   "figuras": ["esquemas/parafusos-porcas-arruelas-arruela-f436.svg"]
+  },
+  {
+   "titulo": "Tolerâncias",
+   "item": "Tabela 3",
+   "texto": "Três faixas de tamanho: até 1 1/2 in, acima de 1 1/2 até 3 in, acima de 3 até 4 in. O furo só tem tolerância positiva.",
+   "valores": [
+    {"parametro": "Furo — até 1 1/2 / até 3 / até 4 in", "valor": "−0 +1/32 / +1/16 / +1/8 in", "item": "Tabela 3", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#ID"},
+    {"parametro": "Diâmetro externo — até 1 1/2 / até 3 / até 4 in", "valor": "±1/32 / ±1/16 / ±1/8 in", "item": "Tabela 3", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#OD"},
+    {"parametro": "Planicidade máx. (régua no lado cortado)", "valor": "0,010 / 0,015 / 0,032 in", "item": "Tabela 3", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#planicidade"},
+    {"parametro": "Concentricidade furo × externo (FIR)", "valor": "0,030 / 0,090 / 0,250 in", "item": "Tabela 3", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#OD"},
+    {"parametro": "Altura máx. de rebarba", "valor": "0,010 / 0,015 / 0,025 in", "item": "Tabela 3", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#rebarba"}
+   ],
+   "figuras": ["esquemas/parafusos-porcas-arruelas-arruela-f436.svg"]
+  },
+  {
+   "titulo": "Ensaio, amostragem e marcação",
+   "item": "9, 10, 15, S1",
+   "texto": "Produção contínua para estoque com inspeção por amostragem do fabricante; ensaios extras, se pedidos, por lote de mesmo tamanho, material e tratamento. Dureza Rockwell (F606) com duas leituras a 180° numa face; na temperada, a uma profundidade mínima. Marca do fabricante rebaixada numa face; o Tipo 3 leva o símbolo \"3\". Requisito suplementar S1 limita rugosidade e rebarba.",
+   "valores": [
+    {"parametro": "Corpos de prova — lote até 800 / 801–8 000 / 8 001–22 000 / > 22 000", "valor": "1 / 2 / 3 / 5", "item": "9.3"},
+    {"parametro": "Profundidade da leitura (não cementada)", "valor": "≥ 0,015 in", "item": "10.1.1", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#profundidade-nucleo"},
+    {"parametro": "S1 — rugosidade máx.", "valor": "750 µin", "item": "S1.1"},
+    {"parametro": "S1 — rebarba máx.", "valor": "0,01 in", "item": "S1.2", "cota": "esquemas/parafusos-porcas-arruelas-arruela-f436.svg#rebarba"}
+   ]
+  }
+ ]
+}

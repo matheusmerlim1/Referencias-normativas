@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Ensaio de usinabilidade em torno automático — peça de ensaio, ferramentas de forma e brocas">
+<title>Ensaio de usinabilidade em torno automático — peça de ensaio, ferramentas de forma e brocas (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .w{fill:#fff;stroke:#666;stroke-width:1.4}
+  .f{fill:#6b8fb3;fill-opacity:.45;stroke:#41678c;stroke-width:1.4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .r{fill:none;stroke:#b03a2e;stroke-width:2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Usinabilidade em torno automático — peça de ensaio e ferramentas</text>
+
+<!-- barra e peça -->
+<text class="b" x="40" y="62">(a) peça formada na ponta da barra (meia vista em corte)</text>
+<rect class="s" x="40" y="150" width="200" height="140"/>
+<text class="n" x="60" y="140">barra</text>
+<path class="s" d="M240,154 L330,154 L330,174 L440,174 L440,154 L520,154 L520,286 L440,286 L440,266 L330,266 L330,286 L240,286 z"/>
+<rect class="w" x="400" y="204" width="120" height="32"/>
+<rect class="w" x="300" y="210" width="100" height="20"/>
+<line class="c" x1="30" y1="220" x2="560" y2="220"/>
+<line class="r" x1="520" y1="150" x2="520" y2="292"/>
+<text class="n" x="526" y="300">corte (separação)</text>
+<g id="cota-D-acabado" class="cota"><line class="e" x1="520" y1="154" x2="600" y2="154"/><line class="e" x1="520" y1="286" x2="600" y2="286"/><line class="d" x1="590" y1="154" x2="590" y2="286" marker-start="url(#a)" marker-end="url(#a)"/><text x="600" y="200">Ø maior</text><text x="600" y="218">(forma de acabamento)</text></g>
+<g id="cota-D-desbaste" class="cota"><line class="e" x1="385" y1="174" x2="385" y2="110"/><line class="d" x1="385" y1="120" x2="385" y2="174" marker-end="url(#a)"/><line class="d" x1="385" y1="320" x2="385" y2="266" marker-end="url(#a)"/><text x="330" y="104">Ø menor (forma de desbaste)</text></g>
+<g id="cota-largura-forma" class="cota"><line class="e" x1="440" y1="286" x2="440" y2="350"/><line class="e" x1="520" y1="286" x2="520" y2="350"/><line class="d" x1="440" y1="342" x2="520" y2="342" marker-start="url(#a)" marker-end="url(#a)"/><text x="410" y="366">largura da forma de acabamento</text></g>
+<g id="cota-furo-maior" class="cota"><line class="d" x1="640" y1="260" x2="500" y2="230" marker-end="url(#a)"/><text x="600" y="280">furo da broca maior</text></g>
+<g id="cota-furo-menor" class="cota"><line class="d" x1="250" y1="340" x2="330" y2="226" marker-end="url(#a)"/><text x="150" y="360">furos da broca menor</text></g>
+<g id="cota-D-barra" class="cota"><line class="e" x1="40" y1="150" x2="20" y2="150"/><line class="e" x1="40" y1="290" x2="20" y2="290"/><line class="d" x1="26" y1="150" x2="26" y2="290" marker-start="url(#a)" marker-end="url(#a)"/></g>
+<g id="cota-rugosidade" class="cota"><line class="d" x1="560" y1="126" x2="486" y2="152" marker-end="url(#a)"/><text x="566" y="130">rugosidade e aumento de Ø</text></g>
+
+<!-- broca e ferramenta de forma -->
+<text class="b" x="40" y="410">(b) ângulos das ferramentas</text>
+<path class="f" d="M80,440 L220,440 L240,456 L220,472 L80,472 z"/>
+<g id="cota-ponta-broca" class="cota"><path class="d" d="M228,446 A30,30 0 0 1 228,466"/><text x="250" y="462">ângulo de ponta da broca</text></g>
+<path class="f" d="M560,420 L700,420 L700,470 L580,470 z"/>
+<g id="cota-angulos-forma" class="cota"><line class="e" x1="560" y1="420" x2="560" y2="480"/><path class="d" d="M560,452 A32,32 0 0 0 571,450"/><text x="710" y="450">ataque e folgas da</text><text x="710" y="468">ferramenta de forma</text></g>
+
+<text class="n" x="20" y="512">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

@@ -1,0 +1,59 @@
+{
+ "id": "ASTM-F1667",
+ "titulo": "ASTM F1667-97 — Fixadores cravados: pregos, cravos (spikes) e grampos",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "1, 4, Tabela 1",
+   "texto": "Pregos, cravos e grampos cravados por ferramenta manual, elétrica/pneumática ou máquina, em um ou mais golpes. Classificação por Tipo (I pregos de arame, II pregos cortados de chapa, III cravos cortados, IV grampos…) e Estilo (brad, caixa, acabamento, comum, telhado, alvenaria, gesso, cabeça dupla etc.), cada um com sua tabela de dimensões nominais (Tabelas 3 a 64) e um código de identificação (PIN). A designação comercial \"penny\" (d) aparece nas tabelas. Unidades polegada-libra.",
+   "valores": [],
+   "figuras": ["esquemas/prego-grampo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Materiais",
+   "item": "6",
+   "texto": "Arame de aço-carbono, inox (302, 304, 305 ou 316), cobre, aço cobreado, alumínio, latão; chapa de aço médio carbono para pregos cortados (Tipo II) e cravos cortados (Tipo III).",
+   "valores": [
+    {"parametro": "Prego de aço temperado — dureza mín. alcançável no tratamento", "valor": "37 HRC", "item": "6.3"},
+    {"parametro": "Cobre — pureza mín.", "valor": "98 %", "item": "6.5"},
+    {"parametro": "Arame cobreado — cobre mín. em massa", "valor": "20 %", "item": "6.6"},
+    {"parametro": "Arame cobreado — espessura de cobre média / mínima", "valor": "≥ 10 % / ≥ 8 % do raio do arame", "item": "6.6", "cota": "esquemas/fixadores-camadas-superficiais.svg#camada"},
+    {"parametro": "Arame de alumínio (2024, 5056, 6061, 6110) — tração mín.", "valor": "60 000 psi", "item": "6.7"}
+   ],
+   "figuras": ["esquemas/prego-grampo-dimensoes.svg", "esquemas/fixadores-camadas-superficiais.svg"]
+  },
+  {
+   "titulo": "Dobramento (ductilidade)",
+   "item": "7, Tabela 2",
+   "texto": "O fixador tem de aguentar dobramento a frio sem quebrar, pelo ensaio da F680. Fixador pronto em geral não vai à tração — o arame ou a chapa é que é ensaiado no controle da produção.",
+   "valores": [
+    {"parametro": "Ângulo de dobramento — arame de aço não temperado, inox, cobre, cobreado, latão", "valor": "180°", "item": "Tabela 2", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"},
+    {"parametro": "Ângulo de dobramento — fixador de aço temperado", "valor": "20°", "item": "Tabela 2", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"},
+    {"parametro": "Ângulo de dobramento — chapa (Tipos II e III) e arame de alumínio", "valor": "90°", "item": "Tabela 2", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  },
+  {
+   "titulo": "Dimensões e tolerâncias",
+   "item": "8",
+   "texto": "Comprimento L de pregos de cabeça chata (ou com ressalto) medido de baixo da cabeça até a ponta; os demais, comprimento total. Diâmetro D medido fora das marcas de garra; em haste deformada (anelada, rosqueada), antes da deformação ou, se pedido, na crista depois. Grampo: L = perna (externa), C = largura externa da coroa, D = Ø do fio, T × W = espessura × largura da perna. Bitola de arame pelos equivalentes da A510. Prego cortado: haste em cunha, ponta quadrada mais estreita que a cabeça.",
+   "valores": [
+    {"parametro": "Prego/cravo — tolerância de L: até 1 in / > 1 a 2 1/2 in", "valor": "±1/32 in / ±1/16 in", "item": "8.2.1", "cota": "esquemas/prego-grampo-dimensoes.svg#L"},
+    {"parametro": "Prego/cravo — tolerância de L: > 2 1/2 a 7 in / > 7 in", "valor": "±3/32 in / ±1/8 in", "item": "8.2.1", "cota": "esquemas/prego-grampo-dimensoes.svg#L"},
+    {"parametro": "Tolerância do Ø da haste: < 0,076 in / ≥ 0,076 in", "valor": "±0,002 in / ±0,004 in", "item": "8.2.2", "cota": "esquemas/prego-grampo-dimensoes.svg#D"},
+    {"parametro": "Ø da cabeça do prego de telhado (manual)", "valor": "+0, −10 % do nominal", "item": "8.2.3.1", "cota": "esquemas/prego-grampo-dimensoes.svg#cabeca"},
+    {"parametro": "Grampo — tolerância do comprimento da perna", "valor": "+1/32, −1/64 in", "item": "8.4.1", "cota": "esquemas/prego-grampo-dimensoes.svg#perna"},
+    {"parametro": "Grampo redondo manual — tolerância do Ø: < 0,076 in / ≥ 0,076 in", "valor": "±0,002 in / ±0,004 in", "item": "8.4.2", "cota": "esquemas/prego-grampo-dimensoes.svg#fio"},
+    {"parametro": "Grampo — tolerância da largura da coroa", "valor": "±1/32 in", "item": "8.4.4", "cota": "esquemas/prego-grampo-dimensoes.svg#coroa"}
+   ],
+   "figuras": ["esquemas/prego-grampo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Revestimentos e formas",
+   "item": "10",
+   "texto": "Zincado: cortado de arame galvanizado a quente, eletrogalvanizado ou com zinco lamelar, ou zincado depois de pronto. Arame galvanizado pela A641 (classe 1 suplementar); galvanização a quente após conformar pela A153 classe D quando se pede camada pesada para exterior; zinco mecânico pela B695 classe 40. Outros acabamentos: cimento (resina, não pegajosa), ataque químico, azulado, estanho, latão, cobre, fosfato, óleo. Hastes deformadas com farpas, estrias, rosca ou serrilha; grampos para ferramenta seguem o fabricante da ferramenta.",
+   "valores": [],
+   "figuras": ["esquemas/fixadores-camadas-superficiais.svg"]
+  }
+ ]
+}

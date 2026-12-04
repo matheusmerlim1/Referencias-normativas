@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-A66",
+ "titulo": "ASTM A66-87 — Tirefonds de aço (screw spikes) para fixação de trilhos",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 3, 4",
+   "texto": "Tirefonds de aço que fixam trilho e placa de apoio ao dormente. O pedido define o estilo da cabeça (A, B, C ou outro, por desenho), ponta piloto ou sem ponta, Ø e comprimento sob a cabeça. Cabeça e rosca conformadas a quente ou a frio. Requisito suplementar S1: cobre mínimo, quando pedido.",
+   "valores": [
+    {"parametro": "S1 — cobre mín.", "valor": "0,20 %", "item": "S1"}
+   ],
+   "figuras": ["esquemas/ferrovia-parafuso-tala-tirefond.svg"]
+  },
+  {
+   "titulo": "Ensaios mecânicos",
+   "item": "5, 8, Tabelas 1–2",
+   "texto": "Tração do tirefond inteiro com cunha de 10° (A370), ou de CP usinado quando o formato impede; escoamento pela queda do ponteiro. O corpo do tirefond, dobrado a frio, não pode trincar por fora. Um ensaio de tração e um de dobramento por lote de 100 barris (ou fração).",
+   "valores": [
+    {"parametro": "Tração mín. (inteiro ou usinado)", "valor": "60 000 psi (415 MPa)", "item": "Tabela 1"},
+    {"parametro": "Escoamento mín.", "valor": "0,5 × tração", "item": "Tabela 1"},
+    {"parametro": "Alongamento em 2 in (só CP usinado)", "valor": "18 %", "item": "Tabela 1"},
+    {"parametro": "Dobramento a frio do corpo", "valor": "90° em torno de pino de 3 × Ø do tirefond", "item": "Tabela 2", "cota": "esquemas/ferrovia-parafuso-tala-tirefond.svg#dobramento"},
+    {"parametro": "Cunha do ensaio em tamanho real", "valor": "10°", "item": "5.1.2", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#angulo-cunha"},
+    {"parametro": "Reensaio de alongamento — fratura afastada do centro da base mais de", "valor": "3/4 in (19 mm)", "item": "8.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/ferrovia-parafuso-tala-tirefond.svg", "esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais",
+   "item": "6, 7, Tabela 3",
+   "texto": "Dimensões do pedido com as variações da Tabela 3; rosca viva e no calibre do desenho. Cabeça concêntrica e bem unida ao corpo. Símbolo do fabricante na cabeça.",
+   "valores": [
+    {"parametro": "Ø da parte lisa — variação", "valor": "+1/32 in (0,8 mm), −0", "item": "Tabela 3", "cota": "esquemas/ferrovia-parafuso-tala-tirefond.svg#D-corpo"},
+    {"parametro": "Ø da parte roscada — variação", "valor": "+1/32 in (0,8 mm), −0", "item": "Tabela 3", "cota": "esquemas/ferrovia-parafuso-tala-tirefond.svg#D-rosca"},
+    {"parametro": "Alcance da aba da cabeça — variação", "valor": "+1/8 in (3,2 mm), −1/16 in (1,6 mm)", "item": "Tabela 3", "cota": "esquemas/ferrovia-parafuso-tala-tirefond.svg#alcance"},
+    {"parametro": "Medida entre faces — variação", "valor": "+0, −1/32 in (0,8 mm)", "item": "Tabela 3", "cota": "esquemas/ferrovia-parafuso-tala-tirefond.svg#faces"},
+    {"parametro": "Comprimento — variação", "valor": "±1/8 in (3,2 mm)", "item": "Tabela 3", "cota": "esquemas/ferrovia-parafuso-tala-tirefond.svg#L-tirefond"}
+   ],
+   "figuras": ["esquemas/ferrovia-parafuso-tala-tirefond.svg"]
+  }
+ ]
+}

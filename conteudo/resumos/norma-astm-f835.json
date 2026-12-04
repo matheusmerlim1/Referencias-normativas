@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-F835",
+ "titulo": "ASTM F835-98 — Parafusos allen de aço liga com cabeça abaulada (botão) e escareada",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1",
+   "texto": "Parafusos de cabeça abaulada (SBHCS) e escareada chata (SFHCS) com sextavado interno, de aço liga temperado e revenido, alta resistência. Como a cabeça é baixa (\"crítica\"), são para uso em cisalhamento e as cargas de tração em tamanho real são reduzidas em relação ao material.",
+   "valores": [
+    {"parametro": "Faixa — cabeça abaulada", "valor": "0,060 a 0,625 in", "item": "1.1", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#botao"},
+    {"parametro": "Faixa — cabeça escareada", "valor": "0,060 a 1,5 in", "item": "1.1", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#escareado"},
+    {"parametro": "Resistência à tração (faixa coberta)", "valor": "122 a 150 ksi", "item": "1.2"}
+   ],
+   "figuras": ["esquemas/parafuso-sextavado-interno-tipos.svg"]
+  },
+  {
+   "titulo": "Fabricação e material",
+   "item": "4, 5",
+   "texto": "Cabeça recalcada a quente ou a frio e/ou extrudada. Rosca laminada até 0,625 in de diâmetro e 4 in de comprimento; fora disso pode ser laminada, cortada ou retificada. Têmpera em óleo e revenimento com temperatura mínima, verificável por re-revenimento. Aço liga (Cr, Ni, Mo ou V) no conceito AISI; proibido Bi, Se, Te ou Pb. Revestimentos exigem cuidado contra fragilização.",
+   "valores": [
+    {"parametro": "Rosca laminada obrigatória até", "valor": "Ø 0,625 in e comprimento 4 in", "item": "4.3", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#L"},
+    {"parametro": "Revenimento mín.", "valor": "650 °F", "item": "4.4"},
+    {"parametro": "Verificação — re-revenimento", "valor": "635 °F por 30 min; variação ≤ 20 DPH", "item": "4.4.1"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "6, Tabelas 1 e 3",
+   "texto": "Peças com comprimento ≥ 3 D: tração em tamanho real (ruptura pela cabeça é aceita se a carga for atingida); acima de 200 000 lb de carga, de preferência também em tamanho real. Peças curtas: só dureza. As cargas de tração mínimas em tamanho real valem 80 % da resistência do material tratado (180 ksi até 0,500 in; 170 ksi acima) sobre a área resistente da rosca grossa. Revestidos passam por ensaio de fragilização de 24 h; na escareada, a arruela escareada fica inclinada pelo ângulo da cunha.",
+   "valores": [
+    {"parametro": "Ensaio em tamanho real a partir de", "valor": "comprimento 3 D", "item": "6.2", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#L"},
+    {"parametro": "Dureza — ≤ 0,500 in / > 0,500 in", "valor": "HRC 39–44 / HRC 37–44", "item": "Tabela 1"},
+    {"parametro": "CP usinado — escoamento / tração / alongamento em 4D / estricção", "valor": "153 / 170 ksi / 8 % / 35 %", "item": "Tabela 1"},
+    {"parametro": "Carga mín. — 0,250-20", "valor": "4 610 lb", "item": "Tabela 3"},
+    {"parametro": "Fragilização (revestidos)", "valor": "24 h sem descontinuidades", "item": "7.2"}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Descarbonetação",
+   "item": "7.1, 11.5, Tabela 4",
+   "texto": "Sem descarbonetação total. A parcial é limitada medindo-se na rosca cortada longitudinalmente: a zona de metal-base tem de chegar a uma fração mínima da altura do filete a partir da raiz, e a camada descarbonetada na raiz tem espessura máxima. Medida óptica (nital, 100 ×) ou por microdureza (método de arbitragem).",
+   "valores": [
+    {"parametro": "Metal-base a partir da raiz — mín.", "valor": "0,75 hs", "item": "Tabela 4", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#descarbonetacao"},
+    {"parametro": "Descarbonetação parcial na raiz — máx.", "valor": "0,1 hs", "item": "Tabela 4", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#descarbonetacao"},
+    {"parametro": "Exemplo — hs = 0,019 in", "valor": "metal-base ≥ 0,014 in; camada ≤ 0,002 in", "item": "Tabela 4", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#altura-filete"}
+   ],
+   "figuras": ["esquemas/fixador-dureza-locais-ensaio.svg"]
+  },
+  {
+   "titulo": "Descontinuidades",
+   "item": "9.2",
+   "texto": "Pela F788, com os mesmos limites adicionais dos parafusos allen: nada ligando o sextavado à periferia; nenhum defeito perto do fundo do sextavado; costuras limitadas; nada transversal na concordância; dobras de rosca só na crista; trinca de têmpera proibida em qualquer lugar. Falhando uma amostra, reensaia-se o dobro.",
+   "valores": [
+    {"parametro": "Zona sem defeito no sextavado", "valor": "0,1 T do fundo", "item": "9.2.3", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#zona-fundo"},
+    {"parametro": "Costura no corpo — prof. máx.", "valor": "0,03 D ou 0,008 in, o maior", "item": "9.2.4", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#costura"}
+   ],
+   "figuras": ["esquemas/parafuso-sextavado-interno-tipos.svg"]
+  }
+ ]
+}

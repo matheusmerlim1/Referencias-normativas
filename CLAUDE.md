@@ -335,7 +335,9 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    B36.10M-2004 idem, partes avulsas do IX) em EXCLUIDOS. LOTE M1 FEITO (39 resumos, 532 valores, 243 com cota, +13 SVG; "conferir": OCR das A112, PTC 46 Tab. 1.1/3.2; erro da norma
    B16.3 Tab. 3 NPS 3/8 H = 35,8 mm). ASTM IMPORTADA (04/dez): 657 normas em ferramentas/docs_astm.py (8 fichas-fonte: materiais 186,
    tubulacao-conexoes-valvulas 70, fixadores 45, solda 52, ensaios-inspecao 83, estruturas-seguranca 49, corrosao-pintura 52, geral 120;
-   109 com OCR); fora: 198 com ASME SA/SB/SF idêntica + 24 cópias. >>> RETOMAR: resumos ASTM por ficha-fonte (lotes T1…T8),
+   109 com OCR); fora: 198 com ASME SA/SB/SF idêntica + 24 cópias. T1 FIXADORES FEITO (45, 584 valores, 340 com cota, +17 SVG; erros da norma: F1852 Tab. 4 0,266→0,226 in²,
+   F879 Tab. 3, A761 7.4.2). >>> RETOMAR: T2… (materiais 186 em 4 sublotes, tubulação 70, solda 52, ensaios 83, estruturas 49,
+   corrosão 52, geral 120),
    1 agente por vez. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
    (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
    depois resumos por lote, 1 agente por vez.

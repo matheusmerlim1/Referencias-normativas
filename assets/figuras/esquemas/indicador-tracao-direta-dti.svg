@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="Indicador de tração direta (DTI) — vista, corte e folga sob a cabeça">
+<title>Indicador de tração direta (DTI) — vista, corte e folga sob a cabeça (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .hc{fill:url(#hach);stroke:#666;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .w{fill:#fff;stroke:#666;stroke-width:2}
+  .p{fill:#555;fill-opacity:.55;stroke:#444;stroke-width:1.4}
+  .v{fill:#b03a2e;fill-opacity:.7;stroke:#b03a2e;stroke-width:1}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="hach" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#666" stroke-width="1"/></pattern></defs>
+
+<text class="t" x="20" y="28">Indicador de tração direta (DTI, arruela com saliências)</text>
+
+<!-- vista de frente -->
+<text class="b" x="40" y="66">vista da face com saliências</text>
+<circle class="s" cx="180" cy="210" r="110"/>
+<circle class="w" cx="180" cy="210" r="42"/>
+<circle class="h" cx="180" cy="210" r="72"/>
+<ellipse class="p" cx="180" cy="144" rx="16" ry="9"/>
+<ellipse class="p" cx="242.8" cy="189.6" rx="9" ry="16" transform="rotate(-18 242.8 189.6)"/>
+<ellipse class="p" cx="218.8" cy="263.4" rx="16" ry="9" transform="rotate(-36 218.8 263.4)"/>
+<ellipse class="p" cx="141.2" cy="263.4" rx="16" ry="9" transform="rotate(36 141.2 263.4)"/>
+<ellipse class="p" cx="117.2" cy="189.6" rx="9" ry="16" transform="rotate(18 117.2 189.6)"/>
+<g id="cota-ID" class="cota"><line class="d" x1="138" y1="210" x2="222" y2="210" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="180" y="204">ID</text></g>
+<g id="cota-PTD" class="cota"><line class="d" x1="180" y1="210" x2="230" y2="158" marker-end="url(#a)"/><text x="300" y="120">PTD (Ø tangente às saliências)</text><line class="d" x1="298" y1="124" x2="236" y2="154"/></g>
+<g id="cota-OD" class="cota"><line class="e" x1="70" y1="214" x2="70" y2="358"/><line class="e" x1="290" y1="214" x2="290" y2="358"/><line class="d" x1="70" y1="350" x2="290" y2="350" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="180" y="372">OD</text></g>
+
+<!-- corte -->
+<text class="b" x="400" y="66">corte (antes do aperto)</text>
+<rect class="hc" x="420" y="200" width="90" height="30"/>
+<rect class="hc" x="560" y="200" width="90" height="30"/>
+<path class="hc" d="M455,200 Q470,175 485,200 z"/>
+<path class="hc" d="M585,200 Q600,175 615,200 z"/>
+<g id="cota-espessura-sem" class="cota"><line class="e" x1="650" y1="200" x2="690" y2="200"/><line class="e" x1="650" y1="230" x2="690" y2="230"/><line class="d" x1="684" y1="200" x2="684" y2="230" marker-start="url(#a)" marker-end="url(#a)"/><text x="692" y="222">espessura sem saliência</text></g>
+<g id="cota-espessura-com" class="cota"><line class="e" x1="420" y1="230" x2="390" y2="230"/><line class="e" x1="470" y1="181" x2="390" y2="181"/><line class="d" x1="396" y1="181" x2="396" y2="230" marker-start="url(#a)" marker-end="url(#a)"/><text x="360" y="260">com saliência</text></g>
+
+<!-- montado sob a cabeça -->
+<text class="b" x="400" y="310">montado sob a cabeça (após o aperto)</text>
+<rect class="s" x="420" y="330" width="230" height="30"/>
+<text class="n" x="660" y="350">cabeça do parafuso</text>
+<rect class="hc" x="420" y="366" width="230" height="24"/>
+<path class="p" d="M455,366 L485,366 L482,360 L458,360 z"/>
+<path class="p" d="M585,366 L615,366 L612,360 L588,360 z"/>
+<rect class="v" x="520" y="361" width="40" height="4"/>
+<g id="cota-folga" class="cota"><line class="d" x1="640" y1="404" x2="560" y2="364" marker-end="url(#a)"/><text x="600" y="420">folga medida com lâmina calibradora</text></g>
+<text class="n" x="660" y="382">DTI (saliências achatadas)</text>
+
+<text class="n" x="20" y="448">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

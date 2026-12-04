@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="960" height="530" role="img" aria-label="Chumbadores — com gancho e reto com cabeça: comprimento, gancho, ângulo, rosca, trecho zincado, corpo e ponta colorida">
+<title>Chumbadores — com gancho e reto com cabeça: comprimento, gancho, ângulo, rosca, trecho zincado, corpo e ponta colorida (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .cc{fill:#c9c9c9;fill-opacity:.4;stroke:#999;stroke-width:1.2;stroke-dasharray:4 3}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .z{fill:#9bb7d4;fill-opacity:.5;stroke:#4a6f96;stroke-width:1.2}
+  .k{fill:#b03a2e;fill-opacity:.6;stroke:#b03a2e;stroke-width:1}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Chumbadores (anchor rods) — formas e cotas de pedido</text>
+
+<!-- concreto -->
+<rect class="cc" x="20" y="200" width="920" height="270"/>
+<text class="n" x="840" y="462">concreto</text>
+
+<!-- chumbador com gancho -->
+<text class="b" x="60" y="66">com gancho (L)</text>
+<path class="s" d="M150,90 L170,90 L170,400 Q170,430 200,430 L320,430 L320,450 L200,450 Q150,450 150,400 z"/>
+<path class="e" d="M150,100 L170,106 M150,112 L170,118 M150,124 L170,130 M150,136 L170,142 M150,148 L170,154 M150,160 L170,166"/>
+<rect class="k" x="150" y="86" width="20" height="8"/>
+<g id="cota-L" class="cota"><line class="e" x1="150" y1="90" x2="90" y2="90"/><line class="e" x1="150" y1="430" x2="90" y2="430"/><line class="d" x1="98" y1="90" x2="98" y2="430" marker-start="url(#a)" marker-end="url(#a)"/><text x="30" y="300">L (até o</text><text x="30" y="318">lado interno)</text></g>
+<g id="cota-gancho" class="cota"><line class="e" x1="170" y1="452" x2="170" y2="488"/><line class="e" x1="320" y1="452" x2="320" y2="488"/><line class="d" x1="170" y1="482" x2="320" y2="482" marker-start="url(#a)" marker-end="url(#a)"/><text x="330" y="488">gancho</text></g>
+<g id="cota-angulo" class="cota"><path class="d" d="M160,370 A60,60 0 0,0 220,430"/><text x="225" y="392">ângulo da dobra</text></g>
+<g id="cota-dobra" class="cota"><line class="d" x1="110" y1="470" x2="160" y2="440" marker-end="url(#a)"/><text x="30" y="485">seção na dobra</text></g>
+<g id="cota-rosca" class="cota"><line class="e" x1="170" y1="168" x2="210" y2="168"/><line class="e" x1="170" y1="90" x2="210" y2="90"/><line class="d" x1="204" y1="90" x2="204" y2="168" marker-start="url(#a)" marker-end="url(#a)"/><text x="212" y="134">rosca</text></g>
+
+<!-- chumbador reto com cabeça -->
+<text class="b" x="470" y="66">reto com cabeça (ou porca soldada)</text>
+<rect class="s" x="580" y="90" width="20" height="350"/>
+<rect class="s" x="560" y="440" width="60" height="18"/>
+<path class="e" d="M580,100 L600,106 M580,112 L600,118 M580,124 L600,130 M580,136 L600,142 M580,148 L600,154"/>
+<rect class="z" x="577" y="90" width="26" height="80"/>
+<rect class="k" x="580" y="86" width="20" height="8"/>
+<rect class="s" x="550" y="150" width="80" height="14"/>
+<rect class="s" x="520" y="186" width="140" height="14"/>
+<text class="n" x="664" y="198">placa de base</text>
+<g id="cota-zincado" class="cota"><line class="e" x1="603" y1="170" x2="700" y2="170"/><line class="e" x1="603" y1="90" x2="700" y2="90"/><line class="d" x1="694" y1="90" x2="694" y2="170" marker-start="url(#a)" marker-end="url(#a)"/><text x="702" y="126">trecho zincado</text></g>
+<g id="cota-cor" class="cota"><line class="d" x1="540" y1="104" x2="578" y2="92" marker-end="url(#a)"/><text x="360" y="110">ponta pintada (cor do grau)</text></g>
+<g id="cota-D" class="cota"><line class="d" x1="545" y1="135" x2="575" y2="135" marker-end="url(#a)"/><line class="d" x1="640" y1="135" x2="605" y2="135" marker-end="url(#a)"/><text x="470" y="140">D (rosca)</text></g>
+<g id="cota-corpo" class="cota"><line class="d" x1="660" y1="320" x2="602" y2="320" marker-end="url(#a)"/><line class="d" x1="530" y1="320" x2="578" y2="320" marker-end="url(#a)"/><text x="668" y="326">Ø do corpo</text></g>
+
+<text class="n" x="20" y="520">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

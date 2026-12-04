@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-F912",
+ "titulo": "ASTM F912-99 — Parafusos sem cabeça (set screws) com sextavado interno de aço liga",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1",
+   "texto": "Parafusos de fixação sem cabeça com sextavado interno (SSS) de aço liga temperado e revenido. Feitos para trabalhar em compressão (a ponta aperta o eixo); por isso não passam por ensaio de fragilização. Para tração, consultar o fabricante sobre liga e dureza. Dimensões e pontas pela B18.3. Versão métrica: F912M.",
+   "valores": [
+    {"parametro": "Faixa de tamanho", "valor": "0,060 a 2,000 in", "item": "1.1", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#L-sem-cabeca"},
+    {"parametro": "Dureza", "valor": "45 a 53 HRC, do núcleo à superfície", "item": "1.1, 6.2"}
+   ],
+   "figuras": ["esquemas/parafuso-sextavado-interno-tipos.svg"]
+  },
+  {
+   "titulo": "Fabricação, material e acabamento",
+   "item": "4, 5",
+   "texto": "Forjados, conformados, extrudados, usinados ou retificados; têmpera em óleo e revenimento até a dureza. Aço liga (Cr, Ni, Mo ou V); aqui a adição de Bi, Se, Te ou Pb para usinabilidade é PERMITIDA. Acabamento padrão à escolha do fabricante: brilhante sem revestimento, óxido negro térmico ou químico (sem ensaio de hidrogênio); outros revestimentos especificados no pedido, com cuidado contra fragilização.",
+   "valores": []
+  },
+  {
+   "titulo": "Torque do sextavado",
+   "item": "6.1, 11.2, Tabela 2",
+   "texto": "Parafuso rosqueado num bloco de aço (furo classe 2B) até ficar faceado, apoiado em base firme; a chave entra até o fundo do sextavado e aplica o torque da tabela; não pode espanar o sextavado nem estourar a peça.",
+   "valores": [
+    {"parametro": "Classe do furo do bloco de ensaio", "valor": "2B", "item": "11.2"}
+   ],
+   "figuras": ["esquemas/parafuso-sextavado-interno-tipos.svg"]
+  },
+  {
+   "titulo": "Descarbonetação e carbonetação",
+   "item": "7.1, 11.4, Tabela 3",
+   "texto": "Sem descarbonetação total; a parcial limitada pela Tabela 3. Corte longitudinal da rosca; medida óptica (nital, 100 ×) ou microdureza (arbitragem): leitura 1 no diâmetro menor, na bissetriz do filete (metal-base); leitura 2 na mesma bissetriz perto da crista; leitura 3 no flanco junto à superfície. Queda de mais de 30 pontos de 1 para 2 = descarbonetação; aumento de mais de 30 pontos de 1 para 3 = carbonetação; ambos reprovam. Roscas com mais de 48 fios/in só por exame óptico.",
+   "valores": [
+    {"parametro": "Metal-base a partir da raiz — mín.", "valor": "0,75 hs", "item": "Tabela 3", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#descarbonetacao"},
+    {"parametro": "Descarbonetação parcial na raiz — máx.", "valor": "0,1 hs", "item": "Tabela 3", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#descarbonetacao"},
+    {"parametro": "Variação de microdureza que reprova", "valor": "> 30 pontos", "item": "11.4.4"},
+    {"parametro": "Só exame óptico acima de", "valor": "48 fios por polegada", "item": "11.4.3.1", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#altura-filete"}
+   ],
+   "figuras": ["esquemas/fixador-dureza-locais-ensaio.svg"]
+  },
+  {
+   "titulo": "Descontinuidades e lote",
+   "item": "9, 10",
+   "texto": "Defeitos pela F788; trinca ligando o sextavado à periferia proibida; trinca de têmpera proibida em qualquer lugar. Ensaios extras por lote de mesmo diâmetro e comprimento; reprovando uma amostra, reensaia-se o dobro.",
+   "valores": []
+  }
+ ]
+}

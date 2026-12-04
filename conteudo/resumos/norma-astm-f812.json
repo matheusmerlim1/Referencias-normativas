@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-F812",
+ "titulo": "ASTM F812/F812M-97 — Descontinuidades de superfície em porcas (séries polegada e métrica)",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos",
+   "item": "1, 4",
+   "texto": "Limites admissíveis de descontinuidades de superfície em porcas. Tipos: trinca (de têmpera, de forjamento, de inclusão não metálica, do elemento de trava em porcas autotravantes, do lábio que retém a arruela), estouro, costura, dobra, vazio, marca de ferramenta, mossa/arranhão. Unidades SI ou polegada, usadas separadamente. Fonte: cópia digitalizada com OCR em duas colunas — números com nota \"OCR — conferir\".",
+   "valores": [],
+   "figuras": ["esquemas/fixador-descontinuidades-superficie.svg"]
+  },
+  {
+   "titulo": "Limites admissíveis",
+   "item": "5",
+   "texto": "Trinca de têmpera proibida. Trincas de forjamento e de inclusão nas faces de topo e de apoio permitidas em número e largura limitados (e, para porcas de 5 a 36 mm / 1/4 a 1 1/2 in com descontinuidade, confirmação por ensaio de carga de prova com cone). Trinca do elemento de trava limitada por largura conforme o diâmetro. Estouros na interseção das faces com os planos da chave com largura limitada. Vazios com profundidade e área limitadas. Mossas aceitas se não prejudicarem a função.",
+   "valores": [
+    {"parametro": "Trinca de forjamento/inclusão — largura máx.", "valor": "0,02 D ou 0,30 mm (0,012 in), o maior", "item": "5.3", "cota": "esquemas/fixador-descontinuidades-superficie.svg#porca-trinca", "nota": "OCR — conferir."},
+    {"parametro": "Trinca do elemento de trava (rosca interna) — métrico 5–10 / >10–24 / > 24 mm", "valor": "0,18 / 0,25 / 0,40 mm", "item": "5.4.2.1", "cota": "esquemas/fixador-descontinuidades-superficie.svg#porca-trava", "nota": "OCR — conferir."},
+    {"parametro": "Trinca do elemento de trava — polegada (> 7/16 a 1 in / acima)", "valor": "0,010 / 0,016 in", "item": "5.4.2", "cota": "esquemas/fixador-descontinuidades-superficie.svg#porca-trava", "nota": "OCR — conferir faixas."},
+    {"parametro": "Estouro na interseção face × plano da chave — largura máx.", "valor": "0,25 mm (0,010 in) + 0,02 S", "item": "5.6", "cota": "esquemas/fixador-descontinuidades-superficie.svg#porca-estouro", "nota": "OCR — conferir (S = medida entre faces)."},
+    {"parametro": "Vazio — profundidade máx.", "valor": "0,25 mm (0,010 in) ou 0,02 D, o maior", "item": "5.9", "cota": "esquemas/fixador-descontinuidades-superficie.svg#porca-face", "nota": "OCR — conferir."},
+    {"parametro": "Marca de ferramenta na face de apoio — rugosidade máx.", "valor": "3,2 µm (125 µin)", "item": "5.10.1", "cota": "esquemas/fixador-descontinuidades-superficie.svg#porca-face"},
+    {"parametro": "Costura na face da chave", "valor": "permitida dentro dos limites da norma", "item": "5.7", "cota": "esquemas/fixador-descontinuidades-superficie.svg#porca-costura"}
+   ],
+   "figuras": ["esquemas/fixador-descontinuidades-superficie.svg"]
+  },
+  {
+   "titulo": "Ensaio com cone e inspeção",
+   "item": "6, 7",
+   "texto": "Porcas com descontinuidade nas faixas indicadas passam pelo ensaio de carga de prova com cone da F606, com carga reduzida em função do diâmetro (CPL = PL·(1 − fator·D), um fator para cada série). Sem instrução do comprador, inspeção visual por amostragem e medição das descontinuidades encontradas.",
+   "valores": [
+    {"parametro": "Carga com cone — série métrica (D em mm) / polegada (D em in)", "valor": "CPL = PL (1 − 0,012 D) / CPL = PL (1 − 0,30 D)", "item": "6.2", "nota": "OCR — conferir."}
+   ],
+   "figuras": ["esquemas/fixador-dureza-locais-ensaio.svg"]
+  }
+ ]
+}

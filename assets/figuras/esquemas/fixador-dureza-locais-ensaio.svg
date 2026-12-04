@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Locais de medição de dureza em fixadores — carbonetação na rosca, meio raio, arruela e porca">
+<title>Locais de medição de dureza em fixadores — carbonetação na rosca, meio raio, arruela e porca (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .hc{fill:url(#hach);stroke:#666;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .w{fill:#fff;stroke:#666;stroke-width:2}
+  .p{fill:#b03a2e;stroke:#fff;stroke-width:1}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="hach" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#666" stroke-width="1"/></pattern></defs>
+
+<text class="t" x="20" y="28">Locais de medição de dureza em fixadores roscados, arruelas e porcas</text>
+
+<!-- A: corte longitudinal da rosca (carbonetação) -->
+<text class="b" x="30" y="70">A — corte longitudinal da rosca</text>
+<path class="s" d="M40,190 L65,130 L90,190 L115,130 L140,190 L165,130 L190,190 L215,130 L240,190 L265,130 L290,190 L290,320 L40,320 z"/>
+<line class="h" x1="30" y1="160" x2="300" y2="160"/>
+<text class="n" x="30" y="152">Ø primitivo</text>
+<line class="c" x1="30" y1="330" x2="300" y2="330"/>
+<text class="n" x="230" y="348">eixo</text>
+<line class="e" x1="215" y1="130" x2="330" y2="130"/>
+<circle class="p" cx="160" cy="164" r="5"/>
+<circle class="p" cx="215" cy="262" r="5"/>
+<g id="cota-superficie" class="cota"><line class="d" x1="110" y1="225" x2="157" y2="168" marker-end="url(#a)"/><text x="40" y="240">1 — junto ao flanco</text></g>
+<g id="cota-interna" class="cota"><line class="e" x1="215" y1="262" x2="330" y2="262"/><line class="d" x1="322" y1="130" x2="322" y2="262" marker-start="url(#a)" marker-end="url(#a)"/><text x="180" y="295">2 — a partir da crista</text></g>
+
+<!-- B: meio raio a um diâmetro da ponta -->
+<text class="b" x="360" y="70">B — arbitragem (parafuso/rebite)</text>
+<path class="s" d="M400,90 L480,90 L480,290 L470,300 L410,300 L400,290 z"/>
+<path class="e" d="M400,200 L480,210 M400,215 L480,225 M400,230 L480,240 M400,245 L480,255 M400,260 L480,270 M400,275 L480,285"/>
+<line class="c" x1="380" y1="230" x2="500" y2="230"/>
+<text class="n" x="360" y="225">corte</text>
+<g id="cota-distancia-ponta" class="cota"><line class="e" x1="480" y1="300" x2="530" y2="300"/><line class="d" x1="522" y1="230" x2="522" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="530" y="270">≈ 1 Ø da ponta</text></g>
+<circle class="hc" cx="440" cy="410" r="60"/>
+<circle class="p" cx="470" cy="410" r="5"/>
+<g id="cota-meio-raio" class="cota"><line class="d" x1="440" y1="410" x2="466" y2="410" marker-end="url(#a)"/><text x="478" y="400">r/2</text></g>
+<g id="cota-diametro" class="cota"><line class="e" x1="380" y1="415" x2="380" y2="492"/><line class="e" x1="500" y1="415" x2="500" y2="492"/><line class="d" x1="380" y1="486" x2="500" y2="486" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="440" y="506">Ø nominal</text></g>
+
+<!-- C: arruela (núcleo e bigorna) -->
+<text class="b" x="600" y="160">C — arruela / DTI</text>
+<rect class="hc" x="600" y="200" width="60" height="40"/>
+<rect class="hc" x="710" y="200" width="60" height="40"/>
+<line class="h" x1="590" y1="212" x2="790" y2="212"/>
+<circle class="p" cx="630" cy="212" r="5"/>
+<g id="cota-profundidade-nucleo" class="cota"><line class="e" x1="770" y1="200" x2="800" y2="200"/><line class="d" x1="794" y1="186" x2="794" y2="200" marker-end="url(#a)"/><line class="d" x1="794" y1="226" x2="794" y2="212" marker-end="url(#a)"/><text x="700" y="185">profundidade do núcleo</text></g>
+<rect class="s" x="612" y="240" width="36" height="50"/>
+<g id="cota-bigorna" class="cota"><line class="e" x1="612" y1="292" x2="612" y2="318"/><line class="e" x1="648" y1="292" x2="648" y2="318"/><line class="d" x1="612" y1="312" x2="648" y2="312" marker-start="url(#a)" marker-end="url(#a)"/><text x="600" y="336">bigorna de ponto</text></g>
+
+<!-- D: porca (posições) -->
+<text class="b" x="780" y="380">D — porca (corte)</text>
+<path class="hc" d="M935,450 L897.5,515 L822.5,515 L785,450 L822.5,385 L897.5,385 z"/>
+<circle class="w" cx="860" cy="450" r="30"/>
+<g id="cota-posicoes-porca" class="cota"><circle class="p" cx="896" cy="450" r="5"/><circle class="p" cx="912" cy="450" r="5"/><circle class="p" cx="927" cy="450" r="5"/><text x="620" y="440">posições 1 (junto ao furo),</text><text x="620" y="458">2 (núcleo), 3 (junto ao canto)</text></g>
+
+<!-- E: descarbonetação num filete -->
+<text class="b" x="772" y="138">E — descarbonetação</text>
+<path class="s" d="M830,300 L885,170 L940,300 z"/>
+<path d="M838,300 L885,190 L932,300" fill="none" stroke="#b03a2e" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line class="h" x1="826" y1="202" x2="944" y2="202"/>
+<g id="cota-altura-filete" class="cota"><line class="e" x1="885" y1="170" x2="955" y2="170"/><line class="e" x1="940" y1="300" x2="955" y2="300"/><line class="d" x1="950" y1="170" x2="950" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="912" y="160">hs</text></g>
+<g id="cota-descarbonetacao" class="cota"><line class="e" x1="830" y1="300" x2="812" y2="300"/><line class="d" x1="818" y1="300" x2="818" y2="202" marker-start="url(#a)" marker-end="url(#a)"/><text x="800" y="330">metal-base até a linha</text><text x="800" y="348">camada clara na raiz</text></g>
+
+<text class="n" x="20" y="548">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

@@ -1,0 +1,47 @@
+{
+ "id": "ASTM-F879",
+ "titulo": "ASTM F879-98 — Parafusos allen de aço inoxidável com cabeça abaulada (botão) e escareada",
+ "secoes": [
+  {
+   "titulo": "Escopo e condições",
+   "item": "1, 3",
+   "texto": "Parafusos de cabeça abaulada (SBHCS) e escareada chata (SFHCS) com sextavado interno, em inox austenítico (Grupo 1), para resistência geral à corrosão. Duas condições: AF (solubilizado, resistência máxima limitada, mínima permeabilidade) e CW (encruado). A liga dentro do grupo é escolha do fabricante, informada no certificado (S2 fixa a liga).",
+   "valores": [
+    {"parametro": "Faixa de rosca nominal", "valor": "0,060 a 0,625 in", "item": "1.1", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#botao"}
+   ],
+   "figuras": ["esquemas/parafuso-sextavado-interno-tipos.svg"]
+  },
+  {
+   "titulo": "Fabricação",
+   "item": "5",
+   "texto": "Rosca sempre laminada. AF: solubilizado após a fabricação com resfriamento rápido para não precipitar carbonetos. CW: material recozido na usina e encruado.",
+   "valores": [
+    {"parametro": "Solubilização (AF)", "valor": "1900 ± 50 °F", "item": "5.3"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "7, Tabelas 1 e 3",
+   "texto": "Peças com comprimento ≥ 3 D são rompidas em tamanho real (ruptura pela cabeça é aceita se a carga for atingida); mais curtas, só dureza. Como a cabeça é crítica, a carga mínima da condição CW usa 95 ksi reduzido em 20 % (76 ksi) sobre a área resistente; a AF usa 85 ksi como máximo.",
+   "valores": [
+    {"parametro": "AF — tração / extensão / dureza", "valor": "≤ 85 ksi / 0,6 D / ≤ B85", "item": "Tabela 1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "CW — tração / extensão / dureza", "valor": "≥ 90 ksi / 0,4 D / B80–C33", "item": "Tabela 1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1", "nota": "Divergência interna: o escopo (1.2.2) fala em 95 ksi mínimo para CW; a Tabela 1 dá 90 ksi em tamanho real."},
+    {"parametro": "Ensaio em tamanho real a partir de", "valor": "comprimento 3 D", "item": "7.2", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#L"},
+    {"parametro": "Carga — 1/4-20 (AF máx. / CW mín.)", "valor": "2 703 / 2 420 lb", "item": "Tabela 3"},
+    {"parametro": "Carga — 0,086-56 (AF máx. / CW mín.)", "valor": "255 / 280 lb", "item": "Tabela 3", "nota": "Erro da norma: com área 0,00370 in² e 85 ksi a carga AF seria ≈ 314 lb (como na F837); o 255 impresso fica abaixo do próprio mínimo CW."}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Corrosão, dimensões e descontinuidades",
+   "item": "8–10",
+   "texto": "Matéria-prima capaz de passar no ensaio de carbonetos da A262 (Prática A como triagem, E se falhar); peças trabalhadas a quente são solubilizadas e ensaiadas por lote. Dimensões pela B18.3. Defeitos pela F788 com os limites adicionais dos parafusos allen. Ensaios por lote só com S1; reprovando, reensaia-se o dobro.",
+   "valores": [
+    {"parametro": "Zona sem defeito no sextavado", "valor": "0,1 T do fundo", "item": "10.2.1.2", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#zona-fundo"},
+    {"parametro": "Defeito no sextavado — comprimento / profundidade", "valor": "≤ 0,25 T / ≤ 0,03 D e ≤ 0,005 in", "item": "10.2.1.2", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#T"},
+    {"parametro": "Costura no corpo — prof. máx.", "valor": "0,03 D ou 0,008 in, o maior", "item": "10.2.1.3", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#costura"}
+   ],
+   "figuras": ["esquemas/parafuso-sextavado-interno-tipos.svg"]
+  }
+ ]
+}

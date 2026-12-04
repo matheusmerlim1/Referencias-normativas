@@ -1,0 +1,67 @@
+{
+ "id": "ASTM-F837",
+ "titulo": "ASTM F837-98 — Parafusos de cabeça cilíndrica com sextavado interno (allen) de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo, grupos e condições",
+   "item": "1, 3",
+   "texto": "Requisitos químicos e mecânicos de parafusos allen de cabeça cilíndrica (SHCS) em polegadas, de inox, para resistência geral à corrosão. Grupo 1 austenítico em duas condições — AF (solubilizado depois de fabricado, baixa resistência e baixa permeabilidade) e CW (encruado) — e Grupo 5 martensítico na condição HT (temperado). Designação: F837 Grupo 1 AF, Grupo 1 CW ou Grupo 5 HT.",
+   "valores": [
+    {"parametro": "Faixa de rosca nominal", "valor": "0,060 a 1,500 in", "item": "1.1", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#D"}
+   ],
+   "figuras": ["esquemas/parafuso-sextavado-interno-tipos.svg"]
+  },
+  {
+   "titulo": "Fabricação e tratamento",
+   "item": "5, 6",
+   "texto": "Rosca laminada até 1,00 in de diâmetro e 6 in de comprimento (salvo acordo); maiores podem ser laminadas, cortadas ou retificadas. AF solubilizado após fabricar; CW recozido na usina e depois encruado; HT austenitizado, temperado e revenido baixo. Acabamento padrão: limpo, decapado e passivado (A380 ou A967).",
+   "valores": [
+    {"parametro": "Rosca laminada obrigatória até", "valor": "Ø 1,00 in e comprimento 6 in", "item": "5.2", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#L"},
+    {"parametro": "Grupo 5 HT — austenitização / revenimento mín.", "valor": "1800 ± 50 °F (≥ 1/2 h) / 525 °F (≥ 1 h)", "item": "6.3"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "8, Tabela 1",
+   "texto": "Tração em tamanho real, extensão até a ruptura (fração do diâmetro), CP usinado e dureza por condição. Em conflito, a tração prevalece sobre dureza baixa.",
+   "valores": [
+    {"parametro": "AF (0,060–1,500 in) — tração / extensão mín.", "valor": "≤ 85 ksi / 0,6 D; dureza B70–B95", "item": "Tabela 1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "CW 0,060–0,625 in — tração / extensão mín.", "valor": "≥ 95 ksi / 0,4 D; dureza B80–C33", "item": "Tabela 1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "CW 0,750–1,500 in — tração / extensão mín.", "valor": "≥ 70 ksi / 0,2 D; dureza B74–C30", "item": "Tabela 1", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#L1"},
+    {"parametro": "HT — tração mín. / dureza", "valor": "160 ksi / C36–C43 (extensão 0,2 D a partir de 0,250 in)", "item": "Tabela 1", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#D"},
+    {"parametro": "Medição do comprimento L1 (extensão)", "valor": "± 0,005 in; adaptador roscado 1 D", "item": "13.2.3", "cota": "esquemas/fixador-ensaio-tracao-cunha.svg#engajamento", "nota": "A referência da medida pode ser o fundo do sextavado."},
+    {"parametro": "Amostra por lote — até 800 / 801–8 000 / 8 001–22 000 / > 22 000", "valor": "1 / 2 / 3 / 5", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/fixador-ensaio-tracao-cunha.svg"]
+  },
+  {
+   "titulo": "Composição e corrosão",
+   "item": "7, 9, Tabela 2",
+   "texto": "Ligas austeníticas 303, 304, 304L, 305, 384, XM1, XM7, 316, 316L e martensíticas (410, 416…). A liga usada tem de constar do certificado (S2 fixa a liga). A matéria-prima austenítica (exceto 303/303Se) tem de passar no ensaio de carbonetos da A262.",
+   "valores": [
+    {"parametro": "316 — Mo", "valor": "2,0 a 3,0 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Dimensões e descontinuidades",
+   "item": "10, 11.2",
+   "texto": "Dimensões pela B18.3. Defeitos de superfície pela F788 e mais: trinca de forjamento ligando o sextavado à periferia da cabeça é proibida; perto do fundo do sextavado nenhum defeito; costuras no corpo com profundidade limitada; nenhuma descontinuidade transversal na concordância cabeça-corpo; dobras de rosca só na crista e nos flancos fora do cilindro primitivo.",
+   "valores": [
+    {"parametro": "Zona sem defeito no sextavado", "valor": "0,1 T a partir do fundo (T = engajamento da chave)", "item": "11.2.2", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#zona-fundo"},
+    {"parametro": "Defeito no restante do sextavado — comprimento / profundidade", "valor": "≤ 0,25 T / ≤ 0,03 D e ≤ 0,005 in", "item": "11.2.2", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#T"},
+    {"parametro": "Costura no corpo — profundidade máx.", "valor": "0,03 D ou 0,008 in, o maior", "item": "11.2.3", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#costura"},
+    {"parametro": "Dobra na crista da rosca", "valor": "≤ 25 % da altura básica do filete", "item": "11.2.5", "cota": "esquemas/fixador-dureza-locais-ensaio.svg#altura-filete"}
+   ],
+   "figuras": ["esquemas/parafuso-sextavado-interno-tipos.svg"]
+  },
+  {
+   "titulo": "Suplementares",
+   "item": "S1–S8",
+   "texto": "S1 ensaio por lote de embarque; S2 liga fixa; S3 permeabilidade (no CW pode não ser possível atender junto com a resistência); S4 marcação da liga; S5 marcação da condição e S6 marca do fabricante (a partir de 1/4 in); S7 cabeça forjada a frio; S8 ensaios de corrosão.",
+   "valores": [
+    {"parametro": "S3 — permeabilidade máx. (Grupo 1 AF)", "valor": "1,5 a 100 Oe", "item": "S3.1"},
+    {"parametro": "S5/S6 — marcação a partir de", "valor": "Ø 1/4 in (0,250)", "item": "S5.1, S6.1", "cota": "esquemas/parafuso-sextavado-interno-tipos.svg#D"}
+   ]
+  }
+ ]
+}

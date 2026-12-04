@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-F871",
+ "titulo": "ASTM F871M-98 — Revestimentos eletrodepositados em componentes com rosca métrica M",
+ "secoes": [
+  {
+   "titulo": "Escopo e ideia central",
+   "item": "Introdução, 1",
+   "texto": "Requisitos dimensionais de revestimento eletrolítico (cádmio, zinco, cobre-níquel-cromo, níquel-cromo) em fixadores de aço ou liga de cobre com rosca métrica M (posições g, f, e na rosca externa; H, G na interna). A camada não pode fazer a rosca ultrapassar o perfil básico: só se deposita a espessura que cabe no afastamento fundamental da tolerância. Classifica a condição de serviço (SC 0 a SC 4) e trata do alívio de hidrogênio de fixadores de alta resistência e cementados.",
+   "valores": [],
+   "figuras": ["esquemas/fixadores-camadas-superficiais.svg"]
+  },
+  {
+   "titulo": "Espessura",
+   "item": "6.2, Tabelas 1–4",
+   "texto": "A espessura vem da condição de serviço (Tabela 1, ligada às normas A165, B633, B456); SC 4 e muitas vezes SC 3 não cabem em rosca padrão. Mede-se a espessura local (mínimo nas superfícies significativas) e a média do lote (pelo Anexo A2, por dissolução e área). Passar no calibrador \"passa\" dispensa reprovar por média acima do máximo. As Tabelas 3 e 4 dão, por passo, o afastamento fundamental e quais códigos de espessura cabem em parafusos curtos (L/D ≤ 5) e longos — a ponta e a cabeça acumulam mais camada.",
+   "valores": [
+    {"parametro": "Condição de serviço 0 — espessura normal", "valor": "3 µm", "item": "Tabela 1, Nota 1", "cota": "esquemas/fixadores-camadas-superficiais.svg#camada"},
+    {"parametro": "Espessura especificada 3 / 5 / 8 / 10 / 13 µm — média do lote (mín.–máx.)", "valor": "3–5 / 4–6 / 7–10 / 9–12 / 11–15 µm", "item": "Tabela 2", "cota": "esquemas/fixadores-camadas-superficiais.svg#camada"},
+    {"parametro": "Espessura especificada 15 / 20 / 25 / 30 µm — média do lote (mín.–máx.)", "valor": "14–18 / 18–23 / 23–28 / 27–35 µm", "item": "Tabela 2", "cota": "esquemas/fixadores-camadas-superficiais.svg#camada"},
+    {"parametro": "Espessura local mínima", "valor": "igual à especificada", "item": "Tabela 2", "cota": "esquemas/fixadores-camadas-superficiais.svg#espessura"},
+    {"parametro": "Parafuso \"curto\" nas tabelas de acomodação", "valor": "L/D ≤ 5", "item": "6.2.2.1", "cota": "esquemas/fixadores-camadas-superficiais.svg#revestido"},
+    {"parametro": "Folga para camada — rosca 6g, M10 (passo 1,5)", "valor": "afastamento −32 µm; curtos: códigos 3, 5 ou 8; longos: 3 ou 5", "item": "Tabela 3", "cota": "esquemas/fixadores-camadas-superficiais.svg#folga"}
+   ],
+   "figuras": ["esquemas/fixadores-camadas-superficiais.svg"]
+  },
+  {
+   "titulo": "Fragilização por hidrogênio",
+   "item": "6.3, 8.2, 9.3",
+   "texto": "Classe 10.9, cementados e conjuntos com arruela cativa endurecida vão à estufa logo após o banho; o tempo conta a partir de quando as peças atingem a temperatura mínima. Para 12.9 ou mais duro, pré-tratamento sem ácido, banho de alta eficiência e tempo/temperatura definidos por experimento. Classe 10.9 ou mais, e superfície ≥ 35 HRC, passam por ensaio de fragilização (F606M), com amostra pela Tabela 5.",
+   "valores": [
+    {"parametro": "Estufa — classe 10.9 / cementados", "valor": "≥ 4 h a 180–230 °C", "item": "6.3.1"},
+    {"parametro": "Prazo recomendado para a estufa", "valor": "≤ 4 h após o banho", "item": "6.3.3"},
+    {"parametro": "Ensaio de fragilização obrigatório", "valor": "classe ≥ 10.9 ou superfície ≥ 35 HRC", "item": "6.3.4"}
+   ]
+  }
+ ]
+}
