@@ -1,0 +1,229 @@
+{
+ "id": "SSPC-GPP-27.2",
+ "titulo": "SSPC GPP cap. 27.2 (3ª ed., 1993) — Manuseio e destinação de resíduos (RCRA)",
+ "secoes": [
+  {
+   "titulo": "Definições e base legal",
+   "item": "A",
+   "texto": "Resíduo sólido é qualquer material descartado (lixo, lodo, semissólido e líquidos não regulados pela lei da água). Resíduo perigoso é subconjunto das substâncias perigosas, pela inflamabilidade, corrosividade, reatividade ou toxicidade, ou por estar listado. O RCRA (1976) e as emendas de 1984 controlam o resíduo perigoso da geração à destinação (Subtítulo C; o D trata dos resíduos sólidos comuns, o I dos tanques enterrados); a CERCLA trata de áreas abandonadas e emergências. Partes de maior interesse: 40 CFR 261 (identificação), 262 (geradores), 268 (restrição de disposição em solo); também 263 (transportadores) e 264–265 (instalações de tratamento, armazenagem e disposição).",
+   "figuras": [
+    "esquemas/sspc-residuo-perigoso-gerador.svg",
+    "esquemas/residuos-fluxo.svg"
+   ]
+  },
+  {
+   "titulo": "Classificação: listado ou característico",
+   "item": "B.1–2, Tab. 5",
+   "texto": "Listados: mais de 400 substâncias, como solventes usados de tinta (xileno, acetona, acetato de etila, MIBK) e halogenados (cloreto de metileno, tricloroetano), cada uma com código EPA (ex. F003 para xileno). Característicos: inflamável, corrosivo, reativo (cianetos, oxidantes) ou tóxico. A toxicidade, medida pelo ensaio de lixiviação TCLP (Método 1311: material fragmentado agitado 24 h em ácido), é o que torna perigosa a borra de tinta com chumbo — o critério de maior impacto na pintura. Códigos 'D' identificam os característicos (chumbo = D008).",
+   "valores": [
+    {
+     "parametro": "Inflamável",
+     "valor": "líquido com ponto de fulgor abaixo de 60 °C (140 °F)",
+     "item": "B.2.a"
+    },
+    {
+     "parametro": "Corrosivo",
+     "valor": "pH < 2 ou > 12,5, ou muito corrosivo ao aço",
+     "item": "B.2.b"
+    },
+    {
+     "parametro": "Chumbo no extrato TCLP que torna o resíduo perigoso",
+     "valor": "5 mg/L ou mais (D008)",
+     "item": "B.2.d"
+    },
+    {
+     "parametro": "Limites TCLP — arsênio / bário / cádmio",
+     "valor": "5,0 / 100,0 / 1,0 mg/L",
+     "item": "Tab. 5"
+    },
+    {
+     "parametro": "Limites TCLP — mercúrio / selênio / prata",
+     "valor": "0,2 / 1,0 / 5,0 mg/L",
+     "item": "Tab. 5",
+     "nota": "A linha do cromo (D007) está ilegível na cópia OCR — conferir na norma."
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-residuo-perigoso-gerador.svg"
+   ]
+  },
+  {
+   "titulo": "Outros casos de classificação",
+   "item": "B.3",
+   "texto": "Resíduo agudamente perigoso (certos pesticidas, dioxinas) tem regras próprias, raro na pintura. Resíduo reutilizado ou reciclado de forma legítima não segue o Subtítulo C. Recipiente 'vazio' (esvaziado pelos meios usuais e com resíduo dentro dos limites) não está sujeito ao RCRA; acima disso, tinta com solvente provavelmente será resíduo perigoso — e aterros podem ser mais exigentes. Sucata metálica, mesmo com tinta com chumbo, é reciclável se for para siderúrgica ou fundição; se for descartada, ensaiar por TCLP.",
+   "valores": [
+    {
+     "parametro": "Recipiente 'vazio' — resíduo no fundo",
+     "valor": "no máximo 1 in (25 mm)",
+     "item": "B.3.c(2)",
+     "cota": "esquemas/sspc-residuo-perigoso-gerador.svg#residuo-fundo"
+    },
+    {
+     "parametro": "Recipiente 'vazio' até 110 gal (418 L)",
+     "valor": "no máximo 3 % da capacidade em massa",
+     "item": "B.3.c(3)"
+    },
+    {
+     "parametro": "Recipiente 'vazio' acima de 110 gal (418 L)",
+     "valor": "no máximo 0,3 % da capacidade em massa",
+     "item": "B.3.c(4)"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-residuo-perigoso-gerador.svg"
+   ]
+  },
+  {
+   "titulo": "Responsabilidades do gerador",
+   "item": "C.1–2",
+   "texto": "O dono da estrutura é o gerador principal do resíduo da remoção de tinta, mesmo que a contratada faça o jato (em alguns estados ela é co-geradora, sem tirar a responsabilidade do dono); em oficina, a oficina é a geradora. Transporte dentro do terreno não exige licença; fora dele, só transportador licenciado. Deveres: identificar o resíduo (por conhecimento do processo ou laboratório — na remoção de tinta, amostras representativas por fluxo); obter número EPA (permanente, por local ou provisório); notificar e certificar cada remessa (certificação falsa dá multa ou prisão); manifesto em cada remessa; embalagem e rotulagem pelas regras de transporte; tambores estanques tampados em área trancada e drenada, inspecionados; plano de contingência e treinamento; plano de análise antes de tratar no local.",
+   "valores": [
+    {
+     "parametro": "Grande gerador",
+     "valor": "≥ 1 000 kg (2 200 lb) por mês ou > 6 000 kg (13 200 lb) acumulados",
+     "item": "C.2"
+    },
+    {
+     "parametro": "Pequeno gerador",
+     "valor": "100 a 1 000 kg (220–2 200 lb) por mês e < 6 000 kg acumulados",
+     "item": "C.2"
+    },
+    {
+     "parametro": "Gerador isento condicional",
+     "valor": "< 100 kg (220 lb) por mês — sem relatórios, mas ensaio e destinação corretos",
+     "item": "C.2"
+    },
+    {
+     "parametro": "Número EPA provisório",
+     "valor": "para geração imprevista de mais de 1 000 kg (2 200 lb)",
+     "item": "C.2.b(3)"
+    },
+    {
+     "parametro": "Retorno do manifesto assinado",
+     "valor": "45 dias (grande gerador); 60 dias (pequeno)",
+     "item": "C.2.d"
+    },
+    {
+     "parametro": "Plano de análise para tratamento no local",
+     "valor": "protocolado pelo menos 30 dias antes",
+     "item": "C.2.h"
+    },
+    {
+     "parametro": "Acumulação no local sem licença — grande gerador",
+     "valor": "até 90 dias (+ até 30 dias por motivo imprevisto)",
+     "item": "C.2.i"
+    },
+    {
+     "parametro": "Acumulação no local — pequeno gerador",
+     "valor": "180 dias, podendo chegar a 270",
+     "item": "C.2.i"
+    },
+    {
+     "parametro": "Guarda de manifestos e documentos",
+     "valor": "pelo menos 3 anos",
+     "item": "C.2.j"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-residuo-perigoso-gerador.svg",
+    "esquemas/residuos-armazenamento-area.svg"
+   ]
+  },
+  {
+   "titulo": "Transporte, tratamento, armazenagem e destinação",
+   "item": "C.3",
+   "texto": "Fora do terreno valem as regras de transportadores (40 CFR 263). Tratamento é qualquer processo que neutralize, recupere ou torne o resíduo menos perigoso ou mais fácil de transportar/armazenar; armazenagem é a guarda temporária; disposição é qualquer descarga que possa levar o resíduo ao ambiente. A instalação final devolve o manifesto assinado ao gerador.",
+   "figuras": [
+    "esquemas/sspc-residuo-perigoso-gerador.svg"
+   ]
+  },
+  {
+   "titulo": "Amostragem e ensaio",
+   "item": "D",
+   "texto": "Resíduos listados (solventes) são perigosos por definição — não precisam de ensaio. Para tinta líquida, laboratório determina o ponto de fulgor; na dúvida, tratar tinta com solvente como perigosa. pH de ácidos e removedores se mede no campo com papel indicador; a FISPQ indica as características. Borra de tinta e abrasivo com metais exigem ensaio de laboratório com amostragem pelo procedimento da EPA (mistura homogênea, amostras aleatórias). Quem aceita tratar como perigoso dispensa o ensaio, mas convém guardar ao menos uma amostra para histórico e orientar o tratamento.",
+   "valores": [
+    {
+     "parametro": "Amostras para provar que o resíduo não é perigoso",
+     "valor": "em geral no mínimo 4",
+     "item": "D"
+    },
+    {
+     "parametro": "Massa da amostra para TCLP",
+     "valor": "≈ 100 g (¼ lb)",
+     "item": "D"
+    },
+    {
+     "parametro": "Duração do ensaio",
+     "valor": "≈ 24 h",
+     "item": "D"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-residuo-perigoso-gerador.svg"
+   ]
+  },
+  {
+   "titulo": "Tratamento e destinação",
+   "item": "E",
+   "texto": "A restrição de disposição em solo (1990) proíbe aterrar resíduo perigoso sem tratamento. Fora do local: estabilização com cal (controle de pH — o chumbo é anfótero, excesso de cal volta a solubilizá-lo) ou cimento portland (blocos de concreto; finos de coletor exigem mais água e dosagem de laboratório); tinta e diluente são incinerados; ácidos e bases neutralizados. Escolher instalação licenciada e transportador com número EPA. No local: tratar no prazo de 90 dias, com plano aprovado; depois de não perigoso, pode ir a aterro classe C ou D. Pré-tratamento do abrasivo: granalha de aço (a estabilização pode não durar, pois a granalha oxida) ou aditivo cimentício proprietário.",
+   "valores": [
+    {
+     "parametro": "Cal para estabilizar resíduo com chumbo",
+     "valor": "≈ 10 a 15 % em massa",
+     "item": "E.1.a"
+    },
+    {
+     "parametro": "Cimento portland",
+     "valor": "≥ 10 % em massa → chumbo lixiviável ≈ 0,05 a 0,1 mg/L",
+     "item": "E.1.a"
+    },
+    {
+     "parametro": "Traço típico de blocos",
+     "valor": "136 kg (300 lb) de resíduo + 43 kg (94 lb, 1 saco) de cimento + 28 L (7,5 gal) de água; a/c 0,5",
+     "item": "E.1.a",
+     "nota": "Não serve para finos de coletor."
+    },
+    {
+     "parametro": "Estabilidade dos blocos (Método 1320)",
+     "valor": "sem aumento do chumbo lixiviável em 10 ciclos",
+     "item": "E.1.a"
+    },
+    {
+     "parametro": "Granalha de aço G-80 adicionada ao abrasivo",
+     "valor": "3 a 6 % em massa → chumbo de > 50 mg/L para < 1–2 mg/L",
+     "item": "E.3.a"
+    },
+    {
+     "parametro": "Aditivo proprietário",
+     "valor": "15 a 18 % da massa do abrasivo → ≈ 0,1 mg/L, estável em lixiviações repetidas",
+     "item": "E.3.b"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-residuo-perigoso-gerador.svg",
+    "esquemas/residuo-ensaio-solubilizacao.svg"
+   ]
+  },
+  {
+   "titulo": "Regras estaduais",
+   "item": "F",
+   "texto": "Estados podem assumir o programa (cerca de 45 em 1989) e ser mais rigorosos. A Califórnia tem limites próprios de metais solúveis e totais e inclui o zinco (tinta rica em zinco usada pode ser perigosa); Michigan também inclui zinco. Resíduo não perigoso é assunto estadual: Illinois exige ensaio e manifesto de todo resíduo de remoção de chumbo mesmo abaixo do limite; Pensilvânia regula resíduos 'residuais' — nesses casos o custo se aproxima do perigoso. Aterros relutam em receber resíduo com chumbo mesmo aprovado no TCLP.",
+   "valores": [
+    {
+     "parametro": "Zinco perigoso na Califórnia",
+     "valor": "> 250 mg/L (solúvel, STLC) ou > 5 000 mg/kg (total, TTLC)",
+     "item": "F"
+    },
+    {
+     "parametro": "Custo de destinação citado",
+     "valor": "≈ US$ 100/t (não perigoso, sem regra especial) × US$ 400/t (perigoso)",
+     "item": "F"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-residuo-perigoso-gerador.svg",
+    "esquemas/residuos-fluxo.svg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "SSPC-GPP-8.0",
+ "titulo": "SSPC GPP cap. 8.0 (3ª ed., set. 1993, revisão) — Custos de pintura, orçamento e contratos",
+ "secoes": [
+  {
+   "titulo": "Estimativa de custo",
+   "item": "I–II",
+   "texto": "A pintura existe por razões econômicas. O orçamento parte da área (ou toneladas), do preparo, do número de demãos, da produtividade de jato e pintura, do consumo de abrasivo e tinta (rendimento teórico menos perdas), mão de obra, equipamento, acesso, encargos e lucro. Um exemplo calcula a pintura externa de um tanque novo com zinco inorgânico e epóxi poliamida.",
+   "valores": [
+    {
+     "parametro": "Perda de tinta sobre o rendimento teórico",
+     "valor": "20 a 30 %",
+     "item": "II"
+    },
+    {
+     "parametro": "Consumo de abrasivo por bico",
+     "valor": "¼ a ½ t por hora",
+     "item": "II"
+    },
+    {
+     "parametro": "Rendimentos teóricos do exemplo",
+     "valor": "zinco inorgânico 300 ft²/gal a 3 mils (≈ 7,4 m²/L a 75 µm); epóxi poliamida 160 ft²/gal a 5 mils (≈ 3,9 m²/L a 125 µm)",
+     "item": "II",
+     "cota": "esquemas/sspc-ps-sistema-demaos.svg#primer"
+    },
+    {
+     "parametro": "Tanque do exemplo",
+     "valor": "Ø 200 ft × 48 ft de altura (≈ 61 m × 14,6 m)",
+     "item": "II",
+     "cota": "esquemas/tanque-atmosferico-projeto.svg#diametro-tanque"
+    },
+    {
+     "parametro": "Sistema alternativo comparado",
+     "valor": "jato comercial (SP 6) e três demãos de 2,5 mils (≈ 65 µm) de alquídica",
+     "item": "II",
+     "cota": "esquemas/sspc-ps-sistema-demaos.svg#total"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-ps-sistema-demaos.svg",
+    "esquemas/tanque-atmosferico-projeto.svg"
+   ]
+  },
+  {
+   "titulo": "Escolha do sistema e vida útil",
+   "item": "III–IV, Tab. 2–3",
+   "texto": "Não copiar especificação de outro serviço sem avaliar o ambiente. Comparar sistemas pelo custo total ao longo da vida da estrutura (valor presente, inflação e juros), não pelo custo inicial; a Tabela 2 compara sistemas de epóxi tolerante à superfície para uma vida de 35 anos, e a Tabela 3 estima a vida até a primeira manutenção de dezenas de sistemas (tintas, zinco, galvanização, metalização) por ambiente. Se a corrosão do aço é baixa, pintar pode não se justificar.",
+   "valores": [
+    {
+     "parametro": "Corrosão do aço acima da qual a pintura se justifica economicamente",
+     "valor": "≈ 2 mils/ano (≈ 50 µm/ano)",
+     "item": "III",
+     "cota": "esquemas/sspc-zonas-ambientais.svg#perda-espessura",
+     "nota": "leitura do PDF em colunas intercaladas — conferir o sentido exato da frase"
+    },
+    {
+     "parametro": "Exemplo da Tab. 2 — epóxi tolerante 2 demãos, SP 6",
+     "valor": "vida 8 anos (ideal) / 12 anos (prática); 6 pinturas em 35 anos",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Inflação no valor presente (exemplo)",
+     "valor": "US$ 10 hoje → US$ 12,76 em 5 anos a 5 %; US$ 7,92 a 10 % rendem US$ 12,76 em 5 anos",
+     "item": "V"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-manutencao-programa.svg"
+   ]
+  },
+  {
+   "titulo": "Oficina × campo, zinco × galvanização",
+   "item": "IV",
+   "texto": "Jato em oficina com turbina custa cerca de metade do jato em campo e permite aplicar o sistema no melhor momento; com volume mínimo de aço, sai mais barato que limpeza manual em campo. Primers resistentes à abrasão (zinco inorgânico) e calços de madeira no transporte reduzem retoques. Fabricantes podem ter só cerca de 24 h para jatear, pintar e carregar. Adiar o acabamento para depois da partida (para usar verba de manutenção) costuma sair caro.",
+   "valores": [
+    {
+     "parametro": "Galvanização de 1½ oz/ft² (≈ 460 g/m²)",
+     "valor": "equivale em espessura a ≈ 2,5 mils (≈ 65 µm) de zinco rico",
+     "item": "IV",
+     "cota": "esquemas/galvanizacao-imersao-ensaios.svg#espessura"
+    },
+    {
+     "parametro": "Ponto de equilíbrio galvanizar × zinco rico",
+     "valor": "≈ 275 ft²/t: acima disso galvanizar; abaixo, zinco rico",
+     "item": "IV"
+    },
+    {
+     "parametro": "Área por tonelada de aço",
+     "valor": "perfis grandes 100–250 ft²/t; médios 200–300; leves 300–400; treliças 350–500 (média para converter: 250)",
+     "item": "IV"
+    },
+    {
+     "parametro": "Jato em oficina mais barato que limpeza manual em campo",
+     "valor": "a partir de ≈ 250 t de aço",
+     "item": "IV"
+    },
+    {
+     "parametro": "Resistência ao calor citada",
+     "valor": "zinco rico/galvanizado abaixo ou acima do ponto de fusão do zinco, indicado como 399 °C (750 °F)",
+     "item": "IV",
+     "nota": "valor como está no texto"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-primer-zinco-soldavel.svg",
+    "esquemas/galvanizacao-imersao-ensaios.svg"
+   ]
+  },
+  {
+   "titulo": "Custos de material e de aplicação; contratos",
+   "item": "V–VII, Tab. 4–6",
+   "texto": "As Tabelas 4 a 6 trazem custos típicos de tintas e de pintura em oficina e em campo por área (valores de 1993). Contratos: preço global, por unidade ou por administração; especificação clara do preparo, das demãos, da inspeção e da garantia evita disputas.",
+   "figuras": [
+    "esquemas/sspc-qualificacao-empresa-pintura.svg"
+   ]
+  }
+ ]
+}

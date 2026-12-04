@@ -1,0 +1,75 @@
+{
+ "id": "SSPC-GPP-16.2",
+ "titulo": "SSPC GPP cap. 16.2 (3ª ed., 1993) — Revestimentos e proteção catódica de dutos",
+ "secoes": [
+  {
+   "titulo": "Revestimento e proteção catódica juntos",
+   "item": "I–II",
+   "texto": "Duto longo tem área externa enorme, e nenhum revestimento é perfeito; a proteção catódica cobre as falhas. Se o espaço sob um revestimento descolado fica seco, não há corrosão; se entra água, a proteção catódica pode não alcançar (blindagem). Qualidades do revestimento que importam para a proteção catódica: resistência elétrica efetiva, aderência e, acima de tudo, estabilidade ao longo do tempo. Um único furo pequeno derruba muito a resistência efetiva, e o descolamento em volta do furo aumenta a área exposta e a corrente necessária.",
+   "valores": [
+    {
+     "parametro": "Exemplo de resistência — furo num esmalte de alcatrão",
+     "valor": "esmalte de 3/32 pol (2,38 mm) sem falhas, duto de 36 pol × 10 milhas em solo de 1 000 Ω·cm: ≈ 5 148 Ω; um furo de 1/16 pol (1,59 mm) baixa o total a ≈ 230 Ω (redução de 95,5 %)",
+     "item": "II",
+     "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#descontinuidade"
+    },
+    {
+     "parametro": "Descolamento que dobra a área exposta num furo de ¼ pol (6,35 mm)",
+     "valor": "apenas ≈ 52 mils (1,32 mm) de levantamento a partir da borda",
+     "item": "II",
+     "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#descontinuidade"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-corrosao-pilha-tinta.svg"
+   ]
+  },
+  {
+   "titulo": "Teoria e critérios de proteção",
+   "item": "III–IV",
+   "texto": "Onde a corrente contínua sai do metal para o eletrólito há corrosão; onde entra, há proteção. A proteção catódica força a corrente a entrar no duto em toda a superfície, a partir de leitos de ânodos. Critérios (NACE RP-01-69) medidos com eletrodo de cobre/sulfato de cobre saturado em contato com o eletrólito: potencial de pelo menos −0,85 V com a corrente aplicada, ou deslocamento de polarização de no mínimo 100 mV (medido pelo decaimento ao desligar). Potenciais menos negativos indicam proteção incompleta; muito mais negativos desperdiçam energia e podem descolar o revestimento (hidrogênio, álcali).",
+   "valores": [
+    {
+     "parametro": "Critério de potencial do aço",
+     "valor": "pelo menos −0,85 V contra Cu/CuSO₄ saturado",
+     "item": "IV",
+     "cota": "esquemas/protecao-catodica-duto-terrestre.svg#afastamento-anodo",
+     "nota": "encaixe aproximado: o desenho mostra o arranjo de medição e do ânodo"
+    },
+    {
+     "parametro": "Critério de polarização",
+     "valor": "deslocamento mínimo de 100 mV",
+     "item": "IV"
+    }
+   ],
+   "figuras": [
+    "esquemas/protecao-catodica-duto-terrestre.svg"
+   ]
+  },
+  {
+   "titulo": "Sistemas galvânico e por corrente impressa",
+   "item": "V–VI, Tab. 1",
+   "texto": "Ânodos galvânicos (magnésio, zinco) geram a própria corrente — bons para dutos bem revestidos, baixa demanda e solos de baixa resistividade; também resolvem pilhas de metais diferentes. Corrente impressa: retificadores (ou geradores, motores, células solares, termelétricas — Tabela 1) e leitos de ânodos (grafite, ferro-silício) para demandas maiores. O projeto define a vida da instalação e a corrente de proteção; o leito pode ser afastado do duto e trocado periodicamente sem parar a linha.",
+   "valores": [
+    {
+     "parametro": "Vida típica de projeto de leitos de ânodos",
+     "valor": "≈ 15 anos (substituições a cada 10 a 15 anos ou mais)",
+     "item": "V–VI"
+    }
+   ],
+   "figuras": [
+    "esquemas/protecao-catodica-duto-terrestre.svg",
+    "esquemas/protecao-catodica-anodos.svg"
+   ]
+  },
+  {
+   "titulo": "Interferência, isolamento e manutenção",
+   "item": "VII–IX",
+   "texto": "Correntes de outras estruturas protegidas podem corroer dutos vizinhos (interferência), resolvida com ligações e ensaios. Juntas isolantes separam trechos e instalações. Dutos quentes (acima de ≈ 38 °C) e em permafrost criam condições severas. O sistema só protege se for operado e mantido: medições periódicas de potencial, inspeção de retificadores e ânodos e registros.",
+   "figuras": [
+    "esquemas/protecao-catodica-duto-terrestre.svg",
+    "esquemas/retificador-protecao-catodica.svg"
+   ]
+  }
+ ]
+}

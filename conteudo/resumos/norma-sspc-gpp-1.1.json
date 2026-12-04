@@ -1,0 +1,101 @@
+{
+ "id": "SSPC-GPP-1.1",
+ "titulo": "SSPC GPP cap. 1.1 (3ª ed., 1993) — Corrosão do aço",
+ "secoes": [
+  {
+   "titulo": "Por que o aço corrói",
+   "item": "I–II",
+   "texto": "O ferro extraído do minério é termodinamicamente instável e tende a voltar ao estado de óxido (ferrugem). A corrosão é uma pilha eletroquímica: no ânodo o ferro se dissolve e libera elétrons; no cátodo esses elétrons reduzem hidrogênio ou oxigênio dissolvido, gerando álcali. A principal função da tinta é isolar o metal do meio; alguns constituintes ainda reduzem a velocidade das reações onde o isolamento falha (poros, riscos, falhas).",
+   "valores": [
+    {
+     "parametro": "Superfície que corrói como ânodo no início da imersão",
+     "valor": "cerca de 50 % da área",
+     "item": "II",
+     "nota": "o restante age como cátodo; com o tempo o ataque se espalha pela superfície"
+    },
+    {
+     "parametro": "Diferença de potencial de uma pilha de aeração diferencial",
+     "valor": "pode passar de 100 mV",
+     "item": "II"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-corrosao-pilha-tinta.svg"
+   ]
+  },
+  {
+   "titulo": "Passivação e pigmentos inibidores",
+   "item": "II",
+   "texto": "Películas finas de óxido aderente deslocam o potencial do ferro no sentido nobre (passivação), como fazem pigmentos do tipo zarcão e cromatos. Em imersão contínua isso pode criar pilha galvânica entre o aço passivado sob a tinta e o aço nu de uma falha; por isso já se propôs evitar pigmentos passivantes em imersão. Na atmosfera, com filme de umidade pouco condutor, o benefício de passivar a falha supera esse efeito.",
+   "figuras": [
+    "esquemas/sspc-corrosao-pilha-tinta.svg"
+   ]
+  },
+  {
+   "titulo": "Corrosão nas descontinuidades da película",
+   "item": "IV",
+   "texto": "O ataque mais grave acontece em poros, riscos e falhas, não sob a película íntegra. A corrente da pilha segue a lei de Ohm: cai com a polarização e com a resistência do circuito (resistência dentro da falha, do filme de umidade e da própria película). Película mais espessa aumenta essas resistências, e a falha entupida de ferrugem resiste ainda mais: aço com tinta espessa e muitos poros pequenos ficou mais de um ano em água do mar sem corrosão visível. A carepa de laminação é catódica ao aço e cria pilhas fortes nas suas falhas — motivo para removê-la antes de pintar. A corrosividade é maior em água do mar que em água doce e em imersão que na atmosfera.",
+   "valores": [
+    {
+     "parametro": "Espessura da película",
+     "valor": "quanto maior, maior a resistência elétrica do circuito e menor a corrente de corrosão na falha",
+     "item": "IV",
+     "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#espessura-pelicula",
+     "nota": "relação qualitativa; o capítulo não fixa valor"
+    },
+    {
+     "parametro": "Faixa de corrosividade entre atmosferas (programa da ASTM)",
+     "valor": "cerca de 8 500 para 1",
+     "item": "IV"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-corrosao-pilha-tinta.svg"
+   ]
+  },
+  {
+   "titulo": "Pigmentação anódica (zinco) e catódica (cobre)",
+   "item": "V–VI",
+   "texto": "Zinco em matriz orgânica ou de silicato é anódico ao aço e anula a força motriz da pilha, desde que o teor de pó seja alto o bastante para haver contato elétrico entre as partículas. Pigmento metálico nobre (cobre em tinta anti-incrustante) na superfície criaria um cátodo e pode acelerar o ataque nas falhas, o que limitou seu uso. Revestimentos sobre superfícies catódicas devem resistir ao álcali gerado.",
+   "figuras": [
+    "esquemas/sspc-corrosao-pilha-tinta.svg"
+   ]
+  },
+  {
+   "titulo": "Proteção catódica com pintura",
+   "item": "VIII–IX",
+   "texto": "A proteção catódica (ânodos de zinco, alumínio, magnésio ou corrente impressa) fornece elétrons de fonte externa; a película de alta resistência aumenta o alcance da corrente e reduz o consumo. O controle é feito pelo potencial medido contra eletrodo de referência. Correntes de fuga (por exemplo, solda em navio flutuante com retorno inadequado) saem pelas falhas da pintura e causam ataque localizado severo. Em estruturas no Mar do Norte, o aço de armadura de grandes tanques de concreto ficou catódico e acelerou a corrosão do aço externo nas falhas da pintura.",
+   "valores": [
+    {
+     "parametro": "Critério de proteção do aço em água do mar",
+     "valor": "potencial natural ≈ −600 mV levado a −850 mV",
+     "item": "VIII",
+     "nota": "o capítulo cita o eletrodo de calomelano saturado como referência; conferir o eletrodo de referência do critério"
+    },
+    {
+     "parametro": "Potencial polarizado máximo (conservador) para evitar empolamento da tinta",
+     "valor": "≈ −1 000 mV contra calomelano saturado",
+     "item": "VIII"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-corrosao-pilha-tinta.svg"
+   ]
+  },
+  {
+   "titulo": "Composição do aço",
+   "item": "X",
+   "texto": "Aços de baixa liga (Cu, Cr, Ni, Si, P) formam ferrugem fina e protetora na atmosfera, e a pintura sobre eles dura mais; a vantagem não se repete em imersão, onde oxigênio dissolvido, organismos e velocidade da água dominam.",
+   "valores": [
+    {
+     "parametro": "Vantagem do aço de baixa liga sobre o pior aço (painéis riscados, perda de massa, praia de Kure Beach)",
+     "valor": "10 : 1; com pré-tratamento fosfatizante, 20 : 1",
+     "item": "X"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-zonas-ambientais.svg"
+   ]
+  }
+ ]
+}

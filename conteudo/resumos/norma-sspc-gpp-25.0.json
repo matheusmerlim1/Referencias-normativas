@@ -1,0 +1,139 @@
+{
+ "id": "SSPC-GPP-25.0",
+ "titulo": "SSPC GPP cap. 25.0 (3ª ed., 1993) — Projeto de estruturas seguras contra a corrosão",
+ "secoes": [
+  {
+   "titulo": "Princípio",
+   "item": "I–III",
+   "texto": "Pintura raramente corrige um projeto ruim; a maioria das falhas por corrosão seria evitada na fase de projeto. Materiais (aço, solda, fixadores, plásticos, vedantes, tintas) devem ser avaliados em conjunto, pela função e pela resistência à corrosão no tempo exigido. Regras: escolher pelo desempenho e custo no ciclo de vida, não especificar material mais caro que o necessário, evitar materiais inflamáveis ou que liberem fumos corrosivos/tóxicos em locais críticos.",
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg"
+   ]
+  },
+  {
+   "titulo": "Compatibilidade de metais diferentes",
+   "item": "IV.B",
+   "texto": "Separar as superfícies de contato com isolante (gaxeta, fita butílica, vedante) espesso e largo o bastante para a umidade não contornar; não acoplar catodo grande a anodo pequeno — peças-chave pequenas no metal mais nobre e o membro menos nobre maior ou mais espesso, com folga para corrosão e fácil substituição. Proteger bordas de chapas cladeadas, afastar a umidade das juntas bimetálicas, não enterrar o par em meio poroso sem proteção, não usar aterro com escória/cinzas. Sem separação dielétrica, pintar os fixadores com primer e encapsular as pontas; só vedar a junta é medida mais fraca.",
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg",
+    "esquemas/sspc-corrosao-pilha-tinta.svg"
+   ]
+  },
+  {
+   "titulo": "Revestimentos, correntes de fuga",
+   "item": "IV.C–D",
+   "texto": "Limpar, tratar e aplicar primer nas peças da junta bimetálica antes de montar, em local abrigado. Pintura não isola galvanicamente. Revestimento metálico sobre a junta deve ser menos nobre que os dois metais; tintas com metal não vão sobre zinco ou alumínio em estruturas submersas em água do mar. Revestimentos mal curados são fonte de corrosão. Peças zincadas ou cadmiadas não vão em compartimentos aquecidos com fenólicos ou isolantes instáveis; fixadores galvanizados não vão em inox a alta temperatura. Correntes de fuga: luvas isolantes, aumento da resistência de contato com o solo, revestimento isolante, condutos e proteção catódica.",
+   "valores": [
+    {
+     "parametro": "Temperatura acima da qual alguns vinílicos podem liberar ácido clorídrico",
+     "valor": "66 °C (150 °F)",
+     "item": "IV.C.8"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg",
+    "esquemas/protecao-catodica-drenagem.svg"
+   ]
+  },
+  {
+   "titulo": "Geometria",
+   "item": "V",
+   "texto": "Formas simples, lisas e aerodinâmicas; áreas propensas à corrosão acessíveis; tamanho das peças compatível com o processo de proteção (ex.: imersão simples ou dupla na galvanização). Evitar retenção de líquidos (furos de dreno), condensação, sobreposições e frestas — se inevitáveis, sobreposição voltada para baixo e selada; não usar cantoneiras costas com costas parafusadas ou soldadas de forma intermitente; evitar soldas horizontais inacessíveis. Armadura no concreto com cobrimento conforme a agressividade; armadura revestida (epóxi em pó) onde há água do mar ou sal de degelo.",
+   "valores": [
+    {
+     "parametro": "Cobrimento mínimo da armadura — ambiente ameno",
+     "valor": "1,3 cm (½ in)",
+     "item": "V.11",
+     "cota": "esquemas/sspc-projeto-anticorrosivo-detalhes.svg#cobrimento"
+    },
+    {
+     "parametro": "Cobrimento mínimo da armadura — ambiente corrosivo",
+     "valor": "5 cm (2 in)",
+     "item": "V.11",
+     "cota": "esquemas/sspc-projeto-anticorrosivo-detalhes.svg#cobrimento"
+    },
+    {
+     "parametro": "Cobrimento mínimo da armadura — estruturas hidráulicas",
+     "valor": "5 a 8 cm (2 a 3 in)",
+     "item": "V.11",
+     "cota": "esquemas/sspc-projeto-anticorrosivo-detalhes.svg#cobrimento"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg"
+   ]
+  },
+  {
+   "titulo": "Geometria para a pintura",
+   "item": "VI",
+   "texto": "Superfícies a unir devem ser acessíveis para limpar, pintar e manter; o arranjo deve facilitar a pintura inicial e a repintura. Aço para galvanizar sem extremos de peso e seção, contraventado contra empeno, com soldas contínuas e sem poros fechando as peças (exceto pontas abertas de perfis tubulares). Para metalização, geometria que permita jatear e cobrir tudo. Formas complexas e fixadores salientes reduzem a eficácia da tinta; arredondar cantos.",
+   "valores": [
+    {
+     "parametro": "Cantos e bordas",
+     "valor": "bem arredondados (sem valor numérico na norma)",
+     "item": "VI.6",
+     "cota": "esquemas/sspc-projeto-anticorrosivo-detalhes.svg#raio-canto"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg",
+    "esquemas/sspc-galvanizacao-projeto-imersao.svg"
+   ]
+  },
+  {
+   "titulo": "Mecânica: corrosão sob tensão, fadiga, hidrogênio",
+   "item": "VII",
+   "texto": "Não usar materiais sensíveis a corrosão sob tensão ou fadiga-corrosão em estruturas críticas muito carregadas; evitar fragilização por hidrogênio na limpeza, soldagem, tratamento, proteção catódica e operação; entalhes e mudanças de seção reduzem a resistência; evitar molha-e-seca de membros críticos; montar sem forçar; preferir juntas soldadas simples a sobreposição, solda a ponto, rebite ou parafuso; nada de solda intermitente em estrutura tensionada. Superfície: limpeza de alto grau nas áreas críticas, jato em aços de alta resistência, shot peening para fadiga; em juntas de atrito com parafuso de alta resistência, só revestimentos aprovados pelo AISC; aliviar tensões das soldas antes de galvanizar; dobras de raio amplo no aço a galvanizar.",
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg",
+    "esquemas/sspc-galvanizacao-projeto-imersao.svg"
+   ]
+  },
+  {
+   "titulo": "Configuração e preparo da superfície",
+   "item": "VIII",
+   "texto": "Superfícies simples, compactas e drenáveis; contornos arredondados; partes críticas visíveis e acessíveis; vedação de descontinuidades (sempre sobre metal com tinta inibidora). Nivelar rugosidade excessiva por esmerilhamento e massa. Remover respingos, escória e rebarbas de solda antes da limpeza geral. Para decapagem e galvanização, sem frestas ou rebaixos. Remover óleo, graxa e sais antes da limpeza especificada; só limpeza anódica em aço de alta resistência e baixa liga; limpeza a chama não remove carepa; o método preferido é o jato abrasivo, com perfil adequado à tinta.",
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg",
+    "esquemas/sspc-imperfeicoes-superficie.svg"
+   ]
+  },
+  {
+   "titulo": "Proteção",
+   "item": "IX",
+   "texto": "A proteção complementa o que o projeto já garante. Três vias: separar a superfície do meio (revestimento metálico, tinta, plástico, revestimento interno, fita), proteção catódica/anódica e alteração do meio; combinadas, rendem mais que a soma. Primers de pré-fabricação fazem parte do sistema. Um bom selante/acabamento tem boa aderência ao primer, baixa permeabilidade, película espessa e resistências química, à abrasão e ao clima. Pintar as faces de contato antes de montar; minimizar corte e solda de peças pintadas; prever compatibilidade com proteção catódica. Ventilação, desumidificação e inibidores alteram o meio; não usar isolantes ou vedantes com sais solúveis ou ácidos.",
+   "valores": [
+    {
+     "parametro": "Umidade relativa a manter com ventilação/condicionamento",
+     "valor": "abaixo de 60 %",
+     "item": "IX.17"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg",
+    "esquemas/sspc-ps-sistema-demaos.svg"
+   ]
+  },
+  {
+   "titulo": "Manutenção, economia e plano de ação",
+   "item": "X–XII",
+   "texto": "Estrutura aberta à inspeção, proteções 'repetíveis e reparáveis', membros críticos fora de lugares inacessíveis, espaço livre atrás de equipamentos auxiliares, proteção de equipamentos vizinhos contra abrasivo no jato in situ; o que não puder ser limpo e repintado deve ser totalmente fechado e estanque. Avaliar se trocar sai mais barato que manter. Na pintura, a tinta é pequena parte do custo; a mão de obra domina. Menos peso de aço reduz fabricação, transporte, montagem e repintura. O projetista deve escrever um plano de controle de corrosão compreensível por todos, sem superdimensionar.",
+   "valores": [
+    {
+     "parametro": "Participação da mão de obra no custo de um serviço de pintura",
+     "valor": "cerca de 80 %",
+     "item": "XI.B"
+    },
+    {
+     "parametro": "Vida de serviço a partir da qual usar o melhor sistema disponível",
+     "valor": "estruturas permanentes com vida acima de 5 anos",
+     "item": "XI.B"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-projeto-anticorrosivo-detalhes.svg",
+    "esquemas/sspc-manutencao-programa.svg"
+   ]
+  }
+ ]
+}

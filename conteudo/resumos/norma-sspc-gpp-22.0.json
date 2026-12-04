@@ -1,0 +1,121 @@
+{
+ "id": "SSPC-GPP-22.0",
+ "titulo": "SSPC GPP cap. 22.0 (3ª ed., 1993) — Pintura de aço galvanizado",
+ "secoes": [
+  {
+   "titulo": "Por que pintar o galvanizado",
+   "item": "I–II",
+   "texto": "A galvanização protege por barreira e catodicamente nas falhas; a vida depende do ambiente e da espessura de zinco (a eletrodeposição dá camadas bem mais finas que a imersão). Pinta-se para prolongar a proteção (há efeito sinérgico: zinco + tinta duram mais que a soma), para aparência e para códigos de cor de segurança (OSHA: vermelho perigo/parada, amarelo atenção; aviação: estruturas altas como antenas). O zinco é anfótero, atacado em meios ácidos e alcalinos.",
+   "valores": [
+    {
+     "parametro": "Vida da galvanização em ambiente moderado",
+     "valor": "30 a 40 anos ou mais; bem menos em ambiente severo",
+     "item": "II.A",
+     "cota": "esquemas/sspc-galvanizacao-projeto-imersao.svg#espessura-revestimento"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-galvanizacao-projeto-imersao.svg",
+    "esquemas/pintura-esquema-camadas.svg"
+   ]
+  },
+  {
+   "titulo": "Causas de falha",
+   "item": "III",
+   "texto": "Limpeza inadequada: óleo e tratamento com cromato hexavalente (contra 'ferrugem branca' na estocagem) impedem a aderência — o óleo sai com solvente (SP 1), o cromato é difícil de tirar e deve ser proibido se o aço vai ser pintado (ASTM D2092 descreve a identificação; remoção por intemperismo, lixamento ou jato leve SP 7). Primer errado: alquídicas e óleos saponificam com a alcalinidade do zinco e descolam; wash primer melhora mas não iguala outros sistemas; cimento é rígido demais; vinílicas, acrílicas e borracha clorada em laca funcionam sobre wash primer mas não têm baixo VOC; betuminosos fragilizam ao sol; 'receitas caseiras' (vinagre, sulfato de cobre) não ajudam.",
+   "valores": [
+    {
+     "parametro": "Descolamento de alquídica aplicada direto sobre galvanizado",
+     "valor": "em apenas 6 meses",
+     "item": "III.B"
+    },
+    {
+     "parametro": "Intemperismo para remover cromato",
+     "valor": "≈ 6 meses — mas intemperizar de propósito antes de pintar não é recomendado",
+     "item": "III.A"
+    }
+   ],
+   "figuras": [
+    "esquemas/pintura-preparo-superficie.svg"
+   ]
+  },
+  {
+   "titulo": "Como e quando limpar e pintar",
+   "item": "IV",
+   "texto": "Limpar com solvente ou vapor (SP 1), nunca com a alternativa alcalina. Galvanizado intemperizado ou com ferrugem localizada: jato leve (SP 7) ou hidrojato removem pouquíssimo zinco. Preferir limpar e pintar na oficina, antes da montagem (controle e pistola sem névoa sobre terceiros); em campo, pincel. Bordas, cantos e frestas recebem demão extra (faixa de reforço).",
+   "valores": [
+    {
+     "parametro": "Hidrojato para remover tinta existente",
+     "valor": "10 000 psi ou mais",
+     "item": "VI"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-pintura-aplicacao-pa1.svg"
+   ]
+  },
+  {
+   "titulo": "Sistemas para galvanizado novo",
+   "item": "V",
+   "texto": "Exterior: epóxi poliamida + uretano alifático ou látex acrílico (SSPC-PS 24); interior: epóxi poliamida. Se o acabamento atrasar mais de 7 dias, aplicar película fina do primer antes.",
+   "valores": [
+    {
+     "parametro": "Epóxi-poliuretano (exterior)",
+     "valor": "primer epóxi poliamida 3 mils secos + acabamento de uretano alifático, total mínimo 5 mils (≈ 125 µm)",
+     "item": "V",
+     "cota": "esquemas/sspc-galvanizacao-projeto-imersao.svg#espessura-revestimento",
+     "nota": "encaixe aproximado: o desenho mostra o galvanizado; a pintura vai por cima"
+    },
+    {
+     "parametro": "Látex acrílico (SSPC-PS 24)",
+     "valor": "2–3 demãos, 5–7 mils secos (≈ 125–175 µm)",
+     "item": "V",
+     "cota": "esquemas/pintura-esquema-camadas.svg#eps"
+    },
+    {
+     "parametro": "Interior",
+     "valor": "duas demãos de epóxi poliamida, total mínimo 6 mils (≈ 150 µm)",
+     "item": "V",
+     "cota": "esquemas/pintura-esquema-camadas.svg#eps"
+    },
+    {
+     "parametro": "Primer com atraso > 7 dias",
+     "valor": "película fina de 1–2 mils úmidos antes do acabamento",
+     "item": "V",
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
+    }
+   ],
+   "figuras": [
+    "esquemas/pintura-esquema-camadas.svg"
+   ]
+  },
+  {
+   "titulo": "Manutenção",
+   "item": "VI",
+   "texto": "Identificar o acabamento existente esfregando pano com metil-etil-cetona ou acetona: se sair, é solúvel (óleo, alquídico, látex, vinil, borracha clorada) — sistema de reparo A; se não, é epóxi ou uretano — sistema B. Aço exposto com ferrugem: limpar e aplicar primer antes. Em ambiente corrosivo ou costeiro, pode-se aplicar demão única de alta espessura sobre galvanizado limpo.",
+   "valores": [
+    {
+     "parametro": "Reparo A (acabamento solúvel)",
+     "valor": "pontos de aço: 2 demãos de primer alquídico de 2 mils; depois 2 demãos de látex acrílico de 1½ mil cada",
+     "item": "VI",
+     "cota": "esquemas/pintura-esquema-camadas.svg#eps"
+    },
+    {
+     "parametro": "Reparo B (acabamento insolúvel)",
+     "valor": "película fina de 1–2 mils úmidos de epóxi poliamida, cura de 4 h, demão de 3 mils (ou duas de 3 mils no aço), acabamento de uretano de 2 mils no exterior",
+     "item": "VI",
+     "cota": "esquemas/pintura-esquema-camadas.svg#eps"
+    },
+    {
+     "parametro": "Demão única de alta espessura",
+     "valor": "8–10 mils secos (≈ 200–250 µm)",
+     "item": "VI",
+     "cota": "esquemas/pintura-esquema-camadas.svg#eps"
+    }
+   ],
+   "figuras": [
+    "esquemas/pintura-esquema-camadas.svg"
+   ]
+  }
+ ]
+}
