@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A746",
+ "titulo": "ASTM A746 (99) — Tubos de ferro dúctil para esgoto por gravidade",
+ "secoes": [
+  {
+   "titulo": "Escopo e método de cálculo",
+   "item": "1, 3, 7",
+   "texto": "Tubos de ferro dúctil centrifugados com junta de encaixe (outras juntas por acordo) para esgoto por gravidade, com o cálculo da espessura pela carga de vala para revestimento interno de argamassa (rígido) ou flexível, e tabelas de cobertura máxima para os dois. Carga de vala Pv = carga de terra + carga de caminhão (com fator de impacto 1,5 e fator de carga superficial da Tabela 1). Duas verificações: tensão de flexão (D/t) e deflexão do anel (D/t1), conforme o tipo de assentamento (tipos 1 a 5, do fundo plano com reaterro solto ao berço granular compactado até a geratriz superior). Da maior espessura líquida obtida soma-se a sobra de serviço e a tolerância de fundição e escolhe-se a classe de pressão cuja espessura cubra o total.",
+   "valores": [
+    {"parametro": "Faixa de diâmetros", "valor": "4 a 64 in", "item": "1.1", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#J"},
+    {"parametro": "Tensão de flexão de projeto f", "valor": "331 MPa (48 000 psi)", "item": "3.1.10"},
+    {"parametro": "Módulo de elasticidade E", "valor": "165,5 GPa (24×10⁶ psi)", "item": "3.1.7"},
+    {"parametro": "Comprimento efetivo b / dimensão B", "valor": "36 in (0,914 m) / 1,5 ft (0,457 m)", "item": "3.1.3, 3.1.4", "cota": "esquemas/tubo-enterrado-instalacao.svg#diametro"},
+    {"parametro": "Deflexão de projeto — revestimento de argamassa", "valor": "3 % do Ø externo", "item": "7, Tabelas 7–11, nota C", "cota": "esquemas/tubo-enterrado-instalacao.svg#deflexao"},
+    {"parametro": "Deflexão de projeto — revestimento flexível (asfáltico, plástico)", "valor": "5 % do Ø externo", "item": "Tabelas 7–11, nota D", "cota": "esquemas/tubo-enterrado-instalacao.svg#deflexao"},
+    {"parametro": "Sobra de serviço (todos os diâmetros)", "valor": "0,08 in (2,0 mm)", "item": "7.2, nota 2", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#T"}
+   ],
+   "figuras": ["esquemas/tubo-enterrado-instalacao.svg", "esquemas/tubo-ferro-fundido-ponta-bolsa.svg"]
+  },
+  {
+   "titulo": "Exemplo de cálculo da norma (tubo de Ø externo 32 in)",
+   "item": "7.3",
+   "texto": "Assentamento tipo 3 com menos de 10 ft de cobertura: Pv = 8,3 + 0,7 = 9,0 psi. Pela flexão, D/t = 163 → t = 32,00/163 = 0,20 in; pela deflexão, D/t1 = 136 → t1 = 0,24 in, menos a sobra de serviço = 0,16 in. Vale a maior (0,20 in) + 0,08 in de sobra + 0,07 in de tolerância = 0,35 in, maior que os 0,34 in da classe 150 → escolhe-se a classe 200.",
+   "valores": [
+    {"parametro": "Espessura total calculada no exemplo", "valor": "0,35 in → classe 200", "item": "7.3.3, 7.3.4", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#T"},
+    {"parametro": "Cobertura do exemplo", "valor": "< 10 ft (3 m), assentamento tipo 3", "item": "7.3", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"}
+   ]
+  },
+  {
+   "titulo": "Tolerâncias, revestimentos e hidrostático",
+   "item": "5, 6, 8",
+   "texto": "Tolerâncias negativas de espessura pela Tabela 5, com tolerância extra localizada. Revestimento externo asfáltico; interno de argamassa pela AWWA C104 salvo pedido de revestimento especial. Cada tubo passa por hidrostático antes da argamassa ou do revestimento especial, mantido o tempo mínimo com registro; quem vaza é rejeitado.",
+   "valores": [
+    {"parametro": "Tolerância extra localizada", "valor": "−0,02 in (0,5 mm) em até 12 in (305 mm)", "item": "5.2, nota 1", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#T"},
+    {"parametro": "Peso mín. — até 12 in / acima", "valor": "tabelado − 6 % / − 5 %", "item": "5.3"},
+    {"parametro": "Revestimento asfáltico externo", "valor": "≈ 1 mil (0,025 mm)", "item": "6.1", "cota": "esquemas/tubo-aco-corrugado.svg#revestimento"},
+    {"parametro": "Hidrostático — pressão / duração", "valor": "≥ 3,45 MPa (500 psi) / ≥ 10 s", "item": "8.1, 8.2"},
+    {"parametro": "Classe 150 a 350 — 4 in (Ø ext. 4,80 in)", "valor": "e = 0,25 in (6,4 mm)", "item": "Tabela 2", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#T"}
+   ],
+   "figuras": ["esquemas/tubo-ferro-fundido-ponta-bolsa.svg"]
+  }
+ ]
+}

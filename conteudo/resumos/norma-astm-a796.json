@@ -1,0 +1,89 @@
+{
+ "id": "ASTM-A796",
+ "titulo": "ASTM A796/A796M (99) — Dimensionamento estrutural de tubos, tubos-arco e arcos de aço corrugado (galerias, esgoto e outras aplicações)",
+ "secoes": [
+  {
+   "titulo": "Escopo, termos e limites",
+   "item": "1, 3, 4, 5",
+   "texto": "Prática para dimensionar tubos de aço corrugado fabricados em indústria e de chapa estrutural aparafusada, enterrados em vala ou aterro. O tubo é um anel flexível que trabalha com o solo em volta. Termos: berço (camada fina sob o tubo), anca (entre o maior diâmetro horizontal e o berço), geratriz inferior (fundo), tubo-arco (topo quase semicircular, cantos de raio pequeno e fundo de raio grande), arco (apoiado em sapatas, sem fundo metálico). Não vale para estruturas de grande vão nem formas multirraio fora das descritas. Aço: escoamento 230 MPa e ruptura 310 MPa; E = 200 GPa; peso do solo, sem dado melhor, 19 kN/m³.",
+   "valores": [
+    {"parametro": "Vão ou Ø máx. — tubo e arco", "valor": "26 ft (7920 mm)", "item": "5.2", "cota": "esquemas/tubo-aco-corrugado.svg#diametro"},
+    {"parametro": "Vão máx. — tubo-arco e passagem inferior", "valor": "21 ft (6400 mm)", "item": "5.2", "cota": "esquemas/tubo-aco-corrugado.svg#vao"},
+    {"parametro": "fy / fu de projeto", "valor": "230 / 310 MPa (33 000 / 45 000 psi)", "item": "4.1"},
+    {"parametro": "Peso do solo sem dado", "valor": "19 kN/m³ (120 lbf/ft³)", "item": "4.1"},
+    {"parametro": "Fator de rigidez do solo k (aterro lateral bom a 90 % do Proctor)", "valor": "0,22", "item": "4.1"}
+   ],
+   "figuras": ["esquemas/tubo-aco-corrugado.svg", "esquemas/tubo-enterrado-instalacao.svg"]
+  },
+  {
+   "titulo": "Cargas",
+   "item": "6",
+   "texto": "A pressão de projeto soma carga de terra (coluna de solo sobre o tubo, EL = H·w), carga móvel distribuída pelo solo e impacto, aplicada como pressão de fluido no perímetro. As tabelas de carga móvel já incluem o impacto; interpolar entre coberturas. Aeronaves: carga por aeronave (FAA AC 150/5320-5B).",
+   "valores": [
+    {"parametro": "Rodovia H20 — recobrimento 1 / 2 / 3 / 4 ft (0,30 / 0,61 / 0,91 / 1,22 m)", "valor": "86,2 / 38,3 / 28,7 / 19,2 kPa", "item": "6.2.2.1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "Rodovia H20 — recobrimento 5 / 6 / 7 / 8 ft (1,52 / 1,83 / 2,13 / 2,44 m)", "valor": "12,0 / 9,6 / 8,4 / 4,8 kPa; acima de 8 ft desprezar", "item": "6.2.2.1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "Ferrovia E80 — recobrimento 2 / 5 / 8 / 10 ft (0,61 / 1,52 / 2,44 / 3,05 m)", "valor": "181,9 / 114,9 / 76,6 / 52,7 kPa", "item": "6.2.2.2", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "Ferrovia E80 — recobrimento 12 / 15 / 20 / 30 ft (3,66 / 4,57 / 6,10 / 9,14 m)", "valor": "38,3 / 28,7 / 14,4 / 4,8 kPa; acima de 30 ft desprezar", "item": "6.2.2.2", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"}
+   ],
+   "figuras": ["esquemas/tubo-enterrado-instalacao.svg"]
+  },
+  {
+   "titulo": "Dimensionamento da parede (ASD e LRFD)",
+   "item": "7, 8, 9",
+   "texto": "Três verificações do esforço anular de compressão: área de parede, flambagem e costura. ASD: P = EL + LL + IL; T = P·S/2; área exigida A = T·FS/fy, escolhendo nas tabelas de propriedades uma espessura com área igual ou maior. Se a tensão crítica de flambagem fc for menor que fy, refazer com fc (duas fórmulas conforme a esbeltez s/r em relação a √(24E/fu)/k). Costuras longitudinais (rebitadas, ponteadas, aparafusadas) precisam de resistência última de tabela ≥ T·FS; costura helicoidal agrafada ou soldada dispensa esta verificação. LRFD: pressão fatorada no topo, esforço fatorado e resistências φ·Rn para parede, flambagem e costura (fatores na Tabela 21).",
+   "valores": [
+    {"parametro": "Esforço na parede", "valor": "T = P·S/2", "item": "8.1.1.1, Eq. 3", "cota": "esquemas/tubo-aco-corrugado.svg#diametro"},
+    {"parametro": "Fator de segurança — área de parede / costura", "valor": "2 / 3", "item": "8.1.1.2, 8.1.3.2"},
+    {"parametro": "Pressão fatorada (LRFD)", "valor": "Pf = 1,95 EL + 1,75 (LL + IL)", "item": "9.1, Eq. 8"},
+    {"parametro": "Tubo-arco e passagem inferior", "valor": "calculados como tubo circular com S = 2 × raio do topo", "item": "15.1", "cota": "esquemas/tubo-aco-corrugado.svg#vao"}
+   ],
+   "figuras": ["esquemas/tubo-aco-corrugado.svg"]
+  },
+  {
+   "titulo": "Rigidez de manuseio (fator de flexibilidade)",
+   "item": "10",
+   "texto": "O tubo precisa ser rígido o bastante para transporte, manuseio e compactação lateral sem escoramento interno. Fator de flexibilidade FF = s²/(E·I), limitado por profundidade da onda e tipo de instalação; tubos com nervura têm limites em função de I^(1/3) e, se compostos com polietileno, ×1,05.",
+   "valores": [
+    {"parametro": "FF máx. em vala — onda 1/4 in (6,5 mm)", "valor": "0,245 mm/N (0,043 in/lbf)", "item": "10.2", "cota": "esquemas/tubo-aco-corrugado.svg#profundidade"},
+    {"parametro": "FF máx. em vala — onda 1/2 e 1 in (13 e 25 mm)", "valor": "0,342 mm/N (0,060 in/lbf)", "item": "10.2", "cota": "esquemas/tubo-aco-corrugado.svg#profundidade"},
+    {"parametro": "FF máx. em vala — onda 2 e 5 1/2 in (51 e 140 mm)", "valor": "0,114 mm/N (0,020 in/lbf)", "item": "10.2", "cota": "esquemas/tubo-aco-corrugado.svg#profundidade"},
+    {"parametro": "FF máx. em aterro — onda 1/4 e 1/2 in / 1 in", "valor": "0,245 / 0,188 mm/N", "item": "10.3", "cota": "esquemas/tubo-aco-corrugado.svg#profundidade"},
+    {"parametro": "FF máx. em aterro — onda 2 e 5 1/2 in: circular / arco e tubo-arco", "valor": "0,114 / 0,171 mm/N", "item": "10.3", "cota": "esquemas/tubo-aco-corrugado.svg#profundidade"},
+    {"parametro": "Tubo com nervura de 3/4 in (19 mm) — vala com envoltória / sem / aterro", "valor": "0,0825 / 0,0591 / 0,0488 × I^(1/3) mm/N", "item": "10.4 a 10.6", "cota": "esquemas/tubo-aco-corrugado.svg#nervura-altura"},
+    {"parametro": "Tubo com nervura de 1 in (25 mm) — vala com envoltória / sem / aterro", "valor": "0,0495 / 0,0366 / 0,0315 × I^(1/3) mm/N", "item": "10.4 a 10.6", "cota": "esquemas/tubo-aco-corrugado.svg#nervura-altura"}
+   ],
+   "figuras": ["esquemas/tubo-aco-corrugado.svg"]
+  },
+  {
+   "titulo": "Recobrimento mínimo",
+   "item": "11",
+   "texto": "Sob rodovia, o recobrimento mínimo vai do topo do tubo ao topo do pavimento rígido ou ao topo do subleito do pavimento flexível; depende de √(AL·d/EI): abaixo de 0,23 vale S/8; entre 0,23 e 0,45, Hmin = 0,55·S·√(AL·d/EI); acima de 0,45, S/4. Carga por eixo H20/HS20 = 142,3 kN; H15/HS15 = 106,7 kN. Sob ferrovia, mede-se até a face inferior do dormente. Equipamento pesado de obra não passa perto ou sobre o tubo sem providências.",
+   "valores": [
+    {"parametro": "Recobrimento mín. absoluto — rodovia", "valor": "1 ft (300 mm)", "item": "11.1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "Ferrovia — tubo de fábrica / chapa aparafusada", "valor": "≥ 1/4 / ≥ 1/5 do vão; mín. 1 ft (300 mm) circular, 2 ft (600 mm) arco e tubo-arco", "item": "11.2", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "Pista de aeroporto com pavimento rígido (até a face inferior da laje)", "valor": "1,5 ft (450 mm)", "item": "11.3", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "Recobrimento mín. para equipamento de obra", "valor": "4 ft (1,2 m), salvo justificativa", "item": "11.4", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento-construcao"}
+   ],
+   "figuras": ["esquemas/tubo-enterrado-instalacao.svg"]
+  },
+  {
+   "titulo": "Tubos especiais, solo, espaçamento e arcos",
+   "item": "12 a 22",
+   "texto": "Deflexão: critério opcional (tubo bem instalado quase não deforma). Tubo com forro liso interno agrafado à casca corrugada é calculado como tubo comum com a mesma onda e o peso somado de forro e casca. Tubo liso com nervuras helicoidais externas segue a mesma base. Envoltória de solo: GW, GP, GM, GC, SW, SP a 90 % do Proctor; SM e SC com mais controle; para tubos com nervura, solos limpos não plásticos (IP ≤ 10). Tubo-arco: a pressão no canto é muito maior que no topo e é verificada contra a capacidade do solo (Pc = (C1·LL + EL)·r1/rc, sem impacto). Corrosão: mais espessura ou revestimento; abrasão: pavimentar o fundo. Instalação pelas A798/A807. Arcos de chapa estrutural: flecha/vão ≥ 0,3; sapata recebe o esforço tangente e deve recalcar uniformemente.",
+   "valores": [
+    {"parametro": "Forro liso — passo máx. da casca / espessura mín. da casca", "valor": "3 in (75 mm) / 60 % da espessura total equivalente", "item": "13.1", "cota": "esquemas/tubo-aco-corrugado.svg#passo"},
+    {"parametro": "Forro liso — distância máx. entre costuras helicoidais (ao longo do eixo)", "valor": "30 in (750 mm)", "item": "13.1", "cota": "esquemas/tubo-aco-corrugado.svg#agrafe"},
+    {"parametro": "Envoltória de tubo com nervura — camada solta máx.", "valor": "8 in (200 mm)", "item": "17.2.3", "cota": "esquemas/tubo-enterrado-instalacao.svg#camada"},
+    {"parametro": "Envoltória estrutural — largura lateral (vala / aterro)", "valor": "≥ 2 ft (600 mm) / ≥ 1 Ø de cada lado", "item": "17.2.4", "cota": "esquemas/tubo-enterrado-instalacao.svg#largura-aterro"},
+    {"parametro": "Envoltória estrutural — acima do topo", "valor": "≥ 1 ft (300 mm)", "item": "17.2.4", "cota": "esquemas/tubo-enterrado-instalacao.svg#aterro-acima"},
+    {"parametro": "Pressão de canto — carga H20 sem impacto", "valor": "77 kPa (1600 psf) em vez de 86 kPa; E80 ÷ 1,5", "item": "17.3"},
+    {"parametro": "Limite de L2 no fator C1 (H20)", "valor": "72 in (1830 mm)", "item": "17.3.1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "Espaçamento entre linhas — Ø > 48 in (1200 mm)", "valor": "≥ 1/2 Ø ou 3 ft (900 mm), o menor", "item": "18.1", "cota": "esquemas/tubo-enterrado-instalacao.svg#espacamento"},
+    {"parametro": "Espaçamento entre linhas — Ø ≤ 48 in", "valor": "≥ 2 ft (600 mm)", "item": "18.1", "cota": "esquemas/tubo-enterrado-instalacao.svg#espacamento"},
+    {"parametro": "Espaçamento com calda, solo-cimento ou concreto", "valor": "≥ 6 in (150 mm)", "item": "18.2", "cota": "esquemas/tubo-enterrado-instalacao.svg#espacamento"},
+    {"parametro": "Arco de chapa estrutural — flecha/vão mín.", "valor": "0,3", "item": "22.1", "cota": "esquemas/tubo-aco-corrugado.svg#flecha"}
+   ],
+   "figuras": ["esquemas/tubo-enterrado-instalacao.svg", "esquemas/tubo-aco-corrugado.svg"]
+  }
+ ]
+}

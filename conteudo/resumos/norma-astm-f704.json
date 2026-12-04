@@ -1,0 +1,33 @@
+{
+ "id": "ASTM-F704",
+ "titulo": "ASTM F704 (81, reaprovada 1996) — Seleção de comprimento de parafusos e estojos de juntas flangeadas",
+ "secoes": [
+  {
+   "titulo": "Escopo e critérios",
+   "item": "1, 3",
+   "texto": "Comprimento, quantidade e série de rosca de parafusos e estojos para juntas flangeadas tubo-tubo e tubo-válvula (válvula com flange da mesma espessura que o contraflange), de NPS 1/2 a 48 e classes 125 a 2500. Os comprimentos tabelados não incluem arruela nem a ponta do estojo; incluem a altura máxima da porca sextavada pesada (B18.2.2), junta de até 1/8 in (exceto borboleta), o ressalto de 1/4 in nas classes 400 e acima e a tolerância positiva da espessura do flange (B16.5). Roscas B1.1 classe 2A (porca 2B); aço-carbono e liga até 1 in na série UNC, liga acima de 1 in na série 8-UN. Material de parafusos e porcas vem do diagrama de cada sistema. Arranjos de montagem nas Figs. 1 a 7.",
+   "valores": [
+    {"parametro": "Faixa de diâmetros / classes", "valor": "NPS 1/2 a 48 (12,7 a 1219 mm) / 125 a 2500 psi", "item": "1.1", "cota": "esquemas/flange-asme-b16-5-furacao-b16-5.svg#O"},
+    {"parametro": "Junta considerada", "valor": "até 1/8 in (3,2 mm)", "item": "3.1.4", "cota": "esquemas/flange-comprimento-estojo.svg#G"},
+    {"parametro": "Ressalto somado (classe ≥ 400)", "valor": "1/4 in (6,3 mm)", "item": "3.1.5", "cota": "esquemas/flange-comprimento-estojo.svg#F", "nota": "A norma escreve \"400 psi (2,8 kPa)\"; o certo é ≈ 2,8 MPa."},
+    {"parametro": "Porca", "valor": "sextavada pesada, altura máx. da B18.2.2", "item": "3.1.1, 3.1.6", "cota": "esquemas/flange-comprimento-estojo.svg#N"},
+    {"parametro": "Rosca UNC → 8-UN (aço-liga)", "valor": "acima de 1 in (25,4 mm) de diâmetro nominal", "item": "3.4", "cota": "esquemas/flange-asme-b16-5-furacao-b16-5.svg#parafuso"}
+   ],
+   "figuras": ["esquemas/flange-comprimento-estojo.svg", "esquemas/flange-asme-b16-5-furacao-b16-5.svg"]
+  },
+  {
+   "titulo": "Tabelas e cálculo do comprimento",
+   "item": "4, Anexo A1",
+   "texto": "Tabelas 1 a 18: juntas de aço B16.5/MSS SP-44 das classes 150 a 2500; aço face plana com bronze (150 e 300); ferro fundido 125/250/800 com aço; borboleta wafer e tipo lug com flanges de aço ou bronze. Cada linha dá Ø nominal, quantidade por junta, espessura do flange, rosca e comprimento do parafuso (aço-carbono) e do estojo (aço-carbono ou liga). Para casos fora das tabelas, o anexo traz as fórmulas. Arredondamento em passos de 1/4 in: se o comprimento calculado passa 0,10 in ou mais de um passo, sobe; senão, desce (no lug, sempre desce). Tirar o ressalto torna a espessura do flange fora de padrão. Comprimentos para wafer cobrem a maior largura comercial de borboleta até 150 psi; os de lug, a menor.",
+   "valores": [
+    {"parametro": "Estojo flange–flange", "valor": "L = 2T + 2N + G + 2t + 2F + n", "item": "A1.1.1", "cota": "esquemas/flange-comprimento-estojo.svg#L-estojo", "nota": "T = espessura mín. do flange; N = altura da porca; G = junta (máx. 1/8 in); t = tolerância positiva do flange; F = ressalto não incluído em T; n = tolerância negativa do comprimento."},
+    {"parametro": "Parafuso flange–flange", "valor": "L = 2T + N + G + 2t + 2F + n (medido sob a cabeça até o 1º fio)", "item": "A1.1.1", "cota": "esquemas/flange-comprimento-estojo.svg#L-parafuso"},
+    {"parametro": "Borboleta wafer (parafuso / estojo)", "valor": "L = 2T + N + V + 2t + n / L = 2T + 2N + V + 2t + n", "item": "A1.1.2", "cota": "esquemas/flange-comprimento-estojo.svg#V", "nota": "Fórmulas reconstituídas de texto OCR — conferir."},
+    {"parametro": "Borboleta tipo lug (parafuso)", "valor": "L = T + V/2", "item": "A1.1.3", "cota": "esquemas/flange-comprimento-estojo.svg#L-parafuso", "nota": "OCR — conferir."},
+    {"parametro": "Arredondamento", "valor": "passos de 1/4 in (6,3 mm); sobe se exceder ≥ 0,10 in", "item": "Nota A1.1", "cota": "esquemas/flange-comprimento-estojo.svg#L-estojo"},
+    {"parametro": "Tabelas 1 a 18 (quantidades e comprimentos)", "valor": "ver norma — texto das tabelas ilegível na cópia", "item": "Tabelas 1 a 18", "cota": "esquemas/flange-comprimento-estojo.svg#T", "nota": "Cópia OCR de baixa qualidade."}
+   ],
+   "figuras": ["esquemas/flange-comprimento-estojo.svg"]
+  }
+ ]
+}

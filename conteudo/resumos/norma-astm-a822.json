@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A822",
+ "titulo": "ASTM A822 (90, reaprovada 1995) — Tubos de aço carbono sem costura trefilados a frio para sistemas hidráulicos",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 5, 6, 7",
+   "texto": "Tubo (tubing) de aço carbono sem costura, trefilado a frio, com parede nominal, para linhas hidráulicas e usos que exigem curvamento de raio pequeno e flangeamento (flare). Requisitos gerais pela A450. Recozido depois da última deformação a frio. As propriedades mecânicas não se aplicam a tubos muito pequenos.",
+   "valores": [
+    {"parametro": "Ø externo usual", "valor": "1/8 a 3 1/2 in (3,2 a 88,9 mm)", "item": "1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Parede nominal usual", "valor": "0,035 a 0,134 in (0,9 a 3,4 mm)", "item": "1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Sem requisito mecânico se Ø interno ou parede menores que", "valor": "1/8 in (3,2 mm) / 0,015 in (0,4 mm)", "item": "1.3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#ID"},
+    {"parametro": "Tratamento após o trefilamento final", "valor": "≥ 650 °C (1200 °F)", "item": "7.1"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Química e propriedades",
+   "item": "8, 9, Tabelas 1 e 2",
+   "texto": "Por lote: uma tração, um flangeamento, um achatamento e uma dureza. No achatamento, o pedaço é esmagado entre placas paralelas sem trincar; rupturas superficiais vindas de pequenas imperfeições não reprovam.",
+   "valores": [
+    {"parametro": "C máx. / Mn / P máx. / S máx.", "valor": "0,18 / 0,27–0,63 / 0,048 / 0,058 %", "item": "Tabela 1"},
+    {"parametro": "Resistência / escoamento mín.", "valor": "310 / 170 MPa (45 / 25 ksi)", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. (2 in)", "valor": "35 %", "item": "Tabela 2"},
+    {"parametro": "Dureza máx.", "valor": "65 HRB (não exigida com parede < 0,065 in)", "item": "9.2"},
+    {"parametro": "Achatamento — comprimento mín. do pedaço", "valor": "3 in (75 mm)", "item": "9.3", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-comprimento"},
+    {"parametro": "Achatamento — distância final entre placas", "valor": "3 × a parede nominal", "item": "9.3", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias e acabamento",
+   "item": "10, 11, Tabela 3",
+   "texto": "O Ø externo real é a média do máximo e do mínimo medidos numa mesma seção. Tubo sem carepa (admite película de óxido), razoavelmente reto, pontas lisas sem rebarba e protegido contra corrosão por dentro e por fora no transporte, com protetivo fácil de remover.",
+   "valores": [
+    {"parametro": "Tolerância de Ø — até 1 in", "valor": "±0,004 in", "item": "Tabela 3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Tolerância de Ø — 1 a 1 1/2 in / 1 1/2 a 2 in", "valor": "±0,006 / ±0,008 in", "item": "Tabela 3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Tolerância de Ø — acima de 2 até 3 1/2 in", "valor": "±0,010 in", "item": "Tabela 3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Tolerância de parede — Ø ≥ 0,50 in / menor", "valor": "±10 % / ±15 %", "item": "10.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Teste hidrostático",
+   "item": "13",
+   "texto": "Todo tubo é testado sem falha nem deformação permanente numa pressão que gere tensão circunferencial de 140 MPa: P = 2·S·T/D, com T = parede mínima e D = Ø externo. Não se passa de 35 MPa sem pedido expresso.",
+   "valores": [
+    {"parametro": "Tensão circunferencial de teste S", "valor": "140 MPa (20 000 psi)", "item": "13.1"},
+    {"parametro": "Pressão máx. de teste (salvo pedido)", "valor": "35 MPa (5000 psi)", "item": "13.2"}
+   ]
+  }
+ ]
+}

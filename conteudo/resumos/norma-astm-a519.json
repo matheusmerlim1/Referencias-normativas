@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-A519",
+ "titulo": "ASTM A519 (06) — Tubos mecânicos sem costura de aço carbono e aço liga",
+ "secoes": [
+  {
+   "titulo": "Escopo, formas e graus",
+   "item": "1, 5, 12",
+   "texto": "Tubos mecânicos (para peças de máquina, eixos ocos, buchas, cilindros) sem costura, acabados a quente ou a frio, em seção redonda, quadrada, retangular ou especial. Graus de aço baixo carbono (MT 1010…MT X 1020), outros aços carbono (1008…), ressulfurados/refosforados (1118, 11L18, 1144…) e ligados (4130, 4140…). Na soldagem de graus soldáveis, o procedimento deve ser adequado ao grau, ao estado e ao serviço. O pedido indica o método de dimensionamento (HF a quente, CW trabalhado a frio, RT torneado, G retificado) e o tratamento (A recozido, N normalizado, QT temperado e revenido, SR alívio/recozimento final).",
+   "valores": [
+    {"parametro": "Ø externo máx. (redondo)", "valor": "12 3/4 in (323,8 mm)", "item": "1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "MT 1020 — C / Mn", "valor": "0,15–0,25 / 0,30–0,60 %", "item": "Tabela 1"},
+    {"parametro": "4130 — C / Mn / Cr / Mo", "valor": "0,28–0,33 / 0,40–0,60 / 0,80–1,10 / 0,15–0,25 %", "item": "Tabela 3"},
+    {"parametro": "1144 — S (ressulfurado)", "valor": "0,24–0,33 %", "item": "Tabela 4"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Propriedades típicas (tabela S2, informativa)",
+   "item": "S2, Tabela S2",
+   "texto": "Tração e dureza só são requisito se pedidas (consultar o fabricante); a tabela suplementar dá valores típicos por grau e estado. Dureza, quando pedida, em 1 % dos tubos.",
+   "valores": [
+    {"parametro": "1020 HR — resistência / escoamento / alongamento", "valor": "345 / 221 MPa / 25 %; 55 HRB", "item": "Tabela S2"},
+    {"parametro": "1020 CW — resistência / escoamento / alongamento", "valor": "483 / 414 MPa / 5 %; 75 HRB", "item": "Tabela S2"},
+    {"parametro": "1020 N — resistência / escoamento", "valor": "379 / 234 MPa; 22 %", "item": "Tabela S2"}
+   ]
+  },
+  {
+   "titulo": "Tolerâncias de tubo redondo",
+   "item": "8, Tabelas 6 a 13",
+   "texto": "Acabado a quente: pedido por Ø externo e parede (Tabelas 6 e 7; tolerâncias de Ø não valem para normalizado e revenido nem temperado e revenido). Trabalhado a frio: pedido por duas das três medidas — Ø externo, Ø interno, parede (Tabelas 8 e 9). Torneado e retificado têm tabelas próprias. Tubo com parede menor que 3 % do Ø não endireita sem deformar. Retilinidade medida com régua de 3 ft e calibre de folga; a total, rolando o tubo sobre desempeno; não vale para recozido mole nem temperado e revenido. O apêndice dá sobremetal para usinagem.",
+   "valores": [
+    {"parametro": "Ø acabado a quente — até 2,999 in", "valor": "±0,020 in (0,51 mm)", "item": "Tabela 6", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Ø acabado a quente — 4,500 a 5,999 in", "valor": "±0,031 in (0,79 mm)", "item": "Tabela 6", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Ø acabado a quente — 9,000 a 10,750 in", "valor": "±0,050 in (1,27 mm)", "item": "Tabela 6", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Faixa usual acabado a quente", "valor": "Ø 1 1/2 a 10 3/4 in (38,1 a 273,0 mm)", "item": "Tabela 6, nota B", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Comprimento de usina", "valor": "≥ 5 ft (1,5 m)", "item": "8.5", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Retilinidade — Ø ≤ 5 in, parede > 3 % do Ø", "valor": "0,030 in em 3 ft (0,83 mm/m)", "item": "Tabela 13", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
+    {"parametro": "Retilinidade — Ø 5 a 8 in, parede > 4 % do Ø", "valor": "0,045 in em 3 ft (1,25 mm/m)", "item": "Tabela 13", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
+    {"parametro": "Retilinidade — Ø 8 a 12 3/4 in, parede > 4 % do Ø", "valor": "0,060 in em 3 ft (1,67 mm/m)", "item": "Tabela 13", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
+    {"parametro": "Parede abaixo da qual o tubo não endireita sem distorção", "valor": "3 % do Ø externo", "item": "Tabela 8, nota C", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg", "esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Tubo quadrado e retangular",
+   "item": "9, Tabelas 14 e 15",
+   "texto": "A tolerância de parede não vale nos cantos. Cantos levemente arredondados (o externo pode ficar algo achatado), com raio máximo crescente com a parede. Fora de esquadro: b = c × 0,006, onde c é a maior dimensão externa entre faces.",
+   "valores": [
+    {"parametro": "Raio máx. de canto — parede 0,020 a 0,049 in", "valor": "3/32 in (2,4 mm)", "item": "Tabela 15", "cota": "esquemas/tubo-costura-dimensoes.svg#raio-canto"},
+    {"parametro": "Raio máx. de canto — parede 0,109 a 0,134 in", "valor": "7/32 in (5,6 mm)", "item": "Tabela 15", "cota": "esquemas/tubo-costura-dimensoes.svg#raio-canto"},
+    {"parametro": "Raio máx. de canto — parede 0,188 a 0,250 in", "valor": "11/32 in (8,7 mm)", "item": "Tabela 15", "cota": "esquemas/tubo-costura-dimensoes.svg#raio-canto"},
+    {"parametro": "Fora de esquadro admissível", "valor": "±b = c × 0,006", "item": "9.3.1", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  }
+ ]
+}

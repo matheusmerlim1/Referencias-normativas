@@ -1,0 +1,44 @@
+{
+ "id": "ASTM-A972",
+ "titulo": "ASTM A972/A972M (99) — Estacas tubulares de aço com revestimento de epóxi em pó fundido (FBE)",
+ "secoes": [
+  {
+   "titulo": "Escopo, preparo e aplicação",
+   "item": "1, 4, 5, 6",
+   "texto": "Estacas tubulares (A252) protegidas com epóxi em pó aplicado por pulverização eletrostática, flocagem ou leito fluidizado; outros revestimentos orgânicos valem se atenderem aos mesmos requisitos. O pó (100 % sólidos, termofixo) é qualificado pelo Anexo A1 e aprovado pelo comprador; amostra por lote e material de retoque compatível podem ser pedidos. Limpeza prévia SSPC-SP1, jato ao metal quase branco SSPC-SP10 com o perfil de ancoragem especificado, poeira removida; lascas, escamas, dobras e cantos vivos esmerilhados (esmerilhamento excessivo pede novo jato). Pó aplicado antes de oxidar, com o aço pré-aquecido sem deixar resíduo, e curado conforme o fabricante; áreas para solda ficam mascaradas.",
+   "valores": [
+    {"parametro": "Perfil de ancoragem do jato", "valor": "38 a 100 µm (1,5 a 4,0 mils)", "item": "5.1", "cota": "esquemas/tubo-polietileno-3-camadas.svg#rugosidade"},
+    {"parametro": "Área máx. de cada esmerilhamento / total", "valor": "230 cm² (36 in²) / 1 % da superfície", "item": "5.2"},
+    {"parametro": "Prazo máx. entre jato e aplicação", "valor": "3 h (antes de oxidação visível)", "item": "6.1"},
+    {"parametro": "Amostra de pó por lote (se pedida)", "valor": "0,2 kg (8 oz)", "item": "4.3"}
+   ],
+   "figuras": ["esquemas/tubo-polietileno-3-camadas.svg", "esquemas/fundacao-maritima-estacas-tipos.svg"]
+  },
+  {
+   "titulo": "Requisitos da estaca revestida, retoque e manuseio",
+   "item": "7 a 13",
+   "texto": "Espessura medida pelo G12 numa amostra das estacas; toda a superfície passa no detector de falhas (NACE RP0490) e as falhas são retocadas. Danos de manuseio são reparados na fábrica antes do embarque: limpar, remover o revestimento danificado, chanfrar a borda do revestimento sadio e aplicar o retoque. Estaca reprovada é trocada ou decapada, limpa e revestida de novo. Não deixar cair nem arrastar; içamento com contato acolchoado; armazenar fora do chão, sobre apoios que evitem flecha excessiva, com separadores; cintas acolchoadas no transporte.",
+   "valores": [
+    {"parametro": "Espessura mín. curada", "valor": "300 µm (12 mils)", "item": "7.1.1", "cota": "esquemas/tubo-polietileno-3-camadas.svg#epoxi"},
+    {"parametro": "Frequência de medição de espessura", "valor": "≥ 1 a cada 10 estacas", "item": "8.1"},
+    {"parametro": "Detecção de falhas", "valor": "100 % da superfície de cada estaca", "item": "7.2.1, 8.2", "cota": "esquemas/tubo-polietileno-3-camadas.svg#descontinuidade"}
+   ],
+   "figuras": ["esquemas/tubo-polietileno-3-camadas.svg"]
+  },
+  {
+   "titulo": "Qualificação do pó (Anexo A1)",
+   "item": "A1.3",
+   "texto": "Resistência química por 45 dias em água destilada, CaCl2 3 M, NaOH 3 M e solução saturada de Ca(OH)2, com corpos de prova íntegros e com furos intencionais: sem bolha, amolecimento, perda de aderência, falhas ou avanço sob o furo. Impacto (G14), flexibilidade em mandril a frio (API RP 5L7), abrasão Taber (D4060, rodas CS-10), névoa salina (B117) e descolamento catódico a quente (G8 em placa plana).",
+   "valores": [
+    {"parametro": "Imersão química — furo intencional / temperatura / duração", "valor": "Ø 6 mm (1/4 in) / 24 ± 2 °C / ≥ 45 dias", "item": "A1.3.1", "cota": "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg#furo-descolamento"},
+    {"parametro": "Impacto — punção / chapa / energia mín.", "valor": "Ø 16 mm (5/8 in) / 3 mm com ≥ 300 µm / 9 J (80 in·lb), 3 ensaios", "item": "A1.3.2", "cota": "esquemas/tubo-polietileno-3-camadas.svg#impacto"},
+    {"parametro": "Flexibilidade — barra / temperatura / critério", "valor": "16 mm de espessura com ≥ 0,3 mm / 0 ± 2 °C / 1,5° de deflexão total sem trinca", "item": "A1.3.3", "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#mandril-diametro", "nota": "Trincas a até 2,5 mm (0,1 in) da borda da barra não contam."},
+    {"parametro": "Abrasão Taber — espessura / carga / perda máx.", "valor": "0,30 a 0,35 mm / 1 kg por roda / 100 mg por 1000 ciclos", "item": "A1.3.4", "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"},
+    {"parametro": "Névoa salina — duração / avanço máx. a partir do risco", "valor": "1000 h / 3 mm (0,12 in), sem bolhas", "item": "A1.3.5", "cota": "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg#avanco-corrosao"},
+    {"parametro": "Descolamento catódico — furo / eletrólito / temperatura / duração", "valor": "Ø 3 mm / NaCl 3 % / 65 ± 2 °C / 24 h", "item": "A1.3.6", "cota": "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg#furo-descolamento"},
+    {"parametro": "Descolamento catódico — raio médio máx. (3 painéis)", "valor": "6 mm (0,24 in) a partir da borda do furo", "item": "A1.3.6", "cota": "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg#raio-descolamento"}
+   ],
+   "figuras": ["esquemas/tubo-polietileno-3-camadas.svg", "esquemas/sspc-tinta-ensaios-pelicula.svg", "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg"]
+  }
+ ]
+}

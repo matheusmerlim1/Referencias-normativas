@@ -1,0 +1,28 @@
+{
+ "id": "ASTM-F1006",
+ "titulo": "ASTM F1006 (86, reaprovada 1997) — Separadores de arraste para tubulação naval",
+ "secoes": [
+  {
+   "titulo": "Projeto e rating",
+   "item": "1, 4, 5",
+   "texto": "Requisitos mínimos de rating pressão-temperatura, ensaio e marcação dos vasos de separadores de arraste (removem gotas ou partículas arrastadas pelo fluxo). Materiais de qualidade certificada (Seção II), adequados ao serviço; tensões de materiais não tabelados pelo Apêndice P da Seção VIII Div. 1; parafusos pelo menos como os da B16.5, dentro dos limites de temperatura dos códigos. Rating = o do componente mais fraco, por cálculo (Seção VIII, UG) ou por ensaio de prova (UG-101(m), UCI-101, UCD-101). Parte não calculável pelo código: rating por prova hidrostática, com P = (PHT/4) × (S1/S2) para aço ou (PHT/4) × (T1/T2) para ferro fundido, onde PHT é a maior pressão sem deformação permanente nem ruptura. Água e peça em equilíbrio térmico, ar purgado (suspiros nos pontos altos), equipamentos externos isolados e pressão aplicada em degraus com inspeção. Conexões pelas normas de flange, rosca e solda listadas (B16.x, B2.1, SA-278, MSS SP-51, MIL-F-1183).",
+   "valores": [
+    {"parametro": "PMTA por prova — aço / ferro fundido", "valor": "(PHT/4) × (S1/S2) / (PHT/4) × (T1/T2)", "item": "5.2.3"},
+    {"parametro": "Temperatura da água de prova", "valor": "10 a 52 °C (60 a 125 °F)", "item": "5.2.3.3, nota 6", "nota": "A norma imprime 60 °F = 10 °C; 60 °F ≈ 15,6 °C."},
+    {"parametro": "Conexões", "valor": "B2.1, B16.1/3/4/5/11/15/24/25/31, SA-278, MSS SP-51, MIL-F-1183", "item": "5.3", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#conexao"}
+   ],
+   "figuras": ["esquemas/condicionador-fluido-ensaio-fogo.svg"]
+  },
+  {
+   "titulo": "Ensaio e marcação",
+   "item": "6, 7",
+   "texto": "Todo separador passa por teste hidrostático interno, com manômetro de teste ligado direto ao vaso, mantido o tempo necessário para inspeção; para certificação ASME, seguir o teste padrão da Seção VIII. Placa ou marca permanente: fabricante, rating pressão-temperatura, número de série, ano, tamanho da conexão, sentido de fluxo, número do National Board e carimbo ASME quando aplicáveis, norma e ano.",
+   "valores": [
+    {"parametro": "Pressão de teste", "valor": "1,5 × PMTA × (S no teste / S no projeto)", "item": "6.1.1"},
+    {"parametro": "Duração mín.", "valor": "1 min", "item": "6.1.1.1"},
+    {"parametro": "Placa — tamanho", "valor": "NPS da conexão de ponta", "item": "7.1.5", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#conexao"}
+   ],
+   "figuras": ["esquemas/condicionador-fluido-ensaio-fogo.svg"]
+  }
+ ]
+}

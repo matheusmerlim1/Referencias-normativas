@@ -1,0 +1,62 @@
+{
+ "id": "ASTM-A998",
+ "titulo": "ASTM A998/A998M (98) — Dimensionamento de reforços de derivações em tubos de aço corrugado fabricados em indústria",
+ "secoes": [
+  {
+   "titulo": "Escopo e limites",
+   "item": "1, 3, 5",
+   "texto": "Reforço de derivações (peças do tubo principal preparadas para receber ramal ou chaminé de poço de visita) em tubo corrugado circular de fábrica (A760, A762), enterrado em vala ou aterro, com carga de terra e carga móvel. Ramal = tubo de diâmetro menor ou igual ao principal, soldado ao principal; reforço = chapa, barra ou perfil ligado ao principal. A necessidade depende de diâmetro, perfil e espessura da parede, peso do solo, recobrimento e carga móvel. O cálculo usa um recobrimento equivalente He que soma terra e carga móvel e um diâmetro efetivo do ramal de = d/sen α, arredondado para cima de 6 em 6 in (150 mm). Não cobre arraste por recalque em chaminés verticais nem dois ramais opostos grandes próximos.",
+   "valores": [
+    {"parametro": "Principal sem reforço (dentro dos limites)", "valor": "Ø < 48 in (1200 mm)", "item": "5.1", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#D"},
+    {"parametro": "Dois ramais opostos > 0,75 D — fora do escopo, salvo afastamento entre eixos", "valor": "> D", "item": "5.2", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#d"},
+    {"parametro": "Recobrimento equivalente", "valor": "He = (LL + w·H)/19 kN/m³ (/120 lbf/ft³); He ≤ 9 m (30 ft)", "item": "5.4, Eq. 1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "Diâmetro efetivo do ramal", "valor": "de = d / sen α, arredondado a 6 in (150 mm); de ≤ 1,16 D", "item": "5.5, Eq. 2", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#de"},
+    {"parametro": "Ângulo entre principal e ramal", "valor": "30° a 90°", "item": "5.6", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#angulo"},
+    {"parametro": "Cargas móveis cobertas", "valor": "AASHTO H20/HS20 e AREA E80", "item": "5.3"}
+   ],
+   "figuras": ["esquemas/tubo-corrugado-derivacao-reforco.svg", "esquemas/tubo-enterrado-instalacao.svg"]
+  },
+  {
+   "titulo": "Necessidade de reforço e alternativas",
+   "item": "6, 7, Tabelas 1 a 56",
+   "texto": "Tabelas 1 a 48 (por Ø do principal, onda 2 2/3 × 1/2 in e outras, e espessura) dão, por diâmetro do ramal, o recobrimento Hnlr até o qual não precisa reforço longitudinal e a área incremental Ali; Tabelas 49 a 54 dão o maior ramal dm sem reforço circunferencial para He de 3, 6 e 9 m (interpolar; usar a coluna de 3 m para He de 1 a 3 m). As combinações das tabelas não atendem necessariamente à A796. Alternativas ao reforço: engrossar o principal até dispensar o reforço; chapa-sela (mesmo material e perfil do principal, espessura das Tabelas 55 e 56) soldada a um toco do ramal e presa ao principal sem folgas; ou reforço tipo viga, por cálculo de engenharia.",
+   "valores": [
+    {"parametro": "Exemplo: principal 1200 mm, onda 68 × 13 mm, chapa 1,63 mm, ramal 600 mm", "valor": "Hnlr 11,4 m; Ali 106 mm²/m", "item": "Tabela 2", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#d"},
+    {"parametro": "Exemplo: principal 1200 mm, chapa 1,63 mm, ramal 1200 mm", "valor": "Hnlr 4,2 m; Ali 381 mm²/m", "item": "Tabela 2", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#d"},
+    {"parametro": "Chapa-sela — avanço sobre o principal em todos os lados", "valor": "a ≥ de/4 ou 6 in (150 mm), o maior", "item": "7.2", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#sela-a"},
+    {"parametro": "Toco do ramal soldado à sela — trecho inteiro mín.", "valor": "12 in (300 mm)", "item": "7.2", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#toco"}
+   ],
+   "figuras": ["esquemas/tubo-corrugado-derivacao-reforco.svg"]
+  },
+  {
+   "titulo": "Reforço longitudinal e circunferencial",
+   "item": "8, 9, 10, 11",
+   "texto": "Reforço contínuo: chapa (A929, mesmo revestimento do tubo; plana no longitudinal, plana ou corrugada no circunferencial) ou barra/perfil A36, com proteção contra corrosão; fixadores zincados (A153) e soldas limpas e pintadas. Longitudinal: alinhado ao eixo, acima e abaixo do ramal, por dentro ou por fora, com comprimento e área mínimos e número de fixadores proporcional à área escolhida. Circunferencial: curvado no raio do principal, dos dois lados do ramal, cobrindo o arco da abertura e preenchendo o espaço entre os longitudinais, de preferência por fora. Vários ramais em fila: longitudinal contínuo ou emendado com resistência total; nas pontas, meio comprimento além do eixo do primeiro e do último ramal, com metade dos fixadores.",
+   "valores": [
+    {"parametro": "Comprimento do longitudinal — He ≤ 3 m (10 ft)", "valor": "L = 1,5 de", "item": "9.2, Eq. 3", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#L"},
+    {"parametro": "Comprimento do longitudinal — 3 < He ≤ 9 m", "valor": "L = 1,5 de + (He − 3)·de/6 (SI)", "item": "9.2, Eq. 4", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#L"},
+    {"parametro": "Área do longitudinal", "valor": "Arl = Ali (He − Hnlr)", "item": "9.3, Eq. 5"},
+    {"parametro": "Fixadores — longitudinal / circunferencial", "valor": "Nl = 0,345 Arls/q; Nc = 0,276 Arcs/q (SI)", "item": "9.4, 10.3"},
+    {"parametro": "Furos e rasgos numa seção do reforço", "valor": "≤ 20 % da área", "item": "9.4"},
+    {"parametro": "Passo máx. dos fixadores numa fila (circunferencial)", "valor": "12 in; chapa plana ≤ 44 t; ≥ 2 filas em chapa plana", "item": "10.3", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#espacamento-fixadores", "nota": "Erro da norma: a conversão aparece como [25 mm]; 12 in ≈ 300 mm."}
+   ],
+   "figuras": ["esquemas/tubo-corrugado-derivacao-reforco.svg"]
+  },
+  {
+   "titulo": "Fixadores: solda, parafuso e parafuso autoatarraxante",
+   "item": "12",
+   "texto": "Solda de filete com perna igual à menor espessura (folga entre reforço e tubo enchida com solda e não contada na perna); em tubo corrugado, nas cristas; em tubo com nervura, no trecho plano perto da nervura (reforço interno) ou no topo da nervura (externo); nas bordas ou em rasgos do reforço. Para tubo, tx = espessura mínima − 0,10 mm. Parafusos A307 ou F568M 4.6 nas cristas, carga admissível pelo menor de dois critérios (esmagamento e corte). Parafusos autoatarraxantes SAE J978 de 1/4 in, nº 12 ou nº 10, com carga limitada e conferida por fórmulas conforme a razão de espessuras tubo/reforço.",
+   "valores": [
+    {"parametro": "Carga admissível por solda (SI)", "valor": "q = (0,124 tx − 0,12)·Lw", "item": "12.1.2, Eq. 9"},
+    {"parametro": "Carga admissível por parafuso (SI)", "valor": "menor de 0,372 tx·db e 0,0541 db²", "item": "12.2.2"},
+    {"parametro": "Fixador em tubo com nervura (reforço interno) — distância da nervura", "valor": "≈ 1 in (25 mm)", "item": "12.1.3, 12.2.3", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#distancia-nervura"},
+    {"parametro": "Parafusos — afastamento entre filas / até a ponta", "valor": "≥ 3 db / ≥ 1,5 db", "item": "12.2.3", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#distancia-ponta"},
+    {"parametro": "Parafusos — até a borda longitudinal (chapa / perfil)", "valor": "≥ 4/3 db / ≥ 5/3 db", "item": "12.2.3", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#distancia-borda"},
+    {"parametro": "Autoatarraxante — carga máx. 1/4 in / nº 12 / nº 10", "valor": "4,45 / 3,42 / 2,43 kN", "item": "12.3.2"},
+    {"parametro": "Autoatarraxante — Ø nominal de cálculo", "valor": "6,3 / 5,49 / 4,83 mm", "item": "12.3.2", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#espacamento-fixadores"},
+    {"parametro": "Autoatarraxante — entre filas / até a ponta / até a borda", "valor": "≥ 1 in (25 mm) / ≥ 3/4 in (19 mm) / ≥ 1/2 in (12 mm)", "item": "12.3.3", "cota": "esquemas/tubo-corrugado-derivacao-reforco.svg#distancia-ponta"}
+   ],
+   "figuras": ["esquemas/tubo-corrugado-derivacao-reforco.svg"]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "ASTM-F1030",
+ "titulo": "ASTM F1030 (86, reaprovada 1998) — Seleção de operadores de válvulas (uso naval)",
+ "secoes": [
+  {
+   "titulo": "Tipos e requisitos gerais",
+   "item": "1, 3, 4, 6",
+   "texto": "Guia de seleção de operadores manuais (volante, chave T) e motorizados elétricos, pneumáticos e hidráulicos (atuando na porca da haste ou no volante). Terminais acessíveis em qualquer condição sem obstruir áreas de trabalho; comandos sem identificação óbvia levam placa; estação de operação com indicador de posição, salvo posição evidente ou válvula de controle de avarias pequena. Um atuador não pode anular outro. Toda válvula deve ser operável por uma só pessoa em tempo razoável. Motorizadas (exceto dentro de tanques) têm comando manual local que prevalece sobre o motorizado; volante maciço, com tampa ou desacoplado para não girar na atuação remota; em sistemas críticos, acumulador para um ciclo completo.",
+   "valores": [
+    {"parametro": "Dispensa de indicador de posição (controle de avarias)", "valor": "válvulas < 1 1/2 in (38,1 mm)", "item": "4.4", "cota": "esquemas/valvula-dimensoes.svg#dn"},
+    {"parametro": "Acumulador de energia (sistemas críticos)", "valor": "1 ciclo (abre/fecha e volta)", "item": "6.4"}
+   ],
+   "figuras": ["esquemas/acessos-valvulas-volantes.svg", "esquemas/valvula-dimensoes.svg"]
+  },
+  {
+   "titulo": "Operadores manuais",
+   "item": "5, Tabela 1",
+   "texto": "Volantes e chaves T de controle de avarias em ferro maleável, nodular ou aço. Chaves portáteis identificadas e guardadas junto à estação, servindo também nas tampas das caixas de convés. Evitar catraca, admitida só onde não há giro completo. Diâmetro do volante e comprimento da chave T pelo torque no ponto de operação.",
+   "valores": [
+    {"parametro": "Torque 7,5 lbf·ft — chave T / volante", "valor": "254 mm / Ø 50,8 mm", "item": "Tabela 1", "cota": "esquemas/acessos-valvulas-volantes.svg#volante-d"},
+    {"parametro": "Torque 17,7 lbf·ft — chave T / volante", "valor": "254 mm / Ø 101,6 mm", "item": "Tabela 1", "cota": "esquemas/acessos-valvulas-volantes.svg#volante-d"},
+    {"parametro": "Torque 35,3 lbf·ft — chave T / volante", "valor": "304,8 mm / Ø 177,8 mm", "item": "Tabela 1", "cota": "esquemas/acessos-valvulas-volantes.svg#volante-d"},
+    {"parametro": "Torque 47,6 lbf·ft — chave T / volante", "valor": "508 mm / Ø 228,6 mm", "item": "Tabela 1", "cota": "esquemas/acessos-valvulas-volantes.svg#volante-d"},
+    {"parametro": "Torque 67,5 lbf·ft — chave T / volante", "valor": "508 mm / Ø 304,8 mm", "item": "Tabela 1", "cota": "esquemas/acessos-valvulas-volantes.svg#volante-d"},
+    {"parametro": "Torque 94,0 lbf·ft — chave T / volante", "valor": "508 mm / Ø 406,4 mm", "item": "Tabela 1", "cota": "esquemas/acessos-valvulas-volantes.svg#volante-d"},
+    {"parametro": "Torque 108 a 225 lbf·ft — volante (sem chave T)", "valor": "Ø 457,2 a 914,4 mm (18 a 36 in)", "item": "Tabela 1", "cota": "esquemas/acessos-valvulas-volantes.svg#volante-d"}
+   ],
+   "figuras": ["esquemas/acessos-valvulas-volantes.svg"]
+  },
+  {
+   "titulo": "Operadores elétricos, pneumáticos e hidráulicos",
+   "item": "7, 8, 9, Tabela 2",
+   "texto": "Elétricos: motor, engrenagens (cônica, sem-fim ou planetária, com rolamentos), chaves de fim de curso e de torque (reserva), contator reversor, lâmpadas e volante fixo (ou porca de haste renovável); sem retrocesso na falta de energia; invólucro à prova de explosão e submersível quando preciso; alimentação de bordo e, se crítico, de emergência. Pneumáticos: indicação de posição por torneira autoindicadora e manômetro perto do painel; amortecedor de pulsação acima de 10,3 bar; drenos nos pontos baixos. Hidráulicos: sistema autônomo com reservatório acima da sucção das bombas; com pistão ou diafragma, válvula de alívio; torneiras de quatro vias com posição neutra (dilatação do óleo); bombas em paralelo.",
+   "valores": [
+    {"parametro": "Temperatura ambiente padrão — convés exposto / praça de máquinas", "valor": "40 °C / 50 °C", "item": "7.3"},
+    {"parametro": "Motor", "valor": "monofásico 115 V ou trifásico 460 V; isolação B ou F com elevação B", "item": "7.4"},
+    {"parametro": "Pneumático — amortecedor de pulsação acima de", "valor": "10,3 bar (150 psi)", "item": "8.2"},
+    {"parametro": "Fluido hidráulico — ponto de fulgor mín. (< 10,3 bar / ≥ 10,3 bar)", "valor": "93 °C / 158 °C", "item": "9.4"},
+    {"parametro": "Bombas mín. por estação remota — 1 / 2 / 3 / 4 / 5", "valor": "até 5 / 10 / 20 / 30 / 40 válvulas", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/acessos-valvulas-volantes.svg"]
+  }
+ ]
+}

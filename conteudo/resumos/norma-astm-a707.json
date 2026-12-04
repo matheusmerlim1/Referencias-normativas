@@ -1,0 +1,72 @@
+{
+ "id": "ASTM-A707",
+ "titulo": "ASTM A707/A707M (98) — Flanges forjados de aço carbono e liga para serviço em baixa temperatura",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e classes",
+   "item": "1",
+   "texto": "Flanges forjados de aço carbono e de baixa liga, pensados para oleodutos e gasodutos em regiões frias. Podem seguir dimensões do pedido ou padrões MSS SP-44, ASME B16.5 e API 605. Há oito graus (L1 a L8), quatro classes de limite de escoamento e três níveis de tenacidade. Na prática, L1 e L7 saem nas classes 1 e 2; L2, L3 e L4 nas classes 1 a 3; L5, L6 e L8 em qualquer classe. Requisitos gerais vêm da A961; o forjado segue a definição da A788.",
+   "valores": [
+    {"parametro": "Graus / classes de escoamento", "valor": "L1 a L8 / Classes 1 a 4", "item": "1.3, 1.4"},
+    {"parametro": "Requisitos comuns", "valor": "ASTM A961 (flanges, conexões e válvulas forjados)", "item": "5.1"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  },
+  {
+   "titulo": "Tratamento térmico",
+   "item": "7",
+   "texto": "Depois de forjada, a peça esfria bem abaixo da faixa de transformação antes de reaquecer. Admite recozimento, normalização, têmpera e revenido, normalização e revenido, endurecimento por precipitação e combinações. O banho de têmpera precisa de agitação ou recirculação e de controle de temperatura.",
+   "valores": [
+    {"parametro": "Recozimento / normalização", "valor": "843 a 927 °C (1550 a 1700 °F)", "item": "7.2.1.1, 7.2.1.2"},
+    {"parametro": "Têmpera — aquecimento", "valor": "800 a 927 °C, resfriar em líquido abaixo de 149 °C", "item": "7.2.1.3"},
+    {"parametro": "Banho de têmpera — água máx. / óleo", "valor": "32 °C / 49 a 71 °C", "item": "7.2.1.3"},
+    {"parametro": "Revenido — tempo mín.", "valor": "1 h por polegada (25 mm) da maior seção", "item": "7.2.1.4", "cota": "esquemas/flange-forjado-ensaios.svg#T"},
+    {"parametro": "Endurecimento por precipitação", "valor": "538 a 677 °C, mín. 1/2 h", "item": "7.2.1.5"}
+   ]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "8, Tabela 1",
+   "texto": "Análise de corrida pela A961 contra a Tabela 1; aço com chumbo é proibido. Os graus vão do carbono-manganês (L1, L2) aos ligados com níquel, cromo e molibdênio (L5 a L8); L3 tem vanádio e nitrogênio, L7 tem cobre e nióbio.",
+   "valores": [
+    {"parametro": "P / S máx. (corrida) — L1, L2", "valor": "0,030 % / 0,030 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx. (corrida) — L8", "valor": "0,020 % / 0,020 %", "item": "Tabela 1"},
+    {"parametro": "Ni — L6 / L8 (corrida)", "valor": "3,2–3,7 % / 2,8–3,9 %", "item": "Tabela 1"},
+    {"parametro": "Soma Cu+Ni+Cr+Mo (corrida)", "valor": "≤ 1,00 %", "item": "Tabela 1, nota A"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas e Charpy",
+   "item": "9, 10, 11, Tabelas 2 e 3",
+   "texto": "As propriedades valem para o material do pescoço (weld neck). Para flange menor que 24 in, o bloco de prova forjado à parte tem dimensões mínimas e o CP fica paralelo ao comprimento; de 24 in para cima, bloco e orientação são acordados. O CP sai do meio da parede da parte mais fina do pescoço ou a 3/4 in da superfície do bloco. Charpy obrigatório quando o pescoço tem 1/4 in ou mais; CP no meio da parede até 2 in de espessura, acima disso a meio caminho entre superfície e centro; um ensaio (3 CP) por corrida e carga de forno. Uma tração por corrida e carga, ou por corrida quando os fornos têm controle de ±25 °F (±14 °C) e registro.",
+   "valores": [
+    {"parametro": "Escoamento mín. — Classes 1 / 2 / 3 / 4", "valor": "290 / 360 / 415 / 515 MPa (42 / 52 / 60 / 75 ksi)", "item": "Tabela 2"},
+    {"parametro": "Resistência mín. — Classes 1 / 2 / 3 / 4", "valor": "415 / 455 / 515 / 620 MPa", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. (2 in) / estricção", "valor": "22 % (cl. 1–2), 20 % (cl. 3–4) / 40 %", "item": "Tabela 2"},
+    {"parametro": "Dureza — Classe 1 / Classe 4", "valor": "149–207 HB / 179–265 HB", "item": "Tabela 2"},
+    {"parametro": "Charpy média (CP 10×10) — Classe 1 / 2 / 3 e 4", "valor": "41 / 54 / 68 J (30 / 40 / 50 ft·lbf)", "item": "Tabela 2"},
+    {"parametro": "Charpy individual mín. — Classe 1 / 2 / 3 e 4", "valor": "33 / 43 / 54 J", "item": "Tabela 2, nota D"},
+    {"parametro": "Temperatura de ensaio — L1 / L2–L3 / L4–L6 / L7–L8", "valor": "−29 / −46 / −62 / −73 °C", "item": "Tabela 3"},
+    {"parametro": "Bloco de prova (flange < 24 in) — largura mín.", "valor": "2 in (50 mm)", "item": "9.2.1", "cota": "esquemas/flange-forjado-ensaios.svg#bloco-largura"},
+    {"parametro": "Bloco de prova — espessura mín.", "valor": "2 in (50 mm)", "item": "9.2.1", "cota": "esquemas/flange-forjado-ensaios.svg#bloco-espessura"},
+    {"parametro": "Bloco de prova — comprimento mín.", "valor": "12 in (300 mm)", "item": "9.2.1", "cota": "esquemas/flange-forjado-ensaios.svg#bloco-comprimento"},
+    {"parametro": "CP retirado do bloco — profundidade", "valor": "3/4 in (19 mm) da superfície", "item": "9.3", "cota": "esquemas/flange-forjado-ensaios.svg#cp-profundidade"},
+    {"parametro": "Charpy exigido se o pescoço tiver", "valor": "≥ 1/4 in (6 mm)", "item": "11.1", "cota": "esquemas/flange-forjado-ensaios.svg#pescoco-t"},
+    {"parametro": "Charpy no meio da parede até", "valor": "pescoço ≤ 2 in (50 mm)", "item": "11.3", "cota": "esquemas/flange-forjado-ensaios.svg#pescoco-t"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  },
+  {
+   "titulo": "Ultrassom e hidrostático",
+   "item": "13, 15",
+   "texto": "Pescoços de 24 in ou mais passam por ultrassom com onda longitudinal (A388) em toda a área perto da ponta de solda. Rejeita-se indicação igual ou maior que o eco do furo de fundo plano de referência, indicações múltiplas acima de 50 % da referência com perda de eco de fundo acima de 50 %, ou perda total do eco de fundo. O flange deve ser capaz de passar no hidrostático compatível com a sua classe de pressão.",
+   "valores": [
+    {"parametro": "UT obrigatório a partir de", "valor": "Ø 24 in (610 mm)", "item": "13.1", "cota": "esquemas/flange-forjado-ensaios.svg#pescoco-t"},
+    {"parametro": "Faixa examinada a partir da ponta de solda", "valor": "2 in (50 mm), 100 % da área", "item": "13.1", "cota": "esquemas/flange-forjado-ensaios.svg#ut-faixa"},
+    {"parametro": "Cabeçote", "valor": "2 1/4 MHz; Ø 1 a 1 1/8 in (25 a 29 mm) ou quadrado de 1 in", "item": "13.2", "cota": "esquemas/flange-forjado-ensaios.svg#cabecote"},
+    {"parametro": "Furo de fundo plano de referência", "valor": "Ø 1/4 in (6 mm)", "item": "13.3", "cota": "esquemas/flange-forjado-ensaios.svg#fbh"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  }
+ ]
+}

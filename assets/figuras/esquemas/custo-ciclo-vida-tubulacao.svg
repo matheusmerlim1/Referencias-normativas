@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-label="Custo de ciclo de vida de uma tubulação enterrada: fluxo de custos ao longo da vida de projeto trazido a valor presente">
+<title>Custo de ciclo de vida (LCC) de tubulação enterrada — fluxo de custos e valor presente (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#444;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .ini{fill:#2e86c1;fill-opacity:.55;stroke:#1b4f72}
+  .man{fill:#f0c75e;fill-opacity:.8;stroke:#b7950b}
+  .reab{fill:#e67e22;fill-opacity:.7;stroke:#a04000}
+  .term{fill:#27ae60;fill-opacity:.6;stroke:#196f3d}
+  .seta{fill:none;stroke:#b03a2e;stroke-width:1.6;stroke-dasharray:6 3}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#666"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#b03a2e"/></marker></defs>
+<text x="500" y="28" class="t m">Custo de ciclo de vida — todos os custos de cada alternativa trazidos ao ano zero</text>
+<line x1="90" y1="300" x2="930" y2="300" class="g" marker-end="url(#a)"/>
+<text x="935" y="290" class="n en">tempo (anos)</text>
+<line x1="90" y1="80" x2="90" y2="400" class="g"/>
+<text x="84" y="96" class="n en">custo</text>
+<text x="84" y="396" class="n en">valor</text>
+<rect x="95" y="110" width="40" height="190" class="ini"/>
+<text x="140" y="104" class="n">custo inicial (projeto, material, montagem, inspeção)</text>
+<g>
+<rect x="160" y="280" width="12" height="20" class="man"/><rect x="200" y="280" width="12" height="20" class="man"/><rect x="240" y="280" width="12" height="20" class="man"/><rect x="280" y="280" width="12" height="20" class="man"/><rect x="320" y="280" width="12" height="20" class="man"/><rect x="360" y="280" width="12" height="20" class="man"/><rect x="400" y="280" width="12" height="20" class="man"/><rect x="440" y="280" width="12" height="20" class="man"/><rect x="480" y="280" width="12" height="20" class="man"/><rect x="520" y="280" width="12" height="20" class="man"/><rect x="560" y="280" width="12" height="20" class="man"/><rect x="600" y="280" width="12" height="20" class="man"/><rect x="640" y="280" width="12" height="20" class="man"/><rect x="680" y="280" width="12" height="20" class="man"/><rect x="720" y="280" width="12" height="20" class="man"/><rect x="760" y="280" width="12" height="20" class="man"/><rect x="800" y="280" width="12" height="20" class="man"/><rect x="840" y="280" width="12" height="20" class="man"/>
+</g>
+<text x="300" y="268" class="n">operação e manutenção anuais (inspeção, limpeza)</text>
+<rect x="640" y="200" width="30" height="80" class="reab"/>
+<text x="655" y="192" class="n m">reabilitação ou troca</text>
+<rect x="860" y="300" width="30" height="60" class="term"/>
+<text x="875" y="378" class="n m">valor residual</text>
+<text x="875" y="394" class="n m">(subtrai)</text>
+<line x1="90" y1="430" x2="890" y2="430" class="d" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="490" y="424" class="m">vida de projeto (igual para todas as alternativas)</text>
+<line x1="90" y1="58" x2="650" y2="58" class="h" marker-end="url(#a)"/>
+<text x="370" y="52" class="n m">vida útil do material (se menor que a de projeto, entra reabilitação ou troca)</text>
+<path d="M650,215 C500,150 300,140 140,150" class="seta" marker-end="url(#r)"/>
+<text x="420" y="160" class="n m">desconto ao ano zero pela taxa real</text>
+<text x="500" y="462" class="n m">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

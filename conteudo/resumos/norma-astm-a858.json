@@ -1,0 +1,74 @@
+{
+ "id": "ASTM-A858",
+ "titulo": "ASTM A858/A858M (96) — Conexões de aço carbono tratadas termicamente para baixa temperatura e serviço corrosivo",
+ "secoes": [
+  {
+   "titulo": "Escopo e dimensões",
+   "item": "1, 11",
+   "texto": "Conexões de solda (sem costura ou soldadas por fusão com metal de adição) de aço carbono com teor de carbono reduzido, tratadas termicamente, para tubulação de óleo e gás onde se exige tenacidade e resistência a trinca por sulfeto. Não cobre conexões fundidas nem usinadas de fundido. Dimensões: até NPS 14 pelos padrões ASME B16.9, B16.11, B16.28 ou MSS SP-79; acima de NPS 14 até NPS 48 pela MSS SP-75; outras formas pelo suplementar S8.",
+   "valores": [
+    {"parametro": "Faixa pelas B16.9/B16.11/B16.28/SP-79", "valor": "até NPS 14", "item": "11.1"},
+    {"parametro": "Faixa pela MSS SP-75", "valor": "acima de NPS 14 até NPS 48", "item": "11.2"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  },
+  {
+   "titulo": "Material e fabricação",
+   "item": "4, 5",
+   "texto": "Aço acalmado de grão fino, com sulfetos arredondados e finos (boa tenacidade e resistência a trinca induzida por hidrogênio) e soldável em campo sem preaquecimento dentro de UW-30 da Seção VIII. Partida: chapa, forjado, barra ou tubo. Conexão usinada de barra só até NPS 4, e curvas, tês e tês de coletor não podem ser usinados direto de barra. Toda solda: soldador e procedimento pela Seção IX, tratada termicamente e radiografada em todo o comprimento (Seção V, aceitação UW-51). Tês de topo conformados a frio e tampões usinados de barra recebem LP ou PM na área lateral após o tratamento final; não se admite trinca e a peça aprovada leva a marca PT ou MT.",
+   "valores": [
+    {"parametro": "Usinada de barra — tamanho máx.", "valor": "NPS 4", "item": "5.1"},
+    {"parametro": "Radiografia das soldas", "valor": "100 % do comprimento", "item": "5.2.3"},
+    {"parametro": "Área lateral do tê examinada (LP/PM)", "valor": "do chanfro do ramal até a linha de centro do corpo", "item": "5.4", "cota": "esquemas/flange-forjado-ensaios.svg#tee-area"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  },
+  {
+   "titulo": "Tratamento térmico e composição",
+   "item": "6, 7, Tabela 1",
+   "texto": "Toda conexão sai tratada: normalizada, temperada e revenida, ou aliviada de tensões. Peça conformada acima da transformação ou soldada esfria abaixo da temperatura crítica inferior antes do tratamento. No metal de solda só o carbono precisa atender à Tabela 1, e o níquel total fica limitado.",
+   "valores": [
+    {"parametro": "Normalização / austenitização — patamar mín.", "valor": "30 min", "item": "6.1.1, 6.1.2.1"},
+    {"parametro": "Têmpera — resfriar abaixo de", "valor": "150 °C (300 °F); água ≤ 49 °C no fim; óleo 49 a 71 °C", "item": "6.1.2.1"},
+    {"parametro": "Revenido / alívio de tensões", "valor": "≥ 620 °C (1150 °F) por ≥ 1 h", "item": "6.1.2.2, 6.1.3"},
+    {"parametro": "C máx. (corrida / produto)", "valor": "0,20 % / 0,22 %", "item": "Tabela 1"},
+    {"parametro": "Mn (corrida)", "valor": "0,90–1,35 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,030 % / 0,010 %", "item": "Tabela 1"},
+    {"parametro": "Ni+Cr+Mo+Cu", "valor": "≤ 1,0 %", "item": "Tabela 1, nota B"},
+    {"parametro": "Ni total no metal de solda", "valor": "≤ 1,0 %", "item": "7.6"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "8, 9, 10, Tabela 2",
+   "texto": "Uma tração por corrida e espessura em forno controlado em ±28 °C com registro; conexão soldada também leva uma tração transversal à solda por corrida de consumível (só a resistência precisa atender). Charpy V de tamanho integral sempre que a espessura permitir, sem achatar o CP, no metal-base (longitudinal ao fluxo do metal) e no metal de solda (transversal ao cordão), um conjunto de 3 CP cada, a −46 °C.",
+   "valores": [
+    {"parametro": "Escoamento mín.", "valor": "250 MPa (36 ksi)", "item": "Tabela 2"},
+    {"parametro": "Resistência à tração", "valor": "70–95 ksi (485–655 MPa)", "item": "Tabela 2", "nota": "Erro da própria norma: a tabela escreve 70 [485]–95 [485]; 95 ksi equivale a 655 MPa."},
+    {"parametro": "Alongamento mín. — CP redondo (4D)", "valor": "22 %", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. — CP retangular t ≥ 5/16 in (2 in)", "valor": "30 %", "item": "Tabela 2", "cota": "esquemas/flange-forjado-ensaios.svg#parede-t"},
+    {"parametro": "Redução para t < 5/16 in", "valor": "−1,5 ponto por 1/32 in; E = 48t + 15 (t em in)", "item": "Tabela 2, nota A", "cota": "esquemas/flange-forjado-ensaios.svg#parede-t"},
+    {"parametro": "Dureza máx.", "valor": "22 HRC (235 HB)", "item": "9.1"},
+    {"parametro": "Charpy a −46 °C — CP 10×10 (média / individual)", "valor": "27 / 22 J (20 / 16 ft·lbf)", "item": "Tabela 2"},
+    {"parametro": "Charpy — CP 10×7,5 / 10×5", "valor": "23/18 J / 18/15 J", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  },
+  {
+   "titulo": "Acabamento e reparo",
+   "item": "12, 13, 14",
+   "texto": "Inspeção visual com sondagem de profundidade das descontinuidades típicas. As que passam do limite são removidas por usinagem ou esmerilhamento com concordância suave; a parede final não pode ficar abaixo do mínimo, senão a peça é rejeitada ou reparada por solda. Reparo por solda: procedimento pela Seção IX, eletrodo de baixo hidrogênio, PM ou LP antes e depois, radiografia em seções acima de 1 in e novo tratamento térmico. A conexão deve resistir a 1,5 × a pressão de classe ou de projeto (o ensaio não é obrigatório).",
+   "valores": [
+    {"parametro": "Descontinuidade superficial admitida", "valor": "até 5 % da parede nominal", "item": "12.1", "cota": "esquemas/flange-forjado-ensaios.svg#defeito-profundidade"},
+    {"parametro": "Parede mín. em qualquer ponto", "valor": "87,5 % da nominal", "item": "12.2", "cota": "esquemas/flange-forjado-ensaios.svg#parede-t"},
+    {"parametro": "Escamas (fish scale) a remover se mais fundas que", "valor": "1/64 in (0,4 mm)", "item": "12.3", "cota": "esquemas/flange-forjado-ensaios.svg#defeito-profundidade"},
+    {"parametro": "Marcas mecânicas a remover se mais fundas que", "valor": "1/16 in (1,6 mm)", "item": "12.4", "cota": "esquemas/flange-forjado-ensaios.svg#defeito-profundidade"},
+    {"parametro": "Reparo — radiografia em seções acima de", "valor": "1 in (25 mm)", "item": "13.1.4", "cota": "esquemas/flange-forjado-ensaios.svg#parede-t"},
+    {"parametro": "Reparo — limite", "valor": "10 % da área e 33 1/3 % da parede", "item": "13.1.6", "cota": "esquemas/flange-forjado-ensaios.svg#parede-t"},
+    {"parametro": "TTAT após reparo", "valor": "≥ 28 °C abaixo do revenido", "item": "13.1.5"},
+    {"parametro": "Capacidade hidrostática", "valor": "1,5 × pressão de classe ou de projeto", "item": "14.2"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  }
+ ]
+}

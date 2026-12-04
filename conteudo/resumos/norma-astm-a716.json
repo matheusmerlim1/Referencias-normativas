@@ -1,0 +1,46 @@
+{
+ "id": "ASTM-A716",
+ "titulo": "ASTM A716 (99) — Tubos de ferro dúctil para bueiros",
+ "secoes": [
+  {
+   "titulo": "Escopo, dimensões e tolerâncias",
+   "item": "1, 4",
+   "texto": "Tubos de ferro dúctil centrifugados, com junta de encaixe, para bueiros. O menor Ø interno da bolsa e o Ø externo da ponta são verificados com calibres circulares. A espessura nominal corresponde à menor classe de pressão disponível instalada em vala tipo 5 da ANSI/AWWA C150, com deflexão do anel até 5 % e tensão no anel até 331 MPa; para outras alturas de cobertura calcula-se pela C150.",
+   "valores": [
+    {"parametro": "Faixa de diâmetros", "valor": "14 a 64 in", "item": "1.1", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#J"},
+    {"parametro": "Tolerância de espessura (−) — 14 a 42 in / 48 in / 54 a 64 in", "valor": "0,07 in (1,8 mm) / 0,08 in (2,0 mm) / 0,09 in (2,3 mm)", "item": "4.2", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#T"},
+    {"parametro": "Tolerância adicional localizada", "valor": "−0,02 in em até 12 in (305 mm) de corpo", "item": "4.2, nota 1", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#T", "nota": "Erro da própria norma: converte 0,02 in para 0,05 mm; o correto é 0,5 mm."},
+    {"parametro": "Deflexão máx. do anel admitida no cálculo", "valor": "5 %", "item": "Tabela 1, nota A", "cota": "esquemas/tubo-enterrado-instalacao.svg#deflexao"},
+    {"parametro": "Peso de cada tubo", "valor": "≥ peso tabelado − 5 %", "item": "4.3"}
+   ],
+   "figuras": ["esquemas/tubo-ferro-fundido-ponta-bolsa.svg", "esquemas/tubo-enterrado-instalacao.svg"]
+  },
+  {
+   "titulo": "Espessura e cobertura (Tabela 1, exemplos)",
+   "item": "Tabela 1",
+   "texto": "Espessura nominal, classe de pressão, cobertura máxima e peso por tubo de 18 ou 20 ft de comprimento útil.",
+   "valores": [
+    {"parametro": "14 in — classe 250", "valor": "e = 0,28 in (7,1 mm); cobertura máx. 41 ft (12,5 m)", "item": "Tabela 1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "24 in — classe 200", "valor": "e = 0,33 in (8,4 mm); cobertura máx. 37 ft (11,3 m)", "item": "Tabela 1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "36 in — classe 150", "valor": "e = 0,38 in (9,7 mm); cobertura máx. 33 ft (10,1 m)", "item": "Tabela 1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "64 in — classe 150", "valor": "e = 0,56 in (14,2 mm); cobertura máx. 33 ft (10,1 m)", "item": "Tabela 1", "cota": "esquemas/tubo-enterrado-instalacao.svg#recobrimento"},
+    {"parametro": "48 in — espessura", "valor": "0,46 in", "item": "Tabela 1", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#T", "nota": "A tabela converte 0,46 in para 12,4 mm; 0,46 in = 11,7 mm (conferir)."},
+    {"parametro": "Comprimentos úteis", "valor": "18 ft e 20 ft (5,5 e 6,1 m)", "item": "Tabela 1", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#comprimento-util", "nota": "Erro da própria norma: o cabeçalho escreve 5.5mm e 6.1 mm; são metros."}
+   ],
+   "figuras": ["esquemas/tubo-enterrado-instalacao.svg"]
+  },
+  {
+   "titulo": "Revestimento e ensaios",
+   "item": "5, 6, 7",
+   "texto": "Revestimento asfáltico por dentro e por fora, contínuo e liso, nem quebradiço no frio nem pegajoso ao sol. Tração em CP cortado do meio da parede (longitudinal em caso de dúvida), a 21 ± 6 °C. Charpy com CP de 1/2 in por toda a parede (usinado a 0,40 in se a parede for maior), corrigido para a espessura padrão: valor corrigido = (0,40 / t) × valor medido. Uma tração a cada ≈ 3 h de fundição e um Charpy por hora; pelo menos 10 % dos cupons também a −40 °C.",
+   "valores": [
+    {"parametro": "Revestimento asfáltico", "valor": "≈ 1 mil (0,025 mm)", "item": "5.1", "cota": "esquemas/tubo-aco-corrugado.svg#revestimento"},
+    {"parametro": "Ferro 60-42-10 — resistência / escoamento / alongamento", "valor": "413,7 / 289,6 MPa / 10 %", "item": "6.2.1"},
+    {"parametro": "CP Charpy — largura / espessura padrão", "valor": "0,500 in (12,70 mm) / 0,40 in (10,2 mm)", "item": "6.3", "cota": "esquemas/tubo-ferro-fundido-ponta-bolsa.svg#T"},
+    {"parametro": "Charpy corrigido mín. a 21 °C", "valor": "9,49 J (7 ft·lbf)", "item": "6.3.1"},
+    {"parametro": "Charpy corrigido mín. a −40 °C", "valor": "4,07 J (3 ft·lbf)", "item": "7.1"}
+   ],
+   "figuras": ["esquemas/tubo-ferro-fundido-ponta-bolsa.svg", "esquemas/tubo-aco-corrugado.svg"]
+  }
+ ]
+}

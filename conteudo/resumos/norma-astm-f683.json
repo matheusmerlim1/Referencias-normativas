@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-F683",
+ "titulo": "ASTM F683 (99) — Seleção e aplicação de isolamento térmico para tubulação e máquinas (uso naval)",
+ "secoes": [
+  {
+   "titulo": "Requisitos gerais",
+   "item": "1, 5",
+   "texto": "Guia para escolher tipo e espessura de isolamento térmico (e revestimento externo, lagging) de tubulação, máquinas e equipamentos de bordo não nucleares; anexo com exigências da Marinha americana. Amianto proibido. Isola-se a tubulação cujo fluido sai da faixa 13–52 °C em operação normal. As espessuras tabeladas foram calculadas pela C 680 para manter a superfície ≤ 52 °C com fluido até 343 °C e ambiente de 29 °C (≤ 56 °C acima de 343 °C). Linhas e equipamentos ≥ 149 °C isolados dos suportes (ou suportes isolados da estrutura). Em acomodações e salas de controle só material incombustível aprovado; espuma elastomérica proibida aí. Dispensados: superfícies que dissipam calor, purgadores termostáticos e trecho a montante, juntas mecânicas em vácuo, linhas de óleo combustível entre coletor e queimadores, linhas de manômetro, corpos de válvulas de segurança, água quente sem saída de pequeno diâmetro, entre outros. Revestimento metálico onde o isolamento sofre abuso. Camada única abaixo de 316 °C; camada dupla com juntas desencontradas a partir daí, salvo espessura total ou tubo pequenos.",
+   "valores": [
+    {"parametro": "Faixa de fluido sem isolamento", "valor": "13 a 52 °C (55 a 125 °F)", "item": "5.1"},
+    {"parametro": "Temperatura máx. de superfície (fluido ≤ 343 °C / > 343 °C; ambiente 29 °C)", "valor": "52 °C / 56 °C", "item": "5.2"},
+    {"parametro": "Trecho sem isolamento a montante do purgador termostático", "valor": "24 in (620 mm)", "item": "5.6.3", "cota": "esquemas/isolamento-termico-tubulacao.svg#distancia-flange", "nota": "24 in = 610 mm; a norma imprime 620 mm."},
+    {"parametro": "Água quente sem saída dispensada até", "valor": "3/8 in (10 mm)", "item": "5.6.8", "cota": "esquemas/tubulacao-suportes-vaos.svg#diametro"},
+    {"parametro": "Revestimento metálico da tomada da caldeira (galvanizado G-115)", "valor": "≥ 1/32 in (0,8 mm)", "item": "5.8, Tabela 13", "cota": "esquemas/isolamento-termico-tubulacao.svg#chapa"},
+    {"parametro": "Revestimento metálico — galvanizado / alumínio 6061 / inox 304", "valor": "0,014 / 0,030 / 0,014 in", "item": "Tabela 13", "cota": "esquemas/isolamento-termico-tubulacao.svg#chapa"},
+    {"parametro": "Camada dupla obrigatória a partir de", "valor": "316 °C (600 °F), salvo espessura total ≤ 3 in (76 mm) ou tubo ≤ NPS 2", "item": "5.13", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Conexões < NPS 2 — alternativa", "valor": "cimento isolante C 449", "item": "5.11", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"}
+   ],
+   "figuras": ["esquemas/isolamento-termico-tubulacao.svg", "esquemas/tubulacao-suportes-vaos.svg"]
+  },
+  {
+   "titulo": "Seleção para tubulação",
+   "item": "6, Tabelas 1, 2 e 4 a 9",
+   "texto": "Materiais por faixa de temperatura (Tabela 1 interna, Tabela 2 exposta ao tempo): vidro celular, espuma de poliimida, espuma elastomérica (até 82 °C), fibra mineral, silicato de cálcio, perlita expandida; revestimento de tecido de vidro, chapa galvanizada, preta ou inox 304. Faixas de serviço: −29 a +4 °C (refrigeração), 5 a 52 °C (água fria, anticondensação, dreno), 52 a 232 °C (água quente, condensado, alimentação de caldeira), 233 a 649 °C (vapor principal e auxiliar, escape de diesel). Linha de ramonagem (soot blower) entre a válvula-raiz e as cabeças com metade da espessura de serviço contínuo; vapor principal com almofadas removíveis para medição de espessura. No tempo, calcular a espessura contra congelamento. Nos suportes, retirar só o necessário, encher os vazios com feltro de vidro até perto da superfície e completar com selante de ponta.",
+   "valores": [
+    {"parametro": "Vidro celular — NPS ≤ 1 1/2 (41–125, 250, 350 … 750 °F)", "valor": "1 / 1 / 1 1/2 / 2 / 2 1/2 / 2 1/2 / 3 in", "item": "Tabela 4", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante", "nota": "O cabeçalho vai até 850 °F, mas cada linha tem 7 valores e o vidro celular é limitado a 800 °F; leitura por coluna — conferir."},
+    {"parametro": "Vidro celular — NPS 4 (41–125, 250, 350 … 750 °F)", "valor": "1 / 1 1/2 / 2 / 2 1/2 / 3 1/2 / 3 1/2 / 4 in", "item": "Tabela 4", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante", "nota": "O cabeçalho vai até 850 °F, mas cada linha tem 7 valores e o vidro celular é limitado a 800 °F; leitura por coluna — conferir."},
+    {"parametro": "Vidro celular — NPS 8 (41–125, 250, 350 … 750 °F)", "valor": "1 1/2 / 1 1/2 / 2 / 3 / 3 1/2 / 4 / 5 in", "item": "Tabela 4", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante", "nota": "O cabeçalho vai até 850 °F, mas cada linha tem 7 valores e o vidro celular é limitado a 800 °F; leitura por coluna — conferir."},
+    {"parametro": "Vidro celular — NPS 18 (41–125, 250, 350 … 750 °F)", "valor": "1 1/2 / 1 1/2 / 2 1/2 / 3 1/2 / 4 1/2 / 4 1/2 / 5 1/2 in", "item": "Tabela 4", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante", "nota": "O cabeçalho vai até 850 °F, mas cada linha tem 7 valores e o vidro celular é limitado a 800 °F; leitura por coluna — conferir."},
+    {"parametro": "Fibra mineral C 547 cl. 2 — NPS ≤ 1 1/2 (150 a 850 °F)", "valor": "1 / 1 / 1 / 1 1/2 / 2 / 2 / 2 1/2 / 3 in", "item": "Tabela 7", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Fibra mineral C 547 cl. 2 — NPS 4 (150 a 850 °F)", "valor": "1 / 1 / 1 / 1 1/2 / 2 / 3 / 3 1/2 / 4 in", "item": "Tabela 7", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Fibra mineral C 547 cl. 2 — NPS 8 (150 a 850 °F)", "valor": "1 / 1 / 1 / 2 / 2 1/2 / 3 / 3 1/2 / 4 1/2 in", "item": "Tabela 7", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Fibra mineral C 547 cl. 2 — NPS 14 a 18 (150 a 850 °F)", "valor": "1 / 1 / 1 1/2 / 2 / 3 / 3 1/2 / 4 1/2 / 5 in", "item": "Tabela 7", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Lã mineral C 547 cl. 3 — NPS ≤ 1 1/2 a 950 / 1050 °F", "valor": "3 / 3 1/2 in", "item": "Tabela 8", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Lã mineral C 547 cl. 3 — NPS 4 a 950 / 1050 °F", "valor": "4 / 4 1/2 in", "item": "Tabela 8", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Lã mineral C 547 cl. 3 — NPS 10 a 950 / 1050 °F", "valor": "5 / 6 in", "item": "Tabela 8", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Lã mineral C 547 cl. 3 — NPS 14 a 18 a 950 / 1050 °F", "valor": "5 1/2 / 6 1/2 in", "item": "Tabela 8", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Espuma elastomérica — refrigeração / anticondensação / 52–82 °C", "valor": "1 1/2 / 3/4 / 1/2 in (1, 1/2, 1/2 in em espaço climatizado)", "item": "Tabela 5", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Espuma de poliimida — 83–121 / 122–177 / 178–232 °C", "valor": "3/4 / 1 / 1 1/2 in", "item": "Tabela 6", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Feltro de vidro no suporte — até abaixo da superfície do isolante", "valor": "1/4 in (6,3 mm)", "item": "6.5.4.2", "cota": "esquemas/isolamento-termico-tubulacao.svg#impermeabilizacao"},
+    {"parametro": "Isolamento só para proteção pessoal em tubos menores que", "valor": "NPS 3/8", "item": "6.3.4, 6.4.4.6", "cota": "esquemas/tubulacao-suportes-vaos.svg#diametro"}
+   ],
+   "figuras": ["esquemas/isolamento-termico-tubulacao.svg"]
+  },
+  {
+   "titulo": "Máquinas, mantas removíveis e fita isolante",
+   "item": "7, 8, 9, Tabelas 3 e 10 a 17",
+   "texto": "Máquinas e equipamentos: materiais da Tabela 3 (feltro de vidro, manta refratária, cimento de alta temperatura em camadas com tela galvanizada entre elas e cimento de acabamento). Mantas removíveis de feltro de vidro, manta refratária ou manta de fibra de vidro (espessuras nas Tabelas 14 a 17), cobertas por tecido de vidro siliconado, aluminizado ou com face metálica onde há tempo ou risco de óleo; fixadas por argolas, ganchos, cabrestantes e ganchos mecânicos de inox 304, acolchoadas, costuradas com arame inox, grampos ou linha de vidro; instaladas com arame de amarração nº 18. Não usar manta removível em sistemas frios ou com barreira de vapor, nem sobre espuma elastomérica; vazios atrás da manta preenchidos. Válvulas redutoras e reguladoras com almofadas feitas sob medida. Fita isolante para tubos de 1/4 a 3/4 in entre 52 e 66 °C, encapsulada conforme a temperatura de superfície.",
+   "valores": [
+    {"parametro": "Cimento isolante — camadas / tela entre camadas / acabamento", "valor": "1/2 a 1 in / malha 1 in galvanizada / 1/2 in de cimento C 449", "item": "Tabela 3, nota E", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Manta removível sobre solda radiografada de vaso — além da junta", "valor": "4 in (102 mm)", "item": "8.6.2", "cota": "esquemas/isolamento-termico-tubulacao.svg#distancia-flange"},
+    {"parametro": "Feltro de vidro removível — NPS 1/2 / NPS 18 a 1050 °F", "valor": "3 1/2 in / 6 1/2 in", "item": "Tabela 14", "cota": "esquemas/isolamento-termico-tubulacao.svg#espessura-isolante"},
+    {"parametro": "Fio de costura inox / tela inox (encapsulamento > 232 °C)", "valor": "Ø 0,011 in / fio Ø 0,008 in, densidade nº 60", "item": "8.5.3.2, 9.3.3", "cota": "esquemas/isolamento-acessorios-fixacao.svg#arame-diametro"},
+    {"parametro": "Arame de amarração", "valor": "nº 18 (cobre, inox 304 recozido ou galvanizado)", "item": "8.5.4", "cota": "esquemas/isolamento-acessorios-fixacao.svg#arame-diametro"},
+    {"parametro": "Fita isolante — tubos / temperatura", "valor": "1/4 a 3/4 in / 52 a 66 °C", "item": "9.1", "cota": "esquemas/tubulacao-suportes-vaos.svg#diametro"},
+    {"parametro": "Encapsulamento da fita — < 104 °C / 104–232 °C / > 232 °C", "valor": "tecido classe 3 / classe 9 / classe 9 com tela inox", "item": "9.3"}
+   ],
+   "figuras": ["esquemas/isolamento-termico-tubulacao.svg", "esquemas/isolamento-acessorios-fixacao.svg"]
+  }
+ ]
+}

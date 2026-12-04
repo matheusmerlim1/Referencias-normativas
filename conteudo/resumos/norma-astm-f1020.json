@@ -1,0 +1,29 @@
+{
+ "id": "ASTM-F1020",
+ "titulo": "ASTM F1020 (86) — Válvulas de raquete (line-blind) para aplicações navais",
+ "secoes": [
+  {
+   "titulo": "Escopo, termos e materiais",
+   "item": "1, 3, 4",
+   "texto": "Requisitos mínimos de projeto, fabricação, classe de pressão e ensaio de válvulas line-blind: conjunto de raquete (figura 8, com um lado vazado para fluxo e outro cego), parafusos e corpo, que permite passar a linha de aberta a bloqueada sem retirar a raquete do corpo. Cego (blank) = disco inteiriço inserido na linha. Materiais da raquete, dos parafusos e do corpo pela Seção II do ASME, tensões da Seção VIII; soldagem qualificada pela Seção IX com eficiência de junta de 80 %; fundidos inspecionados visualmente (MSS SP-55). A raquete é dimensionada para a junta mais crítica que possa ser usada nela (maior carga de assentamento). Faces da raquete e do corpo com acabamento MSS SP-6.",
+   "valores": [
+    {"parametro": "Eficiência de solda adotada", "valor": "80 %", "item": "4.1.2"},
+    {"parametro": "Parafusos — Ø nominal mín.", "valor": "1/2 in (12,7 mm); seção equivalente à do flange B16.5 de mesmo tamanho e classe", "item": "4.2.3", "cota": "esquemas/ligacao-flangeada-alinhamento.svg#furos"},
+    {"parametro": "Parafusos fundidos", "valor": "radiografados ou com eficiência de 80 %", "item": "4.2.3.5"}
+   ],
+   "figuras": ["esquemas/peca-insercao-flanges.svg", "esquemas/ligacao-flangeada-alinhamento.svg"]
+  },
+  {
+   "titulo": "Ensaios e cálculo dos parafusos",
+   "item": "5, 6, 7",
+   "texto": "Corpo em teste hidrostático de carcaça pela pressão de teste da B16.5 (válvula WOG: até a classe ANSI mais próxima); estanqueidade a 1,5 × a pressão a frio, arredondada para cima. O cálculo de parafusos da Seção VIII Div. 1, Apêndice 2, soma à carga de operação uma carga de parafuso equivalente ao momento externo da tubulação: momento = tensão admissível do tubo × módulo resistente do tubo, dividido pelo braço até a junta; espessura do tubo de cálculo com fator de tolerância 0,875 e mínimo de 1/4 in. A área real dos parafusos não pode ser menor que a maior entre a de operação modificada e a de assentamento. Marcação MSS SP-25: fabricante, classe, tamanho da conexão, materiais e norma.",
+   "valores": [
+    {"parametro": "Teste de estanqueidade — pressão / tempo", "valor": "1,5 × classe a frio, arredondado a múltiplo de 25 psi (170 kPa) / 10 min sem vazamento", "item": "5.2"},
+    {"parametro": "Espessura de cálculo do tubo", "valor": "t = P·D/(2·0,875·S), ≥ 1/4 in (6,4 mm)", "item": "6.1", "cota": "esquemas/peca-insercao-flanges.svg#T"},
+    {"parametro": "Tensão admissível aceita para o tubo (A53 B tipo S)", "valor": "103,4 MPa (15 000 psi)", "item": "6.1.1.4"},
+    {"parametro": "Diâmetros da junta usados no braço do momento", "valor": "G externo e G interno da superfície de contato", "item": "6.1.1.10", "cota": "esquemas/peca-insercao-flanges.svg#D"}
+   ],
+   "figuras": ["esquemas/peca-insercao-flanges.svg"]
+  }
+ ]
+}

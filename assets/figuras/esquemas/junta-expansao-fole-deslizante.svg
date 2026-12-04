@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Juntas de expansão de tubulação: junta de fole metálico com movimentos axial, lateral e angular, luva interna, cobertura e tirantes; junta deslizante com gaxeta injetável, tubo deslizante, curso, batente e base">
+<title>Juntas de expansão — fole metálico (movimentos, luva interna, cobertura, tirantes) e deslizante com gaxeta (curso, batente, base) (esquema ilustrativo)</title>
+<style>
+  .tubo{fill:#eef2f5;stroke:#444;stroke-width:2}
+  .fole{fill:none;stroke:#1b4f72;stroke-width:2.2}
+  .cob{fill:none;stroke:#7f8c8d;stroke-width:1.4;stroke-dasharray:8 4}
+  .luva{fill:#f0c75e;fill-opacity:.4;stroke:#b7950b;stroke-width:1.2}
+  .tir{fill:none;stroke:#a04000;stroke-width:3}
+  .cx{fill:#c9d6df;fill-opacity:.55;stroke:#1b4f72;stroke-width:2}
+  .slip{fill:#d5dbdb;stroke:#444;stroke-width:2}
+  .gax{fill:#e67e22;fill-opacity:.6;stroke:#a04000;stroke-width:1}
+  .base{fill:#aab7b8;stroke:#444;stroke-width:1.6}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#666"/></marker></defs>
+<!-- (a) fole -->
+<text x="300" y="28" class="t m">(a) Junta de fole metálico</text>
+<rect x="40" y="140" width="140" height="120" class="tubo"/>
+<rect x="420" y="140" width="140" height="120" class="tubo"/>
+<line x1="20" y1="200" x2="580" y2="200" class="h"/>
+<path d="M180,140 L200,140 Q210,110 220,140 Q230,170 240,140 Q250,110 260,140 Q270,170 280,140 Q290,110 300,140 Q310,170 320,140 Q330,110 340,140 Q350,170 360,140 Q370,110 380,140 Q390,170 400,140 L420,140" class="fole"/>
+<path d="M180,260 L200,260 Q210,290 220,260 Q230,230 240,260 Q250,290 260,260 Q270,230 280,260 Q290,290 300,260 Q310,230 320,260 Q330,290 340,260 Q350,230 360,260 Q370,290 380,260 Q390,230 400,260 L420,260" class="fole"/>
+<rect x="180" y="152" width="160" height="10" class="luva"/>
+<rect x="180" y="238" width="160" height="10" class="luva"/>
+<text x="250" y="182" class="n m">luva interna (velocidade alta)</text>
+<rect x="190" y="96" width="220" height="208" class="cob"/>
+<text x="300" y="90" class="n m">cobertura externa</text>
+<line x1="150" y1="320" x2="450" y2="320" class="tir"/>
+<line x1="150" y1="260" x2="150" y2="330" class="tir"/><line x1="450" y1="260" x2="450" y2="330" class="tir"/>
+<text x="300" y="340" class="n m">tirante / haste de controle</text>
+<g id="cota-passo-onda" class="cota"><line x1="220" y1="122" x2="260" y2="122" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="240" y="70" class="n m">onda do fole</text><line x1="240" y1="74" x2="240" y2="118" class="e"/></g>
+<g id="cota-movimento-axial" class="cota"><line x1="420" y1="380" x2="470" y2="380" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="445" y="400" class="m">axial</text></g>
+<g id="cota-movimento-lateral" class="cota"><line x1="580" y1="200" x2="580" y2="240" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="586" y="226" class="n">lateral</text></g>
+<g id="cota-angulo" class="cota"><path d="M560,140 A60,60 0 0,1 575,100" class="d" marker-end="url(#a)"/><text x="580" y="98" class="n">angular</text></g>
+<g id="cota-comprimento" class="cota"><line x1="180" y1="420" x2="420" y2="420" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="180" y1="260" x2="180" y2="426" class="e"/><line x1="420" y1="260" x2="420" y2="426" class="e"/><text x="300" y="440" class="m">comprimento do fole</text></g>
+<!-- (b) deslizante -->
+<text x="900" y="28" class="t m">(b) Junta deslizante com gaxeta</text>
+<line x1="640" y1="200" x2="1180" y2="200" class="h"/>
+<rect x="660" y="148" width="360" height="104" class="slip"/>
+<path d="M820,110 L1080,110 L1080,140 L1170,140 L1170,260 L1080,260 L1080,290 L820,290 L820,260 L900,260 L900,140 L820,140 Z" class="cx"/>
+<rect x="840" y="140" width="60" height="8" class="gax"/><rect x="840" y="252" width="60" height="8" class="gax"/>
+<rect x="840" y="112" width="60" height="26" class="gax"/><rect x="840" y="262" width="60" height="26" class="gax"/>
+<line x1="870" y1="70" x2="870" y2="110" class="tir"/><rect x="855" y="56" width="30" height="16" class="base"/>
+<text x="896" y="66" class="n">injetor de gaxeta</text>
+<text x="700" y="140" class="n">tubo deslizante (cromado)</text>
+<text x="1000" y="104" class="n m">corpo (câmara de curso)</text>
+<text x="810" y="312" class="n en">caixa de gaxeta com guias</text>
+<rect x="1010" y="252" width="14" height="10" class="base"/>
+<text x="1030" y="248" class="n">batente</text>
+<rect x="920" y="290" width="140" height="30" class="base"/>
+<text x="990" y="340" class="n m">base / ancoragem</text>
+<g id="cota-curso" class="cota"><line x1="1020" y1="230" x2="1076" y2="230" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="1048" y="222" class="n m">curso</text></g>
+<g id="cota-slip-espessura" class="cota"><line x1="720" y1="148" x2="720" y2="168" class="d"/><line x1="700" y1="168" x2="740" y2="168" class="e"/><text x="740" y="186" class="n">parede do deslizante</text></g>
+<text x="600" y="508" class="n m">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

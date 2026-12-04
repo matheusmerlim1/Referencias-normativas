@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-F1201",
+ "titulo": "ASTM F1201 (88, reaprovada 1998) — Acessórios condicionadores de fluido em tubulações acima de −18 °C",
+ "secoes": [
+  {
+   "titulo": "Definição e classes",
+   "item": "1, 3, 4",
+   "texto": "Requisitos mínimos das partes de pressão de acessórios condicionadores de fluido: dispositivos instalados na tubulação, que não sejam válvula, tubo ou conexão, que monitoram o fluido ou alteram sua condição (filtros, coadores, purgadores, separadores e similares sem especificação própria), para uso inclusive naval. PMTA = maior pressão interna admitida na temperatura máxima de projeto. Multiplex = várias unidades ligadas por coletor, tubo ou válvulas. Classe I acima dos limites abaixo; classe II os demais.",
+   "valores": [
+    {"parametro": "Classe I — gás inflamável liquefeito", "valor": "> 1,03 MPa (150 psig) e > −18 °C", "item": "4.1"},
+    {"parametro": "Classe I — combustíveis", "valor": "> 1,03 MPa ou > 66 °C", "item": "4.1"},
+    {"parametro": "Classe I — líquidos com fulgor ≤ 66 °C / > 66 °C (lubrificante, hidráulico, térmico)", "valor": "> 1,55 MPa ou > 66 °C / > 1,55 MPa ou > 204 °C", "item": "4.1"},
+    {"parametro": "Classe I — vapor, gases / água", "valor": "> 1,03 MPa ou > 343 °C / > 1,55 MPa ou > 177 °C", "item": "4.1"}
+   ],
+   "figuras": ["esquemas/condicionador-fluido-ensaio-fogo.svg"]
+  },
+  {
+   "titulo": "Materiais, projeto e solda",
+   "item": "5, 6",
+   "texto": "Partes de pressão com materiais da Seção VIII Div. 1 ou da B31.1; não metálicos aceitos se compatíveis com o fluido. Em serviço inflamável, não metálicos ou metais de baixo ponto de fusão passam pelo ensaio de fogo. Parafusos pelo menos como os da B16.5/B31.1, compatíveis com o fluido. Tensões admissíveis de materiais não tabelados pela Seção VIII. PMTA por ensaio de prova (UG-101; sem precisar romper) ou por cálculo da Seção VIII. Soldas pela Seção VIII e IX, todas de penetração total exceto filetes. Corpos grandes e de alta pressão/temperatura com juntas tipo (1) nas categorias A e (1)/(2) nas B, e alívio de tensões obrigatório se de aço-carbono ou baixa liga. Pontas flangeadas soldadas pela F722; com radiografia, conexões soldadas de topo. Multiplex: tubulação pela B31.1, vazamento de sede pela MSS SP-61/SP-67, fluxo contínuo na troca. Construção que facilite limpeza com pouco derramamento.",
+   "valores": [
+    {"parametro": "Ensaio de fogo exigido para metais com solidus/liquidus abaixo de", "valor": "927 °C (1700 °F)", "item": "5.2"},
+    {"parametro": "Parafuso de aço-carbono — limite", "valor": "≤ 260 °C (500 °F)", "item": "5.3"},
+    {"parametro": "Ferro fundido — limite", "valor": "< 232 °C (450 °F); B16.1/B16.4 só classes 125 e 250", "item": "5.7"},
+    {"parametro": "Corpo \"grande\" (exigências extras de solda, TT e RX)", "valor": "Ø interno > 6 in (152 mm) ou volume > 0,042 m³, com PMTA > 4,14 MPa ou > 204 °C", "item": "6.3, 6.4, 7.3.4", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#diametro-interno"},
+    {"parametro": "Rosca — NPS ≤ 3/4 / ≤ 1 / ≤ 2 / ≤ 3", "valor": "≤ 10,3 / 8,27 / 4,14 / 2,76 MPa", "item": "6.6", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#conexao"},
+    {"parametro": "Rosca proibida com radiografia exigida", "valor": "acima de NPS 2", "item": "6.7", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#conexao"}
+   ],
+   "figuras": ["esquemas/condicionador-fluido-ensaio-fogo.svg"]
+  },
+  {
+   "titulo": "Ensaios, inspeção e marcação",
+   "item": "7, 9",
+   "texto": "Todo acessório passa por teste de pressão. Ensaio de fogo do protótipo: peça cheia d'água na PMTA, envolvida pelas chamas de uma bandeja de heptano; termopares no plano da peça; depois do fogo, apagar, aliviar, estabelecer fluxo livre e repressurizar na PMTA; falha = sem fluxo livre ou vazamento. Peças que precisam de proteção externa são ensaiadas com ela, em cada posição de montagem; bastam o menor e o maior tamanho do projeto. Soldas inspecionadas visualmente (B31.1) e, nos casos indicados, 100 % radiografadas (UW-51). Desempenho não calculado é confirmado em protótipo. Placa: fabricante, PMTA e temperatura, NPS, norma, sentido de fluxo; \"X\" se radiografado e \"S\" se depende de proteção removível.",
+   "valores": [
+    {"parametro": "Teste hidrostático", "valor": "1,5 × PMTA a 37 °C; fluido ≤ 40 SSU, ≤ 52 °C; sem vazamento visível", "item": "7.1.1"},
+    {"parametro": "Duração — < NPS 2 / NPS 2 1/2 a 8 / maiores", "valor": "15 s / 1 min / 3 min", "item": "7.1.1", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#conexao"},
+    {"parametro": "Teste a ar (classe II, ≤ NPS 2 sem flange)", "valor": "menor de 1,2 × PMTA e 0,55 MPa (80 psig), 15 s", "item": "7.1.2", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#conexao"},
+    {"parametro": "Fogo — altura da peça acima da borda da bandeja", "valor": "9 in (230 mm)", "item": "7.2.1", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#altura-bandeja"},
+    {"parametro": "Fogo — profundidade mín. da bandeja", "valor": "1 1/2 in (38 mm)", "item": "7.2.1.1", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#profundidade"},
+    {"parametro": "Fogo — largura / comprimento mín. da bandeja", "valor": "2 × a peça, ≥ 8 1/2 in (220 mm) / 2 × a peça, ≥ 14 in (360 mm)", "item": "7.2.1.2, 7.2.1.3", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#comprimento"},
+    {"parametro": "Fogo — duração / temperatura da chama", "valor": "2,5 min / 649 a 732 °C", "item": "7.2.2, 7.2.3"},
+    {"parametro": "Pressão após o fogo", "valor": "PMTA por 30 s", "item": "7.2.4"},
+    {"parametro": "Radiografia 100 % das conexões soldadas (classe I)", "valor": "Ø nominal ≥ 4 in (100 mm) ou parede ≥ 9,5 mm", "item": "7.3.2, 7.3.3", "cota": "esquemas/condicionador-fluido-ensaio-fogo.svg#conexao"}
+   ],
+   "figuras": ["esquemas/condicionador-fluido-ensaio-fogo.svg"]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-F1508",
+ "titulo": "ASTM F1508 (96) — Válvulas de alívio de pressão tipo angular para vapor, gás e líquido",
+ "secoes": [
+  {
+   "titulo": "Escopo, termos e tipos",
+   "item": "1, 3, 4",
+   "texto": "Válvulas de alívio angulares, de mola, para vapor, gás e líquido (exceto válvulas de segurança de caldeira e de sistemas hidráulicos), de origem naval. Termos principais: pressão de ajuste (abertura, \"pop\" ou início de vazamento), acumulação (aumento acima do ajuste com a vazão nominal), blowdown (ajuste menos pressão de refechamento), contrapressão superimposta (antes de abrir) e desenvolvida (perda na descarga durante a abertura), instabilidade (chatter/flutter: batidas rápidas do disco na sede, que destroem as superfícies), zonas primária (entrada) e secundária (saída e castelo não ventilado). Tipos: I vapor — grau A aço-liga (até 538 °C) e B aço-carbono (até 413 °C); II ar/gás — C bronze ou inox (exceto oxigênio) e D Ni-Cu (oxigênio); III líquido (exceto óleo hidráulico) — E ferroso (não corrosivo) e F não ferroso (corrosivo, ex. água do mar).",
+   "valores": [
+    {"parametro": "Tipo I grau A / grau B — temperatura máx. de vapor", "valor": "538 °C (1000 °F) / 413 °C (775 °F)", "item": "4.1.1"}
+   ],
+   "figuras": ["esquemas/valvula-alivio-psv.svg"]
+  },
+  {
+   "titulo": "Construção e código de especificação",
+   "item": "6",
+   "texto": "Código de nove campos (tipo e material, tamanho de entrada e saída, conexões, castelo, alavanca de abertura manual etc.). Válvula autônoma, de sede única, mola atuando direto sobre o disco que sente a pressão de entrada; uma entrada e uma saída; corpo angular que não distorce a sede. Castelo aparafusado (tipo I; grau A com castelo de mola exposto) ou aparafusado/roscado (II e III); castelo estanque não pode vazar para a atmosfera; castelo ventilado tem furo roscado para conexão de tubo (MS 16142), com bujão e etiqueta mandando retirá-lo após a instalação. Peças só intercambiáveis se o forem também em função. Mola com folga até o fechamento total e deformação permanente limitada; extremidades esquadrejadas e retificadas. Rosca UN (B1.1) com trava. Regulagem do ajuste em faixa limitada com a mola instalada; anéis de ajuste travados por pino. Peças de oxigênio limpas pela MIL-STD-1330. Classe de pressão da zona secundária: maior entre 150 % da contrapressão desenvolvida especificada, 600 psig (II-C e III-F) ou classe 150 (B16.34).",
+   "valores": [
+    {"parametro": "Compressão da mola na abertura total", "valor": "≤ 80 % da deflexão até fechar", "item": "6.3.8", "nota": "OCR — conferir."},
+    {"parametro": "Deformação permanente da mola (4 compressões até fechar)", "valor": "≤ 0,5 % da altura livre", "item": "6.3.8", "cota": "esquemas/mola-representacao-desenho.svg#comprimento", "nota": "OCR — conferir."},
+    {"parametro": "Faixa de ajuste do tipo I com a mola instalada — até 250 psig / acima", "valor": "± 10 % / ± 5 % do ajuste", "item": "6.3.14", "nota": "OCR — conferir."},
+    {"parametro": "Dimensões externas — tipo I / tipos II e III", "valor": "Tabela 13 (ou API 526) / Tabela 14; A e B ± 0,06 in (1,5 mm), C máximo", "item": "6.3.16, Fig. 1", "cota": "esquemas/valvulas-api-dimensoes-ensaios.svg#centro-face-entrada"},
+    {"parametro": "Altura total máx. (C)", "valor": "valor máximo tabelado, sem porca/tubo de ponta nas uniões", "item": "Tabelas 13 e 14", "cota": "esquemas/valvula-alivio-psv.svg#entrada"}
+   ],
+   "figuras": ["esquemas/valvula-alivio-psv.svg", "esquemas/valvulas-api-dimensoes-ensaios.svg", "esquemas/mola-representacao-desenho.svg"]
+  },
+  {
+   "titulo": "Desempenho e ensaios",
+   "item": "7, 8",
+   "texto": "Operação estável em toda a faixa de vazão; tipos I e II abrem com estalo nítido e fecham de forma nítida. Dimensionamento da área efetiva pelas fórmulas da API RP 520 (exemplos para vapor, ar e água no Apêndice). Instalação: a válvula não pode perder capacidade nem ficar instável com perda na tubulação de entrada até uma fração do blowdown máximo nem com contrapressão desenvolvida até uma fração do ajuste. Cada válvula de produção passa: teste hidrostático do corpo (válvula travada com gag ou sede tamponada; zonas primária e secundária separadas), sem vazamento externo ou deformação; e teste de ajuste, blowdown e estanqueidade da sede — sobe a pressão até abrir, baixa até refechar e mede o vazamento por 3 min na pressão de blowdown mínima (Tabela 12), sem chatter nem dano à sede. O Apêndice X1 orienta seleção e instalação.",
+   "valores": [
+    {"parametro": "Tolerância do ajuste — até 70 psig / 70–300 psig", "valor": "± 2 psi / ± 3 %", "item": "7.5"},
+    {"parametro": "Tolerância do ajuste — 300–1000 psig / acima", "valor": "± 10 psi / ± 2 %", "item": "7.5", "nota": "OCR — conferir."},
+    {"parametro": "Acumulação", "valor": "a válvula passa a vazão especificada sem a entrada exceder ajuste + acumulação; exemplos do apêndice usam 10 %; numa variante simplificada admite-se 25 %", "item": "7.6, apêndice", "nota": "OCR — conferir (texto em colunas embaralhado; o limite exato de 7.6 não ficou legível)."},
+    {"parametro": "Blowdown máx. — tipos I e II", "valor": "7 % do ajuste ou 3 psi, o maior", "item": "7.7.1"},
+    {"parametro": "Blowdown máx. — tipo III", "valor": "15 % do ajuste ou 3 psi, o maior", "item": "7.7.2"},
+    {"parametro": "Instalação sem perda de desempenho — entrada / saída", "valor": "perda na entrada ≤ 25 % do blowdown máx.; contrapressão desenvolvida ≤ 10 % do ajuste", "item": "7.9", "cota": "esquemas/valvula-alivio-psv.svg#entrada"},
+    {"parametro": "Vazamento da sede — duração", "valor": "≥ 3 min na pressão de blowdown mínima", "item": "8.3, Tabela 12"}
+   ],
+   "figuras": ["esquemas/valvula-alivio-psv.svg"]
+  }
+ ]
+}

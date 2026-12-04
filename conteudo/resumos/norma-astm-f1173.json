@@ -1,0 +1,55 @@
+{
+ "id": "ASTM-F1173",
+ "titulo": "ASTM F1173 (95) — Tubos e conexões de resina termofixa reforçada com fibra de vidro para uso naval",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "1, 3, 4",
+   "texto": "Tubos e conexões de resina epóxi (e outras termofixas) reforçada com fibra de vidro, NPS 1 a 48, feitos à máquina, para sistemas de bordo que pedem resistência à corrosão, ao envelhecimento e ao ambiente marinho. Tipos: I enrolamento filamentar (tubo e conexão); II centrifugado (tubo e conexão); III moldado (só conexão). Graus: I epóxi/éster-vinílico epóxi; II poliéster; III resina indicada pelo cliente. Classes: A sem liner; B com liner reforçado; C condutivo sem liner; D com camada externa condutiva; juntas E (não condutiva) e F (condutiva). Resistência ao fogo em três níveis (anexos A4 vazio e A5 cheio d'água), sem gotejamento.",
+   "valores": [
+    {"parametro": "Faixa de diâmetros", "valor": "NPS 1 a 48", "item": "1.1", "cota": "esquemas/tubo-prfv-ensaios.svg#diametro"},
+    {"parametro": "Fogo — nível 1 / nível 2 (tubo seco, A4)", "valor": "≥ 1 h / ≥ 30 min", "item": "4.5.1, 4.5.2"},
+    {"parametro": "Fogo — nível 3 (tubo com água, A5)", "valor": "≥ 30 min", "item": "4.5.3"}
+   ],
+   "figuras": ["esquemas/tubo-prfv-ensaios.svg"]
+  },
+  {
+   "titulo": "Requisitos de desempenho",
+   "item": "7, 8",
+   "texto": "A parede estrutural resiste à pior combinação de pressão, temperatura, peso próprio e cargas; o liner anticorrosão é somado por fora desse cálculo. Pressões e tensões admissíveis sempre calculadas com a parede estrutural, não a total, e pela parte mais fraca do sistema (tubo, conexão, flange ou junta). Espessura mínima também para transporte, manuseio, montagem e pisoteio. Considerar envelhecimento (UV, água salgada, óleo), fadiga, erosão, compatibilidade com o fluido e uso em água potável (NSF 14). Flanges pela D4024, B16.1 e B16.5. Sistemas condutivos de preferência homogêneos; com camadas condutivas, no mínimo uma interna e uma externa, ligadas entre si, e pontos de teste externos isolados da camada externa.",
+   "valores": [
+    {"parametro": "Fator de segurança — ruptura curta / longa duração (> 100 000 h)", "valor": "≥ 4 / ≥ 2,5 (o menor resultado); até 10 em casos especiais", "item": "7.2.2"},
+    {"parametro": "Fator de segurança — pressão externa (colapso)", "valor": "≥ 3", "item": "7.3.2"},
+    {"parametro": "Tensão longitudinal somada", "valor": "≤ metade da tensão circunferencial nominal (salvo ensaio)", "item": "7.4.2"},
+    {"parametro": "Flecha vertical máx. entre suportes", "valor": "0,5 in (12,7 mm)", "item": "7.6.1", "cota": "esquemas/tubo-prfv-ensaios.svg#flecha"},
+    {"parametro": "Temperatura de trabalho", "valor": "≥ 20 °C abaixo da temperatura de distorção térmica (ISO 75 A); esta ≥ 80 °C", "item": "7.7.2"},
+    {"parametro": "Resistência elétrica por comprimento (classes C, D, F)", "valor": "≤ 1 × 10⁵ Ω/m", "item": "7.15"},
+    {"parametro": "Tensão induzida na superfície (blindagem estática)", "valor": "≤ 100 V", "item": "7.16"},
+    {"parametro": "Resistência à terra", "valor": "≤ 1 × 10⁶ Ω", "item": "7.17"},
+    {"parametro": "Índice de propagação de chama (E 162)", "valor": "≤ 25", "item": "7.18"},
+    {"parametro": "Corpos de prova de chama — de tubo de 6 in", "valor": "3 tiras de 2 × 18 in, juntas sem fresta", "item": "7.18", "cota": "esquemas/tubo-prfv-ensaios.svg#diametro"},
+    {"parametro": "Densidade óptica específica de fumaça", "valor": "≤ 200", "item": "7.19"},
+    {"parametro": "Gases da combustão — CO / CO₂ / HCl / HF / HCN / SO₂ / NOx / NH₃", "valor": "500 / 15 000 / 20 / 8 / 10 / 10 / 5 / 200 ppm", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/tubo-prfv-ensaios.svg"]
+  },
+  {
+   "titulo": "Dimensões, acabamento e ensaios",
+   "item": "9, 10, 11, A1, A4, A5, A6",
+   "texto": "Peças sem mossas, delaminação, bolhas, poros, inclusões, trincas ou regiões pobres em resina; pontas cortadas em esquadro e sem cantos vivos; saliência interna nas conexões removida e concordada. Condicionamento a 23 °C e 50 % UR por 48 h; amostragem mensal ou por lote para pressão. Dimensões pela D3567; pressão hidrostática pela D1599 (pontas livres); rigidez pela D2925 a 116 °C (vão calculado para a flecha-limite após 1000 h, tubo cheio d'água, não menor que o do catálogo); colapso pela D2924 a 116 °C (≥ 3 × a pressão externa do catálogo; fórmula de extrapolação para outros diâmetros). Impacto por esfera de aço em queda. Fogo seco (A4): forno até 1100 °C em menos de 1 h, tubo com nitrogênio, um apoio fixo e os demais livres; ensaiar NPS 1, 2, 4 e 8 e, acima disso, um a cada três tamanhos. Fogo molhado (A5): fluxo líquido de 113,6 kW/m² com queimadores alinhados. Válido de NPS 1 a 48 até 225 psi.",
+   "valores": [
+    {"parametro": "Saliência interna máx. na conexão", "valor": "1/16 in (1,6 mm)", "item": "10.1", "cota": "esquemas/tubo-prfv-ensaios.svg#saliencia"},
+    {"parametro": "Parede mín. do tubo", "valor": "85 % da nominal do catálogo e não menor que a de projeto", "item": "A6.1.2", "cota": "esquemas/tubo-prfv-ensaios.svg#parede-estrutural"},
+    {"parametro": "Parede mín. da conexão", "valor": "≥ parede nominal do tubo do catálogo", "item": "A6.2.1", "cota": "esquemas/tubo-prfv-ensaios.svg#parede-estrutural"},
+    {"parametro": "Liner mín. (produtos com liner)", "valor": "0,010 in (0,254 mm)", "item": "A6.1.3", "cota": "esquemas/tubo-prfv-ensaios.svg#liner"},
+    {"parametro": "Rigidez — flecha usada no cálculo do vão", "valor": "1/2 in", "item": "11.7", "cota": "esquemas/tubo-prfv-ensaios.svg#vao", "nota": "Erro da norma: 11.7 converte 1/2 in em 25 mm; em 7.6.1 o mesmo 0,5 in aparece como 12,7 mm (correto)."},
+    {"parametro": "Esfera A / B", "valor": "Ø 58,4 mm, 826,5 g / Ø 76,2 mm, 1800 g", "item": "A1.3.2", "cota": "esquemas/tubo-prfv-ensaios.svg#esfera"},
+    {"parametro": "Fogo seco — vão livre entre apoios", "valor": "≥ 8 × Ø do tubo", "item": "A4.4.6", "cota": "esquemas/tubo-prfv-ensaios.svg#vao-livre"},
+    {"parametro": "Fogo seco — temperatura do forno", "valor": "até 1100 °C em < 1 h", "item": "A4.3.1"},
+    {"parametro": "Fogo molhado — fluxo térmico líquido", "valor": "113,6 kW/m²", "item": "A5.2.1"},
+    {"parametro": "Fogo molhado — Ø interno da cabeça do queimador", "valor": "1,5 in", "item": "A5.4.1.1", "nota": "Erro de conversão da norma: imprime 29 mm (1,5 in = 38 mm)."}
+   ],
+   "figuras": ["esquemas/tubo-prfv-ensaios.svg"]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-A930",
+ "titulo": "ASTM A930 (99) — Análise de custo de ciclo de vida de tubos de metal corrugado (bueiros, galerias pluviais e condutos enterrados)",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos",
+   "item": "1, 3, 5",
+   "texto": "Procedimento para comparar, pelo custo de ciclo de vida (LCC), alternativas de drenagem em tubo de metal corrugado que atendem ao mesmo requisito funcional. Soma-se o valor presente de todos os custos relevantes — projeto, obra, manutenção, reabilitação ou troca — ao longo de um prazo fixo, descontando o valor residual. Termos: custo comum (igual em todas as alternativas, pode ficar fora), taxa de desconto (valor do dinheiro no tempo), custo inicial (até o sistema estar pronto para operar), vida útil do material (anos até precisar reabilitar ou trocar), vida de projeto (horizonte de planejamento), valor terminal (o que resta no fim). Se uma alternativa é mais barata no início e no futuro, a análise é dispensável.",
+   "valores": [],
+   "figuras": ["esquemas/custo-ciclo-vida-tubulacao.svg"]
+  },
+  {
+   "titulo": "Procedimento e fórmulas",
+   "item": "6, Tabela 1",
+   "texto": "Passos: objetivos, alternativas e restrições → premissas comuns (taxa de desconto, inflação, vida de projeto, grau de detalhe) → dados de cada alternativa → cálculo → comparação e análise de sensibilidade. A taxa de desconto real exclui a inflação; a Tabela 1 é um roteiro para escolhê-la (imposta por regra ou definida pelo dono). Custos futuros em moeda constante. Se a vida do material for menor que a de projeto, entram reabilitações ou trocas até cobrir o prazo. Não se recomenda dar valor residual à vida que sobra além da de projeto; para uso indefinido, aumentar a vida de projeto. A alternativa de menor LCC, com desempenho igual, é a preferida.",
+   "valores": [
+    {"parametro": "LCC", "valor": "VP(inicial) + VP(manutenção) + VP(reabilitação) − VP(valor terminal)", "item": "6.5.1, Eq. 2"},
+    {"parametro": "Taxa real de desconto", "valor": "dr = (1 + dn)/(1 + I) − 1 (dn nominal, I inflação)", "item": "Tabela 1, 2.4"},
+    {"parametro": "Valor presente de custo único no ano n", "valor": "VP = A × 1/(1 + dr)^n", "item": "6.5.3, Eq. 3"},
+    {"parametro": "Valor presente de custo anual constante", "valor": "VP = A × [(1 + dr)^n − 1] / [dr (1 + dr)^n]", "item": "6.5.4, Eq. 4"},
+    {"parametro": "Custo inicial", "valor": "no ano zero, sem desconto", "item": "6.5.2"}
+   ],
+   "figuras": ["esquemas/custo-ciclo-vida-tubulacao.svg"]
+  },
+  {
+   "titulo": "Exemplo do apêndice",
+   "item": "X1",
+   "texto": "Duas linhas de drenagem com materiais diferentes num loteamento: A tem vida de 60 anos, custo inicial menor e uma reabilitação parcial do fundo no ano 60; B dura 100 anos, custa mais no início, gasta menos por ano e tem valor residual. Com vida de projeto de 75 anos, A sai mais barata no ciclo de vida.",
+   "valores": [
+    {"parametro": "Premissas", "valor": "vida de projeto 75 anos; taxa nominal 10 %; inflação 5 % → dr = 4,8 %", "item": "X1.3, X1.5"},
+    {"parametro": "Fator de valor presente anual (75 anos, 4,8 %)", "valor": "20,215", "item": "X1.6.2"},
+    {"parametro": "Material A — inicial / manutenção anual / reabilitação no ano 60", "valor": "US$ 300 000 / 6 000 / 75 000 → LCC ≈ US$ 426 000", "item": "X1.4, X1.6"},
+    {"parametro": "Material B — inicial / manutenção anual / valor terminal", "valor": "US$ 345 000 / 5 000 / 30 000 → LCC ≈ US$ 445 000", "item": "X1.4, X1.7", "nota": "Na norma, o valor terminal de B (−900) aparece na linha \"Rehabilitation\" do total."}
+   ],
+   "figuras": ["esquemas/custo-ciclo-vida-tubulacao.svg"]
+  }
+ ]
+}

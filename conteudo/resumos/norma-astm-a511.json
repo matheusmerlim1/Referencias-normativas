@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-A511",
+ "titulo": "ASTM A511 (96) — Tubos mecânicos sem costura de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo e graus",
+   "item": "1, 6, Tabelas 1 e 2",
+   "texto": "Tubos mecânicos de inox sem costura, acabados a frio ou a quente, para peças que exigem resistência à corrosão ou a alta temperatura. Formas redonda, quadrada, retangular ou especial. Graus austeníticos (MT 302, 303Se, 304, 304L, 316…), martensíticos (MT 403, 410, 414, 416Se, 431, 440A) e ferríticos (MT 405, 429, 430, 443, 446, 29-4, 29-4-2). Quadrado e retangular vêm trabalhados a frio, salvo pedido.",
+   "valores": [
+    {"parametro": "Ø externo máx. (redondo)", "valor": "12 3/4 in (323,8 mm)", "item": "1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD", "nota": "Erro da própria norma: o texto converte 12 3/4 in para 313.8 mm; o correto é 323,8 mm."},
+    {"parametro": "MT 304 — C máx. / Ni / Cr", "valor": "0,08 / 8,0–11,0 / 18,0–20,0 %", "item": "Tabela 1"},
+    {"parametro": "MT 410 — C máx. / Cr", "valor": "0,15 / 11,5–13,5 %", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Propriedades no estado recozido (suplementares)",
+   "item": "S1, S2, Tabelas S1.1 e S2.1",
+   "texto": "Dureza e tração só valem quando o pedido as inclui; não se aplicam a têmperas encruadas nem a tratamentos especiais. Dureza: um tubo por lote de 100 por corrida.",
+   "valores": [
+    {"parametro": "Austeníticos — resistência / escoamento / alongamento mín.", "valor": "517 / 207 MPa / 35 %", "item": "Tabela S2.1"},
+    {"parametro": "MT 410 — resistência / escoamento / alongamento", "valor": "414 / 207 MPa / 20 %", "item": "Tabela S2.1"},
+    {"parametro": "MT 431 — resistência / escoamento", "valor": "724 / 621 MPa", "item": "Tabela S2.1"},
+    {"parametro": "Dureza máx. — austeníticos / MT 410 / MT 431", "valor": "192 HB (90 HRB) / 207 HB / 260 HB", "item": "Tabela S1.1"}
+   ]
+  },
+  {
+   "titulo": "Tolerâncias",
+   "item": "9, 10, Tabela 5",
+   "texto": "Ø e parede pelas Tabelas 3 (acabado a frio) e 4 (a quente). Comprimento de usina a partir de 5 ft; em comprimento aleatório os tubos variam até 7 ft entre si; comprimento definido com tolerância de tabela, e o comprador pode pedir sobra para corte por múltiplo. Retilinidade medida com régua de 3 ft e calibre de folga (com relógio comparador os valores saem cerca do dobro). Quadrados e retangulares: fora de esquadro ±b = c × 0,006 (c = lado maior); ex.: 2 × 1 in até ±0,012 in. Torção medida com uma ponta apoiada no desempeno.",
+   "valores": [
+    {"parametro": "Comprimento de usina", "valor": "≥ 5 ft (1,5 m)", "item": "9.3", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Variação em comprimento aleatório", "valor": "até 7 ft (2,1 m)", "item": "9.3", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Retilinidade — Ø ≤ 5 in", "valor": "0,030 in em qualquer 3 ft", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
+    {"parametro": "Retilinidade — Ø 5 a 8 in / 8 a 12 3/4 in", "valor": "0,045 / 0,060 in em 3 ft", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
+    {"parametro": "Fora de esquadro — tubo 2 × 1 in", "valor": "±0,012 in", "item": "10.3", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro"},
+    {"parametro": "Torção", "valor": "medida com uma ponta no desempeno", "item": "10.4", "cota": "esquemas/tubo-costura-dimensoes.svg#torcao"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  }
+ ]
+}

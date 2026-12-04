@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-A988",
+ "titulo": "ASTM A988 (98) — Flanges, conexões, válvulas e peças de aço inoxidável prensados isostaticamente a quente (HIP) para alta temperatura",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos",
+   "item": "1, 3",
+   "texto": "Componentes de tubulação feitos por metalurgia do pó e prensagem isostática a quente (HIP), em aços inoxidáveis martensíticos, austeníticos e duplex, com dimensões do pedido ou de padrões como a ASME B16.5. O pó fica num recipiente selado (can) que é aquecido e pressionado igualmente em todas as direções até consolidar; o bloco consolidado (compact) dá uma ou mais peças; o tubo de enchimento (fill stem) serve de amostra. Lote = peças de uma mesma mistura de pó com a mesma prática de fabricação.",
+   "valores": [
+    {"parametro": "Famílias de aço", "valor": "martensíticos (S41000…), austeníticos (S30400…N08367, S32654), duplex (S31803…S39277)", "item": "1.2, Tabela 1"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  },
+  {
+   "titulo": "Fabricação e composição",
+   "item": "5, 6, Tabela 1",
+   "texto": "Pó pré-ligado, de fusão ao ar ou a vácuo seguida de atomização a gás; misturas de corridas do mesmo grau são homogeneizadas. O bloco é seccionado para exame de porosidade. O material do recipiente é removido (decapagem ou usinagem) antes ou depois do tratamento térmico. Composição conferida na mistura de pó e, se pedido, numa peça por lote; proibido aditivo de usinagem fácil (chumbo, selênio).",
+   "valores": [
+    {"parametro": "N máx. — S30400, S30403, S31600, S31603", "valor": "0,10 %", "item": "Tabela 1, nota A"},
+    {"parametro": "N — S30451, S31651, S30453, S31653", "valor": "0,10 a 0,16 %", "item": "Tabela 1, nota B"},
+    {"parametro": "S32760 — PREN", "valor": "%Cr + 3,3 %Mo + 16 %N > 40", "item": "Tabela 1, nota C"},
+    {"parametro": "S30451 — Ni", "valor": "8,0–11,0 %", "item": "Tabela 1", "nota": "Erro da própria norma: a tabela imprime 18.0–11.0 para o níquel do S30451; os graus irmãos têm 8,0–11,0."},
+    {"parametro": "S31803 — Cr / Ni / Mo / N", "valor": "21,0–23,0 / 4,5–6,5 / 2,5–3,5 / 0,08–0,20 %", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Densidade e microporosidade",
+   "item": "8.1",
+   "texto": "A peça não pode ter microporosidade. Aceitação pela densidade (princípio de Arquimedes: pesagem no ar e na água), uma amostra por lote; se não passar, o fabricante pode recorrer ao exame metalográfico. A densidade serve para aceitar, não para rejeitar.",
+   "valores": [
+    {"parametro": "Densidade mínima", "valor": "> 99 % da densidade típica do grau forjado", "item": "8.1.1.1"},
+    {"parametro": "Exatidão do equipamento", "valor": "±0,004 lb/in³ (0,10 g/cm³)", "item": "8.1.1.2"},
+    {"parametro": "Densidade típica — martensítico e duplex / austenítico", "valor": "7,8 / 8,0 g/cm³", "item": "8.1.1.3"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas e ensaios",
+   "item": "9, 10, Tabela 3",
+   "texto": "CP de peças de produção ou do tubo de enchimento. Em peças normalizadas e revenidas ou temperadas e revenidas, o eixo do CP fica no plano a 1/4 da maior espessura tratada (ou mais fundo); nos austeníticos recozidos, em qualquer lugar. Martensíticos: uma tração por lote e carga de forno (ou por lote, tipo de peça e seção se o forno é controlado em ±25 °F, ±14 °C, com registro); austeníticos e duplex: uma tração por lote. CP redondo com base de medida 4D. Dureza em pelo menos duas peças por carga. Ensaio de corrosão não é exigido, mas o austenítico deve passar no intergranular (S10) e o duplex no S12.",
+   "valores": [
+    {"parametro": "Posição do CP (N+T ou Q+T)", "valor": "plano 1/4 T ou mais fundo", "item": "9.3", "cota": "esquemas/flange-forjado-ensaios.svg#quarto-t"},
+    {"parametro": "S41000 Classe 1 — resistência / escoamento", "valor": "485 / 275 MPa (70 / 40 ksi); 143–187 HB", "item": "Tabela 3"},
+    {"parametro": "S41000 Classe 4 — resistência / escoamento", "valor": "895 / 760 MPa; 263–321 HB", "item": "Tabela 3"},
+    {"parametro": "S30400, S31600 — resistência / escoamento / alongamento", "valor": "515 / 205 MPa / 30 %", "item": "Tabela 3"},
+    {"parametro": "S30403, S31603 — resistência / escoamento", "valor": "485 / 170 MPa", "item": "Tabela 3"},
+    {"parametro": "S31254 — resistência / escoamento", "valor": "650 / 300 MPa", "item": "Tabela 3"},
+    {"parametro": "Peças verificadas na dureza (carga reduzida de tração)", "valor": "≥ 8 por carga ou 1 por hora em forno contínuo", "item": "9.6.2"},
+    {"parametro": "Fadiga (se pedida)", "valor": "austenítico em serviço acima de 540 °C — S17", "item": "9.7"}
+   ],
+   "figuras": ["esquemas/flange-forjado-ensaios.svg"]
+  },
+  {
+   "titulo": "Análise de produto",
+   "item": "11",
+   "texto": "Amostra a meio caminho entre centro e superfície da peça maciça, entre as superfícies interna e externa da peça oca, ou de CP rompido; tolerâncias da Tabela 4.",
+   "valores": [
+    {"parametro": "Local da amostra em peça oca", "valor": "meia parede", "item": "11.1", "cota": "esquemas/flange-forjado-ensaios.svg#T"}
+   ]
+  }
+ ]
+}

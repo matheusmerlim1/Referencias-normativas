@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A771",
+ "titulo": "ASTM A771/A771M (95) — Tubos sem costura de inox austenítico e martensítico para componentes do núcleo de reatores refrigerados a metal líquido",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 3, 5",
+   "texto": "Tubos finos de inox (recozidos ou encruados) para alta temperatura em reatores refrigerados a metal líquido (revestimento de combustível e peças do núcleo). O pedido define quase tudo: grau, estado, Ø, comprimento, ovalização, parede e excentricidade, retilinidade, ponta, % de encruamento, rugosidade, tamanho de grão e níveis de amostragem. Aço em dupla fusão a vácuo (indução a vácuo + refusão a arco a vácuo), sem terras-raras salvo aprovação. Processo de tubo previamente qualificado; proibido reduzir ao tamanho final sem mandril (free sinking); sem marcas de vibração de trefila nem ondulação de desempeno; acabamento como trefilado, sem lixar nem esmerilhar.",
+   "valores": [
+    {"parametro": "Ø externo", "valor": "0,100 a 1,0 in (2,5 a 25 mm)", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Parede máx.", "valor": "0,050 in (1,3 mm)", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Rugosidade máx. do tubo-mãe (hollow)", "valor": "63 µin (1,6 µm) Ra", "item": "9.2"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "7, Tabela 2",
+   "texto": "Tração à temperatura ambiente e a 538 °C para o 316 recozido ou encruado e para o S38660 encruado; para os outros, conforme o pedido. Microdureza Vickers em cada lote encruado, em seção polida inteira, com pelo menos seis impressões atravessando a parede.",
+   "valores": [
+    {"parametro": "TP 316 ambiente — resistência / escoamento / alongamento", "valor": "517–689 / 207–345 MPa / 40 %", "item": "Tabela 2"},
+    {"parametro": "TP 316 a 538 °C — resistência / escoamento", "valor": "379–483 / 103–207 MPa; 30 %", "item": "Tabela 2"},
+    {"parametro": "TP 316 encruado 20 % — ambiente", "valor": "758–862 / 552–758 MPa; 15 %", "item": "Tabela 2"},
+    {"parametro": "Microdureza do encruado", "valor": "220 a 290 HV 0,5 (231 a 304 HK)", "item": "7.2"}
+   ]
+  },
+  {
+   "titulo": "Ensaios não destrutivos",
+   "item": "11",
+   "texto": "Tubo-mãe por líquido penetrante interno e externo, com penetrante de enxofre e halogênios controlados. Tubo acabado por ultrassom (E213) nas duas direções circunferenciais e nas duas longitudinais, com procedimento aprovado. O padrão de calibração tem entalhes longitudinais e transversais nas faces interna e externa, medidos por réplica e fotomicrografia; o sinal de cada entalhe deve aparecer em pelo menos três voltas sucessivas do tubo.",
+   "valores": [
+    {"parametro": "Enxofre e halogênios residuais no penetrante", "valor": "≤ 0,005 % em peso", "item": "11.1"},
+    {"parametro": "Entalhe de referência — profundidade", "valor": "3 % da parede, mín. 0,001 in (0,025 mm)", "item": "11.2.1", "cota": "esquemas/end-tubo-inspecao-automatizada.svg#entalhe"},
+    {"parametro": "Entalhe — comprimento máx.", "valor": "0,030 in (0,76 mm)", "item": "11.2.1", "cota": "esquemas/end-tubo-inspecao-automatizada.svg#entalhe"},
+    {"parametro": "Entalhe — largura máx.", "valor": "mínima praticável, até 2 × a profundidade", "item": "11.2.1", "cota": "esquemas/end-tubo-inspecao-automatizada.svg#entalhe"},
+    {"parametro": "Entalhes transversais", "valor": "mesmas dimensões, faces interna e externa", "item": "11.2.2", "cota": "esquemas/end-tubo-inspecao-automatizada.svg#entalhe-transversal"}
+   ],
+   "figuras": ["esquemas/end-tubo-inspecao-automatizada.svg"]
+  }
+ ]
+}

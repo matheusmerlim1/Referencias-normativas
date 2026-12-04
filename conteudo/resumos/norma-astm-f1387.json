@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-F1387",
+ "titulo": "ASTM F1387 (99) — Desempenho de conexões de fixação mecânica (MAF) para tubos",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos",
+   "item": "1, 3, 4, 13",
+   "texto": "Requisitos de desempenho e qualificação de conexões que se prendem ao tubo por deformação mecânica do tubo, da conexão ou de ambos, formando vedação e junta travada (luvas, uniões, curvas, tês, adaptadores, flanges etc.). Classe = família de mesmo projeto e material, com dimensões proporcionais ao Ø, para a mesma pressão nominal. Falha = vazamento ou separação não atribuível a defeito do tubo. Tipos: I prensada radialmente (permanente); II abocardada, com corpo, porca e luva (separável); III anel de corte (bite-type); IV de garra com uma ou duas virolas; V liga com memória de forma (permanente); VI prensada axialmente, com anéis empurrados das pontas para o centro (permanente). Ensaios do anexo (prova pneumática e hidrostática, impulso, fadiga por flexão, tração, ruptura, remontagem, flexão rotativa, nitrato mercuroso) e suplementares (ciclos térmicos, imersão em temperatura, corrosão sob tensão, torção, choque, fogo, vibração) — estes obrigatórios em contratos da Marinha americana.",
+   "valores": [
+    {"parametro": "Tipos de MAF", "valor": "I a VI (prensada radial, abocardada, anel de corte, garra, memória de forma, prensada axial)", "item": "4.1", "cota": "esquemas/luva-acoplamento-tubo.svg#insercao"}
+   ],
+   "figuras": ["esquemas/luva-acoplamento-tubo.svg"]
+  },
+  {
+   "titulo": "Ensaios de pressão",
+   "item": "A3, A4, A8",
+   "texto": "Prova pneumática com o corpo de prova submerso em água (bolhas superficiais no primeiro minuto são aceitas) e prova hidrostática com uma ponta livre, ambas à temperatura ambiente, em dois patamares de 5 min sem vazamento. Ruptura: subida gradual até 4 × a pressão nominal do conjunto, mantida por 1 min.",
+   "valores": [
+    {"parametro": "1º patamar (pneumático e hidrostático)", "valor": "0,690 MPa (100 psi) ± 5 % por 5 min", "item": "A3.3.5, A4.3.5"},
+    {"parametro": "Prova pneumática — 2º patamar", "valor": "125 % da nominal ou 3,45 MPa (500 psi), o menor; 5 min", "item": "A3.3.6"},
+    {"parametro": "Prova hidrostática — 2º patamar", "valor": "150 ± 5 % da nominal; 5 min; subida ≤ 172 MPa/min", "item": "A4.3.6"},
+    {"parametro": "Ruptura", "valor": "4 × a nominal por ≥ 1 min", "item": "A8.3.5", "nota": "Divergência na norma: a taxa de subida aparece como 127 MPa/min (25 000 psig/min) em A8 e 172 MPa/min (25 000 psig/min) em A4; 25 000 psi ≈ 172 MPa."}
+   ],
+   "figuras": ["esquemas/luva-acoplamento-tubo.svg"]
+  },
+  {
+   "titulo": "Ensaios mecânicos e de fadiga",
+   "item": "A5, A6, A7, A9, A10, A11, S2, S6",
+   "texto": "Impulso: ciclos entre pressão alta e baixa, seguidos de prova hidrostática. Fadiga por flexão: momento fletor com extensômetros no lado mais solicitado, somado à pressão nominal, até a tensão axial total da Tabela A6.1; cada ciclo vai do neutro ao máximo positivo, ao máximo negativo e volta (amplitudes iguais a 2 %). Tração: garras afastadas da junta, velocidade constante, carga mínima = área do tubo × escoamento. Remontagem (separáveis): desmontar e remontar, girando a face, antes do ensaio e a cada 25 % dos ciclos. Flexão rotativa: momento fixo e pressão estática, girando em alta rotação. Nitrato mercuroso (B154) sem trincas. Ciclos térmicos sob pressão nominal (2 h no patamar) e choque com martelo (MIL-S-901) nos suplementares.",
+   "valores": [
+    {"parametro": "Impulso — pressões / ciclos / frequência", "valor": "133 ± 5 % ↔ ≤ 20 ± 5 % da pressão de desempenho / 10⁶ ciclos / ≤ 75 ciclos/min", "item": "A5.3.3, A5.3.6"},
+    {"parametro": "Fadiga por flexão — ciclos mín.", "valor": "80 000 (30 000 para inox)", "item": "A6.3.9"},
+    {"parametro": "Tração — garras a partir da junta / velocidade", "valor": "≥ 3 × Ø do tubo / ≈ 1,3 mm/min", "item": "A7.3.2, A7.3.3", "cota": "esquemas/luva-acoplamento-tubo.svg#tubo"},
+    {"parametro": "Remontagem — giro da face antes de remontar", "valor": "60 a 90°", "item": "A9.3.1.1", "cota": "esquemas/luva-acoplamento-tubo.svg#insercao"},
+    {"parametro": "Flexão rotativa — momento / pressão / rotação / ciclos", "valor": "≥ 35 % da resistência do tubo / ≥ 3,45 MPa / ≥ 1750 rpm / ≥ 10⁶", "item": "A10.4.3 a A10.4.6"},
+    {"parametro": "Nitrato mercuroso — imersão", "valor": "30 min, sem trincas", "item": "A11.3.3"},
+    {"parametro": "Choque — alturas de queda do martelo", "valor": "304,8 / 914,4 / 1524 mm (1 / 3 / 5 ft)", "item": "S6.4.3", "cota": "esquemas/tubo-polietileno-3-camadas.svg#impacto"},
+    {"parametro": "Tolerância das temperaturas de ensaio", "valor": "± 5 °C", "item": "Tabela S1.3, nota A"}
+   ],
+   "figuras": ["esquemas/luva-acoplamento-tubo.svg", "esquemas/tubo-polietileno-3-camadas.svg"]
+  }
+ ]
+}
