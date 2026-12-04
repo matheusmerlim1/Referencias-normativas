@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-A121",
+ "titulo": "ASTM A121 (99) — Arame farpado de aço carbono com revestimento metálico",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "1, 4, 6, Tabela 1",
+   "texto": "Arame farpado formado por um cordão de dois fios com farpas. Revestimento: tipo A (alumínio, A809), Z (zinco, A641) ou ZA (Zn-5 %Al-mischmetal, A856), aplicado antes da fabricação. Grau padrão (farpas a cada 4 ou 5 in) e grau alta segurança (a cada 3 in, só tipo A). O número de projeto indica, em ordem: bitola do fio do cordão, nº de pontas, espaçamento das farpas, bitola da farpa e forma (R redonda, F chata, H meia-cana) — ex. 12-2-4-14R. No tipo A as farpas podem ser de liga de alumínio (5000-H38, 6061-T94).",
+   "valores": [
+    {"parametro": "Bitola 12 1/2 / 13 1/2 / 15 1/2 — Ø nominal do fio revestido", "valor": "0,099 in (2,51 mm) / 0,086 in (2,18 mm) / 0,067 in (1,70 mm)", "item": "Tabela 1", "cota": "esquemas/arame-farpado.svg#fio"},
+    {"parametro": "Fio da farpa — bitola 13 / 14 / 16 1/2", "valor": "0,092 in (2,32 mm) / 0,080 in (2,03 mm) / 0,058 in (1,47 mm)", "item": "Tabela 1, nota A", "cota": "esquemas/arame-farpado.svg#fio-farpa"},
+    {"parametro": "Espaçamento nominal das farpas — padrão / alta segurança", "valor": "4 ou 5 in (102 ou 127 mm) / 3 in (76 mm)", "item": "4.5, Tabela 1", "cota": "esquemas/arame-farpado.svg#espacamento"}
+   ],
+   "figuras": ["esquemas/arame-farpado.svg"]
+  },
+  {
+   "titulo": "Massa de revestimento",
+   "item": "6.3, Tabelas 2 e 3",
+   "texto": "Ensaio do zinco e Zn-Al pela A90 e do alumínio pela A428, nos fios do cordão (antes ou depois de fabricar) e nas farpas (Z e ZA antes de fabricar, com certificado). As farpas Z e ZA têm a mesma classe do cordão. ZA em classes 20 a 120 (número = centésimos de oz/ft²).",
+   "valores": [
+    {"parametro": "Tipo Z, bitola 12 1/2 — classe 1 / classe 3", "valor": "85 / 245 g/m² (0,28 / 0,80 oz/ft²)", "item": "Tabela 2"},
+    {"parametro": "Tipo Z, bitola 15 1/2 — classe 3 (única)", "valor": "200 g/m² (0,65 oz/ft²)", "item": "Tabela 2"},
+    {"parametro": "Tipo ZA — classe 20 / 60 / 120", "valor": "61 / 183 / 366 g/m²", "item": "Tabela 3"},
+    {"parametro": "Tipo A — fio 12 1/2 do cordão / farpa de aço 14", "valor": "≥ 90 / ≥ 75 g/m² (0,30 / 0,25 oz/ft²)", "item": "6.3.1, 6.3.2"}
+   ]
+  },
+  {
+   "titulo": "Construção, ruptura e tolerâncias",
+   "item": "7, 8",
+   "texto": "Farpas vivas, bem formadas e bem apertadas. Torção do cordão com passo uniforme: Z e ZA num só sentido ou alternando; tipo A sempre no mesmo sentido. Emendas de fio por enrolamento ou solda de topo, no máximo três por carretel. Ruptura medida nos dois fios juntos. Farpas podem se deslocar no manuseio, por isso a aceitação usa porcentagem de vãos certos e contagem num trecho de amostra. Forma das farpas não permite medir o Ø delas.",
+   "valores": [
+    {"parametro": "Comprimento mín. da farpa (do centro do cordão)", "valor": "3/8 in (9,5 mm)", "item": "7.2", "cota": "esquemas/arame-farpado.svg#comprimento-farpa"},
+    {"parametro": "Carretel — tipo A / tipos Z e ZA", "valor": "80 rods (402 m) ou 1000 ft (305 m) / 80 rods + múltiplos de 10 rods (50 m)", "item": "7.5, 7.6"},
+    {"parametro": "Ruptura mín. do cordão", "valor": "950 lbf (4230 N)", "item": "7.7"},
+    {"parametro": "Tolerância de Ø (fios e farpas)", "valor": "±0,005 in (0,13 mm)", "item": "8.1", "cota": "esquemas/arame-farpado.svg#fio"},
+    {"parametro": "Vão individual entre farpas", "valor": "93,5 % dos vãos dentro de ±3/4 in (19 mm) do nominal", "item": "8.2.1", "cota": "esquemas/arame-farpado.svg#espacamento"},
+    {"parametro": "Mínimo de farpas em 25 ft (7,6 m) — vão 3 / 4 / 5 in", "valor": "86 / 69 / 55", "item": "8.2.2", "cota": "esquemas/arame-farpado.svg#amostra"}
+   ],
+   "figuras": ["esquemas/arame-farpado.svg"]
+  },
+  {
+   "titulo": "Amostragem e reensaio",
+   "item": "9, 10",
+   "texto": "Um carretel a cada 50 (máx. 7 amostras) por lote do mesmo projeto; trecho cortado da ponta para ruptura (cordão) e revestimento (cada fio). O fabricante pode ensaiar o fio antes de fabricar. Inspeção visual de farpas e comprimento em até dois carretéis (o espaçamento normalmente nos 25 ft externos). Falha → quatro carretéis a cada 50; rejeita-se o lote se mais de dois fios falharem no revestimento, algum ficar abaixo de 75 % do especificado ou algum falhar na ruptura.",
+   "valores": [
+    {"parametro": "Comprimento da amostra para ensaios físicos", "valor": "4 ft (1,2 m)", "item": "9.2", "cota": "esquemas/arame-farpado.svg#amostra"}
+   ]
+  }
+ ]
+}

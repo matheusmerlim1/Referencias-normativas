@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A400",
+ "titulo": "ASTM A400 (69, reaprov. 1995) — Guia de seleção de barras de aço: composição e propriedades mecânicas",
+ "secoes": [
+  {
+   "titulo": "Finalidade e classes",
+   "item": "1, 3, 4, 5",
+   "texto": "Guia (não é especificação de compra) para escolher a composição da barra em função da seção crítica da peça (a mais solicitada) e da resistência desejada. Classes P (serviço severo: escoamento alto, boa ductilidade e tenacidade ao entalhe) e Q (serviço moderado) atingem as propriedades por têmpera em líquido e revenimento a ≥ 800 °F (427 °C); classe R (escoamento menor) é usada laminada a quente, trefilada ou trefilada e tratada. Composições listadas não são as únicas possíveis. Compra pelas A108, A304, A311, A322, A633 e A675; aço H de mesmo número equivale ao padrão e é a forma preferida de especificar.",
+   "valores": [
+    {"parametro": "Classes P-1 a P-7 — escoamento", "valor": "≥ 90 000 psi (621 MPa)", "item": "4.1.1"},
+    {"parametro": "Classes Q-1 a Q-7 — escoamento", "valor": "75 000 a 185 000 psi (517 a 1276 MPa)", "item": "4.1.2"},
+    {"parametro": "Classes R-1 a R-6 — escoamento", "valor": "30 000 a 120 000 psi (207 a 827 MPa)", "item": "4.1.3"},
+    {"parametro": "Revenimento mín. (classes P e Q)", "valor": "800 °F (427 °C)", "item": "1.2.1"}
+   ],
+   "figuras": ["esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Seção crítica por classe",
+   "item": "Tabelas 1 a 6",
+   "texto": "O número da classe cresce com a seção. Tabelas 1 e 3 servem para têmpera em óleo (moderada); 2 e 4 para têmpera em água (drástica); 5 e 6 para barras laminadas a quente (HR) e trefiladas (CD). Aço aprovado para seção ou resistência maior serve também para as menores.",
+   "valores": [
+    {"parametro": "P/Q-1 a P/Q-7 — Ø de redonda (ou entre faces)", "valor": "até 1/2 · 1/2–1 · 1–1 1/2 · 1 1/2–2 · 2–2 1/2 · 2 1/2–3 · 3–3 1/2 in", "item": "Tabelas 1 e 2", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "P/Q-1 a P/Q-7 — espessura de chata", "valor": "até 0,3 · 0,3–0,6 · 0,6–1,0 · 1,0–1,3 · 1,3–1,6 · 1,6–2,0 · 2,0–2,3 in", "item": "Tabelas 1 e 2", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#chata-espessura"},
+    {"parametro": "R-1 / R-2 / R-3 e R-4 / R-5 e R-6 — Ø de redonda", "valor": "até 1/2 · 1/2–1 · 1–2 · 2–3 in", "item": "Tabela 5", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "R — espessura de chata", "valor": "até 0,3 · 0,3–0,6 · 0,6–1,3 · 1,3–2,0 in", "item": "Tabela 5", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#chata-espessura"}
+   ],
+   "figuras": ["esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Níveis de dureza (classe P, Tabelas 1 e 2)",
+   "item": "Tabelas 1 e 2",
+   "texto": "Cada faixa de dureza desejada corresponde a uma resistência equivalente e a uma dureza mínima logo após a têmpera. Exemplos de aços listados: faixa mais baixa 4130, 8630, 50B30, 5132; faixa mais alta 4140–4150, 4340, 8650, 5160, 9260. Aços com C máx. ≥ 0,40 % ou dureza ≥ 293 HB após tratamento não são recomendados para solda. Em água, peças de C ≥ 0,33 % com seção < 1 1/2 in só após avaliar o risco de trinca de têmpera. Na classe R (Tab. 5), aços 1000 laminados a quente com C ≤ 0,40 % são aprovados para solda.",
+   "valores": [
+    {"parametro": "229–293 HB (20–33 HRC)", "valor": "tração 110 000–145 000 psi; escoamento 90 000–125 000 psi; após têmpera ≥ 388 HB (42 HRC)", "item": "Tabelas 1 e 2"},
+    {"parametro": "> 293–341 HB (33–38 HRC)", "valor": "tração 145 000–170 000 psi; escoamento 125 000–150 000 psi; após têmpera ≥ 409 HB (44 HRC)", "item": "Tabelas 1 e 2"},
+    {"parametro": "> 341–388 HB (38–42 HRC)", "valor": "tração 170 000–190 000 psi; escoamento 150 000–170 000 psi; após têmpera ≥ 455 HB (48 HRC)", "item": "Tabela 1"},
+    {"parametro": "> 388–429 HB (42–45 HRC)", "valor": "tração 190 000–205 000 psi; escoamento 170 000–185 000 psi; após têmpera ≥ 496 HB (51 HRC)", "item": "Tabela 1"},
+    {"parametro": "Classe Q — martensita mín. no ponto de ensaio", "valor": "50 %", "item": "7.1"},
+    {"parametro": "Carbono a partir do qual a têmpera em água pede cautela (seção < 1 1/2 in / 38,1 mm)", "valor": "0,33 %", "item": "Tabela 2, nota 5", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"}
+   ]
+  },
+  {
+   "titulo": "Onde as propriedades valem",
+   "item": "6",
+   "texto": "Classes P e Q: dureza nos pontos da Fig. 1 da norma (seção redonda, quadrada/sextavada e chata). Classe R: tração no centro das seções < 1 1/2 in; acima disso a meio raio (ou a 1/4 da espessura a partir da superfície).",
+   "valores": [
+    {"parametro": "Distância mín. do ponto de dureza à ponta da barra / à borda da chata", "valor": "2 × o diâmetro (ou entre faces) / 2 × a espessura", "item": "6.1", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#comprimento"},
+    {"parametro": "Classe R — corpo de tração em seção ≥ 1 1/2 in (38,1 mm)", "valor": "a meio raio ou a 1/4 da espessura", "item": "6.2.2", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#meio-raio"}
+   ],
+   "figuras": ["esquemas/barra-laminada-secoes-tolerancias.svg"]
+  }
+ ]
+}

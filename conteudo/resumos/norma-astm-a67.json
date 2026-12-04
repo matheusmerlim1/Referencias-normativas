@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-A67",
+ "titulo": "ASTM A67 (92) — Placas de apoio de aço para via férrea, baixo carbono e alto carbono trabalhadas a quente",
+ "secoes": [
+  {
+   "titulo": "Escopo e terminologia",
+   "item": "1, 3",
+   "texto": "Placas de apoio (tie plates) que distribuem a carga da roda no dormente, inclinam o trilho, ajudam a manter a bitola e protegem o dormente. Grau 1 (baixo carbono) e grau 2 (alto carbono, trabalhado a quente). Termos: COMPRIMENTO = medida transversal ao trilho (= largura laminada); LARGURA = medida paralela ao trilho (= comprimento de corte); ASSENTO = região onde apoia o trilho, normalmente inclinada para o eixo da via; OMBRO = ressalto paralelo ao trilho, de altura próxima à espessura da borda do patim (ombro simples fica do lado do campo; duplo limita a placa a um só patim); EXCENTRICIDADE = distância horizontal do meio do assento ao meio da placa (o lado do campo é maior); furos de linha encostam o prego no patim, furos de fixação ficam afastados.",
+   "valores": [
+    {"parametro": "Inclinação recomendada do assento (AREA)", "valor": "1:40", "item": "3.1.8", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#inclinacao"},
+    {"parametro": "Largura usual das placas", "valor": "7 a 8 in", "item": "3.1.13.1", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#largura"}
+   ],
+   "figuras": ["esquemas/ferrovia-tala-placa-cravo.svg"]
+  },
+  {
+   "titulo": "Fabricação, composição e dobramento",
+   "item": "5, 6, 7, Tabelas 1 a 3",
+   "texto": "Grau 1 pode ser cortado e puncionado a quente ou a frio; grau 2 só a quente e depois resfriado em ambiente fechado. Dobramento em corpo de prova longitudinal com duas faces laminadas (nervuras removidas até a face da placa) ou, por opção do fabricante, na placa inteira; sem trinca por fora. Um ensaio por corrida ou por 25 t. Placas de grau 2 reprovadas podem ser recozidas até duas vezes.",
+   "valores": [
+    {"parametro": "C — grau 1 / grau 2", "valor": "≥ 0,15 / 0,35–0,85 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,040 / 0,050 %", "item": "Tabela 1"},
+    {"parametro": "Largura mín. do corpo de prova de dobramento", "valor": "1/2 in (13 mm) entre faces usinadas", "item": "7.1.2", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#pino", "nota": "Medida do corpo de prova; o esquema mostra o dobramento."},
+    {"parametro": "Dobramento — grau 1", "valor": "180° em pino de Ø ≤ espessura do CP", "item": "Tabela 3", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#angulo-dobra"},
+    {"parametro": "Dobramento — grau 2", "valor": "30° em pino de Ø ≤ 3 × espessura do CP", "item": "Tabela 3", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#pino"},
+    {"parametro": "Dobramento opcional (placa inteira) — grau 1 / grau 2", "valor": "90° em pino ≤ espessura da seção / 30° em pino ≤ 3 × espessura (espessura inclui nervuras e ombros transversais ao pino)", "item": "Tabela 3", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#angulo-dobra"}
+   ],
+   "figuras": ["esquemas/ferrovia-tala-placa-cravo.svg"]
+  },
+  {
+   "titulo": "Planicidade, furos e tolerâncias",
+   "item": "9.1, Tabela 4",
+   "texto": "Sem empeno, rebarbas ou defeitos que prejudiquem o assento do trilho ou dos pregos. Planicidade medida com gabarito no comprimento, largura e diagonais, longe da deformação de corte da borda. Furos medidos a partir da face de entrada do punção (em geral a de baixo); posição relativa entre furos; esquadro dos furos de linha em relação ao patim e dos furos de fixação em relação à borda cortada. Tolerâncias valem para ombros paralelos à laminação.",
+   "valores": [
+    {"parametro": "Planicidade do assento do trilho (côncavo/convexo)", "valor": "≤ 0,025 in (0,64 mm)", "item": "9.1.1, Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#planicidade"},
+    {"parametro": "Planicidade do apoio no dormente", "valor": "≤ 1/16 in (1,6 mm)", "item": "9.1.2, Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#planicidade", "nota": "A Tabela 4 dá 0,060 in (1,58 mm)."},
+    {"parametro": "Entre centros de furos, mín.", "valor": "1 5/8 in (41,4 mm)", "item": "9.1.4.1", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#furo-entre-centros"},
+    {"parametro": "Borda do furo à borda laminada, mín.", "valor": "1/2 in (12,7 mm) para espessura de ponta ≤ 3/8 in (9,6 mm); 5/8 in (16 mm) de 3/8 a 1/2 in", "item": "9.1.4.2", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#furo-borda-laminada", "nota": "As frações em polegada saíram em branco no texto; reconstituídas pelos valores em mm."},
+    {"parametro": "Borda do furo à borda cortada, mín.", "valor": "1 in", "item": "9.1.4.3", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#furo-borda-cortada"},
+    {"parametro": "Espessura", "valor": "±0,030 in (0,76 mm)", "item": "Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#espessura"},
+    {"parametro": "Largura laminada (= comprimento da placa)", "valor": "±0,125 in (3,17 mm)", "item": "Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#comprimento-placa"},
+    {"parametro": "Comprimento de corte (= largura da placa)", "valor": "±0,188 in (4,76 mm)", "item": "Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#largura"},
+    {"parametro": "Distância entre ombros", "valor": "+0,060 in (1,58 mm), −0", "item": "Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#entre-ombros"},
+    {"parametro": "Altura dos ombros", "valor": "+0,015 in (0,40 mm) / −0,030 in (0,76 mm)", "item": "Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#ombro"},
+    {"parametro": "Posição dos furos", "valor": "±0,030 in (0,76 mm)", "item": "Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#furo-entre-centros"},
+    {"parametro": "Lado do furo quadrado", "valor": "±0,030 in (0,76 mm)", "item": "Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#furo-lado"},
+    {"parametro": "Esquadro dos furos (horizontal)", "valor": "±0,030 in (0,76 mm)", "item": "Tabela 4", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#furo-lado"}
+   ],
+   "figuras": ["esquemas/ferrovia-tala-placa-cravo.svg"]
+  },
+  {
+   "titulo": "Marcação",
+   "item": "13",
+   "texto": "Designação do projeto, fabricante, dois últimos dígitos do ano e, no grau 2, as letras \"HW\", em relevo no topo da placa, por fora dos ombros.",
+   "valores": []
+  }
+ ]
+}

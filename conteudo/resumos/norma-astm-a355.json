@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A355",
+ "titulo": "ASTM A355 (89, reaprov. 1994) — Barras de aço liga para nitretação",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e fabricação",
+   "item": "1, 4, 5, 6",
+   "texto": "Barras de aço liga ao alumínio próprias para endurecimento superficial por nitretação. Classes A e D: uso geral; B: usinagem fácil (com Se); C: 3,5 % Ni, núcleo mais resistente. Normalmente fornecidas laminadas a quente, temperadas e revenidas; podem ser retificadas sem centro ou torneadas, ou ainda brutas/recozidas para forjamento (aí não valem ferrita livre, dureza e retilineidade). Só forno elétrico; descarte suficiente do lingote. Têmpera em líquido e revenimento para estrutura esferoidizada fina.",
+   "valores": [
+    {"parametro": "Temperatura mín. de revenimento", "valor": "600 °C (1112 °F)", "item": "6.1"}
+   ],
+   "figuras": ["esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Composição e dureza",
+   "item": "9, 11, Tabelas 3 e 4",
+   "texto": "Todas com P ≤ 0,035, Si 0,15–0,35 e Al 0,95–1,30 %; S ≤ 0,040 % (B: ≤ 0,060). Dureza após têmpera e revenimento numa das duas faixas pedidas. As remissões internas da norma estão deslocadas (ex.: a microestrutura cita \"Seção 7\" para o tratamento da Seção 6; o pedido cita seções 10–12 para itens que estão em 9–13).",
+   "valores": [
+    {"parametro": "Classe A — C / Mn / Cr / Mo", "valor": "0,38–0,43 / 0,50–0,70 / 1,40–1,80 / 0,30–0,40 %", "item": "Tabela 3"},
+    {"parametro": "Classe B — C / Mn / Cr / Mo / Se", "valor": "0,35–0,40 / 0,70–0,95 / 1,20–1,50 / 0,15–0,25 / 0,15–0,25 %", "item": "Tabela 3"},
+    {"parametro": "Classe C — C / Cr / Mo / Ni", "valor": "0,22–0,27 / 1,00–1,35 / 0,20–0,30 / 3,25–3,75 %", "item": "Tabela 3"},
+    {"parametro": "Classe D — C / Cr / Mo", "valor": "0,33–0,38 / 1,00–1,30 / 0,15–0,25 %", "item": "Tabela 3"},
+    {"parametro": "Faixa 1 — HB / HRC / HRB", "valor": "223–269 / 19–28 / 98–104", "item": "Tabela 4"},
+    {"parametro": "Faixa 2 — HB / HRC / HRB", "valor": "248–302 / 24–32 / 101–107", "item": "Tabela 4"}
+   ]
+  },
+  {
+   "titulo": "Microestrutura e descarbonetação",
+   "item": "7, 8, Tabelas 1 e 2",
+   "texto": "Ferrita livre (quando pedida) avaliada por metalografia no estado temperado e revenido; local e critério por acordo. Barras retificadas ou torneadas não podem ter descarbonetação total nem parcial.",
+   "valores": [
+    {"parametro": "Ferrita livre máx. — até 1,00 in / > 1 a 3 in / > 3 in", "valor": "2 / 4 / 6 % da área", "item": "Tabela 1", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "Descarbonetação máx. — barra até 1/2 in (12,7 mm)", "valor": "0,030 in (0,76 mm)", "item": "Tabela 2", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"},
+    {"parametro": "Descarbonetação máx. — > 1 a 1 1/2 in / > 2 a 2 1/2 in", "valor": "0,040 in (1,02 mm) / 0,060 in (1,52 mm)", "item": "Tabela 2", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"},
+    {"parametro": "Descarbonetação máx. — > 3 a 5 in / > 5 a 8 in", "valor": "0,085 in (2,16 mm) / 0,125 in (3,18 mm)", "item": "Tabela 2", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+  },
+  {
+   "titulo": "Dimensões, retilineidade e comprimento",
+   "item": "10, 12, 13",
+   "texto": "Laminadas a quente: tolerâncias da A29/A29M. Retificadas sem centro e torneadas: tolerância simétrica (para mais ou para menos) no diâmetro. Barras retificadas ou torneadas lisas e oleadas.",
+   "valores": [
+    {"parametro": "Flecha máx.", "valor": "1/8 in (3,18 mm) em qualquer 5 ft (1,5 m); total = 1/8 in × comprimento (ft) / 5", "item": "10.1", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#flecha"},
+    {"parametro": "Retificada — Ø < 1/4 in / 1/4 a 11/32 in", "valor": "±0,0005 in (0,013 mm) / ±0,001 in (0,025 mm)", "item": "12.2", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro", "nota": "Faixas impressas como \"1/4 to 11/12\" e \"19/32 to 13/32\": pelos mm são 11/32 (8,73) e 1 3/32 (27,78) — OCR/impressão, conferir."},
+    {"parametro": "Retificada — Ø > 11/32 a 19/32 / > 19/32 a 1 3/32 / > 1 3/32 in", "valor": "±0,0015 / ±0,002 / ±0,0025 in (0,038 / 0,051 / 0,064 mm)", "item": "12.2", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "Torneada — Ø até 2 in / > 2 a 4 in / > 4 in", "valor": "±0,005 / ±0,0075 / ±0,010 in (0,13 / 0,19 / 0,25 mm)", "item": "12.3", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "Comprimento usual", "valor": "8 a 12 ft (2,4 a 3,7 m); até 10 % mais curtas, nunca < 5 ft (1,5 m)", "item": "13.1", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/barra-laminada-secoes-tolerancias.svg"]
+  }
+ ]
+}

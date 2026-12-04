@@ -1,0 +1,55 @@
+{
+ "id": "ASTM-A380",
+ "titulo": "ASTM A380 (99 ε1) — Limpeza, decapagem e passivação de peças, equipamentos e sistemas de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo e o que é \"passivação\"",
+   "item": "1, 3",
+   "texto": "Recomendações para limpar, remover carepa e passivar peças, conjuntos, equipamentos e sistemas novos de inox (não cobre descontaminação de equipamento usado nem a limpeza na usina). A palavra passivação tem vários sentidos; salvo definição do comprador, significa remover ferro livre e compostos de ferro da superfície por dissolução química (em geral ácido), sem atacar o inox (Tabela A2.1, Parte II). O filme passivo se forma sozinho ao ar desde que a superfície esteja limpa; passivar não inclui remover carepa. No projeto: evitar frestas, furos cegos e cavidades sem dreno; inclinar linhas; suspiros nos pontos altos e drenos nos baixos; prever um carretel flangeado removível no ponto onde a limpeza for menos eficaz, para inspecionar.",
+   "valores": [
+    {"parametro": "Carretel de inspeção em tubulação complexa", "valor": "trecho flangeado curto e removível no ponto menos favorável à limpeza", "item": "3.2", "cota": "esquemas/inox-limpeza-passivacao.svg#carretel"}
+   ],
+   "figuras": ["esquemas/inox-limpeza-passivacao.svg"]
+  },
+  {
+   "titulo": "Pré-limpeza e remoção de carepa",
+   "item": "4, 5, Anexo A1",
+   "texto": "Pré-limpar antes de conformar a quente, recozer, decapar ou limpar por imersão. Carepa de usina já vem removida; na fabricação, em geral só a da solda. Decapagem com nítrico-fluorídrico é a mais usada, mas não para austenítico sensitizado, martensítico temperado ou onde toque aço carbono; nítrico puro não tira carepa grossa. Preferir imersão total; senão, esfregar, borrifar ou encher parcialmente e balançar. Evitar superdecapagem: não passar de 30 min contínuos sem escorrer, enxaguar e examinar. Não deixar secar entre etapas; secar bem no fim. Mecânica (jato, escova, esmeril) não causa ataque intergranular nem fragilização e pode ser a única opção para sensitizados e martensíticos temperados — mas abrasivos e escovas não podem ter ferro nem ter sido usados em aço carbono; jato com esferas de vidro ou areia sem ferro; granalha de aço não é recomendada.",
+   "valores": [
+    {"parametro": "Contato com solução agitada (decapagem)", "valor": "≈ 15 a 30 min, até remover a carepa", "item": "5.2.2"},
+    {"parametro": "Exposição contínua máx. à decapagem", "valor": "30 min (depois escorrer, enxaguar e examinar)", "item": "5.2.3"},
+    {"parametro": "Ferro máx. no banho de decapagem / no de limpeza ácida", "valor": "5 % / 2 % em massa", "item": "A1.2, A2.6"},
+    {"parametro": "pH da água do último enxágue", "valor": "6 a 8 (aplicações críticas 6,5 a 7,5)", "item": "A1.5, A2.10"},
+    {"parametro": "Desidrogenação de peças sujeitas a fragilização após ácido", "valor": "121–149 °C por 24 h, logo após o tratamento", "item": "A1.6, A2.4"},
+    {"parametro": "Banho nítrico-fluorídrico (série 200/300, Cr ≥ 16 %)", "valor": "HNO₃ 15–25 % + HF 1–8 %, 21–60 °C", "item": "Tabela A1.1, B"}
+   ],
+   "figuras": ["esquemas/inox-limpeza-passivacao.svg"]
+  },
+  {
+   "titulo": "Limpeza e passivação",
+   "item": "6, Anexo A2",
+   "texto": "Métodos: alcalina, emulsão, solvente (clorados não recomendados), desengraxe a vapor (sem água no tanque, que gera HCl), ultrassom, detergentes, quelantes, mecânica, vapor, jato d'água e limpeza ácida. Detergentes e água com cloreto podem causar corrosão sob tensão (houve vasos trincados antes da partida por limpeza a vapor com detergente clorado). Soldas: limpar a região antes de soldar e, depois, esmerilhar respingos, escória, carepa e aberturas de arco. Limpeza final pode ser só água quente e detergente (fosfato trissódico) com escova de fibra. Passivação (Parte II da Tabela A2.1) depende da liga e do acabamento; superfícies brilhantes ou de usinagem fácil usam dicromato como inibidor. Peças passivadas não podem ficar atacadas, com pites ou foscas.",
+   "valores": [
+    {"parametro": "Pressão de vapor usual (limpeza a vapor)", "valor": "50–75 psi (345–515 kPa)", "item": "6.2.9"},
+    {"parametro": "Jato d'água — pressão até", "valor": "10 000 psi (70 MPa)", "item": "6.2.10", "nota": "Impresso \"70 mPa\" na norma (erro de unidade; é MPa)."},
+    {"parametro": "Código F — séries 200/300/400 com Cr ≥ 16 %, superfície fosca", "valor": "HNO₃ 20–50 %: 49–71 °C por 10–30 min ou 21–38 °C por 30–60 min", "item": "Tabela A2.1, F", "cota": "esquemas/inox-limpeza-passivacao.svg#passivacao"},
+    {"parametro": "Código G — idem, superfície brilhante/polida", "valor": "HNO₃ 20–40 % + dicromato 2–6 %: 49–69 °C por 10–30 min ou 21–38 °C por 30–60 min", "item": "Tabela A2.1, G"},
+    {"parametro": "Código H — série 400 com Cr < 16 %, fosca", "valor": "HNO₃ 20–50 %: 43–54 °C por 20–30 min ou 21–38 °C por 60 min", "item": "Tabela A2.1, H"},
+    {"parametro": "Nítrico-fluorídrico para \"branco decapado\" (código D)", "valor": "HNO₃ 6–25 % + HF 1/2–8 %, 21–60 °C, o tempo necessário", "item": "Tabela A2.1, D"}
+   ],
+   "figuras": ["esquemas/inox-limpeza-passivacao.svg"]
+  },
+  {
+   "titulo": "Inspeção após a limpeza e proteção",
+   "item": "7, 8",
+   "texto": "Inspeção grosseira: visual (sem óleo, fluxo, escória, carepa, cavacos), pano ou tampão de feltro com solvente (sem mancha), padrão residual (manchas após secar), quebra do filme d'água (F22). Ferro livre: molhar e secar, câmara úmida, sulfato de cobre (só para austeníticos, PH e ferríticos com Cr ≥ 16 %; solução com mais de duas semanas não serve), ferroxil (ferricianeto de potássio + nítrico; azul em até 15 s = ferro; muito sensível, preparar na hora e remover logo, gera cianeto se aquecido). Precisão: anel de solvente em lâmina de quartzo, luz negra (fluorescência), atomizador (≈ 100× mais sensível que a quebra d'água, F21). Proteção: trabalhar o inox em área separada, sem contato com aço carbono, zinco, chumbo, latão etc.; tampar aberturas; armazenar em estrados; luvas limpas; sistemas podem ficar cheios de água de mesma qualidade ou pressurizados com nitrogênio seco.",
+   "valores": [
+    {"parametro": "Padrão residual — secagem", "valor": "49 °C (120 °F) por 20 min", "item": "7.2.3"},
+    {"parametro": "Molhar e secar — tempo seco", "valor": "8 h no total em 24 h; sem ferrugem", "item": "7.2.5.1"},
+    {"parametro": "Câmara úmida", "valor": "95–100 % UR a 38–46 °C por 24–26 h; sem ferrugem", "item": "7.2.5.2"},
+    {"parametro": "Sulfato de cobre — superfície molhada", "valor": "6 min", "item": "7.2.5.3"},
+    {"parametro": "Ferroxil — solução", "valor": "água 94 % + HNO₃ 3 % + ferricianeto de potássio 3 % (em massa); mancha azul em até 15 s", "item": "7.3.4"}
+   ]
+  }
+ ]
+}

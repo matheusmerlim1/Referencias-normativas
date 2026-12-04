@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-A65",
+ "titulo": "ASTM A65 (87, reaprov. 1995) — Pregos de linha (track spikes) de aço",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e composição",
+   "item": "1, 5, Tabelas 1, 2 e 5",
+   "texto": "Pregos de linha que fixam trilho e placa de apoio ao dormente. Grau 1 (antigo \"aço doce\") e grau 2 (antigo \"alto carbono\"); cobre (S1) só se pedido. O fabricante comprova por análise de corrida, por análise de três pregos de cada lote de 10 t, ou por ensaio de tração de um prego inteiro por lote de 10 t.",
+   "valores": [
+    {"parametro": "C mín. — grau 1 / grau 2", "valor": "0,12 / 0,30 %", "item": "Tabela 1"},
+    {"parametro": "Cu mín. (quando pedido)", "valor": "0,20 %", "item": "Tabela 1, S1"},
+    {"parametro": "Resistência à tração mín. — grau 1 / grau 2", "valor": "380 / 485 MPa (55 000 / 70 000 psi)", "item": "Tabela 2"},
+    {"parametro": "Escoamento mín.", "valor": "0,5 × resistência à tração", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. em 2 in", "valor": "25 %", "item": "Tabela 2"},
+    {"parametro": "Análise de produto — tolerância de C", "valor": "±0,04 %", "item": "Tabela 5"}
+   ],
+   "figuras": ["esquemas/ferrovia-tala-placa-cravo.svg"]
+  },
+  {
+   "titulo": "Ensaios de dobramento",
+   "item": "6, Tabela 3",
+   "texto": "Prego inteiro: o corpo é dobrado a frio sem trincar por fora; a cabeça é dobrada para trás sem mostrar dobras de forjamento. Um ensaio de cada tipo por lote de 5 t. Pregos reprovados podem ser tratados e reapresentados.",
+   "valores": [
+    {"parametro": "Corpo — grau 1", "valor": "180°, dobrado sobre si mesmo", "item": "Tabela 3", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#angulo-dobra"},
+    {"parametro": "Corpo — grau 2", "valor": "120° em pino de Ø ≤ espessura do prego", "item": "Tabela 3", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#pino"},
+    {"parametro": "Cabeça — grau 1 / grau 2", "valor": "para trás até a linha da face / até 55° com a face", "item": "Tabela 3", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#angulo-cabeca"}
+   ],
+   "figuras": ["esquemas/ferrovia-tala-placa-cravo.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais e marcação",
+   "item": "7, 8, 13, Tabelas 4 e 6",
+   "texto": "Medidas do comprador (projeto AREA ou outro) com as tolerâncias abaixo. Prego reto, cabeça bem formada e ponta viva. Marca no topo da cabeça durante a forja: símbolo do fabricante, mais HC no grau 2 e CU quando há cobre.",
+   "valores": [
+    {"parametro": "Seção do corpo", "valor": "+1/32 in (0,8 mm) / −1/64 in (0,4 mm)", "item": "Tabela 6", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#secao"},
+    {"parametro": "Cabeça", "valor": "+3/32 in (2,4 mm) / −1/32 in (0,8 mm)", "item": "Tabela 6", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#cabeca"},
+    {"parametro": "Comprimento sob a cabeça até a ponta", "valor": "±1/8 in (3,2 mm)", "item": "Tabela 6", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#comprimento-prego"},
+    {"parametro": "Ângulo da face inferior da cabeça", "valor": "±1°", "item": "Tabela 6", "cota": "esquemas/ferrovia-tala-placa-cravo.svg#angulo-cabeca"}
+   ]
+  }
+ ]
+}

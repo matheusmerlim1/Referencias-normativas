@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A389",
+ "titulo": "ASTM A389/A389M (93, reaprov. 1998) — Fundidos de aço liga com tratamento térmico especial, para partes pressurizadas em alta temperatura",
+ "secoes": [
+  {
+   "titulo": "Escopo e tratamento térmico",
+   "item": "1, 3, 5, Tabela 1",
+   "texto": "Fundidos de aço liga ferrítico Cr-Mo-V (graus C23 e C24) para válvulas, flanges, conexões e outras partes pressurizadas em alta temperatura. As propriedades a quente não são especificadas: ficam garantidas pelo controle da química, do tratamento especial e das propriedades à temperatura ambiente. Soldáveis por fusão, mas com soldabilidade e resistência à oxidação diferentes — o comprador escolhe o grau e o procedimento conforme o código de construção. Requisitos gerais pela A703 (esta prevalece). Resfriar abaixo da faixa crítica após o vazamento; tratamento final de normalização e revenimento (com pirômetro), antes da usinagem salvo retratamento. Aço carbono fica na A216; outros aços liga na A217.",
+   "valores": [
+    {"parametro": "Normalização — C23 e C24", "valor": "1850–1950 °F [1010–1065 °C]", "item": "Tabela 1"},
+    {"parametro": "Revenimento — C23 e C24", "valor": "1250–1350 °F [675–730 °C], 1 h por polegada de espessura ou menos", "item": "Tabela 1", "nota": "Na linha do C24 o tempo saiu \"12\" — OCR de \"1 (nota A)\"; conferir."}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Composição e tração",
+   "item": "6, 7, Tabelas 2 e 3",
+   "texto": "Escoamento a 0,2 % ou a 0,5 % sob carga. Com barras ICI, base/diâmetro = 4.",
+   "valores": [
+    {"parametro": "C23 — C máx. / Mn / Cr / Mo / V", "valor": "0,20 / 0,30–0,80 / 1,00–1,50 / 0,45–0,65 / 0,15–0,25 %", "item": "Tabela 2"},
+    {"parametro": "C24 — C máx. / Mn / Cr / Mo / V", "valor": "0,20 / 0,30–0,80 / 0,80–1,25 / 0,90–1,20 / 0,15–0,25 %", "item": "Tabela 2"},
+    {"parametro": "Ambos — P / S / Si máx.", "valor": "0,04 / 0,045 / 0,60 %", "item": "Tabela 2"},
+    {"parametro": "C23 — tração / escoamento / alongamento / estricção mín.", "valor": "70 ksi [483] / 40 ksi [276] / 18 % / 35 %", "item": "Tabela 3"},
+    {"parametro": "C24 — tração / escoamento / alongamento / estricção mín.", "valor": "80 ksi [552] / 50 ksi [345] / 15 % / 35 %", "item": "Tabela 3"},
+    {"parametro": "Base de medida do alongamento", "valor": "2 in [50 mm]", "item": "Tabela 3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Qualidade e reparo por solda",
+   "item": "8, 9, Tabela 4",
+   "texto": "Superfície sem areia aderida, carepa, trincas e trincas a quente; demais descontinuidades pelo padrão visual pedido (MSS SP-55 ou outro), removidas e verificadas visualmente. Proibido martelar, tampar ou impregnar para estancar vazamento. Reparo com procedimento e soldador qualificados pela A488, metal de solda semelhante à peça, seguido de novo revenimento (local, se o forno danificar superfícies usinadas). Reparo grande: peça que vazou no hidrostático ou cavidade acima do limite; o inspetor pode exigir aprovação e novo tratamento completo; PM ou RX do reparo por acordo. Suplementares usuais: residuais, ensaios destrutivos, dobramento, PM, RX, exame do chanfro.",
+   "valores": [
+    {"parametro": "Pré-aquecimento mín. para remover defeitos a quente — C23 e C24", "valor": "300 °F [150 °C]", "item": "Tabela 4"},
+    {"parametro": "Reparo grande — profundidade da cavidade", "valor": "> 20 % da parede real ou > 1 in [25,4 mm], o menor", "item": "9.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "Reparo grande — extensão da cavidade", "valor": "> ≈ 10 in² [64,5 cm²]", "item": "9.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  }
+ ]
+}

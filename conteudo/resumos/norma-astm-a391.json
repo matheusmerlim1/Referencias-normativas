@@ -1,0 +1,56 @@
+{
+ "id": "ASTM-A391",
+ "titulo": "ASTM A391/A391M (98) — Corrente de aço liga grau 80",
+ "secoes": [
+  {
+   "titulo": "Escopo, termos e material",
+   "item": "1, 3, 5, 6",
+   "texto": "Corrente grau 80 de aço liga temperado e revenido para lingas, conjuntos de içamento e amarração de carga (não cobre corrente para coroa/barbotin). Carga de ruptura mínima e carga de prova são valores de controle de fabricação — não servem de critério de projeto ou de uso; o limite de carga de trabalho (WLL) é a maior carga estática + dinâmica numa corrente reta e sem dano. Lote = até 3000 ft [1000 m] de mesmo grau e bitola. Aço acalmado de grão fino; soldagem de elos e depois têmpera e revenido.",
+   "valores": [
+    {"parametro": "C / P / S máx.", "valor": "0,35 / 0,025 / 0,025 %", "item": "6.1"},
+    {"parametro": "Ni mín. + (Cr ≥ 0,40 % ou Mo ≥ 0,15 %)", "valor": "Ni ≥ 0,40 %", "item": "6.1"},
+    {"parametro": "Lote", "valor": "3000 ft [1000 m] ou fração", "item": "3.1.2", "nota": "Cópia OCR traz \"3600 ft [1900 m]\" na 1ª ocorrência e 3000 ft [1000 m] na 2ª — conferir."}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Cargas e dimensões por bitola",
+   "item": "8, Tabela 1",
+   "texto": "Ø do material com tolerância de −3 % (material mais grosso é permitido). Comprimento interno máximo e largura interna mínima por bitola. Valores abaixo da cópia OCR — conferir.",
+   "valores": [
+    {"parametro": "Tolerância do Ø do material", "valor": "−3 %", "item": "8.2", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "7 mm (9/32 in) — WLL / prova / ruptura", "valor": "1570 kg / 30,8 kN / 61,6 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d", "nota": "Cópia OCR — conferir."},
+    {"parametro": "10 mm (3/8 in) — WLL / prova / ruptura", "valor": "3200 kg / 63,0 kN / 126,0 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "13 mm (1/2 in) — WLL / prova / ruptura", "valor": "5400 kg / 107,0 kN / 214,0 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "16 mm (5/8 in) — WLL / prova / ruptura", "valor": "8200 kg / 161,0 kN / 322,0 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "20 mm (3/4 in) — WLL / prova / ruptura", "valor": "12 800 kg / 252,0 kN / 504,0 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "32 mm (1 1/4 in) — WLL / prova / ruptura", "valor": "32 800 kg / 644,0 kN / 1288,0 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "10 mm — comprimento interno máx. / largura interna", "valor": "32,0 mm / 13,00 a 15,00 mm", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#P", "nota": "Cópia OCR (\"43.00\") — lido como 13,00; conferir."},
+    {"parametro": "13 mm — comprimento interno máx. / largura interna", "valor": "41,6 mm / 17,43 a 19,50 mm", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#P", "nota": "Cópia OCR — conferir."},
+    {"parametro": "20 mm — comprimento interno máx. / largura interna", "valor": "64,0 mm / 25,00 a 30,00 mm", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#largura"},
+    {"parametro": "32 mm — comprimento interno máx. / largura interna", "valor": "102,4 mm / 40,00 a 48,00 mm", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#largura"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Ensaios de prova, ruptura e alongamento",
+   "item": "7, 10, Tabela 2",
+   "texto": "Toda a corrente passa pela carga de prova sem perder a integridade; elos que não resistem são retirados. Ruptura e alongamento: um ensaio por lote, num trecho com o nº mínimo de elos da Tabela 2 (mais dois elos para as garras, que não contam). Garras apoiam bem o ombro do elo (pode-se usar U-bolt de Ø e resistência ≥). Mede-se a base L com até 10 % da carga de prova, depois carrega-se até romper. Passo médio inicial p' = (L − 2d)/n; passo médio após ruptura p'' a partir dos trechos de cada lado do elo rompido (Fig. 2); alongamento A = 100 (p'' − p')/p'. Falhou → dois novos CPs do lote, ambos devem passar.",
+   "valores": [
+    {"parametro": "Abertura máx. da garra", "valor": "125 % do Ø do material", "item": "7.2.1", "cota": "esquemas/corrente-elo-dimensoes.svg#abertura"},
+    {"parametro": "Nº mín. de elos — 5,5 mm / > 5,5 e < 20 mm / ≥ 20 mm", "valor": "9 / 7 / 5", "item": "Tabela 2", "cota": "esquemas/corrente-elo-dimensoes.svg#cp", "nota": "Cópia OCR — o 5 para ≥ 20 mm não aparece legível; a A413 usa 3; conferir."},
+    {"parametro": "Carga para medir a base", "valor": "≤ 10 % da carga de prova", "item": "7.3.2.2"},
+    {"parametro": "Alongamento mín.", "valor": "20 %", "item": "7.3.3.5"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Marcação",
+   "item": "15",
+   "texto": "Elos não podem ser marcados com caracteres rebaixados; marca em relevo com fabricante e grau (8, 80 ou 800). Acabamento superficial ou revestimento à escolha do fabricante, salvo pedido; corrente sem pintura na inspeção se exigido.",
+   "valores": [
+    {"parametro": "Intervalo máx. entre elos marcados", "valor": "3 ft [0,9 m]", "item": "15.2", "cota": "esquemas/corrente-elo-dimensoes.svg#100-elos"}
+   ]
+  }
+ ]
+}

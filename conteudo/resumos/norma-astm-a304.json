@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A304",
+ "titulo": "ASTM A304 (96) — Barras de aço carbono e liga com temperabilidade Jominy garantida (aços H)",
+ "secoes": [
+  {
+   "titulo": "Escopo e conceito",
+   "item": "1, 3, 8, 10, 11",
+   "texto": "Barras laminadas/forjadas a quente de aço liga, carbono e carbono-boro que garantem profundidade de endurecimento no ensaio de têmpera na extremidade (Jominy, A255). O grau leva o sufixo H (ex.: 4140 H). Temperabilidade = capacidade de endurecer sob diferentes velocidades de resfriamento; no Jominy, a profundidade de endurecimento é a distância a partir da ponta temperada até uma dada dureza. Faixas válidas para grão fino (A29); grão grosso exige faixa negociada. Corpos de prova laminados ou forjados são normalizados antes do ensaio (fundidos não). Número e local dos ensaios pela prática do fabricante, representando cada corrida.",
+   "valores": [],
+   "figuras": ["esquemas/ensaio-jominy.svg"]
+  },
+  {
+   "titulo": "Como especificar a temperabilidade",
+   "item": "4.3 a 4.6, 9, Fig. 1",
+   "texto": "As faixas H de cada grau estão nas Figs. 2 a 87 (gráfico e tabela; vale a tabela em HRC; abaixo de 20 HRC não se especifica). Distâncias J em dezesseis avos de polegada a partir da ponta temperada. Especificam-se dois pontos por um dos métodos: A — durezas mín. e máx. a uma distância; B — distâncias mín. e máx. de uma dureza; C — duas durezas máximas em duas distâncias; D — duas durezas mínimas; E — uma mínima e uma máxima. O resto da faixa deixa de valer. Opcionalmente, também os limites a J1. A relação entre distância J e diâmetro de barra temperada em óleo/água é só orientativa.",
+   "valores": [
+    {"parametro": "Método A — exemplo", "valor": "43 a 54 HRC a J3 (3/16 in)", "item": "4.4.1", "cota": "esquemas/ensaio-jominy.svg#distancia-j"},
+    {"parametro": "Método B — exemplo", "valor": "39 HRC entre J4 mín. e J9 máx.", "item": "4.4.2", "cota": "esquemas/ensaio-jominy.svg#distancia-j", "nota": "Se a dureza não cair num dezesseis avos exato, arredonda-se a distância mínima para o lado da ponta temperada e a máxima para o lado oposto."},
+    {"parametro": "Ponto adicional opcional", "valor": "limites mín. e máx. a 1/16 in da ponta temperada", "item": "4.5", "cota": "esquemas/ensaio-jominy.svg#primeira"},
+    {"parametro": "Tolerância ao especificar mais de 2 pontos", "valor": "2 HRC em qualquer trecho curto da curva (exceto em J1)", "item": "4.6"},
+    {"parametro": "Distâncias reportadas com faixa H completa (aços liga)", "valor": "J1 a J16, depois J18, 20, 22, 24, 28 e 32 (em 1/16 in)", "item": "12.1", "cota": "esquemas/ensaio-jominy.svg#passo"},
+    {"parametro": "Aços carbono H — passo adicional", "valor": "meio dezesseis avos até J8", "item": "12.2", "cota": "esquemas/ensaio-jominy.svg#passo"}
+   ],
+   "figuras": ["esquemas/ensaio-jominy.svg"]
+  },
+  {
+   "titulo": "Composição dos aços H",
+   "item": "7, Tabelas 1 e 2",
+   "texto": "Faixas de C e Mn mais largas que as dos graus convencionais (A322). Aço Siemens-Martin: P ≤ 0,035 e S ≤ 0,040 %; forno elétrico (prefixo E): P e S ≤ 0,025 %. Residuais: Cu 0,35, Ni 0,25, Cr 0,20, Mo 0,06 %. Chumbo 0,15–0,35 % com L no nome (41L40 H). Graus com boro: B ≥ 0,0005 %. Outro aço que atenda à temperabilidade pode substituir o pedido, se o comprador aprovar.",
+   "valores": [
+    {"parametro": "1340 H — C / Mn", "valor": "0,37–0,44 / 1,45–2,05 %", "item": "Tabela 1"},
+    {"parametro": "4140 H — C / Mn / Cr / Mo", "valor": "0,37–0,44 / 0,65–1,10 / 0,75–1,20 / 0,15–0,25 %", "item": "Tabela 1"},
+    {"parametro": "4340 H — C / Ni / Cr / Mo", "valor": "0,37–0,44 / 1,55–2,00 / 0,65–0,95 / 0,20–0,30 %", "item": "Tabela 1"},
+    {"parametro": "8620 H — C / Mn / Ni / Cr / Mo", "valor": "0,17–0,23 / 0,60–0,95 / 0,35–0,75 / 0,35–0,65 / 0,15–0,25 %", "item": "Tabela 1"},
+    {"parametro": "9310 H — C / Ni / Cr / Mo", "valor": "0,07–0,13 / 2,95–3,55 / 1,00–1,45 / 0,08–0,15 %", "item": "Tabela 1"},
+    {"parametro": "Carbono H (1038 H a 15B62 H) — P / S máx. / Si", "valor": "0,040 / 0,050 / 0,15–0,30 % (15B62 H: Si 0,40–0,60)", "item": "Tabela 2"},
+    {"parametro": "1045 H / 1541 H — C / Mn", "valor": "0,42–0,51 / 0,50–1,00 · 0,35–0,45 / 1,25–1,75 %", "item": "Tabela 2", "nota": "Na Tabela 2 o UNS H15260 aparece como \"1026 H\" — erro de impressão da norma (é 1526 H)."}
+   ]
+  }
+ ]
+}

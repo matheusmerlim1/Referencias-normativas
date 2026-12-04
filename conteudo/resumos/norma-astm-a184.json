@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-A184",
+ "titulo": "ASTM A184/A184M (96) — Malhas fabricadas de barras nervuradas de aço para armadura de concreto",
+ "secoes": [
+  {
+   "titulo": "Escopo, material e montagem",
+   "item": "1, 3, 4, 5",
+   "texto": "Malhas (telas) de duas camadas ortogonais de barras nervuradas laminadas a quente, presas nos cruzamentos por grampo ou por solda. Barras graus 40, 50 ou 60 [300, 350, 420]: malha grampeada pela A615, A616, A617 ou A706; malha soldada grau 40 pela A615 e grau 60 pela A615 ou A706. O pedido traz bitola e espaçamento em cada direção, grau, tipo de aço e se é grampeada ou soldada. Solda em todos os cruzamentos externos e em pelo menos cruzamentos internos alternados; até 5 % de soldas soltas é aceito se nenhuma barra perder mais da metade das soldas. A solda não pode tirar a resistência e a ductilidade da barra (ensaio de tração passando pelo ponto soldado). Grampos conformados mecanicamente, prendendo as duas barras.",
+   "valores": [
+    {"parametro": "Soldas soltas aceitas", "valor": "≤ 5 % dos cruzamentos; ≤ metade das soldas de uma barra", "item": "5.2.1.2"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Ensaios das ligações",
+   "item": "6",
+   "texto": "Escorregamento (malha grampeada): carga com dinamômetro de mola na direção de uma das barras. Separação (grampeada ou soldada): calços sob uma barra da camada de cima e carga na barra de baixo, num cruzamento, sem afrouxar. Tração através da solda: cruzamento no meio do CP, com a barra transversal sobrando para cada lado; tensões sobre a área nominal. Frequência por 75 000 ft² [7000 m²] de malha: uma barra de cada bitola/grau (grampeada) ou uma amostra com ≥ 2 ligações na mesma transversal (soldada). Falhou carga → mais duas amostras; falhou tração na solda → ensaiar todas as barras da transversal e a média deve passar.",
+   "valores": [
+    {"parametro": "Escorregamento — carga / deslocamento máx.", "valor": "75 lbf [335 N] / 1/2 in [13 mm]", "item": "6.1", "cota": "esquemas/tela-soldada-armadura.svg#cp-cisalhamento", "nota": "Deslocamento da barra no cruzamento grampeado."},
+    {"parametro": "Separação perpendicular ao plano", "valor": "150 lbf [670 N] sem afrouxar", "item": "6.1"},
+    {"parametro": "Transversal sobrando de cada lado no CP de tração", "valor": "≈ 1 in [25 mm]", "item": "6.3.1", "cota": "esquemas/tela-soldada-armadura.svg#cp-tracao"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Dimensões e tolerâncias",
+   "item": "7, 8",
+   "texto": "Bitolas, espaçamentos e arranjo conforme o projeto do comprador; o espaçamento médio deve ser o do projeto. Ferrugem, costura ou carepa não reprovam se uma amostra escovada atender a massa, dimensões (inclusive altura das nervuras), área e tração. Exemplo de pedido: barras nº 4 de 120 in longitudinais e nº 3 de 60 in transversais, malha 6 × 6 in.",
+   "valores": [
+    {"parametro": "Ponta das barras além do cruzamento externo, mín.", "valor": "1 in [25 mm]", "item": "7.1", "cota": "esquemas/tela-soldada-armadura.svg#balanco"},
+    {"parametro": "Espaçamento entre barras", "valor": "±1/4 in [6 mm] do especificado", "item": "7.1", "cota": "esquemas/tela-soldada-armadura.svg#esp-long"},
+    {"parametro": "Comprimento ou largura total", "valor": "±1 in [25 mm]", "item": "7.2", "cota": "esquemas/tela-soldada-armadura.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  }
+ ]
+}

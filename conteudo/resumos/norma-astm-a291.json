@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A291",
+ "titulo": "ASTM A291 (95, reaprov. 1999) — Forjados de aço carbono e liga para pinhões, engrenagens e eixos de redutores",
+ "secoes": [
+  {
+   "titulo": "Escopo e tratamento térmico",
+   "item": "1, 4",
+   "texto": "Forjados para pinhões, engrenagens e eixos. Classe 1: aço carbono normalizado e revenido (resfriado ao ar); classes 2 a 9: aço liga temperado em líquido e revenido; todas soldáveis com procedimento adequado. Tratamento preliminar para transformação completa; depois austenitização acima da crítica superior, têmpera e revenimento. Se tratado antes de usinar (ou mandrilado depois do tratamento), alívio de tensões após a usinagem. Requisitos gerais pela A788. Até três retratamentos sem aprovação do comprador.",
+   "valores": [
+    {"parametro": "Alívio de tensões após usinagem", "valor": "28–55 °C (50–100 °F) abaixo do último revenimento, nunca < 540 °C (1000 °F); resfriar no forno a ≤ 55 °C/h até 316 °C", "item": "4.4"}
+   ],
+   "figuras": ["esquemas/forjado-anel-pinhao-ensaios.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "6, Tabelas 1 e 2",
+   "texto": "Na classe 2, elementos além de C, Mn, P, S e Si por acordo. Si ≤ 0,10 % se houver desoxidação a vácuo pelo carbono. Suplementares: S4 P ≤ 0,015 e S ≤ 0,018 %; S5 desgaseificação a vácuo.",
+   "valores": [
+    {"parametro": "Classe 1 — C máx. / Mn", "valor": "0,55 / 0,60–0,90 %", "item": "Tabela 1"},
+    {"parametro": "Classe 3A — C máx. / Ni / Cr máx. / Mo mín.", "valor": "0,45 / 1,00–3,00 / 1,50 / 0,15 %", "item": "Tabela 1"},
+    {"parametro": "Classes 4 a 7 — C / Ni mín. / Cr mín. / Mo", "valor": "0,35–0,50 / 1,65 / 0,60 / 0,20–0,60 %", "item": "Tabela 1"},
+    {"parametro": "Classe 8 (nitretação) — C / Cr / Mo / Al", "valor": "0,38–0,45 / 1,40–1,80 / 0,30–0,45 / 0,85–1,30 %", "item": "Tabela 1"},
+    {"parametro": "Classe 9 — C / Ni / Cr / Mo / V", "valor": "0,25–0,39 / 3,25–4,00 / 1,25–1,75 / 0,30–0,70 / 0,05–0,15 % (P e S ≤ 0,015)", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas por tamanho",
+   "item": "7.1, Tabela 3, S2",
+   "texto": "O tamanho que classifica é o Ø (ou espessura) de desbaste do corpo maciço, desprezando pontas largas, golas e flanges; em forjado furado, a espessura de parede. Tração longitudinal ou tangencial (a critério do fabricante), de uma extensão do corpo ou de prolongamento de tamanho real; uma por forjado ou por ponta do forjado múltiplo; peças < 227 kg podem ser ensaiadas por lote combinado. Charpy só por S2 (21–27 °C). Faixas de tamanho: até 10 in, 10–20 in, acima de 20 in (250/500 mm).",
+   "valores": [
+    {"parametro": "Eixo do corpo longitudinal", "valor": "1 1/4 in (31,75 mm) abaixo da superfície; tangencial o mais perto possível da superfície", "item": "7.1.3.3", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#profundidade-cp"},
+    {"parametro": "Ø de classificação — faixas", "valor": "até 10 in · > 10 a 20 in · > 20 in (250 / 500 mm)", "item": "Tabela 3", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#diametro"},
+    {"parametro": "Classe 1, até 10 in — tração / escoamento / along. long. / HB", "valor": "85 ksi (585) / 50 ksi (345) / 22 % / 170–223", "item": "Tabela 3"},
+    {"parametro": "Classe 3/3A, até 10 in — tração / escoamento / HB", "valor": "105 ksi (725) / 80 ksi (550) / 223–262", "item": "Tabela 3"},
+    {"parametro": "Classe 5, até 10 in / > 20 in — tração / escoamento", "valor": "140/115 ksi (965/795) · 130/105 ksi (905/725); HB 285–331", "item": "Tabela 3"},
+    {"parametro": "Classe 7, até 10 in — tração / escoamento / HB", "valor": "170 ksi / 140 ksi (960 MPa) / 341–415", "item": "Tabela 3", "nota": "A tabela traz 1375 MPa para 170 000 psi (o correto é ≈ 1175 MPa) — erro da norma."},
+    {"parametro": "Charpy V mín. (S2) — classes 3–4 / 7, long. × tang.", "valor": "30 × 20 ft·lbf (40 × 27 J) / 20 × 10 ft·lbf (27 × 13 J)", "item": "S2.1"}
+   ],
+   "figuras": ["esquemas/forjado-anel-pinhao-ensaios.svg"]
+  },
+  {
+   "titulo": "Dureza Brinell",
+   "item": "7.2",
+   "texto": "Medida em áreas preparadas após usinagem (e alívio, se houver), na região onde serão cortados os dentes, a 1/4 da largura de face. As remissões internas estão trocadas: o texto manda à \"Tabela 2\" para tração e à \"Tabela 3\" para dureza, mas a Tabela 2 é a de análise de produto e a 3 traz tração e dureza; 1.2.2 diz classes 2 a 9 temperadas e 4.2 diz 2 a 8.",
+   "valores": [
+    {"parametro": "Forjado com Ø ≥ 8 in (203 mm)", "valor": "4 pontos: 2 em cada hélice a 180°, hélices a 90° entre si", "item": "7.2.2", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#quarto-face"},
+    {"parametro": "Forjado com Ø < 8 in", "valor": "2 pontos, um em cada hélice, a 180°", "item": "7.2.2", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#quarto-face"},
+    {"parametro": "Eixos", "valor": "2 pontos em cada ponta, a 180°", "item": "7.2.2", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#angulo-ensaios"}
+   ],
+   "figuras": ["esquemas/forjado-anel-pinhao-ensaios.svg"]
+  }
+ ]
+}

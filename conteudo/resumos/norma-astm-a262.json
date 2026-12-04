@@ -1,0 +1,55 @@
+{
+ "id": "ASTM-A262",
+ "titulo": "ASTM A262 (98) — Práticas para detectar suscetibilidade ao ataque intergranular em inox austenítico",
+ "secoes": [
+  {
+   "titulo": "As cinco práticas e quando usar",
+   "item": "1, 7, Tabela 1",
+   "texto": "A — ataque eletrolítico em ácido oxálico (triagem: só aprova, nunca reprova); B — sulfato férrico + ácido sulfúrico 50 %, 120 h em ebulição, perda de massa; C — ácido nítrico 65 % em ebulição, 5 períodos de 48 h (240 h), perda de massa; E — cobre + sulfato de cobre + ácido sulfúrico 16 %, 24 h em ebulição, depois dobramento (aprova/reprova visual); F — cobre + sulfato de cobre + ácido sulfúrico 50 %, 120 h, para fundidos com Mo (CF-3M, CF-8M). Todas detectam a sensitização por carbonetos de cromo. Fase sigma em forjados Cr-Ni-Mo (316, 317) só aparece no ensaio nítrico; em estabilizados (321, 347) e fundidos com Mo, também no sulfato férrico. Ataque de topo de grão (end grain) só no nítrico. Na maioria dos casos basta oxálico + E (24 h) ou oxálico + B (120 h); o nítrico é obrigatório para graus com Mo ou estabilizados destinados a serviço em ácido nítrico.",
+   "valores": [
+    {"parametro": "Duração — B / C / E / F", "valor": "120 h / 5 × 48 h (240 h; por acordo 3 × 48 h) / ≥ 24 h / 120 h", "item": "7.2–7.5, 20.4, 29.1.3"},
+    {"parametro": "Sensitização de graus extrabaixo C e estabilizados (304L, 316L, 317L, 321, 347)", "valor": "650–675 °C; mais usual 1 h a 675 °C", "item": "3.4, 15.3, 28.3.1"}
+   ],
+   "figuras": ["esquemas/inox-corrosao-intergranular-ensaios.svg"]
+  },
+  {
+   "titulo": "Prática A — ataque com ácido oxálico",
+   "item": "3–7",
+   "texto": "Corpo serrado (o corte por guilhotina encrua a borda e altera a sensitização), seção transversal que inclua a superfície de serviço; com solda, incluir metal base, ZTA e metal de solda. Desbaste com lixa 80–120 sem aquecer e polimento até 3/0. Solução: 100 g de ácido oxálico em 900 mL de água destilada (10 %). O corpo é o anodo; o catodo é um béquer de inox. Ataque a 1 A/cm² por 1,5 min, solução abaixo de 50 °C, em capela (gás tóxico); enxaguar em água quente e acetona. Para 316/317 sem carbonetos, pode-se usar persulfato de amônio 10 % por 5–10 min. Exame a 250–500× atravessando toda a seção. Estruturas: degraus (sem valas — aceitável), dupla (algumas valas, nenhum grão cercado), valas (ao menos um grão totalmente cercado — vai para o ensaio em ácido), ferrita isolada e valas interdendríticas (fundidos/soldas), pites de topo de grão I e II (relevantes só para o nítrico).",
+   "valores": [
+    {"parametro": "Tamanho conveniente do corpo", "valor": "25 × 25 mm (1 × 1 in)", "item": "5.1", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#area-polida"},
+    {"parametro": "Área polida desejável", "valor": "≥ 1 cm²; se uma dimensão < 1 cm, polir ≥ 1 cm de comprimento", "item": "5.3", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#area-polida"},
+    {"parametro": "Densidade de corrente / tempo", "valor": "1 A/cm² / 1,5 min (amperímetro = área imersa em cm²)", "item": "5.5"},
+    {"parametro": "Temperatura máx. da solução", "valor": "50 °C", "item": "5.6.3"},
+    {"parametro": "Grão totalmente cercado por valas", "valor": "classifica como estrutura de valas (ensaiar em ácido)", "item": "6.3.3, 6.4", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#grao-valas"}
+   ],
+   "figuras": ["esquemas/inox-corrosao-intergranular-ensaios.svg"]
+  },
+  {
+   "titulo": "Práticas B e C — perda de massa",
+   "item": "8–21",
+   "texto": "B: frasco Erlenmeyer de 1 L com condensador Allihn, berço de vidro, pedras de ebulição; solução de 400 mL de água + 236 mL de H₂SO₄ 95–98 % + sulfato férrico; marcar o nível (perda de vapor obriga a repetir); acrescentar sulfato férrico se a perda total dos corpos passar de 2 g (consome 10 g por 1 g de inox); 3 ou 4 corpos por frasco. C: frasco de 1 L com condensador de dedo frio; ácido nítrico 65 %, ≥ 20 mL/cm² de superfície (≈ 600 mL), solução nova a cada período; de preferência um corpo por frasco (até 3 do mesmo grau, se todos bons); evitar qualquer fluoreto. Corpos com carepa removida; massa máxima conveniente ≈ 100 g. Resultado: taxa de corrosão em mm/mês, proporcional à perda de massa W dividida por área A, tempo t e densidade d. O critério de aceitação vem da especificação do produto.",
+   "valores": [
+    {"parametro": "Prática B — área total do corpo recomendada", "valor": "5 a 20 cm²", "item": "12.1"},
+    {"parametro": "Corpo com solda — metal base máx. de cada lado", "valor": "13 mm (1/2 in)", "item": "12.1, 19.1", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#metal-base-lado"},
+    {"parametro": "Prática C — volume de solução mín.", "valor": "20 mL/cm² (125 mL/in²)", "item": "20.1"},
+    {"parametro": "Conversões de mm/mês", "valor": "× 12 = mm/ano; × 472 = mils/ano; × 0,47 = in/ano", "item": "Notas 8 e 17"}
+   ]
+  },
+  {
+   "titulo": "Prática E — cobre / sulfato de cobre / ácido sulfúrico 16 % e dobramento",
+   "item": "24–31, Tabela 6",
+   "texto": "Corpo envolto em granalha ou limalha de cobre (cobrindo todas as faces), em solução com 16 % H₂SO₄ e 6 % CuSO₄, levada à ebulição com o corpo dentro; tempo contado do início da ebulição. Até 3 corpos por frasco. Bordas cortadas por guilhotina são usinadas ou retificadas. Após o ensaio, dobra de 180° sobre diâmetro igual à espessura (nunca mais severa que a especificação do produto); em material pouco dúctil, determinar antes o ângulo máximo sem trinca num corpo não ensaiado. Chapas: dois corpos, para que cada face fique tracionada. Barras e fundidos: superfície original do lado de fora. Trinca ou fissuração intergranular = suscetível.",
+   "valores": [
+    {"parametro": "Volume de solução mín.", "valor": "8 mL/cm² (50 mL/in²)", "item": "29.1"},
+    {"parametro": "Dobramento", "valor": "180° sobre diâmetro = espessura do corpo", "item": "30.1", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#diametro-dobra"},
+    {"parametro": "Chapa ≥ 4,76 mm (3/16 in), se combinado", "valor": "raio de dobra = 2 × espessura, eixo perpendicular à laminação", "item": "30.1.5", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#diametro-dobra"},
+    {"parametro": "Fio/barra até 6 mm de Ø", "valor": "diâmetro inteiro × ≥ 75 mm de comprimento", "item": "Tabela 6", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#comprimento"},
+    {"parametro": "Barra > 6 mm de Ø", "valor": "segmento de 6 mm de espessura × ≤ 25 mm de largura × 75–125 mm", "item": "Tabela 6", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#espessura-segmento"},
+    {"parametro": "Chapa/tira até 5 mm / > 5 mm", "valor": "espessura total / 5–13 mm de espessura · largura 9–25 mm · comprimento ≥ 75 mm", "item": "Tabela 6", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#largura"},
+    {"parametro": "Tubo até 38 mm / > 38 mm de Ø", "valor": "anel inteiro de 25 mm de largura / segmento ≥ 75 mm de um anel de 25 mm (solda no eixo da dobra)", "item": "Tabela 6", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#anel"}
+   ],
+   "figuras": ["esquemas/inox-corrosao-intergranular-ensaios.svg"]
+  }
+ ]
+}

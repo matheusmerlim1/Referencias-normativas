@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-A413",
+ "titulo": "ASTM A413/A413M (96) — Corrente de aço carbono",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e fabricação",
+   "item": "1, 3, 5, 6",
+   "texto": "Corrente de aço carbono para vagões, construção, indústria, amarração de carga e usos gerais — NÃO para içamento suspenso nem para coroa dentada. Grau 30 (proof coil), grau 43 (high test) e grau 70 (transport). Elos por solda de forja, elétrica ou a gás. Graus 30 e 43 dispensam tratamento térmico; o 70 é temperado e revenido após soldar. Carga de prova e ruptura mínima são controle de fabricação, não critério de projeto; WLL = maior carga de trabalho em tração direta. Lote = até 3000 ft [1000 m].",
+   "valores": [
+    {"parametro": "C / P / S máx.", "valor": "0,370 / 0,048 / 0,058 %", "item": "5.1"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Cargas e dimensões",
+   "item": "7, Tabelas 1 a 3",
+   "texto": "Ø do material com tolerância de −7 % (mais grosso é permitido). Comprimento interno máximo e largura interna mínima iguais para os três graus na mesma bitola.",
+   "valores": [
+    {"parametro": "Tolerância do Ø do material", "valor": "−7 %", "item": "7.2", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 30, 10 mm (3/8 in) — WLL / prova / ruptura", "valor": "1200 kg / 23,6 kN / 47,2 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 30, 13 mm (1/2 in) — WLL / prova / ruptura", "valor": "2030 kg / 40,0 kN / 80,0 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 30, 26 mm (1 in) — WLL / prova / ruptura", "valor": "8140 kg / 159,1 kN / 318,2 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 43, 10 mm (Ø material 10,3) — WLL / prova / ruptura", "valor": "2450 kg / 36,0 kN / 72,0 kN", "item": "Tabela 2", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 43, 13 mm (Ø material 13,5) — WLL / prova / ruptura", "valor": "4170 kg / 61,3 kN / 122,6 kN", "item": "Tabela 2", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 70, 10 mm — WLL / prova / ruptura", "valor": "2990 kg / 58,7 kN / 117,4 kN", "item": "Tabela 3", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 70, 13 mm — WLL / prova / ruptura", "valor": "5130 kg / 100,4 kN / 200,8 kN", "item": "Tabela 3", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 70, 20 mm (3/4 in) — WLL / prova / ruptura", "valor": "11 200 kg / 219,6 kN / 439,2 kN", "item": "Tabela 3", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "10 mm — comprimento interno máx. / largura interna mín.", "valor": "35,0 / 14,0 mm (1,38 / 0,55 in)", "item": "Tabelas 1 a 3", "cota": "esquemas/corrente-elo-dimensoes.svg#P"},
+    {"parametro": "13 mm — comprimento interno máx. / largura interna mín.", "valor": "45,5 / 18,2 mm", "item": "Tabelas 1 a 3", "cota": "esquemas/corrente-elo-dimensoes.svg#P"},
+    {"parametro": "20 mm — comprimento interno máx. / largura interna mín.", "valor": "70,0 / 25,0 mm", "item": "Tabelas 1 a 3", "cota": "esquemas/corrente-elo-dimensoes.svg#largura"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "9, 10, Tabela 4",
+   "texto": "Toda a corrente é submetida à carga de prova; elos que falham são retirados. Ruptura e alongamento: um ensaio por lote, garras que apoiam o ombro do elo (elos nas garras não contam; pode-se usar U-bolt). Base L medida com até 10 % da carga de prova; passo médio p' = (L − 2d)/n antes e p'' dos trechos ao lado do elo rompido depois; A = 100 (p'' − p')/p'. Grau 70 só é medido já temperado. Falhou → dois CPs extras, ambos devem passar; pode-se retrabalhar e reapresentar.",
+   "valores": [
+    {"parametro": "Abertura máx. da garra", "valor": "125 % do Ø do material", "item": "9.2.1", "cota": "esquemas/corrente-elo-dimensoes.svg#abertura"},
+    {"parametro": "Nº mín. de elos — 7/32 in [5,5 mm] / até < 3/4 in [20 mm] / ≥ 3/4 in", "valor": "9 / 7 / 3", "item": "Tabela 4", "cota": "esquemas/corrente-elo-dimensoes.svg#cp"},
+    {"parametro": "Alongamento mín.", "valor": "15 %", "item": "9.3.3.5"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Marcação",
+   "item": "15",
+   "texto": "Sem caracteres rebaixados nos elos. Grau 43 marcado com HT, 4, 43 ou M; grau 70 com 7 ou 70; grau 30 a critério do fabricante.",
+   "valores": [
+    {"parametro": "Intervalo máx. de marcação — graus 43 e 70, 5/16 e 3/8 in / demais", "valor": "1 ft [0,3 m] / 3 ft [0,9 m]", "item": "15.2", "cota": "esquemas/corrente-elo-dimensoes.svg#100-elos"}
+   ]
+  }
+ ]
+}

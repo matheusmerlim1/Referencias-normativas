@@ -1,0 +1,71 @@
+{
+ "id": "ASTM-A125",
+ "titulo": "ASTM A125 (96 ε1) — Molas helicoidais de aço tratadas termicamente",
+ "secoes": [
+  {
+   "titulo": "Escopo, material e dureza",
+   "item": "1, 4.1, 4.2, 4.3",
+   "texto": "Molas helicoidais de compressão enroladas a quente, temperadas e revenidas, de barra redonda laminada a quente, com pontas afinadas, fechadas, em esquadro e esmerilhadas. Barras de aço carbono (ou liga, se pedido) pela A689. Em barras > 2 in, considerar a tolerância assimétrica da barra (A29) no cálculo de altura sólida, rigidez e tensão. Dureza Brinell (esfera de carboneto de 10 mm, 3000 kgf) em face preparada, numa seção cheia, sem a camada descarbonetada, em local que não prejudique a vida da mola. Grão ASTM nº 5 ou mais fino.",
+   "valores": [
+    {"parametro": "Ø mínimo da barra coberta", "valor": "3/8 in (9,5 mm)", "item": "1.1", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#barra"},
+    {"parametro": "Ø máx. sugerido para aço carbono (temperabilidade)", "valor": "1 5/8 in (41,8 mm)", "item": "4.1.1", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#barra"},
+    {"parametro": "Aço liga — dureza mín. no centro da barra temperada", "valor": "50 HRC", "item": "4.1.2"},
+    {"parametro": "Dureza máx.", "valor": "477 HB (impressão de 2,80 mm)", "item": "4.2.1", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#diametro-impressao"},
+    {"parametro": "Faixa mínima quando se especifica dureza", "valor": "0,15 mm de diferença no diâmetro de impressão", "item": "4.2.2", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#diametro-impressao"},
+    {"parametro": "Descarbonetação total máx. na mola pronta", "valor": "0,006 in (0,15 mm) + 1 % do Ø da barra", "item": "4.3.1", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"}
+   ],
+   "figuras": ["esquemas/mola-helicoidal-compressao-ensaios.svg"]
+  },
+  {
+   "titulo": "Pontas, esquadro e paralelismo",
+   "item": "4.4",
+   "texto": "Pontas esmerilhadas para apoio firme; a ponta da barra encosta na espira vizinha e não sai do Ø externo máximo. Esquadro medido com a mola em pé, pela inclinação de uma régua ao longo da hélice externa; vale para relação altura livre/Ø médio entre 1 e 5. Desvio admissível cresce com o curso total e diminui com o Ø médio (de 3° a 1°).",
+   "valores": [
+    {"parametro": "Superfície de apoio esmerilhada, mín.", "valor": "2/3 da circunferência média; largura ≥ 2/3 da face afinada (ou do Ø da barra, ponta romba)", "item": "4.4.1, 4.4.1.1", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#assento"},
+    {"parametro": "Esquadro — curso ≤ 2 in, Ø médio ≤ 2 in / > 8 a 10 in", "valor": "1 1/4° / 1°", "item": "Tabela 1 (esquadro)", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#esquadro", "nota": "No texto as tabelas de esquadro (Tab. 1), dureza (Tab. 2) e Ø externo (Tab. 3) aparecem com números trocados em relação às remissões — inconsistência da própria norma."},
+    {"parametro": "Esquadro — curso > 10 a 12 in, Ø médio ≤ 2 in", "valor": "3°", "item": "Tabela 1 (esquadro)", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#esquadro"},
+    {"parametro": "Paralelismo das pontas", "valor": "2 × a tolerância de esquadro", "item": "4.4.3", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#paralelismo"},
+    {"parametro": "Esquadro — pontas não esmerilhadas (S1), Ø médio ≤ 2 in / > 4 a 6 in", "valor": "3 1/2° / 2 1/2°", "item": "Tabela S1.1", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#esquadro"}
+   ],
+   "figuras": ["esquemas/mola-helicoidal-compressao-ensaios.svg"]
+  },
+  {
+   "titulo": "Alturas, diâmetro e passo",
+   "item": "5.1, Tabelas 3 a 5",
+   "texto": "Ensaios na ordem: altura sólida (comprimida com a carga de ensaio), altura livre (régua sobre o topo, no centro), altura carregada, deformação permanente (diferença da altura livre após mais três compressões a bloco), uniformidade do passo (a 85 % do curso, sem lateral, nenhuma espira ativa encosta e nenhum espaço passa de 40 % do espaço livre nominal = curso ÷ espiras ativas) e Ø externo (mola livre, numa espira completa, perpendicular ao eixo). Tolerâncias de Ø para D/d ≤ 8 (acima, +50 %). Molas aninhadas: folga diametral desejada = soma das tolerâncias − 1/16 in, nunca < 1/8 in.",
+   "valores": [
+    {"parametro": "Altura sólida — acima do nominal, máx. (até 7 in / > 28 a 31 in)", "valor": "1/16 in (1,59 mm) / 5/16 in (7,94 mm); +1/32 in a cada 3 in a mais", "item": "Tabela 4", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#altura-carregada"},
+    {"parametro": "Curso ≤ 3 in — altura livre / altura carregada / deformação permanente", "valor": "±5/32 in (3,97 mm) / ±4/32 in (3,17 mm) / 3/64 in (1,19 mm)", "item": "Tabela 5", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#altura-livre"},
+    {"parametro": "Curso > 10 a 11 in — altura livre / carregada / deformação", "valor": "±17/32 in (13,49 mm) / ±12/32 in (9,53 mm) / 7/64 in (2,78 mm)", "item": "Tabela 5", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#altura-livre"},
+    {"parametro": "Curso > 29 a 30 in — altura livre / carregada / deformação", "valor": "±1 15/32 in (37,19 mm) / ±31/32 in (24,61 mm) / 16/64 in (6,35 mm)", "item": "Tabela 5", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#deformacao-permanente"},
+    {"parametro": "Uniformidade do passo — espaço máx. a 85 % do curso", "valor": "40 % do espaço livre nominal", "item": "5.1.5", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#espacamento"},
+    {"parametro": "Ø externo até 6 in — altura livre até 10 in / > 34 a 42 in", "valor": "±1/16 in (1,59 mm) / ±3/16 in (4,76 mm)", "item": "Tabela 3 (Ø externo)", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#diametro-externo"},
+    {"parametro": "Ø externo > 8 a 12 in — altura livre até 10 in", "valor": "±1/8 in (3,17 mm)", "item": "Tabela 3 (Ø externo)", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#diametro-externo"},
+    {"parametro": "Ø externo > 28 in (701 mm)", "valor": "±1/2 in", "item": "Tabela 3 (Ø externo)", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#diametro-externo"},
+    {"parametro": "Folga diametral mín. entre molas aninhadas", "valor": "1/8 in (3,17 mm)", "item": "Tabela 3, nota 1", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#diametro-externo"}
+   ],
+   "figuras": ["esquemas/mola-helicoidal-compressao-ensaios.svg"]
+  },
+  {
+   "titulo": "Cargas e tensões de ensaio",
+   "item": "5.1.7, 7.3",
+   "texto": "Capacidade sólida P = G·d⁴·F/(8·N·D³), com G = 11×10⁶ psi, F = curso livre-sólido e N = (altura sólida/d) − 1,5; tensão sólida não corrigida S = 8·P·D/(π·d³). Se S não passar do limite, a carga de ensaio é a que encosta todas as espiras, sem exceder 1,5 × P; acima do limite, a mola não é comprimida a bloco (dispensa altura sólida e deformação permanente). Esses limites são de ensaio, não de projeto.",
+   "valores": [
+    {"parametro": "Tensão sólida máx. para comprimir a bloco — aço carbono / liga", "valor": "100 000 psi (690 MPa) / 115 000 psi (795 MPa)", "item": "7.3.1"},
+    {"parametro": "Carga de ensaio máx.", "valor": "1,5 × capacidade sólida calculada", "item": "7.3.1"},
+    {"parametro": "Marcação estampada (fabricante, mês e ano) a partir de", "valor": "barra de 11/16 in (17,4 mm)", "item": "10.1", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#barra"}
+   ]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S1–S8",
+   "texto": "S1 pontas afinadas sem esmerilhar; S2 partículas magnéticas (E709; profundidade aceitável combinada); S3 jateamento com granalha (lâmina Almen C de 0,0938 in montada no lado interno de uma mola de ensaio; intensidade = flecha da lâmina); S4 acabamento superficial especial; S5 proteção anticorrosiva; S6 rigidez média entre 20 % e 60 % do curso (±10 % se ≥ 5 espiras); S7 tolerância na carga (entre 20 % e 80 % da capacidade, ≥ ±5 %), só dois parâmetros entre altura sólida, livre, rigidez e cargas a uma altura podem ser especificados; S8 ensaios extras.",
+   "valores": [
+    {"parametro": "Jateamento — intensidade / cobertura mín.", "valor": "0,006 in (0,15 mm) Almen C / 90 % visual", "item": "S3.2", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#almen"},
+    {"parametro": "Espessura da lâmina Almen C", "valor": "0,0938 in (2,38 mm)", "item": "S3, nota S1", "cota": "esquemas/mola-helicoidal-compressao-ensaios.svg#almen"},
+    {"parametro": "Tolerância de rigidez (≥ 5 espiras)", "valor": "±10 %", "item": "S6.1"}
+   ],
+   "figuras": ["esquemas/mola-helicoidal-compressao-ensaios.svg"]
+  }
+ ]
+}
