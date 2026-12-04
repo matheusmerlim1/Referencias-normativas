@@ -1,0 +1,264 @@
+{
+ "id": "ASME-B31.1",
+ "titulo": "ASME B31.1 (2012) — Tubulação de potência (Power Piping)",
+ "secoes": [
+  {
+   "titulo": "Escopo e tubulação externa de caldeira",
+   "item": "100.1",
+   "texto": "Código de tubulação de potência: centrais de geração elétrica, plantas industriais e institucionais, aquecimento geotérmico e sistemas distritais de aquecimento e resfriamento. Cobre projeto, materiais, fabricação, montagem, teste, inspeção, operação e manutenção, incluindo suportes. A tubulação externa de caldeira (BEP) começa na primeira junta soldada circunferencial, na face do primeiro flange ou na primeira rosca saindo da caldeira e vai até as válvulas exigidas no 122.1; esse trecho segue também a Seção I do BPVC (relatórios de dados, inspetor autorizado, carimbo).",
+   "valores": [
+    {"parametro": "BEP — caldeiras de vapor abrangidas", "valor": "geração de vapor acima de 100 kPa (15 psig)", "item": "100.1.2 (A)"},
+    {"parametro": "BEP — caldeiras de água quente de alta temperatura", "valor": "acima de 1 103 kPa (160 psig) e/ou acima de 120 °C (250 °F)", "item": "100.1.2 (A)"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-processo-tubo-diametros-parede.svg",
+    "esquemas/caldeira-aquotubular-montagem.svg"
+   ]
+  },
+  {
+   "titulo": "Condições de projeto",
+   "item": "101",
+   "texto": "O projeto usa a condição mais severa de pressão, temperatura e carregamento coincidentes — a que pede a maior espessura e a maior classe de flange. A pressão interna de projeto não pode ser menor que a máxima pressão de operação sustentada, somada a coluna estática. A temperatura de projeto é a do metal na condição sustentada máxima (em geral igual à do fluido). Entram também impacto (golpe de aríete), vento e sismo (não simultâneos), vibração, pesos (fluido, isolamento, neve/gelo, fluido de teste) e dilatação térmica.",
+   "valores": [
+    {"parametro": "Temperatura de metal a partir da qual se considera fluência acelerada na escolha da temperatura de projeto", "valor": "acima de 425 °C (800 °F)", "item": "101.3.2 (D)"}
+   ]
+  },
+  {
+   "titulo": "Variações ocasionais e limites de tensão",
+   "item": "102.2.4; 102.3",
+   "texto": "Pressão e temperatura podem passar do projeto por curtos períodos se a tensão circunferencial não exceder a admissível do Apêndice A pelos percentuais abaixo. Tensões longitudinais sustentadas (pressão + peso) ficam ≤ Sh; a faixa de tensões de deslocamento fica ≤ SA, com fator f que cai conforme o número de ciclos. No teste de pressão a tensão circunferencial e a soma das longitudinais ficam ≤ 90 % do escoamento na temperatura de teste.",
+   "valores": [
+    {"parametro": "Excursão ocasional — curta", "valor": "+15 % sobre a admissível, ≤ 8 h por vez e ≤ 800 h/ano", "item": "102.2.4 (A)"},
+    {"parametro": "Excursão ocasional — muito curta", "valor": "+20 % sobre a admissível, ≤ 1 h por vez e ≤ 80 h/ano", "item": "102.2.4 (B)"},
+    {"parametro": "Tensão admissível ao cisalhamento / ao esmagamento", "valor": "≤ 80 % / ≤ 160 % da admissível", "item": "102.3.1 (B)"},
+    {"parametro": "Faixa admissível de tensões de deslocamento", "valor": "SA = f·(1,25·Sc + 0,25·Sh); se Sh > SL, a diferença pode somar ao termo 0,25·Sh", "item": "102.3.2 (B), eqs. (1A)/(1B)"},
+    {"parametro": "Fator f — valor mínimo", "valor": "0,15 (acima de 10⁸ ciclos equivalentes)", "item": "102.3.2 (B)"},
+    {"parametro": "Teto de Sc e Sh p/ materiais com tração > 480 MPa (70 ksi)", "valor": "138 MPa (20 ksi), salvo justificativa", "item": "102.3.2, nota 2"},
+    {"parametro": "Teste de pressão — tensão circunferencial e soma das longitudinais", "valor": "≤ 90 % do escoamento (0,2 %) na temperatura de teste", "item": "102.3.3 (B)"}
+   ]
+  },
+  {
+   "titulo": "Sobre-espessuras e fatores de qualidade",
+   "item": "102.4",
+   "texto": "À espessura de pressão somam-se corrosão/erosão (critério do projetista), profundidade de rosca ou ranhura e reforço mecânico. Tubos com costura têm o fator de eficiência E já embutido nas tensões admissíveis; fundidos têm fator 0,80 embutido, que pode subir até 1,0 com exames adicionais (RT/UT e MT/PT) conforme a espessura. Na faixa de fluência, costura longitudinal soldada recebe o fator de redução W.",
+   "valores": [
+    {"parametro": "Sobre-espessura de rosca", "valor": "profundidade h da rosca (ASME B1.20.1)", "item": "102.4.2", "cota": "esquemas/tubulacao-processo-espessura-parede.svg#ranhura"},
+    {"parametro": "Tolerância de usinagem de ranhura não especificada", "valor": "0,40 mm (1/64 in) além da profundidade do corte", "item": "102.4.2", "cota": "esquemas/tubulacao-processo-espessura-parede.svg#ranhura"},
+    {"parametro": "Fator E — solda de topo em forno (contínua)", "valor": "0,60", "item": "Tabela 102.4.3"},
+    {"parametro": "Fator E — resistência elétrica (ERW)", "valor": "0,85 (não sobe com exame extra)", "item": "Tabela 102.4.3"},
+    {"parametro": "Fator E — solda por fusão sem exame adicional", "valor": "0,80 (simples, com metal de adição) a 0,90 (dupla)", "item": "Tabela 102.4.3"},
+    {"parametro": "Fator E — com 100 % de RT ou UT adicional", "valor": "1,00", "item": "Tabela 102.4.3"},
+    {"parametro": "Fator de qualidade de fundido embutido nas tabelas", "valor": "0,80", "item": "102.4.6 (A)"},
+    {"parametro": "Fundido de aço — limite entre as duas rotas de exame p/ fator 1,0", "valor": "espessura nominal do corpo 114 mm (4 1/2 in)", "item": "102.4.6 (B.1)/(B.2)", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Reparo de fundido > 114 mm que exige RT + MT/PT", "valor": "profundidade > 25 mm (1 in) ou > 20 % da seção, o menor", "item": "102.4.6 (B.2.4)", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "Fator W — aço carbono a 427 °C (800 °F)", "valor": "0,91 (acima: não permitido)", "item": "Tabela 102.4.7"},
+    {"parametro": "Fator W — CrMo a 538 °C (1 000 °F)", "valor": "0,82", "item": "Tabela 102.4.7"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-processo-espessura-parede.svg",
+    "esquemas/asme-ii-fundido.svg"
+   ]
+  },
+  {
+   "titulo": "Curvas de tubo",
+   "item": "102.4.5; 104.2.1; 129.1",
+   "texto": "A parede em qualquer ponto da curva acabada não pode ficar abaixo da espessura mínima de tubo reto. A Tabela 102.4.5 orienta quanto encomendar a mais para compensar o afinamento no extradorso, em função do raio; alternativamente calcula-se tm no intradorso e no extradorso com o fator I. Sem limite de ovalização definido no projeto, valem os limites de fabricação da PFI ES-24.",
+   "valores": [
+    {"parametro": "Espessura recomendada antes de curvar — raio ≥ 6 diâmetros", "valor": "1,06·tm", "item": "Tabela 102.4.5", "nota": "diâmetro = nominal do tubo (B36.10M/B36.19M); interpolação permitida"},
+    {"parametro": "Espessura recomendada antes de curvar — raio de 5 diâmetros", "valor": "1,08·tm", "item": "Tabela 102.4.5"},
+    {"parametro": "Espessura recomendada antes de curvar — raio de 4 diâmetros", "valor": "1,14·tm", "item": "Tabela 102.4.5"},
+    {"parametro": "Espessura recomendada antes de curvar — raio de 3 diâmetros", "valor": "1,25·tm", "item": "Tabela 102.4.5"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-processo-tubo-diametros-parede.svg"
+   ]
+  },
+  {
+   "titulo": "Espessura de tubo reto sob pressão interna",
+   "item": "104.1.2",
+   "texto": "Fora da faixa de fluência (ou tubo sem costura) a espessura mínima vem da fórmula com o coeficiente y, somando as sobre-espessuras A. Se o tubo é comprado pela espessura nominal, acrescenta-se a subtolerância de fabricação e escolhe-se a próxima espessura comercial. Tubo de aço roscado em vapor ou água quente mais severos precisa de parede mínima Schedule 80.",
+   "valores": [
+    {"parametro": "Espessura mínima", "valor": "tm = P·Do / [2·(S·E·W + P·y)] + A", "item": "104.1.2 (A), eq. (7)", "cota": "esquemas/tubulacao-processo-espessura-parede.svg#tm"},
+    {"parametro": "Pressão admissível p/ espessura dada", "valor": "P = 2·S·E·W·(tm − A) / [Do − 2·y·(tm − A)]", "item": "104.1.2 (A), eq. (9)"},
+    {"parametro": "Coeficiente y — aço ferrítico", "valor": "0,4 até 482 °C (900 °F); 0,5 a 510 °C; 0,7 a partir de 538 °C", "item": "Tabela 104.1.2 (A)"},
+    {"parametro": "Coeficiente y — aço austenítico", "valor": "0,4 até 566 °C; 0,5 a 593 °C; 0,7 a partir de 621 °C", "item": "Tabela 104.1.2 (A)"},
+    {"parametro": "Coeficiente y — ferro fundido e não ferrosos", "valor": "0", "item": "Tabela 104.1.2 (A), nota (a)"},
+    {"parametro": "Subtolerância de fabricação", "valor": "somar a tm a tolerância da especificação do tubo antes de escolher o schedule", "item": "104.1.2 (A.1.1)", "cota": "esquemas/tubulacao-processo-espessura-parede.svg#subtolerancia"},
+    {"parametro": "Tubo de aço roscado — vapor > 1 750 kPa (250 psi) ou água > 700 kPa (100 psi) a > 105 °C (220 °F)", "valor": "sem costura, tração ≥ 330 MPa (48 ksi) e no mínimo Schedule 80", "item": "104.1.2 (C.1)"},
+    {"parametro": "Tubo não ferroso de ponta lisa NPS ≥ 3/4 — parede mínima", "valor": "1,25 mm (0,049 in)", "item": "104.1.2 (C.3.2)", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Pressão externa", "valor": "procedimento UG-28 a UG-30 da Seção VIII Div. 1", "item": "104.1.3"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-processo-espessura-parede.svg"
+   ]
+  },
+  {
+   "titulo": "Derivações",
+   "item": "104.3.1",
+   "texto": "As regras de reforço valem para ramais cujo eixo cruza o do tronco com ângulo entre 45° e 90°; ângulos menores ou eixos que não se cruzam pedem projeto especial. A derivação pode ser por conexão (tê, lateral, cruzeta), por peça de saída soldada (luva/adaptador até NPS 3), por extrusão ou por solda direta do ramal, com reforço calculado quando a sobra de parede não basta.",
+   "valores": [
+    {"parametro": "Faixa de ângulo coberta pelas regras", "valor": "45° a 90° entre eixos do ramal e do tronco", "item": "104.3.1 (A)", "cota": "esquemas/tubulacao-processo-b31-3-desvio-angular.svg#desvio", "nota": "encaixe aproximado: o desenho mostra um desvio angular entre eixos"},
+    {"parametro": "Ramal soquete ou roscado direto no tronco", "valor": "ramal ≤ NPS 2 e ≤ 1/4 do tronco (o menor)", "item": "104.3.1 (B.4.1.1)/(B.4.2.1)"},
+    {"parametro": "Filete do ramal soquete soldado direto no tronco", "valor": "≥ 1,09 × espessura nominal do ramal", "item": "104.3.1 (B.4.1.4)", "cota": "esquemas/tubulacao-processo-b31-3-filetes-slip-on-socket.svg#Cx"},
+    {"parametro": "Engajamento mínimo de rosca do ramal", "valor": "6 fios (NPS 1/2–3/4); 7 (NPS 1–1 1/2); 8 (NPS 2)", "item": "104.3.1 (B.4.2.2)"},
+    {"parametro": "Luvas soldadas como saída de ramal", "valor": "até NPS 3", "item": "104.3.1 (B.2)"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-processo-b31-3-filetes-slip-on-socket.svg"
+   ]
+  },
+  {
+   "titulo": "Juntas roscadas, de compressão e uniões",
+   "item": "114; 115",
+   "texto": "Juntas roscadas ficam limitadas em pressão conforme o diâmetro; uniões seguem o mesmo limite. Conexões de tubo (tubing) flangeadas, sem flange e de compressão só para tubo pequeno.",
+   "valores": [
+    {"parametro": "Junta roscada — NPS 3 (maior permitido)", "valor": "≤ 2 750 kPa (400 psi)", "item": "Tabela 114.2.1"},
+    {"parametro": "Junta roscada — NPS 2", "valor": "≤ 4 150 kPa (600 psi)", "item": "Tabela 114.2.1"},
+    {"parametro": "Junta roscada — NPS 1", "valor": "≤ 8 300 kPa (1 200 psi)", "item": "Tabela 114.2.1"},
+    {"parametro": "Junta roscada — NPS 3/4 e menores", "valor": "≤ 10 350 kPa (1 500 psi)", "item": "Tabela 114.2.1"},
+    {"parametro": "Conexões flangeadas, sem flange e de compressão p/ tubing — Ø máximo", "valor": "50 mm (2 in)", "item": "115", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Uniões", "valor": "até NPS 3 (DN 80), dentro dos limites de 114.2.1", "item": "115"}
+   ],
+   "figuras": [
+    "esquemas/conexao-ferro-maleavel-roscada.svg",
+    "esquemas/uniao-roscada-ferro-maleavel.svg"
+   ]
+  },
+  {
+   "titulo": "Suportes — espaçamento e componentes",
+   "item": "121.5; 121.7",
+   "texto": "Sem cálculo de vão, a Tabela 121.5 sugere o espaçamento máximo entre suportes para trecho reto horizontal de tubo Standard ou mais pesado até 400 °C, admitindo flecha de 2,5 mm e tensão de flexão de 15,86 MPa (tubo isolado cheio d'água; para vapor/gás/ar, peso equivalente do tubo de aço). Cargas concentradas (válvulas, flanges) pedem cálculo. Tirantes roscados trabalham com 75 % da admissível na área da raiz da rosca. Molas seguem MSS SP-58 e devem indicar as posições quente e fria quando a linha passa de 120 °C.",
+   "valores": [
+    {"parametro": "Vão sugerido NPS 1 — água / vapor-gás-ar", "valor": "2,1 m (7 ft) / 2,7 m (9 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 2", "valor": "3,0 m (10 ft) / 4,0 m (13 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 3", "valor": "3,7 m (12 ft) / 4,6 m (15 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 4", "valor": "4,3 m (14 ft) / 5,2 m (17 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 6", "valor": "5,2 m (17 ft) / 6,4 m (21 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 8", "valor": "5,8 m (19 ft) / 7,3 m (24 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 12", "valor": "7,0 m (23 ft) / 9,1 m (30 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 16", "valor": "8,2 m (27 ft) / 10,7 m (35 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 20", "valor": "9,1 m (30 ft) / 11,9 m (39 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Vão sugerido NPS 24", "valor": "9,8 m (32 ft) / 12,8 m (42 ft)", "item": "Tabela 121.5", "cota": "esquemas/tubulacao-suportes-vaos.svg#vao"},
+    {"parametro": "Flecha admitida na base da tabela", "valor": "2,5 mm (0,1 in) entre suportes", "item": "Tabela 121.5, nota (c)", "cota": "esquemas/tubulacao-suportes-vaos.svg#flecha"},
+    {"parametro": "Tirante roscado — Ø mínimo p/ tubo até NPS 2", "valor": "9,5 mm (3/8 in)", "item": "121.7.2 (A)", "cota": "esquemas/tubulacao-suportes-vaos.svg#vergalhao"},
+    {"parametro": "Tirante roscado — Ø mínimo p/ tubo NPS 2 1/2 e maiores", "valor": "12,5 mm (1/2 in)", "item": "121.7.2 (A)", "cota": "esquemas/tubulacao-suportes-vaos.svg#vergalhao"},
+    {"parametro": "Corrente soldada como pendural — Ø da barra do elo", "valor": "≥ 5,0 mm (3/16 in), tensão de projeto ≤ 62 MPa (9 ksi)", "item": "121.7.2 (B)", "cota": "esquemas/tubulacao-suportes-vaos.svg#vergalhao", "nota": "encaixe aproximado: o desenho mostra o vergalhão/tirante, não o elo da corrente"},
+    {"parametro": "Ferro maleável (ASTM A47) em braçadeiras e peças de suporte", "valor": "até 230 °C (450 °F); não usar com impacto", "item": "121.7.2 (D)"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-suportes-vaos.svg"
+   ]
+  },
+  {
+   "titulo": "Preparação e alinhamento para solda",
+   "item": "127.3",
+   "texto": "Cortes a maçarico ou arco são aceitos se lisos e limpos; o chanfro pode seguir a B16.25 ou o que a EPS qualificar. Desalinhamento interno acima do limite se corrige usinando o lado saliente, sem baixar da espessura mínima, com transição suave. Em encaixe para solda (socket) o tubo vai ao fundo e recua um pouco antes de soldar.",
+   "valores": [
+    {"parametro": "Desalinhamento interno máximo", "valor": "2,0 mm (1/16 in), salvo outro valor no projeto", "item": "127.3 (C)", "cota": "esquemas/tubulacao-processo-b31-3-desalinhamento.svg#desalinhamento"},
+    {"parametro": "Transição ao usinar o desalinhamento", "valor": "≤ 30°", "item": "127.3 (C), Fig. 127.3", "cota": "esquemas/tubulacao-processo-b31-3-desalinhamento.svg#transicao"},
+    {"parametro": "Recuo do tubo no encaixe (socket) antes de soldar", "valor": "≈ 2,0 mm (1/16 in) do fundo", "item": "127.3 (E)", "cota": "esquemas/tubulacao-processo-b31-3-filetes-slip-on-socket.svg#folga-socket"},
+    {"parametro": "Folga diametral máxima soquete × tubo", "valor": "≤ 2,0 mm (0,080 in)", "item": "127.3 (E)", "cota": "esquemas/tubulacao-processo-b31-3-filetes-slip-on-socket.svg#folga-socket", "nota": "encaixe aproximado: a cota do desenho é a folga axial no fundo do soquete"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-processo-b31-3-desalinhamento.svg",
+    "esquemas/tubulacao-processo-b31-3-preparacao-topo.svg"
+   ]
+  },
+  {
+   "titulo": "Soldas de topo e de filete",
+   "item": "127.4",
+   "texto": "Solda de topo circunferencial é de penetração total. Entre peças de espessuras ou diâmetros diferentes, a ponta mais grossa fica dentro do envelope da Fig. 127.4.2 e a transição da solda não passa de 30°. Não se solda com chuva, neve ou vento forte sobre a junta. Reforço (sobremetal) limitado pela Tabela 127.4.2 conforme espessura e temperatura; mordedura e concavidade limitadas. Filetes de flange slip-on e de encaixe têm dimensões mínimas.",
+   "valores": [
+    {"parametro": "Transição da solda entre espessuras diferentes", "valor": "≤ 30°", "item": "127.4.2 (B.1)", "cota": "esquemas/tubulacao-processo-b16-25-envelope-transicao.svg#ext"},
+    {"parametro": "Espessura máxima na ponta do componente (envelope)", "valor": "maior entre tm + 3,8 mm (0,15 in) e 1,15·tm (compra por parede mínima) ou 1,10·tnom (por nominal)", "item": "Fig. 127.4.2, nota (3)", "cota": "esquemas/tubulacao-processo-b16-25-envelope-transicao.svg#tmax"},
+    {"parametro": "Ângulo entre a face da solda e a peça (junta que não é tubo-tubo)", "valor": "≥ 150°", "item": "127.4.2 (B.2)", "cota": "esquemas/tubulacao-processo-b16-25-envelope-transicao.svg#ext"},
+    {"parametro": "Concavidade externa em solda sem metal de adição", "valor": "≤ 1 mm (1/32 in) abaixo da superfície", "item": "127.4.2 (B.4)", "cota": "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg#concavidade"},
+    {"parametro": "Mordedura máxima", "valor": "1,0 mm (1/32 in), sem invadir a espessura mínima", "item": "127.4.2 (C.3)", "cota": "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg#mordedura"},
+    {"parametro": "Reforço máx. — base até 3,0 mm (1/8 in)", "valor": "2,0 mm acima de 400 °C; 2,5 mm de 175 a 400 °C; 5,0 mm abaixo de 175 °C", "item": "Tabela 127.4.2", "cota": "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg#reforco"},
+    {"parametro": "Reforço máx. — base > 3 até 5 mm", "valor": "2,0 / 3,0 / 5,0 mm (mesma ordem de temperaturas)", "item": "Tabela 127.4.2", "cota": "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg#reforco"},
+    {"parametro": "Reforço máx. — base > 5 até 13 mm", "valor": "2,0 / 4,0 / 5,0 mm", "item": "Tabela 127.4.2", "cota": "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg#reforco"},
+    {"parametro": "Reforço máx. — base > 13 até 25 mm", "valor": "2,5 / 5,0 / 5,0 mm", "item": "Tabela 127.4.2", "cota": "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg#reforco"},
+    {"parametro": "Reforço máx. — base > 25 até 50 mm", "valor": "3,0 / 6,0 / 6,0 mm", "item": "Tabela 127.4.2", "cota": "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg#reforco"},
+    {"parametro": "Reforço máx. — base > 50 mm", "valor": "4,0 mm acima de 400 °C; abaixo: maior entre 6 mm e 1/8 da largura da solda", "item": "Tabela 127.4.2", "cota": "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg#reforco"},
+    {"parametro": "Filete de flange slip-on/de encaixe (xmin)", "valor": "1,4·tn ou espessura do cubo, o menor", "item": "Fig. 127.4.4 (B)", "cota": "esquemas/tubulacao-processo-b31-3-filetes-slip-on-socket.svg#xmin"},
+    {"parametro": "Filete de componente de encaixe (não flange) — Cx mín.", "valor": "1,09·tn ou espessura da parede do soquete, o menor", "item": "Fig. 127.4.4 (C)", "cota": "esquemas/tubulacao-processo-b31-3-filetes-slip-on-socket.svg#Cx"},
+    {"parametro": "Ramal — tc (garganta mínima do filete de cobertura)", "valor": "menor entre 6,0 mm (1/4 in) e 0,7·tnb", "item": "127.4.8 (B)", "cota": "esquemas/tubulacao-processo-b31-3-filetes-slip-on-socket.svg#garganta", "nota": "encaixe aproximado: o desenho mostra a garganta do filete de flange/encaixe"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-processo-b16-25-envelope-transicao.svg",
+    "esquemas/tubulacao-processo-b31-3-imperfeicoes.svg",
+    "esquemas/tubulacao-processo-b31-3-filetes-slip-on-socket.svg"
+   ]
+  },
+  {
+   "titulo": "Preaquecimento",
+   "item": "131",
+   "texto": "Temperatura de preaquecimento verificada com lápis térmico, termopar ou similar antes e durante a solda. A espessura considerada é a maior das espessuras nominais na junta.",
+   "valores": [
+    {"parametro": "Preaquecimento mínimo geral", "valor": "10 °C (50 °F)", "item": "131.4"},
+    {"parametro": "P-No. 1 com C máx. > 0,30 % e junta > 25 mm (1 in)", "valor": "80 °C (175 °F)", "item": "131.4.2", "cota": "esquemas/solda-preaquecimento-medicao.svg#espessura-junta"},
+    {"parametro": "P-No. 3 com tração > 413,7 MPa ou junta > 13 mm (1/2 in)", "valor": "80 °C (175 °F)", "item": "131.4.3", "cota": "esquemas/solda-preaquecimento-medicao.svg#espessura-junta"},
+    {"parametro": "P-No. 4", "valor": "120 °C (250 °F)", "item": "131.4.4"},
+    {"parametro": "P-No. 5A/5B — tração > 413,7 MPa, ou Cr > 6 % com junta > 13 mm", "valor": "200 °C (400 °F); demais 5A/5B: 150 °C (300 °F)", "item": "131.4.5", "cota": "esquemas/solda-preaquecimento-medicao.svg#espessura-junta"},
+    {"parametro": "P-No. 6 / P-No. 15E", "valor": "200 °C (400 °F)", "item": "131.4.6; 131.4.9"},
+    {"parametro": "P-No. 9A / 9B", "valor": "120 °C (250 °F) / 150 °C (300 °F)", "item": "131.4.7"},
+    {"parametro": "P-No. 10I", "valor": "150 °C (300 °F), interpasse máx. 230 °C (450 °F)", "item": "131.4.8"}
+   ],
+   "figuras": [
+    "esquemas/solda-preaquecimento-medicao.svg"
+   ]
+  },
+  {
+   "titulo": "Tratamento térmico pós-soldagem (TTPS)",
+   "item": "132; Tabela 132",
+   "texto": "A EPS é qualificada com ou sem TTPS. O limite superior da faixa da Tabela 132 pode ser ultrapassado desde que não se atinja a temperatura crítica inferior. Entre P-Numbers diferentes vale o TTPS do material mais exigente. A espessura que governa é a menor entre a da solda e a da peça mais grossa.",
+   "valores": [
+    {"parametro": "P-No. 1 — faixa de temperatura", "valor": "600 a 650 °C (1 100 a 1 200 °F)", "item": "Tabela 132"},
+    {"parametro": "P-No. 1 — tempo de patamar", "valor": "1 h por 25 mm (mín. 15 min) até 50 mm; acima, 2 h + 15 min por 25 mm adicional", "item": "Tabela 132"},
+    {"parametro": "P-No. 1 — isento de TTPS", "valor": "espessura nominal ≤ 19,0 mm (3/4 in), com preaquecimento 95 °C se uma base passar de 25 mm", "item": "Tabela 132, nota (a)", "cota": "esquemas/solda-preaquecimento-medicao.svg#espessura-junta"},
+    {"parametro": "P-No. 1 de baixa temperabilidade — isento", "valor": "espessura > 19 até 38 mm, CE ≤ 0,50, preaquecimento 121 °C e passe ≤ 6 mm", "item": "Tabela 132, nota (b)", "cota": "esquemas/solda-preaquecimento-medicao.svg#espessura-junta"},
+    {"parametro": "Carbono equivalente (nota b)", "valor": "CE = C + (Mn + Si)/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15", "item": "Tabela 132, nota (b)"},
+    {"parametro": "P-No. 3 — isento de TTPS", "valor": "espessura ≤ 16,0 mm (5/8 in), C ≤ 0,25 % e preaquecimento 95 °C acima de 16 mm", "item": "Tabela 132 (P-No. 3), nota (a)", "cota": "esquemas/solda-preaquecimento-medicao.svg#espessura-junta"},
+    {"parametro": "Temperatura crítica inferior aproximada — aço carbono P-No. 1", "valor": "725 °C (1 340 °F)", "item": "Tabela 129.3.1"},
+    {"parametro": "Temperatura crítica inferior — 2 1/4Cr–1Mo (P-No. 5A)", "valor": "805 °C (1 480 °F)", "item": "Tabela 129.3.1"},
+    {"parametro": "Solda por descarga capacitiva sem TTPS", "valor": "energia ≤ 125 W·s (P-No. 1 a 5B e 15E)", "item": "132.3.3"}
+   ]
+  },
+  {
+   "titulo": "Exames não destrutivos",
+   "item": "136.4; Tabela 136.4",
+   "texto": "A Tabela 136.4 fixa o exame mínimo de soldas de pressão conforme a temperatura e a pressão de projeto; fora dela basta o visual. END de P-Nos. 3, 4, 5A, 5B e 15E é feito depois do TTPS. Visual pela Seção V Art. 9; MT Art. 7; PT Art. 6; RT Art. 2; UT Art. 4.",
+   "valores": [
+    {"parametro": "Topo — acima de 400 °C (750 °F), qualquer pressão", "valor": "RT ou UT acima de NPS 2; MT ou PT até NPS 2", "item": "Tabela 136.4"},
+    {"parametro": "Topo — 175 a 400 °C com pressão > 7 100 kPa (1 025 psig)", "valor": "RT ou UT acima de NPS 2 com parede > 19,0 mm (3/4 in)", "item": "Tabela 136.4", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Topo — demais condições", "valor": "visual em todos os diâmetros e espessuras", "item": "Tabela 136.4"},
+    {"parametro": "Derivação soldada — acima de 400 °C", "valor": "RT ou UT p/ ramal > NPS 4; MT ou PT p/ ramal ≤ NPS 4", "item": "Tabela 136.4"},
+    {"parametro": "Radiografia — penumbra geométrica que reprova", "valor": "acima de 2,0 mm (0,07 in)", "item": "136.4.5", "cota": "esquemas/end-radiografia.svg#objeto-filme", "nota": "a penumbra cresce com a distância objeto-filme e cai com a distância fonte-objeto"}
+   ],
+   "figuras": [
+    "esquemas/end-radiografia.svg",
+    "esquemas/end-ultrassom.svg"
+   ]
+  },
+  {
+   "titulo": "Testes de pressão",
+   "item": "137",
+   "texto": "Tubulação externa de caldeira tem teste hidrostático pela Seção I (PG-99), com o inspetor autorizado. As demais linhas têm teste hidrostático; o proprietário pode aceitar pneumático, espectrômetro de massa/halogênio ou teste em serviço inicial. Respiros nos pontos altos; equipamentos que não entram no teste ficam isolados; linhas abertas à atmosfera depois da última válvula dispensam teste.",
+   "valores": [
+    {"parametro": "Pressão hidrostática", "valor": "≥ 1,5 × pressão de projeto, sem exceder a de componentes não isolados nem o limite de 102.3.3 (B)", "item": "137.4.5"},
+    {"parametro": "Tempo mínimo na pressão de teste", "valor": "10 min, depois inspeção na pressão de projeto", "item": "137.4.5"},
+    {"parametro": "Pressão pneumática", "valor": "1,2 a 1,5 × pressão de projeto; subir até a metade e depois em degraus de ≈ 1/10", "item": "137.5.5"},
+    {"parametro": "Teste pneumático preliminar (busca de vazamento grosso)", "valor": "≤ 175 kPa (25 psig)", "item": "137.5.4"},
+    {"parametro": "Alívio recomendado durante o teste", "valor": "ajustado a 1 1/3 × pressão de teste", "item": "137.2.6"}
+   ],
+   "figuras": [
+    "esquemas/tubulacao-teste-pressao.svg"
+   ]
+  },
+  {
+   "titulo": "Operação e manutenção",
+   "item": "138–145",
+   "texto": "O Capítulo VII pede procedimentos escritos de operação e manutenção, avaliação de condição da tubulação crítica (CPS — linhas de alta energia), registros, inspeções de campo (walkdowns) dos suportes nas posições quente e fria e atenção aos mecanismos de degradação (fluência, fadiga térmica, corrosão-erosão por fluxo, grafitização)."
+  }
+ ]
+}

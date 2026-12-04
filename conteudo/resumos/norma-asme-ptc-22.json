@@ -1,0 +1,86 @@
+{
+ "id": "ASME-PTC-22",
+ "titulo": "ASME PTC 22 (2005) — Código de ensaio de desempenho de turbinas a gás",
+ "secoes": [
+  {
+   "titulo": "Objetivo e escopo",
+   "item": "1-1; 1-2",
+   "texto": "Regras para planejar, executar e relatar ensaios de desempenho térmico de turbinas a gás de ciclo aberto, corrigindo os resultados para as condições de referência especificadas. Resultados: potência corrigida, consumo específico de calor (heat rate) ou eficiência corrigidos e, opcionalmente, vazão, energia e temperatura de exaustão corrigidas (por balanço de energia). Vale para combustíveis gasosos ou líquidos, com injeção de água/vapor e tratamento do ar de entrada, inclusive em ciclo combinado. Ensaios podem ser absolutos ou comparativos (antes × depois de uma intervenção).",
+   "valores": [
+    {"parametro": "Fora do escopo", "valor": "turbinas cuja saída útil não é acionar gerador/carga; emissões e ruído; desempenho global de ciclo combinado/cogeração (ver PTC 46); componentes isolados; auxiliares", "item": "1-2.2"}
+   ],
+   "figuras": [
+    "esquemas/ensaio-desempenho-fronteira.svg",
+    "esquemas/turbina-gas.svg"
+   ]
+  },
+  {
+   "titulo": "Planejamento e fronteira de ensaio",
+   "item": "3-1",
+   "texto": "As partes acordam por escrito o plano: objetivo, fronteira de ensaio, medições, critérios de estabilidade, duração e número de corridas, curvas de correção, cálculo de incerteza e relatório. A fronteira de ensaio define quais correntes de energia que a cruzam precisam ser medidas (ar, combustível, potência, injeção, extração, auxiliares, exaustão).",
+   "valores": [
+    {"parametro": "Análise de incerteza", "valor": "obrigatória antes (planejamento) e depois do ensaio, pelo PTC 19.1", "item": "1-3; 3-6"}
+   ],
+   "figuras": [
+    "esquemas/ensaio-desempenho-fronteira.svg"
+   ]
+  },
+  {
+   "titulo": "Condução do ensaio",
+   "item": "3-3",
+   "texto": "Antes de começar, a turbina opera até estabilizar, com as leituras dentro dos desvios da Tabela 3-3.5. Recomenda-se ensaiar sem os sistemas de tratamento do ar de entrada (resfriadores evaporativos, chillers, nebulizadores) e corrigir por curvas. Depois de iniciada a corrida, ajustes só com acordo de todas as partes. Se uma variável passar do limite, a corrida é descartada.",
+   "valores": [
+    {"parametro": "Duração recomendada da corrida", "valor": "30 min (uma corrida ou média de várias, cada uma corrigida)", "item": "3-3.4"},
+    {"parametro": "Desvio-padrão máx. — potência elétrica, torque e vazão de combustível", "valor": "1,3 %", "item": "Tabela 3-3.5"},
+    {"parametro": "Desvio-padrão máx. — pressão barométrica e contrapressão de exaustão", "valor": "0,33 %", "item": "Tabela 3-3.5"},
+    {"parametro": "Desvio-padrão máx. — temperatura do ar de entrada", "valor": "0,72 °C (1,3 °F)", "item": "Tabela 3-3.5"},
+    {"parametro": "Desvio-padrão máx. — pressão do gás combustível e rotação", "valor": "0,65 %", "item": "Tabela 3-3.5"}
+   ]
+  },
+  {
+   "titulo": "Incertezas máximas das medições",
+   "item": "3-5; Tabela 4-1",
+   "texto": "Cada medição tem um limite de incerteza total (sistemática + aleatória) obrigatório. Se não for atendido, o ensaio não segue o Código.",
+   "valores": [
+    {"parametro": "Potência CA (RSS de TPs, TCs e medidores)", "valor": "0,25 %", "item": "Tabela 4-1"},
+    {"parametro": "Potência de auxiliares / CC / torque", "valor": "5 % / 0,5 % / 1,5 %", "item": "Tabela 4-1"},
+    {"parametro": "Rotação / tempo", "valor": "0,1 % / 0,05 %", "item": "Tabela 4-1"},
+    {"parametro": "Temperatura do ar de entrada", "valor": "0,6 °C (1 °F)", "item": "Tabela 4-1"},
+    {"parametro": "Pressão barométrica", "valor": "0,075 %", "item": "Tabela 4-1"},
+    {"parametro": "Umidade (bulbo úmido ou UR)", "valor": "1,1 °C (2 °F) ou 2 % UR", "item": "Tabela 4-1"},
+    {"parametro": "Vazões de injeção/extração (água, vapor, N2, resfriamento)", "valor": "2 %", "item": "Tabela 4-1"},
+    {"parametro": "Gás combustível — vazão por turbina medidora / fatores do orifício / % de constituintes", "valor": "0,5 % / 0,4 % / 0,33 %", "item": "Tabela 4-1"},
+    {"parametro": "Óleo combustível — vazão mássica / poder calorífico", "valor": "0,5 % / 0,4 %", "item": "Tabela 4-1"},
+    {"parametro": "Temperatura do combustível (calor sensível)", "valor": "2,8 °C (5 °F)", "item": "Tabela 4-1"},
+    {"parametro": "Perda de carga na entrada / na exaustão", "valor": "10 %", "item": "Tabela 4-1"},
+    {"parametro": "Temperatura de exaustão (média ponderada pela massa)", "valor": "5,6 °C (10 °F)", "item": "Tabela 4-1; 4-3.3"},
+    {"parametro": "Wattímetro do gerador", "valor": "incerteza sistemática ≤ 0,1 % da leitura, amostragem ≥ 1 por minuto", "item": "4-6.4.1"}
+   ]
+  },
+  {
+   "titulo": "Instrumentação de pressão e temperatura",
+   "item": "4-2; 4-3",
+   "texto": "Transmissores eletrônicos, preferencialmente redundantes, compensados em temperatura e instalados na mesma posição da calibração. Barômetros redundantes ao ar livre, na cota do eixo da turbina. Pressão estática em duto é a média de quatro tomadas no mesmo plano, lidas separadamente. Temperatura do ar de entrada por RTD ou termistor (termopar não, pelo sinal pequeno); temperatura de exaustão como média ponderada pela massa, com pontos suficientes para a incerteza exigida.",
+   "valores": [
+    {"parametro": "Manômetro de coluna (U ou perna única) — furo interno", "valor": "≥ 7,94 mm (5/16 in)", "item": "4-2.3", "cota": "esquemas/ensaio-desempenho-fronteira.svg#furo-manometro"},
+    {"parametro": "Manômetro elástico (Bourdon)", "valor": "só acima de 1,38 bar (20 psig), calibrado com peso morto antes e depois", "item": "4-2.4"},
+    {"parametro": "Temperatura do manômetro elástico na calibração", "valor": "até 11 °C (20 °F) da média do ensaio", "item": "4-2.4"},
+    {"parametro": "Pressão estática em duto", "valor": "média de 4 tomadas igualmente espaçadas no mesmo plano", "item": "4-2.7", "cota": "esquemas/ensaio-desempenho-fronteira.svg#tomadas-estaticas"},
+    {"parametro": "Correção de velocidade na temperatura", "valor": "aplicar quando passar de 0,6 °C (1 °F)", "item": "4-3.1"}
+   ],
+   "figuras": [
+    "esquemas/ensaio-desempenho-fronteira.svg"
+   ]
+  },
+  {
+   "titulo": "Combustível e cálculos",
+   "item": "4-4; 5",
+   "texto": "Gás: vazão por orifício ou medidor de turbina (ou outro que atenda à incerteza) e composição por cromatografia (ASTM D1945), da qual saem poder calorífico, massa molar e compressibilidade. Óleo: vazão mássica e poder calorífico por ASTM D4809. Os resultados medidos são levados às condições de referência por correções aditivas e multiplicativas fornecidas pelo fabricante (temperatura, pressão e umidade do ar, perdas de carga, rotação, combustível, injeção, fator de potência)."
+  },
+  {
+   "titulo": "Ensaios comparativos",
+   "item": "1-3.4; 7-4",
+   "texto": "Quando interessa a diferença de desempenho (por exemplo antes e depois de uma revisão), muitas incertezas sistemáticas se cancelam se os mesmos instrumentos ficam no lugar; a viabilidade depende da incerteza comparada ao ganho esperado."
+  }
+ ]
+}

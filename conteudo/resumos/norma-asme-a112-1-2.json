@@ -1,0 +1,56 @@
+{
+ "id": "ASME-A112.1.2",
+ "titulo": "ASME A112.1.2 (1991) — Separação atmosférica (air gap) em instalações hidrossanitárias",
+ "secoes": [
+  {
+   "titulo": "Objetivo e definições",
+   "item": "1; 2",
+   "texto": "Fixa a separação atmosférica mínima entre a saída de água potável e o nível de transbordamento do aparelho que ela abastece, para impedir o refluxo por retrossifonagem. Air gap é a distância vertical livre, pelo ar, entre o ponto mais baixo da saída de alimentação e a borda de transbordamento. A abertura efetiva é a menor seção da saída (orifício de controle, bica ou tubo de alimentação), expressa como diâmetro de círculo equivalente.",
+   "valores": [
+    {"parametro": "Air gap mínimo — regra geral", "valor": "2 × diâmetro da abertura efetiva, sem ficar abaixo da Tabela 1", "item": "3; Tabela 1", "cota": "esquemas/separacao-atmosferica-air-gap.svg#air-gap"},
+    {"parametro": "Abertura efetiva (d)", "valor": "menor seção entre orifício de controle, bica e tubo de alimentação", "item": "2", "cota": "esquemas/separacao-atmosferica-air-gap.svg#abertura-efetiva"}
+   ],
+   "figuras": [
+    "esquemas/separacao-atmosferica-air-gap.svg"
+   ]
+  },
+  {
+   "titulo": "Air gap mínimo por aparelho",
+   "item": "Tabela 1",
+   "texto": "A tabela dá dois valores: longe de paredes e perto de parede. Quanto maior a abertura efetiva, maior o afastamento exigido.",
+   "valores": [
+    {"parametro": "Lavatório (abertura efetiva até 1/2) — longe / perto de parede", "valor": "1,0 in (25 mm) / 1,5 in (38 mm)", "item": "Tabela 1", "cota": "esquemas/separacao-atmosferica-air-gap.svg#air-gap"},
+    {"parametro": "Pia, tanque de lavar e torneira de banheira tipo pescoço de ganso (abertura até 3/4) — longe / perto", "valor": "1,5 in (38 mm) / 2,25 in (57 mm)", "item": "Tabela 1", "cota": "esquemas/separacao-atmosferica-air-gap.svg#air-gap"},
+    {"parametro": "Enchimento de banheira sobre a borda (abertura até 1) — longe / perto", "valor": "2,0 in (51 mm) / 3,0 in (76 mm)", "item": "Tabela 1", "cota": "esquemas/separacao-atmosferica-air-gap.svg#air-gap"},
+    {"parametro": "Abertura efetiva maior que 1 polegada — longe / perto", "valor": "2 × d / 3 × d", "item": "Tabela 1", "cota": "esquemas/separacao-atmosferica-air-gap.svg#air-gap"}
+   ],
+   "figuras": [
+    "esquemas/separacao-atmosferica-air-gap.svg"
+   ]
+  },
+  {
+   "titulo": "Efeito das paredes",
+   "item": "3",
+   "texto": "Paredes laterais próximas da bica reduzem a eficácia da separação. Uma parede ou duas paredes que se cruzam não precisam ser consideradas quando estão afastadas o bastante. Com três ou mais paredes o efeito não é conhecido, e o air gap passa a ser medido a partir do topo das paredes.",
+   "valores": [
+    {"parametro": "Parede única não interfere se afastada da bica mais que", "valor": "3 × d", "item": "3", "cota": "esquemas/separacao-atmosferica-air-gap.svg#parede-lateral"},
+    {"parametro": "Duas paredes que se cruzam não interferem se afastadas mais que", "valor": "4 × d", "item": "3", "cota": "esquemas/separacao-atmosferica-air-gap.svg#parede-lateral"}
+   ],
+   "figuras": [
+    "esquemas/separacao-atmosferica-air-gap.svg"
+   ]
+  },
+  {
+   "titulo": "Bebedouros e caixas de descarga",
+   "item": "3",
+   "texto": "O bocal do bebedouro tem de ficar acima da borda de transbordamento da cuba. Para bocais maiores, a altura cresce na proporção do diâmetro. A guarnição da caixa de descarga segue a A112.19.5 e a ASSE 1002.",
+   "valores": [
+    {"parametro": "Bocal com orifício até 7/16 (área 0,150 in²) — borda inferior acima da borda de transbordamento", "valor": "≥ 3/4 in (19 mm)", "item": "3", "cota": "esquemas/separacao-atmosferica-air-gap.svg#bocal-bebedouro"},
+    {"parametro": "Bocal maior — altura proporcional", "valor": "H = 0,75 × d / 0,440", "item": "3", "cota": "esquemas/separacao-atmosferica-air-gap.svg#bocal-bebedouro", "nota": "Fórmula embaralhada no OCR da cópia escaneada — conferir."}
+   ],
+   "figuras": [
+    "esquemas/separacao-atmosferica-air-gap.svg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500" role="img" aria-label="Verificação e validação de modelo computacional — fluxo modelagem e experimento, refinamento de malha e hierarquia">
+<title>Verificação e validação (V&amp;V) de modelo computacional de mecânica dos sólidos (esquema ilustrativo)</title>
+<style>
+  .w{fill:#fff;stroke:#666;stroke-width:1.6}
+  .s{fill:#8c8c8c;fill-opacity:.2;stroke:#666;stroke-width:1.6}
+  .v{fill:#2c6fbb;fill-opacity:.12;stroke:#2c6fbb;stroke-width:1.6}
+  .d{fill:none;stroke:#666;stroke-width:1.3}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .q{fill:none;stroke:#b03a2e;stroke-width:2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:12.5px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">V&amp;V de modelo computacional — do uso pretendido ao modelo validado</text>
+
+<rect class="w" x="250" y="50" width="220" height="36"/><text class="m b" x="360" y="73">uso pretendido + realidade</text>
+<rect class="w" x="250" y="110" width="220" height="36"/><text class="m" x="360" y="133">modelo conceitual</text>
+<line class="d" x1="360" y1="86" x2="360" y2="108" marker-end="url(#a)"/>
+<!-- ramo modelagem -->
+<rect class="w" x="60" y="175" width="210" height="36"/><text class="m" x="165" y="198">modelo matemático</text>
+<rect class="w" x="60" y="235" width="210" height="36"/><text class="m" x="165" y="258">modelo computacional</text>
+<rect class="v" x="60" y="295" width="210" height="50"/><text class="m b" x="165" y="316">verificação</text><text class="m n" x="165" y="334">código + cálculo (erro numérico)</text>
+<rect class="w" x="60" y="370" width="210" height="36"/><text class="m" x="165" y="393">resultados simulados ± incerteza</text>
+<path class="d" d="M300,146 L165,173" marker-end="url(#a)"/><line class="d" x1="165" y1="211" x2="165" y2="233" marker-end="url(#a)"/><line class="d" x1="165" y1="271" x2="165" y2="293" marker-end="url(#a)"/><line class="d" x1="165" y1="345" x2="165" y2="368" marker-end="url(#a)"/>
+<!-- ramo experimental -->
+<rect class="w" x="450" y="175" width="210" height="36"/><text class="m" x="555" y="198">projeto do experimento</text>
+<rect class="w" x="450" y="235" width="210" height="36"/><text class="m" x="555" y="258">condições iniciais e contorno</text>
+<rect class="w" x="450" y="295" width="210" height="50"/><text class="m" x="555" y="316">medições das respostas</text><text class="m n" x="555" y="334">(e incerteza experimental)</text>
+<rect class="w" x="450" y="370" width="210" height="36"/><text class="m" x="555" y="393">resultados experimentais</text>
+<path class="d" d="M420,146 L555,173" marker-end="url(#a)"/><line class="d" x1="555" y1="211" x2="555" y2="233" marker-end="url(#a)"/><line class="d" x1="555" y1="271" x2="555" y2="293" marker-end="url(#a)"/><line class="d" x1="555" y1="345" x2="555" y2="368" marker-end="url(#a)"/>
+<!-- validação -->
+<rect class="v" x="250" y="430" width="220" height="40"/><text class="m b" x="360" y="448">validação</text><text class="m n" x="360" y="464">exatidão atende ao requisito?</text>
+<path class="d" d="M165,406 L300,428" marker-end="url(#a)"/><path class="d" d="M555,406 L420,428" marker-end="url(#a)"/>
+<path class="q" d="M250,450 L20,450 L20,128 L248,128" marker-end="url(#a)"/><text class="n" x="26" y="440">não: revisar modelo</text>
+<line class="d" x1="470" y1="450" x2="600" y2="450" marker-end="url(#a)"/><text class="n" x="606" y="455">sim: modelo validado</text>
+
+<!-- gráfico refinamento de malha -->
+<text class="b" x="720" y="62">verificação do cálculo — refinamento de malha</text>
+<line class="d" x1="740" y1="230" x2="1060" y2="230" marker-end="url(#a)"/><line class="d" x1="740" y1="230" x2="740" y2="80" marker-end="url(#a)"/>
+<text class="n" x="900" y="252">tamanho do elemento h →</text><text class="n" x="748" y="92">resposta</text>
+<path class="q" d="M760,120 Q860,124 930,150 T1040,212"/>
+<circle cx="1030" cy="206" r="4" fill="#333"/><circle cx="930" cy="150" r="4" fill="#333"/><circle cx="860" cy="128" r="4" fill="#333"/>
+<line class="e" x1="740" y1="118" x2="1040" y2="118" stroke-dasharray="6 4"/><text class="n" x="870" y="110">valor extrapolado (h → 0)</text>
+
+<!-- hierarquia -->
+<text class="b" x="720" y="292">hierarquia de validação (de baixo para cima)</text>
+<polygon class="s" points="900,310 1040,470 760,470"/>
+<line class="e" x1="865" y1="350" x2="935" y2="350"/><line class="e" x1="830" y1="390" x2="970" y2="390"/><line class="e" x1="795" y1="430" x2="1005" y2="430"/>
+<text class="n m" x="900" y="343">sistema</text><text class="n m" x="900" y="380">subsistema</text><text class="n m" x="900" y="420">componente</text><text class="n m" x="900" y="460">ensaio de material / unitário</text>
+
+<text class="n" x="20" y="494">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

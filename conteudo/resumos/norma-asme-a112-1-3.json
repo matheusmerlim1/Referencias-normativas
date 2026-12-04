@@ -1,0 +1,63 @@
+{
+ "id": "ASME-A112.1.3",
+ "titulo": "ASME A112.1.3 (2000) — Dispositivos de separação atmosférica (air gap fittings)",
+ "secoes": [
+  {
+   "titulo": "Objetivo e escopo",
+   "item": "1",
+   "texto": "Requisitos de ensaio e marcação para dispositivos que trazem a separação atmosférica incorporada (com respiro aberto para o ar), usados com aparelhos sanitários, equipamentos e acessórios. Os dispositivos não podem ter peças de retenção (check) para cumprir a função.",
+   "figuras": [
+    "esquemas/separacao-atmosferica-air-gap.svg"
+   ]
+  },
+  {
+   "titulo": "Ensaio de nível crítico",
+   "item": "4.1",
+   "texto": "O dispositivo é submerso e submetido a vácuo; mede-se o nível da água em que não há refluxo pelo respiro. A marca de nível crítico (CL) do fabricante tem de estar nesse nível ou abaixo.",
+   "valores": [
+    {"parametro": "Tempo de submersão", "valor": "≥ 1 min", "item": "4.1"},
+    {"parametro": "Vácuo de ensaio", "valor": "25 inHg (85 kPa)", "item": "4.1"},
+    {"parametro": "Nível da água no ensaio — abaixo do respiro", "valor": "≤ 0,12 in (3 mm)", "item": "4.1", "cota": "esquemas/separacao-atmosferica-air-gap.svg#nivel-critico", "nota": "OCR da cópia escaneada — conferir"},
+    {"parametro": "Marca CL do fabricante", "valor": "no nível crítico ou abaixo dele", "item": "4.1; 6", "cota": "esquemas/separacao-atmosferica-air-gap.svg#nivel-critico"}
+   ],
+   "figuras": [
+    "esquemas/separacao-atmosferica-air-gap.svg"
+   ]
+  },
+  {
+   "titulo": "Retrossifonagem e contrapressão",
+   "item": "4.2; 4.3",
+   "texto": "Com vácuo mantido e depois em ciclos rápidos, verifica-se que nenhuma água volta pela entrada. Na contrapressão, água acima da marca CL reprova o dispositivo.",
+   "valores": [
+    {"parametro": "Vácuo mantido", "valor": "25 inHg por 5 min; depois ciclos 0 → 25 → 0 inHg", "item": "4.2"},
+    {"parametro": "Abertura da válvula no surto", "valor": "de fechada a aberta em 2 s", "item": "4.2"},
+    {"parametro": "Distância do vacuômetro ao respiro", "valor": "≤ 19,7 in (0,5 m), dos quais ≤ 9,8 in (0,25 m) na vertical", "item": "4.2", "cota": "esquemas/separacao-atmosferica-air-gap.svg#tomada-vacuo"},
+    {"parametro": "Área do conduto de ensaio", "valor": "≥ 0,20 in² (130 mm²)", "item": "4.2"},
+    {"parametro": "Contrapressão — duração", "valor": "≥ 20 s", "item": "4.3"}
+   ],
+   "figuras": [
+    "esquemas/separacao-atmosferica-air-gap.svg"
+   ]
+  },
+  {
+   "titulo": "Vazões de ensaio",
+   "item": "4.4",
+   "texto": "A vazão é aumentada em passos que dependem da vazão nominal do dispositivo.",
+   "valores": [
+    {"parametro": "Incremento — vazão < 1 gpm", "valor": "0,031 gpm", "item": "4.4", "nota": "OCR da cópia escaneada — conferir"},
+    {"parametro": "Incremento — 1 a 10 gpm", "valor": "0,5 gpm", "item": "4.4"},
+    {"parametro": "Incremento — 10 a 20 gpm", "valor": "2 gpm", "item": "4.4"},
+    {"parametro": "Incremento — acima de 20 gpm", "valor": "5 gpm", "item": "4.4"}
+   ]
+  },
+  {
+   "titulo": "Materiais e marcação",
+   "item": "5; 6",
+   "texto": "Materiais em contato com água potável atendem à NSF 61. Marcação: fabricante, modelo, marca CL e indicação de entrada e saída.",
+   "valores": [
+    {"parametro": "Chumbo na solda", "valor": "≤ 0,2 %", "item": "5"},
+    {"parametro": "Chumbo nas ligas", "valor": "≤ 8 %", "item": "5"}
+   ]
+  }
+ ]
+}

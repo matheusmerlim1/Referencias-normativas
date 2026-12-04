@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="1000" height="450" role="img" aria-label="Empilhadeira — painel do operador com símbolos de comandos e cores de alerta">
+<title>Empilhadeira — símbolos em comandos e indicadores do operador (esquema ilustrativo)</title>
+<style>
+  .w{fill:#fff;stroke:#666;stroke-width:1.6}
+  .k{fill:#3a3a3a;stroke:#222;stroke-width:1.5}
+  .i{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .d{fill:none;stroke:#666;stroke-width:1.3}
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:12.5px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Empilhadeira — símbolos nos comandos e indicadores (claro sobre fundo escuro)</text>
+
+<!-- alavancas com símbolos -->
+<text class="b" x="30" y="70">alavancas hidráulicas: mover a alavanca para o símbolo aciona a função</text>
+<g transform="translate(60,90)">
+ <rect class="k" x="0" y="0" width="70" height="70" rx="6"/><path class="i" d="M20,55 L20,20 M20,55 L52,55 M35,40 L35,15 M28,22 L35,13 L42,22"/>
+ <rect class="k" x="0" y="160" width="70" height="70" rx="6"/><path class="i" d="M20,215 L20,180 M20,215 L52,215 M35,170 L35,195 M28,188 L35,197 L42,188"/>
+ <rect class="s" x="30" y="80" width="10" height="70"/><circle class="s" cx="35" cy="115" r="12"/>
+ <text class="n m" x="35" y="250">elevar / baixar garfos</text>
+</g>
+<g transform="translate(240,90)">
+ <rect class="k" x="0" y="0" width="70" height="70" rx="6"/><path class="i" d="M30,58 L22,20 M30,58 L58,58 M50,30 A20,20 0 0 0 36,18 M36,18 L44,14 M36,18 L40,26"/>
+ <rect class="k" x="0" y="160" width="70" height="70" rx="6"/><path class="i" d="M30,218 L38,180 M30,218 L58,218 M18,190 A20,20 0 0 1 32,176 M32,176 L24,172 M32,176 L28,184"/>
+ <rect class="s" x="30" y="80" width="10" height="70"/><circle class="s" cx="35" cy="115" r="12"/>
+ <text class="n m" x="35" y="250">inclinar torre</text>
+</g>
+<g transform="translate(420,90)">
+ <rect class="k" x="0" y="0" width="70" height="70" rx="6"/><path class="i" d="M14,35 L32,22 L32,48 Z M40,25 Q48,35 40,45 M48,18 Q60,35 48,52"/>
+ <text class="n m" x="35" y="90">buzina</text>
+ <rect class="k" x="0" y="120" width="70" height="70" rx="6"/><circle class="i" cx="35" cy="155" r="22"/><path class="i" d="M29,167 L29,143 L38,143 Q45,143 45,150 Q45,157 38,157 L29,157"/>
+ <text class="n m" x="35" y="210">freio de estacionamento</text>
+</g>
+
+<!-- indicadores e cores -->
+<text class="b" x="600" y="70">indicadores — cor conforme a gravidade</text>
+<g transform="translate(610,95)">
+ <circle cx="25" cy="25" r="22" fill="#c0392b" stroke="#222"/><text x="60" y="22" class="n b">vermelho</text><text x="60" y="40" class="n">falha grave / perigo — ação imediata</text>
+ <circle cx="25" cy="90" r="22" fill="#e1a400" stroke="#222"/><text x="60" y="87" class="n b">amarelo / âmbar</text><text x="60" y="105" class="n">fora do limite normal — atenção</text>
+ <circle cx="25" cy="155" r="22" fill="#27ae60" stroke="#222"/><text x="60" y="152" class="n b">verde</text><text x="60" y="170" class="n">funcionamento normal / ligado</text>
+ <circle cx="25" cy="220" r="22" fill="#2c6fbb" stroke="#222"/><text x="60" y="217" class="n b">azul</text><text x="60" y="235" class="n">farol alto e funções específicas</text>
+</g>
+<text class="n" x="30" y="380">Símbolos montados por blocos (máquina, garfo, setas); vista lateral = máquina andando da direita para a esquerda;</text>
+<text class="n" x="30" y="398">vista de cima = máquina andando de baixo para cima; símbolo junto ao comando, na orientação padronizada.</text>
+<text class="n" x="20" y="440">Esquema ilustrativo (não é desenho da norma; ícones genéricos) — sem escala.</text>
+</svg>

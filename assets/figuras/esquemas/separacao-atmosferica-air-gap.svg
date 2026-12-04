@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" width="1100" height="480" role="img" aria-label="Separação atmosférica (air gap) — bica sobre aparelho, parede próxima, bocal de bebedouro e dispositivo com respiro e marca de nível crítico">
+<title>Separação atmosférica (air gap) em instalações hidrossanitárias (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .w{fill:#fff;stroke:#666;stroke-width:1.8}
+  .h{fill:#8c8c8c;fill-opacity:.55;stroke:#666;stroke-width:1}
+  .d{fill:none;stroke:#666;stroke-width:1.3}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .r{fill:none;stroke:#2c6fbb;stroke-width:1.6;stroke-dasharray:8 5}
+  .q{fill:#2c6fbb;fill-opacity:.35;stroke:none}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Separação atmosférica (air gap) — a saída de água fica acima do nível de transbordamento</text>
+
+<!-- parede e aparelho -->
+<rect class="h" x="40" y="70" width="20" height="320"/>
+<text class="n" x="66" y="384">parede</text>
+<path class="w" d="M140,250 L165,360 L415,360 L440,250"/>
+<rect class="q" x="152" y="300" width="276" height="58"/>
+<line class="r" x1="110" y1="250" x2="480" y2="250"/>
+<text class="n" x="300" y="274" style="fill:#2c6fbb">borda de transbordamento</text>
+<!-- bica -->
+<path class="s" d="M60,124 L290,124 L290,170 L268,170 L268,138 L60,138 Z"/>
+<text class="n" x="120" y="152">bica / torneira</text>
+<g id="cota-air-gap" class="cota"><line class="e" x1="292" y1="170" x2="340" y2="170"/><line class="d" x1="330" y1="172" x2="330" y2="248" marker-start="url(#a)" marker-end="url(#a)"/><text x="338" y="208">air gap</text><text class="n" x="338" y="226">(vertical)</text></g>
+<g id="cota-abertura-efetiva" class="cota"><line class="e" x1="268" y1="172" x2="268" y2="196"/><line class="e" x1="290" y1="172" x2="290" y2="196"/><line class="d" x1="240" y1="190" x2="266" y2="190" marker-end="url(#a)"/><line class="d" x1="314" y1="190" x2="292" y2="190" marker-end="url(#a)"/><text x="130" y="218">d — abertura efetiva</text></g>
+<g id="cota-parede-lateral" class="cota"><line class="e" x1="279" y1="118" x2="279" y2="96"/><line class="d" x1="62" y1="102" x2="277" y2="102" marker-start="url(#a)" marker-end="url(#a)"/><text x="100" y="94">distância da bica à parede</text></g>
+
+<!-- bebedouro -->
+<text class="n b" x="520" y="110">bebedouro</text>
+<path class="w" d="M520,330 L545,400 L695,400 L720,330"/>
+<line class="r" x1="505" y1="330" x2="735" y2="330"/>
+<path class="s" d="M590,400 L590,300 L612,286 L622,296 L604,308 L604,400 Z"/>
+<g id="cota-bocal-bebedouro" class="cota"><line class="e" x1="622" y1="290" x2="672" y2="290"/><line class="d" x1="664" y1="292" x2="664" y2="328" marker-start="url(#a)" marker-end="url(#a)"/><text x="560" y="268">bocal acima da borda</text></g>
+
+<!-- dispositivo air gap com respiro -->
+<text class="n b" x="790" y="56">dispositivo air gap (ensaio)</text>
+<path class="s" d="M860,110 L940,110 L940,222 L860,222 Z"/>
+<path class="s" d="M860,262 L940,262 L940,360 L860,360 Z"/>
+<text class="n" x="950" y="248">respiro</text>
+<rect class="q" x="862" y="290" width="76" height="68"/>
+<line class="d" x1="900" y1="68" x2="900" y2="108" marker-end="url(#a)"/><text class="n" x="908" y="90">entrada</text>
+<line class="d" x1="900" y1="362" x2="900" y2="410"/>
+<line class="r" x1="840" y1="282" x2="960" y2="282"/>
+<g id="cota-nivel-critico" class="cota"><line class="e" x1="940" y1="262" x2="1000" y2="262"/><line class="e" x1="960" y1="282" x2="1000" y2="282"/><line class="d" x1="992" y1="264" x2="992" y2="280" marker-start="url(#a)" marker-end="url(#a)"/><text x="1000" y="290">marca CL</text><text class="n" x="1000" y="306">(nível crítico)</text></g>
+<circle class="w" cx="1040" cy="410" r="16"/><text class="n m" x="1040" y="384">vacuômetro</text>
+<line class="d" x1="900" y1="410" x2="1024" y2="410"/>
+<g id="cota-tomada-vacuo" class="cota"><line class="d" x1="902" y1="436" x2="1022" y2="436" marker-start="url(#a)" marker-end="url(#a)"/><text x="790" y="440">tomada</text></g>
+
+<text class="n" x="20" y="470">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

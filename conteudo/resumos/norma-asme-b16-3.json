@@ -1,0 +1,102 @@
+{
+ "id": "ASME-B16.3",
+ "titulo": "ASME B16.3 (2011) — Conexões roscadas de ferro maleável, Classes 150 e 300",
+ "secoes": [
+  {
+   "titulo": "Escopo e materiais",
+   "item": "1; 2; 5",
+   "texto": "Cotovelos, tês, cruzetas, laterais, luvas, tampões, curvas de retorno e conexões de rua em ferro maleável roscado, Classes 150 e 300: classes de pressão-temperatura, designação de reduções, marcação, material, dimensões, tolerâncias, roscas e revestimento. Unidades SI são primárias; as tabelas em polegadas ficam no Apêndice I e os dois sistemas não se misturam. Bujões, buchas e contraporcas estão na B16.14.",
+   "valores": [
+    {"parametro": "Material das peças fundidas", "valor": "ferro maleável ASTM A197", "item": "5"},
+    {"parametro": "Luvas e tampões Classe 150 NPS 1/8 a 3/8 em barra de aço", "valor": "escoamento mínimo 30 ksi (≈ 207 MPa)", "item": "5"}
+   ],
+   "figuras": [
+    "esquemas/conexao-ferro-maleavel-roscada.svg"
+   ]
+  },
+  {
+   "titulo": "Classes de pressão-temperatura",
+   "item": "2.7; Tabela 1",
+   "texto": "As pressões admissíveis independem do fluido e valem para a temperatura do material; interpolação linear entre temperaturas. A Classe 300 tem valores por faixa de diâmetro.",
+   "valores": [
+    {"parametro": "Classe 150 — de −29 a 66 °C", "valor": "20,7 bar", "item": "Tabela 1"},
+    {"parametro": "Classe 150 — a 175 °C", "valor": "10,5 bar (vapor saturado a 10,3 bar até 186 °C)", "item": "Tabela 1, nota (1)"},
+    {"parametro": "Classe 300 NPS 1/4–1 — de −29 a 66 °C", "valor": "137,9 bar", "item": "Tabela 1"},
+    {"parametro": "Classe 300 NPS 1 1/4–2 — de −29 a 66 °C", "valor": "103,4 bar", "item": "Tabela 1"},
+    {"parametro": "Classe 300 NPS 2 1/2–3 — de −29 a 66 °C", "valor": "69,0 bar", "item": "Tabela 1"},
+    {"parametro": "Classe 300 — a 288 °C (todas as faixas)", "valor": "20,7 bar", "item": "Tabela 1"},
+    {"parametro": "Cotovelo de rua Classe 300", "valor": "não recomendado acima de 600 psi (≈ 41 bar)", "item": "2.7 (d)"}
+   ]
+  },
+  {
+   "titulo": "Marcação e designação de reduções",
+   "item": "2.8; 4",
+   "texto": "Em tês, cruzetas e laterais reduzidos cita-se primeiro a maior boca do corrimento, depois a oposta e por fim a saída lateral (na cruzeta, a maior lateral e depois a oposta). Classe 150 leva só o fabricante; Classe 300 leva fabricante, '300', 'MI' e o tamanho."
+  },
+  {
+   "titulo": "Tolerâncias",
+   "item": "7; Tabela 2",
+   "texto": "A espessura de metal pode cair até 90 % do valor tabelado em qualquer ponto. As tolerâncias de centro-face são da Tabela 2; comprimentos face a face de luvas e reduções têm o dobro. Em conexão reduzida vale a tolerância da maior boca; curvas de retorno e tampões não seguem essa regra.",
+   "valores": [
+    {"parametro": "Espessura mínima de metal em qualquer ponto", "valor": "≥ 90 % de G tabelado", "item": "7 (a)", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#G"},
+    {"parametro": "Tolerância de centro-face — NPS 1/8", "valor": "± 0,8 mm", "item": "Tabela 2", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "Tolerância de centro-face — NPS 1/2 e 3/4", "valor": "± 1,5 mm", "item": "Tabela 2", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "Tolerância de centro-face — NPS 1 e 1 1/4", "valor": "± 1,8 mm", "item": "Tabela 2", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "Tolerância de centro-face — NPS 1 1/2 e 2", "valor": "± 2,0 mm", "item": "Tabela 2", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "Tolerância de centro-face — NPS 2 1/2 a 3 1/2", "valor": "± 2,5 mm", "item": "Tabela 2", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "Tolerância de centro-face — NPS 4 e 5 / NPS 6", "valor": "± 3,0 / ± 3,6 mm", "item": "Tabela 2", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "Tolerância face a face de luvas e reduções", "valor": "2 × a da Tabela 2", "item": "7 (b)", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"}
+   ]
+  },
+  {
+   "titulo": "Roscas",
+   "item": "8",
+   "texto": "Roscas cônicas B1.20.1 (luvas e tampões forjados até NPS 3/8 podem ter rosca paralela). Variação de rosca cônica: uma volta a mais ou a menos no calibre de trabalho. Rosca interna é escareada e a externa chanfrada, concêntricas à rosca; o comprimento de rosca tabelado inclui o escareado.",
+   "valores": [
+    {"parametro": "Escareado da rosca interna", "valor": "profundidade ≥ 1/2 passo, a ≈ 45° do eixo", "item": "8.3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#escareado"},
+    {"parametro": "Chanfro da rosca externa", "valor": "30° a 45° em relação ao eixo", "item": "8.3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#chanfro-externo"},
+    {"parametro": "Desalinhamento máximo das roscas das bocas", "valor": "5,0 mm/m (0,06 in/ft; inclinação 0,5 %)", "item": "8.4", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#alinhamento"},
+    {"parametro": "Bisel na face das bocas", "valor": "≤ 5°", "item": "10", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#bisel-face"}
+   ]
+  },
+  {
+   "titulo": "Nervuras e revestimento",
+   "item": "9; 11",
+   "texto": "Nervuras/ressaltos podem ser acrescentados, de preferência com a espessura de metal da conexão; luvas de rosca direita no máximo com duas nervuras e luvas direita-esquerda com quatro ou mais (salvo boca esquerda marcada). Zincagem por imersão a quente (ASTM A153) antes de roscar ou eletrodepositada (B633 Tipo I, SC 4) antes ou depois.",
+   "valores": [
+    {"parametro": "Camada de zinco por imersão a quente (mín.)", "valor": "0,0034 in (≈ 86 µm)", "item": "11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#zincagem"},
+    {"parametro": "Camada de zinco eletrodepositada (mín.)", "valor": "0,001 in (≈ 25 µm)", "item": "11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#zincagem"}
+   ]
+  },
+  {
+   "titulo": "Dimensões — cotovelo, tê e cruzeta Classe 150 (Tabela 3)",
+   "item": "Tabela 3",
+   "texto": "Cotas por NPS: A centro-face (cotovelo 90°, tê e cruzeta), C centro-face do cotovelo 45°, B comprimento mínimo de rosca, E largura mínima da banda, F Ø interno na face (mín./máx.), G espessura mínima de metal, H Ø externo mínimo da banda.",
+   "valores": [
+    {"parametro": "NPS 1/2 — A / B / E", "valor": "28,5 / 10,9 / 6,3 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "NPS 1/2 — G / H", "valor": "2,67 / 30,4 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#G"},
+    {"parametro": "NPS 1 — A / B / E", "valor": "38,1 / 14,7 / 7,7 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "NPS 1 — F mín./máx.", "valor": "33,4 / 35,2 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#F"},
+    {"parametro": "NPS 1 — G / H", "valor": "3,40 / 45,0 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#H"},
+    {"parametro": "NPS 2 — A / B / E", "valor": "57,2 / 19,1 / 10,7 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "NPS 2 — G / H", "valor": "4,39 / 75,3 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#H"},
+    {"parametro": "NPS 4 — A / B / G", "valor": "96,3 / 27,4 / 6,73 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#B"},
+    {"parametro": "NPS 6 — A / B / G", "valor": "130,3 / 32,5 / 8,53 mm", "item": "Tabela 3", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#B"}
+   ]
+  },
+  {
+   "titulo": "Dimensões — cotovelo, tê e cruzeta Classe 300 (Tabela 11)",
+   "item": "Tabela 11",
+   "texto": "Mesmas cotas da Classe 150, com paredes e bandas mais robustas; a Classe 300 vai de NPS 1/4 a 3.",
+   "valores": [
+    {"parametro": "NPS 1/2 — A / B / E", "valor": "31,8 / 14,5 / 12,7 mm", "item": "Tabela 11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "NPS 1/2 — G / H", "valor": "4,1 / 34,0 mm", "item": "Tabela 11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#G"},
+    {"parametro": "NPS 1 — A / B / E", "valor": "41,4 / 19,1 / 15,8 mm", "item": "Tabela 11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#E"},
+    {"parametro": "NPS 1 — G / H", "valor": "5,1 / 49,5 mm", "item": "Tabela 11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#H"},
+    {"parametro": "NPS 2 — A / B / E", "valor": "63,5 / 25,4 / 21,3 mm", "item": "Tabela 11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#A"},
+    {"parametro": "NPS 2 — G / H", "valor": "6,6 / 83,3 mm", "item": "Tabela 11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#G"},
+    {"parametro": "NPS 3 — A / B / G", "valor": "85,9 / 31,2 / 8,9 mm", "item": "Tabela 11", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#B"}
+   ]
+  }
+ ]
+}

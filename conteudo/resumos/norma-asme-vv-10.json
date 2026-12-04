@@ -1,0 +1,51 @@
+{
+ "id": "ASME-VV-10",
+ "titulo": "ASME V&V 10 (2006) — Guia de verificação e validação em mecânica dos sólidos computacional",
+ "secoes": [
+  {
+   "titulo": "Objetivo",
+   "item": "1; 2.1",
+   "texto": "Guia (não um procedimento passo a passo) para avaliar e aumentar a credibilidade de modelos computacionais de mecânica dos sólidos. Verificação responde 'resolvo as equações corretamente?'; validação responde 'resolvo as equações certas?' — se o modelo representa a realidade com exatidão adequada para o uso pretendido. Tudo parte do uso pretendido do modelo, que define as respostas de interesse e os requisitos de exatidão.",
+   "figuras": [
+    "esquemas/verificacao-validacao-modelo.svg"
+   ]
+  },
+  {
+   "titulo": "Abordagem hierárquica (de baixo para cima)",
+   "item": "2.3; 2.4",
+   "texto": "Sistemas complexos são divididos em subsistemas, componentes e ensaios unitários/de material. Valida-se primeiro nos níveis mais simples, onde experimentos são mais baratos e controlados, subindo até o nível do sistema; cada nível tem seu modelo e seu experimento de validação."
+  },
+  {
+   "titulo": "Plano e atividades de V&V",
+   "item": "2.5; 2.6; 2.7",
+   "texto": "O plano define uso pretendido, respostas e métricas de comparação, requisitos de exatidão, hierarquia, experimentos e responsabilidades. Modelagem e experimento correm em paralelo e com informação cruzada, mas as previsões devem ser feitas sem ajuste aos resultados de validação. Documentar decisões e evidências é parte do produto."
+  },
+  {
+   "titulo": "Desenvolvimento do modelo",
+   "item": "3",
+   "texto": "Modelo conceitual (hipóteses físicas, geometria, materiais, cargas, condições de contorno), modelo matemático (equações) e modelo computacional (discretização, malha, parâmetros numéricos). Análise de sensibilidade aponta os parâmetros que mais pesam; quantificação de incerteza propaga a variabilidade das entradas para as respostas simuladas."
+  },
+  {
+   "titulo": "Verificação",
+   "item": "4",
+   "texto": "Verificação de código: o algoritmo está programado certo — comparação com soluções analíticas exatas, soluções manufaturadas (MMS) e soluções numéricas de referência, conferindo a ordem de convergência observada × a teórica; e engenharia de qualidade de software (controle de versão, testes de regressão). Verificação de cálculo: estima o erro de discretização da simulação usada, por refinamento sistemático de malha e extrapolação de Richardson ou por estimadores de erro a posteriori; singularidades e descontinuidades exigem cuidado.",
+   "valores": [
+    {"parametro": "Hierarquia de confiança das soluções de referência", "valor": "1) analítica exata (incl. manufaturada); 2) semianalítica; 3) numérica de alta precisão", "item": "4.1.1"},
+    {"parametro": "Extrapolação de Richardson — insumos mínimos", "valor": "ordem de convergência conhecida + 2 malhas (3 ou mais p/ calcular a ordem observada)", "item": "4.2.1"}
+   ],
+   "figuras": [
+    "esquemas/verificacao-validacao-modelo.svg"
+   ]
+  },
+  {
+   "titulo": "Validação",
+   "item": "5",
+   "texto": "Experimentos de validação são projetados para o modelo: condições iniciais e de contorno medidas, respostas de interesse medidas com incerteza quantificada, repetições. A exatidão é avaliada com métricas que comparam simulação e experimento considerando as duas incertezas; se não atende ao requisito, o modelo é revisto (sem calibrar só para coincidir) e o ciclo se repete."
+  },
+  {
+   "titulo": "Documentação",
+   "item": "4.3; 5.4; 6",
+   "texto": "Registrar modelos, versões de código, testes de verificação, estudos de malha, experimentos, incertezas e conclusões de adequação ao uso pretendido, para que terceiros possam avaliar a credibilidade."
+  }
+ ]
+}

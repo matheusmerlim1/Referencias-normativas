@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560" role="img" aria-label="Turbina a gás — arranjos: eixo único, eixo dividido, regenerativo e ciclo combinado">
+<title>Turbina a gás — arranjos de ciclo (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .w{fill:#fff;stroke:#666;stroke-width:1.6}
+  .d{fill:none;stroke:#666;stroke-width:1.4}
+  .x{fill:none;stroke:#333;stroke-width:4}
+  .q{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  .a{fill:none;stroke:#2c6fbb;stroke-width:1.6}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Turbina a gás — arranjos de ciclo (C compressor, CC combustão, T turbina, TL turbina livre, G carga)</text>
+
+<!-- (a) eixo único -->
+<text class="n b" x="30" y="70">(a) ciclo simples, eixo único</text>
+<polygon class="s" points="60,100 110,115 110,175 60,190"/><text class="n m" x="85" y="210">C</text>
+<rect class="s" x="135" y="85" width="50" height="35"/><text class="n m" x="160" y="108">CC</text>
+<polygon class="s" points="210,115 260,100 260,190 210,175"/><text class="n m" x="235" y="210">T</text>
+<line class="x" x1="110" y1="145" x2="210" y2="145"/><line class="x" x1="260" y1="145" x2="320" y2="145"/>
+<circle class="s" cx="345" cy="145" r="25"/><text class="n m" x="345" y="150">G</text>
+<path class="d" d="M110,120 L135,103" marker-end="url(#a)"/><path class="d" d="M185,103 L215,120" marker-end="url(#a)"/>
+<line class="d" x1="30" y1="145" x2="58" y2="145" marker-end="url(#a)"/><text class="n" x="24" y="135">ar</text>
+<line class="d" x1="260" y1="185" x2="290" y2="230" marker-end="url(#a)"/><text class="n" x="290" y="245">exaustão</text>
+
+<!-- (b) eixo dividido -->
+<text class="n b" x="560" y="70">(b) eixo dividido — gerador de gás + turbina livre</text>
+<polygon class="s" points="590,100 640,115 640,175 590,190"/><text class="n m" x="615" y="210">C</text>
+<rect class="s" x="665" y="85" width="50" height="35"/><text class="n m" x="690" y="108">CC</text>
+<polygon class="s" points="740,115 790,100 790,190 740,175"/><text class="n m" x="765" y="210">T</text>
+<polygon class="s" points="820,110 870,92 870,198 820,180"/><text class="n m" x="845" y="218">TL</text>
+<line class="x" x1="640" y1="145" x2="740" y2="145"/><line class="x" x1="870" y1="145" x2="930" y2="145"/>
+<circle class="s" cx="955" cy="145" r="25"/><text class="n m" x="955" y="150">G</text>
+<path class="d" d="M640,120 L665,103" marker-end="url(#a)"/><path class="d" d="M715,103 L745,120" marker-end="url(#a)"/>
+<line class="d" x1="790" y1="145" x2="818" y2="145" marker-end="url(#a)"/>
+<text class="n" x="760" y="250">eixos independentes (multieixo)</text>
+
+<!-- (c) regenerativo -->
+<text class="n b" x="30" y="300">(c) ciclo regenerativo (recuperador)</text>
+<polygon class="s" points="60,330 110,345 110,405 60,420"/><text class="n m" x="85" y="440">C</text>
+<rect class="s" x="150" y="320" width="50" height="35"/><text class="n m" x="175" y="343">CC</text>
+<polygon class="s" points="240,345 290,330 290,420 240,405"/><text class="n m" x="265" y="440">T</text>
+<line class="x" x1="110" y1="375" x2="240" y2="375"/><line class="x" x1="290" y1="375" x2="330" y2="375"/>
+<circle class="s" cx="355" cy="375" r="25"/><text class="n m" x="355" y="380">G</text>
+<rect class="w" x="140" y="460" width="160" height="40"/><text class="n m" x="220" y="485">recuperador</text>
+<path class="a" d="M100,415 L100,480 L140,480" marker-end="url(#a)"/><path class="a" d="M220,460 L220,440 L175,440 L175,357" marker-end="url(#a)"/>
+<path class="q" d="M285,415 L320,480 L300,480" marker-end="url(#a)"/><text class="n" x="320" y="470">gás quente</text>
+
+<!-- (d) ciclo combinado -->
+<text class="n b" x="560" y="300">(d) ciclo combinado — turbina a gás + caldeira de recuperação + turbina a vapor</text>
+<polygon class="s" points="590,330 630,342 630,398 590,410"/><rect class="s" x="645" y="322" width="36" height="26"/><polygon class="s" points="695,342 735,330 735,410 695,398"/>
+<line class="x" x1="630" y1="370" x2="695" y2="370"/><line class="x" x1="735" y1="370" x2="760" y2="370"/><circle class="s" cx="780" cy="370" r="20"/><text class="n m" x="780" y="375">G</text>
+<text class="n m" x="662" y="430">turbina a gás</text>
+<rect class="w" x="820" y="320" width="70" height="120"/><text class="n m" x="855" y="460">caldeira de</text><text class="n m" x="855" y="476">recuperação</text>
+<path class="q" d="M735,400 L735,420 L790,420 L790,430 L820,430" marker-end="url(#a)"/>
+<polygon class="s" points="930,340 980,325 980,415 930,400"/><line class="x" x1="980" y1="370" x2="1010" y2="370"/><circle class="s" cx="1035" cy="370" r="20"/><text class="n m" x="1035" y="375">G</text>
+<text class="n m" x="955" y="440">turbina a vapor</text>
+<path class="a" d="M890,340 L928,355" marker-end="url(#a)"/><path class="a" d="M955,405 L955,500 L860,500 L860,442" marker-end="url(#a)"/><text class="n" x="880" y="495">condensado</text>
+
+<text class="n" x="20" y="550">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

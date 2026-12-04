@@ -332,7 +332,8 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    S4 FEITO (55 gpp, +13 SVG; conferir 27.1 exemplo MACT 20 000 gal × 10 t, 27.2 linha do cromo D007 ilegível; erro da norma 27.1 4,3 lb/gal ≠ 620 g/L) → SSPC COMPLETO 170/170.
    ASME RESTANTE IMPORTADO (04/dez): 39 normas em ferramentas/docs_asme_acervo.py (A112 hidrossanitário 29 com OCR, B31.1-2012,
    B16.3, B16.39, B36.19M, SA-278, PTC 22/46, 3977-1, 3287, V&V 10); descartes (BPVC 2013 = edições mais novas não trocadas,
-   B36.10M-2004 idem, partes avulsas do IX) em EXCLUIDOS. >>> FALTA: resumos dessas 39 (lote M1), 1 agente. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
+   B36.10M-2004 idem, partes avulsas do IX) em EXCLUIDOS. LOTE M1 FEITO (39 resumos, 532 valores, 243 com cota, +13 SVG; "conferir": OCR das A112, PTC 46 Tab. 1.1/3.2; erro da norma
+   B16.3 Tab. 3 NPS 3/8 H = 35,8 mm). >>> RETOMAR: ASTM (~880), mesmo pipeline, por lotes. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
    (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
    depois resumos por lote, 1 agente por vez.
    Commit + push ao fim de cada lote (só caminhos próprios).

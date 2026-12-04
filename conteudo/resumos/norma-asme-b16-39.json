@@ -1,0 +1,75 @@
+{
+ "id": "ASME-B16.39",
+ "titulo": "ASME B16.39 (2009) — Uniões roscadas de ferro maleável, Classes 150, 250 e 300",
+ "secoes": [
+  {
+   "titulo": "Escopo e construção",
+   "item": "1; 2; 6",
+   "texto": "Uniões roscadas de ferro maleável nas Classes 150, 250 e 300 (NPS 1/8 também em barra de aço): projeto, classes de pressão-temperatura, marcação, materiais, assentos, roscas, ensaios hidrostático, de tração e de ar, amostragem, revestimento e dimensões. A união completa tem cauda (parte macho), cabeça (parte fêmea, que pode ser luva, cotovelo ou tê) e porca; a vedação é metal-metal (esfera-cone, esfera-esfera ou esfera-soquete) em ferro, cobre ou liga de cobre.",
+   "valores": [
+    {"parametro": "Material", "valor": "ferro maleável com propriedades ≥ ASTM A197", "item": "6 (a)"},
+    {"parametro": "União NPS 1/8 em barra de aço", "valor": "escoamento ≥ 207 MPa (30 ksi)", "item": "6 (b)"}
+   ],
+   "figuras": [
+    "esquemas/uniao-roscada-ferro-maleavel.svg"
+   ]
+  },
+  {
+   "titulo": "Classes de pressão-temperatura",
+   "item": "3; Tabela 1",
+   "texto": "Pressões máximas independentes do fluido, na temperatura do material, com interpolação linear. Assentos de cobre ou liga de cobre não devem passar de 232 °C.",
+   "valores": [
+    {"parametro": "Classe 150 / 250 / 300 — de −29 a 66 °C", "valor": "20,7 / 34,5 / 41,4 bar", "item": "Tabela 1"},
+    {"parametro": "Classe 150 / 250 / 300 — a 150 °C", "valor": "12,9 / 24,8 / 31,7 bar", "item": "Tabela 1"},
+    {"parametro": "Classe 150 — a 232 °C (limite)", "valor": "5,2 bar", "item": "Tabela 1"},
+    {"parametro": "Classe 250 / 300 — a 288 °C", "valor": "9,0 / 15,9 bar", "item": "Tabela 1"},
+    {"parametro": "Assento de cobre ou liga de cobre", "valor": "até 232 °C (450 °F)", "item": "3 (b)"}
+   ]
+  },
+  {
+   "titulo": "Roscas e assentos",
+   "item": "7; 8",
+   "texto": "Pontas roscadas com rosca cônica B1.20.1 (união NPS 1/8 de barra pode ter rosca paralela interna NPSC). Variação de rosca cônica de uma volta para mais ou para menos no calibre. Anéis de assento inseridos ficam permanentes, sem trinca, com largura suficiente para o apoio da parte macho. Assentos não recebem revestimento; assento de cobre não leva zinco.",
+   "valores": [
+    {"parametro": "Comprimento mínimo de rosca completa (D)", "valor": "valores L2 de rosca externa da B1.20.2M", "item": "Prefácio; Tabelas 3–5", "cota": "esquemas/uniao-roscada-ferro-maleavel.svg#D"}
+   ]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "9; 10; 11; 12",
+   "texto": "A união montada resiste sem romper nem vazar à pressão hidrostática e às cargas de tração tabeladas (barras roscadas presas nas duas pontas, carga crescente uniforme). Amostras do lote passam por ensaio com ar; o plano de amostragem tem AOQL ≤ 2 % (ANSI/ASQ Z1.4).",
+   "valores": [
+    {"parametro": "Ensaio hidrostático da união montada", "valor": "5 × a pressão nominal a frio (66 °C) durante 1 min", "item": "9"},
+    {"parametro": "Ensaio com ar (amostragem)", "valor": "≥ 2,8 bar (40 psi)", "item": "11"},
+    {"parametro": "Carga de tração — NPS 1/2 (Classe 150 / 250 / 300)", "valor": "34 / 34 / 45 kN", "item": "Tabela 2"},
+    {"parametro": "Carga de tração — NPS 1", "valor": "69 / 69 / 80 kN", "item": "Tabela 2"},
+    {"parametro": "Carga de tração — NPS 2", "valor": "135 / 135 / 180 kN", "item": "Tabela 2"},
+    {"parametro": "Carga de tração — NPS 4", "valor": "220 / 220 / 490 kN", "item": "Tabela 2"},
+    {"parametro": "AOQL máximo do plano de amostragem", "valor": "2 %", "item": "12"}
+   ]
+  },
+  {
+   "titulo": "Revestimento",
+   "item": "13",
+   "texto": "Zincagem a quente (A153) antes de roscar ou eletrodepositada (B633 Tipo 1, SC 4) antes ou depois.",
+   "valores": [
+    {"parametro": "Zinco por imersão a quente (mín.)", "valor": "86 µm (0,0034 in)", "item": "13.1", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#zincagem"},
+    {"parametro": "Zinco eletrodepositado (mín.)", "valor": "25 µm (0,001 in)", "item": "13.1", "cota": "esquemas/conexao-ferro-maleavel-roscada.svg#zincagem"}
+   ]
+  },
+  {
+   "titulo": "Dimensões mínimas (Tabelas 3 a 5)",
+   "item": "14; Tabelas 3–5",
+   "texto": "Cotas mínimas por NPS: A passagem interna, B sextavado da porca entre faces, C comprimento total montado, D comprimento de rosca completa.",
+   "valores": [
+    {"parametro": "Classe 150 NPS 1/2 — A / B / C / D", "valor": "15,5 / 37,0 / 43,5 / 13,6 mm", "item": "Tabela 3", "cota": "esquemas/uniao-roscada-ferro-maleavel.svg#A"},
+    {"parametro": "Classe 150 NPS 1 — A / B / C / D", "valor": "25,5 / 52,5 / 52,5 / 17,3 mm", "item": "Tabela 3", "cota": "esquemas/uniao-roscada-ferro-maleavel.svg#B"},
+    {"parametro": "Classe 150 NPS 2 — A / B / C / D", "valor": "51,5 / 86,5 / 70,0 / 19,2 mm", "item": "Tabela 3", "cota": "esquemas/uniao-roscada-ferro-maleavel.svg#C"},
+    {"parametro": "Classe 150 NPS 4 — A / B / C / D", "valor": "102,5 / 152,5 / 98,0 / 33,0 mm", "item": "Tabela 3", "cota": "esquemas/uniao-roscada-ferro-maleavel.svg#C"},
+    {"parametro": "Classe 250 NPS 1 — A / B / C / D", "valor": "24,0 / 52,5 / 58,5 / 19,0 mm", "item": "Tabela 4", "cota": "esquemas/uniao-roscada-ferro-maleavel.svg#A"},
+    {"parametro": "Classe 250 NPS 2 — A / B / C / D", "valor": "49,0 / 88,5 / 79,5 / 25,5 mm", "item": "Tabela 4", "cota": "esquemas/uniao-roscada-ferro-maleavel.svg#D"},
+    {"parametro": "Classe 300 NPS 1/2 — A / B / C / D", "valor": "13,5 / 44,5 / 46,0 / 14,5 mm", "item": "Tabela 5", "cota": "esquemas/uniao-roscada-ferro-maleavel.svg#B"}
+   ]
+  }
+ ]
+}
