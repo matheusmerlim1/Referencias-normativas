@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-E23",
+ "titulo": "ASTM E23 (06) — Ensaios de impacto em barra entalhada (Charpy e Izod) de materiais metálicos",
+ "secoes": [
+  {
+   "titulo": "Princípio",
+   "item": "1, 4",
+   "texto": "Um martelo pendular rompe com um golpe um corpo entalhado — biapoiado (Charpy) ou engastado em balanço (Izod) — e mede-se a energia absorvida. Também se avaliam expansão lateral e aspecto da fratura (% cisalhamento). Serve para comparar materiais e achar a transição dúctil-frágil; os valores dependem fortemente da geometria do entalhe e da temperatura, e não servem diretamente para cálculo de projeto.",
+   "figuras": ["esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Corpo de prova Charpy V",
+   "item": "Fig. 4, 6",
+   "texto": "Seção quadrada com entalhe em V no meio do comprimento; também há entalhes em U e buraco de fechadura e corpos reduzidos. Usinagem não pode encruar nem aquecer o fundo do entalhe.",
+   "valores": [
+    {"parametro": "Dimensões padrão", "valor": "10 × 10 × 55 mm", "item": "Fig. 4", "cota": "esquemas/ensaio-charpy-izod.svg#comprimento"},
+    {"parametro": "Seção", "valor": "10 × 10 mm", "item": "Fig. 4", "cota": "esquemas/ensaio-charpy-izod.svg#secao"},
+    {"parametro": "Profundidade do entalhe V", "valor": "2,0 ± 0,025 mm (8 mm sob o entalhe)", "item": "Fig. 4", "cota": "esquemas/ensaio-charpy-izod.svg#entalhe-profundidade"},
+    {"parametro": "Raio do fundo do entalhe", "valor": "0,25 ± 0,025 mm", "item": "Fig. 4", "cota": "esquemas/ensaio-charpy-izod.svg#raio-entalhe"},
+    {"parametro": "Ângulo do entalhe", "valor": "45° ± 1°", "item": "Fig. 4", "cota": "esquemas/ensaio-charpy-izod.svg#entalhe-angulo"},
+    {"parametro": "Posição do entalhe", "valor": "no meio do comprimento (L/2) ± 1 mm", "item": "Fig. 4", "cota": "esquemas/ensaio-charpy-izod.svg#centro-entalhe"}
+   ],
+   "figuras": ["esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Máquina e verificação",
+   "item": "5, Anexo A1",
+   "texto": "Pêndulo rígido, sem perdas excessivas; apoios e cutelo com geometria controlada. Verificação direta (dimensões, perdas, velocidade) e indireta com corpos de referência em três níveis de energia, ao menos uma vez por ano e após reparos ou mudança de local.",
+   "valores": [
+    {"parametro": "Velocidade de impacto", "valor": "3 a 6 m/s", "item": "5"},
+    {"parametro": "Perda por atrito e ar", "valor": "≤ 0,75 % da capacidade", "item": "A1"},
+    {"parametro": "Verificação indireta", "valor": "anual (e após reparo/mudança)", "item": "A1"},
+    {"parametro": "Energia dos corpos de verificação — baixa / alta / super-alta", "valor": "13–20 J / 88–136 J / 176–244 J", "item": "A1"},
+    {"parametro": "Izod — plano do entalhe em relação à face da morsa", "valor": "dentro de 0,125 mm", "item": "A1", "cota": "esquemas/ensaio-charpy-izod.svg#izod-nivel"}
+   ],
+   "figuras": ["esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Temperatura e execução",
+   "item": "8",
+   "texto": "Corpo mantido na temperatura em banho líquido ou gás e golpeado logo após a retirada. Corpo que não rompe é registrado como tal; resultado só vale se a energia ficar abaixo de 80 % da capacidade da máquina.",
+   "valores": [
+    {"parametro": "Tempo da retirada ao golpe", "valor": "< 5 s", "item": "8.2"},
+    {"parametro": "Tolerância da temperatura", "valor": "± 1 °C", "item": "8.2"},
+    {"parametro": "Imersão no banho líquido", "valor": "≥ 25 mm de líquido em volta do corpo", "item": "8.2", "cota": "esquemas/ensaio-charpy-izod.svg#imersao"},
+    {"parametro": "Encharque em meio gasoso", "valor": "≥ 30 min", "item": "8.2"},
+    {"parametro": "Limite de energia válida", "valor": "< 80 % da capacidade da máquina", "item": "8"}
+   ],
+   "figuras": ["esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Expansão lateral, fratura e precisão",
+   "item": "9, 11",
+   "texto": "Expansão lateral: soma dos maiores avanços laterais medidos nas duas metades do corpo, no lado oposto ao entalhe. Aspecto da fratura por comparação ou medição da área clivada.",
+   "valores": [
+    {"parametro": "Expansão lateral", "valor": "soma das maiores expansões de cada lado", "item": "9", "cota": "esquemas/ensaio-charpy-izod.svg#expansao-lateral"},
+    {"parametro": "Precisão a 15,9 J", "valor": "repetibilidade 2,4 J; reprodutibilidade 2,7 J", "item": "11"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-A987",
+ "titulo": "ASTM A987 (98) — Medição de características de forma de produtos de folha de flandres",
+ "secoes": [
+  {
+   "titulo": "Finalidade e cuidados",
+   "item": "1, 4, 5, 6",
+   "texto": "Define os defeitos de forma (planicidade) de folha de flandres e chapa preta para estanhamento, e como medi-los, para fornecedor e comprador falarem a mesma língua. Não fixa limites — esses são acordados caso a caso. Erros comuns: medir sobre piso não plano (usar mesa usinada), segurar a chapa com os dedos (usar grampo), calibres gastos ou sujos (conferir com micrômetro). Ferramentas: mesa plana, calibre escalonado (degraus de 1/16 in) ou cônico, régua/trena, micrômetro, gabarito de forma, régua leve e medidor de planicidade automático (sensores LVDT ou laser numa ponte motorizada).",
+   "valores": [
+    {"parametro": "Degrau do calibre escalonado", "valor": "1/16 in (típico)", "item": "6.1.2", "cota": "esquemas/chapa-fina-defeitos-forma.svg#levantamento"}
+   ],
+   "figuras": ["esquemas/chapa-fina-defeitos-forma.svg"]
+  },
+  {
+   "titulo": "Defeitos medidos sobre a mesa",
+   "item": "7.1–7.4",
+   "texto": "Borda ondulada: ondas ao longo da borda, com altura A e ciclo B medidos onda a onda. Flambagens (em faixa estreita, a um quarto ou no centro da largura) e centro cheio: empurra-se o material na diagonal até perto do canto e mede-se o levantamento vertical, ou corta-se pela linha do defeito e mede-se como onda de borda. Borda levantada (sem ondulação): mesmo procedimento junto à borda.",
+   "valores": [
+    {"parametro": "Amostra padrão", "valor": "≈ 3 ft [0,9 m] × largura da bobina", "item": "7.1.2.1", "cota": "esquemas/chapa-fina-defeitos-forma.svg#amostra"},
+    {"parametro": "Borda ondulada — grandezas", "valor": "altura A no pico e ciclo B pico a pico", "item": "7.1.2.1", "cota": "esquemas/chapa-fina-defeitos-forma.svg#onda-altura"},
+    {"parametro": "Ciclo da onda", "valor": "B, de pico a pico, com régua ou trena", "item": "7.1.2.1", "cota": "esquemas/chapa-fina-defeitos-forma.svg#onda-ciclo"},
+    {"parametro": "Empurrar até perto do canto/borda", "valor": "a 4 in [10 cm]", "item": "7.2.2.1, 7.4.2", "cota": "esquemas/chapa-fina-defeitos-forma.svg#distancia-canto"}
+   ],
+   "figuras": ["esquemas/chapa-fina-defeitos-forma.svg"]
+  },
+  {
+   "titulo": "Curvatura, torção e defeitos de borda em planta",
+   "item": "7.5–7.9",
+   "texto": "Curvatura de bobina (e reversa): arco no sentido da laminação; chapa suspensa pelo meio ou subida da borda na mesa. Torção: cantos opostos curvam em sentidos contrários; mede-se o levantamento de cada face ou o desvio com a chapa pendurada. Empeno transversal (crossbow): as bordas paralelas à laminação sobem. Camber: maior afastamento da borda em relação a uma reta, no lado côncavo; alternativas — duas seções consecutivas encostadas (metade da distância a meio comprimento) ou chapas cortadas consecutivas numa mesa de esquadro. Ondulação lateral (weave): oscilação da borda em relação a uma reta, medida igual.",
+   "valores": [
+    {"parametro": "Curvatura / empeno transversal", "valor": "subida A da borda (amostra ≈ 0,9 m)", "item": "7.5.2, 7.7.2", "cota": "esquemas/chapa-fina-defeitos-forma.svg#curvatura"},
+    {"parametro": "Torção", "valor": "levantamento A de cada face (ou desvio com a chapa suspensa)", "item": "7.6.2", "cota": "esquemas/chapa-fina-defeitos-forma.svg#torcao"},
+    {"parametro": "Camber — amostra", "valor": "≥ 20 ft [6 m] contra régua precisa", "item": "7.8.2.1", "cota": "esquemas/chapa-fina-defeitos-forma.svg#regua"},
+    {"parametro": "Camber — resolução da régua", "valor": "1/16 in [ou 1 mm]", "item": "7.8.2.1", "cota": "esquemas/chapa-fina-defeitos-forma.svg#camber"},
+    {"parametro": "Camber — método macro", "valor": "2 seções de 6 m encostadas; medir a 3 m da ponta e dividir por 2", "item": "7.8.2.2", "cota": "esquemas/chapa-fina-defeitos-forma.svg#camber"},
+    {"parametro": "Ondulação lateral", "valor": "afastamento máx. no lado côncavo em ≥ 6 m", "item": "7.9.2.1", "cota": "esquemas/chapa-fina-defeitos-forma.svg#camber"}
+   ],
+   "figuras": ["esquemas/chapa-fina-defeitos-forma.svg"]
+  },
+  {
+   "titulo": "Unidade I e esbeltez",
+   "item": "8",
+   "texto": "Para quantificar ondulações a norma trata a onda como senoidal e calcula a severidade em 'unidades I' a partir de altura A e ciclo B; alternativa: esbeltez (steepness) em %, relação entre altura e comprimento da onda (Fig. 15).",
+   "valores": [
+    {"parametro": "Base do cálculo", "valor": "onda senoidal de altura A e ciclo B", "item": "8.1", "cota": "esquemas/chapa-fina-defeitos-forma.svg#onda-ciclo"}
+   ]
+  }
+ ]
+}

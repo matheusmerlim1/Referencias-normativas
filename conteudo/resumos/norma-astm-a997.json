@@ -1,0 +1,32 @@
+{
+ "id": "ASTM-A997",
+ "titulo": "ASTM A997 (98) — Fundidos de precisão (cera perdida): padrões de aceitação de superfície por exame visual",
+ "secoes": [
+  {
+   "titulo": "Termos e pedido",
+   "item": "1, 2, 3, 4",
+   "texto": "Critérios visuais para a superfície de peças microfundidas. Descontinuidade linear: comprimento ≥ 3 × largura (trincas, gotas frias) — nunca aceita. Pite: depressão não linear (gás ou inclusão). Metal positivo: relevo vindo de falha do molde. Rugosidade avaliada por comparador. O pedido define o nível (pode variar por superfície), descontinuidades vetadas, superfícies e quantidade a examinar. Rugosidade e pites que saem na usinagem são aceitos.",
+   "valores": [
+    {"parametro": "Descontinuidade linear", "valor": "não aceita (comprimento ≥ 3 × largura)", "item": "2.1.1, 4.2", "cota": "esquemas/end-indicacoes-aceitacao.svg#comprimento-linear"},
+    {"parametro": "Pites / metal positivo não relevantes", "valor": "< 0,010 in (0,25 mm) de Ø e de profundidade/altura", "item": "Tabela 1, nota D", "cota": "esquemas/fundido-superficie-defeitos.svg#pite-diametro"}
+   ],
+   "figuras": ["esquemas/fundido-superficie-defeitos.svg", "esquemas/end-indicacoes-aceitacao.svg"]
+  },
+  {
+   "titulo": "Níveis de aceitação (Tabela 1)",
+   "item": "Tabela 1",
+   "texto": "Três níveis (II mais rigoroso, IV mais tolerante; nível I reservado). Profundidade do pite nunca pode violar a parede mínima do desenho. O que passar da tabela é rejeitado.",
+   "valores": [
+    {"parametro": "Pite — nível II", "valor": "Ø 0,76 mm × 0,38 mm de profundidade; ≤ 1 por 645 mm² (1 in²)", "item": "Tabela 1", "cota": "esquemas/fundido-superficie-defeitos.svg#pite-profundidade"},
+    {"parametro": "Pite — níveis III / IV", "valor": "Ø 1,52 mm × 0,76 mm; ≤ 1 / ≤ 4 por 645 mm²", "item": "Tabela 1", "cota": "esquemas/fundido-superficie-defeitos.svg#pite-diametro", "nota": "nível IV impresso '6445 mm²' — erro da norma (é 645 mm² = 1 in²)"},
+    {"parametro": "Metal positivo — nível II", "valor": "Ø 1,52 mm × 0,38 mm de altura; ≤ 1 por 645 mm²", "item": "Tabela 1", "cota": "esquemas/fundido-superficie-defeitos.svg#metal-positivo-altura"},
+    {"parametro": "Metal positivo — níveis III / IV", "valor": "Ø 3,18 mm × 0,76 mm; ≤ 1 / ≤ 4 por 645 mm²", "item": "Tabela 1", "cota": "esquemas/fundido-superficie-defeitos.svg#metal-positivo-diametro"},
+    {"parametro": "Área de referência da contagem", "valor": "1 in² (645 mm²)", "item": "Tabela 1", "cota": "esquemas/fundido-superficie-defeitos.svg#area-referencia"},
+    {"parametro": "Linha de partição e marca de pino — altura II / III / IV", "valor": "0,13 / 0,25 / 0,51 mm", "item": "Tabela 1", "cota": "esquemas/fundido-superficie-defeitos.svg#linha-particao"},
+    {"parametro": "Resto de canal — altura II / III / IV", "valor": "0,38 / 0,76 / 1,14 mm", "item": "Tabela 1", "cota": "esquemas/fundido-superficie-defeitos.svg#canal-altura", "nota": "nível IV impresso '0.45 in (1.14 mm)' — erro da norma (é 0,045 in)"},
+    {"parametro": "Rugosidade II / III / IV", "valor": "2,5 / 3,2 / 5,0 µm (100 / 125 / 200 µin)", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/fundido-superficie-defeitos.svg"]
+  }
+ ]
+}

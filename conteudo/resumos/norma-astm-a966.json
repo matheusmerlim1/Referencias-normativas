@@ -1,0 +1,67 @@
+{
+ "id": "ASTM-A966",
+ "titulo": "ASTM A966/A966M (96) — Partículas magnéticas em forjados de aço com corrente alternada",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 3, 4",
+   "texto": "Procedimento de partículas magnéticas em forjados usando só corrente alternada de 50–60 Hz. A CA concentra o campo na superfície: detecta pouco abaixo dela, por isso o exame é feito na peça já tratada termicamente e usinada no acabamento final. Para descontinuidades subsuperficiais usa-se CC pela A275. A norma não traz critério de aceitação: locais, indicações rejeitáveis, partículas, desmagnetização e intensidade de campo são combinados entre as partes. Pessoal qualificado pela SNT-TC-1A ou equivalente.",
+   "valores": [
+    {"parametro": "Indicação linear", "valor": "comprimento ≥ 3 × largura", "item": "3.1.3", "cota": "esquemas/end-indicacoes-aceitacao.svg#comprimento-linear"},
+    {"parametro": "Comprimento mínimo para considerar linear", "valor": "1/16 in [1,5 mm]", "item": "3.1.3", "cota": "esquemas/end-indicacoes-aceitacao.svg#comprimento-linear"}
+   ],
+   "figuras": ["esquemas/end-indicacoes-aceitacao.svg"]
+  },
+  {
+   "titulo": "Superfície e método contínuo",
+   "item": "6, 9, 10.1, 10.2",
+   "texto": "Superfície jateada ou limpa serve para defeitos maiores, mas sem carepa; para defeitos finos, usinar liso. Partículas aplicadas com a corrente passando (método contínuo); métodos de surto e residual não se aplicam. Cada área é examinada duas vezes, com o fluxo da segunda aproximadamente perpendicular ao da primeira (ou magnetização multivetorial sequencial).",
+   "valores": [
+    {"parametro": "Acabamento p/ defeitos ≤ 1/8 in [3 mm]", "valor": "usinado ≤ 250 µin [6,35 µm]", "item": "9.1", "cota": "esquemas/end-indicacoes-aceitacao.svg#comprimento-linear"},
+    {"parametro": "Duração da corrente (contínuo)", "valor": "≥ 3 pulsos (de até 1 s) ou disparo de 1/5 a 1/2 s", "item": "10.1.1"}
+   ],
+   "figuras": ["esquemas/end-particulas-magneticas-tecnicas.svg"]
+  },
+  {
+   "titulo": "Intensidade de magnetização",
+   "item": "10.5",
+   "texto": "Bobina: peças pequenas pela fórmula 35 000 ÷ (2 + L/D) ampère-espiras (válida para L/D ≥ 4); peças grandes 1200 a 4500 ampère-espiras com indicador de campo. Peças longas magnetizadas por trechos. Corrente direta pela peça em A por polegada da maior largura transversal ao fluxo da corrente (parede, em peça oca). Condutor central em A por polegada do furo. Indicador de campo (disco com lado de cobre para cima) comprova o campo; amperímetro obrigatório.",
+   "valores": [
+    {"parametro": "Bobina — peça pequena", "valor": "NI = 35 000 / (2 + L/D) ampère-espiras; L/D ≥ 4", "item": "10.5.1.1(1)", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#comprimento-peca"},
+    {"parametro": "Exemplo da norma", "valor": "L 10 in × D 2 in → L/D 5 → 5000 A·esp; bobina de 5 espiras → 1000 A", "item": "10.5.1.1(1)", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#diametro-peca"},
+    {"parametro": "Alcance útil de cada lado da bobina", "valor": "6 in [150 mm]; além disso, comprovar com indicador", "item": "10.5.1.1", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#alcance-bobina"},
+    {"parametro": "Bobina — peça grande", "valor": "1200 a 4500 ampère-espiras", "item": "10.5.1.1(2)"},
+    {"parametro": "Corrente direta — geral", "valor": "100 a 900 A/in [4 a 35 A/mm] da seção", "item": "10.5.2", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#secao-corrente"},
+    {"parametro": "Corrente direta — seção ≤ 5 in [125 mm] / 5–10 in / > 10 in [250 mm]", "valor": "600–900 / 400–600 / 100–400 A/in", "item": "10.5.2", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#secao-corrente"},
+    {"parametro": "Condutor central", "valor": "100 a 125 A/in [4 a 5 A/mm] do Ø do furo", "item": "10.5.4", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#furo"}
+   ],
+   "figuras": ["esquemas/end-particulas-magneticas-tecnicas.svg"]
+  },
+  {
+   "titulo": "Eletrodos (prods) e yoke",
+   "item": "10.5.3, 10.5.7",
+   "texto": "Prods podem queimar a superfície acabada: só com aprovação do comprador, com chave remota e pontas de aço/alumínio ou escova de cobre. Yoke CA (fixo ou articulado) gera campo longitudinal entre os polos; exame em duas direções perpendiculares.",
+   "valores": [
+    {"parametro": "Prods — espessura < 3/4 in [20 mm] / ≥ 3/4 in", "valor": "75–100 / 100–125 A por polegada de espaçamento [3–4 / 4–5 A/mm]", "item": "10.5.3.1", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#espessura-peca"},
+    {"parametro": "Espaçamento dos prods", "valor": "≤ 8 in [200 mm] (< 3 in [75 mm] em geral inviável)", "item": "10.5.3.2", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#espacamento-prods"},
+    {"parametro": "Eletroímã permanente (leech)", "valor": "não usar acima de 1500 A", "item": "10.5.3.2"},
+    {"parametro": "Yoke — força de levantamento", "valor": "≥ 10 lbf [45 N] com polos a 6 in [150 mm]", "item": "10.5.7.2", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#espacamento-polos"},
+    {"parametro": "Yoke — espaçamento máx. entre polos", "valor": "6 in [150 mm]", "item": "10.5.7.4", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#espacamento-polos"},
+    {"parametro": "Yoke — área de exame", "valor": "até 1/4 do espaçamento de cada lado da linha dos polos", "item": "10.5.7.5", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#faixa-exame"},
+    {"parametro": "Yoke — sobreposição mínima", "valor": "1 in [25 mm]", "item": "10.5.7.5", "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#sobreposicao"}
+   ],
+   "figuras": ["esquemas/end-particulas-magneticas-tecnicas.svg", "esquemas/end-particulas-magneticas-yoke.svg"]
+  },
+  {
+   "titulo": "Partículas e iluminação",
+   "item": "11",
+   "texto": "Pó seco (polvilhador ou soprador, sem desfazer as indicações) ou via úmida em óleo leve ou água; fluorescente em área escura com luz negra.",
+   "valores": [
+    {"parametro": "Luz visível na superfície", "valor": "≥ 100 fc [1000 lux]", "item": "11.1"},
+    {"parametro": "Concentração fluorescente", "valor": "0,1 a 0,7 % de sólidos em volume", "item": "11.4.1"},
+    {"parametro": "Luz branca máx. (fluorescente)", "valor": "2 fc", "item": "11.4.3"},
+    {"parametro": "Comprimento de onda da luz negra", "valor": "3300 a 3900 Å", "item": "11.4.4"}
+   ]
+  }
+ ]
+}

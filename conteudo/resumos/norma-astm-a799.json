@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-A799",
+ "titulo": "ASTM A799/A799M (92, reaprovada 1997) — Calibração de instrumentos para estimar ferrita em inox fundido",
+ "secoes": [
+  {
+   "titulo": "Escopo e princípio",
+   "item": "1, 3, 4",
+   "texto": "Calibração de instrumentos magnéticos (atração de ímã ou permeabilidade) que estimam o teor de ferrita (fase cúbica de corpo centrado) em aço inoxidável fundido — fator que influi em resistência, tenacidade e corrosão. Instrumento primário: calibrado com padrões de espessura de revestimento do NIST, cujos valores foram convertidos em % de ferrita pela associação de fundições (SFSA) a partir de contagem metalográfica de pontos. Instrumento secundário: calibrado com peças de inox medidas pelo primário. É barato, não destrutivo e cobre grandes áreas, mas mede permeabilidade (afetada pelo histórico térmico); não serve para arbitragem salvo acordo.",
+   "valores": [
+    {"parametro": "Ímã do medidor de atração", "valor": "nº 2 com peso (padronizado)", "item": "5.1.3.1, 6.1.2"}
+   ],
+   "figuras": ["esquemas/ferritometro-calibracao.svg"]
+  },
+  {
+   "titulo": "Padrões e calibração do instrumento primário",
+   "item": "5.4, 6, Tabelas 1 e 2",
+   "texto": "Padrões NIST: chapas de aço com camada de cobre eletrodepositado (e flash de cromo) de espessura certificada. Medidor de atração: zerar sobre objeto não magnético, ler o mostrador em cada padrão (mais de 3 leituras no centro, em ordem aleatória), converter espessura em % de ferrita pela curva e traçar a curva leitura × ferrita. Sonda de permeabilidade: zerar longe de material magnético, ajustar o fim de escala num padrão e repetir as leituras girando a sonda 90° entre elas. Rechecar zero e padrões após período sem uso.",
+   "valores": [
+    {"parametro": "Padrão SRM 1310 — espessura", "valor": "0,0032 in [81,3 µm]", "item": "Tabela 1", "cota": "esquemas/ferritometro-calibracao.svg#espessura-revestimento"},
+    {"parametro": "Padrão SRM 1320 — espessura", "valor": "0,08 in [2032 µm]", "item": "Tabela 1", "cota": "esquemas/ferritometro-calibracao.svg#espessura-revestimento"},
+    {"parametro": "Fim de escala da sonda com padrão de 2,00 mils", "valor": "leitura 29", "item": "6.2.4.1"},
+    {"parametro": "Fim de escala com padrão de 3,0 mils", "valor": "leitura 25,2", "item": "Tabela 2"},
+    {"parametro": "Espessura de padrão recomendada para ajuste", "valor": "≤ 3,25 mils", "item": "6.2.4.2", "cota": "esquemas/ferritometro-calibracao.svg#espessura-revestimento"},
+    {"parametro": "Afastamento de material magnético ao zerar", "valor": "≥ 1 ft [305 mm]", "item": "6.2.3", "cota": "esquemas/ferritometro-calibracao.svg#afastamento-magnetico"},
+    {"parametro": "Leituras por padrão", "valor": "mais de 3 (média)", "item": "6.1.4.4, 6.2.5.1"}
+   ],
+   "figuras": ["esquemas/ferritometro-calibracao.svg"]
+  },
+  {
+   "titulo": "Instrumentos secundários",
+   "item": "5.3, 8, 9",
+   "texto": "Medidor de braço com ímã e insertos de atração graduada: troca-se o inserto até achar o que solta e o que não solta; o resultado é 'maior que A e menor que B'. Calibração com padrões secundários (peças de inox medidas pelo primário) e verificação com eles antes de cada uso; os padrões secundários são rechecados periodicamente no primário.",
+   "valores": [
+    {"parametro": "Resultado do instrumento de insertos", "valor": "faixa: > A % e < B % de ferrita", "item": "5.3.3, 8.2.1.3"}
+   ]
+  }
+ ]
+}

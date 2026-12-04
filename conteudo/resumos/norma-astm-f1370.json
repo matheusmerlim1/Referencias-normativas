@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-F1370",
+ "titulo": "ASTM F1370 (92) — Válvulas redutoras de pressão para sistemas de água de bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos",
+   "item": "1, 3",
+   "texto": "Válvulas redutoras autocontidas, tipo globo, para água a bordo, com pressão de saída ajustada até 200 psig. Termos: pressão de projeto (máxima combinação de pressão e temperatura que dimensiona o invólucro), pressão de prova hidrostática, pressão de bloqueio ('lockup', saída com vazão nula) e exatidão de regulagem. A pressão de saída é sentida e transmitida a um diafragma que reposiciona um obturador de sede única; diafragma com bordas de apoio chanfradas para não cortar.",
+   "valores": [
+    {"parametro": "Pressão de saída máxima", "valor": "200 psig (1379 kPa)", "item": "1.1"},
+    {"parametro": "Classes de pressão de entrada", "valor": "150 ou 250 psig (1034 ou 1724 kPa)", "item": "6"}
+   ],
+   "figuras": ["esquemas/valvula-controle-ensaio.svg"]
+  },
+  {
+   "titulo": "Requisitos de desempenho e projeto",
+   "item": "5, 6, Tabelas 1–4",
+   "texto": "Ajuste de pressão de saída numa faixa contínua, possível sem tirar a válvula da linha; Cv mínimo por tamanho (Tabela 2, ISA S75); pressões de projeto e de prova por tipo (Tabela 4). Câmara da mola e diafragma dimensionados para a pressão de entrada plena quando exigido. Vazamento externo só gotejamento leve; sem ferramentas especiais. Dimensões face a face pela Tabela 1; extremidades por código (Tabelas 5 a 9: rosca, união, flange, solda). Aço pintado com primer.",
+   "valores": [
+    {"parametro": "Faixa de ajuste da mola", "valor": "≥ 75 % a 125 % da pressão nominal ajustada", "item": "6"},
+    {"parametro": "Estanqueidade após bloqueio", "valor": "aumento ≤ 10 % da pressão ajustada", "item": "5.1.7", "nota": "texto fragmentado no OCR — conferir"},
+    {"parametro": "Prova do diafragma (Tipo I)", "valor": "2 × a maior pressão ajustada ou 200 psig, o maior", "item": "Tabela 4"},
+    {"parametro": "Câmara da mola", "valor": "maior pressão ajustada ou 300 psig (2068 kPa), o maior", "item": "Tabela 4"},
+    {"parametro": "Face a face", "valor": "conforme Tabela 1 por tamanho e conexão (ex.: ≈ 7 a 13 in)", "item": "Tabela 1", "cota": "esquemas/valvula-dimensoes.svg#face-a-face", "nota": "tabela ilegível no OCR — conferir"}
+   ],
+   "figuras": ["esquemas/valvula-dimensoes.svg"]
+  },
+  {
+   "titulo": "Materiais e ensaios",
+   "item": "6, 8",
+   "texto": "Corpo em bronze, latão naval, alumínio-bronze, cobre-níquel ou níquel-cobre; molas de aço tratado ou inox; fixadores F467/F468/F593/F594 ou A193/A194. Ensaios: prova hidrostática do invólucro, estanqueidade de sede e bloqueio, exatidão de regulagem com vazão variando, capacidade (Cv), choque MIL-S-901.",
+   "valores": [
+    {"parametro": "Ensaio de capacidade", "valor": "vazão de água a 60 °F em US gal/min (ISA S75.02)", "item": "8", "cota": "esquemas/valvula-controle-ensaio.svg#montante"}
+   ],
+   "figuras": ["esquemas/valvula-controle-ensaio.svg"]
+  }
+ ]
+}

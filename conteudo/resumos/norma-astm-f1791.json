@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-F1791",
+ "titulo": "ASTM F1791 (97) — Filtros para sistemas de ar ou nitrogênio",
+ "secoes": [
+  {
+   "titulo": "Termos e classificação",
+   "item": "1, 3, 4",
+   "texto": "Projeto, construção, ensaio e desempenho de filtros instalados em linha para proteger equipamentos de partículas em sistemas de ar ou nitrogênio (origem naval). Remoção absoluta = menor partícula (ARP 901) retida com 100 % de eficiência em massa; ponto de bolha = diferencial de pressão que produz um fluxo contínuo de bolhas no elemento submerso (indica o maior poro; serve de controle de produção); estanque a bolhas = nenhum vazamento visível em 3 min. Elemento tipo 1 descartável ou tipo 2 limpável; composição A com desvio (bypass) automático ou B sem; estilo com ou sem indicador de pressão diferencial.",
+   "valores": [
+    {"parametro": "Classes de remoção (nominal / absoluta)", "valor": "20/50 µm, 5/18 µm, 0,4/5 µm", "item": "4.5"},
+    {"parametro": "Estanqueidade a bolhas — tempo de observação", "valor": "3 min", "item": "3.1.3"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  },
+  {
+   "titulo": "Tamanhos, conexões e pressão",
+   "item": "4.2–4.4, Tabela 1",
+   "texto": "Classe de pressão pelos documentos da Tabela 1, igual na entrada e na saída; conexões de entrada e saída idênticas: topo soldado (B16.25), encaixe soldado ou roscado cônico (B16.11, B16.34 classes 150 a 2500), união de brasagem de prata ou de topo/encaixe pelos desenhos NAVSEA (3000 ou 6000 psi).",
+   "valores": [
+    {"parametro": "Tamanhos", "valor": "1/4, 1/2, 3/4, 1, 1 1/4, 1 1/2 e 2 NPS (Ø externo 13,5; 21,3; 26,9; 33,7; 42,4; 48,3; 60,3 mm)", "item": "4.3", "cota": "esquemas/filtro-linha-y-cesto.svg#conexao", "nota": "1ª fração ilegível no OCR (13,5 mm = 1/4 NPS) — conferir"},
+    {"parametro": "União NAVSEA brasada / soldada", "valor": "3000 psi (20,684 MPa) / 6000 psi (41,369 MPa)", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  },
+  {
+   "titulo": "Projeto, desempenho e ensaios",
+   "item": "6, 7, 8, S1",
+   "texto": "Carcaça em inox (304, 304L, 316, 316L) ou material compatível com o fluido, soldável e resistente à corrosão; acesso para trocar ou limpar o elemento sem tirar o filtro da linha; sem manutenção periódica nem lubrificação além da troca do elemento. Elemento resiste a diferencial igual à pressão máxima de entrada sem degradar. Desvio automático, se pedido, ajustado pela Tabela 3 e com a vazão total do filtro. Sem migração de meio filtrante. Ensaios: hidrostático da carcaça, estanqueidade submersa, ponto de bolha (ARP 901), colapso do elemento, desvio (abertura, vazão plena, refechamento), vibração MIL-STD-167-1 tipo I pressurizado, choque e ruído quando pedidos.",
+   "valores": [
+    {"parametro": "Ensaio hidrostático da carcaça", "valor": "1,5 × a pressão nominal a 100 °F (38 °C)", "item": "6.1.2.9, 8.1"},
+    {"parametro": "Refechamento do desvio (Tabela 3)", "valor": "62,5 a 70 psi (431 a 483 kPa) de diferencial", "item": "Tabela 3", "nota": "demais valores da Tabela 3 ilegíveis no OCR — conferir"},
+    {"parametro": "Resistência ao colapso do elemento", "valor": "diferencial = pressão máx. de entrada", "item": "6.1.2.2", "cota": "esquemas/filtro-linha-y-cesto.svg#elemento"},
+    {"parametro": "Estanqueidade (submerso)", "valor": "sem vazamento visível em 3 min", "item": "8.1.3"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  }
+ ]
+}

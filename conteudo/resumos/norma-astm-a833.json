@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-A833",
+ "titulo": "ASTM A833 (84, reaprovada 1996) — Dureza por penetração com durômetros de comparação",
+ "secoes": [
+  {
+   "titulo": "Escopo e aparelho",
+   "item": "1, 3",
+   "texto": "Durômetros portáteis de comparação: um golpe de martelo empurra uma esfera Brinell que marca ao mesmo tempo uma barra-padrão de dureza conhecida e a peça. Comparando os dois diâmetros, obtém-se a dureza da peça (tabela/régua do fabricante). Usado em peças grandes, estruturas montadas ou direções de carga não verticais. Inclui a calibração das barras-padrão.",
+   "valores": [
+    {"parametro": "Leitura do microscópio de medição", "valor": "direta 0,1 mm; estimativa 0,02 mm", "item": "3.2", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#diametro-impressao"}
+   ],
+   "figuras": ["esquemas/dureza-portatil-comparacao-rebote.svg"]
+  },
+  {
+   "titulo": "Peça, verificação e barras-padrão",
+   "item": "4, 5",
+   "texto": "A peça não pode mostrar marca do outro lado; superfície limada, retificada ou polida sem aquecer nem encruar, sem camada descarbonetada; apoio firme. Aparelho e barras verificados pela E10 quando novos, ao trocar a esfera e periodicamente. A barra vem marcada com a dureza; cada face nova é conferida pelo usuário.",
+   "valores": [
+    {"parametro": "Espessura mínima da peça", "valor": "10 × profundidade da impressão", "item": "4.1.1", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#espessura-peca"},
+    {"parametro": "Largura mínima da peça", "valor": "2,5 × Ø da impressão", "item": "4.1.1", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#largura-peca"},
+    {"parametro": "Face da barra aceita se", "valor": "dureza dentro de ± 2 % da marcada", "item": "5.2"}
+   ],
+   "figuras": ["esquemas/dureza-portatil-comparacao-rebote.svg"]
+  },
+  {
+   "titulo": "Procedimento e cálculo",
+   "item": "6, 7",
+   "texto": "Golpe curto e bem guiado (sem rebote/duplo golpe). Impressão na barra não deve ser grande, senão a barra cede lateralmente. Melhor precisão com barra próxima da dureza esperada. Cálculo analítico: B1 = B2 × [10 − √(100 − D1²)] / [10 − √(100 − D2²)], com B2 = dureza da barra, D1 = Ø na barra e D2 = Ø na peça (mm, esfera de 10 mm). Relatório com dureza da peça e da barra, equipamento e diâmetros.",
+   "valores": [
+    {"parametro": "Distância entre a impressão e outras na barra", "valor": "≥ 5 mm", "item": "6.1", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#diametro-impressao"},
+    {"parametro": "Distância da impressão à borda da peça", "valor": "≥ 12,5 mm", "item": "6.1", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#distancia-borda"},
+    {"parametro": "Ø máx. da impressão na barra", "valor": "4,2 mm", "item": "6.2", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#diametro-impressao"},
+    {"parametro": "Diferença de dureza barra × peça recomendada", "valor": "≤ 30 HB", "item": "6.4"}
+   ],
+   "figuras": ["esquemas/dureza-portatil-comparacao-rebote.svg"]
+  }
+ ]
+}

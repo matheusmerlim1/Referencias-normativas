@@ -1,0 +1,69 @@
+{
+ "id": "ASTM-A646",
+ "titulo": "ASTM A646 (95, reaprovada 1999) — Blocos e tarugos de aço-liga, qualidade premium, para forjados aeronáuticos",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e fabricação",
+   "item": "1, 3, 5",
+   "texto": "Semiacabados (blocos e tarugos laminados ou forjados, de seção quadrada, redonda, sextavada, octogonal ou retangular) de aço-liga premium para reforjar peças críticas, como trem de pouso. Classe I: fusão em indução a vácuo ou refusão a arco com eletrodo consumível a vácuo (outros processos, como eletroescória, por acordo). Classe II: forno elétrico ao ar com desgaseificação a vácuo. Fornecido sem tratamento salvo pedido (recozido ou normalizado e revenido até dureza máxima); o fabricante responde por trincas que surjam antes do reaquecimento.",
+   "valores": [
+    {"parametro": "Seção mínima coberta", "valor": "16 in² (103 cm²)", "item": "1.2"},
+    {"parametro": "Redução mínima lingote → bloco (fusão ao ar)", "valor": "2 : 1 em área, para seções de 16 a 225 in²", "item": "5.2.2"},
+    {"parametro": "Acima de 225 in² (1450 cm²)", "valor": "redução por acordo", "item": "5.2.2, 4.1.5"}
+   ],
+   "figuras": ["esquemas/tarugo-ultrassom-condicionamento.svg"]
+  },
+  {
+   "titulo": "Composição (Tabela 2) — exemplos",
+   "item": "6, Tabelas 2–4",
+   "texto": "21 graus padrão (3310, 9310, 4620, 8620, 4330 mod., 4340, 300M, D6AC, maraging, Nitralloy 135 etc.), com dureza Brinell máxima no estado recozido; outros graus pelas faixas da Tabela 3. Análise da corrida (na refusão, de cada lingote: completa num e C e Mn em todos), retirada a meio caminho entre centro e superfície. Residuais limitados.",
+   "valores": [
+    {"parametro": "4340 — C / Ni / Cr / Mo", "valor": "0,38–0,43 / 1,65–2,00 / 0,70–0,90 / 0,20–0,30 %", "item": "Tabela 2"},
+    {"parametro": "300M — Si / P e S máx.", "valor": "1,45–1,80 / 0,012 %", "item": "Tabela 2"},
+    {"parametro": "Dureza máx. recozido — 4340 / 8620", "valor": "285 / 229 HB", "item": "Tabela 2"},
+    {"parametro": "Residuais máx. Cu / Ni / Cr / Mo", "valor": "0,35 / 0,25 / 0,20 / 0,06 %", "item": "6.1.4"}
+   ]
+  },
+  {
+   "titulo": "Avaliação de qualidade: macro, micro, temperabilidade",
+   "item": "7.1, 7.2, 8",
+   "texto": "Macroataque obrigatório em amostras do topo e da base de cada lingote (E381/A604); microlimpeza pela E45 em face longitudinal, a meio raio, topo e base do primeiro e do último lingote (Classe I: método D, carta JK modificada; Classe II: método A). Temperabilidade Jominy (A255) em toda corrida. Critérios de aceitação por acordo.",
+   "valores": [
+    {"parametro": "Local da amostra de microlimpeza", "valor": "a meio caminho entre centro e superfície", "item": "7.2", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#profundidade"}
+   ],
+   "figuras": ["esquemas/tarugo-ultrassom-condicionamento.svg"]
+  },
+  {
+   "titulo": "Ultrassom",
+   "item": "7.3, Tabela 1",
+   "texto": "Obrigatório salvo dispensa. Feixe reto (onda longitudinal) por imersão (seções menores) ou contato; blocos de duas faces adjacentes, redondos em ≥ 180° radialmente. Calibração por blocos com furo de fundo plano (E127) até cerca de 12 in; acima, pelo eco de fundo por acordo. Rejeita: indicação isolada acima do furo do nível; duas próximas acima do furo de 'múltiplas'; alongada acima do comprimento/resposta do nível.",
+   "valores": [
+    {"parametro": "Faixa de frequência do aparelho", "valor": "1 a 5 MHz", "item": "7.3.2"},
+    {"parametro": "Limite para calibrar com furo de fundo plano", "valor": "seção até ≈ 12 in (305 mm)", "item": "7.3.1.2", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#secao"},
+    {"parametro": "Imersão recomendada", "valor": "seção < ≈ 8 in (203 mm)", "item": "7.3.3", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#secao"},
+    {"parametro": "Nível AA — furo isolado / múltiplas / alongada", "valor": "3/64 in (1,2) / 2/64 in (0,8) / 2/64 até 1/2 in de comprimento", "item": "Tabela 1", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#furo-fundo-plano"},
+    {"parametro": "Nível A — furo isolado / múltiplas", "valor": "5/64 in (2,0 mm) / 3/64 in (1,2 mm)", "item": "Tabela 1", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#furo-fundo-plano"},
+    {"parametro": "Nível B — furo isolado / múltiplas", "valor": "8/64 in (3,2 mm) / 5/64 in (2,0 mm)", "item": "Tabela 1", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#furo-fundo-plano"},
+    {"parametro": "Alongada — comprimento máx. (níveis A e B)", "valor": "até 1 in (25,4 mm)", "item": "Tabela 1", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#alongada"},
+    {"parametro": "Múltiplas = distância entre centros", "valor": "< 1 in (25,4 mm)", "item": "7.3.9.2", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#entre-centros"},
+    {"parametro": "Diferença de profundidade admitida para a comparação", "valor": "< 1 in: ±1/8 in; 1–3 in: ±1/4 in; > 3 in: ±1/2 in; > 6 in: ±1 in", "item": "7.3.8.1", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#distancia-metal"},
+    {"parametro": "Eco de fundo bloco × peça", "valor": "variação ≤ 25 %", "item": "7.3.7.2"},
+    {"parametro": "Eco de fundo (seções > 12 in)", "valor": "75 % a < 100 % da tela", "item": "7.3.8.3"}
+   ],
+   "figuras": ["esquemas/tarugo-ultrassom-condicionamento.svg"]
+  },
+  {
+   "titulo": "Massa, condicionamento e marcação",
+   "item": "9, 10, 11, 13",
+   "texto": "Tolerância de massa por peça ou lote. Defeitos superficiais podem ser removidos por esmerilhamento limitado, com concavidade larga; oxicorte ou escarfagem só com pré-aquecimento controlado. Marcação por punção: fabricante, corrida, A646, classe, grau, lingote e posição de corte. Reclamação de análise em até 60 dias.",
+   "valores": [
+    {"parametro": "Variação de massa — peça ou lote < 20 t / lote ≥ 20 t", "valor": "± 5 % / ± 2,5 %", "item": "9.1"},
+    {"parametro": "Profundidade de condicionamento", "valor": "1/16 in (1,6 mm) por polegada da dimensão, até 3/4 in (19 mm)", "item": "10.4", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#condicionamento-profundidade"},
+    {"parametro": "Dimensão de referência do condicionamento", "valor": "a dimensão da seção na direção da cavidade", "item": "10.4", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#dimensao-condicionada"},
+    {"parametro": "Largura mínima da cavidade", "valor": "4 × a profundidade máxima", "item": "10.4", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#condicionamento-largura"},
+    {"parametro": "Dois lados paralelos opostos (soma)", "valor": "≤ 1,5 × o máximo de um lado", "item": "10.4", "cota": "esquemas/tarugo-ultrassom-condicionamento.svg#condicionamento-profundidade"}
+   ],
+   "figuras": ["esquemas/tarugo-ultrassom-condicionamento.svg"]
+  }
+ ]
+}

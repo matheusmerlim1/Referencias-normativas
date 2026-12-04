@@ -1,0 +1,34 @@
+{
+ "id": "ASTM-F1716",
+ "titulo": "ASTM F1716 (96) — Guia de transição e manutenção de sistemas de software navais",
+ "secoes": [
+  {
+   "titulo": "Finalidade",
+   "item": "1, 4",
+   "texto": "Plano recomendado para transferir software naval de quem o desenvolveu para outro agente de suporte (que precisa ficar apto a fazer mudanças e ampliações extensas) e um modelo iterativo de gestão da manutenção. Vale sobretudo para software que exige esforço de projeto e cujos requisitos são de desempenho. Termos pela E1013, E622, IEEE 100 e 610.12.",
+   "valores": [
+    {"parametro": "Aplicação", "valor": "software naval mantido por terceiro diferente do fornecedor", "item": "4.1"}
+   ],
+   "figuras": ["esquemas/gestao-ciclo-melhoria.svg"]
+  },
+  {
+   "titulo": "Plano de transição",
+   "item": "5",
+   "texto": "O desenvolvedor identifica e registra tudo o que o agente de suporte vai precisar: recursos de software (compiladores, ligadores, ferramentas CASE, sistemas operacionais especiais, versões e licenças, quem fornece, se ainda há suporte do fabricante, proteção contra vírus certificada), instalações (salas, maquetes, alimentação especial), hardware, documentação (planos, especificações, projeto, casos e relatórios de ensaio, manuais, registros de beta-teste e V&V, problemas relevantes do desenvolvimento), pessoal (número e qualificação), outros recursos e consumíveis, inter-relações, procedimentos recomendados e lições aprendidas, treinamento e áreas com mudança prevista. O plano de transição define atividades (reuniões, preparação, entrega, instalação e verificação do ambiente de suporte, treinamento), responsáveis, recursos, cronograma e marcos.",
+   "valores": [
+    {"parametro": "Conteúdo do plano", "valor": "software, instalações, hardware, documentos, pessoal, outros recursos, treinamento, áreas de mudança, cronograma", "item": "5.1.1–5.1.12"}
+   ],
+   "figuras": ["esquemas/gestao-ciclo-melhoria.svg"]
+  },
+  {
+   "titulo": "Manutenção e maturidade",
+   "item": "6, 7",
+   "texto": "A manutenção começa depois da transição e da aceitação pelo agente de suporte; pode ser pedida pelo usuário ou pelo mantenedor; recomenda-se o modelo de processos da IEEE 1219. Os processos do agente de suporte devem ser certificados no mínimo no nível 2 do CMM do SEI (v1.1), equivalente à ISO 9000-3.",
+   "valores": [
+    {"parametro": "Maturidade mínima recomendada", "valor": "CMM nível 2 (SEI v1.1)", "item": "7.1"},
+    {"parametro": "Modelo de manutenção", "valor": "IEEE 1219", "item": "6.1"}
+   ],
+   "figuras": ["esquemas/gestao-ciclo-melhoria.svg"]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "ASTM-A986",
+ "titulo": "ASTM A986/A986M (98) — Partículas magnéticas em virabrequins forjados de fibra contínua",
+ "secoes": [
+  {
+   "titulo": "Escopo e procedimento",
+   "item": "1, 4, 6",
+   "texto": "Partículas magnéticas em virabrequins de fibra contínua (CGF) para motores diesel de média rotação (locomotivas, propulsão naval, geração, motores a gás), fabricados pela A983. Exame pela A966 com método úmido fluorescente; proibidos eletrodos 'prod' nas superfícies acabadas; sapatas só em superfícies planas não críticas. A peça é dividida em quatro zonas de solicitação decrescente; indicação aberta = visível com lupa após retirar as partículas.",
+   "valores": [
+    {"parametro": "Ampliação mínima para classificar como aberta", "valor": "5×", "item": "6.1.1", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg", "esquemas/end-particulas-magneticas-yoke.svg"]
+  },
+  {
+   "titulo": "Zonas",
+   "item": "5, Fig. 1",
+   "texto": "Zona 1 (crítica maior): setor de ±60° a partir das 6 h no moente e das 12 h no munhão, com faixa sobre o colar e faixa ao longo do mancal a partir da concordância; e a região em volta de cada furo de óleo, que desce pelo furo. Zona 2: restante das concordâncias, solda de contrapeso. Zona 3: superfícies de mancal, acionamentos auxiliares, assentos de engrenagem, rasgos de chaveta, raios do flange. Zona 4: braços, faces e periferia do flange e o resto.",
+   "valores": [
+    {"parametro": "Setor crítico", "valor": "± 60°", "item": "5.1.1, 5.1.2", "cota": "esquemas/virabrequim-areas-criticas.svg#setor"},
+    {"parametro": "Faixa acima do colar", "valor": "3/8 in [10 mm]", "item": "5.1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#faixa-colar", "nota": "OCR — conferir"},
+    {"parametro": "Faixa ao longo do mancal", "valor": "5/8 in [15 mm]", "item": "5.1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#faixa-axial", "nota": "OCR — conferir"},
+    {"parametro": "Área crítica do furo de óleo — Ø", "valor": "3 d (d = Ø do furo antes do raio), centrada no furo", "item": "5.1.3", "cota": "esquemas/virabrequim-areas-criticas.svg#furo-oleo"},
+    {"parametro": "Área crítica dentro do furo", "valor": "profundidade igual ao Ø do furo", "item": "5.1.3", "cota": "esquemas/virabrequim-areas-criticas.svg#furo-oleo"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg"]
+  },
+  {
+   "titulo": "Aceitação por zona",
+   "item": "7, 8",
+   "texto": "Zona 1: nenhuma indicação; remover por polimento mantendo a forma da concordância. Zona 2: abertas não permitidas (removidas); não abertas limitadas em comprimento em relação ao diâmetro D. Zona 3: abertas curtas aceitas com soma limitada; maiores removidas por cavidade rasa. Zona 4: limites mais folgados. Cavidades com raio de fundo ≈ 3 × profundidade, bem concordadas; cuidado com camada nitretada ou temperada por indução.",
+   "valores": [
+    {"parametro": "Zona 1 — profundidade máx. do polimento", "valor": "0,006 in [0,15 mm] abaixo da cota mínima da concordância", "item": "7.1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#rebaixo"},
+    {"parametro": "Zona 1 — área polida", "valor": "≤ 5 % da área crítica maior", "item": "7.1.2"},
+    {"parametro": "Zona 2 — profundidade máx. da remoção", "valor": "0,010 in [0,25 mm] abaixo da cota mínima", "item": "7.2.1", "cota": "esquemas/virabrequim-areas-criticas.svg#cavidade"},
+    {"parametro": "Zona 2 — não aberta: comprimento máx. / soma", "valor": "2 % de D / 0,75 in [20 mm] por concordância", "item": "7.2.2", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Zona 2 — área de cavidades na concordância", "valor": "≤ 5 % (rebaixos) e ≤ 8 % (combinadas)", "item": "7.2.1, 7.2.4", "nota": "OCR — conferir"},
+    {"parametro": "Solda de contrapeso — indicação linear máx.", "valor": "1/2 in [13 mm]", "item": "7.2.5.2", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao", "nota": "OCR — conferir (fração ilegível; [13 mm] inferido)"},
+    {"parametro": "Solda de contrapeso — cantos sem indicação", "valor": "1 in [25 mm] de cada lado a partir dos cantos", "item": "7.2.5.3", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Zona 3 — aberta aceita", "valor": "≤ 0,20 in [5 mm] cada, soma ≤ 0,50 in [13 mm]", "item": "7.3.1", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Zona 3 — remoção / área de cavidades", "valor": "≤ 0,010 in [0,25 mm] / ≤ 3 % da área", "item": "7.3.2", "cota": "esquemas/virabrequim-areas-criticas.svg#cavidade"},
+    {"parametro": "Zona 4 — aberta somada máx. / cavidade máx.", "valor": "1,0 in [25 mm] / 0,25 in [5 mm]", "item": "7.4.1, 7.4.2", "cota": "esquemas/virabrequim-areas-criticas.svg#cavidade", "nota": "OCR — conferir (0,25 in ≠ 5 mm: inconsistência da cópia)"},
+    {"parametro": "Raio de fundo da cavidade", "valor": "≈ 3 × profundidade", "item": "8.1", "cota": "esquemas/virabrequim-areas-criticas.svg#cavidade"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg"]
+  }
+ ]
+}

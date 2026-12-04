@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-A903",
+ "titulo": "ASTM A903/A903M (99) — Aceitação da superfície de fundidos de aço por partículas magnéticas e penetrante",
+ "secoes": [
+  {
+   "titulo": "Escopo, definições e pedido",
+   "item": "1, 3, 4, 5",
+   "texto": "Critérios de aceitação para a superfície de fundidos de aço examinados por partículas magnéticas (guia E709) ou líquido penetrante (E165), quando o pedido citar esta norma. O pedido diz o método, a qualificação do pessoal (procedimento acordado), a extensão (peças e superfícies) e o nível de aceitação — se houver níveis diferentes por região, anexa-se desenho de END.",
+   "valores": [
+    {"parametro": "Indicação linear", "valor": "comprimento ≥ 3 × largura (abaixo disso: não linear)", "item": "3.1.1, 3.1.2"},
+    {"parametro": "Só é relevante se a maior dimensão passar de", "valor": "1/16 in [1,6 mm]", "item": "3.1.3", "cota": "esquemas/end-indicacoes-aceitacao.svg#relevancia"}
+   ],
+   "figuras": ["esquemas/end-indicacoes-aceitacao.svg", "esquemas/end-superficie-pt-mt-acfm.svg"]
+  },
+  {
+   "titulo": "Avaliação",
+   "item": "6",
+   "texto": "Indicações relevantes vêm de descontinuidades mecânicas (sangramento do penetrante ou retenção de partículas). Indicações falsas (irregularidades da superfície, variações metalúrgicas ou de permeabilidade) podem ser reexaminadas após condicionamento; por acordo, o penetrante confirma indicações de partículas. Áreas amplas de fundo fluorescente ou acúmulo que mascarem defeitos são inaceitáveis: limpar e reexaminar."
+  },
+  {
+   "titulo": "Aceitação (Tabela 1)",
+   "item": "7, Tabela 1",
+   "texto": "Cada indicação relevante isolada não pode passar do tamanho do nível. Em conjunto: muitas indicações numa área pequena rejeitam, mesmo aceitáveis uma a uma (área tomada na posição mais desfavorável). Nos níveis I a III, quatro ou mais em linha ou agrupadas, muito próximas borda a borda, rejeitam; nos níveis IV e V, esse grupo é avaliado como uma única indicação (linear ou não linear).",
+   "valores": [
+    {"parametro": "Linear máx. — nível I / II / III", "valor": "1/16 [1,6] / 1/8 [3,2] / 3/16 in [4,8 mm]", "item": "Tabela 1", "cota": "esquemas/end-indicacoes-aceitacao.svg#comprimento-linear"},
+    {"parametro": "Linear máx. — nível IV / V", "valor": "1/4 [6,4] / 3/8 in [9,5 mm]", "item": "Tabela 1", "cota": "esquemas/end-indicacoes-aceitacao.svg#comprimento-linear"},
+    {"parametro": "Não linear máx. — nível I / II / III", "valor": "1/8 [3,2] / 3/16 [4,8] / 3/16 in [4,8 mm]", "item": "Tabela 1", "cota": "esquemas/end-indicacoes-aceitacao.svg#diametro-arredondada"},
+    {"parametro": "Não linear máx. — nível IV / V", "valor": "1/4 [6,4] / 3/8 in [9,5 mm]", "item": "Tabela 1", "cota": "esquemas/end-indicacoes-aceitacao.svg#diametro-arredondada"},
+    {"parametro": "Acúmulo inaceitável", "valor": "≥ 10 indicações em 6 in² [38,7 cm²], maior lado ≤ 6 in [152 mm]", "item": "7.2", "cota": "esquemas/end-indicacoes-aceitacao.svg#area-avaliacao"},
+    {"parametro": "Alinhadas ou agrupadas (níveis I–III)", "valor": "≥ 4 com afastamento ≤ 1/16 in [1,6 mm] borda a borda", "item": "7.3.1, 7.3.2", "cota": "esquemas/end-indicacoes-aceitacao.svg#espacamento-borda"}
+   ],
+   "figuras": ["esquemas/end-indicacoes-aceitacao.svg"]
+  },
+  {
+   "titulo": "Certificação",
+   "item": "8, S1",
+   "texto": "O fabricante certifica o método usado e o nível atendido (com o ano da norma). Relatório certificado (S1) com cliente, pedido, material, peça, procedimento de END, critério, nº de controle, nome e nível do inspetor."
+  }
+ ]
+}

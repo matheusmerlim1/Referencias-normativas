@@ -1,0 +1,46 @@
+{
+ "id": "ASTM-A327",
+ "titulo": "ASTM A327 (91, reaprovada 1997) — Ensaio de impacto em ferros fundidos",
+ "secoes": [
+  {
+   "titulo": "Escopo e métodos",
+   "item": "1, 3, 8, 9",
+   "texto": "Impacto em ferro cinzento, branco, maleável, nodular e nodular austemperado (ADI); não vale para cilindros coquilhados. Método A: barra redonda sem entalhe, biapoiada, para ferro cinzento e branco. Método B: Charpy padrão com entalhe em V (ou sem entalhe) para maleável e nodular; o ADI é sempre ensaiado sem entalhe, após o austêmpera (retífica e entalhe feitos depois do tratamento). O sem entalhe absorve muito mais energia e serve para ferros de baixa tenacidade. Máquina de pêndulo como na E23.",
+   "valores": [
+    {"parametro": "Capacidade mínima da máquina", "valor": "110 ft·lbf", "item": "4.1, 10.1"},
+    {"parametro": "Escala sensível / pêndulo menor", "valor": "quando os valores forem < 25 ft·lbf", "item": "10.2"},
+    {"parametro": "Número mínimo de corpos de prova", "valor": "3", "item": "6.3, 12.4"}
+   ],
+   "figuras": ["esquemas/ensaio-charpy-izod.svg", "esquemas/ferro-fundido-barra-ensaio.svg"]
+  },
+  {
+   "titulo": "Método A — barra redonda (cinzento e branco)",
+   "item": "5, 6, 7",
+   "texto": "Cilindro usinado ou retificado liso, ensaiado à temperatura ambiente no vão indicado. Examinar as metades quanto a interferência com o apoio. Resultado: energia (ft·lbf) com o diâmetro da barra.",
+   "valores": [
+    {"parametro": "Tipo A — Ø / comprimento", "valor": "1,125 ± 0,002 in / 8,0 ± 0,5 in", "item": "5.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#d-barra-transversal"},
+    {"parametro": "Tipo A — vão entre apoios", "valor": "6,00 ± 0,03 in", "item": "5.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#vao-apoios"},
+    {"parametro": "Tipo M — Ø / comprimento", "valor": "0,787 ± 0,001 in / 4,73 ± 0,08 in", "item": "5.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#d-barra-transversal"},
+    {"parametro": "Tipo M — vão entre apoios", "valor": "3,937 ± 0,020 in", "item": "5.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#vao-apoios"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-barra-ensaio.svg"]
+  },
+  {
+   "titulo": "Método B — Charpy (maleável, nodular, tubo nodular)",
+   "item": "11, 12, 13, Figs. 1–3",
+   "texto": "Barra Charpy com entalhe em V (Fig. 1) ou sem entalhe (Fig. 3), superfície usinada sem rebarba no entalhe. Corpo de tubo de ferro nodular: largura fixa medida da face entalhada e espessura igual à parede, usinada só se não couber na máquina; a energia é normalizada para parede de 0,40 in multiplicando por 0,40/t. Ensaio à temperatura ambiente salvo outra indicação.",
+   "valores": [
+    {"parametro": "Temperatura de ensaio padrão", "valor": "21 ± 6 °C (70 ± 10 °F)", "item": "12.2"},
+    {"parametro": "Corpo de tubo nodular — largura", "valor": "0,500 in", "item": "11.3", "cota": "esquemas/ensaio-charpy-izod.svg#secao"},
+    {"parametro": "Correção da energia (tubo)", "valor": "E corrigida = (0,40 / t) × E medida (t em in)", "item": "13.1.2"},
+    {"parametro": "Tolerância da seção", "valor": "± 0,001 in", "item": "Fig. 1, nota", "cota": "esquemas/ensaio-charpy-izod.svg#secao"},
+    {"parametro": "Comprimento", "valor": "+0 / −0,100 in", "item": "Fig. 1, nota", "cota": "esquemas/ensaio-charpy-izod.svg#comprimento"},
+    {"parametro": "Ângulo do entalhe", "valor": "± 1°", "item": "Fig. 1, nota", "cota": "esquemas/ensaio-charpy-izod.svg#entalhe-angulo"},
+    {"parametro": "Raio e profundidade do entalhe", "valor": "± 0,001 in", "item": "Fig. 1, nota", "cota": "esquemas/ensaio-charpy-izod.svg#raio-entalhe"},
+    {"parametro": "Posição do entalhe (L/2)", "valor": "± 0,040 in", "item": "Figs. 1 e 2, notas", "cota": "esquemas/ensaio-charpy-izod.svg#centro-entalhe"},
+    {"parametro": "Esquadro entre faces adjacentes", "valor": "90° ± 10 min", "item": "Fig. 1, nota", "cota": "esquemas/ensaio-charpy-izod.svg#secao"}
+   ],
+   "figuras": ["esquemas/ensaio-charpy-izod.svg"]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A938",
+ "titulo": "ASTM A938 (97) — Ensaio de torção de arame",
+ "secoes": [
+  {
+   "titulo": "Finalidade e aparelho",
+   "item": "1, 4, 5",
+   "texto": "Torcer um arame metálico até romper e contar as voltas: como a tensão de cisalhamento é máxima na superfície, o ensaio é sensível a pequenas variações do material e mede a ductilidade em torção. Garras coaxiais, uma delas livre para deslizar no eixo e aplicar leve tração; contador de voltas; anteparo contra estilhaços.",
+   "valores": [
+    {"parametro": "Coaxialidade das garras", "valor": "dentro de 10°", "item": "5.1.1", "nota": "valor como impresso"}
+   ],
+   "figuras": ["esquemas/cabo-arame-ensaio-torcao.svg"]
+  },
+  {
+   "titulo": "Corpo de prova",
+   "item": "6",
+   "texto": "Arame reto, endireitado à mão sem torcer nem riscar (riscos e pites antecipam a fratura). Comprimento entre garras recomendado de 8 in; se outro for usado, o número mínimo de voltas muda na mesma proporção (Tx = TL·Lx/LL). Para não escorregar, as pontas costumam ser dobradas a ~90°.",
+   "valores": [
+    {"parametro": "Comprimento entre garras recomendado", "valor": "8 in (203 mm)", "item": "6.2.1", "cota": "esquemas/cabo-arame-ensaio-torcao.svg#entre-garras"},
+    {"parametro": "Voltas mínimas para outro comprimento", "valor": "Tx = TL × Lx / 8 in", "item": "6.2.3", "cota": "esquemas/cabo-arame-ensaio-torcao.svg#entre-garras"},
+    {"parametro": "Ponta dobrada a ~90°", "valor": "≥ 1/2 in (12,7 mm) em cada ponta", "item": "6.3", "cota": "esquemas/cabo-arame-ensaio-torcao.svg#ponta-dobrada"}
+   ],
+   "figuras": ["esquemas/cabo-arame-ensaio-torcao.svg"]
+  },
+  {
+   "titulo": "Procedimento (Tabelas 1 e 2)",
+   "item": "7",
+   "texto": "Tração leve, só para manter o arame no eixo. Velocidade constante e baixa para não aquecer (aquecer reduz as voltas). Gira-se até separação completa. Atingindo o mínimo, passa, onde quer que rompa; se não atingir e a primeira fratura ficar a até 2 diâmetros da garra, o ensaio é inválido e se repete.",
+   "valores": [
+    {"parametro": "Tração — Ø 0,28–0,42 mm / 1,54–1,79 mm / 3,07–4,06 mm", "valor": "4 N / 49 N / 111 N (1 / 11 / 25 lb)", "item": "Tabela 1", "cota": "esquemas/cabo-arame-ensaio-torcao.svg#diametro-arame"},
+    {"parametro": "Tração — Ø > 0,160 in (4,06 mm)", "valor": "1 % da carga máxima nominal do arame", "item": "Tabela 1", "cota": "esquemas/cabo-arame-ensaio-torcao.svg#diametro-arame"},
+    {"parametro": "Velocidade máx. por 100 diâmetros de comprimento — Ø < 1,02 mm / 1,02 a < 3,61 mm / ≥ 3,61 mm", "valor": "90 / 60 / 30 rpm", "item": "Tabela 2", "cota": "esquemas/cabo-arame-ensaio-torcao.svg#diametro-arame"},
+    {"parametro": "Zona de fratura que invalida o ensaio", "valor": "até 2 × Ø a partir da garra", "item": "7.3.2", "cota": "esquemas/cabo-arame-ensaio-torcao.svg#zona-garra"}
+   ],
+   "figuras": ["esquemas/cabo-arame-ensaio-torcao.svg"]
+  },
+  {
+   "titulo": "Relatório",
+   "item": "8, 9",
+   "texto": "Identificação, diâmetro, comprimento ensaiado e total de voltas até romper (com frações). Se há só mínimo especificado, pode-se parar ao atingi-lo e registrar que não rompeu. Precisão não estabelecida; influem comprimento e retilineidade, tração, velocidade e local da fratura."
+  }
+ ]
+}

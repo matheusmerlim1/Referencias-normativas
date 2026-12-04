@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-F1795",
+ "titulo": "ASTM F1795 (97) — Válvulas redutoras de pressão para sistemas de ar ou nitrogênio",
+ "secoes": [
+  {
+   "titulo": "Termos e classificação",
+   "item": "1, 3, 4",
+   "texto": "Redutoras autônomas (sem energia externa) para ar ou nitrogênio, com carga por mola ou por domo de gás. Precisão de regulação = variação da pressão reduzida com qualquer combinação de pressão de entrada, vazão e temperatura ambiente; ajuste feito sem vazão (condição de bloqueio, 'lock-up') e à temperatura ambiente. Capacidade em falha aberta = vazão que passa quando, por falha mecânica, a válvula fica na posição de menor resistência — dado essencial para dimensionar a válvula de alívio a jusante. Tipo I: entrada e saída com a mesma classe; tipo II: saída com classe menor que a entrada. Conexões pela Tabela 1; conjunto redutor completo pela F1685.",
+   "valores": [
+    {"parametro": "Tamanhos", "valor": "1/8 a 2 NPS (Ø externo 10,2 a 60,3 mm)", "item": "4.1.2", "cota": "esquemas/valvula-dimensoes.svg#dn"},
+    {"parametro": "Estanqueidade a bolhas", "valor": "nenhum vazamento visível em 3 min", "item": "3.1.2"}
+   ],
+   "figuras": ["esquemas/valvula-redutora-pressao-vapor.svg", "esquemas/valvula-controle-ensaio.svg"]
+  },
+  {
+   "titulo": "Construção",
+   "item": "6",
+   "texto": "Materiais contra corrosão galvânica e engripamento. Portas acessíveis a chaves padrão; roscas protegidas por tampões plásticos no transporte; todas as peças internas acessíveis para ajuste e serviço; ajuste do ponto inviolável quando pedido.",
+   "valores": [
+    {"parametro": "Ensaio hidrostático da carcaça", "valor": "≥ 1,5 × a(s) classe(s) a 100 °F (38 °C), na entrada e na saída", "item": "6.1.3, 8"}
+   ],
+   "figuras": ["esquemas/valvula-redutora-pressao-vapor.svg"]
+  },
+  {
+   "titulo": "Desempenho",
+   "item": "7, Tabela 4",
+   "texto": "A precisão exigida depende da pressão ajustada (Tabela 4); abaixo de 10 psig, conforme o pedido. Faixa mínima de ajuste: mola — ± 5 % ou ± 2 psi; domo de gás — ± 25 % ou 10 psi, o que for maior. Ensaios suplementares de vibração (MIL-STD-167-1 tipo I pressurizado), choque e ruído; desenhos com lista de materiais, faixa de ajuste, condições de operação e capacidade em falha aberta; manual técnico.",
+   "valores": [
+    {"parametro": "Faixa de ajuste — carga por mola", "valor": "± 5 % da pressão ajustada ou ± 2 psi (13,8 kPa), o maior", "item": "7.1.3", "cota": "esquemas/valvula-controle-ensaio.svg#jusante"},
+    {"parametro": "Faixa de ajuste — domo de gás", "valor": "± 25 % ou ± 10 psi (68,9 kPa), o maior", "item": "7.1.3", "cota": "esquemas/valvula-controle-ensaio.svg#jusante"},
+    {"parametro": "Precisão — 51 a 100 psig", "valor": "−16 % / +2 %", "item": "Tabela 4", "nota": "Tabela 4 muito degradada no OCR (demais faixas até > 1000 psig) — conferir"},
+    {"parametro": "Precisão — acima de 1000 psig", "valor": "−7 % / +1 %", "item": "Tabela 4", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/valvula-controle-ensaio.svg"]
+  }
+ ]
+}

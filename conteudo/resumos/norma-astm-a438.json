@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-A438",
+ "titulo": "ASTM A438 (80, reaprovada 1997) — Ensaio transversal (flexão) de ferro fundido cinzento",
+ "secoes": [
+  {
+   "titulo": "Uso e barras de ensaio",
+   "item": "1, 2, 3, Fig. 1",
+   "texto": "Flexão de barra cilíndrica fundida à parte, sem usinar: estimativa rápida e barata da resistência (não substitui a tração) e comparação de ductilidade pela flecha. Três tamanhos; o diâmetro no meio deve respeitar a tolerância. Molde à temperatura ambiente; a barra esfria no molde até < 490 °C antes de ir ao ar.",
+   "valores": [
+    {"parametro": "Barra A — Ø / comprimento / vão", "valor": "0,88 ± 0,03 in (22,4 mm) / 15 in / 12 in (305 mm)", "item": "Fig. 1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#d-barra-transversal"},
+    {"parametro": "Barra B — Ø / comprimento / vão", "valor": "1,20 ± 0,06 in (30,5 mm) / 21 in / 18 in (457 mm)", "item": "Fig. 1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#vao-apoios"},
+    {"parametro": "Barra C — Ø / comprimento / vão", "valor": "2,00 ± 0,10 in (50,8 mm) / 27 in / 24 in (610 mm)", "item": "Fig. 1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#d-barra-transversal"},
+    {"parametro": "Tolerância do comprimento", "valor": "± 1 in (25,4 mm)", "item": "Fig. 1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#comprimento"},
+    {"parametro": "Espessura de parede equivalente — A / B / C", "valor": "6,4–12,7 / 13,0–25,4 / 25,7–50,8 mm", "item": "Tabela 3", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#secao-controladora"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-barra-ensaio.svg"]
+  },
+  {
+   "titulo": "Procedimento e correção",
+   "item": "4, Tabela 1",
+   "texto": "Barra bruta biapoiada com carga no meio do vão; apoios e cutelo cilíndricos, transversais à barra, com contato quase pontual. Barra 'redonda' se a diferença entre Ø máx. e mín. no meio for pequena; senão é 'elíptica'. Carga aplicada na direção do menor diâmetro; carga e flecha corrigidas dividindo pelo fator da Tabela 1 (entrando com o diâmetro mínimo).",
+   "valores": [
+    {"parametro": "Ø da superfície de apoio e do cutelo", "valor": "1/4 a 1 in (6,4 a 25,4 mm)", "item": "4.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#vao-apoios"},
+    {"parametro": "Limite redonda × elíptica — barra A", "valor": "Ø máx. − Ø mín. < 0,025 in (0,64 mm)", "item": "4.1.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#d-barra-transversal"},
+    {"parametro": "Limite redonda × elíptica — barras B e C", "valor": "< 0,050 in (1,27 mm)", "item": "4.1.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#d-barra-transversal"},
+    {"parametro": "Fator de correção — barra B com Ø 1,10 in", "valor": "carga 0,770; flecha 1,091", "item": "Tabela 1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#d-barra-transversal"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-barra-ensaio.svg"]
+  },
+  {
+   "titulo": "Resultados derivados",
+   "item": "Notas 1–3, Tabela 2",
+   "texto": "Módulo de ruptura e módulo de elasticidade aparente por fórmulas de viga com S (carga), L (vão), D (diâmetro) e y (flecha). A Tabela 2 relaciona aproximadamente a carga transversal corrigida com a resistência à tração do ferro.",
+   "valores": [
+    {"parametro": "Módulo de ruptura", "valor": "MR = 2,55 S·L / D³ (psi; lbf e in)", "item": "Nota 3", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#vao-apoios"},
+    {"parametro": "Módulo de elasticidade aparente", "valor": "E = 0,424 S·L³ / (y·D⁴)", "item": "Nota 3", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#flecha"},
+    {"parametro": "Ferro de 30 ksi — carga aprox. A / B / C", "valor": "1150 / 2200 / 7600 lbf", "item": "Tabela 2"},
+    {"parametro": "Ferro de 40 ksi — carga aprox. A / B / C", "valor": "1400 / 2600 / 9100 lbf", "item": "Tabela 2"}
+   ]
+  }
+ ]
+}

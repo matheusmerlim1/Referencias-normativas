@@ -340,7 +340,8 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    T3 SOLDA FEITO (52, 887 valores, 571 com cota, +15 SVG).
    T4 ESTRUTURAS FEITO (49, 689 valores, 363 com cota, +19 SVG).
    T5 CORROSÃO FEITO (52, 699 valores, 401 com cota, +7 SVG).
-   >>> RETOMAR: T6… (ensaios 83, materiais 186 em 4 sublotes, geral 120),
+   T6 ENSAIOS FEITO (83, 947 valores, 507 com cota, +38 SVG). Títulos das 109 ASTM com OCR corrigidos (vinham do catálogo/OCR sujo).
+   >>> RETOMAR: T7… (materiais 186 em 4 sublotes, geral 120),
    1 agente por vez. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
    (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
    depois resumos por lote, 1 agente por vez.

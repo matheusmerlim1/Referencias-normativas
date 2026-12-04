@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-A936",
+ "titulo": "ASTM A936/A936M (95) — Chapa e tira ARBL em bobina de grande espessura, laminada a quente, com conformabilidade melhorada",
+ "secoes": [
+  {
+   "titulo": "Escopo e dimensões",
+   "item": "1, 3, 4",
+   "texto": "Versão de grande espessura da A715: aço ARBL acalmado, grão fino, microligado (Nb, Ti, V, Zr…) e com controle de inclusões, conformabilidade superior à da A935. Só em bobinas; graus 50, 60, 70 e 80 pelo escoamento mínimo em ksi. Tolerâncias pela A635. Pedido informa diâmetros interno e externo e peso máximo da bobina.",
+   "valores": [
+    {"parametro": "Tira — largura / espessura", "valor": "> 8 a 12 in (200–300 mm) / 0,230 a 1,000 in (6,0–25 mm)", "item": "1.1.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Chapa — largura > 48 in (1200 mm)", "valor": "espessura 0,180–1,000 in (4,5–25 mm)", "item": "1.1.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#largura"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "6, Tabelas 2 e 3",
+   "texto": "Limites baixos de P e S; resíduos (Cu, Ni, Cr, Mo) limitados na Tabela 3.",
+   "valores": [
+    {"parametro": "Mn / P / S máx.", "valor": "1,65 / 0,025 / 0,035 %", "item": "Tabela 2", "nota": "OCR — conferir"},
+    {"parametro": "Cu máx. (resíduo, corrida)", "valor": "0,20 %", "item": "Tabela 3"}
+   ]
+  },
+  {
+   "titulo": "Tração e dobramento",
+   "item": "7, Tabela 1, Apêndice",
+   "texto": "Corpo de tração tirado a meio caminho entre o centro e a borda, longitudinal. Reensaio permitido quando o resultado fica próximo do limite (dentro de 1000 psi na resistência ou no escoamento, ou 2 % no alongamento). Tabela do apêndice com raios mínimos sugeridos para dobra de 90°.",
+   "valores": [
+    {"parametro": "Grau 50 / 60 / 70 / 80 — escoamento mín.", "valor": "50 (345) / 60 (415) / 70 (485) / 80 (550) ksi (MPa)", "item": "Tabela 1"},
+    {"parametro": "Grau 50 / 60 / 70 / 80 — resistência mín.", "valor": "60 (415) / 70 (485) / 80 (550) / 90 (620) ksi (MPa)", "item": "Tabela 1"},
+    {"parametro": "Margem para reensaio", "valor": "1000 psi (7 MPa) ou 2 % de alongamento", "item": "8.1"},
+    {"parametro": "Raio mínimo sugerido de dobra 90°", "valor": "múltiplo de t (tabela do apêndice)", "item": "Apêndice", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  }
+ ]
+}

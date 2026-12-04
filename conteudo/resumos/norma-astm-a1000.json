@@ -1,0 +1,55 @@
+{
+ "id": "ASTM-A1000",
+ "titulo": "ASTM A1000 (99) — Arame de aço carbono e liga para molas, qualidade especial",
+ "secoes": [
+  {
+   "titulo": "Escopo e pedido",
+   "item": "1, 4, 5, 7.1",
+   "texto": "Arame redondo ou perfilado para molas sujeitas a fadiga moderada com número de ciclos relativamente baixo (ex.: molas de embreagem): qualidade entre a comercial (A229, A231, A401) e a de molas de válvula (A230, A232, A877, A878), parecida com o grau TD da EN 10270-2. Fornecido recozido e trefilado (encruamento suficiente para enrolar e responder ao tratamento) ou temperado em óleo. Sem rechupe nem segregação excessiva.",
+   "valores": [
+    {"parametro": "Exemplo de pedido", "valor": "arame CrSi temperado em óleo, 6,00 mm, bobinas de 1500 kg", "item": "Nota 1", "cota": "esquemas/arame-mola-ensaios.svg#D"}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+  },
+  {
+   "titulo": "Composição (Tabela 2)",
+   "item": "6",
+   "texto": "Quatro graus: A cromo-silício, B carbono, C cromo-vanádio, D cromo-silício-vanádio.",
+   "valores": [
+    {"parametro": "Grau A (CrSi) — C / Si / Cr", "valor": "0,51–0,59 / 1,20–1,60 / 0,60–0,80 %", "item": "Tabela 2"},
+    {"parametro": "Grau B (carbono) — C / Mn", "valor": "0,55–0,75 / 0,60–0,90 %", "item": "Tabela 2"},
+    {"parametro": "Grau C (CrV) — C / Cr / V", "valor": "0,60–0,70 / 0,35–0,60 / 0,10–0,25 %", "item": "Tabela 2"},
+    {"parametro": "Grau D (CrSiV) — C / Si / Cr / V", "valor": "0,55–0,68 / 1,20–1,65 / 0,50–0,80 / 0,10–0,25 %", "item": "Tabela 2"},
+    {"parametro": "P / S máx.", "valor": "0,025 / 0,025 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Tração e enrolamento (temperado em óleo)",
+   "item": "7.2, 7.3, Tabelas 3–6",
+   "texto": "Resistência mínima e máxima por diâmetro (interpolar diâmetros intermediários) e redução de área mínima a partir de 2,50 mm. Arame perfilado/chato usa o diâmetro redondo equivalente, sem redução de área. Um ensaio a cada 5 bobinas do lote. Ensaio de enrolamento (A370) até 8,00 mm.",
+   "valores": [
+    {"parametro": "CrSi — Ø 2,5 / 6,5 / 16,0 mm", "valor": "1965–2105 / 1760–1900 / 1590–1730 MPa", "item": "Tabela 3", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Carbono — Ø 2,5 / 6,5 / 16,0 mm", "valor": "1760–1900 / 1480–1620 / 1350–1490 MPa", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Carbono — Ø 0,5 mm", "valor": "mín. 2100 / máx. 2070 MPa (como impresso)", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#D", "nota": "mínimo maior que o máximo — erro da norma; conferir"},
+    {"parametro": "Redução de área mín.", "valor": "45 % (2,5–3,0 mm) → 40 % → 35 % → 30 % (16 mm); não se aplica < 2,5 mm (0,105 in)", "item": "Tabelas 3–4", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Variação de resistência na bobina", "valor": "≤ 70 MPa (10 ksi)", "item": "7.2.3"},
+    {"parametro": "Enrolamento — Ø ≤ 4,00 mm", "valor": "sobre o próprio arame (CrSiV de alta resistência: mandril 2 × Ø)", "item": "7.3.1–7.3.2", "cota": "esquemas/arame-mola-ensaios.svg#mandril"},
+    {"parametro": "Enrolamento — 4,00 < Ø ≤ 8,00 mm", "valor": "mandril 2 × Ø (CrSiV de alta resistência: 3 × Ø); acima de 8 mm não se aplica", "item": "7.3.1–7.3.2", "cota": "esquemas/arame-mola-ensaios.svg#mandril"}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+  },
+  {
+   "titulo": "Superfície, descarbonetação e inclusões",
+   "item": "8, 9, 10",
+   "texto": "Superfície examinada nas duas pontas de cada bobina após ataque em HCl 1:1 a ~80 °C que remova cerca de 1 % do diâmetro, a 10×. Correntes parasitas 100 % por acordo a partir de 3,0 mm, marcando defeitos acima da profundidade combinada. Descarbonetação em seção transversal atacada com nital, a ≥ 100×; no arame recozido, faz-se antes têmpera e revenimento com um plano retificado (largura ≥ Ø/2). Inclusões por acordo (espessura máxima, método sueco) — a E45 não é recomendada. Sem dobras, sem ondulação, bobina contínua, sem solda.",
+   "valores": [
+    {"parametro": "Profundidade máx. de defeito superficial", "valor": "1 % do Ø", "item": "8.1.1", "cota": "esquemas/arame-mola-ensaios.svg#decapagem"},
+    {"parametro": "Correntes parasitas (por acordo)", "valor": "Ø ≥ 3,0 mm (0,120 in)", "item": "8.1.4", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Descarbonetação total máx.", "valor": "0,3 % do Ø", "item": "8.2.1", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"},
+    {"parametro": "Descarbonetação parcial máx.", "valor": "1,5 % do Ø", "item": "8.2.1", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"},
+    {"parametro": "Plano retificado (arame recozido)", "valor": "largura ≥ 1/2 Ø", "item": "8.2.4", "cota": "esquemas/arame-mola-ensaios.svg#D"}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+  }
+ ]
+}

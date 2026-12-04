@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-F761",
+ "titulo": "ASTM F761 (97) — Resistência de postes e travessas tubulares de aço para alambrado residencial",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos",
+   "item": "1, 3, 4",
+   "texto": "Requisitos de resistência para o quadro tubular de alambrado residencial (tela de arame em losango) até 6 ft de altura, com postes intermediários a no máximo 10 ft entre centros; cercas mais robustas na F1043. Postes: terminais (extremidade, canto, tracionamento), de portão e intermediários (de linha); travessas: superior, inferior, intermediária e de contraventamento. A Tabela 1 relaciona o tamanho comercial ao diâmetro externo real.",
+   "valores": [
+    {"parametro": "Altura máx. da cerca", "valor": "6 ft (1,83 m)", "item": "1.1", "cota": "esquemas/cerca-alambrado-acessorios.svg#altura-tela"},
+    {"parametro": "Vão máx. entre postes intermediários", "valor": "10 ft (3,05 m) entre centros", "item": "1.1", "cota": "esquemas/cerca-alambrado-acessorios.svg#vao-postes"},
+    {"parametro": "Tamanho comercial 1 5/8 in", "valor": "Ø externo real 1,660 in (42,2 mm)", "item": "Tabela 1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/cerca-alambrado-acessorios.svg"]
+  },
+  {
+   "titulo": "Tabela 2 — quadro aceito sem cálculo",
+   "item": "5, Tabela 2",
+   "texto": "Tubo de aço galvanizado na bitola, parede e escoamento da Tabela 2 é considerado conforme (prática consagrada). Três níveis de quadro: leve, médio e pesado (pesado onde há gelo/neve, segurança, vento forte, telas de privacidade ou abuso). Cada célula dá Ø, parede t e carga F de referência.",
+   "valores": [
+    {"parametro": "Travessa superior (vão 10 ft)", "valor": "Ø 1,315 in; t 0,055 / 0,065 / 0,072 in (leve / médio / pesado)", "item": "Tabela 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Poste intermediário — cerca de 4 ft / 6 ft", "valor": "Ø 1,660 in / Ø 1,900 in; t 0,055–0,072 in", "item": "Tabela 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Poste terminal ou de portão — cerca de 4 ft / 6 ft", "valor": "Ø 1,900 in / Ø 2,375 in; t 0,055–0,072 in (0,076 em 6 ft pesado)", "item": "Tabela 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Carga F — poste terminal 4 ft (leve / médio / pesado)", "valor": "120 / 140 / 155 lb", "item": "Tabela 2", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Cálculo e ensaio alternativos",
+   "item": "6, 7, 8",
+   "texto": "Outra seção pode ser usada se cálculo ou ensaio mostrar resistência e rigidez sem flambagem local: resistência elástica à flexão = escoamento × módulo de resistência da seção inteira (escoamento especificado ou medido pelo E8); limites de esbeltez da parede. Alternativa: ensaio de flexão em balanço. Controle: declaração de conformidade com peso real por pé; amostragem de 1 peça por lote (≤ 500 peças), reensaio com 2.",
+   "valores": [
+    {"parametro": "Esbeltez máx. de seção circular", "valor": "D/t ≤ 0,1 E/Y", "item": "6.4.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Vão do ensaio em balanço", "valor": "6 ft (1,83 m) da ponta engastada à carga", "item": "7.1", "cota": "esquemas/cerca-alambrado-acessorios.svg#altura-tela"},
+    {"parametro": "Lote / reensaio", "valor": "≤ 500 peças; 2 amostras no reensaio", "item": "8.2"}
+   ],
+   "figuras": ["esquemas/cerca-alambrado-acessorios.svg"]
+  }
+ ]
+}

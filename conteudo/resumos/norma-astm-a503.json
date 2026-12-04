@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-A503",
+ "titulo": "ASTM A503/A503M (99) — Ultrassom de virabrequins forjados",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos de virabrequim",
+   "item": "1, 3, 4, 5",
+   "texto": "Aceitação por ultrassom de virabrequins forjados grandes, de dois tipos que o pedido deve identificar: fibra contínua (CGF — forjado em matriz fechada, a linha central do lingote acompanha mancais, braços e moentes) e forjado maciço ('slab', matriz aberta, moentes deslocados por usinagem, às vezes torcido a quente). Equipamento e pessoal pela A388.",
+   "valores": [
+    {"parametro": "Ø mínimo de munhão/moente", "valor": "4 in [100 mm]", "item": "1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#munhao"},
+    {"parametro": "Frequência recomendada na aceitação final", "valor": "2 a 5 MHz", "item": "5.1"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg", "esquemas/end-ultrassom-fundido-forjado.svg"]
+  },
+  {
+   "titulo": "Zonas, calibração e varredura",
+   "item": "6, 7, 8",
+   "texto": "Três zonas volumétricas: zona 1 = partes muito carregadas de moentes, braços e mancais; zona 2 = restante das superfícies de mancal, concordâncias, flanges e assentos de engrenagem; zona 3 = resto (inclusive braços). Forjado maciço: ganho ajustado para eco de fundo a 100 % da tela numa região sem indicações; CGF: avaliação com 80 % do eco de fundo e curva por zona. Examinar após o tratamento térmico e antes de usinar chanfros e furos de óleo.",
+   "valores": [
+    {"parametro": "Rugosidade máx. da superfície de varredura", "valor": "250 µin [6,35 µm]", "item": "8.2"},
+    {"parametro": "Referência CGF", "valor": "80 % do eco de fundo", "item": "7.2"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-fundido-forjado.svg"]
+  },
+  {
+   "titulo": "Aceitação",
+   "item": "9, S1, S2",
+   "texto": "Forjado maciço: rejeita pela amplitude da indicação em relação ao eco de fundo, mais rigoroso na zona 1. CGF: indicação acima da curva da zona (em função da posição relativa na seção) rejeita. Perda do eco de fundo acima de 50 % que não venha da geometria é registrada e normalmente rejeita (pode ir ao comprador). Suplementares: curva DAC com blocos E428 de comprimentos crescentes, ou escalas DGS.",
+   "valores": [
+    {"parametro": "Forjado maciço — rejeição zona 1", "valor": "indicação ≥ 20 % do eco de fundo", "item": "9.1.1"},
+    {"parametro": "Forjado maciço — rejeição zona 2", "valor": "≥ 50 % do eco de fundo", "item": "9.1.2"},
+    {"parametro": "Forjado maciço — rejeição zona 3", "valor": "≥ 100 % do eco de fundo", "item": "9.1.3"},
+    {"parametro": "Perda de eco de fundo registrada", "valor": "> 50 %", "item": "9.1.4, 9.2.2"},
+    {"parametro": "DAC (S1) — 1º ponto", "valor": "100 % da tela no bloco de menor distância", "item": "S1.1.3"}
+   ]
+  }
+ ]
+}

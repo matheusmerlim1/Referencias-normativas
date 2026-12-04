@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-F1476",
+ "titulo": "ASTM F1476 (95a) — Desempenho de acoplamentos mecânicos com junta elastomérica para tubulação",
+ "secoes": [
+  {
+   "titulo": "Tipos, classes e graus",
+   "item": "1, 3, 4",
+   "texto": "Requisitos de desempenho e ensaios de qualificação de acoplamentos mecânicos com junta de elastômero (GMC): Tipo I ranhurado (carcaças encaixadas em ranhuras do tubo, ranhura pela AWWA C606 ou do fabricante) e Tipo II ponta lisa (luva, anéis, garras e parafusos que comprimem a junta sobre o tubo liso). Não é norma dimensional: não misturar componentes (juntas, carcaças) de fabricantes diferentes. Uso dentro da faixa de temperatura da junta. Falha = qualquer vazamento ou separação da junta.",
+   "valores": [
+    {"parametro": "Classe 1 / 2 / 3", "valor": "rígida e restrita / flexível e restrita / flexível sem restrição", "item": "4.3"},
+    {"parametro": "Graus (pressão)", "valor": "de cerca de 100 psi a 4000 psi, conforme o fabricante", "item": "4.2"}
+   ],
+   "figuras": ["esquemas/acoplamento-mecanico-junta-elastomerica.svg"]
+  },
+  {
+   "titulo": "Materiais",
+   "item": "6",
+   "texto": "Carcaças fundidas em ferro dúctil A536 65-45-12 ou maleável A47; alumínio B26 (acabamento nu, anodizado ou pintado); inox fundido A743. Juntas pela D2000 ou BS 2494. Parafusos de aço carbono A183 grau 2 (pescoço oval) com porcas A194 grau 2 ou A563, pretos ou zincados (B633); inox A193 B8/B8M classe 2 com porcas A194 grau 8. Anéis e luvas de aço do tipo II com escoamento mínimo.",
+   "valores": [
+    {"parametro": "Anéis e luvas de aço (tipo II) — escoamento", "valor": "≥ 172 MPa (25 000 psi)", "item": "6.2.1.2"}
+   ],
+   "figuras": ["esquemas/acoplamento-mecanico-junta-elastomerica.svg"]
+  },
+  {
+   "titulo": "Qualificação",
+   "item": "7, 8, 11",
+   "texto": "Cada combinação tipo/grau/classe é qualificada por ensaio e vale só para o material e a espessura de tubo ensaiados; corpos de prova em igual número do menor, de um intermediário e do maior diâmetro; tamanhos intermediários por interpolação (extrapolar não vale). Repetir quando mudança de projeto, material ou processo piorar o desempenho. Falha não ligada ao projeto do acoplamento permite corpos de reposição; sem causa definida, 3 corpos adicionais. Relatório de qualificação com análise de falhas e ação corretiva. Instrumentos calibrados com rastreabilidade (MIL-STD-45662 ou BS 5781). Fluido de ensaio: água ou ar.",
+   "valores": [
+    {"parametro": "Deflexão angular / movimento axial", "valor": "conforme o fabricante (classes 2 e 3)", "item": "8.1", "cota": "esquemas/acoplamento-mecanico-junta-elastomerica.svg#deflexao-angular"},
+    {"parametro": "Corpos de prova adicionais (causa indefinida)", "valor": "3", "item": "11.3.1.3"}
+   ],
+   "figuras": ["esquemas/acoplamento-mecanico-junta-elastomerica.svg"]
+  },
+  {
+   "titulo": "Ensaios (Anexo A1–A10)",
+   "item": "A3–A10",
+   "texto": "Sequência: exame visual; prova pneumática imerso em água (ou espuma); vácuo; prova hidrostática; flexibilidade (classes 2 e 3, momento da Tabela A6.1 até o ângulo máximo do fabricante, sem vazar nem dano permanente); estouro hidrostático; rigidez (classe 1); momento fletor de prova e momento último. Manômetros calibrados a ± 1 %; paquímetros a 0,03 mm.",
+   "valores": [
+    {"parametro": "Prova pneumática (N₂ ou ar seco)", "valor": "0,55 MPa ± 0,03 MPa (80 psi)", "item": "A3.3.5", "nota": "valor em psi ilegível no OCR — conferir"},
+    {"parametro": "Vácuo", "valor": "635 mmHg (25 inHg) ± 5 %, 5 min sem perda", "item": "A4.3.4"},
+    {"parametro": "Prova hidrostática", "valor": "0,69 MPa (100 psi) por 5 min, depois 150 % da pressão nominal proposta por 10 min", "item": "A5.3.5, A5.3.6", "nota": "impresso '690 MPa (100 psi)' — erro da norma (0,69 MPa)"},
+    {"parametro": "Flexibilidade — tempo em pressão", "valor": "≥ 10 min por ensaio (axial e angular)", "item": "A6.3", "cota": "esquemas/acoplamento-mecanico-junta-elastomerica.svg#movimento-axial"},
+    {"parametro": "Estouro hidrostático", "valor": "sem vazar até 3 × a pressão nominal proposta; taxa ≤ 138 MPa/min (20 000 psi/min)", "item": "A7.3"},
+    {"parametro": "Momento de prova — comprimento do tubo de ensaio", "valor": "≥ 0,38 m (15 in), apoio de um lado, tubo cheio de água", "item": "A9.3.1", "cota": "esquemas/acoplamento-mecanico-junta-elastomerica.svg#tubo-ensaio", "nota": "OCR — conferir"},
+    {"parametro": "Momento último — taxa de aplicação", "valor": "≤ 27 116 N·m (20 000 ft·lbf) por minuto", "item": "A10"}
+   ],
+   "figuras": ["esquemas/acoplamento-mecanico-junta-elastomerica.svg"]
+  }
+ ]
+}

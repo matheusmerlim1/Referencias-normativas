@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A906",
+ "titulo": "ASTM A906/A906M (99) — Lingas de corrente de aço-liga (graus 80 e 100)",
+ "secoes": [
+  {
+   "titulo": "Escopo e componentes",
+   "item": "1, 3, 4, 6",
+   "texto": "Requisitos, classificação de carga e ensaio de lingas de corrente de aço-liga, soldadas ou montadas mecanicamente, com corrente grau 80 (A391) ou 100 (A973) e acessórios A952. Não cobre uso em alta temperatura, ambiente corrosivo ou pernas/carga assimétricas; o uso segue OSHA 1910.184 e ASME B30.9/B30.10. Componentes: elo mestre (no gancho do equipamento), elo mestre intermediário (3 e 4 pernas), elo de acoplamento, corrente e acessório inferior (gancho etc.). O tamanho da linga é o da corrente; o grau é o do componente de menor grau. Montagem com componentes compatíveis e articulação livre.",
+   "valores": [
+    {"parametro": "Fora do escopo — temperatura", "valor": "acima de 200 °C (400 °F)", "item": "1.2"},
+    {"parametro": "Graus", "valor": "80 e 100 (qualquer componente grau 80 → linga grau 80)", "item": "4.1, 9.2"}
+   ],
+   "figuras": ["esquemas/lingadas-acessorios-linga-corrente-2-pernas.svg", "esquemas/lingadas-acessorios-angulo-carga-horizontal.svg"]
+  },
+  {
+   "titulo": "Ensaio de prova e tolerâncias",
+   "item": "7, 8",
+   "texto": "Todos os componentes passam por carga de prova (isolados ou montados), sem perda de integridade nem deformação prejudicial; os que falham são descartados. O alcance (reach) pode sair um pouco maior que o pedido; as pernas de lingas múltiplas têm diferença de comprimento limitada.",
+   "valores": [
+    {"parametro": "Prova — perna simples", "valor": "2 × WLL da corrente", "item": "7.1.2"},
+    {"parametro": "Prova — componente de 2 pernas", "valor": "4 × WLL", "item": "7.1.3"},
+    {"parametro": "Prova — componente de 3 ou 4 pernas", "valor": "6 × WLL", "item": "7.1.4"},
+    {"parametro": "Tolerância do alcance", "valor": "−0 / +2 elos", "item": "8.1", "cota": "esquemas/lingadas-acessorios-linga-corrente-2-pernas.svg#comprimento"},
+    {"parametro": "Diferença entre pernas — até 2 m (6 1/2 ft)", "valor": "≤ 8 mm (5/16 in)", "item": "8.1", "cota": "esquemas/lingadas-acessorios-linga-corrente-2-pernas.svg#comprimento", "nota": "fração ilegível no OCR; mm legível — conferir"},
+    {"parametro": "Acréscimo por metro adicional", "valor": "+ 4 mm (5/32 in) a cada 1 m (3 1/4 ft)", "item": "8.1", "cota": "esquemas/lingadas-acessorios-linga-corrente-2-pernas.svg#comprimento", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/lingadas-acessorios-linga-corrente-2-pernas.svg"]
+  },
+  {
+   "titulo": "Carga de trabalho (WLL)",
+   "item": "9, Tabelas 1–6",
+   "texto": "WLL para lingas simétricas com componentes de WLL igual ou maior que a corrente. Ângulo medido entre a perna e a horizontal; nunca usar abaixo de 30°. Duas pernas: 2 × WLL simples × sen α; três ou quatro pernas: 3 × WLL simples × sen α (conta-se só 3 pernas). Classificação nominal de linga múltipla = WLL a 60°. Valores arredondados a 100 lb (50 kg).",
+   "valores": [
+    {"parametro": "Ângulo mínimo com a horizontal", "valor": "30°", "item": "Tabelas 2, 3, 5, 6, nota 2", "cota": "esquemas/lingadas-acessorios-angulo-carga-horizontal.svg#angulo-horizontal"},
+    {"parametro": "Classificação nominal (multipernas)", "valor": "WLL a 60° da horizontal", "item": "9.4.3", "cota": "esquemas/lingadas-acessorios-angulo-carga-horizontal.svg#angulo-horizontal"},
+    {"parametro": "Grau 80, corrente 1/2 in (13 mm) — perna simples", "valor": "12 000 lb (5400 kg)", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 80, 1/2 in — 2 pernas a 60° / 45° / 30°", "valor": "20 800 / 17 000 / 12 000 lb", "item": "Tabela 2", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 80, 1/2 in — 3/4 pernas a 60°", "valor": "31 200 lb (14 150 kg)", "item": "Tabela 3", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 80, corrente 1 in (26 mm) — perna simples", "valor": "47 700 lb (21 600 kg)", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Grau 100, 3/8 in (10 mm) — 2 pernas a 60°", "valor": "15 200 lb (6850 kg)", "item": "Tabela 5", "cota": "esquemas/corrente-elo-dimensoes.svg#d", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/lingadas-acessorios-angulo-carga-horizontal.svg", "esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Marcação e designação",
+   "item": "10, 11, 12, Tabela 7",
+   "texto": "Plaqueta permanente com tamanho, alcance, WLL e o ângulo de referência, nº de série, fabricante e grau, tipo de linga. Certificado de prova se pedido. Designação por símbolos: 1º = tipo (S simples, C estrangulamento, D dupla, T tripla, Q quádrupla), 2º = acessório superior (O elo oblongo, P elo em pera), 3º = acessório inferior (S gancho de linga, G gancho de garra, F gancho de fundição) — ex.: DOS.",
+   "valores": [
+    {"parametro": "Exemplo de designação", "valor": "SG = perna simples, sem elo superior, gancho de garra", "item": "Tabela 7, nota"}
+   ]
+  }
+ ]
+}

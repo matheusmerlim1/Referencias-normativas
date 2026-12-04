@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-A913",
+ "titulo": "ASTM A913/A913M (97) — Perfis estruturais ARBL temperados e autorrevenidos (QST)",
+ "secoes": [
+  {
+   "titulo": "Escopo e processo QST",
+   "item": "1, 4, X1",
+   "texto": "Perfis estruturais de alta resistência e baixa liga, graus 50, 60, 65 e 70, produzidos por têmpera e autorrevenimento em linha (QST): após a laminação, a superfície é resfriada com água por tempo controlado e o calor do núcleo revenir a camada temperada, dando propriedades equivalentes às de tratamento com reaquecimento. Para pontes, edifícios e outras estruturas rebitadas, parafusadas ou soldadas; grupos de perfis 1 a 5 da A6. Por causa do processo, não podem ser conformados nem tratados após solda acima da temperatura de autorrevenimento.",
+   "valores": [
+    {"parametro": "Temperatura mín. de autorrevenimento (informada no certificado)", "valor": "600 °C (1100 °F)", "item": "4.1"},
+    {"parametro": "Conformação ou TTAT máx.", "valor": "600 °C (1100 °F)", "item": "1.3"},
+    {"parametro": "Grão fino obrigatório", "valor": "graus 60, 65 e 70", "item": "4.2"}
+   ],
+   "figuras": ["esquemas/perfis-laminados-perfil-w.svg"]
+  },
+  {
+   "titulo": "Composição e carbono equivalente",
+   "item": "5, 7, Tabela 1",
+   "texto": "Limites máximos de composição por grau; análise de produto com tolerâncias da A6. Carbono equivalente máximo na análise da corrida, reportado: CE = C + Mn/6 + (Cr + Mo + V)/5 + (Cu + Ni)/15.",
+   "valores": [
+    {"parametro": "C máx. — grau 50 / 60 / 65 / 70", "valor": "0,12 / 0,14 / 0,16 / 0,16 %", "item": "Tabela 1"},
+    {"parametro": "Mn máx. (todos)", "valor": "1,60 %", "item": "Tabela 1"},
+    {"parametro": "CE máx. — grau 65 / 70", "valor": "0,43 / 0,45 %", "item": "7.1", "nota": "limites dos graus 50 e 60 ilegíveis na cópia OCR"}
+   ]
+  },
+  {
+   "titulo": "Tração e Charpy",
+   "item": "6, Tabela 2",
+   "texto": "Tração pela Tabela 2; Charpy V pela A673, frequência H, com valores por acordo.",
+   "valores": [
+    {"parametro": "Grau 50 — escoamento / resistência mín.", "valor": "50 ksi [345] / 65 ksi [450]", "item": "Tabela 2"},
+    {"parametro": "Grau 65 — escoamento / resistência mín.", "valor": "65 ksi [450] / 80 ksi [550]", "item": "Tabela 2"},
+    {"parametro": "Grau 70 — escoamento / resistência mín.", "valor": "70 ksi [485] / 90 ksi [620]", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. 8 in / 2 in — grau 50 / 70", "valor": "18 / 21 % e 14 / 16 %", "item": "Tabela 2", "nota": "OCR — conferir"}
+   ]
+  },
+  {
+   "titulo": "Requisitos suplementares próprios",
+   "item": "S4, S8, S75–S77",
+   "texto": "Tração adicional por lingote/bloco; ultrassom pela A898; grão fino no grau 50; no grau 50, escoamento máximo e relação escoamento/resistência limitada. Perfis dos grupos 4 e 5 em tração primária com emenda de penetração total: Charpy com o corpo tirado na mesa, perto da junção com a alma, a meio caminho entre a face interna e o meio da espessura da mesa; frequência P, e no topo de cada lingote. Grau 65 com enxofre reduzido para tensões na espessura.",
+   "valores": [
+    {"parametro": "Grau 50 (S75) — escoamento máx. / relação E/R máx.", "valor": "65 ksi [450] / 0,85", "item": "S75.1, S75.2"},
+    {"parametro": "Charpy grupos 4 e 5 (S76) — média mín.", "valor": "20 ft·lbf (27 J) a 21 °C (70 °F)", "item": "S76.4"},
+    {"parametro": "Local do corpo Charpy (S76)", "valor": "na mesa, a meio caminho entre a face interna e o meio da espessura, na linha da alma", "item": "S76.2.1", "cota": "esquemas/perfis-laminados-perfil-w.svg#tf"},
+    {"parametro": "Grau 65 (S77) — S máx.", "valor": "0,010 %", "item": "S77.1"}
+   ],
+   "figuras": ["esquemas/perfis-laminados-perfil-w.svg", "esquemas/ensaio-charpy-izod.svg"]
+  }
+ ]
+}

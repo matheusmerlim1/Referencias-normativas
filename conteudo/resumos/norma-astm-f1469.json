@@ -1,0 +1,36 @@
+{
+ "id": "ASTM-F1469",
+ "titulo": "ASTM F1469 (99) — Estudo de repetibilidade e reprodutibilidade de equipamento de ensaio não destrutivo",
+ "secoes": [
+  {
+   "titulo": "Conceitos e pré-requisitos",
+   "item": "1, 2, 3, 4",
+   "texto": "Roteiro manual (calculadora) de estudo R&R para qualquer equipamento que dá leitura variável, usado em CEP, laboratório ou controle de processo. Repetibilidade: variação quando o mesmo operador mede a mesma característica nas mesmas peças com o mesmo instrumento. Reprodutibilidade: variação entre as médias de operadores diferentes. Incluir os operadores habituais; se a calibração pelo operador pesa, recalibrar antes de cada grupo. Equipamento calibrado com padrões certificados e rastreáveis (NIST ou equivalente) antes do estudo. Recomenda-se exigir R&R na compra de equipamentos.",
+   "valores": [
+    {"parametro": "Resolução do instrumento", "valor": "menor dígito ≤ 1/10 da tolerância da característica", "item": "3.3"},
+    {"parametro": "Critério recomendado na compra", "valor": "R&R < 10 % para certificação e CEP", "item": "3.4"}
+   ],
+   "figuras": ["esquemas/estudo-rr-operadores-pecas.svg"]
+  },
+  {
+   "titulo": "Procedimento",
+   "item": "5",
+   "texto": "Condição ótima: 3 operadores (A, B, C) e 10 peças numeradas sem o número visível, com o ponto de medição marcado (elimina a variação dentro da peça). Calibrar; cada operador mede as 10 peças em sequência; repete-se em ordem aleatória; um observador registra na folha de dados. Se os operadores não estiverem juntos, cada um faz suas repetições em ordens diferentes.",
+   "valores": [
+    {"parametro": "Operadores / peças", "valor": "3 / 10", "item": "5.2, 5.4"}
+   ],
+   "figuras": ["esquemas/estudo-rr-operadores-pecas.svg"]
+  },
+  {
+   "titulo": "Aceitação",
+   "item": "6",
+   "texto": "Calcula-se o % R&R pelas folhas de dados e julga-se conforme a aplicação.",
+   "valores": [
+    {"parametro": "R&R ≤ 10 %", "valor": "plenamente capaz; serve para ensaio de certificação", "item": "6.1.1"},
+    {"parametro": "R&R de 10 % a 30 %", "valor": "avaliação por técnico qualificado; melhorar ou trocar se possível", "item": "6.1.2"},
+    {"parametro": "R&R > 30 %", "valor": "inaceitável; ação corretiva imediata", "item": "6.1.3"}
+   ],
+   "figuras": ["esquemas/estudo-rr-operadores-pecas.svg"]
+  }
+ ]
+}

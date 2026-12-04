@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-A367",
+ "titulo": "ASTM A367 (60, reaprovada 1999) — Ensaio de coquilhamento de ferro fundido",
+ "secoes": [
+  {
+   "titulo": "Escopo — dois métodos",
+   "item": "1, 2, 6",
+   "texto": "Mede a tendência do ferro fundido a coquilhar (formar ferro branco com cementita). Método A (cunha): mais simples, adequado a ferros cinzentos de maior resistência; o resfriamento acelerado vem da própria forma da cunha. Método B (bloco sobre placa coquilhadora): melhor para ferros mais macios e quando a peça deve ter profundidade de coquilhamento especificada.",
+   "valores": [
+    {"parametro": "Limite do método A", "valor": "não para Si muito acima de 2,50 % com C > 3,50 %", "item": "2.1"},
+    {"parametro": "Método B indicado para", "valor": "Si ≥ 2,50 % e C ≥ 3,50 %", "item": "6.1"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-coquilhamento.svg"]
+  },
+  {
+   "titulo": "Método A — cunha",
+   "item": "3, 4, 5, Fig. 1",
+   "texto": "Modelo metálico; o vértice recebe pequeno plano lixado e arredondado. Vaza-se em macho de areia (simples ou múltiplo) com a cunha na vertical, em temperatura constante, com amostra representativa em panela revestida. Quebra-se a cunha no meio com martelo e mede-se a largura através da cunha: coquilhamento limpo (sem pontos cinzentos), zona mesclada e total. Registro em 1/32 in (ex.: W3-12 = cunha W3, 12/32 in).",
+   "valores": [
+    {"parametro": "Tolerância das cotas do modelo", "valor": "± 1/32 in (0,8 mm); comprimento ± 1/8 in (3,2 mm)", "item": "3.1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#cunha-base"},
+    {"parametro": "Cunha W1 — B / H / ângulo", "valor": "0,20 in / 1,00 in / 11,5°", "item": "Fig. 1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#cunha-base"},
+    {"parametro": "Cunha W3 — B / H / ângulo", "valor": "0,75 in / 1,50 in / 28°", "item": "Fig. 1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#cunha-altura"},
+    {"parametro": "Cunha W4 — B / H / ângulo / comprimento", "valor": "1,25 in / 2,00 in / 34,5° / 6 in", "item": "Fig. 1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#cunha-angulo"},
+    {"parametro": "Plano no vértice do modelo", "valor": "1/32 in, depois arredondado", "item": "3.1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#cunha-angulo"},
+    {"parametro": "Areia sob a cunha", "valor": "≥ 1 in (25,4 mm)", "item": "3.1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#cunha-altura"},
+    {"parametro": "Areia entre cunhas (macho múltiplo)", "valor": "≥ 2 1/2 × B", "item": "4.1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#cunha-base"},
+    {"parametro": "Panela de amostra", "valor": "≥ 2,3 kg (5 lb) de ferro", "item": "4.2"},
+    {"parametro": "Unidade de medida do coquilhamento", "valor": "1/32 in (0,8 mm)", "item": "5.1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#largura-coquilhado"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-coquilhamento.svg"]
+  },
+  {
+   "titulo": "Método B — bloco sobre placa coquilhadora",
+   "item": "7, 8, 9, Fig. 2",
+   "texto": "Bloco fundido com uma face contra placa de ferro fundido, aço, cobre ou grafite usinada e limpa (sem óleo queimado). Não vazar direto na placa; peso sobre o macho se ele tender a subir. Quebra pelo entalhe; mede-se da face coquilhada até o 1º ponto cinzento (limpo) e até o último ponto branco (total). Registro: 4C-12 = bloco 4C, 12/32 in.",
+   "valores": [
+    {"parametro": "Tolerância do modelo", "valor": "± 1/32 in; comprimento ± 1/8 in", "item": "7.1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#espessura-bloco"},
+    {"parametro": "Areia entre blocos", "valor": "≥ 1 in (25,4 mm) ou 2 1/2 × A, o maior", "item": "8.1", "cota": "esquemas/ferro-fundido-coquilhamento.svg#espessura-bloco"},
+    {"parametro": "Placa — excesso além do bloco / espessura", "valor": "≥ 1 in / ≥ 1 in", "item": "8.2", "cota": "esquemas/ferro-fundido-coquilhamento.svg#placa-excesso"},
+    {"parametro": "Espessura da placa", "valor": "≥ 1 in", "item": "8.2", "cota": "esquemas/ferro-fundido-coquilhamento.svg#placa-espessura"},
+    {"parametro": "Temperatura máx. da placa (produção)", "valor": "260 °C (500 °F)", "item": "8.2"},
+    {"parametro": "Bloco 1C — T / faixa recomendada", "valor": "3/16 in / 3 a 12 (em 1/32 in)", "item": "Fig. 2", "cota": "esquemas/ferro-fundido-coquilhamento.svg#profundidade-coquilhada"},
+    {"parametro": "Bloco 5C — T / faixa recomendada", "valor": "3/4 in / 12 a 48 (em 1/32 in)", "item": "Fig. 2", "cota": "esquemas/ferro-fundido-coquilhamento.svg#profundidade-coquilhada"},
+    {"parametro": "Faixa de profundidade recomendada", "valor": "T/2 a 2T", "item": "Fig. 2, nota A", "cota": "esquemas/ferro-fundido-coquilhamento.svg#profundidade-coquilhada"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-coquilhamento.svg"]
+  }
+ ]
+}

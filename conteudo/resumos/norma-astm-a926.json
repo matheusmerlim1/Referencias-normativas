@@ -1,0 +1,48 @@
+{
+ "id": "ASTM-A926",
+ "titulo": "ASTM A926 — Comparação da resistência à abrasão de revestimentos de tubo de aço corrugado (máquina de carga de leito)",
+ "secoes": [
+  {
+   "titulo": "Finalidade e equipamento",
+   "item": "1, 4, 5",
+   "texto": "Compara revestimentos, pavimentações e forros de tubo corrugado (bueiros, galerias) simulando a pedra, cascalho e areia arrastados pelo fundo do escoamento. Painéis curvos revestidos são presos por dentro de um tambor que gira com uma carga de brita, areia e água. Mede perda de massa e espessura média. Não simula o impacto na face a montante das corrugações nem condições de campo — comparar resultados com cuidado.",
+   "valores": [
+    {"parametro": "Rotação de saída do motor", "valor": "≈ 57,5 rpm", "item": "Fig. 1", "nota": "lido do desenho (OCR — conferir)"}
+   ],
+   "figuras": ["esquemas/abrasao-tambor-carga-leito.svg"]
+  },
+  {
+   "titulo": "Painéis",
+   "item": "6",
+   "texto": "Painel de chapa zincada curvado em raio uniforme (sem trechos retos nas pontas), com a face ensaiada côncava; um painel zincado sem revestimento é o controle. Revestimento aplicado conforme o fabricante, com espessura igual ou maior que a mínima prevista para o tubo (em geral na crista). Espuma fina sob o painel e calços para nivelar com os vizinhos. Pesagem antes e depois de revestir e depois do ensaio.",
+   "valores": [
+    {"parametro": "Comprimento do painel", "valor": "6 in (152 mm)", "item": "Fig. 2", "cota": "esquemas/abrasao-tambor-carga-leito.svg#painel-comprimento", "nota": "lido da figura (OCR — conferir)"},
+    {"parametro": "Rasgos de fixação", "valor": "2 rasgos 3/8 × 1 3/4 in (9,5 × 45 mm), centrados", "item": "Fig. 2", "cota": "esquemas/abrasao-tambor-carga-leito.svg#rasgo", "nota": "lido da figura (OCR — conferir)"},
+    {"parametro": "Parafusos de fixação", "valor": "5/16 in (ou M8), com arruela sob a cabeça", "item": "6.3", "cota": "esquemas/abrasao-tambor-carga-leito.svg#parafuso"},
+    {"parametro": "Balança", "valor": "precisão de 0,01 g", "item": "6.4", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/abrasao-tambor-carga-leito.svg"]
+  },
+  {
+   "titulo": "Procedimento",
+   "item": "7",
+   "texto": "Três painéis revestidos + um de controle por ensaio. Alternativa 1: duas etapas, parando em 500 000 e em 1 000 000 de voltas (fim), com inspeção cuidadosa. Alternativa 2: carga trocada a cada 250 000 voltas até que algum painel passe do limite de metal exposto, contado numa grade de quadrados. Ao fim: lavar, secar, pesar, fotografar.",
+   "valores": [
+    {"parametro": "Carga de agregado", "valor": "7 lb (3,2 kg): 3,5 lb (1,6 kg) de brita 3/8 in–nº 4 + 3,5 lb (1,6 kg) de areia lavada", "item": "7.2", "cota": "esquemas/agregado-peneiramento.svg#abertura"},
+    {"parametro": "Água", "valor": "35 lb (15,9 kg), pH 7,0 ± 0,3", "item": "7.2"},
+    {"parametro": "Perda Los Angeles da brita", "valor": "≤ 20 %", "item": "7.2.2"},
+    {"parametro": "Alternativa 1 — paradas", "valor": "500 000 voltas (≈ 6,95 dias) e 1 000 000 (≈ 13,89 dias)", "item": "7.3"},
+    {"parametro": "Temperatura ambiente", "valor": "20 °C a 30 °C (68–86 °F)", "item": "7.3.1"},
+    {"parametro": "Alternativa 2 — troca de carga", "valor": "a cada 250 000 voltas", "item": "7.4"},
+    {"parametro": "Grade de contagem", "valor": "quadrados de 1 in (25 mm)", "item": "7.4.1", "cota": "esquemas/abrasao-tambor-carga-leito.svg#quadrado-grade"},
+    {"parametro": "Limite de metal exposto", "valor": "≤ 10 quadrados da grade", "item": "7.4.1"}
+   ],
+   "figuras": ["esquemas/abrasao-tambor-carga-leito.svg", "esquemas/agregado-peneiramento.svg"]
+  },
+  {
+   "titulo": "Relatório",
+   "item": "8",
+   "texto": "Fotos coloridas antes e depois, identificação completa do revestimento e do substrato, massas, perda de massa e espessura média perdida, número de voltas e observações."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-F916",
+ "titulo": "ASTM F916 (85, reaprovada 1993) — Elevadores eletromecânicos de bordo para passageiros e provisões",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e graus",
+   "item": "1, 4, 5",
+   "texto": "Projeto, construção, instalação, operação e ensaio de elevadores de navio automáticos (botoeira, autosserviço) de passageiros e de provisões, acionados por motor elétrico; definições pela ANSI A17.1 e requisitos de ABS, SOLAS, USCG, IEEE 45. Fornecimento como sistema pré-montado em estrutura para instalar no tronco, ou como conjunto de componentes. Tipo I: máquina de tambor; Tipo II: tração.",
+   "valores": [
+    {"parametro": "Grau 1 / 2 / 3 — carga nominal", "valor": "1200 lb (544,3 kg) / 2500 lb (1134 kg) / 4000 lb (1814,4 kg)", "item": "4.2"},
+    {"parametro": "Velocidade máxima", "valor": "100 ft/min", "item": "Fig. 1", "nota": "SI impresso '30.8' m/min; 100 ft/min = 30,5 m/min — conferir"}
+   ],
+   "figuras": ["esquemas/elevador-navio-poco.svg"]
+  },
+  {
+   "titulo": "Dimensões de referência (Fig. 1)",
+   "item": "Fig. 1",
+   "texto": "Área útil máxima da plataforma por grau (pode crescer até 5 % para variações de cabine) e dimensões de caixa e porta. B e C são só de referência — o fabricante define conforme a cabine e a plataforma.",
+   "valores": [
+    {"parametro": "Área útil máx. — grau 1 / 2 / 3", "valor": "15,6 / 29,1 / 42,4 ft² (1,45 / 2,70 / 3,91 m²)", "item": "Fig. 1", "cota": "esquemas/elevador-navio-poco.svg#cabine-largura"},
+    {"parametro": "Cabine B × C — grau 1 / 2 / 3", "valor": "5'0\" × 4'9\" / 7'0\" × 5'6\" / 8'0\" × 6'2\" (1,52 × 1,20 / 2,13 × 1,52 / 2,44 × 1,89 m)", "item": "Fig. 1", "cota": "esquemas/elevador-navio-poco.svg#cabine-profundidade", "nota": "OCR — conferir"},
+    {"parametro": "Caixa D — grau 1 / 2 / 3", "valor": "6'8\" / 8'4\" / 9'4\" (2,03 / 2,54 / 2,85 m)", "item": "Fig. 1", "cota": "esquemas/elevador-navio-poco.svg#caixa-largura", "nota": "OCR — conferir"},
+    {"parametro": "Caixa E — grau 1 / 2 / 3", "valor": "5'8\" / 6'8\" / 7'10\" (1,73 / 2,03 / 2,39 m)", "item": "Fig. 1", "cota": "esquemas/elevador-navio-poco.svg#caixa-profundidade", "nota": "OCR — conferir"},
+    {"parametro": "Porta F — grau 1 / 2 / 3", "valor": "3'0\" / 3'6\" / 4'0\" (0,91 / 1,07 / 1,22 m)", "item": "Fig. 1", "cota": "esquemas/elevador-navio-poco.svg#porta"}
+   ],
+   "figuras": ["esquemas/elevador-navio-poco.svg"]
+  },
+  {
+   "titulo": "Caixa, portas e folgas",
+   "item": "7, 8",
+   "texto": "Caixa fechada (aberta com tela só onde atravessa grades e não fura conveses sólidos). Portas de pavimento guardam toda a abertura; contrapeso de porta em guias que o retêm se o cabo romper. Porta de escape de aço classe A onde não há outro acesso. Poço obrigatório para cada elevador. Folgas verticais e horizontais mínimas entre cabine, contrapeso, caixa e soleira.",
+   "valores": [
+    {"parametro": "Porta de escape na caixa", "valor": "a cada 3 conveses, no máx. 36 ft (11 m) entre si", "item": "7.3", "cota": "esquemas/elevador-navio-poco.svg#portas-escape"},
+    {"parametro": "Folga sob a cabine com para-choque comprimido", "valor": "≥ 2 ft (0,61 m)", "item": "8", "cota": "esquemas/elevador-navio-poco.svg#poco", "nota": "OCR — conferir"},
+    {"parametro": "Folga cabine–caixa / cabine–contrapeso", "valor": "≥ 3/4 in (19 mm)", "item": "8.8", "cota": "esquemas/elevador-navio-poco.svg#folga-cabine", "nota": "texto fragmentado no OCR — conferir a qual folga se aplica"},
+    {"parametro": "Folga cabine–soleira do pavimento", "valor": "≤ 1 1/2 in (38 mm)", "item": "8.8.3", "cota": "esquemas/elevador-navio-poco.svg#folga-soleira", "nota": "OCR — conferir"},
+    {"parametro": "Folga de topo (contrapesado)", "valor": "soma do curso do para-choque do contrapeso + 50 % e demais parcelas", "item": "8", "cota": "esquemas/elevador-navio-poco.svg#folga-topo"}
+   ],
+   "figuras": ["esquemas/elevador-navio-poco.svg"]
+  },
+  {
+   "titulo": "Movimentos do navio e resistência",
+   "item": "6, 8, 9",
+   "texto": "O elevador deve operar com o navio em movimento e a estrutura resistir a movimentos maiores; maquinário contido para não se mover com o jogo. Cabos de içamento com fator de segurança mínimo; aço de maior resistência com fator de projeto ≥ 5 na ruptura. Guias em T; fundido de ferro proibido em partes tracionadas.",
+   "valores": [
+    {"parametro": "Operação com o navio em movimento", "valor": "jogo ± 15° e arfagem ± 5° (mínimos)", "item": "6", "cota": "esquemas/elevador-navio-poco.svg#jogo"},
+    {"parametro": "Resistência estrutural", "valor": "jogo ± 30° (período 10 s) e arfagem ± 10° (período 7 s)", "item": "6", "cota": "esquemas/elevador-navio-poco.svg#arfagem"},
+    {"parametro": "Fator de segurança dos cabos de içamento", "valor": "≥ 8", "item": "8"},
+    {"parametro": "Aço da armação — resistência / alongamento", "valor": "≥ 55 000 psi (380 MPa) / ≥ 22 % em 2 in", "item": "9", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/elevador-navio-poco.svg"]
+  }
+ ]
+}

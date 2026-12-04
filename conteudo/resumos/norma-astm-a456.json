@@ -1,0 +1,63 @@
+{
+ "id": "ASTM-A456",
+ "titulo": "ASTM A456/A456M (99) — Partículas magnéticas em virabrequins forjados grandes",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e procedimento",
+   "item": "1, 3, 4, 5",
+   "texto": "Critério de aceitação por partículas magnéticas para virabrequins forjados com munhões ou moentes grandes. Três classes de rigor crescente (sem indicação no pedido, vale a Classe 2). Não cobre virabrequim de fibra contínua (ver A986). Exame pela A966 (corrente alternada); com S1, pela A275 (corrente contínua). Proibidos eletrodos tipo 'prod' na peça acabada; sapatas magnéticas só em áreas não críticas (S2). Indicação 'aberta' = visível após retirar as partículas ou revelada por líquido penetrante; 'puntiforme' = aberta pequena.",
+   "valores": [
+    {"parametro": "Ø mínimo de munhão/moente coberto", "valor": "4 in [200 mm]", "item": "1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#munhao", "nota": "a versão SI cita 200 mm; a A503 usa 100 mm para os mesmos 4 in"},
+    {"parametro": "Indicação puntiforme — dimensão máx.", "valor": "1/16 in [1,5 mm]", "item": "3.2.1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Trincas de torção / inclusões típicas", "valor": "45 a 70° do eixo do munhão", "item": "3.1.3", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg", "esquemas/end-particulas-magneticas-yoke.svg"]
+  },
+  {
+   "titulo": "Áreas críticas",
+   "item": "6, Figs. 1 e 2",
+   "texto": "Crítica maior: no moente, setor de ±60° a partir da posição 6 h; no munhão, ±60° a partir da posição 12 h — em ambos, uma faixa sobre o colar em volta da concordância e outra ao longo do munhão a partir do fim da concordância; e a superfície em volta da borda de cada furo de óleo. Crítica menor: demais concordâncias usinadas, mancal de escora e superfícies de mancal.",
+   "valores": [
+    {"parametro": "Setor crítico", "valor": "± 60° (120° no total)", "item": "6.1.1, 6.1.2", "cota": "esquemas/virabrequim-areas-criticas.svg#setor"},
+    {"parametro": "Faixa acima do colar", "valor": "3/8 in [10 mm]", "item": "6.1.1, 6.1.2", "cota": "esquemas/virabrequim-areas-criticas.svg#faixa-colar"},
+    {"parametro": "Faixa ao longo do moente/munhão", "valor": "5/8 in [16 mm]", "item": "6.1.1, 6.1.2", "cota": "esquemas/virabrequim-areas-criticas.svg#faixa-axial"},
+    {"parametro": "Faixa em volta do furo de óleo", "valor": "1/4 in [6 mm]", "item": "6.1.3", "cota": "esquemas/virabrequim-areas-criticas.svg#furo-oleo"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg"]
+  },
+  {
+   "titulo": "Aceitação — Classe 2 (padrão)",
+   "item": "7.2",
+   "texto": "Área crítica maior: nenhuma indicação aberta além de puntiformes (no máximo 3 num quadrado pequeno); o resto é removido por cavidade rasa. Acúmulo de partículas não aberto é investigado em conjunto, raspando de leve. Área crítica menor: indicações abertas a mais de 30° do eixo são removidas; as paralelas ao eixo, conforme comprimento — longas são removidas, médias só rebaixadas (para não engripar o mancal), curtas ficam. Indicações em linha muito próximas contam como uma. Cavidades limitadas em área e número.",
+   "valores": [
+    {"parametro": "Puntiformes admitidas (crítica maior)", "valor": "≤ 3 em 1/4 × 1/4 in [6 × 6 mm]", "item": "7.2.1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Profundidade máx. da cavidade", "valor": "3/16 in [5 mm]", "item": "7.2.1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#cavidade"},
+    {"parametro": "Exploração de acúmulo não aberto > 1/4 in", "valor": "0,003 a 0,010 in [0,05 a 0,25 mm] de profundidade", "item": "7.2.1.2", "cota": "esquemas/virabrequim-areas-criticas.svg#rebaixo"},
+    {"parametro": "Área total de cavidades — crítica maior", "valor": "< 10 % da área crítica maior do munhão/moente", "item": "7.2.1.3"},
+    {"parametro": "Crítica menor — remover se paralela ao eixo e", "valor": "> 1 in [25 mm] isolada ou > 2 in [50 mm] somada por mancal", "item": "7.2.2.2", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Crítica menor — só rebaixar", "valor": "1/8 a 1 in [3 a 25 mm]", "item": "7.2.2.3", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Ângulo-limite com o eixo (remover acima)", "valor": "30°", "item": "7.2.2.1", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Indicações em linha tratadas como uma", "valor": "espaçamento < 1/4 in [6 mm]", "item": "7.2.2.2", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Agrupamento — rebaixar até / remover acima", "valor": "1 1/2 in [35 mm] somados em 1 × 1 in [25 × 25 mm]", "item": "7.2.2.5", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Área de cavidades — crítica menor", "valor": "≤ 1 % da área crítica menor", "item": "7.2.2.7"},
+    {"parametro": "Número de cavidades", "valor": "≤ nº de moentes + munhões, e ≤ 5 por moente/munhão", "item": "7.2.3"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg"]
+  },
+  {
+   "titulo": "Classes 1 e 3; cavidade e rebaixo",
+   "item": "7.1, 7.3, 8",
+   "texto": "Classe 1 (mais branda): na área maior, abertas longas são removidas e as médias rebaixadas; puntiformes até 5 por quadrado; não abertas aceitas até 1/2 in. Classe 3 (mais rigorosa): na área menor, qualquer aberta paralela ao eixo acima de 1/8 in é removida. Cavidade = esmerilhar/brunir com fundo arredondado (raio ≈ 3 × profundidade) e acabamento igual ao mancal; rebaixo = só aliviar as bordas com pedra fina, sem contar como cavidade.",
+   "valores": [
+    {"parametro": "Classe 1 — remover aberta (crítica maior)", "valor": "> 1/4 in [6 mm]", "item": "7.1.1.1", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Classe 1 — puntiformes admitidas", "valor": "≤ 5 em 1/4 × 1/4 in", "item": "7.1.1.2", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Classe 1 — não aberta aceita até", "valor": "1/2 in [13 mm]", "item": "7.1.1.3", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Classe 1 — crítica menor: remover acima de", "valor": "1 1/2 in [35 mm] isolada ou 3 in [75 mm] somada", "item": "7.1.2.2", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Classe 3 — crítica menor: remover acima de", "valor": "1/8 in [3 mm] (paralela ao eixo)", "item": "7.3.2.2", "cota": "esquemas/virabrequim-areas-criticas.svg#indicacao"},
+    {"parametro": "Raio de fundo da cavidade", "valor": "≈ 3 × profundidade", "item": "8.1", "cota": "esquemas/virabrequim-areas-criticas.svg#cavidade"},
+    {"parametro": "Profundidade do rebaixo", "valor": "0,003 in [0,05 mm] mín. a 0,010 in [0,25 mm] máx.", "item": "8.2", "cota": "esquemas/virabrequim-areas-criticas.svg#rebaixo"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg"]
+  }
+ ]
+}

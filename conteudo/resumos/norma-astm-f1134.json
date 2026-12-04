@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-F1134",
+ "titulo": "ASTM F1134 (94) — Monitor de resistência de isolamento para motores e geradores de bordo",
+ "secoes": [
+  {
+   "titulo": "Função e tipos",
+   "item": "1, 3, 4, 5",
+   "texto": "Dispositivo fixo, instalado em partida de motor, painel de controle ou quadro principal, que mede automaticamente a resistência de isolamento dos enrolamentos para a terra enquanto a máquina está parada (desenergizada) e sinaliza valor baixo. Tipos: I motor CA, II gerador CA, III motor CC, IV gerador CC; serviço contínuo. O pedido informa uso, tensão e frequência de linha e de comando, tipo de partida e ligação do enrolamento (motores), local, sensibilidade, sinalização remota e opcionais (botão de teste, ambiente quente).",
+   "valores": [
+    {"parametro": "Sensibilidade padrão", "valor": "1 MΩ (opcional de 0,1 a 5 MΩ)", "item": "5.1.7", "cota": "esquemas/cabo-ensaio-resistencia-isolamento.svg#tensao"}
+   ],
+   "figuras": ["esquemas/motor-eletrico-inducao.svg", "esquemas/cabo-ensaio-resistencia-isolamento.svg"]
+  },
+  {
+   "titulo": "Construção e serviço",
+   "item": "6, 7",
+   "texto": "Materiais e isolação conforme IEEE 45; invólucro antichama (UL94) e vedado contra materiais estranhos. Deve resistir ao ambiente de bordo (temperatura, umidade, inclinação, vibração) e o circuito de medição fica isolado da linha quando a máquina opera.",
+   "valores": [
+    {"parametro": "Temperatura ambiente de referência", "valor": "50 °C (122 °F)", "item": "7.1.1"},
+    {"parametro": "Classe de chama do invólucro", "valor": "≥ 94V-1 (UL94)", "item": "6.2"},
+    {"parametro": "Inclinação de operação", "valor": "até 60° em qualquer direção", "item": "7.1.3", "cota": "esquemas/icamento-unidade-portatil-queda-estabilidade.svg#inclinacao"},
+    {"parametro": "Umidade relativa", "valor": "até 90 % (mínimo)", "item": "7.1.4"},
+    {"parametro": "Relés do monitor", "valor": "atuam a partir de 80 % da tensão nominal", "item": "7.2.1"},
+    {"parametro": "Exatidão do alarme", "valor": "± 10 % do valor ajustado", "item": "7.2.3"}
+   ],
+   "figuras": ["esquemas/icamento-unidade-portatil-queda-estabilidade.svg"]
+  },
+  {
+   "titulo": "Circuito de medição",
+   "item": "8",
+   "texto": "A tensão e a corrente injetadas nos enrolamentos são baixas para não danificar a isolação nem oferecer risco; cada monitor é projetado para um ou dois valores de resistência informados na plaqueta.",
+   "valores": [
+    {"parametro": "Tensão de medição", "valor": "≤ 24 V", "item": "8.1.5.1"},
+    {"parametro": "Corrente de medição", "valor": "≤ 100 µA", "item": "8.1.5.2"}
+   ]
+  }
+ ]
+}

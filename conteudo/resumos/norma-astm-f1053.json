@@ -1,0 +1,58 @@
+{
+ "id": "ASTM-F1053",
+ "titulo": "ASTM F1053/F1053M (94) — Guia de tolerâncias de construção de cascos de aço",
+ "secoes": [
+  {
+   "titulo": "Aplicação e ação corretiva",
+   "item": "1, 2, 3, 4",
+   "texto": "Desvios e distorções admissíveis nos elementos principais de resistência de cascos novos de aço comum (longitudinais nos 0,4 L a meio navio e outros elementos críticos). Duas faixas na Tabela 1: 'faixa padrão' — o que a prática normal de estaleiro atinge; 'limite de tolerância' — até onde não se corrige. Entre as duas, não corrigir, mas desvios frequentes pedem revisão do processo. Além do limite: corrigir (ação indicada na tabela) ou avaliar caso a caso conforme local, extensão e criticidade.",
+   "valores": [
+    {"parametro": "Região de aplicação principal", "valor": "longitudinais nos 0,4 L a meio navio + elementos críticos", "item": "1.1"}
+   ],
+   "figuras": ["esquemas/casco-tolerancias-construcao.svg"]
+  },
+  {
+   "titulo": "Solda e perfis (A e B)",
+   "item": "Tabela 1, A, B",
+   "texto": "Mordedura reparada com eletrodo fino; em peças finas (< 12,5 mm) mordedura contínua merece atenção à seção líquida. Perfis com aba: largura fora do limite se apara ou se recompõe com solda (até metade da espessura); ângulo da aba conferido com gabarito em 100 mm. Valores como 'faixa padrão / limite'.",
+   "valores": [
+    {"parametro": "Mordedura (topo ou filete) — limite", "valor": "d ≤ 0,8 mm (1/32 in)", "item": "A-1.1, A-1.2", "cota": "esquemas/casco-tolerancias-construcao.svg#mordedura"},
+    {"parametro": "Largura da aba (longitudinal e borboleta)", "valor": "± 3 / ± 6 mm", "item": "B-1.1, B-2.1", "cota": "esquemas/casco-tolerancias-construcao.svg#largura-aba"},
+    {"parametro": "Altura do longitudinal", "valor": "± 3 / ± 6 mm (−5 mm)", "item": "B-1.2", "cota": "esquemas/casco-tolerancias-construcao.svg#altura-perfil", "nota": "OCR — conferir"},
+    {"parametro": "Ângulo aba–alma (em 100 mm de aba)", "valor": "± 3 / ± 5 mm", "item": "B-1.3, B-2.2, B-3.1.3", "cota": "esquemas/casco-tolerancias-construcao.svg#angulo-aba"},
+    {"parametro": "Retilineidade nos planos da aba e da alma", "valor": "± 10 / ± 25 mm em 10 m", "item": "B-1.4, B-1.5", "cota": "esquemas/casco-tolerancias-construcao.svg#retilineidade"},
+    {"parametro": "Curvatura de caverna/longitudinal vs. projeto", "valor": "± 10 / ± 25 mm em 10 m", "item": "B-3.1.1", "cota": "esquemas/casco-tolerancias-construcao.svg#retilineidade"},
+    {"parametro": "Folga gabarito–seção conformada", "valor": "3 / 5 mm", "item": "B-3.1.2", "cota": "esquemas/casco-tolerancias-construcao.svg#folga-gabarito"},
+    {"parametro": "Chapa curva do costado vs. gabarito", "valor": "± 3 / ± 6 mm", "item": "B-4.2", "cota": "esquemas/casco-tolerancias-construcao.svg#folga-gabarito"}
+   ],
+   "figuras": ["esquemas/casco-tolerancias-construcao.svg"]
+  },
+  {
+   "titulo": "Ajuste e alinhamento (C)",
+   "item": "Tabela 1, C",
+   "texto": "Fora do limite: realinhar ou refazer, liberando a chapa por um trecho de cerca de 50 vezes o desalinhamento. Folgas menores que o limite são fechadas antes de soldar; em sobreposição, folga moderada se compensa aumentando a perna do filete.",
+   "valores": [
+    {"parametro": "Desalinhamento de topo — membro de resistência", "valor": "a ≤ 0,15 t, máx. 3 mm", "item": "C-1.5", "cota": "esquemas/casco-tolerancias-construcao.svg#desalinhamento-topo", "nota": "fator impresso '0.182?' no OCR — conferir"},
+    {"parametro": "Desalinhamento de topo — demais estruturas", "valor": "a ≤ 0,2 t, máx. 4 mm", "item": "C-1.5", "cota": "esquemas/casco-tolerancias-construcao.svg#desalinhamento-topo", "nota": "OCR — conferir"},
+    {"parametro": "Aba de longitudinal T (desalinhamento)", "valor": "a ≤ 0,04 b, limite 8 mm", "item": "C-1.1", "cota": "esquemas/casco-tolerancias-construcao.svg#flange-t", "nota": "OCR — conferir"},
+    {"parametro": "Folga viga–caverna", "valor": "3 / 5 mm (> 5 mm: soltar e ressoldar)", "item": "C-1.3", "cota": "esquemas/casco-tolerancias-construcao.svg#folga-viga"},
+    {"parametro": "Folga de junta sobreposta", "valor": "3 / 5 mm (> 5 mm: refazer)", "item": "C-1.4", "cota": "esquemas/casco-tolerancias-construcao.svg#folga-sobreposicao", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/casco-tolerancias-construcao.svg"]
+  },
+  {
+   "titulo": "Ondulação e distorção (D)",
+   "item": "Tabela 1, D, Figs. 1–2",
+   "texto": "Ondulação do chapeamento: desvio ± em relação a uma linha justa na menor dimensão do painel, por espessura e espaçamento de reforços (Fig. 1 para anteparas de alojamento, conveses expostos, anteparas transversais principais, longitudinais do duplo fundo; Fig. 2 nos demais casos); vale também para mossas e depressões de solda.",
+   "valores": [
+    {"parametro": "Depressão local de solda (costado, teto de tanque, anteparas)", "valor": "limite de 10 mm relaxado para 11 mm (7/16 in)", "item": "D-1.1", "cota": "esquemas/casco-tolerancias-construcao.svg#ondulacao"},
+    {"parametro": "Quilha — desvio vertical em 100 m", "valor": "± 19 / ± 25 mm", "item": "D-2.1", "cota": "esquemas/casco-tolerancias-construcao.svg#quilha"},
+    {"parametro": "Quilha — entre duas anteparas", "valor": "± 13 / ± 19 mm", "item": "D-2.1", "cota": "esquemas/casco-tolerancias-construcao.svg#quilha"},
+    {"parametro": "Empeno de perfil — altura 200 / 500 / 1000 mm", "valor": "10 / 15 / 25 mm (interpolar)", "item": "D-3.2", "cota": "esquemas/casco-tolerancias-construcao.svg#empeno-perfil", "nota": "valor intermediário lido no OCR — conferir"},
+    {"parametro": "Pilar H entre conveses (curvatura)", "valor": "5 mm", "item": "D-3.3", "cota": "esquemas/casco-tolerancias-construcao.svg#retilineidade"},
+    {"parametro": "Espaçamento de reforços (entrada das Figs. 1–2)", "valor": "por espessura de chapa", "item": "Figs. 1–2", "cota": "esquemas/casco-tolerancias-construcao.svg#vao-reforcos"}
+   ],
+   "figuras": ["esquemas/casco-tolerancias-construcao.svg"]
+  }
+ ]
+}

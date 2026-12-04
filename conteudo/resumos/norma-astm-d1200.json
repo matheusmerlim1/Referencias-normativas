@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-D1200",
+ "titulo": "ASTM D1200 (94, reaprovada 1999) — Viscosidade pelo copo Ford",
+ "secoes": [
+  {
+   "titulo": "Aplicação e aparelho",
+   "item": "1, 5, 6",
+   "texto": "Viscosidade de tintas, vernizes, lacas e afins newtonianos ou quase newtonianos pelo tempo que o copo Ford cheio leva para esvaziar por um orifício padrão. Útil para viscosidade de embalagem e de aplicação e para diluição; materiais tixotrópicos ou pseudoplásticos vão para o D2196 (Brookfield). Copos nº 1 a 5 em material resistente a corrosão e solvente; termômetro Saybolt 17C; cronômetro com resolução de 0,2 s. Se o orifício for removido, recalibrar.",
+   "valores": [
+    {"parametro": "Ø do orifício — copos 1 / 2 / 3 / 4 / 5", "valor": "1,90 / 2,53 / 3,40 / 4,12 / 5,20 mm (guia)", "item": "Fig. 1", "cota": "esquemas/copo-viscosidade-escoamento.svg#orificio", "nota": "lido da tabela da figura; a calibração manda sobre a dimensão"},
+    {"parametro": "Resolução do cronômetro", "valor": "≤ 0,2 s", "item": "6.3"}
+   ],
+   "figuras": ["esquemas/copo-viscosidade-escoamento.svg"]
+  },
+  {
+   "titulo": "Condições e procedimento",
+   "item": "8, 10, 11",
+   "texto": "Amostra homogênea, sem bolhas. Levar a alguns graus abaixo da temperatura, agitar 10 min em agitador alternativo numa lata de 1 pint com 2/3, deixar 10 min em repouso ajustando a temperatura e medir. Sala sem correntes de ar, acima do ponto de orvalho. Escolher o copo pelo tempo de escoamento; nivelar, tampar o orifício, encher com sobra e rasar, soltar e cronometrar até a primeira quebra do filete; medir a temperatura no filete. Aplicar a correção do copo se ele for fora do padrão. Limpar só com solvente e pincel macio (nunca ferramenta metálica).",
+   "valores": [
+    {"parametro": "Temperatura de ensaio", "valor": "25 °C (77 °F) ou acordada; deriva ≤ ± 0,2 °C", "item": "8.1"},
+    {"parametro": "Sala (melhor precisão)", "valor": "22 °C a 28 °C (72–82 °F)", "item": "11.1"},
+    {"parametro": "Tempo de escoamento — copos 3, 4, 5", "valor": "20 a 100 s (de preferência 30 a 100 s)", "item": "11.2"},
+    {"parametro": "Tempo de escoamento — copo 1 / copo 2", "valor": "55 a 100 s / 40 a 100 s", "item": "11.2"},
+    {"parametro": "Efeito da temperatura", "valor": "de < 1 % até 8–10 % por °C, conforme o material", "item": "Nota 2"}
+   ],
+   "figuras": ["esquemas/copo-viscosidade-escoamento.svg"]
+  },
+  {
+   "titulo": "Precisão e calibração",
+   "item": "14, X1",
+   "texto": "Calibração com óleos padrão certificados (Tabela X1.1) a 25 °C: compara-se a viscosidade cinemática calculada pela fórmula do copo com a certificada; a diferença percentual vira correção. Copo fora de 10 % não deve ser usado (trocar o orifício e recalibrar).",
+   "valores": [
+    {"parametro": "Repetibilidade / reprodutibilidade (95 %)", "valor": "8 % / 20 %", "item": "14.1"},
+    {"parametro": "Fórmulas (V em cSt, t em s) — copos 1 a 5", "valor": "0,49(t−35,0); 1,44(t−18,0); 2,31(t−6,58); 3,85(t−4,49); 12,1(t−2,00)", "item": "X1.4"},
+    {"parametro": "Faixa aproximada — copo 1 / 4 / 5", "valor": "10–35 / 70–370 / 200–1200 cSt", "item": "Tabela X1.1"},
+    {"parametro": "Desvio máximo do copo", "valor": "10 %", "item": "9.1, X1.5"}
+   ]
+  }
+ ]
+}

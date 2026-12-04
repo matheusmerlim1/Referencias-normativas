@@ -1,0 +1,68 @@
+{
+ "id": "ASTM-A255",
+ "titulo": "ASTM A255 (99) — Temperabilidade do aço: ensaio Jominy e cálculo pela composição",
+ "secoes": [
+  {
+   "titulo": "Escopo e conceito",
+   "item": "1",
+   "texto": "Dois caminhos para a temperabilidade (profundidade até onde o aço endurece ao ser temperado): o ensaio de têmpera por uma ponta (Jominy) e o cálculo a partir da composição química (diâmetro ideal DI, base de Grossman). Fornecedor e usuário escolhem o método, e o certificado diz qual foi usado. O cálculo só vale dentro de uma faixa de composição.",
+   "valores": [
+    {"parametro": "Faixa do cálculo — C / Mn / Si", "valor": "0,10–0,70 / 0,50–1,65 / 0,15–0,60 %", "item": "1.3"},
+    {"parametro": "Faixa do cálculo — Cr / Ni / Mo máx.", "valor": "1,35 / 1,50 / 0,55 %", "item": "1.3"}
+   ],
+   "figuras": ["esquemas/ensaio-jominy.svg"]
+  },
+  {
+   "titulo": "Corpo de prova e dispositivo",
+   "item": "4, 5",
+   "texto": "Cilindro usinado de barra laminada ou forjada (representando a seção inteira), previamente normalizada, sem descarbonetação; a ponta a resfriar é lisa, de preferência retificada. Pode ser fundido à parte para aços sem boro (nunca para aços ao boro: resultado errático). O suporte segura a peça na vertical sobre o bocal de água; o jato é regulado sem a peça.",
+   "valores": [
+    {"parametro": "Corpo de prova padrão", "valor": "Ø 1,0 in (25,4 mm) × 4,0 in (101,6 mm)", "item": "5.1", "cota": "esquemas/ensaio-jominy.svg#diametro"},
+    {"parametro": "Comprimento do corpo de prova", "valor": "4,0 in (101,6 mm)", "item": "5.1", "cota": "esquemas/ensaio-jominy.svg#comprimento"},
+    {"parametro": "Distância da ponta ao bocal", "valor": "0,5 in (12,7 mm)", "item": "4.1, 6.3", "cota": "esquemas/ensaio-jominy.svg#folga-bocal"},
+    {"parametro": "Ø do bocal", "valor": "0,5 in (12,7 mm)", "item": "4.2, 6.3", "cota": "esquemas/ensaio-jominy.svg#bocal"},
+    {"parametro": "Altura livre do jato (sem a peça)", "valor": "2,5 in (63,5 mm)", "item": "6.3", "cota": "esquemas/ensaio-jominy.svg#jato"},
+    {"parametro": "Molde de corpo fundido — Ø opcional a usinar", "valor": "1,25 in (31,8 mm)", "item": "5.2", "cota": "esquemas/ensaio-jominy.svg#diametro"},
+    {"parametro": "Corpos reduzidos (Apêndice X1)", "valor": "Ø 0,75; 0,50 ou 0,25 in × 3,0 ou 4,0 in", "item": "X1.2.1", "cota": "esquemas/ensaio-jominy.svg#diametro"}
+   ],
+   "figuras": ["esquemas/ensaio-jominy.svg"]
+  },
+  {
+   "titulo": "Tratamento e têmpera",
+   "item": "6.1–6.3, Tabela 1",
+   "texto": "Normalizar o material de origem (1 h na temperatura da Tabela 1, ar calmo); austenitizar o corpo de prova protegido contra carepa (cavaco de ferro fundido, bloco de grafite ou tubo com carvão). Transferir rápido para o suporte seco, abrir a água com válvula de abertura rápida e manter o jato na ponta; ar parado em volta.",
+   "valores": [
+    {"parametro": "Austenitização — 1000/4100 etc., C ≤ 0,25 %", "valor": "925 °C (1700 °F)", "item": "Tabela 1"},
+    {"parametro": "Austenitização — 4300/8600 etc., C ≥ 0,37 %", "valor": "845 °C (1550 °F)", "item": "Tabela 1"},
+    {"parametro": "Tolerância das temperaturas da Tabela 1", "valor": "± 6 °C (± 10 °F)", "item": "Tabela 1, nota A"},
+    {"parametro": "Tempo de austenitização", "valor": "30 min (até 35 min na produção)", "item": "6.2"},
+    {"parametro": "Forno → início da têmpera", "valor": "≤ 5 s", "item": "6.3"},
+    {"parametro": "Água do jato / duração", "valor": "5 a 30 °C / ≥ 10 min", "item": "6.3"}
+   ]
+  },
+  {
+   "titulo": "Medição da dureza e índice J",
+   "item": "6.4, 7, 8",
+   "texto": "Retificam-se dois planos opostos (180°) em toda a barra, com passes leves refrigerados; ataque com nital e HCl revela revenimento pela retífica. Leituras Rockwell C ao longo do plano, peça apoiada no plano (nunca em bloco V), com mesa que avança em passos exatos. Abaixo de 20 HRC não se registra. Diferença > 4 HRC entre os dois lados → novos planos a 90°. Curva HRC × distância J no gráfico padrão; a especificação usa dureza num ponto J (ex. J 4/16 in = 47 HRC mín.).",
+   "valores": [
+    {"parametro": "Profundidade mínima de cada plano", "valor": "0,015 in (0,38 mm)", "item": "6.4", "cota": "esquemas/ensaio-jominy.svg#plano"},
+    {"parametro": "Centro da 1ª impressão", "valor": "0,0625 ± 0,004 in (1,5 ± 0,10 mm) da ponta temperada", "item": "6.4.3", "cota": "esquemas/ensaio-jominy.svg#primeira"},
+    {"parametro": "Passo das leituras", "valor": "1/16 in (1,6 mm) até 16/16; depois 18, 20, 22, 24, 28 e 32/16 in", "item": "6.4.4", "cota": "esquemas/ensaio-jominy.svg#passo"},
+    {"parametro": "Exemplo de índice", "valor": "J 4/16 in (6,4 mm) = 47 HRC mín.; J 5/16 in (7,9 mm) = 38–49 HRC", "item": "8.1", "cota": "esquemas/ensaio-jominy.svg#distancia-j"},
+    {"parametro": "Dispersão máx. entre planos opostos", "valor": "4 HRC", "item": "6.4.4.1"},
+    {"parametro": "Leitura mínima registrada", "valor": "20 HRC", "item": "6.4.4"}
+   ],
+   "figuras": ["esquemas/ensaio-jominy.svg"]
+  },
+  {
+   "titulo": "Cálculo da temperabilidade (DI)",
+   "item": "10, Tabelas 2–14",
+   "texto": "DI = produto de fatores multiplicadores de cada elemento (Tabela 6), supondo grão ASTM 7; P e S ignorados. Para aço ao boro aplica-se um fator de boro que diminui com o teor de carbono e de liga. A dureza inicial (IH) depende do carbono; a dureza em cada distância J é IH dividida pelo fator da tabela para o DI. A norma traz as equações polinomiais das tabelas.",
+   "valores": [
+    {"parametro": "Exemplo SAE 4118 mod. — DI calculado", "valor": "1,79 in", "item": "10.2"},
+    {"parametro": "Exemplo 15B30 mod. — fator de boro medido", "valor": "2,4 (DI com boro 2,93 in)", "item": "10.3"},
+    {"parametro": "DI máximo das tabelas", "valor": "7,0 in (177,5 mm)", "item": "Tabelas 11–14, notas"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "ASTM-A923",
+ "titulo": "ASTM A923 — Detecção de fases intermetálicas prejudiciais em aço inoxidável duplex austeno-ferrítico",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1, 3",
+   "texto": "Três métodos para verificar se o inox duplex (UNS S31803/S32205) ficou livre de fases intermetálicas (sigma, chi etc.) que derrubam tenacidade e resistência à corrosão. Essas fases precipitam quando o material passa tempo entre cerca de 320 °C e 955 °C — recozimento mal feito, resfriamento lento, soldagem. Método A (ataque com NaOH) é triagem: pode aceitar, mas não rejeitar. Métodos B (Charpy) e C (cloreto férrico) são de aceitação/rejeição. Não avaliam perda de propriedades por outras causas.",
+   "valores": [
+    {"parametro": "Faixa de formação de intermetálicos", "valor": "≈ 320 °C a 955 °C", "item": "3.1"},
+    {"parametro": "Ligas cobertas", "valor": "S31803 / S32205 (outras por acordo)", "item": "1.1"}
+   ],
+   "figuras": ["esquemas/duplex-fase-intermetalica-ensaios.svg"]
+  },
+  {
+   "titulo": "Método A — ataque eletrolítico em hidróxido de sódio",
+   "item": "4–7",
+   "texto": "Seção polida (lixa 80/120 até acabamento metalográfico) atacada eletroliticamente em solução de NaOH, com a peça como ânodo; observa-se ao microscópio. Classificação da estrutura: sem efeito (aceita), possivelmente afetada, afetada, ou com fase só na linha de centro. Estruturas não aceitas pelo método A vão para B ou C.",
+   "valores": [
+    {"parametro": "Solução", "valor": "40 g NaOH + 100 g água", "item": "5"},
+    {"parametro": "Tensão / tempo de ataque", "valor": "1 a 3 V cc / 5 a 60 s", "item": "6"},
+    {"parametro": "Aumento", "valor": "400× a 500×", "item": "7"},
+    {"parametro": "Região examinada", "valor": "espessura toda ou até o meio da espessura", "item": "6", "cota": "esquemas/duplex-fase-intermetalica-ensaios.svg#meia-espessura"},
+    {"parametro": "Fonte de corrente", "valor": "≈ 15 V / 20 A", "item": "5"}
+   ],
+   "figuras": ["esquemas/duplex-fase-intermetalica-ensaios.svg"]
+  },
+  {
+   "titulo": "Método B — impacto Charpy",
+   "item": "8–12",
+   "texto": "Charpy V (A370/E23) a −40 °C. Um corpo de prova por corrida/lote; reprova permite reensaio de dois. Corpos subdimensionados: exigência reduzida pela proporção da área. A tenacidade transversal fica tipicamente entre 1/2 e 2/3 da longitudinal.",
+   "valores": [
+    {"parametro": "Temperatura de ensaio", "valor": "−40 °C (−40 °F)", "item": "10"},
+    {"parametro": "Energia mín. — metal base e ZTA", "valor": "54 J (40 ft·lbf), tamanho pleno", "item": "11"},
+    {"parametro": "Energia mín. — metal de solda", "valor": "34 J (25 ft·lbf), tamanho pleno", "item": "11"},
+    {"parametro": "Subdimensionado", "valor": "exigência proporcional à área", "item": "11", "cota": "esquemas/ensaio-charpy-izod.svg#secao"},
+    {"parametro": "Reensaio", "valor": "2 corpos de prova", "item": "12"}
+   ],
+   "figuras": ["esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Método C — corrosão em cloreto férrico",
+   "item": "13–17",
+   "texto": "Corpo de prova com toda a superfície lixada (120), pesado, imerso 24 h em cloreto férrico num berço de vidro dentro de banho termostático, e pesado de novo. A taxa de corrosão (perda de massa por área e tempo) é o critério. Material reprovado pode ser recozido de novo e reensaiado.",
+   "valores": [
+    {"parametro": "Solução", "valor": "100 g FeCl3·6H2O em 900 mL de água (≈ 6 % FeCl3), pH ≈ 1,3", "item": "14"},
+    {"parametro": "Volume de solução", "valor": "≥ 150 mL ou ≥ 20 mL/cm² de superfície", "item": "14"},
+    {"parametro": "Temperatura / duração", "valor": "25 °C (laminado/forjado) ou 22 °C (solda) ± 1 °C / 24 h", "item": "15"},
+    {"parametro": "Corpo de prova típico", "valor": "≈ 25 mm × 50 mm", "item": "14", "cota": "esquemas/duplex-fase-intermetalica-ensaios.svg#cp-comprimento"},
+    {"parametro": "Espessura do corpo de prova", "valor": "espessura do produto (seções grossas: fatia de 6 mm × 25 mm)", "item": "14", "cota": "esquemas/duplex-fase-intermetalica-ensaios.svg#cp-espessura"},
+    {"parametro": "Precisão da pesagem", "valor": "0,001 g", "item": "15"},
+    {"parametro": "Aceitação", "valor": "taxa de corrosão ≤ 10 mdd", "item": "16"},
+    {"parametro": "Reensaio", "valor": "2 corpos de prova", "item": "17"}
+   ],
+   "figuras": ["esquemas/duplex-fase-intermetalica-ensaios.svg"]
+  },
+  {
+   "titulo": "Apêndice — efeito do tempo de exposição",
+   "item": "X1",
+   "texto": "Exemplo ilustrativo: poucos minutos na faixa crítica bastam para derrubar a tenacidade, o que justifica controlar recozimento e soldagem.",
+   "valores": [
+    {"parametro": "5 min a 845 °C (1550 °F)", "valor": "Charpy cai de 185 para 42 ft·lbf", "item": "X1"}
+   ]
+  }
+ ]
+}

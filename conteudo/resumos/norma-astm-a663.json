@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A663",
+ "titulo": "ASTM A663/A663M (89, reaprovada 1994) — Barras de aço carbono comerciais com propriedades mecânicas",
+ "secoes": [
+  {
+   "titulo": "Escopo e faixa de tamanhos",
+   "item": "1, 5, 7",
+   "texto": "Barras laminadas a quente de qualidade comercial ('merchant') pedidas por propriedades mecânicas, para construção não crítica, em comprimentos retos. Podem ter segregação, porosidade e defeitos superficiais, sem rechupe visível; fornecidas brutas de laminação, sem decapagem nem óleo. Composição livre, exceto P e S (e Cu se pedido aço ao cobre). Qualidade especial equivalente: A675.",
+   "valores": [
+    {"parametro": "Redondas, quadradas, sextavadas", "valor": "Ø ou entre faces < 3 in [75 mm]", "item": "1.2.1", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "Perfis de bitola de barra", "valor": "dimensão máx. < 3 in [75 mm]", "item": "1.2.2", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#entre-faces"},
+    {"parametro": "Chatas até 6 in de largura", "valor": "largura ≤ 6 in [152 mm], espessura > 0,203 in", "item": "1.2.4", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#chata-largura"},
+    {"parametro": "Chatas de 6 a 8 in de largura", "valor": "espessura ≥ 0,230 in", "item": "1.2.5", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#chata-espessura"},
+    {"parametro": "Limite de massa/área das chatas", "valor": "< 40,84 lb/ft [60,78 kg/m] ou 12 in² [77,4 cm²]", "item": "1.2.3–1.2.5"},
+    {"parametro": "P / S máx.; Cu mín. (aço ao cobre)", "valor": "0,04 / 0,05 %; 0,20 %", "item": "5.1"}
+   ],
+   "figuras": ["esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Tração (Tabela 1)",
+   "item": "6, Tabela 1",
+   "texto": "Graus designados pela resistência mínima (45 a 80 ksi). Corpos longitudinais, em seção plena ou usinados (A370, Figs. 4 ou 5 — o redondo a meio raio). Seções pequenas dispensam tração. O alongamento exigido é corrigido pela espessura. Duas trações por corrida (uma se < 50 t), com ensaio da peça mais grossa e da mais fina quando a corrida varia muito de espessura.",
+   "valores": [
+    {"parametro": "Grau 45 [310] — resistência / escoamento mín.", "valor": "45–55 ksi / 25 ksi", "item": "Tabela 1"},
+    {"parametro": "Grau 60 [415] — resistência / escoamento mín.", "valor": "60–72 ksi / 33 ksi", "item": "Tabela 1"},
+    {"parametro": "Grau 80 [550] — resistência / escoamento mín.", "valor": "80 ksi mín. / 44 ksi", "item": "Tabela 1"},
+    {"parametro": "Alongamento mín. grau 60 (8 in / 2 in)", "valor": "21 % / 22 %", "item": "Tabela 1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Corpo reduzido para material > 1 1/2 in [40 mm]", "valor": "≥ 3/4 in [20 mm] de Ø/espessura em ≥ 9 in [230 mm]", "item": "6.1.4", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Dispensa de tração", "valor": "perfis < 1 in² ou barras < 1/2 in [12,5 mm]", "item": "6.1.6", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "Desconto no alongamento (8 in) — acima de 3/4 in", "valor": "0,25 ponto % a cada 1/32 in [0,8 mm]", "item": "6.1.7", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#chata-espessura"},
+    {"parametro": "Desconto no alongamento (8 in) — abaixo de 5/16 in", "valor": "2,00 pontos % a cada 1/32 in", "item": "6.1.8", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#chata-espessura"},
+    {"parametro": "Desconto no alongamento (2 in) — acima de 2 in", "valor": "1,00 ponto % a cada 1 in [25 mm]", "item": "6.1.9", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#chata-espessura"},
+    {"parametro": "Ensaiar a mais grossa e a mais fina", "valor": "variação ≥ 3/8 in [9,5 mm] (até 2 in) ou ≥ 1 in (acima de 2 in)", "item": "6.2.1", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#chata-espessura"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Dobramento (S4) e outros suplementares",
+   "item": "S1–S4, Tabela S4.1",
+   "texto": "Sob pedido: retilinidade especial, decapagem ou jateamento, óleo, e dobramento a 180° à temperatura ambiente sem trinca na face externa (E290), com diâmetro interno proporcional à espessura conforme grau e espessura. Corpos de material grosso podem ser usinados, com cantos levemente arredondados.",
+   "valores": [
+    {"parametro": "Ângulo de dobramento", "valor": "180°", "item": "S4.1.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"},
+    {"parametro": "Mandril — grau 45 até 3/4 in", "valor": "plano (dobrar encostado)", "item": "Tabela S4.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Mandril — grau 60, 1 a 1 1/2 in", "valor": "1 1/2 × espessura", "item": "Tabela S4.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Mandril — grau 80, 2 a 3 in", "valor": "4 × espessura", "item": "Tabela S4.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Corpo usinado (material > 1 1/2 in)", "valor": "≥ 3/4 in [20 mm] ou 1 × 1/2 in [25 × 12,5 mm]", "item": "S4.2.2", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"},
+    {"parametro": "Chata > 2 in de largura", "valor": "pode ser fresada para 1 1/2 in [40 mm]", "item": "S4.2.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"},
+    {"parametro": "Raio de canto do corpo usinado", "valor": "≤ 1/16 in [1,6 mm] (até 2 in) ou ≤ 1/8 in [3,2 mm]", "item": "S4.2.2", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "ASTM-E588",
+ "titulo": "ASTM E588 (95) — Detecção de inclusões grandes em aço para rolamentos por ultrassom",
+ "secoes": [
+  {
+   "titulo": "Finalidade",
+   "item": "1, 4, 6, 7",
+   "texto": "Classificação de seções retangulares de tarugo de aço para rolamentos por ultrassom de imersão, para julgar se o lote serve pela presença de inclusões grandes ou aglomerados de pequenas. Desenvolvida em cooperação entre fabricantes de rolamentos e aciarias; não fixa limites de aceitação. Por ser volumétrica, acha inclusões raras melhor que correntes parasitas, partículas magnéticas ou micrografia; não detecta todas (tipo, forma e posição influem) — nesses casos usar a E45. Uma indicação costuma ser a soma de um aglomerado em poucos mm³. Partes combinam qualificação do órgão de END (E543), do pessoal (SNT-TC-1A, CP-189…) e ensaios dos cabeçotes (Anexo A1).",
+   "valores": [
+    {"parametro": "Inclusão 'grande' (definição ultrassônica)", "valor": "refletor ≥ furo de fundo plano de 1/64 in (0,4 mm) em bloco equivalente", "item": "1.2", "cota": "esquemas/end-ultrassom-imersao-focado.svg#furo-referencia"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-imersao-focado.svg"]
+  },
+  {
+   "titulo": "Equipamento",
+   "item": "8",
+   "texto": "Imersão pulso-eco com ondas longitudinais (E214), cabeçote focalizado com características do Anexo A1, tanque com varredura e indexação, circulação de água para evitar gradiente térmico, contador de pulsos de três níveis e voltímetro digital na saída analógica com porta.",
+   "valores": [
+    {"parametro": "Frequência central do receptor", "valor": "10 ± 0,5 MHz; banda ≥ 1,3 MHz (3 dB)", "item": "8.2.1"},
+    {"parametro": "Estabilidade da saída analógica", "valor": "≤ 5 % após 1 h de aquecimento (de preferência < 2 %)", "item": "8.2.3"},
+    {"parametro": "Taxa de repetição", "valor": "≥ 500 pulsos/s", "item": "8.2.5"}
+   ]
+  },
+  {
+   "titulo": "Corpo de prova",
+   "item": "9",
+   "texto": "Amostras de tarugo laminado ou forjado, com superfície de entrada usinada e tratamento térmico (ex.: normalização acima de Ac3) para reduzir anomalias acústicas. Penetrabilidade conferida pelo 3º eco de fundo. Ensaio na mesma temperatura da calibração.",
+   "valores": [
+    {"parametro": "Menor dimensão da seção preparada", "valor": "≥ 3 1/2 in (88,9 mm)", "item": "9.2", "cota": "esquemas/end-ultrassom-imersao-focado.svg#secao"},
+    {"parametro": "Volume mínimo examinado", "valor": "25 in³ (410 cm³)", "item": "9.2", "cota": "esquemas/end-ultrassom-imersao-focado.svg#zona-focal"},
+    {"parametro": "Acabamento da face de entrada", "valor": "15 a 85 rms (0,34 a 1,94 µm Ra)", "item": "9.3"},
+    {"parametro": "Penetrabilidade", "valor": "3º eco de fundo ≥ 25 % do maior", "item": "9.5"},
+    {"parametro": "Temperatura do ensaio × calibração", "valor": "dentro de 1,7 °C", "item": "9.1"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-imersao-focado.svg"]
+  },
+  {
+   "titulo": "Varredura e calibração",
+   "item": "10",
+   "texto": "Normalizar o feixe à superfície, casar impedância e ajustar pulso antes de calibrar. Contador de três níveis calibrado com três esferas de aço inox em razão 12:7:4 de diâmetro; sensibilidade ajustada num bloco com furo hemisférico de 10 mm (com acréscimo igual à diferença de eco entre esferas de razão 16:1) ou num furo de fundo plano de 1/64 in (eco = limiar do nível 3). Ruído de fundo não pode passar de metade do menor nível de contagem. Desempenho conferido periodicamente no bloco de referência do sistema (tolerância = variação de contagem com ± 10 % de ganho).",
+   "valores": [
+    {"parametro": "Coluna de água", "valor": "≥ 1 ± 1/16 in (25,4 ± 1,6 mm) por 4 in (102 mm) de espessura; nunca menos que isso", "item": "10.1.5", "cota": "esquemas/end-ultrassom-imersao-focado.svg#coluna-agua"},
+    {"parametro": "Passo de indexação", "valor": "0,050 in (1,27 mm)", "item": "10.1.7", "cota": "esquemas/end-ultrassom-imersao-focado.svg#indice"},
+    {"parametro": "Faixa evitada junto à borda", "valor": "1/2 in (12,7 mm)", "item": "10.1.7", "cota": "esquemas/end-ultrassom-imersao-focado.svg#borda"},
+    {"parametro": "Esferas de calibração do contador", "valor": "razão 12:7:4 (ex.: 3/4, 7/16 e 1/4 in)", "item": "10.2.2.1", "cota": "esquemas/end-ultrassom-imersao-focado.svg#esferas"},
+    {"parametro": "Furo de referência alternativo", "valor": "hemisférico de 10 mm ou fundo plano de 1/64 in (0,40 mm)", "item": "10.2.2.2", "cota": "esquemas/end-ultrassom-imersao-focado.svg#furo-referencia"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-imersao-focado.svg"]
+  }
+ ]
+}

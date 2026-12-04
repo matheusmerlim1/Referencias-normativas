@@ -1,0 +1,39 @@
+{
+ "id": "ASTM-A935",
+ "titulo": "ASTM A935/A935M (95) — Chapa e tira ARBL em bobina de grande espessura, com nióbio e/ou vanádio, laminada a quente",
+ "secoes": [
+  {
+   "titulo": "Escopo e dimensões",
+   "item": "1, 3, 4",
+   "texto": "Bobinas laminadas a quente de aço de alta resistência e baixa liga (Nb e/ou V), em espessuras acima do limite da A607, para conformação, estampagem, tubos ou corte em blanks quando se quer resistência com economia de peso. Classe 1 e Classe 2 (mesma resistência; a 2 tem C e N mais baixos → melhor soldabilidade e conformabilidade). Corrosão atmosférica igual à do aço carbono (um pouco melhor com cobre). Não serve para virar chapa estrutural ou de vaso sem ensaio completo pela A6/A20. Tolerâncias e entrega pela A635.",
+   "valores": [
+    {"parametro": "Tira — largura / espessura", "valor": "> 8 a 12 in (200–300 mm) / 0,230 a 1,000 in (6,0–25 mm)", "item": "1.1.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t", "nota": "OCR — conferir"},
+    {"parametro": "Chapa — largura > 12 a 48 in / > 48 in", "valor": "espessura 0,230–1,000 in (6,0–25 mm) / 0,180–1,000 in (4,5–25 mm)", "item": "1.1.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#largura", "nota": "OCR — conferir"},
+    {"parametro": "Classe padrão", "valor": "Classe 1 (se não especificada)", "item": "4.1.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "5, Tabela 1",
+   "texto": "C máximo cresce com o grau (classe 1); classe 2 limita C e N. Nb, V ou ambos. Cr + Mo limitados.",
+   "valores": [
+    {"parametro": "C máx. classe 1 — grau 45 / 70 (corrida)", "valor": "0,22 / 0,26 %", "item": "Tabela 1", "nota": "OCR — conferir"},
+    {"parametro": "C / N máx. classe 2 (corrida)", "valor": "0,15 / 0,020 %", "item": "Tabela 1", "nota": "OCR — conferir"},
+    {"parametro": "Mn máx. (corrida)", "valor": "1,50 %", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Tração e dobramento",
+   "item": "6, Tabela 3, Apêndice",
+   "texto": "Seis graus pelo escoamento mínimo (ksi). Alongamento menor quanto maior o grau. Dobramento: o apêndice sugere raios mínimos para dobra de 90° na oficina (múltiplos da espessura t), maiores para graus altos e chapa grossa; dobra 'fácil' (eixo perpendicular à laminação) e evitar borda cortada a fogo ou guilhotinada no lado tracionado.",
+   "valores": [
+    {"parametro": "Grau 45 — escoamento / resistência mín.", "valor": "45 ksi (310 MPa) / 60 ksi (410 MPa)", "item": "Tabela 3", "nota": "resistência 60 ksi lida como '80' no OCR — conferir"},
+    {"parametro": "Grau 70 — escoamento / resistência mín.", "valor": "70 ksi (480 MPa) / 85 ksi (590 MPa)", "item": "Tabela 3"},
+    {"parametro": "Alongamento mín. em 2 in (50 mm), t ≤ 0,750 in — grau 45 → 70", "valor": "22 / 20 / 18 / 16 / 14 / 12 %", "item": "Tabela 3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Raio mínimo sugerido de dobra 90°", "valor": "múltiplo de t, conforme grau e espessura", "item": "Apêndice X1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/asme-ii-dobramento-cp.svg"]
+  }
+ ]
+}

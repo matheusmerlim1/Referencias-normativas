@@ -1,0 +1,75 @@
+{
+ "id": "ASTM-A1",
+ "titulo": "ASTM A1 (92) — Trilhos ferroviários de aço carbono (perfil T)",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 4",
+   "texto": "Trilhos tipo T de aço carbono com massa nominal a partir de 60 lb/jd (29,8 kg/m), para via férrea, inclusive uso industrial e exportação. Aço de forno aberto, conversor a oxigênio ou forno elétrico; lingotamento contínuo ou em lingote. O hidrogênio é controlado conforme a massa: trilhos leves dispensam tratamento, os médios ficam a critério da usina e os pesados exigem método contra trincas de hidrogênio (resfriamento controlado em caixa ou desgaseificação a vácuo). Requisitos suplementares S1–S3 (ponta endurecida, ultrassom, trilho de alta resistência) só valem se pedidos.",
+   "valores": [
+    {"parametro": "Massa nominal mínima coberta", "valor": "60 lb/jd (29,8 kg/m)", "item": "1.1"},
+    {"parametro": "Sem tratamento de hidrogênio", "valor": "60 a 70 lb/jd", "item": "4.3.1.1"},
+    {"parametro": "Tratamento contra trincas de hidrogênio obrigatório", "valor": "acima de 84 lb/jd (41,7 kg/m)", "item": "4.3.1.3"},
+    {"parametro": "Temperatura mínima do trilho ao entrar na caixa de resfriamento", "valor": "385 °C (725 °F)", "item": "4.3.2.1"},
+    {"parametro": "Tampa da caixa fechada por no mínimo", "valor": "10 h; retirar só com a camada de cima ≤ 149 °C", "item": "4.3.2.3"},
+    {"parametro": "Ponto de medição da temperatura", "valor": "≥ 12 in (305 mm) da ponta", "item": "4.3.2.2", "cota": "esquemas/trilho-ponte-rolante.svg#medicao"}
+   ],
+   "figuras": ["esquemas/trilho-ponte-rolante.svg"]
+  },
+  {
+   "titulo": "Composição, sanidade interna e dureza",
+   "item": "5, 6, 7, Tabelas 1–3",
+   "texto": "Análise de corrida em amostras do início e do fim da corrida; tolerância de produto pela Tabela 2. Residuais limitados (Ni, Cr, Mo, V). Sanidade interna por ataque macrográfico em ácido quente (obrigatório no lingotamento contínuo; no lingote, também por entalhe e quebra). Falha na macrografia leva a novos ensaios de cada lado e rejeição do trecho entre eles. Dureza Brinell por corrida, no boleto, depois de remover a camada descarbonetada; falha → duas medições extras ao lado; persistindo, ensaio trilho a trilho.",
+   "valores": [
+    {"parametro": "P máx. — 60–84 lb/jd / acima de 85 lb/jd", "valor": "0,040 % / 0,035 %", "item": "Tabela 1", "nota": "OCR — conferir"},
+    {"parametro": "Residuais máx. Ni / Cr / Mo / V", "valor": "0,25 / 0,25 / 0,10 / 0,03 %", "item": "Tabela 1, nota"},
+    {"parametro": "Dureza Brinell mínima (Tabela 3)", "valor": "201 HB (60–84 lb/jd) a 285 HB (115 lb/jd e acima)", "item": "Tabela 3", "nota": "OCR — conferir; o valor da faixa 85–114 lb/jd saiu ilegível na cópia"},
+    {"parametro": "Local do ensaio de dureza", "valor": "≥ 1 in (25,4 mm) da ponta, ou amostra cortada ≥ 6 in (152 mm) da ponta", "item": "7.2", "cota": "esquemas/trilho-ponte-rolante.svg#medicao"},
+    {"parametro": "Retestes de dureza", "valor": "2 medições a cerca de 1 in de cada lado do ponto inicial", "item": "7.3", "cota": "esquemas/trilho-ponte-rolante.svg#medicao"}
+   ]
+  },
+  {
+   "titulo": "Tolerâncias de seção, furação e retilinidade",
+   "item": "8",
+   "texto": "A seção segue o desenho do comprador, medida a pelo menos 1 in de cada ponta; nada pode variar no que afeta o encaixe das talas (o gabarito de tala pode se afastar pouco lateralmente). Furos de tala nas posições do desenho do comprador, sem rebarba e sem dano metalúrgico. O trilho é desempenado a frio; aceita-se ponta levemente alta (subida uniforme), nunca ponta caída. Corte por serra, fresa, disco ou retífica.",
+   "valores": [
+    {"parametro": "Altura do trilho", "valor": "−0,015 in (0,38 mm) / +0,040 in (1,02 mm)", "item": "8.1.2", "cota": "esquemas/trilho-ponte-rolante.svg#altura"},
+    {"parametro": "Largura do boleto", "valor": "± 0,040 in (1,02 mm)", "item": "8.1.3", "cota": "esquemas/trilho-ponte-rolante.svg#boleto"},
+    {"parametro": "Largura do patim (cada aba e total)", "valor": "0,060 in (1,5 mm)", "item": "8.1.4", "cota": "esquemas/trilho-ponte-rolante.svg#base"},
+    {"parametro": "Gabarito de tala — afastamento lateral máx.", "valor": "fração de polegada pequena, medida nas zonas de 18 in (460 mm) das pontas", "item": "8.1.5", "nota": "OCR — conferir: o valor saiu ilegível na cópia", "cota": "esquemas/trilho-ponte-rolante.svg#furo-posicao"},
+    {"parametro": "Diâmetro do furo de tala", "valor": "−0 / +1/16 in (1,6 mm)", "item": "8.3.2", "cota": "esquemas/trilho-ponte-rolante.svg#furo"},
+    {"parametro": "Posição do furo de tala", "valor": "± 1/32 in (0,8 mm)", "item": "8.3.3", "cota": "esquemas/trilho-ponte-rolante.svg#furo-posicao"},
+    {"parametro": "Subida uniforme do corpo (flecha vertical)", "valor": "≤ 3/4 in (19 mm) em 39 ft (11,9 m)", "item": "8.4.2", "cota": "esquemas/trilho-ponte-rolante.svg#subida-ponta"},
+    {"parametro": "Subida na ponta — ordenada máx.", "valor": "0,025 in (0,64 mm) em 3 ft (0,9 m), não a menos de 18 in (460 mm) da ponta", "item": "8.4.3", "cota": "esquemas/trilho-ponte-rolante.svg#subida-ponta"},
+    {"parametro": "Desvio lateral na ponta", "valor": "0,030 in em 3 ft (0,9 m); 0,023 in (0,58 mm) a 9 in (229 mm) da ponta", "item": "8.4.5", "cota": "esquemas/trilho-ponte-rolante.svg#desvio", "nota": "o mm entre parênteses do 0,030 in sai 0,07 mm na cópia — erro de impressão ou de OCR (0,030 in = 0,76 mm)"},
+    {"parametro": "Esquadro da ponta", "valor": "≤ 1/32 in (0,8 mm); 3/64 in (1,2 mm) a partir de 140 lb/jd", "item": "8.4.7", "cota": "esquemas/trilho-ponte-rolante.svg#esquadro"}
+   ],
+   "figuras": ["esquemas/trilho-ponte-rolante.svg"]
+  },
+  {
+   "titulo": "Comprimentos, classificação e marcação",
+   "item": "8.2, 14",
+   "texto": "Comprimento padrão de 39 ft ou 80 ft (medido a cerca de 15 °C); parte do pedido pode vir em trilhos curtos, variando de pé em pé. Laminação em relevo na alma (marca, ano, seção) repetida ao longo do trilho; no lado oposto, estampagem a quente da corrida, letra do trilho e lingote/veio. Trilhos 'A' (topo do lingote) pintados de amarelo, curtos pintados de verde, no boleto de uma ponta.",
+   "valores": [
+    {"parametro": "Comprimento padrão", "valor": "39 ft (11,9 m) ou 80 ft (24,4 m)", "item": "8.2.1", "cota": "esquemas/trilho-ponte-rolante.svg#comprimento"},
+    {"parametro": "Trilhos curtos aceitos", "valor": "até 9 % (39 ft) ou 15 % (80 ft) do pedido", "item": "8.2.2"},
+    {"parametro": "Repetição da marcação na alma", "valor": "a cada 16 ft (4,9 m) no máximo", "item": "14.1.1", "cota": "esquemas/trilho-ponte-rolante.svg#comprimento"},
+    {"parametro": "Profundidade máx. da estampagem", "valor": "1/16 in (1,6 mm)", "item": "14.1.2.8", "cota": "esquemas/trilho-ponte-rolante.svg#altura"},
+    {"parametro": "Altura das letras estampadas", "valor": "5/8 in (16 mm)", "item": "Tabela 5, nota", "cota": "esquemas/trilho-ponte-rolante.svg#altura"},
+    {"parametro": "Pintura de classificação", "valor": "no topo do boleto, ≥ 3 ft (0,9 m) da ponta", "item": "14.2.3", "cota": "esquemas/trilho-ponte-rolante.svg#medicao"}
+   ]
+  },
+  {
+   "titulo": "Suplementares: ponta endurecida, ultrassom, alta resistência",
+   "item": "S1, S2, S3",
+   "texto": "S1 — pontas furadas podem ser endurecidas (sem têmpera em água pura); a zona afetada cobre toda a largura do boleto. S2 — ultrassom do trilho com refletores de calibração no boleto, alma e patim; calibrar a cada turno e a cada troca de seção; indicação igual ou maior que a referência rejeita. S3 — trilho de alta resistência, tratado termicamente (pintado de laranja) ou ligado (pintado de alumínio).",
+   "valores": [
+    {"parametro": "Extensão da zona endurecida", "valor": "≥ 1 1/2 in (38 mm) da ponta", "item": "S1.1.4", "cota": "esquemas/trilho-ponte-rolante.svg#endurecimento"},
+    {"parametro": "Profundidade endurecida a 1/2 in (13 mm) da ponta", "valor": "≥ 1/4 in (6 mm)", "item": "S1.1.4", "cota": "esquemas/trilho-ponte-rolante.svg#endurecimento"},
+    {"parametro": "Dureza da ponta endurecida", "valor": "341 a 401 HB", "item": "S1.1.5"},
+    {"parametro": "Dureza do trilho ligado (≥ 85 lb/jd)", "valor": "321 a 388 HB", "item": "S3.4.2"},
+    {"parametro": "Recalibração do ultrassom de ponta", "valor": "a cada 100 pontas e após parada > 30 min", "item": "S2.3.5"}
+   ]
+  }
+ ]
+}

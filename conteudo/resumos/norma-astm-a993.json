@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A993",
+ "titulo": "ASTM A993 (98) — Ensaio de rasgamento dinâmico de ferros fundidos para determinar a temperatura de transição",
+ "secoes": [
+  {
+   "titulo": "Princípio",
+   "item": "1, 3",
+   "texto": "Para ferros fundidos grafíticos: viga com entalhe numa borda, rompida por um peso em queda livre em flexão de três pontos, em várias temperaturas. Na fratura avalia-se a fração dúctil (escura) × frágil (clivagem, brilhante); a temperatura de transição é aquela com 50 % de cada. Para só comprovar que a transição está abaixo de uma temperatura exigida, ensaia-se nessa temperatura e a média de área frágil deve ser ≤ 50 %.",
+   "valores": [
+    {"parametro": "Critério da transição", "valor": "50 % de fratura frágil (clivagem)", "item": "3.3"}
+   ],
+   "figuras": ["esquemas/ensaio-rasgamento-dinamico-queda-peso.svg"]
+  },
+  {
+   "titulo": "Corpo de prova e máquina",
+   "item": "4, 5",
+   "texto": "Corpos fundidos em areia (verde, seca, estufada ou com ligante químico), afastados entre si para não interferirem no resfriamento, e resfriados no molde até perderem o rubro. Usinados em pelo menos duas faces (a entalhada e a de impacto); entalhe fresado ou serrado (Fig. 1). Torre de queda com guias, peso e cutelo sem instrumentação (cutelo como no E604), atrito mínimo. Se não romper num golpe, aumentar o peso (preferível) ou a altura e relatar.",
+   "valores": [
+    {"parametro": "Massa de peso + cutelo", "valor": "22,7 kg (50 lb)", "item": "5.2"},
+    {"parametro": "Altura de queda (cutelo → face de impacto)", "valor": "760 ± 7,6 mm (30 ± 0,30 in)", "item": "5.4", "cota": "esquemas/ensaio-rasgamento-dinamico-queda-peso.svg#altura-queda"},
+    {"parametro": "Raio dos apoios", "valor": "12,7 ± 0,25 mm (0,500 ± 0,01 in)", "item": "5.5", "cota": "esquemas/ensaio-rasgamento-dinamico-queda-peso.svg#raio-apoio"},
+    {"parametro": "Vão entre centros dos apoios", "valor": "165,0 ± 1,65 mm (6,500 in)", "item": "5.5", "cota": "esquemas/ensaio-rasgamento-dinamico-queda-peso.svg#vao", "nota": "tolerância em polegada impressa '± 0.403 in' — erro da norma (seria ± 0,065 in)"},
+    {"parametro": "Dimensões do corpo de prova", "valor": "conforme Fig. 1 (não transcritas no texto)", "item": "4.1, Fig. 1", "cota": "esquemas/ensaio-rasgamento-dinamico-queda-peso.svg#espessura-cp"}
+   ],
+   "figuras": ["esquemas/ensaio-rasgamento-dinamico-queda-peso.svg"]
+  },
+  {
+   "titulo": "Procedimento",
+   "item": "6, 7",
+   "texto": "Ensaios entre −73 °C e a ambiente. Para achar a transição, no mínimo duas temperaturas próximas que a enquadrem. Imersão com termopar ao lado dos corpos; manuseio rápido com tenaz; entalhe para baixo. Área dúctil/frágil por estimativa visual ou, de preferência, por contagem de pontos numa grade sobre a foto. Curva % × temperatura e ajuste; relatório com número de corpos por temperatura, a transição e alturas/pesos não padronizados.",
+   "valores": [
+    {"parametro": "Faixa típica de temperatura", "valor": "−73 °C (−100 °F) a 22 °C (72 °F)", "item": "6.1"},
+    {"parametro": "Afastamento máx. entre as duas temperaturas", "valor": "14 ± 1 °C (25 ± 2 °F)", "item": "6.1"},
+    {"parametro": "Corpos por temperatura", "valor": "≥ 3 (≥ 6 para tratamento estatístico)", "item": "6.2"},
+    {"parametro": "Encharque na temperatura", "valor": "≥ 45 min (como no E208)", "item": "6.3"},
+    {"parametro": "Tempo da retirada ao golpe", "valor": "≤ 15 s", "item": "6.6"},
+    {"parametro": "Conformidade a uma temperatura exigida", "valor": "média de área frágil ≤ 50 %", "item": "6.9"}
+   ]
+  }
+ ]
+}

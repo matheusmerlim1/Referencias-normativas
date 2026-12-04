@@ -1,0 +1,56 @@
+{
+ "id": "ASTM-A991",
+ "titulo": "ASTM A991/A991M (98) — Levantamento de uniformidade de temperatura de fornos de tratamento térmico de aço",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos",
+   "item": "1, 3",
+   "texto": "Como comprovar que um forno (contínuo, semicontínuo, de batelada, banho de sal/líquido ou leito fluidizado) mantém a variação de temperatura admissível da especificação, e como definir a zona de trabalho — o maior volume que atende essa variação. Só vale quando a especificação ou o pedido exigem. Alternativa ao levantamento: controlar o tratamento com termopares presos nos extremos de cada carga. Levantamento primário (inicial ou após modificação grande) e secundário (renovação por prazo).",
+   "figuras": ["esquemas/forno-uniformidade-termopares.svg"]
+  },
+  {
+   "titulo": "Equipamento e calibração",
+   "item": "5",
+   "texto": "Termopares com bainha metálica (E608) ou de fio em carretel pela AMS 2750; extensão compensada permitida, emenda proibida; reuso conforme AMS 2750. Calibração pelos E207/E220, rastreável ao NIST (ou padrão nacional), correções e limites de erro pela E230.",
+   "valores": [
+    {"parametro": "Calibração dos medidores de temperatura", "valor": "nos 3 meses anteriores ao uso", "item": "5.2.2"},
+    {"parametro": "Rastreabilidade a padrão nacional", "valor": "ao menos a cada 2 anos", "item": "5.2.3"},
+    {"parametro": "Intervalo dos pontos de calibração (padrões)", "valor": "≤ 100 °C [200 °F]", "item": "5.2.4"}
+   ]
+  },
+  {
+   "titulo": "Condições e frequência",
+   "item": "6",
+   "texto": "Forno ensaiado em set points típicos, com carga de produção (ou material representativo), atmosfera e condições normais. Primário até 12 meses antes (ou junto) do 1º tratamento de produção e após modificação grande (troca de queimadores, refratário, controle…); secundário até 12 meses depois do primário, num set point típico.",
+   "valores": [
+    {"parametro": "Faixa de operação ≤ 150 °C [300 °F]", "valor": "levantar no ponto médio", "item": "6.1.1.1"},
+    {"parametro": "Faixa de operação > 150 °C [300 °F]", "valor": "levantar no mínimo e no máximo (máximo limitado a 1100 °C [2000 °F])", "item": "6.1.1.2"},
+    {"parametro": "Prazo do primário / secundário", "valor": "12 meses / 12 meses após o primário", "item": "6.2"}
+   ]
+  },
+  {
+   "titulo": "Procedimento",
+   "item": "7",
+   "texto": "Termopares nos extremos e no centro da zona de trabalho proposta. Forno contínuo: sensores levados com a carga na velocidade normal, várias passagens se preciso. Forno de batelada: leituras desde a aproximação do set point e durante o patamar. Alternativas por acordo: análise estatística de propriedades mecânicas do produto, ou sensores sequenciais na carga (série de ensaios semestrais).",
+   "valores": [
+    {"parametro": "Zona com altura < 12 in [300 mm]", "valor": "basta a posição de meia altura; ≥ 12 in: topo e fundo", "item": "7.4", "cota": "esquemas/forno-uniformidade-termopares.svg#altura-zona"},
+    {"parametro": "Posição dos termopares", "valor": "extremos (comprimento, largura, altura) + centro da zona", "item": "7.3", "cota": "esquemas/forno-uniformidade-termopares.svg#comprimento-zona"},
+    {"parametro": "Frequência de leitura — batelada", "valor": "≥ 1/10 do tempo normal de patamar", "item": "7.6.2"},
+    {"parametro": "Início das leituras (sensores sequenciais)", "valor": "quando o controle chega a 100 °C [200 °F] do set point", "item": "7.7.2.7", "cota": "esquemas/forno-uniformidade-termopares.svg#inicio-leitura"},
+    {"parametro": "Sensores sequenciais — registro", "valor": "≥ 5 ciclos do padrão recorrente; sem padrão: leituras a ≤ 5 min por ≥ 30 min após equilíbrio", "item": "7.7.2.8–9"},
+    {"parametro": "Sensores sequenciais — frequência", "valor": "6 meses", "item": "7.7.2.2"}
+   ],
+   "figuras": ["esquemas/forno-uniformidade-termopares.svg"]
+  },
+  {
+   "titulo": "Documentação e zona de trabalho",
+   "item": "8, 9, 10",
+   "texto": "Registro: forno, data, procedimento (set points, atmosfera, velocidade), carga, identificação, gráficos originais, dimensões e posição da zona de trabalho, número e posição dos termopares, maior variação no patamar, duração, calibrações, desvios (termopar falho) e pessoal; pode ser eletrônico. A zona de trabalho é definida comparando a variação medida com a admissível; pode ser todo o volume aquecido ou parte dele, e o produto só é tratado dentro dela.",
+   "valores": [
+    {"parametro": "Resultado", "valor": "variação em relação ao set point", "item": "9.1", "cota": "esquemas/forno-uniformidade-termopares.svg#variacao"},
+    {"parametro": "Dimensões da zona de trabalho", "valor": "registradas no relatório", "item": "8.2.7", "cota": "esquemas/forno-uniformidade-termopares.svg#largura-zona"}
+   ],
+   "figuras": ["esquemas/forno-uniformidade-termopares.svg"]
+  }
+ ]
+}

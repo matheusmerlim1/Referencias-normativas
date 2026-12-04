@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-F1793",
+ "titulo": "ASTM F1793 (97) — Válvulas de bloqueio automático por excesso de vazão (EFV) para ar ou nitrogênio",
+ "secoes": [
+  {
+   "titulo": "Função, termos e classificação",
+   "item": "1, 3, 4",
+   "texto": "Válvulas autônomas de segurança que fecham sozinhas pelo diferencial de pressão quando a vazão passa do limite por falha a jusante (ex.: rompimento de mangueira). Ponto de ajuste = combinação de pressão de entrada e vazão em que a válvula dispara; precisão do ajuste = faixa entre a vazão em que nunca fecha (apesar de relaxação de mola, choque, vibração) e a vazão em que sempre fecha (apesar de atrito, corrosão, borra). Tipo I ajustável/reparável sem sair da linha; tipo II não. Estilo 1 rearme automático (fechada, deixa passar pequena vazão predeterminada); estilo 2 rearme manual (fecha totalmente). Conexões pela Tabela 1 (topo, encaixe, roscada, união brasada NAVSEA).",
+   "valores": [
+    {"parametro": "Estanqueidade a bolhas", "valor": "nenhum vazamento visível em 3 min", "item": "3.1.2"},
+    {"parametro": "Tamanhos", "valor": "Ø externo de 21,3 mm (1/2 NPS) a 2 NPS, incl. 26,9 (3/4) e 33,7 mm (1)", "item": "4.3", "cota": "esquemas/valvula-dimensoes.svg#dn", "nota": "lista de tamanhos fragmentada no OCR — conferir"}
+   ],
+   "figuras": ["esquemas/valvula-controle-ensaio.svg", "esquemas/valvula-dimensoes.svg"]
+  },
+  {
+   "titulo": "Construção",
+   "item": "6",
+   "texto": "Envelope de pressão em inox série 300; partes internas em inox, níquel-alumínio-bronze, níquel-cobre ou compatíveis, sem precisar pintura nem revestimento, escolhidas contra corrosão galvânica e engripamento. Autônoma (sem energia externa). Rearme manual por desvio isolável (bleed-by) operável sob pressão, equalizando o obturador; o estilo 1 tem ainda desvio permanente pequeno de rearme automático. Roscas travadas contra afrouxamento; molas com pontas esquadrejadas e retificadas; ajuste do ponto inviolável quando pedido.",
+   "valores": [
+    {"parametro": "Ensaio hidrostático da carcaça", "valor": "≥ 1,5 × a pressão nominal a 100 °F (38 °C)", "item": "6.6, 8"}
+   ],
+   "figuras": ["esquemas/valvula-controle-ensaio.svg"]
+  },
+  {
+   "titulo": "Desempenho",
+   "item": "7, Tabela 2",
+   "texto": "Ensaio do ponto de ajuste: aumentar lentamente a vazão até disparar. O diferencial de disparo não pode passar dos máximos da Tabela 2 (por pressão de entrada). Depois de fechada, a válvula rearma pela equalização; vazão de vazamento conforme o estilo.",
+   "valores": [
+    {"parametro": "Precisão do ponto de ajuste", "valor": "± 10 % do ponto de ajuste", "item": "7.3", "cota": "esquemas/valvula-controle-ensaio.svg#montante"},
+    {"parametro": "Faixa de ajuste", "valor": "± 25 % do ponto nominal especificado", "item": "7.4"},
+    {"parametro": "Disparo no ensaio", "valor": "não fechar abaixo de 90 % e fechar até 110 % da vazão do ponto", "item": "8"},
+    {"parametro": "Vazamento após fechar — estilo 1", "valor": "2 % a 5 % da vazão do ponto", "item": "7.7.1"},
+    {"parametro": "Vazamento após fechar — estilo 2", "valor": "valor máximo dado na norma", "item": "7.7.2", "nota": "valor truncado no OCR ('não exceder 60…') — conferir"}
+   ],
+   "figuras": ["esquemas/valvula-controle-ensaio.svg"]
+  }
+ ]
+}

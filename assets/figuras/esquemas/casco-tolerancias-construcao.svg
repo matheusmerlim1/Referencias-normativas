@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-label="Tolerâncias de construção de casco de aço — mordedura, perfil com aba (largura, altura, ângulo, retilineidade), desalinhamento de topo, folgas de sobreposição e viga-caverna, ondulação do chapeamento e alinhamento da quilha">
+<title>Casco de aço — tolerâncias de construção: solda, perfis, ajuste e ondulação (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#666;stroke-width:2}
+  .w{fill:#c0392b;fill-opacity:.5;stroke:#922b21;stroke-width:1}
+  .g{fill:none;stroke:#555;stroke-width:2.2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .h{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:5 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Construção de casco — tolerâncias típicas a verificar</text>
+<text x="30" y="58">(a) mordedura</text>
+<path class="s" d="M30,120 H110 L118,100 H142 L150,120 H230 V150 H30 Z"/>
+<path class="w" d="M110,100 Q130,88 150,100 L142,100 H118 Z"/>
+<path d="M104,120 Q107,126 110,120" fill="#fff" stroke="#c0392b"/>
+<g id="cota-mordedura" class="cota"><line class="e" x1="107" y1="124" x2="70" y2="170"/><text x="30" y="185">profundidade d</text></g>
+<text x="280" y="58">(b) perfil com aba</text>
+<path class="s" d="M330,80 H430 V92 H386 V200 H374 V92 H330 Z"/>
+<g id="cota-largura-aba" class="cota"><line class="d" x1="330" y1="70" x2="430" y2="70" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="380" y="64">largura da aba</text></g>
+<g id="cota-altura-perfil" class="cota"><line class="d" x1="450" y1="80" x2="450" y2="200" marker-start="url(#a)" marker-end="url(#a)"/><text x="456" y="150">altura</text></g>
+<g id="cota-angulo-aba" class="cota"><path class="h" d="M330,80 L325,100"/><text x="250" y="110">desvio da aba</text><text x="250" y="126">em 100 mm</text></g>
+<text x="560" y="58">(c) retilineidade / curvatura em 10 m</text>
+<path class="g" d="M570,120 Q760,90 950,120"/><line class="h" x1="570" y1="120" x2="950" y2="120"/>
+<g id="cota-retilineidade" class="cota"><line class="d" x1="760" y1="120" x2="760" y2="105" marker-start="url(#a)" marker-end="url(#a)"/><text x="770" y="150">flecha em 10 m de comprimento</text></g>
+<g id="cota-folga-gabarito" class="cota"><text x="570" y="180">folga entre gabarito e seção conformada</text></g>
+<text x="30" y="240">(d) desalinhamento de topo</text>
+<rect class="s" x="40" y="270" width="110" height="20"/><rect class="s" x="150" y="276" width="110" height="20"/>
+<g id="cota-desalinhamento-topo" class="cota"><line class="d" x1="275" y1="270" x2="275" y2="276" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="150" y1="270" x2="281" y2="270"/><text x="200" y="325">desalinhamento a (× espessura t)</text></g>
+<text x="380" y="240">(e) sobreposição e viga–caverna</text>
+<rect class="s" x="390" y="270" width="160" height="14"/><rect class="s" x="470" y="290" width="160" height="14"/>
+<g id="cota-folga-sobreposicao" class="cota"><line class="d" x1="645" y1="284" x2="645" y2="290" marker-start="url(#a)" marker-end="url(#a)"/><text x="590" y="325">folga a da junta sobreposta</text></g>
+<g id="cota-folga-viga" class="cota"><text x="590" y="345">folga entre viga e caverna</text></g>
+<g id="cota-flange-t" class="cota"><text x="30" y="345">desalinhamento da aba em T (a ≤ fração de b)</text></g>
+<text x="30" y="390">(f) ondulação do chapeamento entre reforços</text>
+<line class="g" x1="40" y1="420" x2="40" y2="470"/><line class="g" x1="300" y1="420" x2="300" y2="470"/>
+<path class="g" d="M40,440 Q170,470 300,440"/><line class="h" x1="40" y1="440" x2="300" y2="440"/>
+<g id="cota-ondulacao" class="cota"><line class="d" x1="170" y1="440" x2="170" y2="455" marker-start="url(#a)" marker-end="url(#a)"/><text x="180" y="478">desvio da linha justa</text></g>
+<g id="cota-vao-reforcos" class="cota"><line class="d" x1="40" y1="498" x2="300" y2="498" marker-start="url(#a)" marker-end="url(#a)"/><text x="50" y="516">espaçamento dos reforços</text></g>
+<text x="560" y="390">(g) quilha e empeno de perfil</text>
+<path class="g" d="M570,440 Q760,452 950,440"/><line class="h" x1="570" y1="440" x2="950" y2="440"/>
+<g id="cota-quilha" class="cota"><line class="d" x1="760" y1="440" x2="760" y2="446" marker-start="url(#a)" marker-end="url(#a)"/><text x="680" y="470">desvio vertical na visada da quilha</text></g>
+<g id="cota-empeno-perfil" class="cota"><text x="680" y="490">empeno do perfil × altura do perfil</text></g>
+<text class="m" x="550" y="515">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

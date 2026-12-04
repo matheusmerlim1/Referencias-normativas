@@ -1,0 +1,51 @@
+{
+ "id": "ASTM-A944",
+ "titulo": "ASTM A944 (95) — Comparação da aderência de vergalhões ao concreto com corpos de prova de extremidade de viga",
+ "secoes": [
+  {
+   "titulo": "Finalidade e termos",
+   "item": "1, 3",
+   "texto": "Ensaio comparativo para ver como o preparo ou condição da superfície da barra nervurada (ex.: revestimento epóxi) afeta a aderência ao concreto. A 'resistência de aderência' é a carga máxima no arrancamento. Embutimento = trecho livre (sem contato, junto à face) + trecho aderente. Cobrimento = menor distância da barra à face superior ou inferior. Área relativa de nervura = área projetada das nervuras ÷ (perímetro nominal × espaçamento das nervuras).",
+   "valores": [
+    {"parametro": "Bitolas cobertas", "valor": "nº 10 a nº 35 [nº 3 a nº 11]", "item": "1.2"}
+   ],
+   "figuras": ["esquemas/concreto-aderencia-viga-extremidade.svg"]
+  },
+  {
+   "titulo": "Aparelho",
+   "item": "4",
+   "texto": "Barra tracionada paralelamente ao eixo, reagindo contra uma placa de compressão no bloco; força calibrada pela E4. Deslocamentos medidos na ponta carregada e na ponta livre em relação às faces do concreto.",
+   "valores": [
+    {"parametro": "Exatidão da força", "valor": "± 2 % da carga aplicada", "item": "4.1"},
+    {"parametro": "Afastamento livre da placa de reação (do centro da barra à borda da placa)", "valor": "≥ 0,9 le", "item": "4.2", "cota": "esquemas/concreto-aderencia-viga-extremidade.svg#placa-reacao"},
+    {"parametro": "Resolução da medição de deslocamento", "valor": "≤ 25 µm [0,001 in] (relógio ou LVDT)", "item": "4.3"}
+   ],
+   "figuras": ["esquemas/concreto-aderencia-viga-extremidade.svg"]
+  },
+  {
+   "titulo": "Corpo de prova",
+   "item": "5, 6",
+   "texto": "Bloco de concreto armado com 4 estribos fechados paralelos às faces e 2 barras de flexão (área total ≥ da barra ensaiada). Dois tubos de PVC delimitam o trecho aderente e evitam ruptura em cone junto à face; a ponta livre encosta num tubo de aço oco para medir o escorregamento. Concreto em camadas vibradas; cura no molde com membrana ou composto até ≥ 14 MPa; dois cilindros de controle curados junto.",
+   "valores": [
+    {"parametro": "Comprimento do bloco", "valor": "600 ± 25 mm [24 ± 1 in]", "item": "5.1", "cota": "esquemas/concreto-aderencia-viga-extremidade.svg#comprimento-bloco"},
+    {"parametro": "Largura do bloco", "valor": "db + 200 ± 13 mm [db + 8 ± 1/2 in]", "item": "5.1", "cota": "esquemas/concreto-aderencia-viga-extremidade.svg#largura-bloco"},
+    {"parametro": "Altura mínima do bloco", "valor": "db + Cb + le + 60 mm [+ 2 1/2 in]", "item": "5.1", "cota": "esquemas/concreto-aderencia-viga-extremidade.svg#altura-bloco"},
+    {"parametro": "Trecho livre típico", "valor": "13 a 100 mm [0,5 a 4 in] (aumentá-lo tende a aumentar a aderência)", "item": "Nota 1", "cota": "esquemas/concreto-aderencia-viga-extremidade.svg#trecho-livre"},
+    {"parametro": "Estribos", "valor": "nº 10 [nº 3] grau 420 até barra nº 25 [nº 8]; nº 15 [nº 4] acima", "item": "5.1"},
+    {"parametro": "Camadas de concretagem", "valor": "≤ 250 mm [9 in]", "item": "5.2", "cota": "esquemas/concreto-aderencia-viga-extremidade.svg#altura-bloco"},
+    {"parametro": "Agregado graúdo máx.", "valor": "≤ 3/4 do menor espaço livre entre armaduras ou até a face", "item": "Nota 2", "cota": "esquemas/concreto-aderencia-viga-extremidade.svg#cobrimento"},
+    {"parametro": "Resistência do concreto no ensaio", "valor": "31 a 38 MPa [4500 a 5500 psi]", "item": "5.2, 6.1"}
+   ],
+   "figuras": ["esquemas/concreto-aderencia-viga-extremidade.svg"]
+  },
+  {
+   "titulo": "Procedimento e relatório",
+   "item": "7, 8",
+   "texto": "Tração na barra com velocidade tal que a ruptura não ocorra antes de 3 min; registrar carga e deslocamentos iniciais, intermediários e máximos. Relatório com barra (bitola, grau, altura e espaçamento das nervuras, área relativa), revestimento, concreto (traço, resistência média de ≥ 2 cilindros, idade, umidade), embutimento e trecho livre, carga máxima de cada corpo e modo de ruptura.",
+   "valores": [
+    {"parametro": "Tempo mínimo até a ruptura", "valor": "3 min", "item": "7.1"},
+    {"parametro": "Taxa de carga sugerida", "valor": "10 % a 33 % da aderência por minuto; ≥ 10 leituras intermediárias", "item": "Nota 3"}
+   ]
+  }
+ ]
+}

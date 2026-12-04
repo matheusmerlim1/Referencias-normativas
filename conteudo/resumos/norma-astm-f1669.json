@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-F1669",
+ "titulo": "ASTM F1669M (96) — Monitores de isolamento para sistemas elétricos de bordo [métrico]",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos",
+   "item": "1, 3, 4",
+   "texto": "Dispositivos instalados de forma permanente que detectam falha ôhmica de isolamento para a terra em sistemas não aterrados (isolados) de navios: Tipo I para CA (inclusive com componentes CC) e Tipo II para CC até 1500 V. Não cobre monitores para CA sem componente CC. O monitor sobrepõe um sinal de medição entre o sistema e a terra e alarma quando a resistência de isolamento cai abaixo do valor de resposta ajustado. Pedido: tipo, tensão e frequência do sistema, tensão de alimentação, faixa de ajuste em kΩ, capacitância de fuga do sistema e opcionais (teste/rearme, ohmímetro, memória de falha).",
+   "valores": [
+    {"parametro": "Tipo II (CC) — tensão máx. do sistema", "valor": "1500 V CC", "item": "1.1"},
+    {"parametro": "Tensão de toque admissível por tempo indefinido (IEC)", "valor": "50 V CA eficaz ou 120 V CC sem ondulação", "item": "3.1.5"}
+   ],
+   "figuras": ["esquemas/cabo-ensaio-resistencia-isolamento.svg"]
+  },
+  {
+   "titulo": "Desempenho",
+   "item": "6",
+   "texto": "O tempo de resposta depende da resistência e da capacitância do sistema (ex.: t = 12 s para 120 kΩ e 5 µF). Pico do sinal de medição abaixo dos limites de tensão de toque. Autoteste embutido ou dispositivo de teste fornecido. Relé de saída para alarme remoto sonoro ou visual. Se houver indicação da resistência, o fabricante informa a precisão. Distâncias de isolação no ar e de escoamento pela UL 840; impulso pela IEC 255-5 classe III.",
+   "valores": [
+    {"parametro": "Impedância / resistência interna", "valor": "≥ 30 Ω por volt da tensão nominal e nunca < 12 kΩ", "item": "6.3"},
+    {"parametro": "Tolerância de resposta", "valor": "0 a +50 % do limite superior da faixa, a 25 ± 5 °C, alimentação 80–115 % e capacitância de calibração (≥ 1 µF)", "item": "6.4"},
+    {"parametro": "Faixa de tensão e frequência do sistema", "valor": "0–115 % da nominal; 50–400 Hz", "item": "6.5"},
+    {"parametro": "Contatos do relé", "valor": "contínuo ≥ 4 A a 250 V CA; interrupção ≥ 2 A a 250 V CA (fp 0,7) e 0,3 A a 120 V CC", "item": "6.7"},
+    {"parametro": "Ambiente de operação / armazenagem", "valor": "0 a 50 °C e 95 % UR / −20 a +60 °C", "item": "7.1"}
+   ],
+   "figuras": ["esquemas/cabo-ensaio-resistencia-isolamento.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "8",
+   "texto": "Conformidade: diminuir lentamente a resistência simulada (contínua ou em degraus) com capacitâncias artificiais de fuga; monitor ajustável ensaiado no início, meio e fim da faixa, primeiro sem capacitância; tempo de resposta com degrau do isolamento de quase infinito para 50 % do valor de resposta (1 µF); pico de tensão com voltímetro de resistência interna alta; impedância interna = tensão nominal / corrente medida. Rotina: cada monitor em produção, à temperatura ambiente.",
+   "valores": [
+    {"parametro": "Capacitores de simulação", "valor": "isolamento ≥ 100 × o valor de resposta; tolerância ± 10 %", "item": "8.1.1"},
+    {"parametro": "Voltímetro do ensaio de pico", "valor": "resistência interna ≥ 20 × a resistência CC do circuito de medição", "item": "8.1.3"},
+    {"parametro": "Fonte do ensaio de impedância", "valor": "distorção harmônica < 5 %; impedância interna < 10 Ω", "item": "8.1.4.1"}
+   ],
+   "figuras": ["esquemas/cabo-ensaio-resistencia-isolamento.svg"]
+  }
+ ]
+}

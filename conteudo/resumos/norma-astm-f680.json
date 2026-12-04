@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-F680",
+ "titulo": "ASTM F680 (80, reaprovada 1993) — Métodos de ensaio de pregos",
+ "secoes": [
+  {
+   "titulo": "Ensaios e dimensões",
+   "item": "1, 5, 6",
+   "texto": "Reúne os ensaios de pregos; quais aplicar e os limites vêm da especificação do produto (arrancamento e carga lateral em madeira ficam no D1761). Dimensões: comprimento, diâmetro do fuste, cabeça, retilineidade, concentricidade cabeça-fuste, comprimento da ponta e, em prego deformado (anelado, espiralado), ângulo, profundidade e forma das deformações. Prego não é ensaiado à tração (o arame pode ser, pela A370).",
+   "valores": [
+    {"parametro": "Dimensões a verificar", "valor": "comprimento, Ø do fuste, cabeça, ponta, retilineidade, concentricidade", "item": "5.1", "cota": "esquemas/prego-grampo-dimensoes.svg#L"}
+   ],
+   "figuras": ["esquemas/prego-grampo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Dobramento convencional e por impacto",
+   "item": "7, 8, Anexo A1",
+   "texto": "Dobramento a frio em ângulo e mandril da especificação, sem trincar a face externa (não se aplica a prego anelado nem à região com marcas de garra). Dobramento por impacto (pregos de palete): prego preso em mandril inclinado, em balanço; o peso cai sobre a cabeça; prego mole dobra sem quebrar, prego frágil rompe com poucos graus. Registra-se ângulo de dobra e tipo de falha; em disputa vale a dureza Rockwell + dobramento convencional.",
+   "valores": [
+    {"parametro": "Pregos aplicáveis (impacto)", "valor": "fuste 2,7 a 3,4 mm (0,106–0,135 in); comprimento 38 a 76 mm", "item": "A1.1", "cota": "esquemas/prego-grampo-dimensoes.svg#D"},
+    {"parametro": "Balanço fora do mandril", "valor": "1/2 in (12 mm)", "item": "A1.2", "cota": "esquemas/prego-dobramento-impacto.svg#balanco"},
+    {"parametro": "Inclinação do prego", "valor": "80° em relação à vertical (como impresso)", "item": "A1.2", "cota": "esquemas/prego-dobramento-impacto.svg#inclinacao"},
+    {"parametro": "Peso / altura de queda", "valor": "3,50 lb (1,58 kg) / 15 7/16 in (392 mm)", "item": "A1.2", "cota": "esquemas/prego-dobramento-impacto.svg#altura-queda", "nota": "altura parcialmente ilegível no OCR ('1576 in') — conferir"},
+    {"parametro": "Energia aplicada", "valor": "54,0 lbf·in (6,1 J potencial; 4,52 J cinética)", "item": "A1.2"},
+    {"parametro": "Haste guia do peso", "valor": "Ø 0,750 in (19,0 mm)", "item": "A1.3", "cota": "esquemas/prego-dobramento-impacto.svg#altura-queda"},
+    {"parametro": "Resultado", "valor": "ângulo de dobra médio e tipo de falha", "item": "A1.4", "cota": "esquemas/prego-dobramento-impacto.svg#angulo-dobra"}
+   ],
+   "figuras": ["esquemas/prego-dobramento-impacto.svg"]
+  },
+  {
+   "titulo": "Dureza e revestimento",
+   "item": "9, 10, 11",
+   "texto": "Dureza Rockwell (E18) em pregos tratados termicamente, sobre planos lixados paralelos (média de 3 leituras) ou na seção transversal de um toco cortado junto à cabeça. Massa de zinco pela A90, de alumínio pela A428 (cortar cabeça e ponta); cobre: espessura pelo diâmetro antes/depois de remover, por corte metalográfico ou por instrumento elétrico, e massa por cálculo ou dissolução. Aderência do zinco: forçar com ponta de canivete; falha se descascar em camada expondo o aço à frente da lâmina (não vale em bordas ou cantos).",
+   "valores": [
+    {"parametro": "Toco para dureza alternativa", "valor": "≈ 1/2 in (13 mm) a partir da cabeça", "item": "9.2", "cota": "esquemas/prego-grampo-dimensoes.svg#cabeca"},
+    {"parametro": "Leituras de dureza", "valor": "3 por prego (média)", "item": "9.1"}
+   ],
+   "figuras": ["esquemas/prego-grampo-dimensoes.svg"]
+  }
+ ]
+}

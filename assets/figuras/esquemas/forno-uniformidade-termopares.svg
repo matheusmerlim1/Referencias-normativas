@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="Levantamento de uniformidade de temperatura de forno — zona de trabalho com termopares nos cantos e no centro, e registro da temperatura ao longo do patamar">
+<title>Forno de tratamento térmico — levantamento de uniformidade: termopares na zona de trabalho (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.2;stroke:#666;stroke-width:2}
+  .z{fill:#f5b041;fill-opacity:.18;stroke:#b9770e;stroke-width:1.4;stroke-dasharray:6 4}
+  .tc{fill:#c0392b;stroke:#922b21;stroke-width:1}
+  .g{fill:none;stroke:#666;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .h{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:5 4}
+  .c{fill:none;stroke:#c0392b;stroke-width:1.8}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Levantamento de uniformidade de temperatura do forno</text>
+<text x="30" y="58">(a) câmara com carga típica: termopares nos extremos e no centro da zona de trabalho</text>
+<rect class="s" x="60" y="80" width="420" height="260"/>
+<path class="z" d="M110,140 L360,140 L420,110 L420,270 L360,300 L110,300 Z"/><path class="h" d="M110,140 L170,110 L420,110 M360,140 V300"/>
+<circle class="tc" cx="110" cy="140" r="6"/><circle class="tc" cx="360" cy="140" r="6"/><circle class="tc" cx="110" cy="300" r="6"/><circle class="tc" cx="360" cy="300" r="6"/><circle class="tc" cx="420" cy="110" r="6"/><circle class="tc" cx="420" cy="270" r="6"/><circle class="tc" cx="170" cy="110" r="6"/><circle class="tc" cx="265" cy="205" r="6"/>
+<text x="275" y="200">centro</text>
+<g id="cota-comprimento-zona" class="cota"><line class="d" x1="110" y1="320" x2="360" y2="320" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="235" y="337">comprimento da zona de trabalho</text></g>
+<g id="cota-altura-zona" class="cota"><line class="d" x1="88" y1="140" x2="88" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="20" y="370">altura da zona: abaixo do limite → só a meia altura; acima → topo e fundo</text></g>
+<g id="cota-largura-zona" class="cota"><line class="d" x1="370" y1="300" x2="430" y2="270" marker-start="url(#a)" marker-end="url(#a)"/><text x="436" y="300">largura</text></g>
+<text x="560" y="58">(b) registro durante o patamar</text>
+<line class="g" x1="580" y1="320" x2="960" y2="320" marker-end="url(#a)"/><line class="g" x1="580" y1="320" x2="580" y2="90" marker-end="url(#a)"/>
+<text x="930" y="340">tempo</text><text x="590" y="100">temperatura</text>
+<line class="h" x1="580" y1="160" x2="950" y2="160"/><text x="860" y="152">set point</text>
+<path class="c" d="M580,310 Q640,300 690,170 Q720,150 750,165 T820,158 T890,163 T950,160"/>
+<line class="h" x1="580" y1="140" x2="950" y2="140"/><line class="h" x1="580" y1="180" x2="950" y2="180"/>
+<g id="cota-variacao" class="cota"><line class="d" x1="965" y1="140" x2="965" y2="180" marker-start="url(#a)" marker-end="url(#a)"/><text x="870" y="205">variação admissível</text></g>
+<g id="cota-inicio-leitura" class="cota"><line class="e" x1="680" y1="200" x2="680" y2="320"/><text x="600" y="250">início das leituras</text></g>
+<text class="m" x="500" y="422">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

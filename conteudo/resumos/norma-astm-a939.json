@@ -1,0 +1,39 @@
+{
+ "id": "ASTM-A939",
+ "titulo": "ASTM A939 (96) — Ultrassom a partir da superfície do furo de forjados cilíndricos",
+ "secoes": [
+  {
+   "titulo": "Escopo e requisitos gerais",
+   "item": "1, 2, 3",
+   "texto": "Procedimento manual de ultrassom feito por dentro do furo de forjados cilíndricos (ex.: rotores de turbina). Cabeçotes duplos, sensíveis só até algumas polegadas a partir do furo. Toda a superfície do furo examinada (exceto chanfros e degraus), feixe radial, peça parada ou girando em torno ou rolos. Feito após o tratamento térmico final de propriedades (antes ou depois de alívio de tensões). Critérios de aceitação vêm do pedido.",
+   "valores": [
+    {"parametro": "Ø mínimo do furo", "valor": "2,5 in (63,5 mm)", "item": "1.3", "cota": "esquemas/end-ultrassom-furo-forjado.svg#diametro-furo"},
+    {"parametro": "Alcance a partir do furo", "valor": "2 a 3 in no metal", "item": "2.3", "cota": "esquemas/end-ultrassom-furo-forjado.svg#profundidade-sensivel"},
+    {"parametro": "Indexação entre passadas", "valor": "≈ 75 % da largura do transdutor", "item": "3.5", "cota": "esquemas/end-ultrassom-furo-forjado.svg#indexacao"},
+    {"parametro": "Frequência", "valor": "2 1/4 MHz (outras se o comprador pedir)", "item": "3.6"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-furo-forjado.svg"]
+  },
+  {
+   "titulo": "Equipamento",
+   "item": "4",
+   "texto": "Aparelho pulso-eco de 1, 2,25 e 5 MHz, amplificador linear, atenuador calibrado; cabeçotes duplos de onda longitudinal com sapatas de acrílico usinadas no raio do furo.",
+   "valores": [
+    {"parametro": "Linearidade do amplificador", "valor": "± 5 % até 1 1/2 in (38,1 mm) de varredura", "item": "4.2", "nota": "'±' lido como '6' no texto extraído"},
+    {"parametro": "Ajuste do atenuador", "valor": "até 25 : 1 (28 dB), exatidão ± 5 %", "item": "4.3"},
+    {"parametro": "Transdutor recomendado", "valor": "1/4 × 1 in (6,35 × 25,4 mm), 2,25 MHz, lado de 1 in paralelo ao eixo", "item": "4.4", "cota": "esquemas/end-ultrassom-furo-forjado.svg#transdutor"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-furo-forjado.svg"]
+  },
+  {
+   "titulo": "Procedimento e relatório",
+   "item": "5, 6, 7",
+   "texto": "Furo limpo e brunido para transmissão uniforme. Sensibilidade: eco do furo de calibração (paralelo ao furo, especificado pelo comprador) a 100 % da tela durante todo o exame; anota-se a distância do furo até o furo de calibração; eco de fundo a ~3/4 da tela. Indicações registradas em amplitude (% da calibração) e posição axial, radial e circunferencial; regiões de alta densidade por faixas de 5 %; perdas de reflexão ≥ 20 %.",
+   "valores": [
+    {"parametro": "Referência de sensibilidade", "valor": "eco do furo de calibração = 100 % da altura da tela", "item": "6.1", "cota": "esquemas/end-ultrassom-furo-forjado.svg#distancia-calibracao"},
+    {"parametro": "Perda de reflexão a relatar", "valor": "≥ 20 %", "item": "7.1.5"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-furo-forjado.svg"]
+  }
+ ]
+}
