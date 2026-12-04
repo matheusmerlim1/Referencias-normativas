@@ -4,8 +4,8 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Mástique de asfalto aplicado a frio em camadas muito espessas. Zonas 2A, 2B, 3B e 3C; aplicação a pistola (alta pressão), também trincha (batendo) e desempenadeira. Seca para repintura em horas, mas permanece mole por muito tempo.",
+   "item": "1.1–1.2",
+   "texto": "Mástique de asfalto aplicado a frio, em camadas muito espessas, para aço estrutural: não inibe ferrugem — protege isolando o aço do meio e, por ser pouco permeável na espessura alta, funciona como barreira de vapor. Zonas 2A, 2B, 3B e 3C; aplicação a pistola de alta pressão sobre aço jateado SP 6 ou decapado SP 8; em meio muito corrosivo, recomenda-se primer anticorrosivo ou pré-tratamento por baixo.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
@@ -13,7 +13,7 @@
   {
    "titulo": "Composição",
    "item": "2, 4, Tab. 1–2",
-   "texto": "Asfalto com cargas e solventes; pigmento no máximo 25 % do volume não volátil.",
+   "texto": "Asfalto natural ou de petróleo (até 50 % de gilsonita; o de petróleo, resíduo de destilação direta, a vapor ou a vácuo, soprado a ar), cargas minerais inorgânicas finas com amianto de fibra curta (sem areia nem abrasivos), solventes alifáticos de petróleo. Proibidos água, carvão, alcatrão e solventes de alcatrão.",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
@@ -24,7 +24,48 @@
      "parametro": "Rendimento teórico a 1 600 µm (63 mils) secos",
      "valor": "12,7 ft²/gal (0,3 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Carga na mástique",
+     "valor": "≤ 40 % em massa",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Veículo na mástique",
+     "valor": "≥ 60 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Asfaltos / aguarrás no veículo",
+     "valor": "45 % a 65 % / 35 % a 55 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Carga retida na peneira 325 mesh (lavagem com solvente)",
+     "valor": "≤ 15 % da massa total da mástique",
+     "item": "4.3"
+    },
+    {
+     "parametro": "Ponto de fulgor mínimo dos solventes",
+     "valor": "32 °C (90 °F)",
+     "item": "4.4"
+    },
+    {
+     "parametro": "Voláteis",
+     "valor": "≤ 38 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Betumes não voláteis (por diferença)",
+     "valor": "≥ 27 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Pigmento em volume do não volátil",
+     "valor": "≤ 25 %",
+     "item": "Tab. 2"
     }
    ],
    "figuras": [
@@ -33,45 +74,95 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Massa por galão e ponto de fulgor do solvente; compatibilidade com aguarrás; trabalhabilidade a pistola de alta pressão.",
+   "item": "5.2–5.10, Tab. 3",
+   "texto": "Cor preta, odor normal; compatível com diluição; aplicável a trincha e desempenadeira além de pistola de alta pressão para mástiques, formando camada uniforme, contínua e sem poros; sem espessar nem empedrar no recipiente.",
    "valores": [
     {
-     "parametro": "Massa por galão",
+     "parametro": "Massa por galão americano",
      "valor": "8,0 a 9,5 lb",
      "item": "Tab. 3"
     },
     {
      "parametro": "Ponto de fulgor do solvente",
-     "valor": "≥ 90 °F (32 °C)",
+     "valor": "≥ 32 °C (90 °F)",
      "item": "Tab. 3"
+    },
+    {
+     "parametro": "Aplicação a pistola",
+     "valor": "a 10 °C, com pressão no tanque ≤ 80 psi (550 kPa) e ar no bico ≤ 80 psi",
+     "item": "5.5"
+    },
+    {
+     "parametro": "Escorrimento (sag)",
+     "valor": "película úmida de 1/8 in (3 mm) na vertical por 1 h, sem escorrer nem acumular na metade de baixo",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
+    },
+    {
+     "parametro": "Secagem (película para 1 600 µm secos, 21–24 °C, UR 45–55 %)",
+     "valor": "ao toque em 4 h; dureza prática em 36 h",
+     "item": "5.9"
+    },
+    {
+     "parametro": "Penetração máxima (ASTM D5, 50 g)",
+     "valor": "1,0 mm a 25 °C; 2,0 mm a 35 °C; 7,5 mm a 66 °C; 15 mm a 82 °C",
+     "item": "5.10"
+    },
+    {
+     "parametro": "Compatibilidade",
+     "valor": "2 volumes de tinta + 1 de aguarrás, sem sinal de incompatibilidade",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "6 meses, recipiente cheio e fechado, 10 a 43 °C",
+     "item": "5.6"
+    },
+    {
+     "parametro": "Formação de pele (recipiente ¾ cheio, fechado)",
+     "valor": "nenhuma após 48 h",
+     "item": "5.7"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-liquida.svg"
+    "esquemas/sspc-tinta-ensaios-liquida.svg",
+    "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Painéis de aço laminado a frio com ≈ 1 600 µm secos, secos 24 h, estufa 10 dias a 52 °C, bordas seladas com cera: névoa salina (sem ferrugem nem poros; sem levantar na borda), imersão 30 dias em HCl, H₂SO₄ e NaOH a 10 % (sem ataque; aço sem pites após remover), abrasão por jato de areia, corrosividade sobre tiras de cobre, alumínio e aço, e resistência ao fogo em painéis pequenos.",
+   "item": "5.11–5.18",
+   "texto": "Corpos de prova (5.11): mástique a pistola nos dois lados de painéis de aço laminado a frio desengordurados, seca 24 h e estufa 10 dias a 52 °C; bordas seladas com cera de alto ponto de fusão. Ácido e álcali: imersão em soluções a 10 % de HCl, H₂SO₄ e NaOH — sem ataque e, removida a mástique, sem pites nem ferrugem. Corrosividade (5.12): tiras polidas de cobre, alumínio e aço imersas 24 h na mástique a 77–82 °C — aço sem corrosão; cobre e alumínio não piores que tiras só aquecidas. Fogo (5.13): três painéis pequenos na vertical em capela, ponta inferior dentro da chama de um bico de Bunsen sem ar (chama de ≈ 2 in, ponta do painel 1 in dentro dela) por 20 s; pode carbonizar mas não manter chama por mais de 10 s (média de três). Escoamento a quente (5.14): linhas paralelas a ½ in riscadas na mástique, painel vertical 24 h a 160–166 °C, sem deslocamento. Névoa salina (5.15): sem ferrugem, poros, bolhas nem levantamento — espátula sob a borda: soltar como película ou em área ≥ 4 in² (26 cm²) reprova. Aderência a frio (5.16): pancadas a 70°, 80° e 90° na máquina da TT-C-520. Abrasão (5.17): pistola de areia de sucção sobre o painel deitado; não pode chegar ao metal. Vapor d'água (5.18): copos de permeabilidade com 40 cm³ de água, a 25 °C e 50 % UR.",
    "valores": [
     {
      "parametro": "Película dos corpos de prova",
-     "valor": "≈ 1 600 µm (63 mils) seca",
+     "valor": "≈ 63 mils (1 600 µm) seca",
      "item": "5.11",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
     },
     {
+     "parametro": "Painéis de aço laminado a frio (ácido/álcali, névoa, abrasão, escoamento)",
+     "valor": "4 in × 12 in (10 × 30 cm)",
+     "item": "5.11",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-altura"
+    },
+    {
      "parametro": "Selagem das bordas com cera",
-     "valor": "mergulho de ≈ 1/4 in (6 mm)",
+     "valor": "mergulho de ≈ 1/4 in (6 mm) de cada borda",
+     "item": "5.11",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#imersao-profundidade",
+     "nota": "a norma imprime 66 mm; 1/4 in = 6 mm"
+    },
+    {
+     "parametro": "Imersão em ácido e álcali",
+     "valor": "6 in (15 cm) de profundidade, 30 dias a 24 °C ou 10 dias a 52 °C",
      "item": "5.11",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#imersao-profundidade"
     },
     {
-     "parametro": "Ensaio de abrasão — pistola de areia",
-     "valor": "areia Ottawa 20–45 mesh, a 1 in (2,5 cm) do revestimento, cruzando a largura de 4 in (10 cm) do painel em ≥ 2 s, 20 passadas",
-     "item": "5.10",
+     "parametro": "Tiras do ensaio de corrosividade",
+     "valor": "≥ 1/2 in × 3 in (12 × 76 mm)",
+     "item": "5.12",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
     },
     {
@@ -81,19 +172,48 @@
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
     },
     {
-     "parametro": "Imersão química",
-     "valor": "30 dias em HCl, H₂SO₄ e NaOH a 10 %",
-     "item": "5.11"
+     "parametro": "Fogo — chama após retirar o bico",
+     "valor": "≤ 10 s (chama aplicada 20 s)",
+     "item": "5.13"
+    },
+    {
+     "parametro": "Névoa salina (ASTM B117)",
+     "valor": "450 h",
+     "item": "5.15"
+    },
+    {
+     "parametro": "Aderência a frio — perda por pancada a −23 °C",
+     "valor": "≤ 5 % da área total",
+     "item": "5.16"
+    },
+    {
+     "parametro": "Abrasão — pistola de areia de sucção",
+     "valor": "orifício de ar 7/32 in (6 mm); bico Ø 1/2 in (12 mm); mangueira Ø int. 1 1/4 in (3 cm) × 10 ft (3 m); 92–100 psi",
+     "item": "5.17",
+     "cota": "esquemas/sspc-abrasivo-ensaios.svg#bico-diametro",
+     "nota": "a norma imprime o comprimento da mangueira como 10\" (3 m); 3 m = 10 pés"
+    },
+    {
+     "parametro": "Abrasão — passadas",
+     "valor": "20 passadas com areia Ottawa 20–45 mesh, a 1 in (2,5 cm) da superfície, cruzando os 4 in (10 cm) de largura em ≥ 2 s",
+     "item": "5.17",
+     "cota": "esquemas/sspc-abrasivo-ensaios.svg#distancia-bico"
+    },
+    {
+     "parametro": "Permeabilidade ao vapor d'água (63 mils secos)",
+     "valor": "≤ 0,0015 oz/ft² em 24 h, sob 11,8 mm Hg a 25 °C",
+     "item": "5.18"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-pelicula.svg"
+    "esquemas/sspc-tinta-ensaios-pelicula.svg",
+    "esquemas/sspc-abrasivo-ensaios.svg"
    ]
   },
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Aplicar com pistola de alta pressão (trincha com batidas) até a espessura especificada; superfície seca, ar acima de 4 °C, sem chuva ou geada.",
+   "texto": "Protege o aço em ambientes severos; rende mais sobre aço jateado ou decapado, mas aceita aço bem limpo sem carepa, ferrugem e tinta soltas; remover óleo e graxa; em exposição severa, aplicar sobre primer anticorrosivo bem seco. Misturar bem; normalmente não precisa diluir (se preciso, só aguarrás). Pistola de alta pressão; a trincha, aplicar batendo. Superfície seca; sem chuva nem risco de congelar antes de secar. Seca para repintura em horas, mas continua mole por muito tempo.",
    "valores": [
     {
      "parametro": "Espessura seca mínima (se não especificada)",
@@ -112,6 +232,18 @@
      "valor": "acima de 4 °C (40 °F)",
      "item": "6.3",
      "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"
+    },
+    {
+     "parametro": "Aço acima do ponto de orvalho",
+     "valor": "≥ 3 °C (5 °F)",
+     "item": "6.3",
+     "cota": "esquemas/pintura-condicoes-aplicacao.svg#margem-orvalho"
+    },
+    {
+     "parametro": "Seca para repintura",
+     "valor": "em 24 h (condições normais)",
+     "item": "6.3",
+     "nota": "a norma imprime \"243 hours\"; o contexto indica 24 h"
     }
    ],
    "figuras": [
@@ -122,7 +254,7 @@
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém amianto, solvente de hidrocarboneto e asfalto; pode não atender a regras de poluição do ar. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

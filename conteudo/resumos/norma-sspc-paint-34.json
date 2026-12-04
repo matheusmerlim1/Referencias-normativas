@@ -4,70 +4,177 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Acabamento epóxi bicomponente de base água, curado à temperatura ambiente, para sistemas de várias demãos de epóxi base água sobre aço. Classificado por nível de desempenho (acelerado ou exposição externa) e classe de VOC; o fornecedor informa VOC como fornecido e aplicado, sólidos por volume e rendimento.",
+   "item": "1, 2.3",
+   "texto": "Acabamento epóxi bicomponente de base água, curado à temperatura ambiente, para sistemas de várias demãos de epóxi base água sobre aço — acabamento num sistema de duas demãos ou intermediária e acabamento num de três, sobre primer compatível. Com primer adequado, zonas 1A, 1B, 2A, 2B e 3C. Trincha, pistola ou rolo, conforme o fabricante. Classificado por nível de desempenho do sistema com primer (1 = ensaios acelerados, seção 6; 2 = 12 meses de exposição externa; 3 = 36 meses; padrão nível 2) e por classe de VOC (padrão classe 4).",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "O fabricante escolhe os materiais; informa sólidos por volume e rendimento teórico (m²/L por µm ou ft²/gal por mil).",
+   "item": "2.1–2.2, 4, 13",
+   "texto": "Em geral, resina epóxi (oxirano) reativa com agente de cura amínico ou ácido; o principal volátil, em massa, é a água (teor pela ASTM D3792 ou D4017). O fabricante escolhe os materiais (boa prática comercial). VOC pelas regras locais, por EPA Método 24 (padrão), ASTM D3960 ou outro exigido — informado como fornecido e como diluído, no rótulo e na ficha técnica. Informar também sólidos por volume e rendimento teórico.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
+   ],
+   "valores": [
+    {
+     "parametro": "Classes de VOC (como aplicado)",
+     "valor": "1 ≤ 60 g/L (0,5 lb/gal); 2 ≤ 120 g/L (1,0); 3 ≤ 250 g/L (2,1); 4 ≤ 340 g/L (2,8) — padrão classe 4",
+     "item": "2.2"
+    }
    ]
   },
   {
-   "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Vida útil: como em todo epóxi base água, a viscosidade não indica o fim — mistura-se 1 quart e aplica-se ao fim do tempo declarado. Aplicação em laboratório após o tempo de indução.",
+   "titulo": "Condições de ensaio e propriedades da tinta líquida",
+   "item": "5, 6.2–6.7, 6.9–6.10",
+   "texto": "Condições-padrão da ASTM D3924. Substrato com primer epóxi base água compatível (como na Paint 28, 5.3); acabamento aplicado com os tempos de cura e o método do fabricante. Resistência a micro-organismos na lata (D2574). Vida útil (6.6): a viscosidade não indica o fim — mistura-se 1 quart, repousa o tempo declarado e não pode gelificar; tem de passar em 6.7 a 6.13 e a película curada não pode mudar de cor (D2244) nem de brilho (D523) de forma significativa. Aplicação em laboratório (6.7): após a indução, sobre aço vertical com primer, secando sem corrente de ar — sem escorrimento, descaimento, estrias, sobreposições, poros nem crateras. Repintura (6.9): sem arrastar a demão anterior; lisa e uniforme em 24 h. Irregularidade (6.10): uma demão por extensor na espessura do fabricante, sobre painel com primer (ou papel de cartela selado e com primer), 24 h — sem fissuras (mud-cracking) nem jacaré.",
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-liquida.svg"
+    "esquemas/sspc-tinta-ensaios-liquida.svg",
+    "esquemas/sspc-tinta-ensaios-pelicula.svg",
+    "esquemas/sspc-jato-graus-limpeza.svg",
+    "esquemas/sspc-tinta-pelicula-umida-seca.svg"
+   ],
+   "valores": [
+    {
+     "parametro": "Temperatura e umidade-padrão",
+     "valor": "23 ± 2 °C (73,5 ± 3,5 °F); UR 50 ± 5 %",
+     "item": "5.1"
+    },
+    {
+     "parametro": "Substrato-padrão",
+     "valor": "aço laminado a quente de 3,2 mm (1/8 in), jateado SP 10",
+     "item": "5.2",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#chapa-espessura"
+    },
+    {
+     "parametro": "Perfil de jateamento do substrato",
+     "valor": "50 ± 13 µm (2,0 ± 0,5 mils), pela ASTM D4417 ou NACE RP0287",
+     "item": "5.2",
+     "cota": "esquemas/sspc-jato-graus-limpeza.svg#perfil"
+    },
+    {
+     "parametro": "Gelo-degelo (cada componente, ASTM D2243)",
+     "valor": "3 ciclos sem gelificar, coagular nem empelotar; viscosidade varia ≤ 10 KU",
+     "item": "6.3"
+    },
+    {
+     "parametro": "Estabilidade da embalagem (cada componente)",
+     "valor": "1 mês em estufa a 52 ± 1 °C (125 ± 2 °F); viscosidade varia ≤ 10 KU; aplicação uniforme",
+     "item": "6.4"
+    },
+    {
+     "parametro": "Estabilidade mecânica (cada componente)",
+     "valor": "lata de 1 quart ¾ cheia rolando 1 semana a 120–170 rpm; viscosidade varia ≤ 10 KU",
+     "item": "6.5"
+    },
+    {
+     "parametro": "Painel do ensaio de irregularidade",
+     "valor": "10 cm × 20 cm (4 in × 8 in), com primer",
+     "item": "6.10",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+    },
+    {
+     "parametro": "Espessura seca dos ensaios",
+     "valor": "a recomendada pelo fabricante (medida pela SSPC-PA 2)",
+     "item": "6.10",
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+    }
    ]
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Névoa salina (ASTM B117) e condensação em pares de painéis riscados (D1654): ao fim, examinar ferrugem, bolhas e avanço a partir do risco.",
+   "item": "6.8, 6.11–6.13, 7, 13.3",
+   "texto": "Aderência (6.8): uma demão sobre painel com primer, 7 dias nas condições-padrão, corte em grade (D3359 B, cortes a 1 mm). Ferrugem e bolhas (6.11): quatro painéis com primer recebem a(s) demão(s) a pistola, secam até 14 dias, bordas e verso selados, risco vertical na parte inferior central (D1654); um par na névoa salina, outro na câmara Cleveland. Ao fim, ferrugem (SSPC-Vis 2/D610), bolhas (D714) e avanço no risco (D1654, procedimento A); removida a película com solvente (raspar só com madeira, tipo abaixador de língua — nunca espátula metálica ou lâmina), avalia-se o aço. Abrasão (6.12): duas demãos sobre três painéis com primer no tamanho da D4060, até 14 dias de cura. Resistência precoce à água (6.13): uma demão até 24 h após o primer; após 6 h, metade do painel 5 min em água destilada e 10 min condicionando — dureza (D3363), brilho (D523) e cor (D2244) iguais aos da metade seca. Exposição externa (7): dois conjuntos de três painéis como em 6.11.1, em cerca industrial ou marinha; outros critérios do ambiente (corrosão do aço ou zinco nu, temperatura média) se combinados. Nota 13.3: lote de 250 m do LaQue Center (Kure Beach, NC), Neville Island e coqueria em Pittsburgh (corrosão do aço nu 25–76 µm/ano) servem.",
    "valores": [
     {
-     "parametro": "Névoa salina",
-     "valor": "800 h",
-     "item": "6.11.2"
+     "parametro": "Aderência por corte em grade",
+     "valor": "5B (cortes a 1 mm)",
+     "item": "6.8"
     },
     {
-     "parametro": "Avanço máximo a partir do centro do risco",
-     "valor": "3,2 mm (1/8 in)",
+     "parametro": "Risco vertical",
+     "valor": "5 cm (2 in)",
+     "item": "6.11.1",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco"
+    },
+    {
+     "parametro": "Névoa salina (ASTM B117)",
+     "valor": "800 h; ferrugem grau ≥ 8, bolhas ≤ 8F; avanço no risco grau ≥ 7 (≤ 1,6 mm); sob a película removida, ferrugem grau ≥ 8",
      "item": "6.11.2",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco"
+    },
+    {
+     "parametro": "Avanço de ferrugem no aço a partir do centro do risco (após remover a película)",
+     "valor": "≤ 3,2 mm (1/8 in)",
+     "item": "6.11.2–6.11.3",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco"
+    },
+    {
+     "parametro": "Condensação (Cleveland, ASTM D4585)",
+     "valor": "750 h a 38 °C (100 °F); mesmos critérios da névoa salina",
+     "item": "6.11.3"
+    },
+    {
+     "parametro": "Abrasão Taber (ASTM D4060)",
+     "valor": "perda média ≤ 140 mg em 1 000 ciclos, rodas CS-17",
+     "item": "6.12"
+    },
+    {
+     "parametro": "Nível 2 — exposição externa",
+     "valor": "≥ 12 meses, precipitação média ≥ 635 mm/ano (25 in); 3 painéis",
+     "item": "7.2"
+    },
+    {
+     "parametro": "Nível 2 — critério",
+     "valor": "ferrugem grau ≥ 8; solapamento no risco ≤ 1,6 mm (1/16 in)",
+     "item": "7.2",
+     "cota": "esquemas/sspc-ensaio-campo-atmosferico.svg#corrosao-risco"
+    },
+    {
+     "parametro": "Nível 3 — exposição externa",
+     "valor": "≥ 36 meses, precipitação média ≥ 635 mm/ano (25 in); 3 painéis",
+     "item": "7.3"
+    },
+    {
+     "parametro": "Nível 3 — critério",
+     "valor": "ferrugem grau ≥ 8; solapamento no risco ≤ 3 mm (1/8 in)",
+     "item": "7.3",
+     "cota": "esquemas/sspc-ensaio-campo-atmosferico.svg#corrosao-risco"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-pelicula.svg"
+    "esquemas/sspc-tinta-ensaios-pelicula.svg",
+    "esquemas/sspc-ensaio-campo-atmosferico.svg"
    ]
   },
   {
    "titulo": "Instruções de uso (aplicação)",
-   "item": "6.3",
-   "texto": "Misturar os componentes, respeitar indução e vida útil declaradas e aplicar conforme o fabricante.",
+   "item": "8, 9.3",
+   "texto": "Misturar os componentes, respeitar indução e vida útil declaradas e aplicar conforme o fabricante; as instruções devem cobrir armazenagem, preparo, mistura, diluição, aplicação, vida útil e repintura. Controle de lote (8): o fabricante registra dados de cada lote; na lata, cada componente sem engrossar, pele nem assentamento duro, lata sem corrosão, fácil de dispersar à mão; cor conforme o pedido; dentro da vida útil a mistura não gelifica nem muda de cor ou brilho depois de curada.",
    "valores": [
     {
-     "parametro": "Espessura seca",
-     "valor": "a recomendada pelo fabricante (medida pela SSPC-PA 2)",
-     "item": "6",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "parametro": "Viscosidade da mistura (lote × qualificado)",
+     "valor": "± 5 KU; abaixo de 55 KU, copo Ford nº 4 com ± 5 s",
+     "item": "8.5"
+    },
+    {
+     "parametro": "Massa específica da mistura (lote × qualificado)",
+     "valor": "± 50 g/L (0,4 lb/gal)",
+     "item": "8.6"
+    },
+    {
+     "parametro": "Sólidos em massa da mistura (lote × qualificado)",
+     "valor": "± 2 pontos percentuais",
+     "item": "8.7"
     }
    ],
-   "figuras": [
-    "esquemas/sspc-tinta-pelicula-umida-seca.svg",
-    "esquemas/pintura-condicoes-aplicacao.svg"
-   ]
+   "figuras": []
   },
   {
    "titulo": "Inspeção e segurança",
-   "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "item": "10–11",
+   "texto": "Inspeção pelo comprador (rejeita o que não atender; disputa pela arbitragem do contrato ou da American Arbitration Association); amostragem pela ASTM D3925. Segurança: legislação, FISPQ (MSDS), ficha técnica e rótulo do fabricante e SSPC-PA Guide 3."
   }
  ]
 }

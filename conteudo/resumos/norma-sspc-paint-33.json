@@ -5,15 +5,15 @@
   {
    "titulo": "Escopo e uso",
    "item": "1",
-   "texto": "Mástique de piche de alcatrão de hulha aplicado a frio, em película espessa. Zonas 2A, 2B, 2C, 2D, 3B e 3C; também para estruturas hidráulicas e tubos (em imersão, usar com critério). Ao sol, deve receber acabamento de emulsão (Paint 32) para não fissurar ('couro de jacaré'). Preparo abaixo de jato encurta a vida.",
+   "texto": "Revestimento de alcatrão de hulha aplicado a frio para estruturas de aço enterradas e submersas. Zonas 2A, 2B, 2C (imersão em água doce), 2D (imersão em água salgada), 3B e 3C; serve também a estruturas hidráulicas e tubos. Em imersão em químicos corrosivos, usar com critério: alguns solventes orgânicos o dissolvem e soluções oxidantes o atacam. Ao sol, deve receber acabamento de emulsão de alcatrão (Paint 32) para não gretar nem formar jacaré.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Piche de alcatrão de hulha de fornos acima de 700 °C, cargas e solventes.",
+   "item": "2, 4, Tab. 1",
+   "texto": "Revestimento preto, autoimprimante, espesso, de mistura homogênea só de piche de alcatrão de hulha, solventes e carga mineral inerte que não absorve água. O piche vem da destilação do alcatrão bruto de coqueria de alta temperatura (fornos de câmara acima de 700 °C), sobretudo hidrocarbonetos aromáticos de três ou mais anéis condensados. Sem asfalto nem amianto. VOC conforme as regras locais; o fornecedor informa o VOC como fornecido e como aplicado (EPA Método 24, salvo outro indicado).",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
@@ -24,17 +24,48 @@
      "parametro": "Rendimento teórico a 380 µm (15 mils) secos",
      "valor": "≈ 75 ft²/gal (1,8 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
     },
     {
      "parametro": "Ponto de fulgor",
-     "valor": "≥ 35 °C",
+     "valor": "≥ 35 °C (vaso aberto Cleveland, ASTM D92)",
      "item": "Tab. 1"
     },
     {
      "parametro": "Destilado até 235 °C",
-     "valor": "15 % a 30 % em massa",
+     "valor": "15 % a 30 % em massa (ASTM D20)",
      "item": "Tab. 1"
+    },
+    {
+     "parametro": "Penetração do resíduo da destilação a 235 °C",
+     "valor": "5 a 25 (ASTM D5)",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Ponto de amolecimento do resíduo (anel e bola, ASTM D36)",
+     "valor": "96 °C a 115,5 °C",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Cinzas do revestimento",
+     "valor": "15 % a 30 % em massa (ASTM D128)",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Ácidos de alcatrão",
+     "valor": "≤ 0,6 mL/100 g (ASTM D453, destilação até 300 °C)",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Classes de VOC",
+     "valor": "4 ≤ 340 g/L (2,8 lb/gal) — padrão; 5 ≤ 420 g/L (3,5 lb/gal)",
+     "item": "2.3"
+    },
+    {
+     "parametro": "Outras classes de VOC da SSPC (nota)",
+     "valor": "1 ≤ 60 g/L; 2 ≤ 120 g/L; 3 ≤ 250 g/L; 6 sem limite",
+     "item": "10.2"
     }
    ],
    "figuras": [
@@ -43,33 +74,58 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Secagem com régua aplicando 22 mils úmidos; escorrimento com 15 ± 1 mils úmidos; aderência, impacto e resistência a álcali.",
+   "item": "5.1–5.3, Tab. 1",
+   "texto": "Propriedades na atmosfera-padrão da ASTM D3924, salvo indicação. Trabalhabilidade (5.2): aplicado a frio, adere firme ao aço nu, ao primer compatível (se houver) e a si mesmo. Escorrimento (5.3): placa de aço lisa e limpa na vertical — sem escorrer nem fluir enquanto úmida.",
    "valores": [
     {
-     "parametro": "Secagem (D1640)",
-     "valor": "ao toque 6 h; para repintar 24 h",
-     "item": "Tab. 1"
+     "parametro": "Trabalhabilidade",
+     "valor": "2 demãos sucessivas a trincha ou pistola até ≥ 30 ± 2 mils (760 ± 50 µm) secos; trincha fácil também a 7 ± 2 °C (45 ± 4 °F)",
+     "item": "5.2",
+     "cota": "esquemas/sspc-pintura-aplicacao-pa1.svg#camada-espessa"
     },
     {
-     "parametro": "Ensaio de escorrimento",
-     "valor": "película úmida 380 ± 25 µm (15 ± 1 mils), suspensa 1 h",
-     "item": "5",
+     "parametro": "Placa do ensaio de escorrimento",
+     "valor": "12 in × 12 in × 1/8 in (300 × 300 × 3 mm)",
+     "item": "5.3",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-altura"
+    },
+    {
+     "parametro": "Escorrimento — 1ª placa",
+     "valor": "30 ± 2 mils (760 ± 50 µm) úmidos, 24 h na vertical nas condições de aplicação",
+     "item": "5.3",
      "cota": "esquemas/sspc-pintura-aplicacao-pa1.svg#camada-espessa"
+    },
+    {
+     "parametro": "Escorrimento — 2ª placa",
+     "valor": "15 ± 1 mils (380 ± 25 µm) úmidos, 1 h na vertical a 71 ± 2 °C (160 ± 5 °F)",
+     "item": "5.3",
+     "cota": "esquemas/sspc-pintura-aplicacao-pa1.svg#camada-espessa"
+    },
+    {
+     "parametro": "Secagem (D1640)",
+     "valor": "ao toque 6 h; para repintar 24 h, com 22 ± 2 mils (540 ± 50 µm) úmidos aplicados com régua",
+     "item": "Tab. 1",
+     "nota": "a norma cita a ASTM D1630 na Tab. 1; o método de secagem listado em 3.6 é a D1640"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-liquida.svg"
+    "esquemas/sspc-tinta-ensaios-pelicula.svg",
+    "esquemas/sspc-pintura-aplicacao-pa1.svg"
    ]
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Impacto em placas escovadas e limpas com xileno, revestidas com 760 µm secos: sem lascar, trincar ou destacar e com boa aderência fora do raio do impacto. Resistência a álcali: painel de vidro revestido, metade imerso em NaOH a 5 %.",
+   "item": "5.4–5.6, Tab. 1",
+   "texto": "Aderência e proteção (5.4): a placa do ensaio de escorrimento vai a 60 ± 2 °C por 16 h, esfria 1 h e passa 4 h a −23 ± 2 °C — não pode soltar, gretar, trincar, descascar, escorrer nem perder valor de proteção. Impacto (5.5): placas de aço doce escovadas e limpas com xileno, 72 h de secagem, apoiadas com a face revestida para cima sobre base horizontal rígida; esfera de aço caindo no centro — sem lascar, trincar nem soltar visivelmente e com aderência firme fora do raio indicado. Álcali (5.6): painel de vidro limpo revestido, metade imersa na vertical em NaOH a 5 %; após 30 h, esfregar de leve com bastão de vidro de ponta arredondada molhado — sem sinal de degradação.",
    "valores": [
     {
+     "parametro": "Ciclo térmico de aderência e proteção",
+     "valor": "16 h a 60 ± 2 °C (140 ± 5 °F); 1 h ambiente; 4 h a −23 ± 2 °C (−10 ± 4 °F)",
+     "item": "5.4"
+    },
+    {
      "parametro": "Placas do ensaio de impacto",
-     "valor": "6 in × 6 in × 1/8 in (150 × 150 × 3 mm)",
+     "valor": "6 in × 6 in × 1/8 in (150 × 150 × 3 mm), aço doce; 2 placas",
      "item": "5.5",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
     },
@@ -80,9 +136,20 @@
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
     },
     {
+     "parametro": "Esfera de impacto",
+     "valor": "2 lb (0,9 kg) de aço caindo de 8 ft (2,4 m)",
+     "item": "5.5"
+    },
+    {
+     "parametro": "Critério de impacto",
+     "valor": "sem lascar, trincar nem soltar; aderência firme fora do raio de 1/4 in (6 mm) do ponto de impacto",
+     "item": "Tab. 1",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco"
+    },
+    {
      "parametro": "Imersão no ensaio de álcali",
-     "valor": "metade do revestimento em NaOH a 5 %",
-     "item": "5",
+     "valor": "metade do revestimento em NaOH a 5 %, painel de vidro na vertical, 30 h",
+     "item": "5.6",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#imersao-profundidade"
     }
    ],
@@ -93,26 +160,27 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar bem; normalmente sem diluir (só o solvente do fabricante). Aplicar até a espessura especificada; superfície acima do orvalho, ar acima de 4 °C. Seca para repintura ou exposição em 24 a 48 h, mas fica mole por muito tempo.",
+   "texto": "Proteção anticorrosiva de estruturas enterradas e submersas; rende mais sobre aço jateado — com preparo SP 1, SP 2 ou SP 3 a durabilidade cai. Misturar bem; em geral não diluir — se preciso, só o solvente do fabricante. A trincha exige técnica para dar a espessura; em áreas grandes, pistola airless de alta pressão ou convencional própria para mástiques. Superfície seca; não usar ao ar livre sob chuva nem com risco de congelar antes de secar. Ao sol, recobrir com emulsão Paint 32.",
    "valores": [
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "380 µm (15 mils)",
      "item": "6.3",
      "cota": "esquemas/sspc-pintura-aplicacao-pa1.svg#camada-espessa",
-     "nota": "o PDF imprime \"880 microns\"; 15 mils = 380 µm"
+     "nota": "a norma imprime \"880 microns\"; 15 mils = 380 µm"
     },
     {
      "parametro": "Espessura úmida correspondente",
-     "valor": "≈ 22 mils (o PDF dá 540 µm)",
+     "valor": "≈ 22 mils (540 µm, como a norma converte)",
      "item": "6.3",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida",
-     "nota": "22 mils ≈ 560 µm — conferir"
+     "nota": "a norma usa 540 µm para 22 mils aqui e na Tab. 1 (22 ± 2 mils = 540 ± 50 µm); a conversão exata seria ≈ 560 µm"
     },
     {
      "parametro": "Intervalo para repintura/exposição",
      "valor": "24 a 48 h",
-     "item": "6.3"
+     "item": "6.3",
+     "nota": "fica mole por muito tempo depois de seco"
     },
     {
      "parametro": "Aço acima do ponto de orvalho",
@@ -135,7 +203,7 @@
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "O alcatrão de hulha contém compostos suspeitos de causar câncer. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém solventes e alcatrão de hulha, com baixos teores (< 1 % em massa) de substâncias suspeitas de causar câncer; na remoção de película antiga, reduzir a poeira, proteger os trabalhadores e destinar os resíduos. Inspeção pelo comprador; amostragem e ensaios pela ASTM. Inflamável e tóxico: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

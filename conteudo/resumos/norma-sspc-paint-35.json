@@ -4,38 +4,105 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Primer de óxido de zinco (processo francês) e alquídico de óleo médio para chapa laminada a frio ou aço laminado a quente sem ferrugem e jateado; seca ao ar ou em estufa baixa. Zonas 1A e 1B; trincha, rolo ou pistola sobre aço novo ou sem ferrugem. Tipo I e Tipo II (este de maior teor de sólidos); cada tipo atende a uma classe de VOC.",
+   "item": "1, 2.1, 10.4",
+   "texto": "Primer de óxido de zinco (processo francês) e alquídico de óleo médio para chapa laminada a frio ou aço estrutural laminado a quente, sem ferrugem e jateado; seca ao ar (repintura ou secagem total em 18 h) ou em estufa baixa; boa resistência ao tempo. Busca desempenho comparável ao dos primers com chumbo e cromato. Zonas 1A e 1B; trincha, rolo ou pistola sobre aço novo ou sem ferrugem preparado por SSPC-SP 6 ou SP 11, ou melhor (SP 5 e SP 10 são melhores que SP 6 e SP 11 — nota 10.4), conforme SSPC-PA 1; se ficar ao tempo, recobrir logo. Tipo I atende à classe de VOC 6; Tipo II, de mais sólidos, à classe 4.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Óxido de zinco processo francês, óxido de ferro vermelho ou marrom, cargas e alquídico de óleo médio com requisitos próprios (viscosidade Gardner-Holdt, cor, índice de acidez, densidade da solução).",
+   "item": "2.2, 4, Tab. 1–3",
+   "texto": "Pigmento: óxido de zinco processo francês, óxido de ferro vermelho ou marrom (≥ 85 % Fe₂O₃), silicato de magnésio (talco) e mica. Veículo: alquídico de óleo médio (TT-R-266 tipo III), solvente (aguarrás mineral no Tipo I; aromáticos de alto ponto de fulgor e outros no Tipo II) e secantes sem chumbo. Tinta uniforme, estável e sem grumos; sem breu ou derivados; aditivos antipele, de suspensão ou umectantes são permitidos. Resina do Tipo II (4.4): alquídico secativo puro de óleo médio para baixo VOC, solvente à escolha do fabricante.",
    "valores": [
     {
      "parametro": "Tipo I — sólidos por volume",
-     "valor": "≈ 37 %",
+     "valor": "≈ 37 %; VOC calculado 492 g/L (4,1 lb/gal) → classe 6",
      "item": "2.2"
     },
     {
      "parametro": "Rendimento teórico a 25 µm (1 mil) — Tipo I secos",
      "valor": "15 m²/L (590 ft²/gal)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
     },
     {
      "parametro": "Tipo II — sólidos por volume",
-     "valor": "≈ 66 %",
+     "valor": "≈ 66 %; VOC calculado 312 g/L (2,6 lb/gal) → classe 4 (≤ 340 g/L)",
      "item": "2.2"
     },
     {
      "parametro": "Rendimento teórico a 25 µm (1 mil) — Tipo II secos",
      "valor": "26 m²/L (1 058 ft²/gal)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Pigmento / veículo — Tipo I",
+     "valor": "41,0 ± 2 % / 59,0 ± 2 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Pigmento / veículo — Tipo II",
+     "valor": "55,0 ± 2 % / 45,0 ± 2 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Óxido de zinco no pigmento — Tipo I / Tipo II",
+     "valor": "9,0 % a 11,0 % / 10,0 % a 12,0 % em massa",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Óxido de ferro / silicato de magnésio / mica no pigmento",
+     "valor": "≥ 57,0 % / ≤ 23,0 % / 10,0 % a 12,0 % em massa (os dois tipos)",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Sólidos de alquídico no veículo — Tipo I / Tipo II",
+     "valor": "≥ 33,0 % / ≥ 59,0 % em massa",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Solvente no veículo — Tipo I / Tipo II",
+     "valor": "≤ 67,0 % / ≤ 41,0 % em massa",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Pigmento composto — pH do extrato",
+     "valor": "7 a 8",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Pigmento composto — resistividade do extrato aquoso (ASTM D2448)",
+     "valor": "≥ 5 000 Ω·cm",
+     "item": "Tab. 1–2; 5.8"
+    },
+    {
+     "parametro": "Resina do Tipo II",
+     "valor": "viscosidade Gardner-Holdt U-2; cor Gardner ≤ 10; índice de acidez (sólidos) ≤ 12; densidade da solução ≈ 1 020 g/L (8,5 lb/gal); fulgor típico ≥ 38 °C",
+     "item": "4.4"
+    },
+    {
+     "parametro": "Pigmento na tinta — Tipo I / Tipo II",
+     "valor": "39,0 % a 43,0 % / 53,0 % a 57,0 % em massa",
+     "item": "Tab. 3"
+    },
+    {
+     "parametro": "Voláteis — Tipo I / Tipo II",
+     "valor": "≤ 40,9 % / ≤ 19,3 % em massa",
+     "item": "Tab. 3"
+    },
+    {
+     "parametro": "Veículo não volátil — Tipo I / Tipo II",
+     "valor": "≥ 18,8 % / ≥ 25,4 % em massa",
+     "item": "Tab. 3"
+    },
+    {
+     "parametro": "Água não combinada / grossos e peles (peneira 325) / breu",
+     "valor": "≤ 1,0 % / ≤ 1,5 % / 0",
+     "item": "Tab. 3"
     }
    ],
    "figuras": [
@@ -44,11 +111,11 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Propriedades (Tabela 4); trabalhabilidade a trincha, rolo e pistola; cura em estufa sem bolhas nem enrugamento ao repintar.",
+   "item": "5.2–5.8, 5.11, Tab. 4",
+   "texto": "Odor normal; cor típica da mistura de óxido de zinco com óxido de ferro vermelho ou marrom. Compatibilidade (5.4): 2 volumes de tinta + 1 do solvente usado na fabricação da resina, sem sinal de incompatibilidade. Trabalhabilidade (5.5): trincha, rolo ou pistola sem estrias nem escorrimento na aplicação e na secagem. Sais (5.8): só matérias-primas de alta pureza. Cura em estufa (5.11): ao repintar depois da cura, sem bolhas, enrugamento nem levantamento. Consistência medida ≥ 48 h após a fabricação.",
    "valores": [
     {
-     "parametro": "Consistência",
+     "parametro": "Consistência Stormer (200 rpm)",
      "valor": "175 a 225 g (77 a 86 KU)",
      "item": "Tab. 4"
     },
@@ -65,8 +132,34 @@
     },
     {
      "parametro": "Secagem livre de pegajosidade",
-     "valor": "≤ 7 h",
+     "valor": "≤ 7 h (secagem dura: ver instruções de uso)",
      "item": "Tab. 4"
+    },
+    {
+     "parametro": "Ponto de fulgor (Setaflash)",
+     "valor": "≥ 38 °C (100 °F)",
+     "item": "Tab. 4"
+    },
+    {
+     "parametro": "Resistência ao escorrimento (ASTM D4400)",
+     "valor": "0,18 mm a 0,25 mm (7 a 10 mils)",
+     "item": "Tab. 4",
+     "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#sag-entalhe"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "6 meses, recipiente cheio e fechado, 10 a 43 °C",
+     "item": "5.6"
+    },
+    {
+     "parametro": "Formação de pele (recipiente ¾ cheio, fechado)",
+     "valor": "nenhuma após 48 h",
+     "item": "5.7"
+    },
+    {
+     "parametro": "Secagem para manuseio em estufa",
+     "valor": "≤ ¾ h a 121 °C (250 °F)",
+     "item": "5.11"
     }
    ],
    "figuras": [
@@ -75,19 +168,30 @@
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Dobramento em mandril (ASTM D522, método A, dobra em 1 a 2 s) sem trinca nem descolamento; imersão em água deionizada após 96 h de secagem, sem enrugar nem empolar.",
+   "item": "5.9, 5.12",
+   "texto": "Flexibilidade (5.9, ASTM D522 método A): película cozida 24 h, resfriada bruscamente e dobrada 180° sobre si mesma no mandril em 1 a 2 s — sem trinca visível nem descolamento na dobra. Resistência à água (5.12): película seca ao ar 96 h e imersa em água deionizada — sem enrugar nem empolar logo ao sair; após 2 h de recuperação, só branqueamento e perda de brilho muito leves.",
    "valores": [
+    {
+     "parametro": "Cozimento e resfriamento do ensaio de flexibilidade",
+     "valor": "24 h a 98 °C (200 °F); resfriamento brusco a 0 °C (32 °F)",
+     "item": "5.9"
+    },
     {
      "parametro": "Mandril",
      "valor": "6 mm (1/4 in)",
-     "item": "5.10",
+     "item": "5.9",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#mandril-diametro"
     },
     {
+     "parametro": "Película do ensaio de água",
+     "valor": "51 µm (2 mils) seca, 96 h ao ar",
+     "item": "5.12",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
      "parametro": "Imersão em água",
-     "valor": "18 h a 30 °C após 96 h de secagem; recuperação de 2 h",
-     "item": "5"
+     "valor": "18 h a 30 °C (86 °F) em água deionizada; recuperação de 2 h",
+     "item": "5.12"
     }
    ],
    "figuras": [
@@ -96,8 +200,8 @@
   },
   {
    "titulo": "Instruções de uso (aplicação)",
-   "item": "6.3",
-   "texto": "Misturar e coar; diluir com o solvente indicado (a diluição pode mudar a classe de VOC). Trincha, rolo ou pistola; superfície sem sais, óleo e graxa.",
+   "item": "6.4, 10.2–10.3",
+   "texto": "Primer sobre aço jateado em exposição atmosférica; em aço já corroído rende mais se, após o jato, os sais forem extraídos das cavidades (nota 10.2: extrair cloretos e outros ânions em áreas de corrosividade severa). Preparo SSPC-SP 6 ou SP 11, ou melhor; remover ao máximo sais, óleo e graxa. Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar raspando o fundo e devolver aos poucos) e coar. Diluir pode mudar a classe de VOC: rolo, trincha ou airless dispensam diluição; pistola convencional pode pedir um mínimo. Não pintar sob chuva nem com risco de congelar antes de secar. Resíduos conforme a legislação e o SSPC Guide 7.",
    "valores": [
     {
      "parametro": "Espessura seca mínima (se não especificada)",
@@ -107,8 +211,9 @@
     },
     {
      "parametro": "Antes de repintar",
-     "valor": "≥ 18 h ao ar, ou estufa a 121 °C por 45 min",
-     "item": "6.3"
+     "valor": "≥ 18 h",
+     "item": "6.3",
+     "nota": "em estufa, seca para manuseio em ¾ h a 121 °C (5.11)"
     },
     {
      "parametro": "Aço acima do ponto de orvalho",
@@ -131,7 +236,7 @@
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém solvente de hidrocarboneto; pode não atender a regras de poluição do ar. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

@@ -4,42 +4,94 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Tinta de secagem rápida (≈ 12 h), de pó de zinco, óxido de zinco e verniz fenólico, boa durabilidade mesmo envelhecida antes do acabamento; serve como primer ou intermediária, inclusive sobre aço galvanizado. Fornecida em kit de dois volumes (veículo e pigmento de zinco), misturados na hora. Repintar em até 24 h para melhor aderência entre demãos.",
+   "item": "1.1–1.4",
+   "texto": "Tinta de secagem rápida (≈ 12 h) de pó de zinco, óxido de zinco e verniz fenólico, para aço ou aço galvanizado: boa inibição de ferrugem, mas molhagem apenas razoável sobre superfície enferrujada ou oleosa; aguenta bem o intemperismo antes do acabamento e serve como primer de fábrica, de campo, de manutenção ou demão intermediária. Fornecida em kit de dois volumes (veículo e pigmento de zinco), misturados na hora. Zonas 1A, 1B e, em especial, 2A (molhado por água doce); sobre aço jateado SSPC-SP 5, SP 10 ou SP 6, decapado (SP 8) ou galvanizado limpo.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Pigmento (75 ± 1 % em massa): pó de zinco e óxido de zinco. Veículo (25 ± 1 %): verniz fenólico (resina fenol-formaldeído para-fenil, óleos de linhaça e de tungue, solventes), aguarrás e secantes. A Tabela 2 dá a fórmula do verniz (cozimento do óleo de tungue a 241 °C, resfriamento a 216 °C e diluição).",
+   "item": "2, 4, Tab. 1–3",
+   "texto": "Pigmento: pó de zinco e óxido de zinco. Veículo: verniz fenólico (resina fenol-formaldeído para-fenil, óleos de linhaça e de tungue e solventes), aguarrás e secantes. Cada componente deve ser uniforme, estável na estocagem e sem grumos; aditivos antipele, antissedimentação e molhantes são aceitos.",
    "valores": [
     {
-     "parametro": "Sólidos não voláteis por volume",
+     "parametro": "Sólidos não voláteis por volume (pigmento + ligante)",
      "valor": "≈ 60 %",
      "item": "2.2"
     },
     {
-     "parametro": "Rendimento teórico a 51 µm (2,0 mil) secos",
-     "valor": "480 ft²/gal",
+     "parametro": "Rendimento teórico a 51 µm (2,0 mils) secos",
+     "valor": "480 ft²/gal (11,8 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
     },
     {
-     "parametro": "Pó de zinco no pigmento",
+     "parametro": "Pigmento na tinta misturada",
+     "valor": "75 ± 1 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Pó de zinco (ASTM D520) no pigmento",
      "valor": "≥ 79 %",
      "item": "Tab. 1"
     },
     {
-     "parametro": "Pigmento (análise)",
+     "parametro": "Óxido de zinco (ASTM D79) no pigmento",
+     "valor": "≤ 21 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Veículo na tinta misturada",
+     "valor": "25 ± 1 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Verniz fenólico no veículo",
+     "valor": "≥ 82,9 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Aguarrás (ASTM D235) no veículo / secantes (D600)",
+     "valor": "≤ 16,5 % / ≤ 0,6 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Verniz — resina fenol-formaldeído para-fenil não modificada / óleo de linhaça / óleo de tungue",
+     "valor": "≥ 16,7 % / ≥ 17,1 % / ≥ 26,0 % em massa",
+     "item": "Tab. 2",
+     "nota": "cozimento orientativo da Tab. 2: resina + linhaça a 288 °C (550 °F; a norma escreve 228 °C, conversão errada) em 50–60 min, tungue e reaquecer a 241 °C, esfriar a 216 °C e diluir"
+    },
+    {
+     "parametro": "Pigmento (análise da tinta misturada)",
      "valor": "≥ 74 % em massa",
      "item": "Tab. 3"
     },
     {
      "parametro": "Voláteis",
-     "valor": "≤ 14 %",
+     "valor": "≤ 14 % em massa",
      "item": "Tab. 3"
+    },
+    {
+     "parametro": "Veículo não volátil (por diferença)",
+     "valor": "≥ 11 % em massa",
+     "item": "Tab. 3"
+    },
+    {
+     "parametro": "Água não combinada",
+     "valor": "≤ 0,5 %",
+     "item": "Tab. 3"
+    },
+    {
+     "parametro": "Partículas grossas e peles retidas na peneira 325 mesh",
+     "valor": "≤ 1,5 %",
+     "item": "Tab. 3"
+    },
+    {
+     "parametro": "Breu ou derivados",
+     "valor": "0 (proibido)",
+     "item": "Tab. 3; 4.2"
     }
    ],
    "figuras": [
@@ -48,12 +100,17 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Propriedades do verniz (Tab. 4) e da tinta misturada (Tab. 5).",
+   "item": "5.1–5.12, Tab. 4–5",
+   "texto": "Verniz fenólico: Tab. 4 e 5.2–5.8 (odor normal, cor Gardner 10 a 12, elasticidade, não reativo, sem pele). Tinta misturada: Tab. 5 e 5.10–5.12 (compatível com diluição, boa aplicação a trincha, rolo e pistola sem escorrer, sem engrossar no recipiente).",
    "valores": [
     {
-     "parametro": "Verniz — viscosidade Gardner-Holdt",
+     "parametro": "Verniz — viscosidade Gardner-Holdt (≥ 48 h após fabricação)",
      "valor": "C–D",
+     "item": "Tab. 4"
+    },
+    {
+     "parametro": "Verniz — massa por galão americano",
+     "valor": "≥ 7,7 lb",
      "item": "Tab. 4"
     },
     {
@@ -62,12 +119,32 @@
      "item": "Tab. 4"
     },
     {
-     "parametro": "Tinta — viscosidade",
+     "parametro": "Verniz — secagem",
+     "valor": "sem pegajosidade 1 a 4 h; dura ≤ 12 h",
+     "item": "Tab. 4"
+    },
+    {
+     "parametro": "Verniz — cor (escala Gardner)",
+     "valor": "10 a 12",
+     "item": "5.3"
+    },
+    {
+     "parametro": "Verniz — elasticidade (kauri-redução)",
+     "valor": "130 %",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Verniz — formação de pele (recipiente ¾ cheio, fechado)",
+     "valor": "nenhuma após 48 h",
+     "item": "5.6"
+    },
+    {
+     "parametro": "Tinta — viscosidade Stormer (200 rpm)",
      "valor": "150 a 275 g (72 a 92 KU)",
      "item": "Tab. 5"
     },
     {
-     "parametro": "Tinta — massa por galão",
+     "parametro": "Tinta — massa por galão americano",
      "valor": "≥ 21,0 lb",
      "item": "Tab. 5"
     },
@@ -79,19 +156,29 @@
     },
     {
      "parametro": "Tinta — secagem",
-     "valor": "livre de pegajosidade 1 a 4 h; dura 6 a 12 h",
+     "valor": "sem pegajosidade 1 a 4 h; dura 6 a 12 h",
      "item": "Tab. 5"
     },
     {
-     "parametro": "Ponto de fulgor",
-     "valor": "≥ 86 °F (30 °C)",
+     "parametro": "Ponto de fulgor (Setaflash)",
+     "valor": "≥ 30 °C (86 °F)",
      "item": "Tab. 5"
     },
     {
      "parametro": "Resistência ao escorrimento (sag)",
-     "valor": "≥ 6 mils",
+     "valor": "≥ 6 mils (152 µm)",
      "item": "Tab. 5",
      "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#sag-entalhe"
+    },
+    {
+     "parametro": "Compatibilidade",
+     "valor": "2 volumes de tinta + 1 de aguarrás, sem sinal de incompatibilidade",
+     "item": "5.10"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "6 meses, recipiente cheio e fechado, 10 a 43 °C",
+     "item": "5.12"
     }
    ],
    "figuras": [
@@ -100,19 +187,30 @@
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Resistência a álcali: tubo de ensaio revestido mergulhado em soda cáustica a 5 % a 20 °C; resistência à água: painéis de folha de flandres em água destilada fervente e em água a 20 °C, na vertical, sem empolar nem perder aderência.",
+   "item": "5.7–5.8",
+   "texto": "Resistência à água (5.7): painéis de folha de flandres na vertical, em água destilada fervente e em água a 20 °C; após 2 h de recuperação, sem branqueamento, perda de brilho nem bolhas. Resistência a álcali (5.8): a ponta fechada de um tubo de ensaio limpo é mergulhada no verniz e seca 72 h de boca para baixo; depois é mergulhada em soda cáustica a 5 %, enxaguada sem tocar na película e seca 2 h — não pode perder brilho, trincar nem empolar (defeitos no fundo do tubo não contam).",
    "valores": [
     {
-     "parametro": "Tubo do ensaio de álcali",
-     "valor": "1 in × 6 in (2,5 × 15 cm), mergulhado ≈ 2 in (5 cm)",
+     "parametro": "Tubo de ensaio",
+     "valor": "1 in × 6 in (2,5 × 15 cm)",
      "item": "5.8",
-     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#imersao-profundidade",
-     "nota": "leitura do PDF com colunas misturadas — conferir profundidades de pintura e de imersão"
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#tubo-comprimento"
+    },
+    {
+     "parametro": "Trecho do tubo mergulhado no verniz",
+     "valor": "4 in (10 cm); secar 72 h de boca para baixo",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#tubo-pintado"
+    },
+    {
+     "parametro": "Profundidade na soda cáustica (NaOH 5 %, 20 °C)",
+     "valor": "2 in (5 cm), por 5 h",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#imersao-profundidade"
     },
     {
      "parametro": "Água quente / fria",
-     "valor": "100 °C por 7 h / 20 °C por 96 h",
+     "valor": "100 °C por 7 h / 20 °C por 96 h; recuperação de 2 h",
      "item": "5.7"
     }
    ],
@@ -122,37 +220,48 @@
   },
   {
    "titulo": "Instruções de uso (aplicação)",
-   "item": "6.3",
-   "texto": "Misturar o pó de zinco ao veículo pouco antes do uso, coar; diluir só com aguarrás se preciso. Trincha ou pistola até a espessura especificada; superfície seca, acima do orvalho, ar acima de 4 °C; repintar em até 24 h.",
+   "item": "6.2–6.4",
+   "texto": "Pigmento e veículo vêm em embalagens separadas, rotuladas com a proporção de mistura. Remover carepa e ferrugem soltas e tinta não aderente, e o máximo de óleo e graxa. Juntar o pó aos poucos ao líquido mexendo, coar e esperar cessar a gaseificação; não guardar tinta misturada em recipiente vedado e manter o zinco em suspensão durante a aplicação. Diluir só com aguarrás (a trincha não precisa). Superfície seca, sem chuva e sem risco de congelar antes de secar; repintar em até 24 h.",
    "valores": [
+    {
+     "parametro": "Proporção de mistura (para 1 galão)",
+     "valor": "15 lb (6,8 kg) de pó de zinco/óxido + 5 lb (2,3 kg) de veículo fenólico",
+     "item": "6.4",
+     "nota": "a norma troca as letras: em 1.2 o veículo é o componente A e o pigmento o B; em 6.2 e 6.4, o inverso"
+    },
+    {
+     "parametro": "Diluição máxima para pistola",
+     "valor": "1 pint por galão (130 mL/L), só aguarrás",
+     "item": "6.4"
+    },
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "51 µm (2 mils)",
-     "item": "6.3",
+     "item": "6.4",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
     },
     {
      "parametro": "Espessura úmida correspondente (aprox.)",
      "valor": "≈ 76 µm (3 mils)",
-     "item": "6.3",
+     "item": "6.4",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
     },
     {
      "parametro": "Aço acima do ponto de orvalho",
      "valor": "≥ 3 °C (5 °F)",
-     "item": "6.3",
+     "item": "6.4",
      "cota": "esquemas/pintura-condicoes-aplicacao.svg#margem-orvalho"
     },
     {
      "parametro": "Temperatura do ar",
      "valor": "acima de 4 °C (40 °F)",
-     "item": "6.3",
+     "item": "6.4",
      "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"
     },
     {
      "parametro": "Secagem dura",
      "valor": "≈ 12 h; repintar em até 24 h",
-     "item": "6.3"
+     "item": "6.4"
     }
    ],
    "figuras": [

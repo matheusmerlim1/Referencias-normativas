@@ -4,8 +4,8 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Tinta de borracha clorada de secagem rápida — primer anticorrosivo do sistema, aplicado sobre aço jateado e recoberto pela Paint 18 e pelo menos um acabamento. O sistema completo (primer Paint 17, intermediária Paint 18 e acabamento Paint 19) serve às zonas 2A, 2B, 2C, 2D, 3A, 3B e 3C sobre aço jateado (no mínimo SP 6); usado em superfícies externas não submersas e na maioria das submersas. Aplicação a trincha, rolo ou pistola. Não indicado para solventes orgânicos fortes nem ácidos oxidantes. Como primer de oficina em aço exposto ao tempo ou a química branda por mais de 60 dias, recomenda-se recobrir logo.",
+   "item": "1.1–1.5",
+   "texto": "Primer anticorrosivo de borracha clorada, de secagem rápida, para superfícies externas não submersas e para a maioria das submersas, antes de outras demãos de borracha clorada. Com a intermediária Paint 18 e pelo menos um acabamento Paint 19 (opcional), atende às zonas 1A, 1B, 2A, 2B, 2C, 2D, 3A, 3B e 3C. Preparo: jato SP 6 para atmosfera, SP 10 para imersão ou química pesada, ou decapagem SP 8. Trincha, rolo ou pistola. Não serve para solventes orgânicos fortes, ácidos oxidantes ou superfície acima de 74 °C; ácidos insaturados de cadeia reta e óleos e gorduras amolecem e incham a película. Sobre esmalte alquídico ou a óleo pode levantar (teste localizado; em imersão, não aplicar sobre eles). Primer de oficina exposto mais de 60 dias: dar outra demão de primer ou a demão seguinte logo.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
@@ -13,7 +13,7 @@
   {
    "titulo": "Composição",
    "item": "2, 4, Tab. 1–2",
-   "texto": "Pigmentos (inibidores no primer; dióxido de titânio e tingidores resistentes nos demais), borracha clorada, resinas e plastificantes clorados, solventes (xileno, aguarrás), estabilizantes do veículo e de fase vapor e agentes de suspensão. Sem breu.",
+   "texto": "Pigmentos inibidores de boa qualidade (a tinta tem de render igual ou melhor que a tinta-controle nos ensaios 5.8–5.12), tingidores resistentes à luz e à química, cargas (barita, silicato de magnésio, mica), borracha clorada, resinas e plastificantes clorados, solventes aromáticos (alifático ≤ 25 % do solvente, índice kauri-butanol ≥ 75; até 10 % de terebintina ou aromático pesado), estabilizante do veículo (aceptor de cloreto, p. ex. óleo vegetal epoxidado), estabilizante de fase vapor (óxido de propileno) e agente de suspensão (rícino hidrogenado ou montmorilonita). Para interior de reservatório de água potável, ingredientes aceitos pelo órgão ambiental — e aí dispensa-se a névoa salina. Sem breu.",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
@@ -21,10 +21,56 @@
      "item": "2.2"
     },
     {
-     "parametro": "Rendimento teórico a 38 µm (1,5 mil) secos",
+     "parametro": "Rendimento teórico mínimo a 38 µm (1,5 mil) secos",
      "valor": "340 ft²/gal (8,4 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Pigmento na tinta",
+     "valor": "39 ± 10 % em massa (análise 29,0 % a 49,0 %)",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Pigmento inibidor / tingidor / cargas no pigmento",
+     "valor": "≥ 35,0 % / ≤ 12,0 % / ≤ 55,0 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Veículo na tinta",
+     "valor": "61 ± 10 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Veículo — borracha clorada / plastificantes clorados / solventes",
+     "valor": "≥ 19,0 % / 10,0–18,0 % / ≤ 65,0 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Veículo — estabilizante do veículo / de fase vapor / agente de suspensão",
+     "valor": "≥ 0,6 % / ≥ 0,2 % / ≤ 3,0 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Borracha clorada — cloro / viscosidade (20 % em tolueno, 20 °C, ASTM D445)",
+     "valor": "≈ 66 % / 9 a 14 cP (até metade da borracha pode ser de 17–25 cP, mais difícil de pulverizar)",
+     "item": "Tab. 1, nota 3"
+    },
+    {
+     "parametro": "Voláteis / veículo não volátil",
+     "valor": "≤ 46,0 % / ≥ 15,0 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Água não combinada / partículas grossas na peneira 325 mesh",
+     "valor": "≤ 0,25 % / ≤ 0,05 %",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Breu ou derivados",
+     "valor": "0 (proibido)",
+     "item": "Tab. 2; 4.2"
     }
    ],
    "figuras": [
@@ -33,16 +79,16 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Viscosidade 48 h após fabricar; compatibilidade 1:1 com xileno; blendas de solvente checadas em película sem pigmento sobre vidro (clara e brilhante); trabalhabilidade a trincha, rolo e pistola.",
+   "item": "5.1–5.6, Tab. 3",
+   "texto": "Viscosidade medida 48 h ou mais após a fabricação; odor normal; cor conforme o pigmento inibidor, com tingidores compatíveis. Compatível com xileno 1:1; a blenda de solventes é checada numa película sem pigmento sobre vidro (límpida e brilhante, com flexibilidade e permeabilidade comparadas à tinta-controle). Boa aplicação a trincha, rolo e pistola sem escorrer.",
    "valores": [
     {
-     "parametro": "Viscosidade",
+     "parametro": "Viscosidade Stormer (200 rpm)",
      "valor": "70 a 90 KU",
      "item": "Tab. 3"
     },
     {
-     "parametro": "Massa por galão",
+     "parametro": "Massa por galão americano",
      "valor": "11,5 a 14,0 lb (1,4 a 1,7 kg/L)",
      "item": "Tab. 3"
     },
@@ -55,12 +101,23 @@
     {
      "parametro": "Secagem — ao toque / dura",
      "valor": "15 min / 1 h (valores na coluna 'mín.' da tabela)",
+     "item": "Tab. 3",
+     "nota": "a Tab. 3 põe 15 min e 1 h na coluna de mínimo"
+    },
+    {
+     "parametro": "Ponto de fulgor (Setaflash)",
+     "valor": "≥ 27 °C (80 °F)",
      "item": "Tab. 3"
     },
     {
-     "parametro": "Ponto de fulgor",
-     "valor": "≥ 80 °F (27 °C)",
-     "item": "Tab. 3"
+     "parametro": "Compatibilidade",
+     "valor": "1 volume de tinta + 1 de xileno, sem sinal de incompatibilidade",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "12 meses, recipiente cheio e fechado, 10 a 43 °C",
+     "item": "5.6"
     }
    ],
    "figuras": [
@@ -69,19 +126,19 @@
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Espessura: aplicar 38 µm secos sem escorrer. Névoa salina (ASTM B117): painéis de aço laminado a frio jateados com areia 20–40 mesh, primer a pistola com 76 µm secos (≈ 229 µm úmidos), secos uma semana a 21–27 °C, riscados e expostos inclinados 30° da vertical; desempenho igual ou melhor que a tinta de controle (silicocromato básico de chumbo, Tabela 4). Flexibilidade: painel dobrado sobre mandril sem trincar nem perder aderência. Exposição externa comparada ao controle.",
+   "item": "5.7–5.12, Tab. 4",
+   "texto": "Desempenho igual ou melhor que a tinta-controle da Tab. 4 (silicocromato básico de chumbo 30 %, barita, borracha clorada, resinas e plastificantes clorados, rícino hidrogenado, óleo de soja epoxidado, óxido de propileno, xileno e acetato de etilglicol). Espessura (5.8): aplicar 38 µm secos sem escorrer, média de ≥ 5 medidas. Névoa salina (5.9): painéis jateados SP 10 com areia 20–40 mesh, primer a pistola, uma semana a 21–27 °C, riscados (B117), em duplicata, inclinados na câmara, examinados a cada 96 h. Flexibilidade (5.10): painel de chapa bitola 20 limpo pelo método 2011 (proc. D e A), uma semana de secagem, dobrado sobre mandril sem trincar nem descolar. Exposição externa (5.11): perfil U de 6 in com 12 in de comprimento, a 45° voltado para o sul com as abas na horizontal, um cordão de solda de ≈ 3 in perto de uma ponta e um X riscado (traços de 4 in) perto da outra; após 60 dias, sem bolhas nem ferrugem na face e só pouca na solda e no risco. Imersão em água doce (5.12): painéis meio imersos em água destilada a 38 °C, metade com o acabamento escolhido, examinados a cada 24 h; 500 h só com leve descoloração.",
    "valores": [
     {
-     "parametro": "Painéis da névoa salina",
-     "valor": "3 in × 6 in × 1/8 in (8 × 16 × 0,3 cm)",
-     "item": "5.9",
+     "parametro": "Painéis da névoa salina e da imersão",
+     "valor": "3 in × 6 in × 1/8 in (8 × 16 × 0,3 cm), laminado a frio",
+     "item": "5.9; 5.12",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
     },
     {
-     "parametro": "Película no ensaio de névoa salina",
-     "valor": "76 µm (3,0 mils) seca ≈ 229 µm úmida",
-     "item": "5.9",
+     "parametro": "Película do primer nos ensaios 5.9–5.12",
+     "valor": "3,0 mils (76 µm) secos ≈ 9 mils (229 µm) úmidos",
+     "item": "5.9–5.12",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
     },
     {
@@ -91,10 +148,27 @@
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#angulo-painel"
     },
     {
-     "parametro": "Mandril do ensaio de dobramento",
-     "valor": "1 1/2 in (4 cm)",
+     "parametro": "Névoa salina — duração",
+     "valor": "500 h, exame a cada 96 h",
+     "item": "5.9"
+    },
+    {
+     "parametro": "Mandril do dobramento",
+     "valor": "1 1/2 in (4 cm); painel 3 in × 6 in bitola 20",
      "item": "5.10",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#mandril-diametro"
+    },
+    {
+     "parametro": "Exposição externa",
+     "valor": "45°, voltado para o sul, 60 dias",
+     "item": "5.11",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#angulo-exposicao"
+    },
+    {
+     "parametro": "Imersão em água destilada a 38 °C",
+     "valor": "500 h, metade do painel imersa",
+     "item": "5.12",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#imersao-profundidade"
     }
    ],
    "figuras": [
@@ -104,8 +178,13 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar e coar; diluir só com xileno ou o diluente indicado. Trincha, rolo ou pistola até a espessura especificada; a pistola deve ser ajustada para não pulverizar seco nem escorrer.",
+   "texto": "Remover umidade, óleo, graxa, sujeira e tinta solta; jato SP 6 ou decapagem SP 8 (imersão: SP 10 ou SP 8). Pintura velha íntegra e compatível pode ficar, retocando as falhas. Depois vem a Paint 18 e/ou a Paint 19; em meio mais severo, segunda demão de primer. Misturar bem (se preciso, separar o líquido, homogeneizar e devolver aos poucos) e coar. A trincha, em geral sem diluir. Pistola ajustada para não pulverizar seco e depositar película úmida; limpar o equipamento com xileno. Superfície seca; sem previsão de chuva, orvalho ou condensação antes de secar.",
    "valores": [
+    {
+     "parametro": "Diluição máxima para pistola",
+     "valor": "1 ½ pint por galão (190 mL/L) de xileno, ou mistura ≥ 80 % xileno + ≤ 20 % de alifático mais rápido",
+     "item": "6.3"
+    },
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "38 µm (1,5 mils)",
@@ -123,6 +202,22 @@
      "valor": "≥ 3 °C (5 °F)",
      "item": "6.3",
      "cota": "esquemas/pintura-condicoes-aplicacao.svg#margem-orvalho"
+    },
+    {
+     "parametro": "Temperatura mínima de aplicação (sem gelo nem geada)",
+     "valor": "−15 °C (5 °F)",
+     "item": "6.3",
+     "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"
+    },
+    {
+     "parametro": "Intervalo entre demãos (15–27 °C, UR 40–60 %)",
+     "valor": "≥ 3 h",
+     "item": "6.3"
+    },
+    {
+     "parametro": "Cura antes de imersão",
+     "valor": "≥ 48 h; 4 a 7 dias abaixo de 16 °C ou com UR acima de 60 %",
+     "item": "6.3"
     }
    ],
    "figuras": [
@@ -133,7 +228,7 @@
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém solventes de hidrocarboneto; pode não atender a regras de poluição do ar. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

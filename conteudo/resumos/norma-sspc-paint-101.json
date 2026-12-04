@@ -4,8 +4,8 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Tinta de alumínio em verniz alquídico: Tipo I lamelar (leafing) como acabamento; Tipo II não lamelar como intermediária, sobre primers anticorrosivos ou tintas oleorresinosas. Boa resistência em atmosferas rural, industrial e marinha e ótima para interiores. Não é para aço nu.",
+   "item": "1.1–1.3",
+   "texto": "Tinta de alumínio em verniz alquídico de óleo longo: Tipo I lamelar (leafing) como acabamento; Tipo II não lamelar como intermediária, que contrasta com o acabamento sem precisar de tingimento. Vai sobre primers anticorrosivos, sobre si mesma ou sobre outras tintas oleorresinosas. Boa resistência em atmosferas rural, industrial e marinha e ótima para interiores; zonas 1A e 1B. Não é para aço nu.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
@@ -13,13 +13,44 @@
   {
    "titulo": "Composição",
    "item": "2, 4, Tab. 1–2",
-   "texto": "Pasta de alumínio (TT-P-320 — lamelar no Tipo I) e verniz alquídico de mistura; pode ser fornecida em dois componentes (pasta e verniz misturados na obra). Sem breu.",
+   "texto": "Tipo I: kit de dois compartimentos, pasta de alumínio lamelar separada do verniz alquídico (misturados antes do uso). Tipo II: alumínio não lamelar, em geral em embalagem única. Sem breu; aditivos antipele, antissedimentação e molhantes aceitos.",
    "valores": [
+    {
+     "parametro": "Sólidos não voláteis por volume (pigmento + ligante)",
+     "valor": "≈ 40 %",
+     "item": "2.2"
+    },
     {
      "parametro": "Rendimento teórico a 38 µm (1,5 mil) secos",
      "valor": "430 ft²/gal (10,5 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Pigmento (pasta de alumínio) na tinta misturada",
+     "valor": "20,3 ± 0,5 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Veículo na tinta misturada",
+     "valor": "79,7 ± 0,5 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Sólidos do verniz alquídico (TT-R-266, tipo I, classe A) no veículo / aguarrás",
+     "valor": "≥ 50 % / ≤ 50 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Verniz alquídico — voláteis / não voláteis",
+     "valor": "≤ 50 % / ≥ 50 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Breu ou derivados",
+     "valor": "0 (proibido)",
+     "item": "Tab. 2; 4.2"
     }
    ],
    "figuras": [
@@ -28,8 +59,8 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Propriedades do verniz alquídico (Tabela 3) e da tinta; o Tipo II não pode apresentar mais que traços de lamelação.",
+   "item": "5.1–5.8, 5.12–5.17, Tab. 3–4",
+   "texto": "Verniz alquídico: Tab. 3 e 5.2–5.8 (odor normal, cor abaixo de 11 na escala Gardner 1933, película limpa, lisa e brilhante). Tinta: compatível com diluição, boa aplicação a trincha, pistola e boneca sem escorrer, sem gás nem espessamento no recipiente. Pasta de alumínio: flocos finos e polidos de alumínio comercialmente puro com lubrificante, sem cargas, sem líquido livre por sedimentação; ensaios pela ASTM D480 ou TT-P-320; aspecto pode ser comparado com amostra combinada.",
    "valores": [
     {
      "parametro": "Verniz — viscosidade Gardner (bolha)",
@@ -48,8 +79,58 @@
     },
     {
      "parametro": "Verniz — ponto de fulgor",
-     "valor": "≥ 86 °F (30 °C)",
+     "valor": "≥ 30 °C (86 °F)",
      "item": "Tab. 3"
+    },
+    {
+     "parametro": "Verniz — cor (escala Gardner 1933)",
+     "valor": "< 11",
+     "item": "5.3"
+    },
+    {
+     "parametro": "Compatibilidade",
+     "valor": "2 volumes de tinta misturada + 1 de aguarrás, sem sinal de incompatibilidade",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "6 meses, recipiente cheio e fechado, 10 a 43 °C, sem gás nem espessamento",
+     "item": "5.6"
+    },
+    {
+     "parametro": "Formação de pele (recipiente ¾ cheio, fechado)",
+     "valor": "nenhuma após 48 h",
+     "item": "5.7"
+    },
+    {
+     "parametro": "Pasta Tipo I (lamelar)",
+     "valor": "TT-P-320 tipo II classe B ou ASTM D962 tipo 2 classe B, com 4 % a 6 % retidos na peneira 325 mesh",
+     "item": "5.12"
+    },
+    {
+     "parametro": "Pasta Tipo II (não lamelar) — finura",
+     "valor": "equivalente ao grau padrão de revestimento interno (ASTM D962, tipo 4, classe B)",
+     "item": "5.13"
+    },
+    {
+     "parametro": "Pasta Tipo II — não voláteis a 105–110 °C",
+     "valor": "≥ 65 %",
+     "item": "Tab. 4"
+    },
+    {
+     "parametro": "Pasta Tipo II — lubrificantes graxos/oleosos / outras impurezas",
+     "valor": "≤ 3,0 % / ≤ 0,7 %",
+     "item": "Tab. 4"
+    },
+    {
+     "parametro": "Pasta Tipo II — retido na peneira 325 mesh",
+     "valor": "≤ 1,0 %",
+     "item": "Tab. 4"
+    },
+    {
+     "parametro": "Pasta Tipo II — lamelação",
+     "valor": "nenhuma (no máx. traço: 2 g de pasta + 25 mL de veículo de ensaio D480 em béquer de 250 mL)",
+     "item": "5.16; Tab. 4"
     }
    ],
    "figuras": [
@@ -58,9 +139,15 @@
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Flexibilidade: película dobrada sobre mandril após 17 h ao ar e 24 h em estufa a 102–107 °C. Água: imersão em água destilada por 24 h sem branquear, empolar nem perder aderência (leve perda de brilho admitida). Gasolina: imersão por 4 h.",
+   "item": "5.9–5.11",
+   "texto": "Flexibilidade (5.9): película do verniz dobrada sobre mandril, sem trincar, após 17 h ao ar e 24 h em estufa a 102–107 °C. Água (5.10): películas como em 5.9 resistem a 10 min em água fervente e a 24 h em água destilada; após 2 h secando, sem branquear, empolar nem perder aderência (leve perda de brilho admitida). Gasolina (5.11): tinta misturada seca 17 h ao ar + 24 h a 104 °C, painel imerso 4 h sem dano.",
    "valores": [
+    {
+     "parametro": "Espessura da película do verniz no ensaio",
+     "valor": "1,0 ± 0,2 mil (25 ± 5 µm)",
+     "item": "5.9",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
     {
      "parametro": "Mandril",
      "valor": "1/8 in (3 mm)",
@@ -71,6 +158,16 @@
      "parametro": "Cura antes do dobramento",
      "valor": "17 h ao ar + 24 h a 102–107 °C",
      "item": "5.9"
+    },
+    {
+     "parametro": "Água fervente / água destilada",
+     "valor": "10 min / 24 h; exame após 2 h de secagem",
+     "item": "5.10"
+    },
+    {
+     "parametro": "Gasolina",
+     "valor": "4 h de imersão após 17 h ao ar + 24 h a 104 °C",
+     "item": "5.11"
     }
    ],
    "figuras": [
@@ -80,13 +177,24 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar e devolver aos poucos) e coar. Diluir só com aguarrás, se preciso. Trincha ou pistola até a espessura especificada; superfície seca, acima do orvalho, ar acima de 4 °C; sem chuva nem risco de congelar. Se o fundo estiver danificado, limpar e retocar com primer anticorrosivo — estes acabamentos não vão sobre aço nu.",
+   "texto": "Remover óleo, graxa, poeira e tinta solta. Tipo I em dois componentes: fazer uma pasta lisa com pouco verniz e o alumínio e ir juntando o resto do verniz mexendo; coar e preparar só o que se usa num dia. Embalagem única: se o pigmento assentou, separar o líquido, homogeneizar e devolver aos poucos; coar. Diluir só com aguarrás ou terebintina (a trincha não precisa). Superfície seca; sem chuva nem risco de congelar. Se o fundo estiver danificado, limpar e retocar com primer anticorrosivo — estes acabamentos não vão sobre aço nu.",
    "valores": [
+    {
+     "parametro": "Proporção de mistura (Tipo I em dois componentes)",
+     "valor": "2 lb de pasta de alumínio por galão de verniz (1 kg por 4,2 L)",
+     "item": "6.3"
+    },
+    {
+     "parametro": "Diluição máxima para pistola",
+     "valor": "1 pint por galão, aguarrás ou terebintina",
+     "item": "6.3"
+    },
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "38 µm (1,5 mil)",
      "item": "6.3",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "a norma imprime 88 µm ao lado de 1,5 mil; o correto é 38 µm"
     },
     {
      "parametro": "Espessura úmida correspondente (aprox.)",

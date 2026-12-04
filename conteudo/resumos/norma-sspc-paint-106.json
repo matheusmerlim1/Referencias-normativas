@@ -4,8 +4,8 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Tinta pronta preta de copolímero vinílico cloreto-acetato, sobre wash primer (Paint 27) ou como intermediária ou acabamento sobre tinta vinílica — não para aço nu. Zonas 2C, 2D, 3A e 3B, em sistema sobre aço jateado SP 10 ou decapado SP 8.",
+   "item": "1.1–1.2",
+   "texto": "Tinta preta pronta de copolímero vinílico cloreto-acetato, intermediária ou acabamento sobre wash primer vinil-butiral (Paint 27) ou sobre tinta vinílica — adere mal ao aço nu. Zonas 2C (imersão em água doce), 2D (água salgada; wash primer recomendado), 3A e 3B (química ácida e neutra), em sistema sobre aço jateado SP 10 ou decapado SP 8. Não usar sobre tintas pouco resistentes a solvente (podem levantar). Feita para pistola a ar convencional.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
@@ -13,7 +13,7 @@
   {
    "titulo": "Composição",
    "item": "2, 4, Tab. 1–2",
-   "texto": "Negro de fumo em resinas vinílicas cloreto-acetato, plastificante e solventes cetônicos e aromáticos.",
+   "texto": "Negro de fumo em solução de resinas vinílicas plastificada (película durável e elástica); uma das resinas tem hidroxila, que dá aderência ao wash primer e a outras vinílicas. Solventes: metil-isobutil-cetona e tolueno; por pedido, parte da cetona pode ser trocada por solvente vinílico de alto ponto de ebulição (clima quente ou trincha).",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
@@ -24,7 +24,54 @@
      "parametro": "Rendimento teórico a 25 µm (1,0 mil) secos",
      "valor": "210 ft²/gal (5,1 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Pigmento (negro de fumo) na tinta",
+     "valor": "1,0 % a 1,5 % em massa",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Resina vinílica A / resina vinílica C / ftalato de dioctila, mín.",
+     "valor": "7,6 % / 7,6 % / 3,0 % da tinta",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Metil-isobutil-cetona / tolueno, máx.",
+     "valor": "40,9 % / 40,9 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Resina A (cloreto-acetato com hidroxila)",
+     "valor": "89,5–91,5 % cloreto de vinila, 5,3–7,0 % álcool vinílico, 2,0–5,5 % acetato de vinila; viscosidade inerente a 20 °C ≥ 0,5",
+     "item": "Tab. 1, nota 1"
+    },
+    {
+     "parametro": "Resina C (cloreto-acetato)",
+     "valor": "85–88 % cloreto de vinila, 12–15 % acetato de vinila; viscosidade inerente a 20 °C ≥ 0,48",
+     "item": "Tab. 1, nota 2"
+    },
+    {
+     "parametro": "Ftalato de dioctila — densidade relativa a 25 °C",
+     "valor": "0,980 a 0,986",
+     "item": "Tab. 1, nota 3",
+     "nota": "o índice de refração impresso (1,4830–1,6859) parece ter erro de impressão no limite superior"
+    },
+    {
+     "parametro": "Voláteis",
+     "valor": "78,0 % a 81,0 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Veículo não volátil (por diferença)",
+     "valor": "18,0 % a 20,5 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Água não combinada / partículas grossas na peneira 325 mesh",
+     "valor": "≤ 0,5 % / ≤ 0,25 %",
+     "item": "Tab. 2"
     }
    ],
    "figuras": [
@@ -33,16 +80,16 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Propriedades (Tabela 3); aderência às subcamadas; trabalhabilidade a pistola.",
+   "item": "5.1–5.7, Tab. 3",
+   "texto": "Viscosidade medida 48 h ou mais após a fabricação; odor normal, cor preta; boa aplicação a pistola sem escorrer; sem espessar, coalhar ou empedrar.",
    "valores": [
     {
-     "parametro": "Viscosidade",
+     "parametro": "Viscosidade Stormer (200 rpm)",
      "valor": "100 a 150 g (60 a 72 KU)",
      "item": "Tab. 3"
     },
     {
-     "parametro": "Massa por galão",
+     "parametro": "Massa por galão americano",
      "valor": "7,4 a 8,0 lb (890 a 962 g/L)",
      "item": "Tab. 3"
     },
@@ -53,9 +100,19 @@
      "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#hegman"
     },
     {
-     "parametro": "Secagem livre de pegajosidade",
-     "valor": "≤ 15 min",
+     "parametro": "Secagem (ASTM D1640)",
+     "valor": "sem pegajosidade ≤ 15 min; dura ≤ 30 min",
      "item": "Tab. 3"
+    },
+    {
+     "parametro": "Compatibilidade",
+     "valor": "2 volumes de tinta + 1 de diluente (85 % tolueno + 15 % MIBK), sem incompatibilidade",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "6 meses, recipiente cheio e fechado, 10 a 43 °C",
+     "item": "5.7"
     }
    ],
    "figuras": [
@@ -63,10 +120,43 @@
    ]
   },
   {
+   "titulo": "Ensaio de aderência",
+   "item": "5.5",
+   "texto": "Uma demão da tinta sobre painel com wash primer (MIL-P-15328 ou SSPC-Paint 27); após 24 h de secagem, ensaio de faca: deve mostrar boa aderência às camadas de baixo.",
+   "valores": [
+    {
+     "parametro": "Wash primer no painel (película seca)",
+     "valor": "0,5 mil (12,5 µm)",
+     "item": "5.5",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Tinta em ensaio (película seca)",
+     "valor": "1,0 mil (25 µm); faca após 24 h",
+     "item": "5.5",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    }
+   ],
+   "figuras": [
+    "esquemas/sspc-tinta-ensaios-pelicula.svg"
+   ]
+  },
+  {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Aplicar com pistola convencional depositando película úmida; trincha só em áreas pequenas. A diluição pode chegar a 25–33 % do volume conforme as condições. Superfície seca e acima de 2 °C, no mínimo 3 °C acima do orvalho; não pintar sob chuva.",
+   "texto": "Misturar bem. Diluir com solvente de no máximo 85 % de tolueno e 15 % de metil-isobutil ou metil-etil-cetona; a diluição depende do método e das condições. Pistola a ar convencional, depositando película úmida e sem pó seco (atomização ajustada); trincha só em áreas pequenas, carregada, rápida e sem repassar até secar. Superfície seca; não pintar fora sob chuva. Não é primer sobre aço nu.",
    "valores": [
+    {
+     "parametro": "Diluição",
+     "valor": "até 25 % a 33 % do volume da tinta",
+     "item": "6.3"
+    },
+    {
+     "parametro": "Distância do bico da pistola à superfície",
+     "valor": "≈ 6 in (≈ 15 cm)",
+     "item": "6.3",
+     "cota": "esquemas/sspc-pistola-pulverizacao.svg#distancia-pistola"
+    },
     {
      "parametro": "Espessura seca mínima por demão",
      "valor": "25 µm (1,0 mil)",
@@ -87,19 +177,20 @@
     },
     {
      "parametro": "Intervalo entre demãos / antes de imersão",
-     "valor": "≥ 1 h / ≥ 72 h (ventilação e clima alteram)",
+     "valor": "≥ 1 h / ≥ 72 h entre 16 e 27 °C (ventilação e clima alteram)",
      "item": "6.3"
     }
    ],
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg",
-    "esquemas/pintura-condicoes-aplicacao.svg"
+    "esquemas/pintura-condicoes-aplicacao.svg",
+    "esquemas/sspc-pistola-pulverizacao.svg"
    ]
   },
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém solventes de hidrocarboneto; pode não atender a regras de poluição do ar. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

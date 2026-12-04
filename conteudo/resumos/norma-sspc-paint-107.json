@@ -4,8 +4,8 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Demão intermediária alquídica de zarcão, óxido de ferro e cargas, com características anticorrosivas e boa resistência ao tempo antes do acabamento de campo. Zonas 1A e 1B; trincha ou pistola sobre primers anticorrosivos, sobre ela mesma ou outras oleorresinosas.",
+   "item": "1.1–1.3",
+   "texto": "Demão intermediária alquídica de zarcão, óxido de ferro e carga, com características anticorrosivas e boa resistência ao tempo antes do acabamento de campo. Zonas 1A e 1B; trincha ou pistola sobre primers anticorrosivos, sobre ela mesma ou outras oleorresinosas; se ficar exposta, receber acabamento logo. Também serve de acabamento ou de primer econômico sobre aço jateado (SP 6) ou decapado (SP 8).",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
@@ -13,12 +13,64 @@
   {
    "titulo": "Composição",
    "item": "2, 4, Tab. 1–2",
-   "texto": "Zarcão, óxido de ferro e cargas (silicato de magnésio) em veículo alquídico com aguarrás e secantes. Sem breu.",
+   "texto": "Zarcão, óxido de ferro vermelho ou marrom natural e silicato de magnésio em veículo alquídico (TT-R-266 tipo II) com aguarrás e secantes. Sem breu; aditivos antipele, antissedimentação e molhantes aceitos.",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
      "valor": "≈ 60 %",
      "item": "2.2"
+    },
+    {
+     "parametro": "Rendimento teórico a 37 µm (1,5 mil) secos",
+     "valor": "640 ft²/gal (15,7 m²/L)",
+     "item": "2.2",
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Pigmento na tinta",
+     "valor": "58,4 ± 2 % em massa (análise ≥ 56 %)",
+     "item": "Tab. 1; Tab. 2"
+    },
+    {
+     "parametro": "Zarcão (95 % Pb₃O₄) / óxido de ferro (85 % Fe₂O₃) / silicato de magnésio no pigmento",
+     "valor": "≥ 43 % / ≥ 23 % / ≤ 34 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Óxido de ferro natural — solúveis em água / retido na peneira 325 / umidade e voláteis / matéria orgânica",
+     "valor": "≤ 0,3 % / ≤ 0,1 % / ≤ 0,2 % / nenhuma",
+     "item": "Tab. 1, nota"
+    },
+    {
+     "parametro": "Veículo na tinta",
+     "valor": "41,6 ± 2 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Sólidos de resina alquídica / aguarrás no veículo",
+     "valor": "48,2 % a 53,2 % / 46,8 % a 51,8 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Voláteis",
+     "valor": "≤ 22 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Veículo não volátil (por diferença)",
+     "valor": "≥ 19 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Água não combinada / partículas grossas na peneira 325 mesh",
+     "valor": "≤ 1,0 % / ≤ 1,0 %",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Breu ou derivados",
+     "valor": "0 (proibido)",
+     "item": "Tab. 2; 4.2"
     }
    ],
    "figuras": [
@@ -27,16 +79,16 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Ensaios de lata, compatibilidade, trabalhabilidade e brilho fosco.",
+   "item": "5.1–5.7, 5.9, Tab. 3",
+   "texto": "Viscosidade medida 48 h ou mais após a fabricação; odor normal, cor típica da mistura zarcão/óxido de ferro; boa aplicação a trincha, pistola e boneca sem escorrer; brilho fosco (ASTM D523).",
    "valores": [
     {
-     "parametro": "Viscosidade",
+     "parametro": "Viscosidade Stormer (200 rpm)",
      "valor": "120 a 220 g (65 a 85 KU)",
      "item": "Tab. 3"
     },
     {
-     "parametro": "Massa por galão",
+     "parametro": "Massa por galão americano",
      "valor": "≥ 14,0 lb",
      "item": "Tab. 3"
     },
@@ -52,9 +104,30 @@
      "item": "Tab. 3"
     },
     {
-     "parametro": "Ponto de fulgor",
-     "valor": "≥ 100 °F (38 °C)",
+     "parametro": "Ponto de fulgor (Setaflash)",
+     "valor": "≥ 38 °C (100 °F)",
      "item": "Tab. 3"
+    },
+    {
+     "parametro": "Resistência ao escorrimento (sag)",
+     "valor": "≥ 6 mils (152 µm)",
+     "item": "Tab. 3",
+     "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#sag-entalhe"
+    },
+    {
+     "parametro": "Compatibilidade",
+     "valor": "2 volumes de tinta + 1 de aguarrás, sem sinal de incompatibilidade",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "6 meses, recipiente cheio e fechado, 10 a 43 °C",
+     "item": "5.6"
+    },
+    {
+     "parametro": "Formação de pele (recipiente ¾ cheio, fechado)",
+     "valor": "nenhuma após 48 h",
+     "item": "5.7"
     }
    ],
    "figuras": [
@@ -63,14 +136,19 @@
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Flexibilidade: dobra de 180° sobre mandril com aderência satisfatória.",
+   "item": "5.8",
+   "texto": "Flexibilidade: película preparada pelo método 6221 do Fed. Std. 141, curada 24 h a 93 °C, resfriada de repente a 0 °C e dobrada rapidamente 180° sobre mandril — sem trincas e com aderência satisfatória na dobra.",
    "valores": [
     {
      "parametro": "Mandril",
      "valor": "1/8 in (3 mm), dobra de 180°",
      "item": "5.8",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#mandril-diametro"
+    },
+    {
+     "parametro": "Cura e choque térmico antes do dobramento",
+     "valor": "24 h a 93 °C; resfriar a 0 °C",
+     "item": "5.8"
     }
    ],
    "figuras": [
@@ -80,13 +158,19 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar bem e coar; diluir só com aguarrás, se preciso. Trincha ou pistola até a espessura especificada sobre primer anticorrosivo, sobre ela mesma ou outra tinta oleorresinosa; superfície seca e limpa, acima do orvalho, ar acima de 4 °C, sem chuva nem risco de congelar. Fundo danificado: limpar e retocar com primer.",
+   "texto": "Intermediária sobre primer anticorrosivo, sobre ela mesma ou outra oleorresinosa; pode ser acabamento ou primer sobre aço decapado ou jateado. Remover óleo, graxa, poeira e tinta solta. Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar raspando o fundo e devolver aos poucos) e coar; diluir só com aguarrás (a trincha não precisa). Superfície seca; sem chuva nem risco de congelar.",
    "valores": [
+    {
+     "parametro": "Diluição máxima para pistola",
+     "valor": "1 pint por galão, só aguarrás",
+     "item": "6.3"
+    },
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "38 µm (1,5 mil)",
      "item": "6.3",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "a norma imprime 88 µm ao lado de 1,5 mil; o correto é 38 µm (2.2 usa 37 µm)"
     },
     {
      "parametro": "Espessura úmida correspondente (aprox.)",
@@ -120,7 +204,7 @@
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Contém zarcão (chumbo). Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém zarcão (chumbo), solvente de hidrocarboneto e secante de chumbo; pode não atender a regras de poluição do ar, e o manuseio e o descarte seguem a regulamentação de chumbo. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

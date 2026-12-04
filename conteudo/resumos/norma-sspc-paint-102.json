@@ -4,8 +4,8 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Acabamento alquídico preto de alto brilho, com boa resistência em atmosferas rural, industrial e marinha e ótimo uso geral em interiores. Zonas 1A e 1B; trincha ou pistola sobre primers anticorrosivos.",
+   "item": "1.1–1.2",
+   "texto": "Acabamento alquídico preto de alto brilho, com boa resistência em atmosferas rural, industrial e marinha e ótimo uso geral em interiores. Zonas 1A e 1B; trincha ou pistola sobre primers anticorrosivos, sobre si mesma ou sobre outras tintas oleorresinosas, como intermediária ou acabamento.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
@@ -13,7 +13,7 @@
   {
    "titulo": "Composição",
    "item": "2, 4, Tab. 1–2",
-   "texto": "Negro de fumo e cargas em veículo alquídico (que dá a resistência ao tempo); aguarrás e secantes.",
+   "texto": "Negro de fumo em veículo alquídico (que dá a resistência ao tempo), aguarrás e secantes. Sem breu; aditivos antipele, antissedimentação e molhantes aceitos.",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
@@ -24,7 +24,50 @@
      "parametro": "Rendimento teórico a 38 µm (1,5 mil) secos",
      "valor": "395 ft²/gal (9,7 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Pigmento (negro de fumo, ASTM D561) na tinta",
+     "valor": "5,5 ± 0,5 % em massa (análise: 5,0 % a 6,0 %)",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Veículo na tinta",
+     "valor": "94,5 ± 0,5 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Sólidos de resina alquídica no veículo / aguarrás",
+     "valor": "≥ 42 % / ≤ 58 %",
+     "item": "Tab. 1",
+     "nota": "a Tab. 1 cita TT-R-226; a lista de referências traz TT-R-266 (resina alquídica)"
+    },
+    {
+     "parametro": "Voláteis",
+     "valor": "≤ 5,0 % em massa",
+     "item": "Tab. 2",
+     "nota": "assim impresso na Tab. 2, incoerente com ~53 % de aguarrás da composição típica da Tab. 1"
+    },
+    {
+     "parametro": "Veículo não volátil (por diferença)",
+     "valor": "≥ 40,0 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Água não combinada",
+     "valor": "≤ 1,0 %",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Partículas grossas e peles retidas na peneira 325 mesh",
+     "valor": "≤ 0,5 %",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Breu ou derivados",
+     "valor": "0 (proibido)",
+     "item": "Tab. 2; 4.2"
     }
    ],
    "figuras": [
@@ -33,16 +76,16 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Ensaios de lata, compatibilidade, trabalhabilidade e brilho alto (ASTM D523).",
+   "item": "5.1–5.7, 5.9, Tab. 3",
+   "texto": "Viscosidade medida 48 h ou mais após a fabricação; odor normal e cor típica de negro de fumo; boa aplicação a trincha, pistola e boneca sem escorrer; brilho alto (ASTM D523).",
    "valores": [
     {
-     "parametro": "Viscosidade",
+     "parametro": "Viscosidade Stormer (200 rpm)",
      "valor": "120 a 180 g (65 a 78 KU)",
      "item": "Tab. 3"
     },
     {
-     "parametro": "Massa por galão",
+     "parametro": "Massa por galão americano",
      "valor": "≥ 7,6 lb (914 g/L)",
      "item": "Tab. 3"
     },
@@ -52,9 +95,30 @@
      "item": "Tab. 3"
     },
     {
-     "parametro": "Ponto de fulgor",
-     "valor": "≥ 100 °F (38 °C)",
+     "parametro": "Ponto de fulgor (Setaflash)",
+     "valor": "≥ 38 °C (100 °F)",
      "item": "Tab. 3"
+    },
+    {
+     "parametro": "Resistência ao escorrimento (sag)",
+     "valor": "≥ 6 mils (152 µm)",
+     "item": "Tab. 3",
+     "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#sag-entalhe"
+    },
+    {
+     "parametro": "Compatibilidade",
+     "valor": "2 volumes de tinta + 1 de aguarrás, sem sinal de incompatibilidade",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "6 meses, recipiente cheio e fechado, 10 a 43 °C",
+     "item": "5.6"
+    },
+    {
+     "parametro": "Formação de pele (recipiente ¾ cheio, fechado)",
+     "valor": "nenhuma após 48 h",
+     "item": "5.7"
     }
    ],
    "figuras": [
@@ -63,14 +127,19 @@
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Flexibilidade: painel dobrado 180° sobre mandril, com boa aderência na dobra.",
+   "item": "5.8",
+   "texto": "Flexibilidade: painel preparado pelo método 6221 do Fed. Std. 141, curado 24 h em estufa a 93 °C, resfriado de repente a 0 °C e dobrado rapidamente 180° sobre mandril — sem trincas e com boa aderência na dobra.",
    "valores": [
     {
      "parametro": "Mandril",
      "valor": "1/8 in (3 mm), dobra de 180°",
      "item": "5.8",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#mandril-diametro"
+    },
+    {
+     "parametro": "Cura e choque térmico antes do dobramento",
+     "valor": "24 h a 93 °C; resfriar a 0 °C",
+     "item": "5.8"
     }
    ],
    "figuras": [
@@ -80,8 +149,13 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar e devolver aos poucos) e coar. Diluir só com aguarrás, se preciso. Trincha ou pistola até a espessura especificada; superfície seca, acima do orvalho, ar acima de 4 °C; sem chuva nem risco de congelar. Se o fundo estiver danificado, limpar e retocar com primer anticorrosivo — estes acabamentos não vão sobre aço nu.",
+   "texto": "Remover óleo, graxa, poeira e tinta solta. Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar raspando o fundo e devolver aos poucos) e coar. Diluir só com aguarrás (a trincha não precisa). Superfície seca; sem chuva nem risco de congelar. Se o fundo estiver danificado, limpar e retocar com primer anticorrosivo — este acabamento não vai sobre aço nu.",
    "valores": [
+    {
+     "parametro": "Diluição máxima para pistola",
+     "valor": "1 pint por galão, só aguarrás",
+     "item": "6.3"
+    },
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "38 µm (1,5 mil)",
@@ -120,7 +194,7 @@
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém solvente de hidrocarboneto e secante de chumbo; pode não atender a regras de poluição do ar. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

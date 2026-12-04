@@ -4,16 +4,16 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Pré-tratamento (wash primer) bicomponente de vinil-butiral com cromato básico de zinco e ácido fosfórico, aplicado em película muito fina sobre aço limpo para melhorar a aderência de sistemas vinílicos e outros; deve receber a demão de primer antes da exposição, de preferência em 24 h.",
+   "item": "1.1–1.2, 9.2–9.4",
+   "texto": "Pré-tratamento (wash primer) bicomponente de vinil-butiral com cromato básico de zinco para aço estrutural antes da pintura. Uso principal: aço limpo, sem ferrugem e carepa, ou galvanizado limpo por SSPC-SP 1; quando especificado, aço com levíssima ferrugem. Trincha ou pistola (SSPC-PA 1). Notas (não obrigatórias): exige aço seco e sem carepa — não funciona sobre aço fosfatizado, tinta ou óleos, e sobre carepa pode ajudar a soltá-la; serve para ancorar tintas convencionais em galvanizado ou inox (limpar com solvente antes; adere mal a alguns protetores contra ferrugem branca); quase todas as tintas aderem sobre ele, exceto certos vinílicos e lacas, que podem pedir demão de ligação — tintas com álcool ou cetona aderem melhor. Contém cromato.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Componente de resina (vinil-butiral, cromato básico de zinco, solventes alcoólicos) e diluente ácido (ácido fosfórico em álcool), misturados na proporção indicada.",
+   "item": "2, 4",
+   "texto": "Pré-tratamento que reage com o metal e ao mesmo tempo forma película vinílica com pigmento inibidor. Base: solução alcoólica de polivinil-butiral pigmentada com cromato básico de zinco. Diluente: solução alcoólica de ácido fosfórico, que reage com a resina, o pigmento e o aço. Ingredientes, proporções e análise seguem a MIL-P-15328 (hoje DOD-P-15328).",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
@@ -22,9 +22,10 @@
     },
     {
      "parametro": "Rendimento teórico a 13 µm (0,5 mil) secos",
-     "valor": "320 ft²/gal",
+     "valor": "320 ft²/gal (7,9 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
     }
    ],
    "figuras": [
@@ -33,8 +34,8 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Propriedades do componente de resina, do diluente ácido e da mistura conforme as tabelas da norma.",
+   "item": "5.1",
+   "texto": "A norma não fixa tabela própria de propriedades: a tinta deve atender à especificação federal MIL-P-15328 (DOD-P-15328), \"Primer (Wash) Pretreatment\".",
    "figuras": [
     "esquemas/sspc-tinta-ensaios-liquida.svg"
    ]
@@ -42,8 +43,29 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar o diluente ácido ao componente de resina pouco antes de usar e aplicar dentro da vida útil. Película muito fina — não exceder. Recobrir com o primer antes da exposição, de preferência em até 24 h.",
+   "texto": "Misturar a base primeiro (quebrar o pigmento assentado com pá de madeira ou misturador até ficar uniforme) e então juntar o diluente devagar, sob agitação constante. Não separar o líquido para misturar o diluente ao pigmento assentado — mistura mal feita pode gelificar. Coar. Pistola é o método preferido; trincha (limpa e seca, ou molhada em solvente alcoólico) quando a superfície é áspera ou mal preparada, ou se especificada. A pistola deve depositar película molhada: se pulverizar seco, aproximar a pistola; se já estiver perto, baixar a pressão de atomização, subir a do líquido ou diluir. Diluente: isopropanol 99 %, n-butanol ou etanol desnaturado; limpar o equipamento com etanol ou isopropanol. Na espessura indicada o metal aparece por baixo (cor irregular) — é normal; não tentar cobrir. Em retoque, cobrir só pontos sem tinta velha (pequena sobreposição tolera-se se aderir e não levantar a tinta antiga). Superfície levemente úmida admite pintura se o diluente tiver n-butanol suficiente; muita umidade faz a resina gelificar ou a película ficar branca, frágil e sem aderência. Não é primer de oficina.",
    "valores": [
+    {
+     "parametro": "Proporção de mistura",
+     "valor": "4 volumes de base : 1 volume de diluente ácido",
+     "item": "6.3"
+    },
+    {
+     "parametro": "Vida útil da mistura",
+     "valor": "aplicar em 6 a 8 h; descartar após 8 h",
+     "item": "6.3"
+    },
+    {
+     "parametro": "Distância da pistola (referência para ajuste)",
+     "valor": "≈ 6 in (15 cm) da superfície",
+     "item": "6.3",
+     "cota": "esquemas/sspc-pistola-pulverizacao.svg#distancia-pistola"
+    },
+    {
+     "parametro": "Diluição para aplicação uniforme",
+     "valor": "em geral ≥ 25 %",
+     "item": "6.3"
+    },
     {
      "parametro": "Espessura seca",
      "valor": "8 a 13 µm (0,3 a 0,5 mil) — não exceder",
@@ -60,17 +82,23 @@
      "parametro": "Recobrimento com primer",
      "valor": "antes da exposição, de preferência em até 24 h",
      "item": "6.3"
+    },
+    {
+     "parametro": "Demão seguinte",
+     "valor": "assim que o wash primer secar, em geral 0,5 a 4 h depois (salvo autorização do inspetor)",
+     "item": "6.3"
     }
    ],
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg",
-    "esquemas/pintura-condicoes-aplicacao.svg"
+    "esquemas/pintura-condicoes-aplicacao.svg",
+    "esquemas/sspc-pistola-pulverizacao.svg"
    ]
   },
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Contém cromato de zinco, solventes e ácido fosfórico. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém cromato de zinco, solvente de hidrocarboneto e ácido fosfórico; pode não atender a regras de poluição do ar. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

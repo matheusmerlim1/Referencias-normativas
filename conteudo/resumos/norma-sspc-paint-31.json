@@ -4,27 +4,44 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Primer alquídico (ou copolímero alquídico) monocomponente, secagem ao ar, diluível em água por solubilidade iônica da resina, para aço preparado, aplicado a trincha, pistola ou rolo e depois recoberto. Classificado por nível de desempenho (1 = acelerado; 2 = cerca de exposição — padrão) e classe de VOC; para atmosferas até frequentemente molhadas por água salgada, sem imersão.",
+   "item": "1, 2.3, 12.1",
+   "texto": "Primer alquídico (ou alquídico modificado) monocomponente, pronto para uso, secagem ao ar, diluível em água, para aço jateado — primeira demão de um sistema base água de uma ou duas demãos deste primer e uma ou duas de acabamento base água. Zonas 1A, 1B, 2A e 2B (molhado com frequência por água doce ou salgada, sem imersão). Trincha, pistola ou rolo sobre aço SSPC-SP 6; primer de oficina, campo, manutenção ou intermediária (SSPC-PA 1); se ficar ao tempo, recobrir logo. Não abrange primers de látex (ver SSPC-PS 24.00). Classificado por nível de desempenho (1 = laboratório, seção 5; 2 = laboratório + cerca de exposição, seção 6 — padrão) e por classe de VOC (padrão: classe 5).",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Resinas alquídicas ou copolímeros alquídicos solubilizados ionicamente e pigmentos adequados; o fabricante escolhe os materiais.",
+   "item": "2.1–2.2, 4, 12.2–12.3",
+   "texto": "Veículo monocomponente de secagem ambiente, tornado diluível em água pela solubilidade iônica da resina, com pigmentos adequados. Polímeros: alquídicos e copolímeros alquídicos; látex excluído (ésteres de epóxi diluíveis em água também podem atender — nota 12.2). O principal volátil, em massa, é a água, mas pode haver compostos orgânicos voláteis. O fabricante escolhe materiais e processo (boa prática comercial). VOC por EPA Método 24 (padrão), ASTM D3960 ou outro aprovado; informar como fornecido e como aplicado. Informar também sólidos por volume e rendimento teórico (nota 12.7).",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
+   ],
+   "valores": [
+    {
+     "parametro": "Classes de VOC",
+     "valor": "3 ≤ 250 g/L (2,1 lb/gal); 4 ≤ 340 g/L (2,8 lb/gal); 5 ≤ 420 g/L (3,5 lb/gal); padrão classe 5",
+     "item": "2.2"
+    },
+    {
+     "parametro": "Outras classes de VOC da SSPC (nota)",
+     "valor": "1 ≤ 60 g/L (0,5 lb/gal); 2 ≤ 120 g/L (1,0 lb/gal); 6 sem limite",
+     "item": "12.3"
+    },
+    {
+     "parametro": "Chumbo ou cromato na película seca",
+     "valor": "≤ 0,06 % em massa",
+     "item": "4.3"
+    }
    ]
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Propriedades (Tabela 1) e ensaios de aplicação em superfície vertical, estabilidade, gelo-degelo (3 ciclos D2243), mancha d'água (4 h, D1308, sem bolhas; recupera em 24 h), resistência a microrganismos (D2574) e repintura a 24 e 48 h sem levantar.",
+   "item": "5.2–5.8, Tab. 1",
+   "texto": "Resistência a micro-organismos na lata (ASTM D2574). Aplicação em laboratório (5.3): em aço liso vertical, a trincha, pistola ou rolo, secando sem corrente de ar e sem sol direto, ar a 21–25 °C e UR 50 ± 5 % — sem escorrimento, descaimento, estrias, sobreposições, poros, olhos de peixe ou crateras; repintura a 24 h e a 48 h sem arrastar, enrolar nem levantar o primer, lisa e uniforme 24 h depois. Lata (5.4): sem pele nem assentamento duro, sem corrosão interna, fácil de homogeneizar à mão, pouca espuma, sem grumos. Depois dos ensaios de gelo-degelo, embalagem e estabilidade mecânica, o primer ainda tem de passar em 5.3 e 5.4. Mancha d'água (5.8, ASTM D1308): amolecer é aceito, mas não pode empolar e tem de recuperar em 24 h (perder no máximo um grau de dureza a lápis D3363). Tempo de secagem para manuseio em aplicação de oficina: consultar o fabricante (nota 12.9).",
    "valores": [
     {
-     "parametro": "Viscosidade",
+     "parametro": "Viscosidade Stormer (200 rpm)",
      "valor": "165 a 700 g (75 a 125 KU)",
      "item": "Tab. 1"
     },
@@ -41,35 +58,58 @@
     },
     {
      "parametro": "Resistência ao escorrimento (50 ± 5 % UR)",
-     "valor": "≥ 6 mils úmidos",
+     "valor": "≥ 6 mils (152 µm) úmidos, a UR 50 ± 5 % (ASTM D4400)",
      "item": "Tab. 1",
      "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#sag-entalhe"
     },
     {
      "parametro": "Aplicação sem escorrer em parede vertical",
-     "valor": "≥ 100 µm (4 mils) úmidos; demão com ≥ 38 µm (1,5 mil) seca",
+     "valor": "≥ 4 mils (100 µm) úmidos (ASTM D1212); uma demão com ≥ 1,5 mil (38 µm) seca",
      "item": "5.3",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
     },
     {
+     "parametro": "Gelo-degelo (ASTM D2243)",
+     "valor": "3 ciclos sem gelificar, engrossar demais, coagular nem empelotar; viscosidade varia ≤ 15 KU",
+     "item": "5.5"
+    },
+    {
+     "parametro": "Estabilidade da embalagem (ASTM D1849)",
+     "valor": "1 mês a 51–53 °C; viscosidade varia ≤ 10 KU; pincelada sem grãos, grumos nem estrias",
+     "item": "5.6"
+    },
+    {
+     "parametro": "Estabilidade mecânica",
+     "valor": "lata de 1 quart ¾ cheia rolando 168 h a 120–170 rpm; sem separar, coagular nem espumar demais; viscosidade varia ≤ 15 KU",
+     "item": "5.7"
+    },
+    {
+     "parametro": "Painel do ensaio de mancha d'água",
+     "valor": "4 in × 8 in (100 × 200 mm), laminado a frio (ASTM D609 tipo 2), uma demão por extensor",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+    },
+    {
      "parametro": "Película do ensaio de mancha d'água",
-     "valor": "50 ± 13 µm (2,0 ± 0,5 mils) seca",
-     "item": "5",
+     "valor": "2,0 ± 0,5 mils (50 ± 13 µm) seca; 24 h a 21–25 °C e UR 50 ± 5 %; 4 h de mancha d'água",
+     "item": "5.8",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-liquida.svg"
+    "esquemas/sspc-tinta-ensaios-liquida.svg",
+    "esquemas/sspc-tinta-pelicula-umida-seca.svg",
+    "esquemas/sspc-tinta-ensaios-pelicula.svg"
    ]
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Névoa salina e umidade: seis painéis de aço laminado a quente (ASTM A569) jateados SP 5, metade com uma demão e metade com duas (48 h entre elas), avaliados quanto a bolhas e ferrugem. Flexibilidade em mandril sem trinca visível a olho nu. Nível 2: cerca de exposição.",
+   "item": "5.9–5.12, 6, 12.6",
+   "texto": "Névoa salina e umidade (5.9): seis painéis jateados SP 5 (perfil pela D4417), todos com uma demão; quatro recebem a segunda demão após 48 h; mais 14 dias de secagem, bordas e verso selados. Duas de uma demão e duas de duas demãos são riscadas (D1654) e vão à névoa salina (B117); depois, avaliam-se bolhas (D714), remove-se a película com espátula ou lâmina e avaliam-se corrosão e avanço no risco (D1654; pode-se preservar com verniz incolor). As duas restantes de duas demãos vão à câmara Cleveland (D2247). Ferrugem precoce (5.11): dois painéis jateados SP 5, trincha, painéis e tinta 30 min a 9–11 °C e UR 75–80 %, cura de 16 h nessa condição; depois, sobre uma calha com água fria, cobertos com gaze sempre molhada — nenhuma ferrugem precoce em 24 h. Flexibilidade (5.12, D522 método B): faixa de película em chapa nova laminada a frio bitola 22 (D609 tipo 1), limpa com nafta alifática + éter monometílico de propilenoglicol; 24 h a 21–25 °C, 4 dias a 37–39 °C, 2 h a 21–25 °C; dobra no mandril — nenhuma trinca a olho nu. Cerca (6): três painéis de duas demãos como em 5.9.1, riscados como em 5.9.2, expostos junto com painéis de controle de alquídico base solvente SSPC-Paint 25; outros critérios do ambiente (corrosão do aço ou zinco nu pela G92, temperatura média) se combinados. Nota 12.6: lote de 250 m do LaQue Center (Kure Beach, NC) e os locais de Neville Island e da coqueria em Pittsburgh (corrosão do aço nu 1–3 mils/ano, 25–76 µm/ano) servem.",
    "valores": [
     {
      "parametro": "Painéis",
-     "valor": "4 in × 8 in × 1/8 in (100 × 200 × 3,2 mm)",
+     "valor": "4 in × 8 in × 1/8 in (100 × 200 × 3,2 mm), aço laminado a quente ASTM A569",
      "item": "5.9.1",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
     },
@@ -81,49 +121,124 @@
     },
     {
      "parametro": "Uma demão / duas demãos",
-     "valor": "50 ± 13 µm / 90 ± 13 µm (3,5 ± 0,5 mils) secos",
+     "valor": "2,0 ± 0,5 mils (50 ± 13 µm) / 3,5 ± 0,5 mils (90 ± 13 µm) secos; 48 h entre demãos + 14 dias",
      "item": "5.9.1",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
     },
     {
+     "parametro": "Risco vertical",
+     "valor": "1/2 in (13 mm)",
+     "item": "5.9.2",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco",
+     "nota": "a norma imprime \"5 inch (13 mm)\"; 13 mm corresponde a 1/2 in"
+    },
+    {
+     "parametro": "Névoa salina — uma demão",
+     "valor": "240 h; corrosão ≥ 8, risco ≥ 7, bolhas 2F ou melhor",
+     "item": "5.9.3"
+    },
+    {
+     "parametro": "Névoa salina — duas demãos",
+     "valor": "500 h; corrosão ≥ 8, risco ≥ 7, bolhas 2F ou melhor",
+     "item": "5.9.3"
+    },
+    {
+     "parametro": "Umidade (Cleveland, ASTM D2247) — duas demãos",
+     "valor": "96 h; corrosão ≥ 8, bolhas 2F ou melhor",
+     "item": "5.9.4"
+    },
+    {
+     "parametro": "Aderência por corte em grade (D3359 B)",
+     "valor": "≥ 4B",
+     "item": "5.10"
+    },
+    {
+     "parametro": "Painéis do ensaio de ferrugem precoce",
+     "valor": "4 in × 8 in × 1/8 in (100 × 200 × 3,2 mm), jateados SP 5",
+     "item": "5.11.1",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+    },
+    {
+     "parametro": "Película do ensaio de ferrugem precoce",
+     "valor": "1,5 ± 0,5 mil (38 ± 13 µm) seca, a trincha",
+     "item": "5.11.1",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Montagem sobre a calha",
+     "valor": "painéis voltados para cima ≈ 1/2 in (13 mm) acima de 1 in (25 mm) de água a 9–11 °C",
+     "item": "5.11.2",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#imersao-profundidade"
+    },
+    {
+     "parametro": "Faixa do ensaio de flexibilidade",
+     "valor": "2 in (50 mm) de largura, 2,0 ± 0,5 mils (50 ± 13 µm) seca",
+     "item": "5.12",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+    },
+    {
      "parametro": "Mandril",
      "valor": "1/4 in (6,4 mm)",
-     "item": "5",
+     "item": "5.12",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#mandril-diametro"
+    },
+    {
+     "parametro": "Exposição em cerca (nível 2)",
+     "valor": "≥ 18 meses em local industrial ou marinho com precipitação média ≥ 25 in/ano (625 mm/ano); 3 painéis de duas demãos (3,5 ± 0,5 mils)",
+     "item": "6.2–6.3",
+     "nota": "a norma converte 25 in como 625 mm; a Paint 28 usa 635 mm"
+    },
+    {
+     "parametro": "Critério da cerca",
+     "valor": "ferrugem grau ≥ 8 (SSPC-Vis 2/D610); solapamento no risco ≤ 1/16 in (0,8 mm)",
+     "item": "6.3",
+     "cota": "esquemas/sspc-ensaio-campo-atmosferico.svg#corrosao-risco",
+     "nota": "a norma imprime 1/16 in com 0,8 mm (1/16 in = 1,6 mm; 0,8 mm = 1/32 in)"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-pelicula.svg"
+    "esquemas/sspc-tinta-ensaios-pelicula.svg",
+    "esquemas/sspc-jato-graus-limpeza.svg",
+    "esquemas/sspc-ensaio-campo-atmosferico.svg"
    ]
   },
   {
    "titulo": "Instruções de uso (aplicação)",
-   "item": "6.3",
-   "texto": "Misturar bem; diluir só com água deionizada ou potável (pistola: até 1/2 pint por galão). Aplicar a trincha, pistola ou rolo; se ficar exposto ao tempo, recobrir logo.",
+   "item": "8.3, 12.8",
+   "texto": "O fabricante fornece as instruções; na falta, valem as da nota 12.8: primer sobre aço jateado em exposição atmosférica, primeira demão de sistema base água (duas deste primer + uma ou duas de acabamento base água); serve sobre pintura antiga se a compatibilidade for comprovada. Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar raspando o fundo e devolver aos poucos) e coar. Diluir só se preciso, só com água deionizada ou potável (trincha dispensa). Pistola, trincha ou rolo, de preferência cruzando passadas (pistola nivela melhor). As condições do ar na aplicação são decisivas; seguir o fabricante quanto a umidade e ponto de orvalho. Manter longe do congelamento (rótulo).",
    "valores": [
+    {
+     "parametro": "Diluição máxima para pistola",
+     "valor": "½ pint de água por galão (≈ 60 mL/L)",
+     "item": "12.8.3"
+    },
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "38 µm (1,5 mil)",
-     "item": "6.3",
+     "item": "12.8.4",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
     },
     {
      "parametro": "Espessura úmida correspondente (aprox.)",
      "valor": "≈ 150 µm (6 mils)",
-     "item": "6.3",
+     "item": "12.8.4",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
     },
     {
-     "parametro": "Aço acima do ponto de orvalho",
-     "valor": "≥ 3 °C (5 °F)",
-     "item": "6.3",
-     "cota": "esquemas/pintura-condicoes-aplicacao.svg#margem-orvalho"
+     "parametro": "Temperatura de aplicação",
+     "valor": "4 °C a 49 °C (40 °F a 120 °F)",
+     "item": "12.8.5",
+     "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"
     },
     {
-     "parametro": "Temperatura do ar",
-     "valor": "acima de 4 °C (40 °F)",
-     "item": "6.3",
-     "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"
+     "parametro": "Armazenagem",
+     "valor": "ideal 4 °C a 24 °C; nunca acima de 49 °C nem gelo-degelo repetido (a validade cai muito acima de 49 °C)",
+     "item": "12.8.6"
+    },
+    {
+     "parametro": "Secagem antes de repintar",
+     "valor": "≥ 24 h em tempo bom",
+     "item": "12.8.7"
     }
    ],
    "figuras": [
@@ -132,9 +247,26 @@
    ]
   },
   {
-   "titulo": "Inspeção e segurança",
-   "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "titulo": "Controle de lote, inspeção e segurança",
+   "item": "7, 9–10",
+   "texto": "Controle de lote (7): o fabricante registra dados de cada lote para atestar que equivale ao primer qualificado; cor conforme o pedido. Inspeção pelo comprador; amostras dos ingredientes sob pedido; amostragem pela ASTM D3925; FISPQ (MSDS) obrigatória. Segurança: tintas base água também podem ter ingredientes inflamáveis ou perigosos — seguir legislação, fabricante e SSPC-PA Guide 3 (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição, EPI sempre). Pode não atender a todas as regras de VOC.",
+   "valores": [
+    {
+     "parametro": "Viscosidade (lote × qualificado)",
+     "valor": "± 5 KU",
+     "item": "7.4"
+    },
+    {
+     "parametro": "Massa específica (lote × qualificado)",
+     "valor": "± 0,4 lb/gal (50 g/L)",
+     "item": "7.5"
+    },
+    {
+     "parametro": "Sólidos em massa (lote × qualificado)",
+     "valor": "± 2 pontos percentuais",
+     "item": "7.6"
+    }
+   ]
   }
  ]
 }

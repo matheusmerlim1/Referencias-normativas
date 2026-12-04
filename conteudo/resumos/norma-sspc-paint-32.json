@@ -4,16 +4,16 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Emulsão de alcatrão de hulha (com cargas, em água) usada como acabamento sobre revestimentos de alcatrão aplicados a quente ou a frio, protegendo-os da oxidação e da radiação UV na zona 1B. Não amolece, não descola nem delamina quando molhada intermitentemente por água do mar ou doce.",
+   "item": "1, 5.1",
+   "texto": "Revestimento de emulsão de alcatrão de hulha, espesso, aplicado a frio, usado como acabamento protetor contra a oxidação e o UV sobre revestimentos betuminosos (aplicados a quente ou a frio) na zona 1B; também, sobre primers adequados, como proteção de estruturas de aço acima do solo em atmosfera industrial — inclusive zonas 3A, 3B e 3C quando a cor não importa. Requisitos gerais (5.1): homogêneo (separação moderada de água, que se reincorpora mexendo, sem empedrar o fundo); fácil de aplicar sobre betume seco; não escorre na vertical nem flui depois de seco a qualquer temperatura; sem odor forte; sobre betume seco, não amolece, não descola nem delamina quando molhado intermitentemente por água do mar ou doce.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Alcatrão de hulha de destilação destrutiva do carvão em fornos acima de 700 °C (hidrocarbonetos aromáticos condensados), emulsionado em água com cargas minerais.",
+   "item": "2, 4, Tab. 1",
+   "texto": "Emulsão em água de alcatrão de hulha de coqueria, com cargas minerais, de consistência própria para trincha ou pistola. O alcatrão vem da destilação do alcatrão bruto de alta temperatura, obtido na destilação destrutiva do carvão em fornos de câmara acima de 700 °C (1 292 °F), e é composto sobretudo de hidrocarbonetos aromáticos de anéis condensados (três ou mais). Sem asfalto e sem amianto.",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
@@ -24,22 +24,28 @@
      "parametro": "Rendimento teórico a 380 µm (15 mils) secos",
      "valor": "42 ft²/gal (1,0 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
     },
     {
      "parametro": "Resíduo por evaporação",
-     "valor": "≥ 45 % em massa",
+     "valor": "≥ 45 % em massa (ASTM D2939)",
      "item": "Tab. 1"
     },
     {
      "parametro": "Cinzas do resíduo",
-     "valor": "25 % a 40 %",
+     "valor": "25 % a 40 % em massa (ASTM D2939)",
      "item": "Tab. 1"
     },
     {
      "parametro": "Água",
-     "valor": "≤ 50 %",
+     "valor": "≤ 50 % em massa (ASTM D95, amostra de 16–18 g, xileno industrial)",
      "item": "Tab. 1"
+    },
+    {
+     "parametro": "Classe de VOC",
+     "valor": "classe 1: ≤ 60 g/L (0,5 lb/gal), pelo EPA Método 24 salvo outro indicado",
+     "item": "2.3"
     }
    ],
    "figuras": [
@@ -48,35 +54,67 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Estabilidade (a água separada se reincorpora sem endurecer o fundo), escorrimento em película espessa, absorção de água, resistência a óleo e intemperismo acelerado.",
+   "item": "5.1, 5.3, Tab. 1",
+   "texto": "Propriedades medidas na atmosfera-padrão da ASTM D3924, salvo indicação. Escorrimento (5.3): placa de aço jateada SP 5 suspensa na vertical logo após a aplicação, por 24 h — sem escorrimento nem fluxo apreciável enquanto úmida.",
    "valores": [
     {
+     "parametro": "Placa do ensaio de escorrimento",
+     "valor": "12 in × 12 in × 1/8 in (300 × 300 × 3 mm), aço doce jateado SP 5",
+     "item": "5.3",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-altura",
+     "nota": "a norma imprime \"300 × 399 × 3 mm\"; 12 in = 300 mm"
+    },
+    {
      "parametro": "Ensaio de escorrimento",
-     "valor": "película úmida 760 ± 50 µm (30 ± 2 mils), placa na vertical por 24 h",
-     "item": "5",
+     "valor": "película úmida 30 ± 2 mils (760 ± 50 µm), placa na vertical por 24 h",
+     "item": "5.3",
      "cota": "esquemas/sspc-pintura-aplicacao-pa1.svg#camada-espessa"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-liquida.svg"
+    "esquemas/sspc-tinta-ensaios-pelicula.svg",
+    "esquemas/sspc-pintura-aplicacao-pa1.svg"
    ]
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Absorção de água: película de 760 µm úmidos seca 96 h, imersa 15 dias em água destilada. Resistência a óleo em placas escovadas e limpas com solvente. Intemperismo acelerado (ASTM D529, ciclo A, 15 dias) em duas demãos cruzadas (24 h entre elas, 96 h após a segunda).",
+   "item": "5.4–5.6, Tab. 1",
+   "texto": "Absorção de água (5.4): três painéis de alumínio tarados, uma demão, 96 h de secagem, 15 dias em água destilada; absorção = ganho de massa do revestimento entre a pesagem após 96 h (mergulho rápido em água e enxugado) e a final. Resistência a óleo (5.5): dois painéis de aço escovados e limpos com nafta de alcatrão, 96 h de secagem, 24 h em óleo lubrificante grau 30 — sem amolecer, perder aderência nem se dissolver. Jacaré (5.6): três painéis de alumínio (tamanho pode mudar conforme o aparelho), duas demãos cruzadas com 24 h entre elas e 96 h após a segunda, 15 dias de intemperismo acelerado (ASTM D529, ciclo diário A; aparelho tipo A ou D da G23) — sem descolar, trincar, gretar nem formar jacaré.",
    "valores": [
     {
+     "parametro": "Painéis do ensaio de absorção de água",
+     "valor": "6 in × 6 in × 1/32 in (150 × 150 × 0,8 mm), alumínio",
+     "item": "5.4",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+    },
+    {
+     "parametro": "Película dos ensaios de absorção e de óleo",
+     "valor": "30 ± 2 mils (760 ± 50 µm) úmida, uma demão",
+     "item": "5.4–5.5",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Absorção de água",
+     "valor": "≤ 10 % em massa, sem amolecer nem separar",
+     "item": "Tab. 1"
+    },
+    {
      "parametro": "Placas do ensaio de óleo",
-     "valor": "6 in × 6 in × 1/8 in (150 × 150 × 3 mm)",
+     "valor": "6 in × 6 in × 1/8 in (150 × 150 × 3 mm), aço doce",
      "item": "5.5",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
     },
     {
-     "parametro": "Película do intemperismo",
-     "valor": "760 ± 50 µm (30 ± 2 mils) seca, em 2 demãos",
-     "item": "5",
+     "parametro": "Painéis do ensaio de jacaré",
+     "valor": "≈ 3 in × 6 in × 1/32 in (75 × 150 × 0,8 mm), alumínio",
+     "item": "5.6",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-altura",
+     "nota": "a norma imprime 1,8 mm para 1/32 in (= 0,8 mm)"
+    },
+    {
+     "parametro": "Película do ensaio de jacaré",
+     "valor": "30 ± 2 mils (760 ± 50 µm) seca, em 2 demãos cruzadas",
+     "item": "5.6",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
     }
    ],
@@ -87,7 +125,7 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar bem; normalmente sem diluir. Aplicar até a espessura especificada; superfície seca, acima do orvalho, ar acima de 4 °C; proteger do congelamento. Seca para repintura em 2 a 6 h (com UR alta, 24 a 48 h entre demãos).",
+   "texto": "Feito sobretudo para acabamento sobre betume aplicado a quente ou a frio; também sobre primers adequados em atmosfera industrial pesada. Misturar bem; em geral não diluir — se preciso, só água potável limpa. A trincha exige técnica para atingir a espessura; em áreas grandes, pistola airless de alta pressão ou convencional própria para mástiques. Não aplicar sob chuva nem com risco de congelar antes de secar; proteger do congelamento. Depois de seca a superfície, a película continua mole por muito tempo.",
    "valores": [
     {
      "parametro": "Espessura seca (se não especificada)",
@@ -108,13 +146,13 @@
      "item": "6.3"
     },
     {
-     "parametro": "Aço acima do ponto de orvalho",
+     "parametro": "Superfície acima do ponto de orvalho",
      "valor": "≥ 3 °C (5 °F)",
      "item": "6.3",
      "cota": "esquemas/pintura-condicoes-aplicacao.svg#margem-orvalho"
     },
     {
-     "parametro": "Temperatura do ar",
+     "parametro": "Temperatura da superfície",
      "valor": "acima de 4 °C (40 °F)",
      "item": "6.3",
      "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"
@@ -128,7 +166,7 @@
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "O alcatrão de hulha contém compostos suspeitos de causar câncer; na remoção de película antiga, controlar a poeira, proteger os trabalhadores e destinar corretamente. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "O alcatrão de hulha pode conter (< 1 % em massa) substâncias suspeitas de causar câncer; na remoção de película antiga, reduzir a poeira, proteger os trabalhadores e destinar corretamente os resíduos. Inspeção pelo comprador; amostragem e ensaios pela ASTM. Revestimento inflamável e tóxico: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

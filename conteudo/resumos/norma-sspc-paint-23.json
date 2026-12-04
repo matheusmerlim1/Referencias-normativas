@@ -4,16 +4,16 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Primer de base água (látex) para aço, zonas 1A e 1B, aplicado a trincha, pistola ou rolo sobre aço preparado; recebe acabamento. Por ter proteção limitada em demão única, sempre usar sistemas de várias demãos.",
+   "item": "1.1–1.2",
+   "texto": "Primer pronto de base água (látex), secando ao ar, para aço jateado SP 6, como primer de um sistema base água de duas demãos deste primer e uma ou duas de acabamento base água (Paint 24). Zonas 1A e 1B; trincha, pistola ou rolo; oficina, campo, manutenção ou intermediária. Também serve sobre pintura antiga, aço galvanizado e alumínio. Não deixar o aço ao tempo com menos de duas demãos — aplicar logo as seguintes.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Pigmentos inibidores e cargas em emulsão de látex; a Tabela 1 limita a composição teórica.",
+   "item": "2, 4, Tab. 1",
+   "texto": "Látex de resina sintética obtido por polimerização em emulsão, com dispersante, antiespumante, conservantes (da película e da embalagem) e anticongelante, mais pigmentos adequados. O fabricante tem liberdade de matérias-primas e processo desde que atenda à especificação. A Tab. 1 é calculada (teórica).",
    "valores": [
     {
      "parametro": "Sólidos não voláteis por volume",
@@ -22,9 +22,30 @@
     },
     {
      "parametro": "Rendimento teórico a 51 µm (2,0 mils) secos",
-     "valor": "290 ft²/gal",
+     "valor": "290 ft²/gal (7,1 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Concentração volumétrica de pigmento (PVC)",
+     "valor": "22 % a 35 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Veículo não volátil",
+     "valor": "≥ 20 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Sólidos totais em volume",
+     "valor": "≥ 36 %",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Modificadores de óleo ou resina no veículo não volátil",
+     "valor": "≤ 40 % em massa",
+     "item": "Tab. 1"
     }
    ],
    "figuras": [
@@ -33,11 +54,11 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Propriedades (Tabela 2) e ensaios: aplicação em superfície vertical lisa, estabilidade da embalagem, gelo-degelo, formação de película a baixa temperatura (painéis secos 4 h a 8–12 °C e 50 % UR), irregularidade de película por estiramento e aderência sob esmalte alquídico.",
+   "item": "5.1–5.7, 5.9–5.12, Tab. 2",
+   "texto": "Odor normal, sem cheiro pútrido ao abrir; cor conforme o pedido; resistente a micro-organismos na lata (ASTM D2574). Aplicação (5.5): em parede vertical lisa, a 21–28 °C e UR 50 ± 5 %, sem escorrer, falhas, poros nem crateras; segunda demão após 4 h sem arrastar a primeira; lisa e uniforme em 24 h. Lata: sem empedrar, sem pele, sem corrosão interna, fácil de homogeneizar à mão. Coalescência (5.11): dois painéis secos 4 h, um a 8–12 °C e outro a 23–27 °C (UR 50 %), depois 24 h a 23–27 °C; metade de cada recebe esmalte alquídico TT-E-506 tingido de cinza — diferença de brilho do esmalte indica coalescência ruim. Irregularidade (5.12): película grossa seca 24 h sem fissuras (mud-cracking) nem jacaré.",
    "valores": [
     {
-     "parametro": "Viscosidade",
+     "parametro": "Viscosidade Stormer (200 rpm)",
      "valor": "150 a 240 g (72 a 88 KU)",
      "item": "Tab. 2"
     },
@@ -58,50 +79,154 @@
      "item": "Tab. 2"
     },
     {
+     "parametro": "Resistência ao escorrimento (sag)",
+     "valor": "≥ 6 mils (152 µm)",
+     "item": "Tab. 2",
+     "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#sag-entalhe"
+    },
+    {
      "parametro": "Aplicação sem escorrer em parede vertical",
      "valor": "102 µm (4 mils) úmidos, ≈ 400 ft²/gal (9,8 m²/L)",
      "item": "5.5",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
     },
     {
-     "parametro": "Película dos ensaios de baixa temperatura",
+     "parametro": "Gelo-degelo (ASTM D2243)",
+     "valor": "3 ciclos sem gelificar nem empelotar; viscosidade varia ≤ 10 KU",
+     "item": "5.7"
+    },
+    {
+     "parametro": "Estabilidade da embalagem (ASTM D1849)",
+     "valor": "1 mês a 51–53 °C; viscosidade varia ≤ 10 KU",
+     "item": "5.9"
+    },
+    {
+     "parametro": "Estabilidade mecânica",
+     "valor": "lata de 1 quarto ¾ cheia rolando 168 h a 120–170 rpm; viscosidade varia ≤ 10 KU",
+     "item": "5.10"
+    },
+    {
+     "parametro": "Película dos painéis de coalescência (4 in × 8 in)",
      "valor": "50 ± 13 µm (2,0 ± 0,5 mils) seca",
-     "item": "5.6",
+     "item": "5.11",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
     },
     {
-     "parametro": "Painel do ensaio de irregularidade",
-     "valor": "4 in × 8 in (10 × 20 cm), película 102 ± 13 µm seca",
-     "item": "5",
-     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+     "parametro": "Película do ensaio de irregularidade",
+     "valor": "4,0 ± 0,5 mils (102 ± 13 µm) seca, painel de 4 in × 8 in (10 × 20 cm)",
+     "item": "5.12",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio",
+     "nota": "a norma imprime \"4,0 ± 9,5 mils\"; a conversão (± 13 µm) indica ± 0,5 mil"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-liquida.svg"
+    "esquemas/sspc-tinta-ensaios-liquida.svg",
+    "esquemas/sspc-tinta-pelicula-umida-seca.svg",
+    "esquemas/sspc-tinta-ensaios-pelicula.svg"
    ]
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Névoa salina (ASTM B117): painéis duplicados, a 15° da vertical, por 300 h, examinados a cada 72 h quanto a ferrugem e bolhas. Flexibilidade em mandril com faixa de 2 in de película de 23–28 µm. Aderência sob alquídico: sistema de duas demãos (48 h entre elas) com 102–114 µm total, corte a 45° e ensaio de lavabilidade.",
+   "item": "5.8, 5.13–5.17",
+   "texto": "Aderência úmida sob alquídico (5.8): placa de vidro com face fosca recebe esmalte alquídico TT-E-506 (3 dias a 23–27 °C, 2 h a 93 °C), depois uma faixa do primer em sentido transversal (48 h); corte com lâmina a 45° e esfregação submersa na máquina Gardner com a escova da ASTM D2486 — sem descolar do alquídico em 1 500 cursos (gastar até o alquídico não conta). Névoa salina e condensação (5.13): quatro painéis ASTM D609 tipo 2, duas demãos a pistola (48 h entre elas), 14 dias de cura, bordas e verso selados, X riscado (D1654); um par na névoa salina a 15° da vertical, outro na câmara de condensação Cleveland a 38 °C (D2247); exame a cada 72 h e, removida a tinta com solvente (raspar só com madeira), avaliação do aço. Ferrugem instantânea (5.14): 48 h na horizontal, sem flash rust nem sangramento. Abrasão úmida (5.15, D2486): 7 dias de secagem. Flexibilidade (5.16, D1737): faixa de película sobre chapa lisa bitola 20, 24 h ao ar + 4 dias a 37–39 °C, 2 h condicionando, dobra e exame com aumento de 7× — sem trincas. Bolor (5.17, D3273): desfiguração ≥ 8 pela D3274.",
    "valores": [
     {
-     "parametro": "Névoa salina",
+     "parametro": "Placa de vidro do ensaio de aderência úmida",
+     "valor": "6 in × 17 in × 1/4 in (15 × 43 × 0,63 cm)",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-altura"
+    },
+    {
+     "parametro": "Esmalte alquídico de base",
+     "valor": "3,0 ± 0,3 mils (76 ± 8 µm) secos, faixa de 5 ½ in (14 cm)",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Primer em ensaio",
+     "valor": "2,0 ± 0,2 mils (51 ± 5 µm) secos, faixa de ≈ 2 in (5 cm)",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+    },
+    {
+     "parametro": "Esfregação",
+     "valor": "39 ± 1 ciclos/min; sem falha de aderência após 1 500 cursos",
+     "item": "5.8"
+    },
+    {
+     "parametro": "Painéis da névoa salina e da condensação",
+     "valor": "4 in × 8 in (10 × 20 cm), bitola 24",
+     "item": "5.13",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+    },
+    {
+     "parametro": "Sistema dos painéis (2 demãos)",
+     "valor": "2 demãos, 102 a 114 µm (4,0 a 4,5 mils) total",
+     "item": "5.13",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Risco em X",
+     "valor": "3 in (8 cm)",
+     "item": "5.13",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco"
+    },
+    {
+     "parametro": "Névoa salina (ASTM B117)",
      "valor": "300 h a 15° da vertical; inspeção a cada 72 h",
-     "item": "5",
+     "item": "5.13",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#angulo-painel"
+    },
+    {
+     "parametro": "Condensação (Cleveland, ASTM D2247)",
+     "valor": "300 h a 38 °C; inspeção a cada 72 h",
+     "item": "5.13"
+    },
+    {
+     "parametro": "Critério após névoa e condensação",
+     "valor": "ferrugem ≥ 8 e bolhas ≤ 8F; sob a tinta removida, ferrugem ≥ 9",
+     "item": "5.13"
+    },
+    {
+     "parametro": "Avanço de ferrugem a partir do centro do risco",
+     "valor": "≤ 1/8 in (3 mm)",
+     "item": "5.13",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco"
+    },
+    {
+     "parametro": "Película do ensaio de ferrugem instantânea",
+     "valor": "1,5 mil (38 µm) seca, 48 h",
+     "item": "5.14",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Abrasão úmida",
+     "valor": "≥ 800 cursos (400 oscilações) para remover a película numa linha sobre o calço de 1/2 in (13 mm)",
+     "item": "5.15",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco"
     },
     {
      "parametro": "Película do ensaio de mandril",
      "valor": "23 a 28 µm (0,9 a 1,1 mil), faixa de 2 in (5 cm)",
-     "item": "5",
+     "item": "5.16",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
     },
     {
-     "parametro": "Sistema do ensaio de aderência",
-     "valor": "2 demãos, 102 a 114 µm (4,0 a 4,5 mils) total",
-     "item": "5",
-     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+     "parametro": "Chapa do ensaio de flexibilidade",
+     "valor": "bitola 20: 0,0375 ± 0,0125 in (0,95 ± 0,31 mm); Rockwell 15-T ≤ 82",
+     "item": "5.16",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#chapa-espessura"
+    },
+    {
+     "parametro": "Mandril do ensaio de flexibilidade",
+     "valor": "1/4 in (6 mm)",
+     "item": "5.16",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#mandril-diametro"
+    },
+    {
+     "parametro": "Bolor (ASTM D3273/D3274)",
+     "valor": "desfiguração ≥ 8",
+     "item": "5.17"
     }
    ],
    "figuras": [
@@ -111,8 +236,13 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar à mão até homogêneo; diluir só com água, se preciso. Aplicar a trincha, pistola ou rolo; sistemas de várias demãos. Condições de aplicação conforme o fabricante (látex não tolera frio nem umidade alta na secagem).",
+   "texto": "Primer sobre aço jateado em exposição atmosférica, em sistema base água (duas demãos de primer + uma ou duas de Paint 24); também sobre pintura antiga, galvanizado e alumínio. Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar raspando o fundo e devolver aos poucos) e coar. Diluir só com água deionizada ou potável (a trincha não precisa). Trincha ou pistola, de preferência cruzando as passadas (a pistola nivela melhor); sempre várias demãos. As condições do ar na aplicação são decisivas.",
    "valores": [
+    {
+     "parametro": "Diluição máxima para pistola",
+     "valor": "½ pint por galão (60 mL/L), só água",
+     "item": "6.3"
+    },
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "51 µm (2,0 mils)",
@@ -124,6 +254,22 @@
      "valor": "≈ 152 µm (6 mils)",
      "item": "6.3",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
+    },
+    {
+     "parametro": "Temperatura de aplicação",
+     "valor": "10 °C a 49 °C",
+     "item": "6.3",
+     "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"
+    },
+    {
+     "parametro": "Armazenagem",
+     "valor": "4 °C a 27 °C; nunca acima de 49 °C nem gelo-degelo repetido",
+     "item": "6.3"
+    },
+    {
+     "parametro": "Secagem antes de repintar",
+     "valor": "≥ 24 h em tempo bom",
+     "item": "6.3"
     }
    ],
    "figuras": [

@@ -4,8 +4,8 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Primer de secagem lenta (≈ 24 h), com ótima inibição de ferrugem e boa molhabilidade, resistente ao tempo por períodos normais antes do acabamento. Zonas 1A e 1B; trincha ou pistola sobre aço SP 2 (melhor com preparo melhor); primer de oficina, campo, manutenção ou intermediária.",
+   "item": "1.1–1.2",
+   "texto": "Primer de secagem lenta (≈ 24 h), com ótima inibição de ferrugem e boa molhabilidade (alta proporção de óleo de linhaça cru), resistente ao tempo por períodos normais antes do acabamento. Zonas 1A e 1B; trincha ou pistola sobre aço SP 2 (melhor com limpeza mecânica, jato ou decapagem); primer de oficina, campo, manutenção ou intermediária; se ficar exposto, receber acabamento logo.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
@@ -13,22 +13,69 @@
   {
    "titulo": "Composição",
    "item": "2, 4, Tab. 1–2",
-   "texto": "Pigmento (50 ± 2 %): óxido de ferro vermelho, silicato de magnésio e cromato de zinco. Veículo (50 ± 2 %): óleo de linhaça cru, alquídico, aguarrás e secantes. Sem breu.",
+   "texto": "Pigmento: óxido de ferro vermelho natural, silicato de magnésio e cromato de zinco. Veículo: óleo de linhaça cru, alquídico (TT-R-266 tipo II), aguarrás e secantes. Sem breu; aditivos antipele, antissedimentação e molhantes aceitos.",
    "valores": [
     {
-     "parametro": "Óxido de ferro / cromato de zinco no pigmento",
+     "parametro": "Sólidos não voláteis por volume (pigmento + ligante)",
+     "valor": "≈ 70 %",
+     "item": "2.2"
+    },
+    {
+     "parametro": "Rendimento teórico a 51 µm (2,0 mils) secos",
+     "valor": "560 ft²/gal (13,8 m²/L)",
+     "item": "2.2",
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Pigmento na tinta",
+     "valor": "50 ± 2 % em massa (análise 48 % a 52 %)",
+     "item": "Tab. 1–2"
+    },
+    {
+     "parametro": "Óxido de ferro vermelho (85 % Fe₂O₃) / cromato de zinco no pigmento",
      "valor": "≥ 40 % cada; silicato de magnésio ≤ 20 %",
      "item": "Tab. 1"
     },
     {
+     "parametro": "Óxido de ferro natural — solúveis em água / retido na peneira 325 / umidade e voláteis / matéria orgânica",
+     "valor": "≤ 0,3 % / ≤ 0,1 % / ≤ 0,2 % / nenhuma",
+     "item": "Tab. 1, nota"
+    },
+    {
+     "parametro": "Veículo na tinta",
+     "valor": "50 ± 2 % em massa",
+     "item": "Tab. 1"
+    },
+    {
+     "parametro": "Óleo de linhaça cru / sólidos alquídicos / aguarrás no veículo",
+     "valor": "≥ 33 % / ≥ 33 % / ≤ 34 %",
+     "item": "Tab. 1"
+    },
+    {
      "parametro": "Voláteis",
-     "valor": "≤ 20 %",
+     "valor": "≤ 20 % em massa",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Veículo não volátil (por diferença)",
+     "valor": "≥ 31 % em massa",
      "item": "Tab. 2"
     },
     {
      "parametro": "Água não combinada",
      "valor": "≤ 1,0 %",
      "item": "Tab. 2"
+    },
+    {
+     "parametro": "Partículas grossas e peles retidas na peneira 325 mesh",
+     "valor": "≤ 1,5 %",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Breu ou derivados",
+     "valor": "0 (proibido)",
+     "item": "Tab. 2; 4.2"
     }
    ],
    "figuras": [
@@ -37,16 +84,16 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Ensaios de lata, pele, compatibilidade e trabalhabilidade como na Paint 1.",
+   "item": "5.1–5.7, Tab. 3",
+   "texto": "Viscosidade medida 48 h ou mais após a fabricação; odor normal; cor típica da mistura de amarelo de zinco e óxido de ferro; boa aplicação a trincha, pistola e boneca sem escorrer.",
    "valores": [
     {
-     "parametro": "Viscosidade",
+     "parametro": "Viscosidade Stormer (200 rpm)",
      "valor": "150 a 250 g (72 a 89 KU)",
      "item": "Tab. 3"
     },
     {
-     "parametro": "Massa por galão",
+     "parametro": "Massa por galão americano",
      "valor": "≥ 11,5 lb",
      "item": "Tab. 3"
     },
@@ -62,15 +109,30 @@
      "item": "Tab. 3"
     },
     {
-     "parametro": "Ponto de fulgor",
-     "valor": "≥ 100 °F (38 °C)",
+     "parametro": "Ponto de fulgor (Setaflash)",
+     "valor": "≥ 38 °C (100 °F)",
      "item": "Tab. 3"
     },
     {
      "parametro": "Resistência ao escorrimento (sag)",
-     "valor": "≥ 6 mils",
+     "valor": "≥ 6 mils (152 µm)",
      "item": "Tab. 3",
      "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#sag-entalhe"
+    },
+    {
+     "parametro": "Compatibilidade",
+     "valor": "2 volumes de tinta + 1 de aguarrás, sem sinal de incompatibilidade",
+     "item": "5.4"
+    },
+    {
+     "parametro": "Estabilidade no recipiente",
+     "valor": "6 meses, recipiente cheio e fechado, 10 a 43 °C",
+     "item": "5.6"
+    },
+    {
+     "parametro": "Formação de pele (recipiente ¾ cheio, fechado)",
+     "valor": "nenhuma após 48 h",
+     "item": "5.7"
     }
    ],
    "figuras": [
@@ -80,8 +142,13 @@
   {
    "titulo": "Instruções de uso (aplicação)",
    "item": "6.3",
-   "texto": "Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar o pigmento e devolver o líquido aos poucos); coar antes de aplicar. Diluir só se preciso e só com aguarrás mineral (para pistola, até 1 pint por galão). Trincha ou pistola, até a espessura especificada. Superfície seca, aço acima do ponto de orvalho e ar acima do mínimo; não pintar sob chuva ou com risco de congelar antes de secar.",
+   "texto": "Primer sobre aço com limpeza manual em exposição atmosférica; rende mais com limpeza mecânica, jato ou decapagem. Remover carepa e ferrugem soltas e tinta não aderente, e o máximo de óleo e graxa. Misturar bem (se o pigmento assentou, separar o líquido, homogeneizar raspando o fundo e devolver aos poucos) e coar. Diluir só com aguarrás (a trincha não precisa). Superfície seca; não pintar sob chuva ou com risco de congelar antes de secar.",
    "valores": [
+    {
+     "parametro": "Diluição máxima para pistola",
+     "valor": "1 pint por galão (130 mL/L), só aguarrás",
+     "item": "6.3"
+    },
     {
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "50 µm (2 mils)",
@@ -120,7 +187,7 @@
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Contém cromato de zinco. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Contém cromato de zinco, solvente de hidrocarboneto e secante de chumbo; pode não atender a regras de poluição do ar, e o manuseio e o descarte seguem a regulamentação de cromato e chumbo. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }

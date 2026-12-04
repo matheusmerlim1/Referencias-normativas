@@ -4,21 +4,31 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Primer de zinco inorgânico para pré-construção, em geral aplicado automaticamente em chapas: não precisa ser removido — pode ser soldado através dele, retocado e recoberto antes do serviço. Classificado por classe de VOC.",
+   "item": "1, 2.1",
+   "texto": "Primers de zinco inorgânico (pó de zinco + aglomerante inorgânico) que protegem o aço durante a fabricação, admitem soldagem dentro dos requisitos de especificação e podem ser recobertos. Usados como primer de pré-construção, em geral aplicados por processo automático em chapas: não precisam ser removidos — solda-se através deles, retoca-se e recobre-se antes da entrada em serviço. Fixa composição mínima e desempenho em laboratório; usar com os SSPC-PS Guide 22.00 (pré-construção) e 12.00 (zinco) e as demais normas SSPC de preparo, aplicação, espessura, inspeção e segurança. Classificado por classe de VOC.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Pó de zinco (ASTM D520 Tipo I) como pigmento principal, com melhoradores de soldagem, auxiliares de cura, tingidores e agentes de suspensão; veículos inorgânicos autocuráveis diluíveis em água (silicatos alcalinos, de amônio quaternário, fosfatos) ou em solvente (silicatos de alquila, que hidrolisam com a umidade do ar).",
+   "item": "2.2–2.4, 4, 11.2–11.3",
+   "texto": "Pó de zinco (ASTM D520 Tipo I; pode conter traços de chumbo) como pigmento principal, com melhoradores de soldagem, auxiliares de cura, tingidores, agentes de suspensão e de vida útil. Veículos autocuráveis: diluíveis em água (silicatos alcalinos solúveis, silicatos de amônio quaternário, fosfatos e modificações — secam por evaporação e curam por reação química) ou em solvente (silicato de etila e outros silicatos orgânicos, modificações poliméricas e titanatos — dependem da umidade do ar para completar a hidrólise). Componentes orgânicos só em pequena parte do veículo. Nota 11.3: primers com menos zinco, ou sem zinco, podem passar nos ensaios; com acordo, outra composição substitui a da seção 4.",
    "valores": [
     {
+     "parametro": "Sólidos totais",
+     "valor": "≥ 55 % em massa (ASTM D2369)",
+     "item": "4.3"
+    },
+    {
      "parametro": "Zinco nos sólidos",
-     "valor": "≥ 65 % em massa",
+     "valor": "≥ 65 % em massa dos sólidos da película",
      "item": "4.5"
+    },
+    {
+     "parametro": "Classes de VOC (como aplicado, após diluição)",
+     "valor": "1 ≤ 60 g/L (0,5 lb/gal); 2 ≤ 120 g/L (1,0); 3 ≤ 250 g/L (2,1); 4 ≤ 340 g/L (2,8); 5 ≤ 420 g/L (3,5); 6 sem limite",
+     "item": "2.4"
     }
    ],
    "figuras": [
@@ -27,9 +37,14 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Vida útil, armazenagem e trabalhabilidade a pistola automática (convencional ou airless) formando película contínua fina; controle de lote por sólidos (±2 %).",
+   "item": "5.2–5.5, 5.10–5.11, 11.7",
+   "texto": "Mistura (5.2): uniforme, estável, sem grumos. Armazenagem (5.4): veículo ou primer monocomponente sem engrossar, coalhar, gelificar, gasear nem empedrar. Trabalhabilidade (5.5): feito para pistola automática (convencional ou airless); forma película contínua fina, sem estrias, escorrimento nem descaimento quando aplicado pela ASTM D823 método D e seco na vertical. Bloqueio (5.10, ASTM D1156): os painéis curados não grudam.",
    "valores": [
+    {
+     "parametro": "Partículas grossas e peles após mistura",
+     "valor": "≤ 0,5 % da tinta em massa, retidas na peneira 60 (ASTM D185)",
+     "item": "5.2"
+    },
     {
      "parametro": "Vida útil da mistura",
      "valor": "≥ 4 h a 21 °C e 50 % UR",
@@ -37,25 +52,48 @@
     },
     {
      "parametro": "Armazenagem",
-     "valor": "9 meses a 10–32 °C em embalagem fechada",
+     "valor": "9 meses da fabricação, embalagem fechada, a 10–32 °C",
      "item": "5.4"
     },
     {
      "parametro": "Película contínua na aplicação",
      "valor": "≈ 20 µm (0,75 mil) seca",
      "item": "5.5",
-     "cota": "esquemas/sspc-primer-zinco-soldavel.svg#primer-espessura"
+     "cota": "esquemas/sspc-primer-zinco-soldavel.svg#primer-espessura",
+     "nota": "na prática, 400 a 600 ft²/gal (9 a 15 m²/L) em superfície plana jateada (nota 11.5)"
+    },
+    {
+     "parametro": "Secagem para manuseio — cura ambiente",
+     "valor": "≤ 10 min a 24 °C e UR 50–60 % (ASTM D1640)",
+     "item": "5.11.1"
+    },
+    {
+     "parametro": "Secagem para manuseio — estufa",
+     "valor": "≤ 2 min, aplicado em condição ambiente e seco a 149 °C (300 °F)",
+     "item": "5.11.2"
+    },
+    {
+     "parametro": "Ponto de fulgor (Setaflash, nota)",
+     "valor": "base água: nenhum; base solvente: ≥ 10 °C (50 °F)",
+     "item": "11.7"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-liquida.svg"
+    "esquemas/sspc-tinta-ensaios-liquida.svg",
+    "esquemas/sspc-primer-zinco-soldavel.svg"
    ]
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Painéis jateados SP 10 com perfil controlado, pintados na espessura de ensaio e envelhecidos. Névoa salina sem bolha nem ferrugem e sem avanço no risco; aderência; soldabilidade: chapas pintadas recebem solda em ângulo dupla sem remover o primer, com qualidade avaliada pela AWS D1.1 (ou norma acordada).",
+   "item": "5.6–5.9, 5.12–5.14",
+   "texto": "Painéis (5.6): aço ASTM A36 laminado a quente (ou equivalente), jateados SP 10 nas duas faces e bordas, perfil medido pela ASTM D4417, primer a pistola curado conforme o fornecedor, espessura pela SSPC-PA 2 e envelhecimento recomendado pelo fornecedor. Fissuração (5.7): película grossa sem mud-cracking a olho nu. Aderência (5.8, D3359 B): sem separação nem perda de um quadrado inteiro (lascamento no contorno dos cortes é aceito). Névoa salina (5.9, triplicata): risco em X na metade inferior com gabarito e riscador da D1654, passando duas vezes em cada braço, a 60°, até expor aço limpo; sem bolha nem ferrugem na área pintada e sem solapamento; ferrugem leve no risco aceita; faixas de 1/4 in (6 mm) nas bordas ignoradas. Soldabilidade (5.12): requisitos do contrato; ensaio de solda em ângulo dupla sem remover o primer no caminho da solda; tamanho e espessura reais das chapas pelo processo a qualificar; inspeção e aceitação do procedimento pela AWS D1.1 ou pelo contrato. Compatibilidade (5.13) com o acabamento especificado; o usuário pode exigir ensaios adicionais do sistema com acabamento (5.14).",
    "valores": [
+    {
+     "parametro": "Painéis de ensaio",
+     "valor": "4 in × 6 in × 1/8 in (100 × 150 × 3,2 mm) ou maiores, ASTM A36",
+     "item": "5.6",
+     "cota": "esquemas/sspc-primer-zinco-soldavel.svg#chapa-espessura"
+    },
     {
      "parametro": "Perfil dos painéis",
      "valor": "25 a 50 µm (1,0 a 2,0 mils) — SP 10",
@@ -63,31 +101,75 @@
      "cota": "esquemas/sspc-primer-zinco-soldavel.svg#perfil"
     },
     {
+     "parametro": "Película seca dos painéis",
+     "valor": "15 a 25 µm (0,60 a 1,0 mil)",
+     "item": "5.6",
+     "cota": "esquemas/sspc-primer-zinco-soldavel.svg#primer-espessura"
+    },
+    {
+     "parametro": "Película do ensaio de fissuração",
+     "valor": "≥ 2,5 mils (65 µm) seca",
+     "item": "5.7",
+     "cota": "esquemas/sspc-primer-zinco-soldavel.svg#primer-espessura"
+    },
+    {
+     "parametro": "Aderência por corte em grade",
+     "valor": "≥ 3B",
+     "item": "5.8"
+    },
+    {
+     "parametro": "Risco em X",
+     "valor": "diagonais de um quadrado de 2 in × 2 in (50 × 50 mm)",
+     "item": "5.9.1",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#risco",
+     "nota": "a norma imprime \"60 mm × 50 mm\"; 2 in = 50 mm"
+    },
+    {
      "parametro": "Névoa salina",
-     "valor": "≥ 750 h",
+     "valor": "≥ 750 h (ASTM B117), sem bolha, ferrugem nem solapamento no risco",
      "item": "5.9.2"
     },
     {
      "parametro": "Chapas do ensaio de solda (típico)",
      "valor": "3/8 in × 6 in × 2 ft (9,5 mm × 150 mm × 0,6 m)",
-     "item": "5",
-     "cota": "esquemas/sspc-primer-zinco-soldavel.svg#chapa-espessura"
+     "item": "5.12",
+     "cota": "esquemas/sspc-primer-zinco-soldavel.svg#chapa-espessura",
+     "nota": "a norma imprime \"0.6 mm long\" — 2 ft = 0,6 m"
     }
    ],
    "figuras": [
+    "esquemas/sspc-primer-zinco-soldavel.svg",
     "esquemas/sspc-tinta-ensaios-pelicula.svg"
    ]
   },
   {
    "titulo": "Instruções de uso (aplicação)",
-   "item": "6.3",
-   "texto": "Aplicar por pistola (normalmente processo automático) em película fina contínua; retocar e recobrir após a fabricação.",
+   "item": "7.3–7.4, 11.4–11.6",
+   "texto": "Aplicar por pistola (normalmente processo automático) em película fina contínua; retocar e recobrir após a fabricação. O fabricante fornece em cada embalagem instruções de uso, preparo, mistura, diluição, método e condições de aplicação, vida útil, espessura seca, limites de temperatura e umidade e secagem. Embalagem pela ASTM D3951; pó dos multicomponentes embalado à parte, com proporções e instruções de mistura junto do líquido; latas de 1 galão ou mais com alça de arame (5 galões com empunhadura). Armazenar entre 4 °C e 32 °C e fora do sol direto (nota 11.4). Com ponto de orvalho a menos de 6 °C (10 °F) da temperatura do aço, manter circulação de ar sobre a superfície para garantir a evaporação.",
    "valores": [
     {
-     "parametro": "Película seca dos ensaios",
+     "parametro": "Espessura seca típica de aplicação (a dos ensaios)",
      "valor": "15 a 25 µm (0,60 a 1,0 mil)",
      "item": "5.6",
      "cota": "esquemas/sspc-primer-zinco-soldavel.svg#primer-espessura"
+    },
+    {
+     "parametro": "Base solvente — limites de aplicação (nota)",
+     "valor": "superfície ≥ −7 °C (20 °F) e UR ≥ 50 %",
+     "item": "11.6",
+     "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-sup-max"
+    },
+    {
+     "parametro": "Base água — limites de aplicação (nota)",
+     "valor": "não abaixo de 10 °C (50 °F) nem com aço acima de 44 °C (110 °F)",
+     "item": "11.6",
+     "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-sup-max"
+    },
+    {
+     "parametro": "Margem entre aço e ponto de orvalho",
+     "valor": "≥ 3 °C (5 °F)",
+     "item": "11.6",
+     "cota": "esquemas/pintura-condicoes-aplicacao.svg#margem-orvalho"
     }
    ],
    "figuras": [
@@ -96,9 +178,26 @@
    ]
   },
   {
-   "titulo": "Inspeção e segurança",
-   "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "titulo": "Controle de lote, inspeção e segurança",
+   "item": "6, 8–9",
+   "texto": "Controle de lote (6): viscosidade, massa específica e sólidos comparados ao primer qualificado; outros ensaios a critério do usuário. Inspeção pelo comprador; amostras de veículo, pigmento ou mistura sob pedido (no pré-embarque ou no pedido); amostragem e ensaios pelas ASTM D3924 e D3925. Segurança: legislação, instruções do fabricante e SSPC-PA Guide 3 — longe de calor e chama, vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição, EPI quando preciso. Soldar sobre primer de zinco exige boa ventilação contra fumos tóxicos (9.3). Pode não atender a regras de VOC.",
+   "valores": [
+    {
+     "parametro": "Viscosidade da mistura (lote × qualificado)",
+     "valor": "± 5 KU; abaixo de 55 KU, copo Ford nº 4 com ± 5 s",
+     "item": "6.2"
+    },
+    {
+     "parametro": "Massa específica da mistura (lote × qualificado)",
+     "valor": "± 2 % (0,02 g/cm³)",
+     "item": "6.3"
+    },
+    {
+     "parametro": "Sólidos em massa da mistura (lote × qualificado)",
+     "valor": "± 2 pontos percentuais",
+     "item": "6.4"
+    }
+   ]
   }
  ]
 }

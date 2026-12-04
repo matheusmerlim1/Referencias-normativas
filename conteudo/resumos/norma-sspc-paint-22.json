@@ -4,16 +4,16 @@
  "secoes": [
   {
    "titulo": "Escopo e uso",
-   "item": "1",
-   "texto": "Três tintas bicomponentes de epóxi curado com poliamida — primer, intermediária e acabamento — para sistemas em atmosfera agressiva e imersão em água doce e salgada, quando se exigem epóxis sem chumbo ou com ponto de fulgor maior. O sistema pode levar acabamento de uretano alifático; outros acabamentos melhoram cor e brilho.",
+   "item": "1.1–1.2, 2.1, 9",
+   "texto": "Três tintas bicomponentes de epóxi curado com poliamida — primer, intermediária e acabamento — usadas como referência (controle) para avaliar sistemas propostos; o sistema completo está na SSPC-PS 13.01. Curam a partir de 10 °C e ficam totalmente curadas em sete dias. Zonas 2A, 2B, 3A, 3B, 3C e 3D (solventes), mas não tanques de água potável; trincha ou pistola sobre aço SP 6 ou decapado SP 8 (melhor com preparo melhor); oficina, campo ou manutenção; primer exposto ao tempo deve receber acabamento logo. Notas: a MIL-P-24441 cobre epóxi-poliamida para imersão em água doce e salgada quando se exige tinta sem chumbo ou de fulgor maior; outros acabamentos (inclusive uretano alifático) melhoram cor e brilho; sistemas de duas demãos de alta espessura e sobre primer rico em zinco são aceitos se atenderem aos ensaios.",
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg"
    ]
   },
   {
    "titulo": "Composição",
-   "item": "2, 4, Tab. 1–2",
-   "texto": "Formulações de referência (Tabela 1) com resina epóxi e endurecedor poliamida, pigmentos (no primer, inibidores; tingidores como óxido de cromo verde, negro de fumo, óxidos de ferro) e solventes. A Tabela 4 dá as análises das resinas.",
+   "item": "2.2–2.4, 4, Tab. 1–4",
+   "texto": "Base: resina epóxi di-epóxido bisfenol-A/epicloridrina (tipo Epon 1001), pigmentos anticorrosivos e de cor, cargas (silicato de magnésio, mica), gelificante (montmorilonita orgânica com metanol/água), nivelador e solventes (MIBK, xileno, 2-etoxietanol). Agente de cura: poliamida líquida (ácidos graxos dimerizados + poliaminas, tipo Versamid 115) em xileno. Fórmulas de referência na Tab. 1: primer com óxido de ferro vermelho (o pigmento de chumbo/cromato da referência pode ser trocado por outro isento que atenda aos ensaios); acabamento com TiO₂ rutilo, óxido de cromo verde e negro de fumo. As tintas fornecidas não precisam seguir a fórmula, mas têm de render igual nos ensaios e, em sistema, atender à PS 13.01.",
    "valores": [
     {
      "parametro": "Primer — sólidos por volume",
@@ -24,7 +24,20 @@
      "parametro": "Rendimento teórico a 63 µm (2,5 mils) — primer secos",
      "valor": "420 ft²/gal (10,2 m²/L)",
      "item": "2.2",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Intermediária — sólidos por volume",
+     "valor": "≈ 65 %",
+     "item": "2.3"
+    },
+    {
+     "parametro": "Rendimento teórico a 64 µm (2,5 mils) — intermediária secos",
+     "valor": "420 ft²/gal (10,2 m²/L)",
+     "item": "2.3",
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
     },
     {
      "parametro": "Acabamento — sólidos por volume",
@@ -35,7 +48,28 @@
      "parametro": "Rendimento teórico a 63 µm (2,5 mils) — acabamento secos",
      "valor": "380 ft²/gal (9,5 m²/L)",
      "item": "2.4",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca",
+     "nota": "valor teórico; o rendimento real pode ser bem menor"
+    },
+    {
+     "parametro": "Não voláteis em massa — primer / intermediária / acabamento",
+     "valor": "≥ 65 % / ≥ 65 % / ≥ 60 %",
+     "item": "Tab. 2"
+    },
+    {
+     "parametro": "Resina epóxi — equivalente epóxi / cor Gardner (40 % em butilcarbitol)",
+     "valor": "450 a 550 / ≤ 4",
+     "item": "Tab. 3"
+    },
+    {
+     "parametro": "Poliamida — índice de amina / cor Gardner",
+     "valor": "230 a 250 / ≤ 8",
+     "item": "Tab. 4"
+    },
+    {
+     "parametro": "Poliamida — densidade / viscosidade Brookfield a 75 °C",
+     "valor": "0,96 a 0,98 / 31 a 37 P",
+     "item": "Tab. 4"
     }
    ],
    "figuras": [
@@ -44,8 +78,8 @@
   },
   {
    "titulo": "Propriedades da tinta líquida",
-   "item": "5, Tab. 3",
-   "texto": "Propriedades por tinta (Tabela 5); vida útil: 1 pint misturado, 8 h a 25 ± 2 °C sem gelificar; resistência a metiletilcetona como prova de cura.",
+   "item": "5.4–5.6, Tab. 5",
+   "texto": "Vida útil (5.5): 1 pint misturado, 8 h a 25 ± 2 °C sem gelificar, fluido e aplicável a trincha sem diluir (volumes maiores esquentam e duram menos). Resistência a solvente (5.6), prova de cura: demão sobre painel limpo, 5 dias a 25 ± 2 °C e UR 40–50 %; chumaço de algodão com metiletilcetona sob vidro de relógio por 30 min, 10 min de recuperação e dureza a lápis (grafite com ≈ 1/4 in exposto, ponta esquadrejada em lixa 400, a 45°, até riscar).",
    "valores": [
     {
      "parametro": "Viscosidade — primer / intermediária / acabamento",
@@ -74,30 +108,87 @@
      "cota": "esquemas/sspc-tinta-ensaios-liquida.svg#hegman"
     },
     {
+     "parametro": "Secagem (25 °C, UR 45 %) — todas",
+     "valor": "sem pegajosidade ≤ 2 h; dura ≤ 5 h; total ≤ 8 h",
+     "item": "Tab. 5"
+    },
+    {
+     "parametro": "Ponto de fulgor (Tag aberto, ASTM D1310) — todas",
+     "valor": "≥ 27 °C (81 °F)",
+     "item": "Tab. 5"
+    },
+    {
      "parametro": "Vida útil da mistura",
      "valor": "≥ 8 h a 25 ± 2 °C",
      "item": "5.5"
+    },
+    {
+     "parametro": "Película no ensaio de solvente",
+     "valor": "2 a 3 mils (51 a 76 µm) seca",
+     "item": "5.6",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Dureza a lápis após MEK",
+     "valor": "≥ 7B",
+     "item": "5.6"
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-ensaios-liquida.svg"
+    "esquemas/sspc-tinta-ensaios-liquida.svg",
+    "esquemas/sspc-tinta-ensaios-pelicula.svg"
    ]
   },
   {
    "titulo": "Ensaios de desempenho",
-   "item": "5",
-   "texto": "Névoa salina (ASTM B117, NaCl 5 %) com painéis inclinados 15° da vertical; ao fim, o primer deve ter grau de ferrugem mínimo 8 e bolhas limitadas. Elongação em mandril cônico (ASTM D522). Intervalos de cura entre demãos dos painéis (ex.: 72 h).",
+   "item": "5.7–5.9",
+   "texto": "Painéis de aço carbono jateados SP 10, secagem e ensaios a 25 ± 2 °C e UR 40–50 %. Aderência Elcometer (5.8): sistema aplicado por demão (primer 5 dias sobre o aço; 72 h entre primer e intermediária e entre intermediária e acabamento; acabamento 5 dias); superfície e pino de alumínio lixados, adesivo de cianoacrilato curado uma noite, contorno riscado; média de ≥ 3 ensaios com o aparelho de 1 000 lb. Névoa salina (5.9, só primer): ≥ 2 painéis, verso e bordas protegidos, risco até o metal (ASTM D1654), NaCl 5 % (B117), painéis a 15° da vertical; ao fim, ferrugem pela SSPC-Vis 2 ou ASTM D610 e bolhas pela D714.",
    "valores": [
+    {
+     "parametro": "Painéis",
+     "valor": "≥ 4 in × 8 in × 1/8 in (10,2 × 20,3 × 0,31 cm)",
+     "item": "5.7",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"
+    },
+    {
+     "parametro": "Chapa dos painéis de aderência",
+     "valor": "1/4 in (6 mm)",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#chapa-espessura"
+    },
+    {
+     "parametro": "Película por demão no ensaio de aderência",
+     "valor": "2,0 a 3,0 mils (51 a 76 µm) seca",
+     "item": "5.8",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Aderência média (Elcometer)",
+     "valor": "≥ 400 psi (≈ 2,8 MPa)",
+     "item": "5.8",
+     "nota": "a norma converte para 280 000 kg/m²"
+    },
+    {
+     "parametro": "Primer na névoa salina",
+     "valor": "2,5 a 3,0 mils (64 a 76 µm) secos, 5 dias de secagem",
+     "item": "5.9",
+     "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#espessura-ensaio"
+    },
+    {
+     "parametro": "Névoa salina — duração",
+     "valor": "500 h",
+     "item": "5.9"
+    },
     {
      "parametro": "Inclinação dos painéis na névoa salina",
      "valor": "15° da vertical",
-     "item": "5",
+     "item": "5.9",
      "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#angulo-painel"
     },
     {
-     "parametro": "Primer após a névoa salina — grau de ferrugem",
-     "valor": "≥ 8",
-     "item": "5"
+     "parametro": "Primer após a névoa salina — ferrugem / bolhas",
+     "valor": "grau ≥ 8 / no máx. tamanho 4, poucas",
+     "item": "5.9"
     }
    ],
    "figuras": [
@@ -106,36 +197,49 @@
   },
   {
    "titulo": "Instruções de uso (aplicação)",
-   "item": "6.3",
-   "texto": "Misturar os componentes e respeitar a vida útil (o calor da reação encurta o tempo em volumes grandes); diluir até 12 % em volume para pistola. Aplicar normalmente a pistola, com espessura medida pela SSPC-PA 2.",
+   "item": "6.3–6.4",
+   "texto": "O fabricante fornece instruções completas (uso, preparo, mistura, diluição, método e condições de aplicação, vida útil, espessuras, limites de temperatura e umidade, secagem). Diretrizes: homogeneizar cada componente, misturar base e agente de cura na proporção do fabricante, deixar 30 min de indução a 25 ± 2 °C e então diluir para pistola; aplicar dentro da vida útil. Intervalos longos entre demãos prejudicam a aderência — no calor e ao sol, limitar a 24 h.",
    "valores": [
+    {
+     "parametro": "Diluição máxima para pistola (após 30 min de indução)",
+     "valor": "12 % do volume",
+     "item": "6.4"
+    },
     {
      "parametro": "Espessura seca por demão",
      "valor": "51 a 76 µm (2 a 3 mils)",
-     "item": "9",
+     "item": "6.4",
      "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
     },
     {
      "parametro": "Espessura seca total do sistema",
      "valor": "178 a 229 µm (7 a 9 mils)",
-     "item": "9",
-     "cota": "esquemas/pintura-esquema-camadas.svg#eps"
+     "item": "6.4",
+     "cota": "esquemas/pintura-esquema-camadas.svg#eps",
+     "nota": "medida pela SSPC-PA 2"
     },
     {
-     "parametro": "Diluição máxima para pistola",
-     "valor": "12 % do volume",
-     "item": "9"
+     "parametro": "Intervalo entre demãos",
+     "valor": "≥ 4 h e ≤ 72 h (no calor e ao sol, ≤ 24 h)",
+     "item": "6.4"
+    },
+    {
+     "parametro": "Temperatura mínima de aplicação",
+     "valor": "10 °C (50 °F)",
+     "item": "6.4",
+     "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"
     }
    ],
    "figuras": [
     "esquemas/sspc-tinta-pelicula-umida-seca.svg",
-    "esquemas/pintura-condicoes-aplicacao.svg"
+    "esquemas/pintura-condicoes-aplicacao.svg",
+    "esquemas/pintura-esquema-camadas.svg"
    ]
   },
   {
    "titulo": "Inspeção e segurança",
    "item": "7–8",
-   "texto": "Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
+   "texto": "Se assim formulada, pode conter pigmentos com chumbo ou cromato, solventes de hidrocarboneto e plastificantes; pode não atender a regras de poluição do ar. Inspeção pelo comprador, amostras dos ingredientes sob pedido e ensaios pelo Fed. Test Method Std. 141 ou ASTM. Tinta inflamável e tóxica: longe de calor e chama, ventilação (vapor abaixo de 25 % do limite inferior de explosividade e dos limites de exposição), evitar respirar névoa e contato com pele e olhos (SSPC-PA Guide 3)."
   }
  ]
 }
