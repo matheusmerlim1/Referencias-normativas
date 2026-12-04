@@ -1,0 +1,58 @@
+{
+ "id": "ASTM-A709",
+ "titulo": "ASTM A709/A709M (97b) — Aço estrutural carbono, ARBL e liga temperado e revenido para pontes (perfis, chapas e barras)",
+ "secoes": [
+  {
+   "titulo": "Escopo e graus",
+   "item": "1, 4, 5, 11",
+   "texto": "Aço para pontes em graus que correspondem a outras especificações: 36 (A36), 50 (A572), 50W (A588, patinável), 70W (A852), HPS 70W (alto desempenho, patinável), 100 e 100W (A514). Com os suplementares de tenacidade, os requisitos vão além dessas especificações. Graus mais resistentes não substituem os mais baixos sem acordo. 36 e 50 não podem ser efervescentes; 50W, 70W e HPS 70W acalmados de grão fino; HPS 70W com prática de baixo hidrogênio (desgaseificação a vácuo etc.); 100/100W acalmados de grão fino. 70W, HPS 70W, 100 e 100W são temperados e revenidos pelo fabricante. Graus W (e tipos E, F, P, Q do 100W) têm índice de corrosão atmosférica G101 ≥ 6,0 e podem ser usados sem pintura.",
+   "valores": [
+    {"parametro": "Têmpera — austenitização mín.", "valor": "900 °C (1650 °F), água ou óleo", "item": "5.1", "nota": "OCR — conferir"},
+    {"parametro": "Revenido mín. — 70W e HPS 70W / 100 e 100W", "valor": "593 °C (1100 °F) / 620 °C (1150 °F)", "item": "5.1", "nota": "OCR — conferir"},
+    {"parametro": "Índice de corrosão atmosférica (graus W)", "valor": "≥ 6,0 (G101)", "item": "11.1.2"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg", "esquemas/asme-ii-estrutural-produtos.svg"]
+  },
+  {
+   "titulo": "Tração e dureza",
+   "item": "7, 8, 9, Tabela 1",
+   "texto": "Graus 36/50/50W ensaiados como na A6; graus temperados com CPs da chapa tratada (ou de peças separadas de espessura total, tratadas junto), uma tração de um canto de cada chapa tratada. Nos graus 100/100W finos, dureza Brinell pode substituir a tração por chapa (tração em duas chapas por lote). Chapa larga: −2 pontos de alongamento e −5 de estricção. Reprovados podem ser retratados.",
+   "valores": [
+    {"parametro": "Grau 36 — escoamento / Rm", "valor": "250 / 400–550 MPa (36 / 58–80 ksi), até 4 in (100 mm)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max", "nota": "OCR — conferir"},
+    {"parametro": "Grau 50 / 50W — escoamento / Rm mín.", "valor": "345 / 450 MPa e 345 / 485 MPa, até 4 in", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max", "nota": "OCR — conferir"},
+    {"parametro": "70W e HPS 70W — escoamento / Rm", "valor": "485 / 620–760 MPa (70 / 90–110 ksi), até 4 in", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max", "nota": "OCR — conferir"},
+    {"parametro": "100 e 100W até 2 1/2 in (65 mm) — escoamento / Rm", "valor": "690 / 760–895 MPa (100 / 110–130 ksi)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t", "nota": "OCR — conferir"},
+    {"parametro": "100 e 100W 2 1/2–4 in (65–100 mm)", "valor": "620 / 690–895 MPa (90 / 100–130 ksi)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t", "nota": "OCR — conferir"},
+    {"parametro": "Brinell no lugar da tração (100/100W)", "valor": "chapas ≤ 3/8 in (10 mm); 235–293 HB", "item": "8.1, Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t", "nota": "OCR — conferir"},
+    {"parametro": "Lote para Brinell", "valor": "mesma corrida, espessura e tratamento, ≤ 15 t", "item": "8.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "6, Tabelas 2 a 7",
+   "texto": "Grau 36: C máx. varia com produto e espessura. Grau 50: tipos de microliga 1 a 4 (Nb, V, Nb+V, V+N), Mn/C ≥ 2. 50W: tipos A, B, C (= A588). 70W = A852. 100/100W: tipos A–Q da A514, cada um com espessura máxima própria. HPS 70W: S muito baixo com tratamento por cálcio. Barras e chatas finas dispensam análise de produto.",
+   "valores": [
+    {"parametro": "Grau 50 — C / Mn / P / S máx.", "valor": "0,23 / 1,35 / 0,04 / 0,05 %", "item": "Tabela 3", "nota": "OCR — conferir"},
+    {"parametro": "HPS 70W — P / S máx.", "valor": "0,020 / 0,006 %", "item": "Tabela 7", "nota": "OCR — conferir"},
+    {"parametro": "HPS 70W — Cu / Ni / Cr", "valor": "0,28–0,38 / 0,28–0,38 / 0,50–0,60 %", "item": "Tabela 7", "nota": "OCR — conferir"},
+    {"parametro": "Dispensa de análise de produto — chatas até", "valor": "1/2 in (12,5 mm)", "item": "6.3", "cota": "esquemas/asme-ii-estrutural-produtos.svg#t"}
+   ]
+  },
+  {
+   "titulo": "Tenacidade para pontes (S83/S84)",
+   "item": "S83, S84, Tabelas S1.1–S1.3",
+   "texto": "Membros principais tracionados: S83 (não críticos à fratura, sufixo T) ou S84 (críticos à fratura — cuja falha derruba a ponte —, sufixo F), com zona 1, 2 ou 3 conforme a menor temperatura de serviço. Charpy pela A673 (frequência H ou P; nos críticos, amostragem nas pontas da chapa). Para escoamento real acima de 450 MPa (ou 585 MPa nos graus 100), a temperatura de ensaio cai 8 °C a cada 70 MPa. Em peças críticas à fratura não se admite reparo por solda do metal-base (S93).",
+   "valores": [
+    {"parametro": "Zonas — menor temperatura de serviço", "valor": "1: ≥ −18 °C · 2: −18 a −34 °C · 3: −34 a −51 °C", "item": "Tabela S1.1", "nota": "OCR — conferir (limite da zona 3)."},
+    {"parametro": "Não crítico — 36T / 50T / 50WT até 2 in", "valor": "20 J a 21 / 4 / −12 °C (zonas 1 / 2 / 3)", "item": "Tabela S1.2", "nota": "OCR — conferir"},
+    {"parametro": "Não crítico — 70WT até 2 1/2 in", "valor": "27 J a 10 / −7 / −23 °C", "item": "Tabela S1.2", "nota": "OCR — conferir"},
+    {"parametro": "Crítico — 36F / 50F / 50WF até 2 in", "valor": "34 J a 21 / 4 / −12 °C (individual ≥ 27 J)", "item": "Tabela S1.3", "nota": "OCR — conferir"},
+    {"parametro": "Crítico — HPS 70WF", "valor": "48 J a −23 °C nas três zonas (individual ≥ 38 J)", "item": "Tabela S1.3", "nota": "OCR — conferir"},
+    {"parametro": "Crítico — 100F/100WF soldado 2 1/2–4 in", "valor": "68 J a −1 / −18 °C; zona 3 não permitida", "item": "Tabela S1.3", "nota": "OCR — conferir"},
+    {"parametro": "Faixa de espessura que muda a exigência (soldado)", "valor": "acima de 2 in (50 mm) ou 2 1/2 in (65 mm), conforme o grau", "item": "Tabelas S1.2 e S1.3", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"}
+   ],
+   "figuras": ["esquemas/estrutural-ensaios-amostragem.svg"]
+  }
+ ]
+}

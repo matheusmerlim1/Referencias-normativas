@@ -1,0 +1,44 @@
+{
+ "id": "ASTM-F1005",
+ "titulo": "ASTM F1005 (91, reaprovada 1996) — Formas de dutos de ar-condicionado e ventilação (HVAC): identificação e parâmetros de projeto",
+ "secoes": [
+  {
+   "titulo": "Escopo e uso",
+   "item": "1, 3",
+   "texto": "Nomenclatura padronizada e parâmetros dimensionais das formas de duto de chapa mais usadas em construção naval. Não trata da posição de costuras e juntas nem de como unir as peças. Como só nomeia parâmetros, vale em polegadas ou em SI. Objetivo: linguagem comum entre projetistas, fornecedores e usuários, e variáveis-padrão para programas CAD/CAM de fabricação automática de dutos."
+  },
+  {
+   "titulo": "Termos e seções",
+   "item": "2.1",
+   "texto": "Seções: redonda; retangular (ou quadrada); oval plana (lados retos e pontas semicirculares); canto arredondado (retangular com cantos em raio). Oval plana curvada pelo eixo maior (lados planos ficam no plano) ou pelo eixo menor (lados planos acompanham a curva). Peças: reta (seção constante), desvio/offset (muda a posição mantendo o duto paralelo), ogee (desvio em curvas tangentes), cotovelo (muda a direção), curva com aletas (vanes, para uniformizar a velocidade do ar; marcar o sentido do fluxo; aletas por desenho NAVSHIPS), redutor (muda o tamanho, não o tipo de seção), transição (muda o tipo de seção), boca de sino (bellmouth), derivação (branch) e divisores internos (splitters, por cálculo ou ábaco). Garganta = parede interna da curva.",
+   "figuras": ["esquemas/duto-hvac-formas.svg"]
+  },
+  {
+   "titulo": "Variáveis de projeto",
+   "item": "2.2",
+   "texto": "Letras usadas nos croquis das 41 formas para dar as medidas de fabricação.",
+   "valores": [
+    {"parametro": "W / D / L", "valor": "largura / profundidade / comprimento da peça (W1, W2, D1, D2 = maior e menor numa peça que muda de tamanho)", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#W"},
+    {"parametro": "DIA (DIA1, DIA2)", "valor": "diâmetro da peça redonda (maior / menor)", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#DIA"},
+    {"parametro": "TR (TR1, TR2)", "valor": "raio da garganta (face interna) do cotovelo ou desvio; normalmente igual à largura do cotovelo retangular", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#TR"},
+    {"parametro": "A", "valor": "ângulo incluso do cotovelo, derivação, curva com aletas ou topo inclinado", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#A"},
+    {"parametro": "O / X± / Y±", "valor": "desvio numa direção; desvio do redutor ou transição para a direita/esquerda (X) e para cima/baixo (Y), olhando de cima", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#O"},
+    {"parametro": "V / Z", "valor": "prolongamentos retos nas duas pontas da peça", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#V"},
+    {"parametro": "AI / AO", "valor": "trecho reto da curva com aletas na entrada / saída do ar", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#V"},
+    {"parametro": "R1–R3, RV1–RV3, RZ1–RZ3, S1–S3", "valor": "raios dos divisores (no corpo e nos prolongamentos V e Z) e, no ogee, distância de cada divisor à curva externa", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#TR"},
+    {"parametro": "WB / DB / DIAB / LB / B / CY / L1, L2", "valor": "largura, profundidade, Ø e comprimento da derivação (até o cruzamento dos eixos); distância do cruzamento à ponta do duto principal; entre centros do Y; comprimentos maior e menor do Y", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#LB"},
+    {"parametro": "R / RC", "valor": "raio da boca de sino / raio de canto", "item": "2.2", "cota": "esquemas/duto-hvac-formas.svg#TR"}
+   ],
+   "figuras": ["esquemas/duto-hvac-formas.svg"]
+  },
+  {
+   "titulo": "Numeração das formas",
+   "item": "4, Tabela 1",
+   "texto": "Sistema decimal: 1º número = categoria, 2º = característica principal (em geral a seção), 3º quando precisar diferenciar mais (com/sem divisores, eixo da oval).",
+   "valores": [
+    {"parametro": "Categorias", "valor": "1 reta · 2 desvio · 3 cotovelo · 4 curva com aletas · 5 redutor · 6 transição e boca de sino · 7 derivação", "item": "4.1.1"},
+    {"parametro": "Exemplos", "valor": "1.3 reta retangular; 2.4.2 ogee com divisores; 3.2.1 cotovelo oval plano eixo maior; 6.2 transição retangular-redonda; 7.1.6 derivação redonda em Y", "item": "Tabela 1"}
+   ]
+  }
+ ]
+}

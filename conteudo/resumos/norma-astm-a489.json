@@ -1,0 +1,63 @@
+{
+ "id": "ASTM-A489",
+ "titulo": "ASTM A489 (93) — Olhais de içamento roscados de aço carbono (eyebolts)",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e fabricação",
+   "item": "1, 3, 4, 8, 9",
+   "texto": "Olhais roscados forjados sem solda, temperados e revenidos em meio líquido, para içamento suspenso. Tipo 1 = haste reta (padrão liso); Tipo 2 = com ombro; Estilo B = haste curta (definições e dimensões da ASME B18.15). Sem especificação, fornece-se Tipo 1 Estilo B. Aço de grão fino; têmpera e revenido antes de usinar a rosca (laminada, cortada ou retificada), rosca UNC classe 2A. Atenção: aço carbono temperado pode ter transição dúctil-frágil acima da temperatura de uso — nunca carregar acima da carga de prova nem usar com descontinuidade superficial. Olhal fora do padrão B18.15 segue desenho do comprador e fica sem os requisitos de prova e ruptura.",
+   "valores": [
+    {"parametro": "Rosca", "valor": "UNC (B1.1), classe 2A", "item": "9.1", "cota": "esquemas/olhal-roscado-ensaios.svg#d"},
+    {"parametro": "Faixa de tamanhos tabelados", "valor": "1/4-20 a 2 1/2-4", "item": "Tabela 2", "cota": "esquemas/olhal-roscado-ensaios.svg#d"}
+   ],
+   "figuras": ["esquemas/olhal-roscado-ensaios.svg"]
+  },
+  {
+   "titulo": "Composição e grão",
+   "item": "5, 7, Tabela 1",
+   "texto": "Análise de corrida e de produto com limites próprios (produto um pouco mais folgado). Tamanho de grão avaliado na ponta rompida do CP de tração.",
+   "valores": [
+    {"parametro": "C / Mn máx. (corrida)", "valor": "0,48 / 1,00 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx. (corrida)", "valor": "0,040 / 0,050 %", "item": "Tabela 1"},
+    {"parametro": "Si (corrida)", "valor": "0,15–0,35 %", "item": "Tabela 1"},
+    {"parametro": "Tamanho de grão", "valor": "ASTM nº 5 ou mais fino", "item": "7.1"}
+   ]
+  },
+  {
+   "titulo": "Carga de prova e ruptura",
+   "item": "6.1, 6.2, Tabela 2",
+   "texto": "Carga de prova = 2 × capacidade nominal em tração reta (0°) da B18.15; aplicada por mandril no olho, sem deformação permanente além do limite medido entre marcas de punção nas pontas opostas do diâmetro do olho. Ruptura: olhal rosqueado até o engajamento total num bloco preso numa garra, puxado por mandril pelo olho; romper abaixo do mínimo reprova. Área resistente As = 0,7854 [D − 0,9743/n]².",
+   "valores": [
+    {"parametro": "Deformação permanente máx. na prova", "valor": "0,01 in (0,255 mm) entre marcas opostas do olho", "item": "6.1.1", "cota": "esquemas/olhal-roscado-ensaios.svg#deformacao"},
+    {"parametro": "Ø do mandril de prova", "valor": "1/2 do Ø interno nominal do olho", "item": "6.1.1", "cota": "esquemas/olhal-roscado-ensaios.svg#mandril"},
+    {"parametro": "1/2-13 — ruptura / prova mín.", "valor": "9 200 / 3 680 lbf", "item": "Tabela 2"},
+    {"parametro": "3/4-10 — ruptura / prova mín.", "valor": "21 700 / 8 680 lbf", "item": "Tabela 2"},
+    {"parametro": "1-8 — ruptura / prova mín.", "valor": "39 400 / 15 760 lbf", "item": "Tabela 2"},
+    {"parametro": "1 1/2-6 — ruptura / prova mín.", "valor": "91 600 / 36 520 lbf", "item": "Tabela 2"},
+    {"parametro": "2-4 — ruptura / prova mín.", "valor": "162 500 / 65 000 lbf", "item": "Tabela 2"},
+    {"parametro": "2 1/2-4 — ruptura / prova mín.", "valor": "260 000 / 104 000 lbf", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/olhal-roscado-ensaios.svg"]
+  },
+  {
+   "titulo": "Tração, dobramento e Charpy",
+   "item": "6.3, 6.4, 6.5, Tabela 3",
+   "texto": "CP usinado do próprio olhal (ou de material da mesma corrida e carga de tratamento, se o olhal for pequeno), pela F606. Tipo 1 pequeno: rosqueado num bloco até o fim da rosca e dobrado por pressão, sem ruptura visível na parte sem rosca com lupa 10×. Charpy V padrão 10 × 10 mm tirado da haste (ou subdimensionado/cupom separado).",
+   "valores": [
+    {"parametro": "Resistência à tração", "valor": "65–90 ksi (448–620 MPa)", "item": "Tabela 3"},
+    {"parametro": "Escoamento mín. / alongamento em 4D / estricção", "valor": "30 ksi (207 MPa) / 30 % / 60 %", "item": "Tabela 3"},
+    {"parametro": "Dobramento — Tipo 1 até 1 1/2 in", "valor": "45° sem ruptura visível a 10×", "item": "6.4", "cota": "esquemas/olhal-roscado-ensaios.svg#dobramento", "nota": "A norma converte 1 1/2 in como 36,1 mm; o correto é 38,1 mm (erro da norma)."},
+    {"parametro": "Charpy V — média mín. a 0 °C (32 °F)", "valor": "47 J (35 ft·lbf); individual ≥ 31 J (23 ft·lbf), só um abaixo da média", "item": "6.5"}
+   ],
+   "figuras": ["esquemas/olhal-roscado-ensaios.svg"]
+  },
+  {
+   "titulo": "Lote, ensaios e marcação",
+   "item": "10, 11, 16, S1–S3",
+   "texto": "Olhais descarepados, sem imperfeições prejudiciais; rosca aceita o anel passa à mão. Lote = forjados de uma corrida por carga de tratamento (ou 8 h de forno contínuo do mesmo tamanho). Reteste com o dobro de amostras, todas aprovadas. Nome ou marca do fabricante forjado em relevo. Suplementares: impacto por lote, prova em todas as peças, grão em cada CP de tração.",
+   "valores": [
+    {"parametro": "Ensaios por lote (prova, ruptura, tração, dobramento)", "valor": "≤ 800 pç: 1 · 801–8 000: 2 · 8 001–22 000: 3 · > 22 000: 5", "item": "11.2.1"}
+   ]
+  }
+ ]
+}

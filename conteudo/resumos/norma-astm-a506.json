@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A506",
+ "titulo": "ASTM A506 (93, reaprov. 1998) — Chapa fina e tira de aço-liga laminadas a quente e a frio, qualidade comum e estrutural",
+ "secoes": [
+  {
+   "titulo": "Escopo e qualidades",
+   "item": "1, 3, 4, 5",
+   "texto": "Chapa fina e tira de aço-liga, laminadas a quente ou a frio, em bobina ou cortadas. Qualidade comum: só composição química, para uso geral com dobramento e conformação moderada. Qualidade estrutural: composição + propriedades mecânicas especificadas (tração, dureza etc.). Nenhuma tem exigência de limpeza interna; imperfeições superficiais normais são aceitas (para mais uniformidade e acabamento, ver A507). A conformabilidade cai à medida que sobe o escoamento ou a dureza. Requisitos gerais e pedido pela A505. Laminado a quente: bruto, recozido, normalizado ou normalizado e revenido; laminado a frio: recozido pleno após a laminação (passe de encruamento leve para planicidade permitido).",
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "6, Tabelas 1, 2 e A1.1",
+   "texto": "Aços padrão SAE mais produzidos em chapa (4118, 4130, 4140, 4340, 5140, 5150, 5160, 8615, 8620) e outros do anexo (sob consulta), ou composições fora do padrão definidas por faixas cuja largura depende do teor máximo de cada elemento. Na qualidade estrutural, a composição escolhida deve levar em conta as propriedades esperadas para o tratamento.",
+   "valores": [
+    {"parametro": "P / S máx. — aços padrão comuns", "valor": "0,035 / 0,035 %", "item": "Tabela 1", "nota": "No anexo A1: 0,040 % (aços 'E' de forno elétrico: 0,025 %)."},
+    {"parametro": "4130 — C / Cr / Mo", "valor": "0,28–0,33 / 0,80–1,10 / 0,15–0,25 %", "item": "Tabela 1"},
+    {"parametro": "4340 — C / Ni / Cr / Mo", "valor": "0,38–0,43 / 1,65–2,00 / 0,70–0,90 / 0,20–0,30 %", "item": "Tabela 1"},
+    {"parametro": "Faixa de C fora do padrão (máx. até 0,55 %)", "valor": "0,05 %", "item": "Tabela 2"},
+    {"parametro": "Fora do padrão — P / S máx.", "valor": "0,035 / 0,040 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Ensaios mecânicos (qualidade estrutural)",
+   "item": "7, Tabela 3",
+   "texto": "Qualidade comum não tem ensaio. Na estrutural, tração (e dureza Rockwell, se compatível) conforme o pedido, combinada com o fabricante: 2 trações e 2 durezas por corrida e lote de tratamento. Material recozido ou normalizado passa por 2 dobramentos longitudinais por lote (mesma corrida, condição, acabamento, espessura e tratamento), com bordas sem rebarba.",
+   "valores": [
+    {"parametro": "Largura do CP de dobramento", "valor": "≥ 3/4 in (19 mm) ou a largura do material, se menor", "item": "7.2.2.3", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#largura"},
+    {"parametro": "Dobramento 180° — C ≤ 0,30 % (qualquer espessura)", "valor": "raio = 1/2 t", "item": "Tabela 3", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Dobramento 180° — C > 0,30 %, t ≤ 0,1250 in (3,175 mm)", "valor": "raio = 1/2 t", "item": "Tabela 3", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Dobramento 180° — C > 0,30 %, t 0,1250–0,2499 in (3,175–6,347 mm)", "valor": "raio = t", "item": "Tabela 3", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg", "esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Acabamento, oleamento e bordas",
+   "item": "8",
+   "texto": "Laminado a quente: com carepa (pode-se pedir descarepado), sem óleo se com carepa e oleado se descarepado; borda de laminação. Laminado a frio: acabamento fosco comercial, oleado (ou seco, se pedido); chapa com borda cortada e tira com borda nº 3. Outras bordas pela A505."
+  }
+ ]
+}

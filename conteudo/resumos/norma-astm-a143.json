@@ -1,0 +1,56 @@
+{
+ "id": "ASTM-A143",
+ "titulo": "ASTM A143 (74, reaprov. 1999) — Prevenção e detecção de fragilização em aço estrutural galvanizado a fogo",
+ "secoes": [
+  {
+   "titulo": "Causas da fragilização",
+   "item": "1, 2, 3",
+   "texto": "Prática para evitar que peças de aço galvanizadas depois de fabricadas percam ductilidade, e ensaios para detectar isso. Fragilização = perda total ou parcial de ductilidade (ruptura sem deformação apreciável). Causas típicas: envelhecimento após deformação a frio (acelerado na temperatura do banho de zinco), hidrogênio absorvido na decapagem ácida e concentração de tensões em entalhes, furos, raios pequenos e dobras fechadas. Baixa temperatura de serviço aumenta o risco de ruptura frágil. Não é ocorrência comum quando fabricação e galvanização são bem feitas.",
+   "valores": [
+    {"parametro": "Temperatura do banho de galvanização (referência)", "valor": "≈ 455 °C (850 °F)", "item": "3.1"},
+    {"parametro": "Hidrogênio preocupa acima de", "valor": "≈ 150 ksi (1100 MPa) de resistência à tração, ou trabalho a frio severo antes da decapagem", "item": "3.2"}
+   ]
+  },
+  {
+   "titulo": "Dobramento, puncionamento e tratamento térmico",
+   "item": "5",
+   "texto": "Usar aço de forno Siemens-Martin, oxigênio ou elétrico. Raio de dobramento a frio conforme a prática ou o fabricante do aço; dobra mais fechada deve ser a quente ou seguida de recozimento/alívio. Furos puncionados em peças grossas devem ser alargados, furados com broca ou tratados antes da galvanização. Quando preciso, o tratamento térmico vem antes da galvanização: recozimento subcrítico para deformação forte (laminação a frio, bordas cisalhadas, furos puncionados, barras e parafusos conformados a frio); alívio de tensões ou normalização para deformação leve (dobramento, perfilação).",
+   "valores": [
+    {"parametro": "Raio de dobramento a frio usual", "valor": "≥ 3 × espessura da seção", "item": "5.1", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#raio-dobra"},
+    {"parametro": "Puncionar sem tratamento — espessura até", "valor": "1/4 in (6,35 mm)", "item": "5.2", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#espessura-puncao"},
+    {"parametro": "Faixa pouco afetada pelo puncionamento (boa prática)", "valor": "5/16 a 11/16 in (7,94 a 17,46 mm)", "item": "5.2", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#espessura-puncao"},
+    {"parametro": "Perfis ≥ 3/4 in (19,05 mm) — alargar furo puncionado", "valor": "remover ≥ 1/16 in (1,59 mm) da periferia (ou furar/tratar)", "item": "5.2", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#alargamento"},
+    {"parametro": "Recozimento subcrítico", "valor": "650–705 °C (1200–1300 °F)", "item": "5.3"},
+    {"parametro": "Alívio de tensões máx. / normalização", "valor": "595 °C (1100 °F) / 870–925 °C (1600–1700 °F)", "item": "5.3"},
+    {"parametro": "Tempo no patamar", "valor": "≈ 1 h por polegada (25,4 mm) de espessura", "item": "5.3"}
+   ],
+   "figuras": ["esquemas/galvanizacao-fragilizacao-ensaios.svg"]
+  },
+  {
+   "titulo": "Preparação e responsabilidades",
+   "item": "6, 7",
+   "texto": "Decapagem quente demais, longa demais ou com ácido mal inibido aumenta a absorção de hidrogênio e o risco de trincas; aquecer a peça depois da decapagem e antes do banho expulsa a maior parte do hidrogênio. Jateamento seguido de decapagem rápida é alternativa. Projeto e escolha do aço cabem ao projetista e ao fabricante; decapagem e galvanização corretas, ao galvanizador.",
+   "valores": [
+    {"parametro": "Aquecimento para expulsar hidrogênio", "valor": "150 °C (300 °F) após decapagem", "item": "6.1"}
+   ]
+  },
+  {
+   "titulo": "Ensaios de fragilização",
+   "item": "8",
+   "texto": "Uma peça reprovada → ensaiar mais duas; falha de qualquer uma reprova o lote. Ferragens (parafusos, degraus de poste, barras): dobrar no torno de bancada a peça galvanizada e uma não galvanizada até trincar ou até 90°, e comparar — devem dobrar praticamente o mesmo; descascamento do zinco não conta; em peça roscada, dobrar fora da rosca; vergalhão já dobrado é desdobrado. Peças fundidas pequenas: golpe de martelo — trincar só depois de galvanizada indica fragilização. Cantoneiras: CP cortado antes da galvanização, com furo no meio feito pelo mesmo processo da obra; após galvanizar, carga lenta entre apoios até romper; mede-se o alongamento numa base marcada sob o furo e, se preciso, a redução de espessura em três pontos (lado externo do furo, lado interno, meio da aba).",
+   "valores": [
+    {"parametro": "Dobramento de ferragem — até", "valor": "trincar ou 90°, o que vier antes", "item": "8.2", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#angulo-dobra"},
+    {"parametro": "Martelo para peças pequenas", "valor": "2 lb (1 kg)", "item": "8.3"},
+    {"parametro": "Base de medida na cantoneira", "valor": "2 in (50,8 mm); 1 in (25,4 mm) se espessura < 1/2 in (12,7 mm) ou borda do furo a < 3/8 in (9,52 mm) da borda", "item": "8.4.1", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#base-medida"},
+    {"parametro": "Aba até 4 in (102 mm) — vão entre apoios / comprimento mín.", "valor": "14 in (356 mm) / 18 in (457 mm)", "item": "8.4.2.1", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#vao-apoios"},
+    {"parametro": "Aba 4–6 in (102–152 mm) — vão / comprimento mín.", "valor": "20 in (508 mm) / 24 in (610 mm)", "item": "8.4.2.1", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#comprimento"},
+    {"parametro": "Aba 6–8 in (152–203 mm) — vão / comprimento mín.", "valor": "30 in (762 mm) / 36 in (914 mm)", "item": "8.4.2.1", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#aba"},
+    {"parametro": "Leitura do alongamento", "valor": "0,01 in (0,25 mm), régua flexível", "item": "8.4.2.2", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#base-medida"},
+    {"parametro": "Redução de espessura — pontos a, b, c", "valor": "média de 3 medições com micrômetro de ponta esférica", "item": "8.4.2.3", "cota": "esquemas/galvanizacao-fragilizacao-ensaios.svg#pontos-abc"},
+    {"parametro": "Temperatura do CP no ensaio", "valor": "16–32 °C (60–90 °F)", "item": "8.4.2.4"},
+    {"parametro": "Aceitação", "valor": "alongamento ≥ 5 %; senão, alongamento + redução média de espessura ≥ 10", "item": "8.4.3"}
+   ],
+   "figuras": ["esquemas/galvanizacao-fragilizacao-ensaios.svg"]
+  }
+ ]
+}

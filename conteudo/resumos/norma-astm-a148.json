@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A148",
+ "titulo": "ASTM A148/A148M (93b, reaprov. 1998) — Fundidos de aço de alta resistência para fins estruturais",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e tratamento térmico",
+   "item": "1, 3, 5, 6, 7",
+   "texto": "Fundidos de aço carbono e liga para tensões mais altas que as da A27. O grau é nomeado pela resistência e escoamento mínimos em ksi (ex. 80-40, 105-85, 260-210); os graus com sufixo L exigem Charpy. Requisitos gerais pela A781 (prevalece a A148 em conflito). Toda peça é tratada termicamente (recozimento pleno, normalização, normalização e revenido ou têmpera e revenido), depois de esfriar abaixo da faixa de transformação, em forno com pirômetro. Só S e P são especificados; C, Mn, Si e liga ficam a critério do fabricante (ou por acordo).",
+   "valores": [
+    {"parametro": "S / P máx. — graus até 150-135", "valor": "0,06 / 0,05 %", "item": "Tabela 1", "nota": "OCR — conferir"},
+    {"parametro": "S / P máx. — graus 165-150 e acima (incl. L)", "valor": "0,020 / 0,020 %", "item": "Tabela 1", "nota": "OCR — conferir"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Tração e Charpy",
+   "item": "8, 9, Tabelas 2 e 3",
+   "texto": "Uma tração por corrida (CP da Fig. 5 da A370), arredondando a 5 MPa e a 1 %. Os graus L levam 3 CPs Charpy V a −40 °C por corrida: média e dois valores acima do mínimo médio, e nenhum abaixo do mínimo individual. Outros graus podem pedir Charpy pelo S9 da A781. Se falhar, o fabricante pode retratar e ensaiar de novo com o número completo de CPs.",
+   "valores": [
+    {"parametro": "80-40 / 80-50 — alongamento / estricção mín.", "valor": "18 / 30 % e 22 / 35 %", "item": "Tabela 2", "nota": "OCR — conferir"},
+    {"parametro": "90-60 / 105-85 — alongamento / estricção mín.", "valor": "20 / 40 % e 17 / 35 %", "item": "Tabela 2", "nota": "OCR — conferir"},
+    {"parametro": "115-95 / 130-115 — alongamento / estricção mín.", "valor": "14 / 30 % e 11 / 25 %", "item": "Tabela 2", "nota": "OCR — conferir (resistência do 115-95 aparece como 445 no OCR)"},
+    {"parametro": "135-125 / 150-135 — alongamento / estricção mín.", "valor": "9 / 22 % e 7 / 18 %", "item": "Tabela 2", "nota": "OCR — conferir"},
+    {"parametro": "165-150 / 210-180 / 260-210 — alongamento mín.", "valor": "5 / 4 / 3 %", "item": "Tabela 2", "nota": "OCR — conferir"},
+    {"parametro": "Charpy dos graus L — temperatura", "valor": "−40 °C ± 1 °C (−40 °F ± 2 °F)", "item": "9.2"},
+    {"parametro": "Charpy 165-150L — média / individual mín.", "valor": "27 J (20 ft·lbf) / 22 J (16 ft·lbf)", "item": "Tabela 3", "nota": "OCR — conferir"},
+    {"parametro": "Charpy 210-180L — média / individual mín.", "valor": "20 J (15 ft·lbf) / 16 J (12 ft·lbf)", "item": "Tabela 3", "nota": "OCR — conferir"},
+    {"parametro": "Charpy 260-210L — média / individual mín.", "valor": "8 J (6 ft·lbf) / 5 J (4 ft·lbf)", "item": "Tabela 3", "nota": "OCR — conferir"},
+    {"parametro": "Barra ICI — base de medida / Ø da seção", "valor": "4 : 1", "item": "Tabela 2, nota", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Barras de ensaio e reparo por solda",
+   "item": "11, 12, 13",
+   "texto": "Barras vazadas da mesma corrida (integrais ou blocos separados como na A781) e tratadas com as peças; tratadas em carga separada, as temperaturas têm de ficar próximas das da peça. CP pode ser tirado da própria peça tratada. Em peças temperadas e revenidas com seção determinante grande vale o S15 da A781. Reparo por solda inspecionado como a peça; com S2, cavidades fundas ou grandes são radiografadas, e soldas desse porte recebem alívio ou tratamento térmico. Amostras reprovadas ficam guardadas 2 semanas para contestação.",
+   "valores": [
+    {"parametro": "Barra tratada à parte — austenitização", "valor": "dentro de 25 °F (≈ 14 °C) da peça; revenido no máx. 25 °F acima", "item": "11.2.1"},
+    {"parametro": "Seção determinante que aciona o S15 (temperado e revenido)", "valor": "> 3 in", "item": "11.1.1", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Cavidade de reparo que exige RT (com S2) e alívio", "valor": "> 20 % da parede ou > 1 in (25 mm), o menor; ou área > ≈ 10 in² (65 cm²)", "item": "12.1, 12.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S1, S2, S6, S8, S9, S15",
+   "texto": "Por pedido: partículas magnéticas, radiografia, certificação, marcação, Charpy com temperatura e critério (energia, expansão lateral ou % de fratura dúctil) combinados, e locais alternativos de CP de tração na própria peça.",
+   "valores": [
+    {"parametro": "S9 — Charpy", "valor": "3 CPs tipo A da A370 por corrida; só um abaixo do mínimo especificado", "item": "S9.1, S9.2"}
+   ]
+  }
+ ]
+}

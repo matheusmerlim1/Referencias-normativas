@@ -1,0 +1,52 @@
+{
+ "id": "ASTM-A570",
+ "titulo": "ASTM A570/A570M (98) — Chapa fina e tira de aço carbono estrutural laminadas a quente",
+ "secoes": [
+  {
+   "titulo": "Escopo e graus",
+   "item": "1, 3, 6",
+   "texto": "Chapa fina e tira de aço carbono estrutural laminadas a quente, em bobina ou cortadas, para uso estrutural com propriedades mecânicas exigidas. Graus 30, 33, 36 (tipos 1 e 2), 40, 45, 50 e 55 (escoamento mínimo em ksi). Fornecida laminada a quente; decapada ou jateada se pedido (aí sai oleada, salvo pedido seco). Tolerância de espessura padrão ou restrita pelas tabelas da A568 (nem todo produtor atende). Requisitos gerais pela A568 e A749.",
+   "valores": [
+    {"parametro": "Espessura máx.", "valor": "0,229 in (6,0 mm)", "item": "1.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "4, Tabelas 1 e 2",
+   "texto": "Elementos não especificados podem existir, com limites individuais e somatórios (que deixam de valer se algum deles for especificado); todos vão no certificado.",
+   "valores": [
+    {"parametro": "C / Mn máx. — graus 30 a 40 / 36 tipo 2 a 55", "valor": "0,25 / 0,90 % e 0,25 / 1,35 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,035 / 0,04 %", "item": "Tabela 1"},
+    {"parametro": "Cu / Ni / Cr / Mo máx. (corrida)", "valor": "0,20 / 0,20 / 0,15 / 0,06 %", "item": "Tabela 2"},
+    {"parametro": "Soma Cu+Ni+Cr+Mo / Cr+Mo máx.", "valor": "0,50 % / 0,16 %", "item": "Tabela 2, notas A e B"},
+    {"parametro": "V / Nb máx. (corrida)", "valor": "0,008 / 0,008 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Tração",
+   "item": "5.1, Tabela 3",
+   "texto": "Duas trações por corrida ou lote de 50 t (uma, se menos); mais grosso e mais fino se a espessura variar muito. CP longitudinal, na espessura total, a meio caminho entre centro e borda, junto ao material qualificado; escoamento por offset 0,2 % ou extensão 0,5 %. Em bobina, ensaio só na ponta; no resto da bobina admite-se até 90 % dos mínimos. O alongamento mínimo cai com a espessura.",
+   "valores": [
+    {"parametro": "Escoamento mín. — 30 / 33 / 36 / 40 / 45 / 50 / 55", "valor": "205 / 230 / 250 / 275 / 310 / 345 / 380 MPa", "item": "Tabela 3"},
+    {"parametro": "Rm mín. — 30 / 33 / 36-1 / 40 / 45 / 50 / 55", "valor": "340 / 360 / 365 / 380 / 415 / 450 / 480 MPa", "item": "Tabela 3", "nota": "Grau 36 tipo 2: 400–550 MPa."},
+    {"parametro": "Alongamento em 2 in — esp. 2,5–6,0 mm (grau 30 → 55)", "valor": "25 → 15 %", "item": "Tabela 3", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Alongamento em 2 in — esp. 0,65–1,6 mm (grau 30 → 55)", "valor": "21 → 9 %", "item": "Tabela 3", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Variação de espessura que exige ensaio no mais grosso e no mais fino", "valor": "≥ 0,050 in (1,27 mm)", "item": "5.1.2", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Posição do CP", "valor": "a meio caminho entre o centro e a borda da largura", "item": "5.1.3.3", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#largura"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Raio mínimo de dobramento (sugestão)",
+   "item": "5.2, Apêndice X1",
+   "texto": "Raios internos mínimos sugeridos para dobras de 90° na oficina; dobras mais fechadas, curvas, com estiramento ou estampagem devem ser combinadas com o produtor.",
+   "valores": [
+    {"parametro": "Graus 30 e 33", "valor": "1 t", "item": "Tabela X1", "cota": "esquemas/vaso-conformacao-frio.svg#Rf"},
+    {"parametro": "Grau 36 tipo 1 / tipo 2", "valor": "1 1/2 t / 2 t", "item": "Tabela X1", "cota": "esquemas/vaso-conformacao-frio.svg#Rf"},
+    {"parametro": "Graus 40 e 45 / 50 / 55", "valor": "2 t / 2 1/2 t / 3 t", "item": "Tabela X1", "cota": "esquemas/vaso-conformacao-frio.svg#Rf"}
+   ],
+   "figuras": ["esquemas/vaso-conformacao-frio.svg"]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "ASTM-F1384",
+ "titulo": "ASTM F1384 (93) — Ensaio de fogo de portas de divisória naval (joiner doors)",
+ "secoes": [
+  {
+   "titulo": "Escopo e significado",
+   "item": "1, 3",
+   "texto": "Ensaio de fogo de conjuntos de porta (porta + batente) de vários materiais, instalados em aberturas de anteparas para retardar a passagem do fogo. Mede se a porta permanece na abertura durante a exposição padrão seguida de jato de mangueira (como E119 e E152), e quanto limita o aquecimento da face não exposta. Dá medida relativa para órgãos reguladores, não a adequação após um incêndio real nem o risco real. Não avalia anteparas de outro material, fumaça e gases tóxicos, nem limita aberturas em vidros ou frestas porta-batente. Qualquer mudança construtiva pode alterar o desempenho. Unidades SI.",
+   "figuras": ["esquemas/porta-naval-ensaio-fogo.svg"]
+  },
+  {
+   "titulo": "Forno: curva, termopares e pressão",
+   "item": "4, 5, 6",
+   "texto": "Temperatura do forno controlada para seguir a curva padrão (acima da inicial). Precisão pela área sob a curva da média: ± 15 % nos primeiros 10 min, ± 10 % na primeira meia hora, ± 5 % depois; após 10 min, a média não se afasta mais que ± 100 °C. Termopares de forno de fio, junta quente soldada ou crimpada (resposta não pior que a de um termopar crimpado de 0,38 g), isolados em cerâmica dentro de tubo de aço refratário vedado com argila; tubos móveis para manter a distância quando o corpo de prova empena; sem chama direta. Sobrepressão no forno durante o ensaio (exceto nos primeiros 5 min) e pressão positiva em 2/3 da altura da porta.",
+   "valores": [
+    {"parametro": "Curva padrão — 5 / 10 / 15 / 30 min", "valor": "556 / 659 / 718 / 821 °C", "item": "4.2"},
+    {"parametro": "Curva padrão — 60 / 90 / 120 min", "valor": "925 / 978 / 1 010 °C", "item": "4.2", "nota": "OCR — conferir 90 min (a curva ISO 834 dá 986 °C)."},
+    {"parametro": "Termopares de forno — nº e fio", "valor": "≥ 4, fio Ø 0,75 a 1,5 mm; acima de 4,65 m², 1 por 1,25 m²", "item": "5.1", "cota": "esquemas/porta-naval-ensaio-fogo.svg#termopar-forno"},
+    {"parametro": "Espaçamento entre termopares de forno", "valor": "0,75 a 1,25 m (horizontal e vertical)", "item": "5.1", "cota": "esquemas/porta-naval-ensaio-fogo.svg#termopar-forno"},
+    {"parametro": "Distância da junta quente à face exposta", "valor": "arco de raio 100 mm toca a face", "item": "5.2, 5.6", "cota": "esquemas/porta-naval-ensaio-fogo.svg#junta-face"},
+    {"parametro": "Isolador cerâmico / projeção da junta / projeção do isolador fora do tubo", "valor": "Ø ≤ 10 mm / 25 mm / 75 mm", "item": "5.5", "cota": "esquemas/porta-naval-ensaio-fogo.svg#junta-face"},
+    {"parametro": "Sobrepressão do forno", "valor": "10 ± 2 Pa a 3/4 da altura da porta", "item": "6.2", "cota": "esquemas/porta-naval-ensaio-fogo.svg#pressao"}
+   ],
+   "figuras": ["esquemas/porta-naval-ensaio-fogo.svg"]
+  },
+  {
+   "titulo": "Temperatura da face não exposta e movimento",
+   "item": "7, 8",
+   "texto": "Termopar de disco: fios de 0,5 mm brasados no mesmo lado de um disco de cobre, sob almofada incombustível furada para os fios, sem adesivo entre disco e corpo de prova; fios saindo da almofada e isolados com malha de vidro; cabos apoiados para não arrancar os termopares. Posições: um no centro de cada quarto da porta, um no centro (nenhum sobre reforço passante), um num enrijecedor a 3/4 da altura e um no centro do visor. Leituras a cada 5 min. Movimento máximo da borda da porta em relação ao batente registrado a cada 15 min.",
+   "valores": [
+    {"parametro": "Disco de cobre / fios", "valor": "Ø 12 mm × 0,2 mm / Ø 0,5 mm, sobreposição ≥ 4 mm", "item": "7.1.1, 7.1.2", "cota": "esquemas/porta-naval-ensaio-fogo.svg#disco"},
+    {"parametro": "Almofada incombustível", "valor": "30 × 30 × 2 mm; 900 kg/m³ ± 10 %; k = 0,13 W/(m·°C) ± 10 % a 100 °C; furos a 12 mm", "item": "7.1.3–7.1.5", "cota": "esquemas/porta-naval-ensaio-fogo.svg#disco"},
+    {"parametro": "Fio saindo da almofada", "valor": "≥ 150 mm", "item": "7.1.6", "cota": "esquemas/porta-naval-ensaio-fogo.svg#disco"},
+    {"parametro": "Termopar no enrijecedor", "valor": "a 3/4 da altura a partir da base", "item": "7.2.3", "cota": "esquemas/porta-naval-ensaio-fogo.svg#pressao"}
+   ],
+   "figuras": ["esquemas/porta-naval-ensaio-fogo.svg"]
+  },
+  {
+   "titulo": "Montagem do corpo de prova",
+   "item": "9, 10",
+   "texto": "Porta e batente ensaiados juntos, montados numa antepara de aço com isolamento A-60 aprovado; sem acabamento decorativo. Portas de giro ensaiadas abrindo para dentro e para fora do forno; trinco fechado mas sem chave, sem mola de fechamento; vedações instaladas se fizerem parte do conjunto.",
+   "valores": [
+    {"parametro": "Antepara de ensaio", "valor": "chapa de 5 mm com enrijecedores verticais L 65 × 65 × 6 mm a cada 600 mm", "item": "9.2, Fig. 5", "cota": "esquemas/porta-naval-ensaio-fogo.svg#enrijecedor"},
+    {"parametro": "Largura mín. do conjunto de ensaio", "valor": "largura do batente + 1 200 mm", "item": "9.3", "cota": "esquemas/porta-naval-ensaio-fogo.svg#largura-ensaio"},
+    {"parametro": "Altura mín. do conjunto de ensaio", "valor": "2 440 mm ou altura do batente + 150 mm", "item": "9.4", "cota": "esquemas/porta-naval-ensaio-fogo.svg#altura-ensaio"},
+    {"parametro": "Folga porta-soleira", "valor": "13 ± 2 mm", "item": "10.4", "cota": "esquemas/porta-naval-ensaio-fogo.svg#folga-inferior"},
+    {"parametro": "Folga borda da porta-batente", "valor": "3,3 ± 0,1 mm", "item": "10.4", "cota": "esquemas/porta-naval-ensaio-fogo.svg#folga-lateral"}
+   ],
+   "figuras": ["esquemas/porta-naval-ensaio-fogo.svg"]
+  },
+  {
+   "titulo": "Chama, duração, jato e relatório",
+   "item": "11–14",
+   "texto": "Ao surgir trinca ou abertura, ensaio de ignição com chumaço de algodão novo, sem tingir e sem fibra artificial (algodão hospitalar), seco em estufa e preso por clipes num quadro de arame com cabo; segurado sobre a abertura, no centro do chumaço, e repetido a cada no máximo 5 min, um chumaço por vez. Ensaio por 1 h ou o período desejado. Logo depois, jato de mangueira primeiro no centro e depois em toda a face exposta, mudando a direção devagar. Relatório: fabricante, laboratório, data, desenhos, posição dos termopares, temperaturas e pressão a cada 5 min, deformação a cada 15 min, passagem de chama ou fumaça, chamas intermitentes e resultado do jato.",
+   "valores": [
+    {"parametro": "Chumaço de algodão", "valor": "100 × 100 mm, ≈ 20 mm de espessura, 3 a 4 g; seco 1 h a 100 °C; quadro de arame Ø 1 mm; cabo ≈ 750 mm", "item": "11.1.2", "cota": "esquemas/porta-naval-ensaio-fogo.svg#chumaco"},
+    {"parametro": "Aplicação do chumaço", "valor": "a ≈ 25 mm da abertura por 30 s", "item": "11.1.3", "cota": "esquemas/porta-naval-ensaio-fogo.svg#chumaco"},
+    {"parametro": "Duração do ensaio de fogo", "valor": "1 h (ou o período pretendido)", "item": "12.1"},
+    {"parametro": "Jato — mangueira / bocal", "valor": "64 mm / ponteira lisa de 28 mm, 207 kPa na base do bocal", "item": "13.2", "cota": "esquemas/porta-naval-ensaio-fogo.svg#esguicho"},
+    {"parametro": "Jato — duração", "valor": "9,7 s por m² de porta", "item": "13.2"},
+    {"parametro": "Jato — distância do bocal", "valor": "6 m na normal ao centro da porta; se desviado até 30°, reduzir 0,3 m a cada 10°", "item": "13.3", "cota": "esquemas/porta-naval-ensaio-fogo.svg#esguicho"}
+   ],
+   "figuras": ["esquemas/porta-naval-ensaio-fogo.svg"]
+  }
+ ]
+}

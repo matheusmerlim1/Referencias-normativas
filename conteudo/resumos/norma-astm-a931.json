@@ -1,0 +1,52 @@
+{
+ "id": "ASTM-A931",
+ "titulo": "ASTM A931 (96) — Ensaio de tração de cabos de aço e cordoalhas",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos",
+   "item": "1, 3, 4",
+   "texto": "Ensaio de tração de cabos e cordoalhas em temperatura ambiente para verificar resistência mínima de aceitação ou nominal, escoamento, alongamento e módulo. Termos: área metálica (soma das áreas dos fios), resistência agregada (soma das rupturas dos fios, sem descontar a hélice), ruptura (carga última no ensaio = resistência real), passo (distância axial de uma volta completa da perna ou do fio), alma de fibra, alma de aço independente (IWRC), alma de perna (WSC), resistência nominal (de catálogo, usada no projeto). O módulo (normalmente entre 20 e 50 % da nominal) não é exigência padrão. Ensaiar cabo novo e sem fio externo danificado (dano reduz a ruptura); terminal e sua montagem influenciam o resultado — soquete vazado com zinco, metal branco ou resina é o mais eficiente.",
+   "valores": [
+    {"parametro": "Resistência mínima de aceitação", "valor": "nominal − 2 1/2 %", "item": "3.2.18"},
+    {"parametro": "Faixa usual para o módulo", "valor": "20 a 50 % da resistência nominal", "item": "3.2.19"}
+   ],
+   "figuras": ["esquemas/cordoalha-2-3-fios.svg"]
+  },
+  {
+   "titulo": "Corpo de prova e máquina",
+   "item": "5, 6",
+   "texto": "Medir Ø real, comprimento entre terminais e, se preciso, passo. Máquina verificada pela E4, carga dentro da faixa; eixo do cabo alinhado com a máquina para não induzir flexão; garras em cunha com calços iguais e paralelos, ou garras redondas especiais, prendendo todos os fios por igual; garras cônicas para soquetes cônicos.",
+   "valores": [
+    {"parametro": "Comprimento livre mín. — Ø até 1 in (25,4 mm)", "valor": "3 ft (0,91 m) entre soquetes", "item": "5.3", "cota": "esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg#comprimento-livre"},
+    {"parametro": "Comprimento livre mín. — Ø 1 1/8 a 3 in (28,6 a 77 mm)", "valor": "5 ft (1,52 m)", "item": "5.3", "cota": "esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg#comprimento-livre"},
+    {"parametro": "Comprimento livre mín. — Ø > 3 in", "valor": "20 × Ø do cabo", "item": "5.3", "cota": "esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg#comprimento-livre"}
+   ],
+   "figuras": ["esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg"]
+  },
+  {
+   "titulo": "Soquete vazado com zinco ou resina",
+   "item": "7, 8",
+   "texto": "Ponta comprida o bastante para os fios abertos chegarem ao topo do cesto. Amarração apertada de arame na base do soquete; abrir as pernas e os fios (inclusive da alma de aço) em vassoura, sem mexer no trecho amarrado; alma de fibra cortada rente. Limpar com solvente (de preferência não clorado; com vapores nocivos, só em local ventilado) ou ultrassom; ácido muriático exige neutralização com bicarbonato e cuidado com a alma. Mergulhar em fluxo quente de cloreto de zinco-amônio e secar. Fechar o feixe, colocar o soquete limpo e pré-aquecido (nunca aquecer depois de colocado), alinhar com o eixo, vedar a base com argila sem deixar entrar. Vazar zinco de alta pureza (B6) num jato contínuo até cobrir as pontas, sem 'capa'; não superaquecer o zinco. Retirar a amarração, conferir a penetração e relubrificar. Resinas termofixas conforme o fabricante, com soquetes próprios, cura em temperatura baixa sem chama.",
+   "valores": [
+    {"parametro": "Comprimento da amarração na base do soquete", "valor": "2 × Ø do cabo", "item": "7.3.1.2", "cota": "esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg#amarracao"},
+    {"parametro": "Ângulo incluso da vassoura", "valor": "≈ 60°", "item": "7.3.1.3", "cota": "esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg#vassoura"},
+    {"parametro": "Fluxo — concentração / temperatura", "valor": "453,6 g por galão (≈ 3,8 L) de água / 82–93 °C", "item": "7.3.3", "nota": "A norma converte 1 gal como 3,774 L; o correto é 3,785 L (erro da norma)."},
+    {"parametro": "Pré-aquecimento do soquete", "valor": "93–204 °C (200–400 °F)", "item": "7.3.4"},
+    {"parametro": "Temperatura de vazamento do zinco / máx.", "valor": "510–521 °C / nunca acima de 649 °C (1200 °F)", "item": "7.3.5"},
+    {"parametro": "Cura de resina com calor", "valor": "121–149 °C (250–300 °F)", "item": "8.3"}
+   ],
+   "figuras": ["esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg"]
+  },
+  {
+   "titulo": "Execução, segurança e reteste",
+   "item": "9, 10",
+   "texto": "Medir o Ø do jeito certo (sobre as cristas das pernas, não entre elas). Zerar, carregar até a carga começar a cair, o que vem com estalos de fios rompendo. Fios soltos podem ser arremessados longe — proteção em volta do cabo, do operador e dos observadores. Resultado comparado com a especificação; alongamento e módulo das cordoalhas A586/A603 seguem essas normas; escoamento pela E8.",
+   "valores": [
+    {"parametro": "Medição do diâmetro", "valor": "no maior diâmetro circunscrito (sobre as pernas)", "item": "9.1, Figs. 5 e 6", "cota": "esquemas/lingadas-acessorios-diametro-cabo.svg#d"},
+    {"parametro": "Velocidade máx. (controle do operador)", "valor": "0,032 in/min por in de base de medida (base típica 60 in = 1 524 mm)", "item": "9.2", "cota": "esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg#comprimento-livre"},
+    {"parametro": "Reteste obrigatório", "valor": "abaixo de 97 1/2 % da nominal, escorregamento no terminal ou ruptura a menos de 1 Ø do terminal", "item": "10.2", "cota": "esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg#soquete"}
+   ],
+   "figuras": ["esquemas/lingadas-acessorios-diametro-cabo.svg", "esquemas/lingadas-acessorios-cabo-ensaio-ruptura.svg"]
+  }
+ ]
+}

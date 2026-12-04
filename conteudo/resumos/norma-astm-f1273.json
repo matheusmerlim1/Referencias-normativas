@@ -1,0 +1,59 @@
+{
+ "id": "ASTM-F1273",
+ "titulo": "ASTM F1273 (91, reaprovada 1996) — Corta-chamas de respiro de tanque",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e pedido",
+   "item": "1, 3, 4, 5",
+   "texto": "Requisitos mínimos de projeto, construção, desempenho e ensaio de corta-chamas que protegem tanques com vapores de líquidos inflamáveis ou combustíveis. O elemento funciona por resfriamento (extinção) da chama nas passagens estreitas. Corta-chamas conforme esta norma também atende à IMO MSC/Circ. 373/Rev. 1. Tipo I — ponta de linha (descarga para a atmosfera); tipo II — em linha. O pedido traz tipo, NPS, cada gás ou vapor do tanque com seu MESG (folga experimental máxima segura), faixa de temperatura ambiente, a instalação (trecho de tubo até a atmosfera ou fonte de ignição), materiais e vazão máxima com a perda de carga de projeto.",
+   "valores": [
+    {"parametro": "Temperatura máx. dos vapores", "valor": "60 °C", "item": "1.2"},
+    {"parametro": "MESG abaixo do qual o ensaio usa o próprio vapor (ou meio de MESG ≤ ao dele)", "valor": "0,9 mm", "item": "1.2, 9.1.1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#mesg"}
+   ],
+   "figuras": ["esquemas/corta-chama-respiro-ensaio.svg"]
+  },
+  {
+   "titulo": "MESG de gases e vapores (Tabela 1)",
+   "item": "Tabela 1",
+   "texto": "Quanto menor o MESG, mais fina tem de ser a passagem do elemento para barrar a chama. Hidrogênio, acetileno, dissulfeto de carbono e gás d'água exigem ensaio específico.",
+   "valores": [
+    {"parametro": "Metano / propano / butano", "valor": "1,170 / 0,965 / 1,066 mm", "item": "Tabela 1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#mesg"},
+    {"parametro": "Hexano / heptano / benzeno / xileno", "valor": "0,965 / 0,965 / 0,99 / 1,066 mm", "item": "Tabela 1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#mesg"},
+    {"parametro": "Acetona / metanol / etanol / éter etílico", "valor": "1,016 / 0,915 / 1,016 / 0,864 mm", "item": "Tabela 1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#mesg"},
+    {"parametro": "Etileno / óxido de etileno / monóxido de carbono", "valor": "0,71 / ≈ 0,65 / 0,915 mm", "item": "Tabela 1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#mesg"},
+    {"parametro": "Hidrogênio / dissulfeto de carbono / acetileno / gás de hulha", "valor": "0,102 / 0,203 / < 0,025 / 0,482 mm", "item": "Tabela 1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#mesg"},
+    {"parametro": "Amônia", "valor": "3,33 mm", "item": "Tabela 1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#mesg"}
+   ],
+   "figuras": ["esquemas/corta-chama-respiro-ensaio.svg"]
+  },
+  {
+   "titulo": "Materiais e construção",
+   "item": "6, 7",
+   "texto": "Carcaça e peças de pressão com materiais da F1155 ou do ASME VIII-1; elemento, juntas e vedações resistentes à água do mar e ao produto; nada não metálico em partes de pressão, exceto juntas e vedações incombustíveis; parafusos no mínimo como os da B16.5; atenção à corrosão galvânica. Carcaça estanque a gás; elemento assentado com contato metal-metal sem fresta por onde a chama passe; juntas planas usinadas. Resistir às pressões e temperaturas de operação e do ensaio de fogo. Ligações pelas normas B16 da F1155; soldas pela F722 e ASME VIII-1, qualificação pela Seção IX. Elemento removível para inspeção e limpeza sem tirar o corpo da linha; drenagem de condensado sem perder a função; fixações travadas; projeto contra incrustação; operar em toda a faixa de temperatura. Ponta de linha descarrega verticalmente para cima.",
+   "valores": [
+    {"parametro": "Área livre líquida do elemento", "valor": "≥ 1,5 × área da seção da entrada", "item": "7.2.1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#area-livre"},
+    {"parametro": "Dreno tamponado (quando o condensado não volta ao tanque)", "valor": "≥ NPS 1/2, no lado da saída para a atmosfera", "item": "7.8.1", "cota": "esquemas/corta-chama-respiro-ensaio.svg#dreno"},
+    {"parametro": "Descarga do tipo I", "valor": "vertical, para cima", "item": "7.12", "cota": "esquemas/corta-chama-respiro-ensaio.svg#vertical"}
+   ],
+   "figuras": ["esquemas/corta-chama-respiro-ensaio.svg", "esquemas/tanque-ventilacao-api2000.svg"]
+  },
+  {
+   "titulo": "Ensaios de protótipo",
+   "item": "8, 9",
+   "texto": "Laboratório independente, com relatório (desenhos, materiais, ensaios, acessórios aprovados, gases, montagem de ensaio, marcações). Ensaia-se um de cada modelo, no maior e no menor tamanho, com as folgas mais desfavoráveis da produção; mudança de projeto, material ou construção que afete corrosão, queima contínua ou retrocesso = modelo novo. Tipo I ensaiado em cada configuração de chapéu/defletor; tipo II com toda a tubulação até a atmosfera. Com aquecimento, ensaiar aquecido. Desempenho declarado (vazão em pressão e vácuo, sensibilidade, perda de carga) demonstrado. Ao fim, desmontar: nada danificado nem deformado. Meio: hexano ou gasolina (propano admitido no retrocesso) para MESG ≥ 0,9 mm, na mistura mais facilmente inflamável. Retrocesso: tanque com diafragma, corta-chamas e saco plástico cheios da mistura; três ignições ao longo do eixo do saco (junto ao corta-chamas, no ponto mais distante e no meio), uma por ensaio — sem passagem de chama (diafragma rompido denuncia). Queima contínua: sem saco, descarga vertical, chama piloto na saída; aquecer até a maior temperatura no lado do tanque, manter e parar o fluxo — sem passagem de chama.",
+   "valores": [
+    {"parametro": "Corrosão — névoa / secagem", "valor": "NaCl 20 % a 25 °C por 240 h / 48 h", "item": "8.2.2"},
+    {"parametro": "Saco plástico (sugestão)", "valor": "perímetro 2 m, comprimento 2,5 m", "item": "9.2.1.1, nota 8", "cota": "esquemas/corta-chama-respiro-ensaio.svg#saco", "nota": "A nota dá 'espessura de parede 0,05 m' — provável erro da norma (seria 0,05 mm)."},
+    {"parametro": "Pontos de ignição no retrocesso", "valor": "3, no eixo do saco: junto, no meio e no ponto mais distante", "item": "9.2.1.2", "cota": "esquemas/corta-chama-respiro-ensaio.svg#ignicao"},
+    {"parametro": "Queima contínua — critério de temperatura máxima", "valor": "subida ≤ 0,5 °C/min em 10 min; manter 10 min", "item": "9.3.1.2"},
+    {"parametro": "Queima contínua — se a temperatura não estabiliza", "valor": "2 h nas condições mais severas", "item": "9.3.1.2"}
+   ],
+   "figuras": ["esquemas/corta-chama-respiro-ensaio.svg"]
+  },
+  {
+   "titulo": "Inspeção, certificação e marcação",
+   "item": "10, 11, 12",
+   "texto": "Cada unidade conferida visual e dimensionalmente, com atenção às juntas. Manual do fabricante com instruções de instalação (configurações ensaiadas e limites), operação, manutenção e limpeza, relatório de ensaio, dados de vazão e faixa de temperatura ambiente; condensação e congelamento avaliados na especificação. Marcação permanente: fabricante, modelo, tamanhos de entrada e saída, tipo, sentido do fluxo, laboratório e relatório, menor MESG admitido, faixa de temperatura e F1273."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "ASTM-A852",
+ "titulo": "ASTM A852/A852M (97) — Chapa de aço estrutural de baixa liga temperada e revenida, escoamento 485 MPa, até 100 mm",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 4, 5, 6.3",
+   "texto": "Chapas temperadas e revenidas de alta resistência e baixa liga, patináveis, para construção soldada, rebitada ou parafusada — sobretudo pontes e edifícios soldados onde importam peso, durabilidade e tenacidade. Corrosão atmosférica bem melhor que a do aço carbono; pode ficar sem pintura. A técnica de soldagem é fundamental. Grão fino; o fabricante tempera e reveste, informando as temperaturas no certificado. Índice de corrosão atmosférica G101 ≥ 6,0. Material reprovado pode ser retratado, repetindo os ensaios. Suplementares: vácuo, análise de produto, TTPS simulado, queda de peso, ultrassom, dobramento.",
+   "valores": [
+    {"parametro": "Espessura máx.", "valor": "4 in (100 mm)", "item": "1.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"},
+    {"parametro": "Austenitização mín. / revenido mín.", "valor": "900 °C (1650 °F) / 593 °C (1100 °F)", "item": "5.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "6, Tabela 1",
+   "texto": "Composição patinável com Cr, Cu, Ni limitado e V.",
+   "valores": [
+    {"parametro": "C máx. / Mn / Si", "valor": "0,19 / 0,80–1,35 / 0,20–0,65 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,035 / 0,04 %", "item": "Tabela 1"},
+    {"parametro": "Ni máx. / Cr / Cu / V", "valor": "0,50 / 0,40–0,70 / 0,20–0,40 / 0,02–0,10 %", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Tração e Charpy",
+   "item": "7, 8, Tabela 2",
+   "texto": "Uma tração de um canto de cada chapa tratada; chapas largas ensaiadas na transversal. Até 3/4 in, CP retangular de espessura total com 1 1/2 in de largura e alongamento na base de 2 in que contém a fratura. Charpy longitudinal pela frequência H da A673 (P por acordo); temperatura mais baixa ou energia maior por acordo.",
+   "valores": [
+    {"parametro": "Escoamento mín. / Rm", "valor": "485 MPa (70 ksi) / 620–760 MPa (90–110 ksi)", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. em 2 in", "valor": "19 %", "item": "Tabela 2"},
+    {"parametro": "CP retangular (t ≤ 3/4 in, 19 mm) — largura", "valor": "1 1/2 in (40 mm)", "item": "Tabela 2, nota C", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Chapa larga — transversal e −2 pontos", "valor": "largura > 24 in (610 mm)", "item": "7.2", "cota": "esquemas/asme-ii-chapa-vaso.svg#largura"},
+    {"parametro": "Charpy V — média mín.", "valor": "27 J (20 ft·lbf) a 10 °C (50 °F) ou menos", "item": "1.2, 8.2"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/estrutural-ensaios-amostragem.svg"]
+  }
+ ]
+}

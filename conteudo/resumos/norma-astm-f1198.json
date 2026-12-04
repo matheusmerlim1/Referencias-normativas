@@ -1,0 +1,70 @@
+{
+ "id": "ASTM-F1198",
+ "titulo": "ASTM F1198 (92, reaprovada 1997) — Guia de sistemas de detecção de incêndio a bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos",
+   "item": "1, 3, 4",
+   "texto": "Seleção, instalação, manutenção e ensaio de sistemas de detecção de incêndio de navios (exceto sprinklers). Reúne exigências da Guarda Costeira dos EUA (46 CFR 76) e da SOLAS (apresentadas como obrigação) e boas práticas (como recomendação); não substitui regras nem a classificadora. Princípios úteis também para embarcações não reguladas, de recreio e militares. Cada navio exige projeto próprio; o sistema substitui com razoável segurança a vigilância permanente de tripulantes. Termos: espaços de acomodação, de serviço e de controle; praça de máquinas categoria A (combustão interna de propulsão, ou auxiliar com potência total elevada, ou caldeira/unidade de óleo); zona vertical principal (divisões por anteparas resistentes ao fogo); espaço ro-ro; espaço de categoria especial (veículos com combustível e acesso de passageiros); supervisionado (corrente contínua de monitoração dos circuitos); auto-rearmável.",
+   "valores": [
+    {"parametro": "Praça de máquinas cat. A — potência agregada mín. de máquinas de combustão auxiliares", "valor": "500 hp (375 kW)", "item": "3.1.10"},
+    {"parametro": "Comprimento médio da zona vertical principal (em geral, por convés)", "valor": "≤ 131 ft (40 m)", "item": "3.1.11", "cota": "esquemas/alarme-incendio-instalacao.svg#caminhamento"}
+   ],
+   "figuras": ["esquemas/alarme-incendio-instalacao.svg"]
+  },
+  {
+   "titulo": "Tipos de sistema e de detector",
+   "item": "5, 6, Tabela 1",
+   "texto": "Sistemas: elétrico automático (painel, detectores, acionadores manuais, alarmes, fontes) ou só manual; pneumático (tubo fechado com câmaras HAD que dilatam e movem um diafragma — sem energia externa, comum para disparar extinção em paiol de tintas e gerador de emergência); amostragem por aspiração (tubulação com ventilador e célula fotoelétrica — porões de carga, muitas vezes usando a rede de CO₂); sprinkler pressurizado com alarme. Detectores: calor (temperatura fixa, com atraso térmico; taxa de elevação, que ignora fogo lento; compensação de taxa; combinados), fumaça (ionização; fotoelétrico por obscurecimento, inclusive feixe projetado sensível a vibração do casco; por espalhamento) e chama (IR, UV, visível, com filtro de cintilação). Elementos fusíveis e de líquido não rearmáveis são proibidos pela SOLAS; todo detector (exceto sprinkler) deve ser rearmável. Recomendados (Tab. 1): fumaça em acomodações, corredores, escadas, rotas de fuga e controle; calor em serviço e paiol de tinta; amostragem em porões com CO₂, ro-ro e carga seca; chama/calor em máquinas.",
+   "valores": [
+    {"parametro": "Detector de temperatura fixa 'ordinário' — faixa de atuação", "valor": "57,2–78,9 °C (135–174 °F), onde o teto não passa de 38 °C (100 °F)", "item": "6.2"}
+   ],
+   "figuras": ["esquemas/alarme-incendio-instalacao.svg"]
+  },
+  {
+   "titulo": "Cobertura, zonas e ambiente",
+   "item": "7, 8, 9",
+   "texto": "Cobertura exigida em corredores, escadas, rotas de fuga, espaços ro-ro e praças de máquinas automatizadas; recomenda-se detector em cada camarote e em locais desassistidos. Acionadores manuais em todos os corredores de acomodação, serviço e controle, em cada saída principal e de escada, e nos espaços de categoria especial. Zonas: recomenda-se circuito separado para acionadores manuais e para detectores; zona limitada a um convés (exceto escada fechada com zona própria; escada que liga 4 ou mais níveis e é rota principal → zona separada); em navio de passageiros, BB e BE separados e dentro de uma zona vertical principal; máquinas automatizadas em zona própria. Ambiente: fabricante deve documentar efeito de temperatura, umidade, pressão, velocidade do ar, EMI/RF, corrosão, pó e vibração. Ionização: mais sensível no frio e com pressão alta, instável com rajadas; fotoelétrico: o inverso na temperatura e insensível ao vento. Evitar insuflamento, portas e exposição ao tempo; vapores, vapor d'água, cozinha e fumo dão alarme falso; solda, sol e raios perturbam detectores de chama.",
+   "valores": [
+    {"parametro": "Sensibilidade usual de detector de fumaça", "valor": "0,5 a 4 %/ft de obscurecimento (1 %/ft mais sensível; 3 %/ft mais estável)", "item": "9.3"},
+    {"parametro": "Umidade relativa sem efeito na maioria dos detectores", "valor": "até 95 % (condensação é problema)", "item": "9.5"}
+   ],
+   "figuras": ["esquemas/alarme-incendio-instalacao.svg"]
+  },
+  {
+   "titulo": "Posição e espaçamento dos detectores",
+   "item": "10, Tabela 2",
+   "texto": "Partir do espaçamento máximo da listagem (ensaios de fogo, teto liso e baixo sem fluxo de ar); reduzir com o pé-direito; montar uma grade de quadrados com um detector no centro de cada um; afastar dos difusores de ar; conferir a distância máxima de qualquer ponto ao detector; reforçar áreas de alto risco, obstruções e fluxos de ar. Detector de chama: área protegida dentro do cone de visão, a distância em que ele ainda vê um fogo de gasolina de 1 ft² (0,0929 m²).",
+   "valores": [
+    {"parametro": "Pé-direito a partir do qual se reduz o espaçamento de detector de calor / camadas intermediárias", "valor": "> 10 ft (3 m) / > 30 ft (9 m)", "item": "10.2.2", "cota": "esquemas/alarme-incendio-instalacao.svg#separacao"},
+    {"parametro": "Redução do espaçamento listado (calor) por pé-direito", "valor": "até 3,0 m 100 %; 3,7 m 91 %; 4,3 m 84 %; 4,9 m 77 %; 5,5 m 71 %; 6,1 m 64 %; 6,7 m 58 %; 7,3 m 52 %; 7,9 m 46 %; 8,5 m 40 %; 9,1 m 34 %", "item": "Tabela 2", "cota": "esquemas/alarme-incendio-instalacao.svg#separacao"},
+    {"parametro": "Distância horizontal máx. de qualquer ponto ao detector", "valor": "0,7 × espaçamento máximo reduzido", "item": "10.2.5", "cota": "esquemas/alarme-incendio-instalacao.svg#cobertura"},
+    {"parametro": "Espaçamento máx. entre detectores de fumaça (antes das reduções)", "valor": "30 ft (9 m)", "item": "10.2.6", "cota": "esquemas/alarme-incendio-instalacao.svg#separacao"},
+    {"parametro": "Afastamento mín. do detector no teto às anteparas", "valor": "1,6 ft (0,5 m)", "item": "10.2.9", "cota": "esquemas/alarme-incendio-instalacao.svg#detector-parede"}
+   ],
+   "figuras": ["esquemas/alarme-incendio-instalacao.svg", "esquemas/deteccao-incendio-gas-terrestre.svg"]
+  },
+  {
+   "titulo": "Alarmes, acionadores, painel e energia",
+   "item": "11, 12, 13",
+   "texto": "Sinal visual e sonoro no painel e nos repetidores ao atuar detector ou acionador, em defeito e em falha/transferência de energia, indicando a zona. Em máquinas automatizadas, alarme imediato no local e onde o oficial responsável ouça; sem reconhecimento, alarme geral nas acomodações, serviço, controle e máquinas cat. A. Sinalizadores contínuos (sino, sirene, buzina), distintos dos demais alarmes; defeito pode ser bip, nunca alarme de incêndio. Pelo menos um por zona; mais em zonas grandes ou ruidosas (audível com portas fechadas), com luz estroboscópica em local ruidoso. Painel no passadiço ou na estação de controle de incêndio (então repetidor supervisionado no passadiço), com quadro de instruções e planta das zonas. Relés por zona podem fechar portas corta-fogo e parar ventilação. Duas fontes de energia com relé de transferência automática, ou bateria dedicada carregada e supervisionada. Em área classificada, equipamento aprovado (intrinsecamente seguro ou à prova de explosão). Equipamento aprovado por organismo independente, com ensaios marítimos (umidade, vibração, névoa salina, temperatura, inclinação, variação de tensão).",
+   "valores": [
+    {"parametro": "Prazo para reconhecer o alarme de máquinas antes do alarme geral", "valor": "2 min", "item": "11.1.4"},
+    {"parametro": "Placa 'FIRE ALARM' junto ao sinalizador — altura das letras vermelhas", "valor": "≥ 1 in (25 mm)", "item": "11.2.3", "cota": "esquemas/alarme-incendio-instalacao.svg#avisador"},
+    {"parametro": "Distância máx. de qualquer ponto do corredor a um acionador manual", "valor": "66 ft (20 m); acionador em cada saída da zona", "item": "11.4", "cota": "esquemas/alarme-incendio-instalacao.svg#caminhamento"},
+    {"parametro": "Autonomia da bateria — passageiros / demais navios", "valor": "36 h / 18 h, e depois 5 min com todos os alarmes", "item": "11.7.2"}
+   ],
+   "figuras": ["esquemas/alarme-incendio-instalacao.svg"]
+  },
+  {
+   "titulo": "Instalação, ensaios e manutenção",
+   "item": "14–22, Tabela 3",
+   "texto": "Desenhos completos e manuais do fabricante a bordo. Em navio novo, coordenar para que nada obstrua os dispositivos depois. Equipamento de um só fornecedor (compatibilidade). Cabo contínuo entre dispositivos, sem emenda nem derivação em T (a supervisão depende do laço com resistor de fim de linha; não vale para sistemas endereçáveis). Painel em local de baixo risco, em antepara, altura confortável e protegido; baterias junto ao painel em local ventilado (gás na carga). Audibilidade verificada no mar com máquinas ligadas e portas fechadas. Ensaio funcional de cada componente no comissionamento e periodicamente (fumaça com fumaça/gás de teste; calor com fonte de calor; chama com lâmpada; interrupção de circuitos e da energia no painel; cada ponto de amostragem e funções supervisórias; bateria carregada sob carga). Livro de ocorrências e de ensaios. Após incêndio real, ensaiar e examinar tudo na área.",
+   "valores": [
+    {"parametro": "Intervalo de ensaio — detectores, acionadores, sinalizadores, painel, amostragem, portas e dampers", "valor": "6 meses (portas/dampers: inspeção visual mensal)", "item": "Tabela 3"},
+    {"parametro": "Intervalo de ensaio — baterias", "valor": "2 meses", "item": "Tabela 3"},
+    {"parametro": "Limpeza — fumaça / lentes de chama / inspeção de calor", "valor": "≤ 6 meses / ≤ 2 meses / 6 meses", "item": "20.1"}
+   ]
+  }
+ ]
+}

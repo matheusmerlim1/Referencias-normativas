@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A242",
+ "titulo": "ASTM A242/A242M (98) — Aço estrutural de alta resistência e baixa liga (patinável)",
+ "secoes": [
+  {
+   "titulo": "Escopo e fornecimento",
+   "item": "1, 3, 4",
+   "texto": "Perfis, chapas e barras de alta resistência e baixa liga para construção soldada, rebitada ou parafusada, onde importa economizar peso ou ganhar durabilidade. Resistência à corrosão atmosférica bem melhor que a do aço carbono (com ou sem cobre) — pode ficar sem pintura em muitas aplicações. Requisitos gerais pela A6 (equivalente AASHTO M 161). Produto de bobina só vale depois de desbobinado, aplainado e cortado, com dois resultados por bobina. Aço efervescente proibido.",
+   "valores": [
+    {"parametro": "Espessura máx. coberta", "valor": "4 in (100 mm)", "item": "1.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg", "esquemas/asme-ii-estrutural-produtos.svg"]
+  },
+  {
+   "titulo": "Composição e índice de corrosão",
+   "item": "5, Tabela 2",
+   "texto": "Tipo 1 com limites de C, Mn, P, S e cobre mínimo; os elementos de liga (Cr, Ni, Si, V, Ti, Zr…) são escolhidos pelo fabricante e informados na análise de corrida. O índice de resistência à corrosão atmosférica calculado pela G101 tem mínimo; a equação só foi validada dentro dos limites de composição da G101.",
+   "valores": [
+    {"parametro": "Tipo 1 — C / Mn / P / S máx.", "valor": "0,15 / 1,00 / 0,15 / 0,05 %", "item": "Tabela 2"},
+    {"parametro": "Cu mín.", "valor": "0,20 %", "item": "Tabela 2"},
+    {"parametro": "Índice de corrosão atmosférica (G101)", "valor": "≥ 6,0", "item": "5.4"}
+   ]
+  },
+  {
+   "titulo": "Tração",
+   "item": "6, Tabela 1",
+   "texto": "Chapas e barras por faixa de espessura; perfis pelos grupos de tamanho da A6. Chapa de piso não precisa de alongamento; chapa larga tem o alongamento reduzido. A norma chama de Tabela 1 a de tração e de Tabela 2 a de composição, mas o texto (5.1 e 6.1) cita o contrário.",
+   "valores": [
+    {"parametro": "Chapas e barras até 3/4 in (20 mm) — Rm / escoamento", "valor": "70 / 50 ksi (480 / 345 MPa)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Chapas e barras 3/4–1 1/2 in (20–40 mm)", "valor": "67 / 46 ksi (460 / 315 MPa)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Chapas e barras 1 1/2–4 in (40–100 mm)", "valor": "63 / 42 ksi (435 / 290 MPa)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Perfis grupos 1–2 / 3 / 4–5 — Rm / escoamento", "valor": "70/50 (485/345) · 67/46 (460/315) · 63/42 (435/290) ksi (MPa)", "item": "Tabela 1"},
+    {"parametro": "Alongamento mín. em 8 in / 2 in", "valor": "18 / 21 %", "item": "Tabela 1", "nota": "Perfis de aba larga > 426 lb/ft (634 kg/m): 18 % em 2 in."},
+    {"parametro": "Redução do alongamento — chapa larga", "valor": "−2 pontos acima de 24 in (600 mm) de largura", "item": "Tabela 1, nota C", "cota": "esquemas/asme-ii-chapa-vaso.svg#largura"}
+   ]
+  },
+  {
+   "titulo": "Requisitos suplementares (A6)",
+   "item": "S2–S15",
+   "texto": "Podem ser pedidos: análise de produto, tratamento pós-solda simulado nos CPs, Charpy V, queda de peso (drop weight), ultrassom, dobramento e estricção."
+  }
+ ]
+}

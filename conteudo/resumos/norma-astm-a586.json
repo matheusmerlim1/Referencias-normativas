@@ -1,0 +1,48 @@
+{
+ "id": "ASTM-A586",
+ "titulo": "ASTM A586 (98) — Cordoalha estrutural de fios de aço galvanizados (paralelos e helicoidais) e fio para cordoalha formada no local",
+ "secoes": [
+  {
+   "titulo": "Escopo e construção",
+   "item": "1, 3, 7.1, 8",
+   "texto": "Cordoalha estrutural pré-fabricada de fios de aço zincados, paralelos ou helicoidais, pré-estirada ou não, usada como membro tracionado de alta resistência e alto módulo (pontes estaiadas, coberturas pênseis). Fios com zinco classe A em toda a cordoalha; os fios externos podem ter classe B ou C para mais proteção. As seções de fio valem também para fio de cordoalha formada no local (spun-in-place). Camadas de fios em torno de um fio central, número e bitola a critério do fabricante. Sem emendas nos fios externos acabados (solda antes da trefilação é aceita); emendas internas espaçadas e repintadas com zinco ou composto chumbo-zinco com ≥ 50 % de Zn.",
+   "valores": [
+    {"parametro": "Faixa de diâmetros tabelados", "valor": "1/2 a 4 in (12,7 a 101,6 mm)", "item": "Tabelas 1 e 2", "cota": "esquemas/cordoalha-2-3-fios.svg#diametro-circunscrito", "nota": "Na Tabela 2 o 2 1/16 in aparece como 51,1 mm (deveria ser ≈ 52,4 mm) — erro da norma."},
+    {"parametro": "Cordoalha maior que 4 in (101,6 mm)", "valor": "permitida se ruptura, área e peso forem definidos", "item": "7.2", "cota": "esquemas/cordoalha-2-3-fios.svg#diametro-circunscrito"}
+   ],
+   "figuras": ["esquemas/cordoalha-2-3-fios.svg"]
+  },
+  {
+   "titulo": "Ruptura, pré-estiramento e módulo",
+   "item": "7.2–7.5, 9, Tabelas 1, 2 e 6",
+   "texto": "Ruptura mínima da cordoalha helicoidal por diâmetro e classe de zinco dos fios externos (B e C dão um pouco menos). Cordoalha de fios paralelos: propriedades por acordo. Pré-estiramento, quando pedido, limitado a fração da ruptura. Módulo medido, se pedido, em cada comprimento fabricado, sobre a área metálica bruta, entre 10 % e 50 % da ruptura. Ensaio de ruptura (se pedido) em cada comprimento: falha → duas novas amostras do mesmo comprimento; falha por soquete mal montado não conta.",
+   "valores": [
+    {"parametro": "Ruptura mín. 1/2 in (classe A)", "valor": "15,0 tf curtas (13,6 t)", "item": "Tabelas 1 e 2"},
+    {"parametro": "Ruptura mín. 1 in (classe A)", "valor": "61,0 tf curtas (55,3 t)", "item": "Tabelas 1 e 2"},
+    {"parametro": "Ruptura mín. 2 in (classe A)", "valor": "245 tf curtas (222,3 t)", "item": "Tabelas 1 e 2"},
+    {"parametro": "Ruptura mín. 4 in (classe A)", "valor": "925 tf curtas (839,2 t)", "item": "Tabelas 1 e 2"},
+    {"parametro": "Pré-estiramento máx.", "valor": "55 % da ruptura tabelada", "item": "7.3"},
+    {"parametro": "Base de medida do módulo", "valor": "≥ 100 in (2,54 m)", "item": "7.5", "cota": "esquemas/cordoalha-2-3-fios.svg#base-medida"},
+    {"parametro": "Módulo mín. (pré-estirada, classe A) — 1/2 a 2 9/16 in / ≥ 2 5/8 in", "valor": "165 500 / 158 600 MPa (24 000 / 23 000 ksi)", "item": "Tabela 6", "nota": "Classes B ou C nos fios externos: −6 900 MPa (1 000 ksi)."}
+   ],
+   "figuras": ["esquemas/cordoalha-2-3-fios.svg"]
+  },
+  {
+   "titulo": "Fio: tração, ductilidade e zinco",
+   "item": "4, 5, 6, Tabelas 3, 4 e 5",
+   "texto": "Fio trefilado duro, zincado a quente ou eletrolítico, ensaiado antes da fabricação da cordoalha; para cordoalha helicoidal a amostra pode ser pré-estirada a 55 % da resistência. Tensões calculadas na área real do fio com zinco. Tensão a 0,7 % de extensão sob carga com extensômetro de 10 in (ou autográfico ≥ 2 in, ampliação ≥ 250), a partir de uma carga e leitura iniciais tabeladas; depois troca-se pelo extensômetro de alongamento e soma-se 0,7 %. Ruptura nas garras abaixo do mínimo anula o ensaio; falha → duas novas amostras da mesma bobina. Massa de zinco por dissolução (A90).",
+   "valores": [
+    {"parametro": "Classe A, Ø 1,016–2,794 mm — tensão a 0,7 % / Rm / alongamento", "valor": "1 030 / 1 520 MPa / 2,0 %", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Classe A, Ø ≥ 2,820 mm", "valor": "1 100 / 1 520 MPa / 4,0 %", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Classe B / C, Ø ≥ 2,286 mm", "valor": "1 030 / 1 450 MPa e 970 / 1 380 MPa; 4,0 %", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Base do alongamento total", "valor": "10 in (250 mm)", "item": "Tabela 4, 5.2.1", "cota": "esquemas/arame-mola-ensaios.svg#base-medida"},
+    {"parametro": "Extensão a 0,7 % no extensômetro de 10 in", "valor": "0,07 in (1,78 mm)", "item": "5.2.1", "cota": "esquemas/arame-mola-ensaios.svg#base-medida"},
+    {"parametro": "Ductilidade — enrolar 2 voltas a ≤ 15 voltas/min", "valor": "mandril = 3 × Ø do fio, sem romper", "item": "5.5", "cota": "esquemas/arame-mola-ensaios.svg#mandril"},
+    {"parametro": "Aderência do zinco — 2 voltas", "valor": "mandril = 5 × Ø do fio, sem trincar/descascar ao esfregar", "item": "5.7", "cota": "esquemas/arame-mola-ensaios.svg#mandril"},
+    {"parametro": "Zinco mín. — Ø 1,016–1,549 mm (A / B / C)", "valor": "122 / 244 / 366 g/m²", "item": "Tabela 3"},
+    {"parametro": "Zinco mín. — Ø ≥ 4,775 mm (A / B / C)", "valor": "305 / 610 / 915 g/m²", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+  }
+ ]
+}

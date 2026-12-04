@@ -338,8 +338,8 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    109 com OCR); fora: 198 com ASME SA/SB/SF idêntica + 24 cópias. T1 FIXADORES FEITO (45, 584 valores, 340 com cota, +17 SVG; erros da norma: F1852 Tab. 4 0,266→0,226 in²,
    F879 Tab. 3, A761 7.4.2). T2 TUBULAÇÃO FEITO (70, 1012 valores, 649 com cota, +21 SVG; muitos erros de conversão da norma anotados).
    T3 SOLDA FEITO (52, 887 valores, 571 com cota, +15 SVG).
-   >>> RETOMAR: T4… (materiais 186 em 4 sublotes, ensaios 83, estruturas 49,
-   corrosão 52, geral 120),
+   T4 ESTRUTURAS FEITO (49, 689 valores, 363 com cota, +19 SVG).
+   >>> RETOMAR: T5… (materiais 186 em 4 sublotes, ensaios 83, corrosão 52, geral 120),
    1 agente por vez. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
    (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
    depois resumos por lote, 1 agente por vez.

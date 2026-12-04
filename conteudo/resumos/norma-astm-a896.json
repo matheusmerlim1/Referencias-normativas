@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A896",
+ "titulo": "ASTM A896 (89, reaprov. 1999) — Estudos de caso de estruturas galvanizadas em serviço",
+ "secoes": [
+  {
+   "titulo": "Escopo e uso",
+   "item": "1, 3, 4",
+   "texto": "Prática para levantar o desempenho de estruturas galvanizadas em serviço (edifícios, pontes, plantas industriais — membros estruturais, guarda-corpos e outras peças permanentes): inspeção visual, medição da espessura de zinco e relatório. Método A: retrato da condição geral no dia da inspeção, com medições em vários membros. Método B: acompanhamento preciso da perda de espessura ao longo do tempo em pontos fixos, para avaliar a corrosividade do ambiente e o efeito de orientação, elevação etc. — complementar e opcional. Instrumento recomendado: medidor eletrônico de fluxo magnético (B499), com sonda de pressão constante e apoio para superfícies curvas; no Método A serve medidor magnético de atração (E376). Outros itens: água, panos, escova de cerdas macias, padrões de calibração, marcador permanente, trena, punção e martelo.",
+   "valores": [
+    {"parametro": "Exatidão típica dos medidores eletrônicos", "valor": "±3 a ±5 %", "item": "4.3"}
+   ],
+   "figuras": ["esquemas/galvanizado-estudo-caso-gabarito.svg"]
+  },
+  {
+   "titulo": "Levantamento geral e inspeção visual",
+   "item": "5.1–5.3, 5.5",
+   "texto": "Reunir, se possível, tonelagem e custo do aço, custo da galvanização e de alternativas de pintura, áreas pintadas sobre o zinco e problemas de fabricação, montagem e operação. Dividir a instalação por ambiente corrosivo (etapa de processo, abrigado × exposto) e registrar produtos químicos, fumos, derramamentos, variações de temperatura, chuva, sal de degelo. Observar cor e flores do zinco, ferrugem, manchas, pintura, efeito de orientação, elevação e projeto, diferença entre seções leves e pesadas, aços de alto silício e estado dos fixadores. Fotos gerais, de cada ambiente e de detalhe (pontos medidos, corrosão localizada, fixadores, áreas pintadas)."
+  },
+  {
+   "titulo": "Medição de espessura — Métodos A e B",
+   "item": "5.4, Apêndice X1",
+   "texto": "Método A: pelo menos 3 membros leves (contraventamentos) e 3 pesados (pilares, vigas) por ambiente, em áreas de revestimento uniforme; fixadores no centro ou nas partes planas da cabeça/porca; calibrar antes; limpar com escova macia e água sem remover o zinco nem a película de sais básicos; ≥ 5 leituras por local e média. Método B: ≥ 3 locais por condição; calibrar no início, periodicamente e no fim; 25 leituras num quadrado com gabarito de furos, média e intervalo de confiança de 90 % (Sm90 = 0,34·s para 25 leituras); se o intervalo ficar largo, escolher outra área. Marcar os cantos com punção (ou tinta) fora da área medida e fotografar para achar o ponto nas próximas campanhas. Repetir a cada 2 anos nos primeiros anos; mesmo tipo de medidor e mesma placa de calibração. Nunca lixar nem escovar com arame — remover os sais básicos acelera a corrosão.",
+   "valores": [
+    {"parametro": "Leituras por local — Método A / Método B", "valor": "≥ 5 / 25", "item": "5.4.1.5, 5.4.2.4"},
+    {"parametro": "Área de medição do Método B", "valor": "quadrado de 50 × 50 mm (2 × 2 in)", "item": "5.4.2.4", "cota": "esquemas/galvanizado-estudo-caso-gabarito.svg#area"},
+    {"parametro": "Gabarito — grade 5 × 5, espaçamento dos furos", "valor": "12,5 mm (0,5 in)", "item": "5.4.2.4", "cota": "esquemas/galvanizado-estudo-caso-gabarito.svg#passo"},
+    {"parametro": "Gabarito — Ø dos furos", "valor": "≈ 4 mm", "item": "5.4.2.4", "cota": "esquemas/galvanizado-estudo-caso-gabarito.svg#furo"},
+    {"parametro": "Quadrado externo (cantos puncionados)", "valor": "75 × 75 mm (3 × 3 in)", "item": "5.4.2.4, 5.4.2.5", "cota": "esquemas/galvanizado-estudo-caso-gabarito.svg#externo"},
+    {"parametro": "Trocar de área se Sm90 for maior que", "valor": "6 µm (0,3 mil)", "item": "5.4.2.4"},
+    {"parametro": "Intervalo inicial entre campanhas", "valor": "2 anos", "item": "5.4.2.6"},
+    {"parametro": "Taxa de corrosão de referência do estudo estatístico", "valor": "2,5 µm/ano — diferença detectável em 10 anos com 25 leituras", "item": "X1.3"}
+   ],
+   "figuras": ["esquemas/galvanizado-estudo-caso-gabarito.svg"]
+  },
+  {
+   "titulo": "Relatório",
+   "item": "6, Apêndice X2",
+   "texto": "Usar as folhas do apêndice: empresa e local, tipo de estrutura, inspetor, data e instrumento; custos disponíveis; aparência geral e mudanças desde a última visita; no Método A, faixa das médias por membro e fixador (e diferenças por espessura de seção ou orientação); no Método B, cada local com média e intervalo de 90 %; fotos relacionadas aos locais."
+  }
+ ]
+}

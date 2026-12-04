@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A898",
+ "titulo": "ASTM A898/A898M (91, reaprov. 1996) — Ultrassom com feixe reto de perfis estruturais laminados",
+ "secoes": [
+  {
+   "titulo": "Escopo, níveis e aparelhagem",
+   "item": "1, 3, 4, 5, 6",
+   "texto": "Procedimento e critérios de aceitação para ultrassom pulso-eco com feixe reto em perfis laminados, para garantir ausência de descontinuidades internas grosseiras (rechupe, rupturas, dupla laminação). Nível II (padrão): aplicações normais, sobretudo regiões de ligação. Nível I: aplicações críticas, como banzos soldados tracionados. Aparelho pulso-eco de 1 a 5 MHz, por contato, imersão ou coluna líquida; outros cabeçotes só para avaliar e localizar indicações. Inspetores qualificados pela SNT-TC-1A ou equivalente aceita. Superfície limpa e lisa o bastante para manter o eco de fundo; resíduo de óleo/ferrugem é esperado; identificação removida por esmerilhamento deve ser refeita.",
+   "valores": [
+    {"parametro": "Espessura mín. da seção", "valor": "1/2 in (12,5 mm)", "item": "1.1", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#espessura"},
+    {"parametro": "Cabeçote redondo / quadrado", "valor": "Ø 1/2 a 1 1/8 in (12,5 a 30 mm) / 1/2 a 1 in (12,5 a 25 mm)", "item": "4.1", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#cabecote"},
+    {"parametro": "Frequência nominal", "valor": "1 a 5 MHz (abaixo de 1 MHz só por acordo)", "item": "4.1, 8.3"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-perfil-laminado.svg"]
+  },
+  {
+   "titulo": "Calibração e varredura",
+   "item": "7, 8, Tabela 1",
+   "texto": "Blocos de perfil ou chapa com acabamento e acústica semelhantes ao produto, com furo de fundo plano a uma distância de metal que depende da espessura. Sensibilidade de referência com o eco do furo entre 50 e 80 % da tela; varredura com ganho pelo menos dobrado (≈ +6 dB); avaliação sempre no nível de referência, nunca pela perda do eco de fundo. Inspeção pela face principal de cada aba e por uma face da alma (avaliação pode exigir a face oposta). Na aba sobre a alma, ajustar a escala para ver indicações entre os filetes, além da espessura da aba. Faixa de varredura completa nas duas pontas e zigue-zague no restante; indicação no nível de referência → varredura 100 % ao lado da linha nos dois sentidos. Acoplante: água, óleo solúvel, óleo ou glicerina.",
+   "valores": [
+    {"parametro": "Ø do furo de fundo plano", "valor": "1/2 in (12,5 mm)", "item": "7.1", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#furo-referencia"},
+    {"parametro": "Distância de metal — T de 1/2 a 1 in / 1 a 1 1/2 in", "valor": "1/2 in (12,5 mm) / 1/2 a 3/4 T", "item": "Tabela 1", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#distancia-metal", "nota": "Tabela truncada na cópia — conferir as faixas acima de 1 1/2 in."},
+    {"parametro": "Distância de metal — T de 1 1/2 a 2 in / acima de 2 in", "valor": "1 in (25 mm) / 1/2 a 3/4 T", "item": "Tabela 1", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#distancia-metal"},
+    {"parametro": "Faixa contínua em cada ponta", "valor": "6 in (150 mm) de largura, 10 % de sobreposição", "item": "8.4.1", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#faixa-ponta"},
+    {"parametro": "Varredura 100 % ao lado de indicação", "valor": "9 in (230 mm) para cada lado da linha", "item": "8.4.2", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#varredura-adjacente"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-perfil-laminado.svg"]
+  },
+  {
+   "titulo": "Aceitação e marcação",
+   "item": "9, 10, 11, S1–S3",
+   "texto": "Toda indicação igual ou maior que a do furo de referência é avaliada. A perda de eco sobre a alma durante a varredura da aba não reprova. O fabricante pode propor reparo em vez de rejeição. Perfis aprovados marcados UT-A-898-1 (nível I) ou UT-A-898-2 (nível II). Suplementares: áreas adicionais (S1, nível II), varredura 100 % com nível I (S2), critérios mais rígidos (S3).",
+   "valores": [
+    {"parametro": "Nível I, aba — indicação contínua que reprova", "valor": "≥ 3 in (75 mm) em qualquer direção", "item": "9.2.1", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#indicacao"},
+    {"parametro": "Nível I, aba — separação mín. entre indicações", "valor": "maior entre 1/2 da espessura e 2 in (50 mm), ou ambas num círculo de Ø 3 in (75 mm)", "item": "9.2.1", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#separacao"},
+    {"parametro": "Nível I, alma — indicação contínua que reprova", "valor": "≥ 4 in (100 mm)", "item": "9.2.2", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#indicacao"},
+    {"parametro": "Nível I, alma — separação mín.", "valor": "maior entre 1/2 da espessura da alma e 2 in (50 mm), ou num círculo de Ø 4 in (100 mm)", "item": "9.2.2", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#circulo"},
+    {"parametro": "Nível II — reprova indicação contínua", "valor": "> 15 in (375 mm) ou área > 7 in² (4 375 mm²)", "item": "9.3", "cota": "esquemas/end-ultrassom-perfil-laminado.svg#indicacao"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-perfil-laminado.svg"]
+  }
+ ]
+}

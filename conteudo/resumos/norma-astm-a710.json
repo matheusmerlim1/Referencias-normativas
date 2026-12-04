@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-A710",
+ "titulo": "ASTM A710/A710M (95) — Chapas de aço-liga Ni-Cu-Cr-Mo-Nb de baixo carbono endurecível por precipitação",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e tratamento",
+   "item": "1, 3, 5, 6, 10",
+   "texto": "Chapas de aço-liga de baixo carbono com Ni, Cu, Cr, Mo e Nb, endurecidas por precipitação (envelhecimento), para uso geral. Grau A em três classes: 1 = laminada + precipitação; 2 = normalizada + precipitação; 3 = temperada (água ou óleo) + precipitação. Tratamento de precipitação = aquecimento subcrítico que precipita constituintes submicroscópicos; encharque = manter na temperatura após a peça inteira atingi-la. Aço acalmado de grão fino (ESR/VAR permitidos). Classe 1 com tenacidade obrigatória. Material reprovado pode ser retratado, repetindo todos os ensaios.",
+   "valores": [
+    {"parametro": "Precipitação (todas as classes)", "valor": "540–705 °C (1000–1300 °F), tempo a critério do fabricante", "item": "6.1–6.3"},
+    {"parametro": "Normalização / têmpera (classes 2 e 3)", "valor": "870–930 °C (1600–1700 °F)", "item": "6.2, 6.3"},
+    {"parametro": "Espessura máx. — classe 1", "valor": "3/4 in (20 mm)", "item": "1.4", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"},
+    {"parametro": "Espessura usual máx. — classes 2 e 3", "valor": "8 in (200 mm)", "item": "1.4", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "7, Tabela 1",
+   "texto": "Análise de produto com as tolerâncias de aço-liga da A6.",
+   "valores": [
+    {"parametro": "C máx. / Mn", "valor": "0,07 / 0,40–0,70 %", "item": "Tabela 1"},
+    {"parametro": "Ni / Cr / Mo / Cu", "valor": "0,70–1,00 / 0,60–0,90 / 0,15–0,25 / 1,00–1,30 %", "item": "Tabela 1"},
+    {"parametro": "Nb mín. / P e S máx. / Si máx.", "valor": "0,02 / 0,025 / 0,40 %", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Tração",
+   "item": "8, Tabela 2",
+   "texto": "Uma tração de um canto de cada chapa tratada; chapas finas: duas chapas por lote (mesma corrida, espessura, condição e tratamento, com massa limitada). Chapa larga ensaiada na transversal com −2 pontos de alongamento. Até 3/4 in, CP retangular de espessura total.",
+   "valores": [
+    {"parametro": "Classe 1 — escoamento até 5/16 in / 5/16–3/4 in", "valor": "585 / 550 MPa (85 / 80 ksi); Rm ≥ 620 MPa", "item": "Tabela 2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Classe 2 — escoamento até 1 in / 1–2 in / 2–4 in / > 4 in", "valor": "450 / 415 / 380 / 345 MPa", "item": "Tabela 2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Classe 2 — Rm até 2 in / 2–4 in / > 4 in", "valor": "495 / 450 / 415 MPa", "item": "Tabela 2"},
+    {"parametro": "Classe 3 — escoamento até 2 in / 2–4 in / > 4 in", "valor": "515 / 450 / 415 MPa", "item": "Tabela 2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Classe 3 — Rm até 2 in / 2–4 in / > 4 in", "valor": "585 / 515 / 485 MPa", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. em 2 in", "valor": "20 %", "item": "Tabela 2"},
+    {"parametro": "Chapa fina — 2 chapas por lote", "valor": "espessura ≤ 3/8 in (10 mm); lote ≤ 15 t (13,6 Mg)", "item": "8.2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Chapa larga — ensaio transversal", "valor": "largura > 24 in (610 mm)", "item": "8.2", "cota": "esquemas/asme-ii-chapa-vaso.svg#largura"}
+   ]
+  },
+  {
+   "titulo": "Tenacidade (Charpy V)",
+   "item": "9, S94",
+   "texto": "Classe 1: obrigatória, pela frequência H da A673; transversal por acordo (só chapa); temperatura menor por acordo. Classes 2 e 3: só pelo suplementar S94, longitudinal, frequência H.",
+   "valores": [
+    {"parametro": "Classe 1 — média mín. a −45 °C (−50 °F), long. / transv.", "valor": "27 J (20 ft·lbf) / 20 J (15 ft·lbf)", "item": "9.1.2"},
+    {"parametro": "S94 classe 2 — média mín.", "valor": "69 J (50 ft·lbf) a −45 °C", "item": "S94.2"},
+    {"parametro": "S94 classe 3 — média mín.", "valor": "69 J (50 ft·lbf) a −60 °C (−80 °F)", "item": "S94.3"}
+   ],
+   "figuras": ["esquemas/estrutural-ensaios-amostragem.svg"]
+  }
+ ]
+}

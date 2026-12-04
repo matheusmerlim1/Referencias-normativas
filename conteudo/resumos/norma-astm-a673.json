@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A673",
+ "titulo": "ASTM A673/A673M (95) — Amostragem para ensaio de impacto (Charpy V) de aço estrutural",
+ "secoes": [
+  {
+   "titulo": "Escopo e pedido",
+   "item": "1, 3",
+   "texto": "Procedimento de amostragem para Charpy V longitudinal de aço estrutural, complementar às especificações de produto quando citado no pedido (equivale à AASHTO T 243). Duas frequências: H (por corrida) e P (por peça). A tenacidade varia dentro da mesma corrida e até da mesma peça — ensaiar uma chapa não garante as demais; normalização ou têmpera e revenido reduzem a dispersão. O pedido indica frequência, temperatura, energia exigida e condição (laminado, aliviado, normalizado, temperado e revenido)."
+  },
+  {
+   "titulo": "Retirada e posição dos CPs",
+   "item": "4",
+   "texto": "Ensaio = 3 CPs do mesmo local. Em chapa e barra, ao lado do CP de tração (chapa: qualquer posição de A a H da figura da norma); em perfil, na ponta, a 1/3 da distância da borda da aba até a alma. Chapa de bobina: 3 ensaios por bobina qualificadora — dois junto às trações e um logo após a última chapa. Eixo do CP paralelo à laminação (ou ao eixo do perfil), a meio caminho entre superfície e centro da espessura, entalhe perpendicular à superfície laminada. A temperatura de ensaio pode ser menor que a pedida, sem mudar a energia exigida; a real vai no relatório.",
+   "valores": [
+    {"parametro": "Aceitação do conjunto", "valor": "média ≥ mínimo; só um abaixo; nenhum abaixo de 2/3 do mínimo nem de 7 J (5 ft·lbf)", "item": "4.1"},
+    {"parametro": "CP em perfil — posição na aba", "valor": "1/3 da distância da borda da aba até a alma", "item": "4.2", "cota": "esquemas/estrutural-ensaios-amostragem.svg#perfil-terco"},
+    {"parametro": "Eixo do CP na espessura", "valor": "a meio caminho entre superfície e centro", "item": "4.2.2", "cota": "esquemas/estrutural-ensaios-amostragem.svg#quarto-espessura"},
+    {"parametro": "Chapa — CP de tração longitudinal em qualquer posição", "valor": "largura até 24 in (600 mm)", "item": "Fig. 1, nota 1", "cota": "esquemas/estrutural-ensaios-amostragem.svg#chapa-posicoes"}
+   ],
+   "figuras": ["esquemas/estrutural-ensaios-amostragem.svg"]
+  },
+  {
+   "titulo": "CPs reduzidos (energia equivalente)",
+   "item": "4.3, Tabela 1",
+   "texto": "CP de seção reduzida tem de atingir energia proporcional à exigida para o CP inteiro 10 × 10 mm.",
+   "valores": [
+    {"parametro": "Seções de CP", "valor": "10 × 10 / 10 × 7,5 / 10 × 6,7 / 10 × 5 / 10 × 3,3 / 10 × 2,5 mm", "item": "Tabela 1", "cota": "esquemas/asme-ii-charpy-expansao-lateral.svg#secao"},
+    {"parametro": "Exigência de 27 J no CP inteiro → 3/4 / 2/3 / 1/2 / 1/3 / 1/4", "valor": "20 / 18 / 14 / 10 / 7 J", "item": "Tabela 1"},
+    {"parametro": "Exigência de 34 J → 3/4 / 2/3 / 1/2 / 1/3 / 1/4", "valor": "26 / 23 / 16 / 11 / 8 J", "item": "Tabela 1"},
+    {"parametro": "Exigência de 54 J → 3/4 / 2/3 / 1/2 / 1/3 / 1/4", "valor": "41 / 37 / 27 / 18 / 14 J", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/asme-ii-charpy-expansao-lateral.svg"]
+  },
+  {
+   "titulo": "Frequência H e P",
+   "item": "5",
+   "texto": "H: um ensaio a cada 50 t do mesmo tipo de produto, laminador e corrida, em peças diferentes, no material mais grosso, e também no mais fino quando a faixa de espessuras é larga; sem peças suficientes, passa-se à espessura seguinte. Bobinas: uma bobina qualificadora (3 ensaios) a cada 50 t. P: chapa — um ensaio por chapa laminada (ou por chapa temperada e revenida; por bobina, 3); perfis — por massa do mesmo tamanho e corrida, ou por lote de forno; barras — por massa da mesma corrida e bitola, ou por carga de forno estacionário.",
+   "valores": [
+    {"parametro": "H — material até 2 in (50 mm): ensaiar também o mais fino se a diferença for", "valor": "≥ 3/8 in (10 mm)", "item": "5.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "H — material acima de 2 in: ensaiar mais grosso e mais fino se a diferença for", "valor": "≥ 1 in (25 mm)", "item": "5.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "H — chapa de bobina: mais grosso e mais fino se a diferença for", "valor": "≥ 1/16 in (2 mm)", "item": "5.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "P — perfis laminados", "valor": "1 ensaio a cada 15 t (15 Mg) do mesmo tamanho e corrida", "item": "5.2.2"},
+    {"parametro": "P — barras laminadas ou de forno contínuo", "valor": "1 ensaio a cada 5 t da mesma corrida e bitola", "item": "5.2.3"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  },
+  {
+   "titulo": "Tratamento térmico, reteste e relatório",
+   "item": "6, 7, 8, X1",
+   "texto": "Chapa pedida como laminada pode ser normalizada e/ou aliviada pelo fabricante para atingir a tenacidade. Se o fabricante da estrutura fizer o tratamento ou conformar a quente, aceita-se pelos CPs de espessura total tratados conforme o pedido. Reteste: 3 CPs novos, cada um ≥ mínimo; se falhar, retratar e ensaiar como original. Na frequência H, falha no mais grosso reprova esse material e passa-se ao seguinte. Relatório sem assinatura obrigatória, mas identificando quem emite; com H basta 1 ou 2 resultados conforme a massa embarcada. O apêndice cita levantamentos do AISI sobre a variação do Charpy na chapa."
+  }
+ ]
+}

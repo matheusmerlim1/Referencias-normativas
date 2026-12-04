@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-A611",
+ "titulo": "ASTM A611 (97) — Chapa fina de aço carbono estrutural laminada a frio",
+ "secoes": [
+  {
+   "titulo": "Escopo e graus",
+   "item": "1, 3, 4, 8, 10",
+   "texto": "Chapa fina de aço carbono estrutural (SS) laminada a frio, em bobina ou cortada, com cinco níveis de resistência: A, B, C (tipos 1 e 2), D (tipos 1 e 2) e E. A a D têm ductilidade moderada; E é totalmente encruado (full-hard), sem alongamento mínimo. Acabamento fosco salvo pedido; oleada ou seca conforme pedido; tolerância de espessura padrão ou restrita da A568. Bobinas pequenas resultantes do corte para ensaio no centro são aceitas.",
+   "valores": [
+    {"parametro": "Escoamento mín. — A / B / C / D / E", "valor": "170 / 205 / 230 / 275 / 550 MPa (25 / 30 / 33 / 40 / 80 ksi)", "item": "1.1, Tabela 3"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "6, Tabelas 1 e 2",
+   "texto": "Os tipos 2 (C e D) têm fósforo alto e menos carbono. Elementos não especificados com limites individuais e somatórios, todos informados.",
+   "valores": [
+    {"parametro": "C / Mn máx. — A, B, C1, E / D1 / C2 e D2", "valor": "0,20 / 0,60 · 0,20 / 0,90 · 0,15 / 0,60 %", "item": "Tabela 1"},
+    {"parametro": "P máx. — tipos 1 / tipos 2", "valor": "0,035 / 0,20 %", "item": "Tabela 1"},
+    {"parametro": "Cu+Ni+Cr+Mo / Cr+Mo máx. (não especificados)", "valor": "0,50 / 0,16 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Tração e dobramento",
+   "item": "7, Tabela 3, Apêndice X1",
+   "texto": "Duas trações e dois dobramentos por corrida ou lote de 50 t (um de cada se menos); mais grosso e mais fino quando a espessura varia. CP longitudinal na espessura total, a meio caminho entre centro e borda; escoamento por offset 0,2 % ou extensão 0,5 % (no grau E, tensão a 0,5 % sob carga, pois quase coincide com a resistência). Bobina: ensaio na ponta, resto ≥ 90 % dos mínimos. Reteste de dobramento: duas novas, ambas aprovadas.",
+   "valores": [
+    {"parametro": "Rm mín. — A / B / C / D / E", "valor": "290 / 310 / 330 / 360 / 565 MPa", "item": "Tabela 3"},
+    {"parametro": "Alongamento mín. em 2 in — A / B / C / D", "valor": "26 / 24 / 22 / 20 %", "item": "Tabela 3"},
+    {"parametro": "Variação de espessura que exige ensaio no mais grosso e no mais fino", "valor": "≥ 0,050 in (1,27 mm)", "item": "7.1.2, 7.2.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Raio interno mín. sugerido (dobra 90°) — A / B / C / D", "valor": "1/2 t / 1 t / 1 1/2 t / 2 t (E: não aplicável)", "item": "Tabela X1", "cota": "esquemas/vaso-conformacao-frio.svg#Rf"}
+   ],
+   "figuras": ["esquemas/vaso-conformacao-frio.svg"]
+  }
+ ]
+}

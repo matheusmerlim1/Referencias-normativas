@@ -1,0 +1,86 @@
+{
+ "id": "ASTM-A131",
+ "titulo": "ASTM A131/A131M (94) — Aço estrutural para construção naval",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e fabricação",
+   "item": "1, 4, 5",
+   "texto": "Perfis, chapas, barras e rebites de aço para construção de navios, em duas famílias: resistência comum (graus A, B, D, DS, CS, E) e alta resistência (AH, DH, EH nos níveis 32, 36 e 40). Perfis e barras saem normalmente em A, AH32 ou AH36. Aço efervescente só no grau A fino; os graus D, DS, CS, E e os de alta resistência (exceto AH32/AH36) exigem prática de grão fino. CS e E são sempre normalizados; D acima de certa espessura também; laminação controlada pode substituir a normalização do D e do DH, com mais ensaios de impacto. Em perfis, a espessura de referência é a da mesa.",
+   "valores": [
+    {"parametro": "Escoamento mín. — resistência comum", "valor": "34 ksi (235 MPa)", "item": "1.2.1"},
+    {"parametro": "Escoamento mín. — alta resistência 32 / 36 / 40", "valor": "46 / 51 / 57 ksi (315 / 350 / 390 MPa)", "item": "1.2.2", "nota": "A Tabela 3 traz [360] MPa para o nível 36 — divergência interna da norma; 51 ksi ≈ 350 MPa."},
+    {"parametro": "Aço efervescente permitido — só grau A até", "valor": "1/2 in (12,5 mm)", "item": "4.1.2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-normalizacao"},
+    {"parametro": "Grau D semiacalmado sem grão fino — até", "valor": "1 3/8 in (35 mm)", "item": "4.1.4.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-normalizacao"},
+    {"parametro": "Grau D — normalização obrigatória acima de", "valor": "1 3/8 in (35 mm); semiacalmado: acima de 1 in (25 mm)", "item": "5.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-normalizacao"},
+    {"parametro": "AH40 / DH32–DH36 (Al) — normalizar acima de", "valor": "0,50 in (12,5 mm) / 1,0 in (25 mm)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-normalizacao"},
+    {"parametro": "AH32 / AH36 — sem normalização até", "valor": "2 in (50 mm)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-normalizacao"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg", "esquemas/asme-ii-estrutural-produtos.svg"]
+  },
+  {
+   "titulo": "Composição e grão",
+   "item": "6, 7, Tabela 2",
+   "texto": "Grão fino comprovado pelo ensaio McQuaid-Ehn (nº 5 ou mais fino em 70 % da área) ou, alternativamente, por teor mínimo de alumínio, nióbio ou vanadio. Nos graus comuns, C + Mn/6 limitado; manganês pode subir até 1,65 % se esse limite for mantido. Barras chatas e perfis pequenos finos dispensam análise de produto.",
+   "valores": [
+    {"parametro": "C máx. — A / B / D / E / CS-DS / alta resistência", "valor": "0,23 / 0,21 / 0,21 / 0,18 / 0,16 / 0,18 %", "item": "Tabela 2", "nota": "Grau A: até 0,26 % em chapa ≤ 1/2 in e em perfis."},
+    {"parametro": "C + Mn/6 máx. (graus comuns)", "valor": "0,40 %", "item": "Tabela 2, nota A"},
+    {"parametro": "Mn — alta resistência", "valor": "0,90–1,60 %", "item": "Tabela 2"},
+    {"parametro": "P / S máx.", "valor": "0,035 / 0,04 %", "item": "Tabela 2"},
+    {"parametro": "Grão fino por Al (alternativa)", "valor": "Al solúvel ≥ 0,015 % ou Al total ≥ 0,020 %", "item": "7.2.1"},
+    {"parametro": "Grão fino por Nb ou V (alta resistência)", "valor": "Nb ≥ 0,020 % ou V ≥ 0,050 %", "item": "7.2.2.1"}
+   ]
+  },
+  {
+   "titulo": "Tração",
+   "item": "8.1, Tabela 3",
+   "texto": "Duas tração por corrida (uma se a corrida tem menos de 50 t), tirando do mais grosso e do mais fino quando a espessura varia muito. EH40 temperado: um ensaio por chapa. Chapa de piso com relevo não tem exigência de alongamento, mas acima de 1/2 in passa por dobramento a 180° com o relevo para dentro. Chapas largas têm o alongamento reduzido.",
+   "valores": [
+    {"parametro": "Resistência — graus comuns", "valor": "58–71 ksi (400–490 MPa)", "item": "Tabela 3", "nota": "Perfis grau A: 58–80 ksi; grau A > 1 in: escoamento pode cair para 32 ksi (220 MPa)."},
+    {"parametro": "Resistência — nível 32 / 36 / 40", "valor": "68–85 / 71–90 / 74–94 ksi (470–585 / 490–620 / 510–650 MPa)", "item": "Tabela 3"},
+    {"parametro": "Aço para rebite e flangeamento a frio — resistência / escoamento", "valor": "55–65 ksi (380–450 MPa) / 30 ksi (205 MPa)", "item": "Tabela 3"},
+    {"parametro": "Alongamento mín. em 8 in / 2 in — comuns", "valor": "21 / 24 %", "item": "Tabela 3"},
+    {"parametro": "Alongamento mín. em 8 in / 2 in — alta resistência", "valor": "19 / 22 %", "item": "Tabela 3"},
+    {"parametro": "Redução do alongamento — chapa larga", "valor": "−2 pontos para largura > 24 in (600 mm)", "item": "Tabela 3, nota F", "cota": "esquemas/asme-ii-chapa-vaso.svg#largura"},
+    {"parametro": "Variação de espessura que exige ensaio no mais grosso e no mais fino", "valor": "≥ 3/8 in (10 mm)", "item": "8.1.2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Chapa de piso > 1/2 in — dobramento 180°", "valor": "Ø interno = 3 × espessura", "item": "8.1.1.3", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  },
+  {
+   "titulo": "Charpy V",
+   "item": "8.2, 8.3, Tabelas 4 e 5",
+   "texto": "Média de 3 CPs por local; só um abaixo do mínimo e nunca abaixo de 2/3 dele; se falhar, reteste com 3 que devem todos atingir a média, ou retratamento térmico. Em chapa o CP sai de um canto; em perfil, a 1/3 da distância da borda da aba até a alma; eixo a meio caminho entre superfície e centro, entalhe perpendicular à superfície laminada. Até 2 in: exigido em B > 1 in, D, E e alta resistência (com dispensas para normalizados/tratados com grão fino). Acima de 2 in: todos os graus, salvo A acalmado, grão fino e normalizado. Amostragem por peso de corrida (50 t, 25 t ou por peça nos graus E/EH).",
+   "valores": [
+    {"parametro": "B / D / E — temperatura de ensaio", "valor": "0 °C / −10 °C / −40 °C", "item": "Tabela 4"},
+    {"parametro": "Graus comuns — energia mín. (long. / transv.)", "valor": "27 / 19 J (20 / 14 ft·lbf)", "item": "Tabelas 4 e 5"},
+    {"parametro": "Nível 32 e 36 — energia mín. (long. / transv.)", "valor": "34 / 23 J (25 / 17 ft·lbf); AH 0 °C, DH −20 °C, EH −40 °C", "item": "Tabela 4"},
+    {"parametro": "Nível 40 — energia mín. (long. / transv.)", "valor": "41 / 27 J (30 / 20 ft·lbf)", "item": "Tabela 4"},
+    {"parametro": "Grau A acima de 2 in — temperatura de ensaio", "valor": "+20 °C", "item": "Tabela 5"},
+    {"parametro": "Grau B — dispensa de Charpy até", "valor": "1 in (25 mm)", "item": "8.2.1, Tabela 4 nota A", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-normalizacao"},
+    {"parametro": "Limite entre Tabela 4 e Tabela 5", "valor": "2 in (50 mm)", "item": "8.2, 8.3", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "CP em perfil — posição na aba", "valor": "1/3 da distância da borda da aba até a alma", "item": "8.2.3", "cota": "esquemas/estrutural-ensaios-amostragem.svg#perfil-terco"},
+    {"parametro": "Eixo do CP na espessura", "valor": "a meio caminho entre superfície e centro", "item": "8.2.4", "cota": "esquemas/estrutural-ensaios-amostragem.svg#quarto-espessura"}
+   ],
+   "figuras": ["esquemas/estrutural-ensaios-amostragem.svg", "esquemas/asme-ii-charpy-expansao-lateral.svg"]
+  },
+  {
+   "titulo": "Rebites, recondicionamento e marcação",
+   "item": "8.4, 10, 12, Tabela 6",
+   "texto": "Rebites prontos de cada diâmetro: corpo dobrado sobre si a frio e cabeça achatada a quente sem trincar; barra trefilada a frio é normalizada antes do ensaio; aço efervescente para rebite precisa de impressão de enxofre. Remoção de defeito para solda não pode afinar demais a chapa. Marcação extra: F (flangeamento a frio), DN/DHN32/DHN36 quando normalizado, número da placa nos graus E/EH.",
+   "valores": [
+    {"parametro": "Cabeça de rebite achatada a quente até", "valor": "Ø = 2 1/2 × Ø do corpo", "item": "8.4.3", "cota": "esquemas/estrutural-ensaios-amostragem.svg#rebite-cabeca"},
+    {"parametro": "Dobramento de aço para rebite — Ø do pino / espessura", "valor": "≤ 3/4 in (20 mm): sobre si; 3/4–1 1/4 in: 1; > 1 1/4 in (30 mm): 2", "item": "Tabela 6", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Redução máx. de espessura ao remover defeito", "valor": "20 % da espessura nominal", "item": "10.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"}
+   ],
+   "figuras": ["esquemas/estrutural-ensaios-amostragem.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S85–S88",
+   "texto": "Por pedido: orientação definida dos CPs de tração e de impacto, normalização do DH tratado com alumínio acima de 3/4 in, e um ensaio de tração a cada 50 t de cada corrida.",
+   "valores": [
+    {"parametro": "S87 — DH (Al) normalizado acima de", "valor": "3/4 in (19 mm)", "item": "S87.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-normalizacao"}
+   ]
+  }
+ ]
+}
