@@ -1,0 +1,52 @@
+{
+ "id": "ASTM-A774",
+ "titulo": "ASTM A774/A774M (98) — Conexões de inox austenítico forjado, como soldadas, para serviço corrosivo geral em temperaturas baixas e moderadas",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 4, 7, 9",
+   "texto": "Cinco graus de conexões de inox austenítico como soldadas (sem tratamento térmico), para tubulação de baixa pressão: curvas 45° e 90°, tês, reduções, ípsilons, laterais, cruzetas e pontas para flange solto, de solda de topo ou de encaixe. Para pressão plena ou tratamento térmico, usar A403; fundidas pela A351. Feitas de chapa/bobina solubilizada (ex. A240), conformadas a quente ou a frio e soldadas com proteção gasosa, com ou sem adição, em junta de topo de penetração total (um ou dois lados, sem diferença de exigência); raiz pode ser sem adição. Entregues limpas e sem carepa. Hidrostático não exigido.",
+   "valores": [
+    {"parametro": "Ø externo", "valor": "3 a 48 in (75 a 1225 mm)", "item": "1.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#D"},
+    {"parametro": "Parede nominal", "valor": "0,062 a 0,500 in (1,6 a 12,7 mm)", "item": "1.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#t"},
+    {"parametro": "Metal de solda — 304L / 321", "valor": "E308L (ER308L) / E347 (ER347 ou ER321)", "item": "4.3.3"},
+    {"parametro": "Tolerâncias dimensionais", "valor": "MSS SP-43 (ípsilons e laterais por acordo)", "item": "8.1"}
+   ],
+   "figuras": ["esquemas/conexao-solda-topo-acabamento.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "5, Tabela 3",
+   "texto": "Graus TP304L, 316L, 317L, 321 e 347. Propriedades mecânicas são as da chapa (certificado da usina); as da conexão só se verificam por acordo.",
+   "valores": [
+    {"parametro": "C máx. — 304L/316L/317L / 321 e 347", "valor": "0,030 / 0,08 %", "item": "Tabela 3"},
+    {"parametro": "TP316L — Cr / Ni / Mo", "valor": "16,0–18,0 / 10,0–14,0 / 2,00–3,00 %", "item": "Tabela 3"},
+    {"parametro": "TP321 — Ti", "valor": "≥ 5 × C, ≤ 0,70 %", "item": "Tabela 3, nota C"},
+    {"parametro": "TP347 — Nb + Ta", "valor": "≥ 10 × C, ≤ 1,10 %", "item": "Tabela 3, nota D"}
+   ]
+  },
+  {
+   "titulo": "Qualidade superficial e reparo",
+   "item": "10, 12",
+   "texto": "Inspeção visual com sondagem da profundidade das descontinuidades típicas; as mais fundas que o limite são removidas por usinagem ou esmeril com concordância suave. Defeitos danosos podem ser reparados por solda com aprovação do comprador, depois de removidos por completo. Lote = mesmo tipo, tamanho e parede, uma corrida e um lote de eletrodo/arame.",
+   "valores": [
+    {"parametro": "Descontinuidade admitida", "valor": "≤ 5 % da parede nominal", "item": "10.1", "cota": "esquemas/conexao-solda-topo-acabamento.svg#descontinuidade"},
+    {"parametro": "Escama (fish scale) a remover", "valor": "> 1/64 in (0,4 mm)", "item": "10.3", "cota": "esquemas/conexao-solda-topo-acabamento.svg#escama"},
+    {"parametro": "Marca mecânica a remover", "valor": "> 1,6 mm", "item": "10.4", "cota": "esquemas/conexao-solda-topo-acabamento.svg#marca-mecanica", "nota": "A fração em polegada falta no texto (\"deeper than in. [1.6 mm]\") — pelo valor métrico é 1/16 in. As remissões também estão trocadas: 10.5 manda reparar \"conforme a Seção 13\" (que é Rejeição; reparo é a 12) e 12.1 cita \"o mínimo da Seção 11\" (o limite está na 10)."},
+    {"parametro": "Parede após remoção", "valor": "≥ 87,5 % da nominal", "item": "10.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#espessura-remanescente"}
+   ],
+   "figuras": ["esquemas/conexao-solda-topo-acabamento.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S1 a S5",
+   "texto": "Análise de produto do metal-base e do consumível; uma tração por lote com a solda no meio do CP (limites por acordo); ultrassom do material-base e líquido penetrante em todas as superfícies (aceitação por acordo); correntes parasitas na solda, calibradas com furo passante, entalhe tangencial transversal (lima de Ø 6 mm) ou entalhe longitudinal. Sinal igual ou maior que o do padrão reprova; peça retrabalhada repete o mesmo ensaio. Reteste com o dobro.",
+   "valores": [
+    {"parametro": "S5 — furo radial passante", "valor": "Ø ≤ 0,031 in (0,79 mm)", "item": "S5.2", "cota": "esquemas/end-tubo-inspecao-automatizada.svg#furo-padrao"},
+    {"parametro": "S5 — entalhe transversal (lima Ø 6 mm) — profundidade", "valor": "≤ 12,5 % da parede ou 0,004 in (0,102 mm), o maior", "item": "S5.3", "cota": "esquemas/end-tubo-inspecao-automatizada.svg#entalhe-transversal"},
+    {"parametro": "S5 — entalhe longitudinal", "valor": "largura ≤ 0,79 mm; profundidade ≤ 12,5 % da parede ou 0,102 mm", "item": "S5.4", "cota": "esquemas/end-tubo-inspecao-automatizada.svg#entalhe"}
+   ],
+   "figuras": ["esquemas/end-tubo-inspecao-automatizada.svg"]
+  }
+ ]
+}

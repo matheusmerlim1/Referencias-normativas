@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-A270",
+ "titulo": "ASTM A270 (98ae1) — Tubos sanitários de aço inoxidável austenítico, com e sem costura",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e composição",
+   "item": "1, 6, 7, 8, Tabela 1",
+   "texto": "Tubos sanitários de inox austenítico para a indústria de laticínios e alimentos, com acabamentos superficiais especiais; qualidade farmacêutica pode ser pedida (S2). Requisitos gerais pela A450. Sem costura ou soldados, acabados a quente ou a frio, sempre solubilizados com resfriamento rápido. Graus TP304/304L/316/316L e superausteníticos S31254, N08926, N08367. Análise de produto só se pedida (por corrida ou lote de 250 tubos).",
+   "valores": [
+    {"parametro": "Ø externo máx. coberto", "valor": "4 in (101,6 mm)", "item": "1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD", "nota": "Incoerência da própria norma: o escopo vai até 4 in, mas 12.1.2 e a Tabela 2 tratam de tubos acima de 4 in (até 9 in)."},
+    {"parametro": "Solubilização — graus comuns / N08926 / N08367", "valor": "≥ 1040 / 1100 / 1107 °C + resfriamento rápido", "item": "7.1, 7.2"},
+    {"parametro": "TP316L — C máx. / Ni / Cr / Mo", "valor": "0,035 / 10–15 / 16–18 / 2–3 %", "item": "Tabela 1", "nota": "C máx. 0,040 % em tubo fino ou de muitos passes (Ø < 0,500 in ou parede média < 0,049 in). Si do 316/316L corrigido editorialmente em 1999."},
+    {"parametro": "S farmacêutico (316/316L, S2)", "valor": "0,005–0,017 %", "item": "S2.1.1"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "10, 11, S2",
+   "texto": "Achatamento reverso no soldado; todo tubo passa por ensaio elétrico não destrutivo ou hidrostático. Na qualidade farmacêutica entram tração e dureza (por lote) e achatamento e flange em tubos diferentes, nas duas pontas.",
+   "valores": [
+    {"parametro": "Achatamento reverso (soldado)", "valor": "1 a cada 1500 ft (457 m)", "item": "10.1", "cota": "esquemas/asme-ii-tubo-ensaios.svg#dobra-reverso-amostra"},
+    {"parametro": "Farmacêutico — 304 e 316: resistência / escoamento", "valor": "515 / 205 MPa", "item": "Tabela S2.1"},
+    {"parametro": "Farmacêutico — 304L e 316L: resistência / escoamento", "valor": "485 / 170 MPa", "item": "Tabela S2.1"},
+    {"parametro": "Farmacêutico — alongamento mín. / dureza máx.", "valor": "35 % / HRB 90", "item": "Tabela S2.1"},
+    {"parametro": "Farmacêutico — tração por lote", "valor": "1 tubo até 50 tubos; 2 acima", "item": "S2.2.2"}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais",
+   "item": "12, Tabela 2, Tabela S2.3",
+   "texto": "Tabela 2 vale para parede especificada ≥ 0,049 in (abaixo, tolerância de Ø por acordo). Acima de 4 in em parede fina (< 0,150 in) a ovalização pode ir ao dobro da tolerância de Ø, com o Ø médio dentro dela. Farmacêutico usa a Tabela S2.3 (Ø simétrico, parede ±10 %, comprimento +2 in).",
+   "valores": [
+    {"parametro": "Ø externo — até 1 1/2 in", "valor": "+0,002 / −0,008 in (+0,05 / −0,20 mm)", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ø externo — 1 1/2 a 2 1/2 in / 2 1/2 a 3 in / 3 a 4 in", "valor": "+0,002/−0,011 / +0,003/−0,012 / +0,003/−0,015 in", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ø externo — 4 a 5 1/2 in / 5 1/2 a 9 in", "valor": "±0,015 / ±0,030 in", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Comprimento de corte", "valor": "+1/8 in (3,2 mm), −0", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Parede em qualquer ponto", "valor": "±12,5 % da média especificada", "item": "12.1.3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Parede fina (ovalização ampliada, Ø > 4 in)", "valor": "< 0,150 in (3,81 mm)", "item": "12.1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#ovalizacao"},
+    {"parametro": "Farmacêutico — Ø ≤ 1 in / 4 in / 6 in", "valor": "±0,005 / ±0,015 / ±0,030 in", "item": "Tabela S2.3", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Farmacêutico — comprimento", "valor": "+2 in (50,8 mm), −0", "item": "Tabela S2.3", "cota": "esquemas/tubo-costura-dimensoes.svg#L"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Acabamento superficial",
+   "item": "13, S3",
+   "texto": "Acabamentos: de usina (sem polimento); polido mecânico nº 80, 120, 180 ou 240 (grão do abrasivo); eletropolido (brilhante, pode ter polimento antes); ou Ra máximo especificado por dentro, por fora ou ambos, medido pela ASME B46.1. Polimento longitudinal (em geral só interno) ou circunferencial (rotativo); no circunferencial o Ra é medido na direção longitudinal. Polido só de um lado, o outro fica de usina. Imperfeições menores por acordo. Passivação química pela A967 depois do polimento (S3). Farmacêutico: pontas tampadas, saco plástico e caixa.",
+   "valores": [
+    {"parametro": "Polimento mecânico", "valor": "grão nº 80 / 120 / 180 / 240", "item": "13.1.2"},
+    {"parametro": "Rugosidade Ra", "valor": "máximo indicado no pedido (ASME B46.1)", "item": "13.1.4"}
+   ],
+   "figuras": ["esquemas/rugosidade-perfil-simbolo.svg"]
+  }
+ ]
+}

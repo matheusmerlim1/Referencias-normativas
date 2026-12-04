@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A514",
+ "titulo": "ASTM A514/A514M (94a) — Chapas de aço liga temperado e revenido de alto escoamento, soldáveis",
+ "secoes": [
+  {
+   "titulo": "Escopo, processo e tratamento térmico",
+   "item": "1, 3, 4, 5",
+   "texto": "Chapas estruturais de aço liga temperado e revenido para pontes soldadas e outras estruturas (equivalente AASHTO M 244). Requisitos gerais pela A6; soldagem pressupõe procedimento adequado ao grau (ver A6, Apêndice X3). Aço acalmado, de grão austenítico fino; refusão VAR ou ESR permitida. Nem todo grau existe na espessura máxima — cada grau tem seu limite. Temperaturas de têmpera e revenido vão no certificado.",
+   "valores": [
+    {"parametro": "Espessura máx. da norma", "valor": "6 in (150 mm)", "item": "1.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"},
+    {"parametro": "Espessura máx. — A, B, C, J / H, K, M, T / F, R, S / E, P, Q", "valor": "1 1/4 in (32 mm) / 2 in (50 mm) / 2 1/2 in (65 mm) / 6 in (150 mm)", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"},
+    {"parametro": "Têmpera / revenido", "valor": "aquecer ≥ 900 °C, temperar em água ou óleo / revenir ≥ 620 °C", "item": "5.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "6, Tabela 1",
+   "texto": "Quatorze graus (A, B, C, E, F, H, J, K, M, P, Q, R, S, T), todos com P e S ≤ 0,035 % (S ≤ 0,020 no S e 0,010 no T) e quase todos com boro. Variam Mn, Si, Ni, Cr, Mo, V, Ti, Zr e Cu conforme a temperabilidade necessária para a espessura. No grau A o Zr pode ser trocado por cério (Ce/S ≈ 1,5).",
+   "valores": [
+    {"parametro": "Grau B — C / Mn / Cr / Mo / B", "valor": "0,12–0,21 / 0,70–1,00 / 0,40–0,65 / 0,15–0,25 / 0,0005–0,005 %", "item": "Tabela 1"},
+    {"parametro": "Grau F — C / Ni / Cr / Mo / Cu", "valor": "0,10–0,20 / 0,70–1,00 / 0,40–0,65 / 0,40–0,60 / 0,15–0,50 %", "item": "Tabela 1"},
+    {"parametro": "Grau Q — C / Mn / Ni / Cr / Mo", "valor": "0,14–0,21 / 0,95–1,30 / 1,20–1,50 / 1,00–1,50 / 0,40–0,60 %", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Tração, dureza e ensaios",
+   "item": "7, 8, 9, 10, 11, Tabela 2",
+   "texto": "Uma tração no canto de cada chapa tratada; chapa com mais de 24 in de largura ensaiada na transversal (alongamento −2 pontos e estricção −5 pontos). Até 3/8 in pode-se trocar a tração por Brinell em toda chapa, com tração em 2 chapas por lote (mesma corrida, espessura e tratamento, até 15 t). Reprovado na dureza pode ir à tração; chapa reprovada pode ser retratada e reensaiada inteira. CPs da própria chapa tratada ou de peças de espessura plena tratadas junto, longe do efeito de borda; o comprador pode pedir tratamentos extras nos CPs para simular a fabricação. Suplementar S14 (dobramento) disponível.",
+   "valores": [
+    {"parametro": "Até 3/4 in (20 mm) — resistência / escoamento", "valor": "760–895 MPa (110–130 ksi) / ≥ 690 MPa (100 ksi)", "item": "Tabela 2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "3/4 a 2 1/2 in — resistência / escoamento", "valor": "760–895 / ≥ 690 MPa", "item": "Tabela 2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "2 1/2 a 6 in — resistência / escoamento", "valor": "690–895 MPa / ≥ 620 MPa (90 ksi)", "item": "Tabela 2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Alongamento mín. em 2 in — até 2 1/2 in / acima", "valor": "18 / 16 %", "item": "Tabela 2"},
+    {"parametro": "Estricção mín. — CP retangular 1 1/2 in / redondo 1/2 in", "valor": "40 / 50 %", "item": "Tabela 2"},
+    {"parametro": "Brinell (até 3/4 in)", "valor": "235 a 293 HB", "item": "Tabela 2"},
+    {"parametro": "Dureza no lugar da tração", "valor": "chapas ≤ 3/8 in (10 mm); lote ≤ 15 t", "item": "8.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Tração transversal obrigatória", "valor": "chapa > 24 in (600 mm) de largura", "item": "9.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#largura"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  }
+ ]
+}

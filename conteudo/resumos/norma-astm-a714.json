@@ -1,0 +1,60 @@
+{
+ "id": "ASTM-A714",
+ "titulo": "ASTM A714 (99) — Tubos de aço de alta resistência e baixa liga, com e sem costura",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes, tipos e graus",
+   "item": "1, 5, 6, Tabela 1",
+   "texto": "Tubos ARBL para tubulação de pressão e uso geral onde importam economia de peso ou durabilidade. Classe 2: resistência à corrosão atmosférica igual à do aço-carbono com cobre (graus I, II, III); Classe 4: bem melhor, pode ficar sem pintura (graus IV a VIII, ou composição da A588 por acordo). Tipos F (solda de topo em forno, contínua), E (ERW, expandido a frio ou não) e S (sem costura). Soldáveis; podem ser galvanizados. Na Classe 4 o índice de corrosão atmosférica do Guia G101 deve ser ≥ 6,0 (a equação não vale para o grau V, que passa dos limites de Cu e Ni do guia).",
+   "valores": [
+    {"parametro": "Faixa de diâmetro", "valor": "NPS 1/2 a NPS 26", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Cu na Classe 2 (corrida / produto)", "valor": "≥ 0,20 / ≥ 0,18 %", "item": "Tabela 1"},
+    {"parametro": "Grau V — Cu / Ni (corrida)", "valor": "0,80–1,25 / ≥ 1,65 %", "item": "Tabela 1"},
+    {"parametro": "Índice de corrosão atmosférica (Classe 4)", "valor": "≥ 6,0", "item": "6.2"},
+    {"parametro": "Análise de produto", "valor": "2 tubos por lote de 500", "item": "6.4.1"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Tração, dobramento e achatamento",
+   "item": "7, 8, 9, Tabela 2",
+   "texto": "Tração conforme o grau; a solda ensaiada transversalmente (a partir de NPS 8) tem de atingir a resistência mínima. Alongamento de alguns graus por fórmula da área do CP (tabelado no Apêndice X1). Dobramento a frio de 90° até NPS 2. Achatamento acima de NPS 2 (paredes até extra-forte): no sem costura, distância H por fórmula com e = 0,07; no ERW e no de topo, em etapas por fração do Ø. Trinca a 6 h/12 h desconsiderada se D/t < 10.",
+   "valores": [
+    {"parametro": "Grau I e II — resistência / escoamento", "valor": "485 / 345 MPa (70 / 50 ksi)", "item": "Tabela 2"},
+    {"parametro": "Grau IV — resistência / escoamento", "valor": "400 / 250 MPa (58 / 36 ksi)", "item": "Tabela 2"},
+    {"parametro": "Graus V (E e S), VI, VII — resistência", "valor": "450 MPa (65 ksi)", "item": "Tabela 2", "nota": "Grau VII não é fornecido com parede acima de 1/2 in."},
+    {"parametro": "CP transversal — largura útil", "valor": "≈ 1 1/2 in (38,1 mm), parede inteira", "item": "7.4, 11.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Dobramento (≤ NPS 2) — ângulo / mandril", "valor": "90° / Ø = 12 × diâmetro nominal", "item": "8.1", "cota": "esquemas/asme-ii-tubo-ensaios.svg#dobra-tubo"},
+    {"parametro": "Achatamento sem costura — CP / H", "valor": "≥ 2 1/2 in (63,5 mm); H = (1+e)t / (e + t/D), e = 0,07", "item": "9.2.1", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
+    {"parametro": "Achatamento ERW — solda / fora da solda", "valor": "2/3 do Ø / 1/3 do Ø (≥ 5 t); CP ≥ 4 in (101,6 mm)", "item": "9.3", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
+    {"parametro": "Achatamento solda de topo — solda / fora da solda", "valor": "0,85 / 0,60 do Ø", "item": "9.4", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Hidrostático, tolerâncias e comprimentos",
+   "item": "10, 13, 14, 15",
+   "texto": "Todo tubo no hidrostático com as pressões da A53 (topo ou grau B), pontas lisas ou roscadas. Massa verificada pelo feixe (por tubo acima de NPS 4). Pontas lisas chanfradas até parede 0,500 in; acima disso e no duplo extra-forte, corte em esquadro. Rosca e luva conforme a A53. No ERW em comprimento único, reteste de achatamento cortando a mesma ponta até restar 80 % do comprimento.",
+   "valores": [
+    {"parametro": "Hidrostático máx. — até NPS 3 / acima", "valor": "17,2 MPa (2500 psi) / 19,3 MPa (2800 psi); ≥ 5 s", "item": "10.2"},
+    {"parametro": "Massa — até extra-forte / mais pesado", "valor": "±5 % / ±10 %", "item": "13.1"},
+    {"parametro": "Ø externo — até NPS 1 1/2", "valor": "+1/64 in (0,40 mm) / −1/32 in (0,79 mm)", "item": "13.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Ø externo — NPS 2 e acima", "valor": "±1 %", "item": "13.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Parede mín. em qualquer ponto", "valor": "nominal − 12,5 %", "item": "13.3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Comprimento aleatório simples (mais leve que extra-forte)", "valor": "16 a 22 ft (4,88 a 6,71 m)", "item": "14.1.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Duplo aleatório", "valor": "≥ 22 ft (6,71 m); média ≥ 35 ft (10,67 m)", "item": "14.1.3", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Ponta chanfrada até parede de", "valor": "0,500 in (12,7 mm)", "item": "15.1", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#angulo-bisel"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg", "esquemas/tubo-costura-extremidade-ensaios.svg"]
+  },
+  {
+   "titulo": "Galvanização e acabamento",
+   "item": "16, 17",
+   "texto": "Zinco por imersão a quente dentro e fora; massa por decapagem (A90) em 2 CP de ≈ 4 in, um de cada ponta de um tubo por lote de 500. Ensaios mecânicos de preferência antes de galvanizar; descascamento do zinco no ensaio não reprova. Imperfeição acima de 12,5 % da parede (ou que fure a parede mínima) é defeito.",
+   "valores": [
+    {"parametro": "Zinco — média / individual", "valor": "≥ 0,55 / ≥ 0,49 kg/m² (1,8 / 1,6 oz/ft²)", "item": "16.2"},
+    {"parametro": "Imperfeição = defeito", "valor": "> 12,5 % da parede nominal", "item": "17.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"}
+   ]
+  }
+ ]
+}

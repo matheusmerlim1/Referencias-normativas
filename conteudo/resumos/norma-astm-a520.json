@@ -1,0 +1,39 @@
+{
+ "id": "ASTM-A520",
+ "titulo": "ASTM A520 (97) — Requisitos suplementares para tubos de aço carbono (sem costura e ERW) de alta temperatura conforme as recomendações ISO para caldeiras",
+ "secoes": [
+  {
+   "titulo": "Escopo e ensaios à temperatura ambiente",
+   "item": "1, 2, 4, 5",
+   "texto": "Requisitos que complementam e substituem os das specs A106, A178, A192, A210 e A226 quando o tubo vai para caldeira construída pelas regras ISO. Se o A178 (ERW) usar aço efervescente ou não acalmado, a tira é laminada em largura única e só pode ter as bordas aparadas (sem corte longitudinal). Por lote (mesmo Ø, parede, spec e fabricante): tração, achatamento e alargamento ou flangeamento. Todo tubo passa por hidrostático ou ensaio eletromagnético.",
+   "valores": [
+    {"parametro": "Amostragem — lote ≤ 400 tubos", "valor": "1 a cada 50 tubos ou 2 %", "item": "4.1"},
+    {"parametro": "Amostragem — lote > 400 tubos", "valor": "+1 a cada 100 tubos", "item": "4.1"},
+    {"parametro": "Alargamento/flangeamento só para", "valor": "Ø ≤ 6 in (152,4 mm) e parede ≤ 0,350 in (8,89 mm)", "item": "4.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#flange-largura"},
+    {"parametro": "Hidrostático", "valor": "1,5 × pressão de projeto (≥ 1000 psi / 6,89 MPa), limitado a P = 2St/D com S = 40 % da resistência mín.", "item": "5.2", "nota": "A norma escreve \"6.89 mPa\" — unidade errada na própria norma (é MPa)."}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg", "esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Escoamento mínimo a quente (Tabela 1)",
+   "item": "3.1, Tabela 1",
+   "texto": "Escoamento (offset 0,2 % ou extensão 0,5 %) a temperaturas de 250 a 425 °C, derivado das relações escoamento/resistência da ISO, aceito sem nova verificação. O escoamento real à temperatura ambiente é informado ao comprador. A192 e A226, que não têm requisito de tração próprio, passam a ter os mínimos da tabela.",
+   "valores": [
+    {"parametro": "A106-B — ambiente: resistência / escoamento", "valor": "414 / 241 MPa", "item": "Tabela 1"},
+    {"parametro": "A106-B — escoamento a 250 / 300 / 350 / 425 °C", "valor": "165 / 149 / 136 / 124 MPa", "item": "Tabela 1"},
+    {"parametro": "A106-C / A210-C — escoamento a 250 / 425 °C", "valor": "193 / 145 MPa", "item": "Tabela 1", "nota": "Em psi, o A210-C a 275 °C aparece como 26 000 contra 26 600 do A106-C (183 MPa em ambos) — provável erro de digitação da norma."},
+    {"parametro": "A178-A, A192, A226 — escoamento a 250 / 425 °C", "valor": "132 / 99 MPa", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Tensões admissíveis em fluência (informativo)",
+   "item": "3.2, Tabela 2",
+   "texto": "Tensões máximas usadas pelo Código ASME de Caldeiras na faixa de fluência e ruptura, com critério pelo menos tão conservador quanto o ISO. Acima de 425 °C o carboneto do aço carbono pode grafitizar; acima de 450 °C só aço acalmado. Para os tubos com costura (A178, A226), acima de 370 °C os valores já incluem eficiência de junta 0,85.",
+   "valores": [
+    {"parametro": "A106-B — 315 / 400 / 455 / 540 °C", "valor": "103,4 / 89,3 / 53,8 / 10,3 MPa", "item": "Tabela 2"},
+    {"parametro": "A210-C — 315 / 425 / 480 °C", "valor": "120,7 / 82,7 / 34,5 MPa", "item": "Tabela 2"},
+    {"parametro": "A178-C — 315 / 425 °C", "valor": "103,4 / 63,4 MPa", "item": "Tabela 2"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "ASTM-A500",
+ "titulo": "ASTM A500 (99) — Tubos estruturais de aço carbono conformados a frio, com e sem costura (redondos e perfis)",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 6",
+   "texto": "Tubos estruturais redondos, quadrados, retangulares ou especiais, conformados a frio, para construção soldada, rebitada ou parafusada de pontes, edifícios e estruturas em geral. Com costura por resistência elétrica (ERW) — rebarba interna normalmente não removida — ou sem costura. Pode ser aliviado ou recozido; o Grau D é obrigatoriamente tratado. Pode não servir para elementos soldados com carga dinâmica onde a tenacidade a baixa temperatura importa.",
+   "valores": [
+    {"parametro": "Perímetro máx.", "valor": "64 in (1626 mm)", "item": "1.2", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#H"},
+    {"parametro": "Parede máx.", "valor": "0,625 in (15,88 mm)", "item": "1.2", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"},
+    {"parametro": "Grau D — tratamento térmico", "valor": "≥ 590 °C (1100 °F), 1 h por polegada de espessura", "item": "6.4"}
+   ],
+   "figuras": ["esquemas/perfis-laminados-tubo-retangular.svg", "esquemas/perfis-laminados-tubo-circular.svg"]
+  },
+  {
+   "titulo": "Composição e tração",
+   "item": "7, 8, 9, 15, Tabelas 1 e 2",
+   "texto": "Tubo redondo e de perfil têm o mesmo mínimo de resistência, mas o perfil (quadrado/retangular) tem escoamento mínimo maior nos graus A, B e C. CP longitudinal inteiro ou em tira, a ≥ 90° da solda, sem achatar na base de medida; escoamento por offset 0,2 % ou extensão 0,5 %. Abaixo das paredes de referência o alongamento cai por fórmula.",
+   "valores": [
+    {"parametro": "C máx. (corrida) — A, B, D / C", "valor": "0,26 / 0,23 %", "item": "Tabela 1"},
+    {"parametro": "Mn máx. Grau C / P e S máx. (corrida)", "valor": "1,35 % / 0,035 %", "item": "Tabela 1"},
+    {"parametro": "Resistência mín. — A / B / C / D", "valor": "310 / 400 / 427 / 400 MPa", "item": "Tabela 2"},
+    {"parametro": "Escoamento mín. redondo — A / B / C / D", "valor": "228 / 290 / 317 / 250 MPa", "item": "Tabela 2"},
+    {"parametro": "Escoamento mín. perfil — A / B / C / D", "valor": "269 / 317 / 345 / 250 MPa", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. em 2 in — A / B / C / D", "valor": "25 / 23 / 21 / 23 %", "item": "Tabela 2"},
+    {"parametro": "Alongamento abaixo da parede de referência — A / B", "valor": "56t + 17,5 (t < 0,120 in) / 61t + 12 (t < 0,180 in)", "item": "Tabela 2, notas A e B", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"}
+   ]
+  },
+  {
+   "titulo": "Achatamento (tubo redondo)",
+   "item": "10, 13",
+   "texto": "Só em tubo redondo, um por lote (mesmo tamanho, parede e corrida). Com costura: solda a 90° da força, 3 etapas — ductilidade da solda, ductilidade fora da solda, sanidade (até romper ou encostar as paredes). Sem costura ≥ 2 3/8 in: 2 etapas, a primeira até a distância H = (1 + e)t / (e + t/D), com e = 0,09 (A), 0,07 (B), 0,06 (C). Com D/t < 10, trincas internas às 6 e 12 horas não reprovam. Laminação ou falta de fusão reprova.",
+   "valores": [
+    {"parametro": "CP com costura — comprimento", "valor": "≥ 4 in (102 mm)", "item": "10.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-comprimento"},
+    {"parametro": "1ª etapa (solda) — sem trinca até", "valor": "2/3 do Ø externo", "item": "10.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
+    {"parametro": "2ª etapa — sem trinca até", "valor": "1/2 do Ø externo, mas não menos que 5t", "item": "10.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
+    {"parametro": "CP sem costura (Ø ≥ 2 3/8 in) — comprimento", "valor": "≥ 2 1/2 in (63,5 mm)", "item": "10.3", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-comprimento"}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais",
+   "item": "11, Tabelas 3 e 4",
+   "texto": "Medições a ≥ 2 in das pontas. Em retangular, a tolerância do lado menor é igual à do maior (relação < 1,5), 1,5 vez (1,5 a 3,0) ou 2 vezes (> 3,0). Parede de quadrado/retangular medida no centro das faces. Comprimentos aleatórios a partir de 5 ft. Torção pela Tabela 5, com uma ponta presa no desempeno, longe 2 in das pontas. Perfis especiais por consulta.",
+   "valores": [
+    {"parametro": "Ø externo redondo — até 1,900 in / ≥ 2,00 in", "valor": "±0,5 % / ±0,75 %", "item": "11.1.1", "cota": "esquemas/perfis-laminados-tubo-circular.svg#OD"},
+    {"parametro": "Lado externo — até 2 1/2 in / 2 1/2–3 1/2 / 3 1/2–5 1/2 in", "valor": "±0,020 / ±0,025 / ±0,030 in", "item": "Tabela 3", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#H"},
+    {"parametro": "Lado externo — acima de 5 1/2 in", "valor": "±1 % do lado maior (inclui convexidade/concavidade)", "item": "Tabela 3", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#H"},
+    {"parametro": "Parede", "valor": "−10 % / +10 % da nominal (fora o cordão)", "item": "11.2", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"},
+    {"parametro": "Comprimento específico — até 22 ft (6,7 m)", "valor": "+1/2 / −1/4 in (+12,7 / −6,4 mm)", "item": "Tabela 4", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Comprimento específico — 22 a 44 ft", "valor": "+3/4 / −1/4 in (+19,0 / −6,4 mm)", "item": "Tabela 4", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Retilinidade", "valor": "1/8 in × comprimento (ft) / 5 — 10,4 mm × comprimento (m) / 5", "item": "11.4", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
+    {"parametro": "Esquadro dos lados", "valor": "90° ± 2°", "item": "11.5", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro"},
+    {"parametro": "Raio externo do canto", "valor": "≤ 3 × parede nominal", "item": "11.6", "cota": "esquemas/tubo-costura-dimensoes.svg#raio-canto"},
+    {"parametro": "Torção — medição", "valor": "diferença de altura dos cantos; não a menos de 2 in das pontas", "item": "11.7", "cota": "esquemas/tubo-costura-dimensoes.svg#torcao"}
+   ],
+   "figuras": ["esquemas/perfis-laminados-tubo-retangular.svg", "esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Defeitos, reparo e reteste",
+   "item": "14, 16",
+   "texto": "Imperfeição vira defeito quando deixa menos de 90 % da parede nominal; defeito até 1/3 da parede pode ser reparado: removido até metal são, solda de baixo hidrogênio e excesso removido. Marcas leves que saem dentro da parede mínima não são defeito. Solda sem metal saliente por fora. Pontas em esquadro com rebarba mínima. Falha em tração ou achatamento: reteste com o dobro de tubos, ou tratar/retrabalhar e ensaiar como novo lote.",
+   "valores": [
+    {"parametro": "Imperfeição = defeito quando a parede restante fica", "valor": "< 90 % da nominal", "item": "16.2.1", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"},
+    {"parametro": "Reparo por solda", "valor": "defeito ≤ 33 1/3 % da parede", "item": "16.2.1"}
+   ]
+  }
+ ]
+}

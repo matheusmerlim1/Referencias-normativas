@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A778",
+ "titulo": "ASTM A778 (01) — Produtos tubulares soldados de inox austenítico não recozidos",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 5, 6",
+   "texto": "Tubos de inox austenítico com costura reta ou helicoidal de topo, sem tratamento térmico após a solda, para temperaturas baixas e moderadas e serviço corrosivo onde o tratamento não é preciso. Exige poucos ensaios — quem precisa de tratamento pós-solda ou radiografia deve usar A312, A358 ou A409. Feitos de chapa/bobina da A240 por solda a arco com proteção (manual ou automática), adição opcional; defeitos danosos de solda removidos e ressoldados. Entregues limpos e sem carepa.",
+   "valores": [
+    {"parametro": "Ø externo", "valor": "3 a 48 in (75 a 1200 mm)", "item": "1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Parede nominal", "valor": "0,062 a 0,500 in (1,5 a 12,5 mm)", "item": "1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Nº de costuras — até Ø 14 in (350 mm) / acima", "valor": "1 longitudinal ou helicoidal / até 3 longitudinais", "item": "5.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Reforço do cordão (cada face)", "valor": "≤ 1/16 in (1,6 mm); seção da solda ≥ parede mínima", "item": "5.5.2", "cota": "esquemas/tubo-costura-dimensoes.svg#rebarba"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Composição e tração",
+   "item": "Tabelas 1 e 2, 8",
+   "texto": "Graus TP304L, 316L, 317L, 321 e 347 (as composições servem de referência para outras normas de produto). Por lote: uma tração transversal à solda e dois dobramentos guiados transversais. Escoamento por offset 0,2 % ou extensão total 0,5 %.",
+   "valores": [
+    {"parametro": "C máx. — graus L / 321 e 347", "valor": "0,030 / 0,08 %", "item": "Tabela 1"},
+    {"parametro": "304L e 316L — resistência / escoamento / alongamento", "valor": "485 / 170 MPa / 40 %", "item": "Tabela 2"},
+    {"parametro": "317L — resistência / escoamento / alongamento", "valor": "515 / 205 MPa / 35 %", "item": "Tabela 2"},
+    {"parametro": "321 e 347 — resistência / escoamento / alongamento", "valor": "515 / 205 MPa / 40 %", "item": "Tabela 2"},
+    {"parametro": "Lote máx. (comprimentos) — Ø < 3 / 3–8 / 8–14 / ≥ 14 in", "valor": "400 / 300 / 200 / 100", "item": "8.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"}
+   ]
+  },
+  {
+   "titulo": "Tolerâncias",
+   "item": "9, 10",
+   "texto": "Ø pela tabela aplicável da A530. Imperfeições de manuseio, desempeno, mandril, pites rasos e manchas de carepa não são defeito sério se removíveis dentro da tolerância de parede; não é obrigatório removê-las. Pontas lisas e sem rebarba.",
+   "valores": [
+    {"parametro": "Comprimento de usina", "valor": "≥ 10 ft (3 m)", "item": "9.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Comprimento especificado", "valor": "−0 / +1/4 in (6 mm)", "item": "9.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Retilinidade (régua de 10 ft / 3 m)", "valor": "folga ≤ 0,25 in (6 mm)", "item": "9.2", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
+    {"parametro": "Parede", "valor": "±12,5 %", "item": "9.4", "cota": "esquemas/tubo-costura-dimensoes.svg#e"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Ensaios e suplementares",
+   "item": "11, 12, S1 a S5",
+   "texto": "CP transversais da ponta, aplainados a frio antes de usinar, ou de chapas-teste soldadas como prolongamento da costura. A tração na solda tem de atingir a resistência mínima do metal-base. Dobramento de face e de raiz (um com a superfície interna contra o punção, outro com a externa). Abaixo de 8 in (200 mm), tração alternativa por acordo e achatamento no lugar do dobramento. Suplementares: macroataque (E340) e corrosão intergranular com dobramento na solda (A262 E) a cada 760 m por corrida, tampões nas pontas, hidrostático pela A530 e achatamento.",
+   "valores": [
+    {"parametro": "Dobramento — defeito máx.", "valor": "1/8 in (3 mm); trinca de borda < 1/4 in (6 mm) desconsiderada", "item": "12.2.2", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"},
+    {"parametro": "S1/S2 — frequência", "valor": "1 por 2500 ft (760 m) por corrida", "item": "S1.1, S2.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "S5 — achatamento: CP / 1ª etapa", "valor": "≥ 4 in (100 mm); sem trinca até 1/2 do Ø (solda a 90°)", "item": "S5.4", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg", "esquemas/asme-ii-tubo-ensaios.svg"]
+  }
+ ]
+}

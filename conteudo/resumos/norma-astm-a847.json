@@ -1,0 +1,56 @@
+{
+ "id": "ASTM-A847",
+ "titulo": "ASTM A847 (99a) — Tubos estruturais ARBL conformados a frio, com e sem costura, de resistência melhorada à corrosão atmosférica",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e composição",
+   "item": "1, 5, 6, 7, Tabela 2",
+   "texto": "Tubos estruturais redondos, quadrados, retangulares ou especiais, conformados a frio, para pontes, edifícios e estruturas soldadas, rebitadas ou parafusadas que pedem alta resistência e boa resistência à corrosão atmosférica (bem melhor que aço-carbono com cobre; pode ficar sem pintura). Nem sempre serve onde a tenacidade a baixa temperatura importa (peças soldadas com carga dinâmica). Com costura (ERW ou fusão; rebarba interna do ERW normalmente fica) ou sem costura; alívio de tensões/recozimento a critério do fabricante. Índice de corrosão atmosférica (G101) ≥ 6,0.",
+   "valores": [
+    {"parametro": "Com costura — perímetro / parede máx.", "valor": "64 in (1626 mm) / 0,625 in (15,88 mm)", "item": "1.2", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"},
+    {"parametro": "Sem costura — perímetro / parede máx.", "valor": "32 in (813 mm) / 0,500 in (12,70 mm)", "item": "1.2", "cota": "esquemas/perfis-laminados-tubo-circular.svg#t"},
+    {"parametro": "C / Mn / S máx. (corrida)", "valor": "0,20 / 1,35 / 0,05 %", "item": "Tabela 2"},
+    {"parametro": "P máx. / Cu mín. (corrida)", "valor": "0,15 / 0,20 %", "item": "Tabela 2", "nota": "Cu mínimo dispensado se Cr e Si forem ambos ≥ 0,50 %."},
+    {"parametro": "Índice de corrosão atmosférica", "valor": "≥ 6,0 (Guia G101)", "item": "6.1"}
+   ],
+   "figuras": ["esquemas/perfis-laminados-tubo-retangular.svg", "esquemas/perfis-laminados-tubo-circular.svg"]
+  },
+  {
+   "titulo": "Tração e achatamento",
+   "item": "9, 12, 13, 15, Tabela 1",
+   "texto": "Uma tração e (no redondo) um achatamento por lote (mesmo tamanho, parede e corrida). Tração longitudinal a ≥ 90° da solda, seção inteira ou tira, sem aplainar entre marcas. Achatamento do redondo com costura em 3 etapas (solda a 90°); sem costura a partir de 2 3/8 in em 2 etapas, com H por fórmula. Trincas a 6 e 12 h desconsideradas se D/t < 10.",
+   "valores": [
+    {"parametro": "Resistência / escoamento mín.", "valor": "483 / 345 MPa (70 / 50 ksi)", "item": "Tabela 1"},
+    {"parametro": "Alongamento mín. em 2 in", "valor": "19 % (parede ≥ 0,120 in / 3,05 mm)", "item": "Tabela 1", "cota": "esquemas/perfis-laminados-tubo-circular.svg#t"},
+    {"parametro": "Achatamento com costura — solda / fora da solda", "valor": "2/3 do Ø / 1/2 do Ø (≥ 5 t); CP ≥ 4 in (101,6 mm)", "item": "12.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
+    {"parametro": "Achatamento sem costura — CP / H", "valor": "≥ 2 1/2 in (63,5 mm); H = (1+e)t/(e + t/D), e = 0,06", "item": "12.3", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias",
+   "item": "10, Tabelas 3, 4 e 5",
+   "texto": "Ø e lados medidos a ≥ 2 in das pontas (lados incluem convexidade/concavidade). No retangular, a tolerância do lado maior vale para o menor, ampliada 50 % se a razão entre lados for 1,5–3 e 100 % acima de 3. Parede medida no meio da face. Torção com uma face no desempeno, não a menos de 2 in das pontas.",
+   "valores": [
+    {"parametro": "Ø redondo — ≤ 1,900 in / ≥ 2 in", "valor": "±0,5 % / ±0,75 %", "item": "10.1.1", "cota": "esquemas/perfis-laminados-tubo-circular.svg#OD"},
+    {"parametro": "Lado — ≤ 2 1/2 / ≤ 3 1/2 / ≤ 5 1/2 / > 5 1/2 in", "valor": "±0,51 / ±0,64 / ±0,76 mm / ±1 %", "item": "Tabela 3", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#H"},
+    {"parametro": "Parede", "valor": "−10 % / +10 % (fora da solda)", "item": "10.2", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"},
+    {"parametro": "Comprimento especificado — ≤ 22 ft / > 22 ft", "valor": "+1/2 −1/4 in / +3/4 −1/4 in", "item": "Tabela 4", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Retilinidade", "valor": "10,4 mm × comprimento (m) / 5", "item": "10.4", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
+    {"parametro": "Esquadro / raio externo do canto", "valor": "90° ± 2° / ≤ 3 × parede", "item": "10.5, 10.6", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro"},
+    {"parametro": "Torção por 3 ft — ≤ 1 1/2 / 4–6 / > 8 in", "valor": "1,39 / 2,42 / 3,11 mm", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#torcao"}
+   ],
+   "figuras": ["esquemas/perfis-laminados-tubo-retangular.svg", "esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Acabamento e reparo",
+   "item": "14, 20",
+   "texto": "Imperfeição é defeito quando deixa a parede abaixo de 90 % da nominal; marcas leves e pites rasos removíveis dentro da parede mínima não precisam ser tirados. Solda sem metal saliente por fora. Defeito até 1/3 da parede pode ser reparado (remoção até metal são, solda de baixo hidrogênio, excesso removido). Pontas em esquadro. Tubos até 4 in podem ser marcados por etiqueta no feixe.",
+   "valores": [
+    {"parametro": "Parede remanescente mín. sob imperfeição", "valor": "90 % da nominal", "item": "14.1.1", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"},
+    {"parametro": "Reparo por solda — profundidade máx.", "valor": "33 1/3 % da parede", "item": "14.1.3", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"},
+    {"parametro": "Marcação por etiqueta — maior dimensão", "valor": "≤ 4 in (101,6 mm)", "item": "20.2", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#H"}
+   ]
+  }
+ ]
+}

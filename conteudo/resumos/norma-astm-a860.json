@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-A860",
+ "titulo": "ASTM A860/A860M (10) — Conexões forjadas de aço ferrítico de alta resistência para solda de topo",
+ "secoes": [
+  {
+   "titulo": "Escopo, material e fabricação",
+   "item": "1, 4, 5, 6",
+   "texto": "Conexões para solda de topo, sem costura ou soldadas por fusão, de aço ferrítico de alta resistência para gasodutos e oleodutos de alta pressão; dimensões pela B16.9 e pela MSS SP-75 (outras pela S58 da A960). Requisitos gerais pela A960. Aço totalmente acalmado, de grão fino, com sulfetos finos e arredondados (tenacidade, resistência a trinca induzida por hidrogênio e soldabilidade em campo sem preaquecimento, respeitada a UW-30). Toda solda qualificada pela Seção IX, tratada termicamente e radiografada em todo o comprimento (aceitação UW-51). Tês conformados a frio e tampões usinados de barra passam por LP ou PM após o tratamento final, sem trinca (marcas PT/MT). Sempre tratadas: normalização, têmpera e revenimento, ou alívio de tensões.",
+   "valores": [
+    {"parametro": "Tê conformado a frio — área do LP/PM", "valor": "costado: do chanfro da derivação até a linha de centro do corpo", "item": "5.8", "cota": "esquemas/conexao-solda-topo-acabamento.svg#acesso-interno"},
+    {"parametro": "Dimensões — até NPS 14 / NPS 14 a 48", "valor": "ASME B16.9 / MSS SP-75", "item": "11.1, 11.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#D"}
+   ],
+   "figuras": ["esquemas/conexao-solda-topo-acabamento.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "7, Tabela 1",
+   "texto": "Só os elementos listados (desoxidantes permitidos). Análise de produto por corrida é a base de rejeição. Metal de solda: analisado por corrida de consumível (e lote de fluxo no arco submerso); só o C precisa atender a Tabela 1, e o Ni fica ≤ 1,0 %.",
+   "valores": [
+    {"parametro": "C máx. / Mn", "valor": "0,20 / 1,00–1,45 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,030 / 0,010 %", "item": "Tabela 1"},
+    {"parametro": "V + Nb máx. / Ni + Cr + Mo + Cu máx.", "valor": "0,12 / 1,0 %", "item": "Tabela 1"},
+    {"parametro": "Carbono equivalente máx.", "valor": "CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 ≤ 0,42 %", "item": "7.5"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "8, 9, 10, Tabela 2",
+   "texto": "Graus WPHY 42 a 70 (escoamento em ksi). Escoamento real não pode passar o mínimo em mais de 105 MPa. Tração por corrida e espessura (forno controlado em ±28 °C com registro); conexões soldadas também com tração transversal na solda (só a resistência conta). Charpy V a −46 °C: 3 CP no metal-base (longitudinais ao fluxo) e 3 na solda (transversais), CP reduzido só se a espessura não der o integral; não aplainar após o tratamento.",
+   "valores": [
+    {"parametro": "WPHY 42 — escoamento / resistência", "valor": "≥ 290 / 415–585 MPa", "item": "Tabela 2"},
+    {"parametro": "WPHY 52 — escoamento / resistência", "valor": "≥ 360 / 455–625 MPa", "item": "Tabela 2"},
+    {"parametro": "WPHY 70 — escoamento / resistência", "valor": "≥ 485 / 550–725 MPa", "item": "Tabela 2"},
+    {"parametro": "Alongamento em 2 in (≥ 7,94 mm) — 42–52 / 60–70", "valor": "32 / 28 %", "item": "Tabela 2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#t"},
+    {"parametro": "Desconto no alongamento (CP retangular < 7,94 mm)", "valor": "1,5 ponto por 0,79 mm; E = 48t + 15", "item": "Tabela 2, nota B", "cota": "esquemas/conexao-solda-topo-acabamento.svg#t"},
+    {"parametro": "Charpy a −46 °C — CP 10×10 / 10×7,5 / 10×5 (média/mín.)", "valor": "40/34 / 34/28 / 27/23 J", "item": "Tabela 2", "cota": "esquemas/asme-ii-charpy-expansao-lateral.svg#secao"},
+    {"parametro": "Expansão lateral mín. — 10×10 / 10×7,5 / 10×5", "valor": "0,64 / 0,53 / 0,33 mm", "item": "Tabela 2", "cota": "esquemas/asme-ii-charpy-expansao-lateral.svg#expansao-lateral"},
+    {"parametro": "Dureza máx.", "valor": "22 HRC (235 HBW)", "item": "10.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-charpy-expansao-lateral.svg"]
+  },
+  {
+   "titulo": "Espessura, reparo e pressão",
+   "item": "11.4, 12, 13, 14, 17",
+   "texto": "Conexão com parede ou escoamento menor que o do tubo é aceita se a ponta seguir o chanfro da SP-75 e a espessura na ponta for ≥ parede do tubo × (escoamento mín. do tubo / escoamento ensaiado da conexão) — marcando parede e escoamento reais. Reparo por solda com eletrodo de baixo hidrogênio, seguido de novo tratamento ou TTAT ≥ 28 °C abaixo do revenimento; marca 'W'. Hidrostático não exigido, mas a conexão tem de suportar a pressão de Barlow com 100 % do escoamento mínimo. Marcação por punção de baixa tensão; temperatura de Charpy diferente de −46 °C é marcada.",
+   "valores": [
+    {"parametro": "Parede mín. em qualquer ponto", "valor": "93,5 % da nominal", "item": "12.1", "cota": "esquemas/conexao-solda-topo-acabamento.svg#espessura-remanescente"},
+    {"parametro": "Reparo — radiografia obrigatória acima de", "valor": "1 in (25 mm) de espessura", "item": "13.1.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#t"},
+    {"parametro": "Pressão que a conexão deve suportar", "valor": "P = 2St/D, S = escoamento mínimo", "item": "14.2"}
+   ],
+   "figuras": ["esquemas/conexao-solda-topo-acabamento.svg"]
+  }
+ ]
+}

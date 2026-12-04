@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-F1076",
+ "titulo": "ASTM F1076 (87, reaprovada 97) — Juntas de encaixe expandido, soldadas ou brasadas com prata, para tubulação naval",
+ "secoes": [
+  {
+   "titulo": "Escopo e materiais",
+   "item": "1, 3, 4",
+   "texto": "Prática para unir dois tubos do mesmo NPS sem conexão nem solda de topo: a ponta de um é expandida (máquina de expandir, ≥ 3 expansões) formando um encaixe onde o outro entra, soldado ou brasado com prata. Brasagem só onde não haja fluido inflamável/combustível em área de risco de fogo nem temperatura acima do limite; juntas que dependem só do filete (sem penetração de liga no encaixe) não são cobertas. Não usar em tubulação Classe I (46 CFR 56.04). Materiais: cobre C12200 (B75, light drawn), cobre-níquel 90-10 (C70600) e 70-30 (C71500) recozidos (B466), tubo de água B88 tipo K, inox 304/316 Sch 5S e 10S (A312) — este só na junta soldada.",
+   "valores": [
+    {"parametro": "Cobre e cobre-níquel — Ø externo", "valor": "2,375 a 6,625 in (60 a 170 mm)", "item": "3.1, 3.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Inox — faixa", "valor": "NPS 2 a 6, Sch 5 e 10", "item": "3.1.4", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Projeto máx. (Tabela 1) — cobre / Cu-Ni / inox", "valor": "200 psi a 406–425 °F / 200 psi a 425–450 °F / 300 psi a 650 °F", "item": "Tabela 1", "nota": "OCR — conferir temperaturas por sistema (comercial × MIL)."}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Procedimento",
+   "item": "5, 7",
+   "texto": "Pontas limpas a metal brilhante na brasagem; tubos concêntricos, alinhamento mantido durante a solda. O tubo é encostado no fundo do encaixe e recuado um pouco antes de ponteado. Solda e brasagem qualificadas pela Seção IX; na Marinha americana, risco de referência no tubo inserido, visível na inspeção final. Liga de brasagem não ferrosa com fusão acima de 537 °C e abaixo da do metal-base.",
+   "valores": [
+    {"parametro": "Juntas expandidas por trecho", "valor": "≤ 2 em cada 36 in (915 mm); tubo expandido nas duas pontas com ≥ 36 in", "item": "5.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Chanfro da ponta não expandida — Cu-Ni / inox", "valor": "30–40° / 10–20°", "item": "5.5", "cota": "esquemas/tubulacao-processo-b31-3-preparacao-topo.svg#angulo"},
+    {"parametro": "Folga no fundo do encaixe — soldada / brasada", "valor": "≈ 1/16 in (1,5 mm) / ≈ 1/8 in (3 mm)", "item": "5.8", "cota": "esquemas/luva-acoplamento-tubo.svg#folga", "nota": "OCR — conferir a folga da junta brasada."},
+    {"parametro": "Inserção mín.", "valor": "1 in (25 mm)", "item": "5.9", "cota": "esquemas/luva-acoplamento-tubo.svg#insercao"},
+    {"parametro": "Risco de referência (US Navy)", "valor": "a 2 in (50 mm) da ponta do tubo inserido", "item": "5.10", "cota": "esquemas/luva-acoplamento-tubo.svg#insercao"},
+    {"parametro": "Liga de brasagem — fusão", "valor": "> 537 °C (1000 °F)", "item": "5.11"}
+   ],
+   "figuras": ["esquemas/luva-acoplamento-tubo.svg", "esquemas/tubulacao-processo-b31-3-preparacao-topo.svg"]
+  },
+  {
+   "titulo": "Tolerâncias",
+   "item": "6, Tabela 1",
+   "texto": "Ø internos alinhados o melhor possível. A expansão afina a parede, que não pode ficar abaixo da mínima da Tabela 1 (ex.: Cu-Ni 90-10 NPS 4: nominal 0,109 in, mínima ≈ 0,103 in). Superfícies sem respingos, rebarbas e cantos que machuquem.",
+   "valores": [
+    {"parametro": "Folga radial máx. tubo–encaixe — soldada", "valor": "0,012 in (0,305 mm)", "item": "6.3.1", "cota": "esquemas/luva-acoplamento-tubo.svg#folga"},
+    {"parametro": "Folga radial — brasada", "valor": "0,002 a 0,006 in (0,050 a 0,150 mm)", "item": "6.3.2", "cota": "esquemas/luva-acoplamento-tubo.svg#folga"},
+    {"parametro": "Afinamento da parede na expansão", "valor": "< 10 % e ≥ parede mínima da Tabela 1", "item": "6.4", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"}
+   ],
+   "figuras": ["esquemas/luva-acoplamento-tubo.svg"]
+  }
+ ]
+}

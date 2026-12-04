@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-A252",
+ "titulo": "ASTM A252 (98) — Estacas tubulares de aço, com e sem costura",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 5, 7",
+   "texto": "Estacas cilíndricas de tubo de aço com parede nominal (média), em que o tubo é o elemento portante permanente ou serve de forma para estaca de concreto moldada no local. Processos: sem costura, solda por resistência elétrica (ERW), solda a centelhamento (flash) ou por fusão; costura longitudinal, helicoidal de topo ou helicoidal sobreposta. Único limite químico: fósforo.",
+   "valores": [
+    {"parametro": "P máx.", "valor": "0,050 %", "item": "7.1"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Tração",
+   "item": "10, 16, 18, Tabelas 1 e 2",
+   "texto": "Três graus. Escoamento por queda do braço/parada do ponteiro ou offset 0,2 % / extensão 0,5 %. Para parede abaixo de 5/16 in o alongamento em 2 in cai por fórmula em t. Uma tração por lote de 200 tubos de cada diâmetro; CP em tira longitudinal ou transversal (base 2 ou 8 in), tirado do tubo ou da bobina: no tubo de costura reta a 90° da solda (longitudinal) ou a 180° (transversal); no helicoidal entre as espiras. Reteste se a fratura cai fora do centro da base de medida.",
+   "valores": [
+    {"parametro": "Resistência mín. — Grau 1 / 2 / 3", "valor": "345 / 415 / 455 MPa (50 / 60 / 66 ksi)", "item": "Tabela 1"},
+    {"parametro": "Escoamento mín. — Grau 1 / 2 / 3", "valor": "205 / 240 / 310 MPa (30 / 35 / 45 ksi)", "item": "Tabela 1"},
+    {"parametro": "Alongamento mín. em 2 in (parede ≥ 5/16 in) — 1 / 2 / 3", "valor": "30 / 25 / 20 %", "item": "Tabela 1"},
+    {"parametro": "Alongamento mín. em 8 in — Grau 1 / 2", "valor": "18 / 14 %", "item": "Tabela 1"},
+    {"parametro": "Alongamento — fórmula Grau 1 / 2 / 3", "valor": "E = 48t + 15 / 40t + 12,5 / 32t + 10 (t em in)", "item": "Tabela 2"},
+    {"parametro": "Largura do CP em tira longitudinal", "valor": "1 1/2 in (38 mm), sem achatar", "item": "18.2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Reteste — fratura fora da região central (base 2 in)", "valor": "> 3/4 in (19 mm) do centro", "item": "16.2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Peso, dimensões e comprimentos",
+   "item": "11, 12, 13, Tabela 3, Tabela X1.1",
+   "texto": "Peso por pé W = 10,69(D − t)t (lb/ft, in); Tabela 3 lista tamanhos usuais de Ø 6 a 24 in com paredes de 0,109 a 0,500 in. Cada tubo é pesado. Espessura mínima na inspeção = 0,875 × nominal (Tabela X1.1). Emendas soldadas na usina valem como tubo inteiro se a tração da emenda (com o cordão) atende o mínimo.",
+   "valores": [
+    {"parametro": "Peso de cada tubo", "valor": "+15 % / −5 % do teórico", "item": "12.1"},
+    {"parametro": "Ø externo", "valor": "±1 % do especificado", "item": "12.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Espessura em qualquer ponto", "valor": "≥ 87,5 % da nominal (−12,5 %)", "item": "12.3, X1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Tamanhos da Tabela 3", "valor": "Ø 6 a 24 in; parede 0,109 a 0,500 in", "item": "Tabela 3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Ex.: Ø 12 3/4 in × 0,375 in", "valor": "49,61 lb/ft", "item": "Tabela 3"},
+    {"parametro": "Comprimento aleatório simples", "valor": "16 a 25 ft (4,88 a 7,62 m)", "item": "13.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L", "nota": "A norma escreve \"4.88 to 7.62 mm\" — erro de unidade da própria norma (são metros)."},
+    {"parametro": "Comprimento aleatório duplo", "valor": "> 25 ft (7,62 m), média ≥ 35 ft (10,67 m)", "item": "13.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Comprimento uniforme", "valor": "±1 in", "item": "13.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg", "esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Acabamento e pontas",
+   "item": "14, 15",
+   "texto": "Estaca razoavelmente reta. Imperfeição de superfície até 25 % da parede é aceita (profundidade pode ser verificada esmerilhando); acima disso é defeito, reparável por solda se não passar de 1/3 da parede e for removido antes. Pontas lisas, cortadas a maçarico ou usinadas, sem rebarba; chanfro só se pedido.",
+   "valores": [
+    {"parametro": "Imperfeição aceita sem reparo", "valor": "≤ 25 % da parede nominal", "item": "14.2"},
+    {"parametro": "Reparo por solda", "valor": "defeito ≤ 33 1/3 % da parede", "item": "14.3"},
+    {"parametro": "Ângulo do chanfro (se pedido)", "valor": "30° +5°/−0°, da perpendicular ao eixo", "item": "15.1", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#angulo-bisel"}
+   ],
+   "figuras": ["esquemas/tubo-costura-extremidade-ensaios.svg"]
+  }
+ ]
+}

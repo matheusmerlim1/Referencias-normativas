@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Corrente leve: elos com diâmetro do material, comprimento interno e largura interna; medição sobre vários elos; corpo de prova de ruptura com garras de apoio no ombro do elo">
+<title>Corrente — dimensões do elo e ensaio de ruptura (esquema ilustrativo)</title>
+<style>
+  .elo{fill:none;stroke:#1b4f72;stroke-width:9;stroke-linejoin:round}
+  .elo2{fill:none;stroke:#5d8aa8;stroke-width:9}
+  .gar{fill:#d5dbdb;stroke:#444;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#666"/></marker></defs>
+<text x="300" y="28" class="t m">(a) Elos — vista</text>
+<rect x="60" y="130" width="170" height="70" rx="35" class="elo"/>
+<rect x="210" y="146" width="170" height="38" rx="19" class="elo2"/>
+<rect x="360" y="130" width="170" height="70" rx="35" class="elo"/>
+<g id="cota-d" class="cota"><line x1="60" y1="250" x2="60" y2="210" class="d" marker-end="url(#a)"/><line x1="60" y1="250" x2="64" y2="250" class="e"/><text x="40" y="270">d (Ø ou espessura do material)</text><line x1="380" y1="236" x2="365" y2="205" class="d" marker-end="url(#a)"/></g>
+<g id="cota-P" class="cota"><line x1="364" y1="95" x2="526" y2="95" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="364" y1="90" x2="364" y2="160" class="e"/><line x1="526" y1="90" x2="526" y2="160" class="e"/><text x="445" y="85" class="m">P (comprimento interno)</text></g>
+<g id="cota-largura" class="cota"><line x1="560" y1="135" x2="560" y2="195" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="500" y1="135" x2="566" y2="135" class="e"/><line x1="500" y1="195" x2="566" y2="195" class="e"/><text x="568" y="170">largura interna</text></g>
+<text x="300" y="320" class="n m">laço simples, laço duplo, "jack" (arame dobrado), sem solda — ou elo soldado</text>
+<g id="cota-100-elos" class="cota"><line x1="64" y1="350" x2="526" y2="350" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="295" y="372" class="m">medição sobre N elos ÷ N (média do comprimento interno)</text></g>
+<text x="920" y="28" class="t m">(b) Ensaio de ruptura</text>
+<rect x="860" y="60" width="120" height="40" class="gar"/><rect x="860" y="330" width="120" height="40" class="gar"/>
+<rect x="900" y="100" width="40" height="70" rx="20" class="elo"/>
+<rect x="912" y="160" width="16" height="70" rx="8" class="elo2"/>
+<rect x="900" y="220" width="40" height="70" rx="20" class="elo"/>
+<g id="cota-abertura" class="cota"><line x1="900" y1="115" x2="940" y2="115" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="860" y="66" class="n">abertura da garra (pouco maior que d)</text></g>
+<g id="cota-cp" class="cota"><line x1="1010" y1="100" x2="1010" y2="330" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="1018" y="220">comprimento do CP</text></g>
+<line x1="920" y1="390" x2="920" y2="415" class="d" marker-end="url(#a)"/><text x="930" y="410" class="n">força crescente até romper</text>
+<text x="600" y="424" class="n m">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

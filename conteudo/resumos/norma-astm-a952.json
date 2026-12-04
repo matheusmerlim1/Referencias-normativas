@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-A952",
+ "titulo": "ASTM A952/A952M (98) — Componentes de içamento forjados graus 80 e 100 e elos soldados de ligação",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e definições",
+   "item": "1, 3, 4",
+   "texto": "Norma de desempenho para componentes forjados de aço-liga (ganchos, elos de ligação mecânicos) e elos mestre/de ligação soldados de lingas de corrente graus 80 e 100 (correntes A391 e A973). O uso segue OSHA 1910.184, ASME B30.9 e B30.10. Classes: ganchos de olhal ou de forquilha (clevis) dos tipos 'grab', de linga, de fundição, autotravante e de garra; elo de ligação mecânico; elo mestre (ML), elo mestre de ligação (MCL, nas lingas de 3 e 4 pernas), elo de ligação (CL) e de forquilha; prefixo 'S' = com destorcedor. Carga de prova e carga mínima de ruptura são verificações de fabricação — nunca critério de uso; WLL = máxima carga estática + dinâmica em tração direta.",
+   "valores": [
+    {"parametro": "Classes de componentes", "valor": "16 (EGH, CGH, ESH, CSH, EFH, CFH, CLM, ESLH, CSLH, ECGH, CCGH, ML, MCL, CL, CCL, OTH)", "item": "4.2"},
+    {"parametro": "Tamanho nominal", "valor": "= tamanho nominal da corrente grau 80/100 correspondente", "item": "Nota 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Material e fabricação",
+   "item": "6, 7",
+   "texto": "Aço-liga de forno elétrico ou a oxigênio, totalmente acalmado, com tamanho de grão austenítico 5 ou mais fino e pelo menos dois de três elementos de liga em teor mínimo. Corpo forjado a quente em uma peça (exceto elos ML, MCL e CL, que podem ser soldados ou forjados); rebarba removida sem cantos vivos. Pinos, travas, rolamentos e molas não precisam ser forjados. Solda nunca repara peça forjada; descontinuidades podem ser esmerilhadas suavemente dentro das tolerâncias do fabricante. Depois de forjar/soldar: têmpera e revenimento antes da prova, revenido a ≥ 400 °C por 1 h (elos, pinos e rolamentos isentos); carepa removida.",
+   "valores": [
+    {"parametro": "Ni / Cr mín. (dois de três elementos)", "valor": "0,40 / 0,40 %", "item": "6.3.1", "nota": "OCR — conferir o terceiro elemento (Mo) e o limite de P e S (0,025 % cada, legível só em parte)."},
+    {"parametro": "Revenimento mín.", "valor": "400 °C (750 °F) por 1 h", "item": "7.6"}
+   ]
+  },
+  {
+   "titulo": "Prova e verificação do projeto",
+   "item": "8, 11, Tabelas 1 e 2",
+   "texto": "Todo componente passa na carga de prova (máquina aferida pela E4): de uma perna = Tabela 1/2; de duas pernas = 4 × WLL da perna; de 3 ou 4 pernas = 6 × WLL. Verificação de projeto em 3 amostras por tamanho/projeto/material/tratamento (refazer se algo mudar): deformação após a prova; ruptura (≥ tabela; 2× para duas pernas, 3× para 3–4 pernas) com ductilidade; fadiga de 20 000 ciclos a 1,5 × WLL, mínimo sempre positivo, ≤ 25 Hz. Se uma amostra falhar, mais duas; falha de duas originais ou de um reteste reprova.",
+   "valores": [
+    {"parametro": "Deformação máx. após a carga de prova", "valor": "1 % de qualquer dimensão", "item": "8.3.1", "cota": "esquemas/lingadas-acessorios-gancho-angulos-remocao.svg#abertura-garganta"},
+    {"parametro": "Ductilidade antes de romper", "valor": "alteração de dimensão > 15 % (CLM isento)", "item": "8.3.2.4", "cota": "esquemas/lingadas-acessorios-gancho-angulos-remocao.svg#abertura-garganta"},
+    {"parametro": "Fadiga", "valor": "20 000 ciclos, faixa ≥ 1,5 × WLL, ≤ 25 Hz", "item": "8.3.3"},
+    {"parametro": "Grau 80 — 13 mm (1/2 in): WLL / prova / ruptura", "valor": "5400 kg / 107 kN / 214 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d", "nota": "OCR — conferir."},
+    {"parametro": "Grau 80 — 16 mm (5/8 in): WLL / prova / ruptura", "valor": "8200 kg / 161 kN / 322 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d", "nota": "OCR — conferir."},
+    {"parametro": "Grau 80 — 32 mm (1 1/4 in): WLL / prova / ruptura", "valor": "32 800 kg / 644 kN / 1288 kN", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d", "nota": "OCR — conferir. Prova = 2 × WLL e ruptura = 4 × WLL em toda a tabela."},
+    {"parametro": "Grau 100 — 7 mm: WLL / prova / ruptura", "valor": "1950 kg / 38,5 kN / 77 kN", "item": "Tabela 2", "cota": "esquemas/corrente-elo-dimensoes.svg#d", "nota": "OCR — tabela do grau 100 muito danificada na cópia; conferir os demais tamanhos na norma."}
+   ],
+   "figuras": ["esquemas/lingadas-acessorios-gancho-angulos-remocao.svg", "esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Marcação e END suplementar",
+   "item": "15, S1",
+   "texto": "Marcação sem prejudicar o componente: tamanho, grau (80: 8, 80, 800 ou T; 100: 10, 100 ou V), marca do fabricante e código de rastreabilidade. S1: partículas magnéticas (E709) ou líquido penetrante (E165) na porcentagem pedida (100 % se nada for dito); indicações acima do limite em áreas tracionadas reprovam; pode-se esmerilhar dentro das tolerâncias.",
+   "valores": [
+    {"parametro": "S1 — indicação que reprova (área tracionada)", "valor": "> 2 mm (0,08 in)", "item": "S1.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#indicacao-linear", "nota": "OCR — conferir. No item 4.1 a cópia lê \"Grade 160\" — é grau 100."}
+   ],
+   "figuras": ["esquemas/conexao-solda-topo-acabamento.svg"]
+  }
+ ]
+}

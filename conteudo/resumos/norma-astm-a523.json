@@ -1,0 +1,60 @@
+{
+ "id": "ASTM-A523",
+ "titulo": "ASTM A523 (96) — Tubos de aço de ponta lisa, sem costura e ERW, para circuitos de cabo elétrico em tubo sob alta pressão",
+ "secoes": [
+  {
+   "titulo": "Escopo e materiais",
+   "item": "1, 5, 8, Tabelas 1 e 2",
+   "texto": "Tubo de aço sem costura ou com solda por resistência elétrica usado como conduto para instalar cabos elétricos de alta tensão do tipo 'cabo em tubo' sob pressão (iniciativa do IEEE). Próprio para soldar, alargar, embolsar e curvar; o Grau A é o preferido para conformação, mas o B também pode ser curvado a frio. Sem pintura nem óleo de usina. Tração transversal à solda (ERW) só a partir de NPS 8.",
+   "valores": [
+    {"parametro": "Faixa de diâmetro", "valor": "NPS 4 a 12", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Parede nominal", "valor": "0,219 a 0,562 in, conforme o diâmetro", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Grau A — resistência / escoamento / alongamento (tira, t ≥ 5/16 in)", "valor": "330 / 205 MPa / 35 %", "item": "Tabela 1"},
+    {"parametro": "Grau B — resistência / escoamento / alongamento", "valor": "415 / 240 MPa / 30 %", "item": "Tabela 1"},
+    {"parametro": "Alongamento por fórmula — A / B", "valor": "E = 56t + 17,5 / 48t + 15 (t em in)", "item": "Tabela 1"},
+    {"parametro": "C máx. (corrida) — A sem costura / A ERW / B sem costura / B ERW", "valor": "0,22 / 0,21 / 0,27 / 0,26 %", "item": "Tabela 2"},
+    {"parametro": "Mn máx. A / B; S máx.", "valor": "0,90 / 1,15 %; 0,050 %", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Achatamento",
+   "item": "9, 18",
+   "texto": "Sem costura: 2 etapas, a primeira até H = (1 + e)t / (e + t/D), e = 0,09 (A) ou 0,07 (B). ERW: 3 etapas com solda a 0° ou 90°; em tubo de comprimento único, nas duas pontas cortadas, alternando 0° e 90°; em bobina contínua, frente e fundo a 90° e dois anéis intermediários a 0°. Falhando, cortam-se novos anéis da mesma ponta, sem deixar o tubo com menos de 80 % do comprimento. Com D/t < 10, trincas internas às 6 e 12 h não reprovam.",
+   "valores": [
+    {"parametro": "CP sem costura / ERW — comprimento", "valor": "≥ 2 1/2 in (63,5 mm) / ≥ 4 in (101,6 mm)", "item": "9.1, 9.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-comprimento"},
+    {"parametro": "ERW 1ª etapa (solda) — sem trinca até", "valor": "2/3 do Ø externo", "item": "9.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
+    {"parametro": "ERW 2ª etapa — sem trinca até", "valor": "1/3 do Ø, mas não menos que 5t", "item": "9.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+  },
+  {
+   "titulo": "Dimensões, comprimentos e hidrostático",
+   "item": "12, 13, 14, 19, Tabela 3",
+   "texto": "Tabela 3 traz parede, peso e pressão de teste por grau para NPS 4, 5, 6, 8, 10 e 12. A ponta precisa passar num anel calibrador num trecho de 4 in. Emendas (jointers) proibidas. Hidrostático em todo tubo com patamar de 5 s.",
+   "valores": [
+    {"parametro": "Peso (extra-forte e mais leves)", "valor": "±5 %", "item": "12.1"},
+    {"parametro": "Ø externo", "valor": "±1 %", "item": "12.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ø nos 4 in da ponta — NPS ≤ 10 / NPS 12", "valor": "até −1/64 in (0,4 mm) / −1/32 in (0,8 mm)", "item": "12.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Anel calibrador na ponta — NPS ≤ 10 / 12", "valor": "furo 1/16 in / 3/32 in (2,4 mm) maior que o Ø tabelado", "item": "12.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Parede", "valor": "−12,5 % / +15,0 % da nominal", "item": "12.3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Comprimento", "valor": "35 ft (10,7 m) a 50 ft (15,2 m)", "item": "13.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "NPS 8 × 0,322 in — peso / teste A / teste B", "valor": "28,55 lb/ft / 8,96 MPa / 11,03 MPa", "item": "Tabela 3"},
+    {"parametro": "NPS 4 × 0,237 in — teste A / B", "valor": "13,10 / 15,17 MPa", "item": "Tabela 3", "nota": "Na linha NPS 10 × 0,500 in a tabela traz 8.15 kg/m — o certo é 81,5 kg/m (erro da própria norma)."}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Acabamento interno, pontas e reparos",
+   "item": "15, 16, 17",
+   "texto": "O interior é o ponto crítico (para não danificar o cabo na puxada): furo liso, sem cordão saliente, lascas ou carepa solta que não saiam com escova rotativa ou jato; costura ERW sem quinas vivas; pontas não podem ser arredondadas a martelo. Imperfeição vira defeito acima de 12,5 % da parede. Para solda de topo com anel de apoio, chanfro e face de raiz; para ponta-bolsa, corte em esquadro. Reparo por solda no metal base com limites; nunca na solda longitudinal; tubo reparado volta ao hidrostático.",
+   "valores": [
+    {"parametro": "Imperfeição = defeito", "valor": "> 12,5 % da parede tabelada", "item": "15.3"},
+    {"parametro": "Chanfro (solda de topo com anel)", "valor": "30° +5°/−0°", "item": "16.1", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#angulo-bisel"},
+    {"parametro": "Face de raiz", "valor": "1/16 ± 1/32 in (1,6 ± 0,8 mm)", "item": "16.1", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#face-raiz"},
+    {"parametro": "Reparo — limites", "valor": "1 reparo a cada 10 Ø de comprimento; profundidade ≤ 33 1/3 % da parede; defeito > 12,5 % da parede com comprimento ≤ 25 % do Ø", "item": "17.1"}
+   ],
+   "figuras": ["esquemas/tubo-costura-extremidade-ensaios.svg"]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "ASTM-A769",
+ "titulo": "ASTM A769/A769M (94) — Perfis estruturais de aço-carbono e de alta resistência soldados por resistência elétrica",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e fabricação",
+   "item": "1, 5",
+   "texto": "Pilares, vigas e tês feitos de bobina, com alma e mesas unidas por solda de resistência elétrica (sem metal de adição). Classe 1: uso estrutural com carga predominantemente estática; Classe 2: quando a fadiga governa o projeto. Por não terem o raio de concordância liso e grande do perfil laminado, a resistência à fadiga em torção, flexão e carga lateral costuma ser menor — consultar o fabricante. Todas as partes do mesmo grau, salvo pedido; rebarba da solda só é removida se pedida.",
+   "valores": [
+    {"parametro": "Espessura da alma", "valor": "1,5 a 10 mm (0,060 a 0,375 in)", "item": "1.2", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#tw"},
+    {"parametro": "Espessura da mesa", "valor": "1,5 a 12,7 mm (0,060 a 0,500 in)", "item": "1.2", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#tf"},
+    {"parametro": "Altura total", "valor": "50 a 600 mm (2 a 24 in)", "item": "1.2", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#d"},
+    {"parametro": "Largura da mesa", "valor": "12,7 a 300 mm (0,50 a 12 in)", "item": "1.2", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#bf"},
+    {"parametro": "Largura média da solda — Classe 1 / Classe 2", "valor": "> 110 % / > 130 % da espessura nominal da alma", "item": "5.2, 5.3", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#largura-solda", "nota": "Classe 2 não admite emenda de bobina soldada; na Classe 1 é negociada."}
+   ],
+   "figuras": ["esquemas/perfil-soldado-resistencia-ensaios.svg"]
+  },
+  {
+   "titulo": "Composição, tração e tolerâncias",
+   "item": "6, 7, 8, Tabelas 1 e 2",
+   "texto": "Composição com limites gerais; elementos de liga (B, Cr, Cu, Mo, Ni, Si, V, Ti, Zr, Nb) ficam a critério, declarados na análise. Graus 'W' têm resistência à corrosão atmosférica cerca de duas vezes a do aço estrutural com cobre. Tolerâncias dimensionais pela A6 (perfis semelhantes); espessura nominal = mínima especificada + metade da tolerância; a variação de massa acompanha a de espessura.",
+   "valores": [
+    {"parametro": "C máx. / Mn / P máx. / S máx.", "valor": "0,20 / 0,30–1,50 / 0,035 / 0,04 %", "item": "Tabela 1"},
+    {"parametro": "Grau 36 — resistência / escoamento", "valor": "365 / 250 MPa", "item": "Tabela 2"},
+    {"parametro": "Grau 50 — resistência / escoamento", "valor": "450 / 345 MPa (50W: 485 / 345)", "item": "Tabela 2"},
+    {"parametro": "Grau 80 — resistência / escoamento", "valor": "620 / 550 MPa", "item": "Tabela 2"},
+    {"parametro": "Alongamento em 50 mm — grau 36 / 50 / 80", "valor": "22 / 17 / 17 %", "item": "Tabela 2"},
+    {"parametro": "Novo CP de tração quando a espessura da corrida varia", "valor": "≥ 0,050 in (1,2 mm)", "item": "9.1.1", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#tf"}
+   ]
+  },
+  {
+   "titulo": "Ensaios da solda alma–mesa",
+   "item": "9.2, 9.3, 10, 11",
+   "texto": "Descolamento (peel): em amostra curta, nas duas pontas e nas duas soldas, separa-se a alma da mesa (gancho com fenda, entalhe no plano da solda ou golpes de martelo). Fratura com material da mesa arrancado, rugoso/'amadeirado', indica boa ligação; superfície lisa indica solda frágil e reprova (margem lisa não entra na largura). Fratura na alma (alma mais fraca ou solda > 150 % de tw) e cisalhamento da mesa são aceitos. Tração do T: mesa presa num suporte com fenda e alma em garras cônicas; romper na alma, por cisalhamento da mesa ou na mesa junto à solda (se a largura atende) é aceito; no plano de ligação, reprova. Corte só a frio (serra, disco úmido, fresa). Lote = até 1 h de solda sem mudar dimensão nem corrida. Reteste: dois, um de cada lado do original.",
+   "valores": [
+    {"parametro": "Amostra para descolamento", "valor": "2 a 5 ft (0,6 a 1,5 m)", "item": "9.2.1", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#amostra"},
+    {"parametro": "Trecho descolado", "valor": "≈ 2 in (50 mm)", "item": "11.2", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#descolamento"},
+    {"parametro": "Largura arrancada — Classe 1 / Classe 2", "valor": "> 110 % / > 130 % de tw", "item": "11.2.1", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#largura-solda"},
+    {"parametro": "Fenda do suporte (tração do T)", "valor": "≤ 1,5 × espessura da mesa", "item": "11.3.2", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#fenda"},
+    {"parametro": "Comprimento do CP de tração do T", "valor": "≈ 1 in (25 mm)", "item": "11.3.2", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#comprimento-cp"},
+    {"parametro": "Feixe com etiqueta — maior dimensão da seção", "valor": "≤ 6 in (150 mm)", "item": "14.1", "cota": "esquemas/perfil-soldado-resistencia-ensaios.svg#d"}
+   ],
+   "figuras": ["esquemas/perfil-soldado-resistencia-ensaios.svg"]
+  }
+ ]
+}

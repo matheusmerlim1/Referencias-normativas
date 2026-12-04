@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-A758",
+ "titulo": "ASTM A758/A758M (00) — Conexões de aço-carbono forjado para solda de topo com tenacidade melhorada",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos",
+   "item": "1, 4",
+   "texto": "Conexões para solda de topo (curvas, tampões, tês, reduções e outras da B16.9), sem costura ou soldadas, processadas para ter tenacidade ao entalhe melhor que a da A234; fundidas ou feitas só de metal de solda ficam fora. Todas tratadas termicamente após a última solda/conformação. Nove tipos combinam tratamento (30 = normalizado, 40 = normalizado e revenido, 50 = temperado e revenido) com final 0 (solda acabada pela UW-35), 1 (+ radiografia) ou 2 (+ radiografia e solda esmerilhada rente). Aço acalmado de grão fino; solda por fusão qualificada pela Seção IX. Até NPS 4 pode ser usinada de barra, exceto curvas e tês.",
+   "valores": [
+    {"parametro": "Normalização (todos os tipos)", "valor": "≤ 925 °C (1700 °F), resfriamento ao ar peça a peça", "item": "4.5.1"},
+    {"parametro": "Revenimento (40 e 50)", "valor": "595–675 °C; ≥ 1/2 h por 25 mm de espessura, mín. 15 min", "item": "4.5.2, 4.5.3", "cota": "esquemas/conexao-solda-topo-acabamento.svg#t"},
+    {"parametro": "Têmpera (tipo 50)", "valor": "em líquido até < 425 °C (800 °F)", "item": "4.5.3"},
+    {"parametro": "Usinagem a partir de barra", "valor": "até NPS 4 (não para curvas e tês)", "item": "4.4", "cota": "esquemas/conexao-solda-topo-acabamento.svg#D"}
+   ],
+   "figuras": ["esquemas/conexao-solda-topo-acabamento.svg"]
+  },
+  {
+   "titulo": "Composição e mecânicas",
+   "item": "5, 6, Tabelas 1 e 2",
+   "texto": "Residuais (Cr, Ni, Mo, Cu, Pb) não podem ser adicionados. Lote de tração: mesma corrida e mesma carga de forno, paredes dentro de 6 mm da do CP (forno contínuo com ±14 °C e registro conta como uma carga). Tração longitudinal no metal-base e transversal na solda. Dobramento guiado transversal na solda: face e raiz até 10 mm de parede, lateral acima. Ensaio de pressão não é exigido, mas a conexão tem de suportar a pressão do tubo correspondente. Dimensões pela B16.9.",
+   "valores": [
+    {"parametro": "C máx. / Mn (corrida)", "valor": "0,27 / 0,85–1,20 %", "item": "Tabela 1"},
+    {"parametro": "Residuais — Cr, Ni ≤ 0,25; Mo ≤ 0,08; Cu ≤ 0,35 %", "valor": "soma ≤ 0,90 % (cada um pode passar 0,05)", "item": "Tabela 1, nota A"},
+    {"parametro": "Grau 60 — resistência / escoamento", "valor": "415–585 / ≥ 240 MPa", "item": "Tabela 2"},
+    {"parametro": "Grau 70 — resistência / escoamento", "valor": "485–635 / ≥ 260 MPa", "item": "Tabela 2"},
+    {"parametro": "Alongamento long. / transv. — 60 / 70", "valor": "30 / 22 % — 27 / 20 %", "item": "Tabela 2"},
+    {"parametro": "Dobramento — lateral acima de", "valor": "parede 3/8 in (10 mm)", "item": "6.2.1.2", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"},
+    {"parametro": "Dobramento — defeito máx. na face convexa", "valor": "1/8 in (3 mm)", "item": "6.2.3", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  },
+  {
+   "titulo": "Superfície, radiografia e reparo",
+   "item": "8, 9, 10",
+   "texto": "Inspeção visual com sondagem da profundidade. Descontinuidades mais fundas que o limite são removidas por usinagem ou esmeril, com concordância suave, sem deixar a parede abaixo de 87,5 % da nominal (senão, rejeição ou reparo por solda). Tipos 31/32/41/42/51/52: radiografia de toda a solda pela UW-51 (pode ser antes do tratamento final), inspetor SNT-TC-1A. Reparo por solda de baixo hidrogênio, com metal de composição parecida, seguido de novo tratamento térmico.",
+   "valores": [
+    {"parametro": "Descontinuidade admitida", "valor": "≤ 5 % da parede nominal", "item": "8.1", "cota": "esquemas/conexao-solda-topo-acabamento.svg#descontinuidade"},
+    {"parametro": "Escama (fish scale) a remover", "valor": "> 1/64 in (0,4 mm)", "item": "8.3", "cota": "esquemas/conexao-solda-topo-acabamento.svg#escama"},
+    {"parametro": "Marca mecânica a remover", "valor": "> 1/16 in (1,6 mm)", "item": "8.4", "cota": "esquemas/conexao-solda-topo-acabamento.svg#marca-mecanica"},
+    {"parametro": "Parede após esmerilhamento", "valor": "≥ 87,5 % da nominal", "item": "8.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#espessura-remanescente"},
+    {"parametro": "Reparo por solda sem aprovação do comprador", "valor": "≤ 10 % da área e ≤ 1/3 da parede", "item": "10.1.9", "cota": "esquemas/conexao-solda-topo-acabamento.svg#espessura-remanescente"}
+   ],
+   "figuras": ["esquemas/conexao-solda-topo-acabamento.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S1 a S10",
+   "texto": "Análise de produto (inclusive do metal depositado), Charpy V conforme pedido, teste hidrostático, partículas magnéticas e líquido penetrante no metal-base e na solda (superfície externa toda; interna toda a partir de 610 mm de Ø, ou até um diâmetro das pontas nos menores), inspeção do reparo, marca 'W' em peça reparada e reparo só com aprovação.",
+   "valores": [
+    {"parametro": "S3 — hidrostático", "valor": "1,5 × pressão de projeto por 10 min", "item": "S3.1"},
+    {"parametro": "Superfície interna inspecionada toda a partir de", "valor": "Ø 24 in (610 mm); abaixo, até 1 Ø das pontas", "item": "S4.1", "cota": "esquemas/conexao-solda-topo-acabamento.svg#acesso-interno"},
+    {"parametro": "MT/PT metal-base — linear máx. (t < 16 / 16–50 / ≥ 50 mm)", "valor": "1,6 / 3,2 / 5 mm", "item": "S4.2.1", "cota": "esquemas/conexao-solda-topo-acabamento.svg#indicacao-linear"},
+    {"parametro": "MT/PT metal-base — arredondada máx. (t < 16 / ≥ 16 mm)", "valor": "3,2 / 5 mm", "item": "S4.2.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#indicacao-arredondada"},
+    {"parametro": "MT/PT solda — arredondada máx.", "valor": "4,8 mm (3/16 in); nenhuma linear", "item": "S5.2", "cota": "esquemas/conexao-solda-topo-acabamento.svg#indicacao-arredondada"},
+    {"parametro": "Em linha — rejeita", "valor": "≥ 4 indicações a ≤ 1,6 mm borda a borda", "item": "S4.2.3, S5.2.3", "cota": "esquemas/conexao-solda-topo-acabamento.svg#espacamento-indicacoes"},
+    {"parametro": "Agrupadas — rejeita", "valor": "≥ 10 em 4000 mm² (6 in²), maior lado ≤ 150 mm", "item": "S4.2.4, S5.2.4", "cota": "esquemas/conexao-solda-topo-acabamento.svg#area-indicacoes"}
+   ],
+   "figuras": ["esquemas/conexao-solda-topo-acabamento.svg", "esquemas/end-particulas-magneticas-yoke.svg"]
+  }
+ ]
+}

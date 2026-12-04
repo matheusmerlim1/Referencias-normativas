@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-F1199",
+ "titulo": "ASTM F1199 (88, reaprovada 98) — Filtros de linha fundidos (qualquer pressão e temperatura) e soldados (até 150 psig e 150 °F)",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "1, 3, 4",
+   "texto": "Requisitos mínimos de projeto, fabricação, especificação de pressão, marcação e ensaio de filtros de linha (strainers) fundidos de qualquer classe e soldados até 150 psig e 150 °F; soldados acima disso seguem a F1200. Serviço acima de −18 °C, aceitos em ambiente marítimo. Elemento (cesto) = peça removível que retém os sólidos; área aberta = área líquida efetiva do elemento limpo. Simplex (uma câmara, para o fluxo na limpeza; portas em Y, T, Z…), duplex/multiplex (duas ou mais câmaras com válvula de troca, fluxo contínuo) e automático (retrolavagem em operação).",
+   "valores": [
+    {"parametro": "Limite dos soldados nesta norma", "valor": "150 psig (1 MPa) e 150 °F (65 °C)", "item": "1.1"},
+    {"parametro": "Temperatura mín. de serviço", "valor": "> 0 °F (−18 °C)", "item": "1.2"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  },
+  {
+   "titulo": "Materiais e especificação de pressão",
+   "item": "6, 7",
+   "texto": "Partes que retêm pressão (inclusive parafusos) com materiais da Seção VIII Div. 1 ou da B31.1; fixadores em contato com o fluido resistentes à corrosão. Material sem tensão admissível tabelada: determinar pela Subseção C e Apêndice P da VIII-1. PMTA e temperatura máxima definidas por prova (UG-101; no ensaio de ruptura não é preciso romper, e a peça ensaiada não pode ser vendida), por cálculo pela VIII-1 ou por histórico bem-sucedido em serviço similar. Na válvula de troca do duplex o vazamento deve ser mínimo, com limite combinado no pedido.",
+   "valores": [
+    {"parametro": "Ferro fundido", "valor": "< 450 °F (232 °C); conexões B16.1/B16.4 só classes 125 e 250", "item": "6.6"},
+    {"parametro": "Conexão roscada — NPS ≤ 3/4 / ≤ 1 / ≤ 2 / ≤ 3", "valor": "1500 / 1200 / 600 / 400 psig máx.", "item": "7.2", "cota": "esquemas/filtro-linha-y-cesto.svg#conexao"},
+    {"parametro": "ΔP mín. que o elemento suporta sem romper", "valor": "10 psi (0,069 MPa)", "item": "7.4", "cota": "esquemas/filtro-linha-y-cesto.svg#elemento"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "8",
+   "texto": "Todo filtro é ensaiado: hidrostático a 1,5 × PMTA a 100 °F, com água ou líquido de viscosidade ≤ 40 SSU a 125 °F, temperatura de ensaio ≤ 125 °F; nenhum vazamento visível. Alternativa para NPS ≤ 2 sem flange: ar, com protótipo do mesmo tamanho já aprovado no hidrostático.",
+   "valores": [
+    {"parametro": "Duração do hidrostático — < NPS 2 / NPS 2 1/2 a 8 / maiores", "valor": "15 s / 1 min / 3 min", "item": "8.1.1", "cota": "esquemas/filtro-linha-y-cesto.svg#conexao", "nota": "A norma não diz o que vale para NPS 2 exatamente."},
+    {"parametro": "Ensaio com ar (NPS ≤ 2, sem flange)", "valor": "menor entre 1,2 × PMTA e 80 psig (0,55 MPa), 15 s", "item": "8.1.2", "cota": "esquemas/filtro-linha-y-cesto.svg#conexao"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  }
+ ]
+}

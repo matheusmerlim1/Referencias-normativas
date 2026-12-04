@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-F1200",
+ "titulo": "ASTM F1200 (88, reaprovada 98) — Filtros de linha fabricados (soldados) acima de 150 psig e 150 °F",
+ "secoes": [
+  {
+   "titulo": "Escopo, materiais e especificação de pressão",
+   "item": "1, 4, 6, 7.1",
+   "texto": "Filtros de linha soldados para serviço acima de 150 psig ou 150 °F (abaixo disso e fundidos: F1199), acima de −18 °C, aceitos em ambiente marítimo. Mesmas definições e classes da F1199 (simplex Y/T/Z, duplex, automático). Partes de pressão com materiais da VIII-1 ou B31.1; PMTA e temperatura máxima por prova UG-101, cálculo pela VIII-1 ou histórico em serviço similar. O corpo pode ser fundido, forjado ou fabricado de chapa, tubo ou tubo de condução.",
+   "valores": [
+    {"parametro": "Faixa", "valor": "> 150 psig (1 MPa) ou > 150 °F (65 °C)", "item": "1.1"},
+    {"parametro": "Conexão roscada — NPS ≤ 3/4 / ≤ 1 / ≤ 2 / ≤ 3", "valor": "1500 / 1200 / 600 / 400 psig máx.", "item": "7.7", "cota": "esquemas/filtro-linha-y-cesto.svg#conexao"},
+    {"parametro": "Rosca acima de NPS 2", "valor": "proibida em sistemas com RX obrigatório (8.2.2)", "item": "7.7.1", "cota": "esquemas/filtro-linha-y-cesto.svg#conexao"},
+    {"parametro": "ΔP mín. que o elemento suporta sem romper", "valor": "10 psi (0,069 MPa)", "item": "7.9", "cota": "esquemas/filtro-linha-y-cesto.svg#elemento"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  },
+  {
+   "titulo": "Solda e tratamento térmico",
+   "item": "7.3 a 7.6",
+   "texto": "Detalhes de junta pela VIII-1; soldadores e procedimentos pela Seção IX; fora os filetes, toda solda de penetração total na espessura do casco. Flanges e conexões soldados de entrada/saída pela F722; com RX exigido, ligações de topo como na classe 1 da F722. Filtro 'grande' (Ø interno > 6 in ou volume > 1,5 ft³, com especificação > 600 psi ou > 400 °F): juntas categoria A tipo (1), B tipo (1) ou (2) da UW-12, C e D de penetração total; se de aço-carbono ou baixa liga, TTAT sempre, qualquer que seja a espessura.",
+   "valores": [
+    {"parametro": "Filtro 'grande' — tamanho", "valor": "Ø interno > 6 in (152 mm) ou volume interno > 1,5 ft³ (0,042 m³)", "item": "7.5, 7.6.1", "cota": "esquemas/filtro-linha-y-cesto.svg#diametro-interno"},
+    {"parametro": "Filtro 'grande' — serviço", "valor": "> 600 psi (4,14 MPa) ou > 400 °F (204 °C)", "item": "7.5"},
+    {"parametro": "TTAT obrigatório (aço-C / baixa liga, filtro grande)", "valor": "independente da espessura", "item": "7.6.1", "cota": "esquemas/filtro-linha-y-cesto.svg#parede"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  },
+  {
+   "titulo": "Ensaios e exame das soldas",
+   "item": "8",
+   "texto": "Hidrostático igual ao da F1199 (1,5 × PMTA a 100 °F; 15 s / 1 min / 3 min; sem vazamento visível) ou ar para NPS ≤ 2 sem flange. Toda solda com visual pela B31.1. RX 100 % (UW-51) nas soldas de entrada/saída dos filtros grandes conforme serviço e em todas as soldas de topo do filtro 'grande'.",
+   "valores": [
+    {"parametro": "RX 100 % das conexões soldadas — dimensão", "valor": "Ø nominal ≥ 4 in (100 mm) ou parede ≥ 0,375 in (9,5 mm)", "item": "8.2.2", "cota": "esquemas/filtro-linha-y-cesto.svg#solda"},
+    {"parametro": "RX — gás inflamável liquefeito / combustíveis", "valor": "> 150 psig e > 0 °F / > 150 psig ou > 150 °F", "item": "8.2.2"},
+    {"parametro": "RX — líquido com ponto de fulgor ≤ 150 °F / > 150 °F", "valor": "> 225 psig ou > 150 °F / > 225 psig ou > 400 °F", "item": "8.2.2"},
+    {"parametro": "RX — vapor e gases / água", "valor": "> 150 psig ou > 650 °F / > 225 psig ou > 350 °F", "item": "8.2.2"},
+    {"parametro": "Ensaio com ar (NPS ≤ 2, sem flange)", "valor": "menor entre 1,2 × PMTA e 80 psig, 15 s", "item": "8.1.2", "cota": "esquemas/filtro-linha-y-cesto.svg#conexao"}
+   ],
+   "figuras": ["esquemas/filtro-linha-y-cesto.svg"]
+  }
+ ]
+}

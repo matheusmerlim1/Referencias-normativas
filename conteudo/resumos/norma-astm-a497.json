@@ -1,0 +1,51 @@
+{
+ "id": "ASTM-A497",
+ "titulo": "ASTM A497 (97) — Tela soldada de fio nervurado de aço para armadura de concreto",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 3, 5, 6",
+   "texto": "Tela de fios trabalhados a frio nervurados (trefilados ou laminados) conforme A496, sozinhos ou combinados com fio liso A82, montados em ângulo reto e soldados por resistência em todos os cruzamentos; folhas planas ou rolos. Fio ondulado (convoluted) numa borda serve para alargar a gaiola de tubo de concreto na bolsa; normalmente só o fio liso é ondulado. É a versão nervurada da A185 — dimensões, tolerâncias e aceitação são praticamente iguais.",
+   "valores": [
+    {"parametro": "Fio nervurado / liso", "valor": "A496 / A82 (Suplemento S1 se pedido)", "item": "5.1", "cota": "esquemas/tela-soldada-armadura.svg#fio"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas e cisalhamento da solda",
+   "item": "7, 8, 12",
+   "texto": "Tração e dobramento conforme A496, atendidos também depois da fabricação; ao menos metade das trações atravessando a solda. Cisalhamento: 4 soldas ao acaso; se a média falhar, todas da largura. Dispositivo segura o fio maior na vertical, o transversal apoiado na bigorna sem girar.",
+   "valores": [
+    {"parametro": "Trações atravessando a solda", "valor": "≥ 50 %", "item": "7.1"},
+    {"parametro": "Sobra do fio transversal no CP", "valor": "≈ 25 mm (1 in) de cada lado", "item": "7.1, 7.3.3", "cota": "esquemas/tela-soldada-armadura.svg#cp-cisalhamento"},
+    {"parametro": "Cisalhamento médio mín. — fio menor ≥ D4 e ≥ 40 % da área do maior", "valor": "241 N × área nominal do fio maior (mm²) — 35 000 lbf/in²", "item": "7.3"},
+    {"parametro": "Cisalhamento médio mín. — outras relações de fio (menor ≥ D4)", "valor": "3,6 kN (800 lbf)", "item": "7.3.1"},
+    {"parametro": "Dispositivo — fio até", "valor": "Ø 15,88 mm (5/8 in)", "item": "8.2", "cota": "esquemas/tela-soldada-armadura.svg#fio"},
+    {"parametro": "Velocidade de carregamento máx.", "valor": "689 MPa/min", "item": "8.3"},
+    {"parametro": "Frequência — tração e dobramento", "valor": "1 a cada 6 968 m² de tela (ou 18 Mg de fio, se antes da fabricação)", "item": "12.1"},
+    {"parametro": "Frequência — cisalhamento", "valor": "1 a cada 27 870 m²", "item": "12.2"}
+   ]
+  },
+  {
+   "titulo": "Dimensões e tolerâncias",
+   "item": "9",
+   "texto": "Largura entre eixos dos fios longitudinais externos (no fio ondulado, mede-se no centro da onda) ou largura total ponta a ponta. Massa dos fios conforme A496; fio maior que o pedido é permitido (1 incremento D até D8, 2 acima), nunca menor.",
+   "valores": [
+    {"parametro": "Largura (eixo a eixo)", "valor": "±13 mm (1/2 in)", "item": "9.1", "cota": "esquemas/tela-soldada-armadura.svg#largura"},
+    {"parametro": "Largura total (ponta a ponta)", "valor": "±25 mm (1 in)", "item": "9.1", "cota": "esquemas/tela-soldada-armadura.svg#largura-total"},
+    {"parametro": "Comprimento da folha", "valor": "±25 mm ou ±1 %, o maior", "item": "9.2", "cota": "esquemas/tela-soldada-armadura.svg#comprimento"},
+    {"parametro": "Balanço do transversal além do fio de borda", "valor": "≤ 25 mm; se especificado, ±13 mm", "item": "9.3", "cota": "esquemas/tela-soldada-armadura.svg#balanco"},
+    {"parametro": "Espaçamento entre fios", "valor": "±6,35 mm (1/4 in)", "item": "9.5", "cota": "esquemas/tela-soldada-armadura.svg#esp-transv"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Aceitação",
+   "item": "14",
+   "texto": "Falha em tração ou dobramento: mais 2 CPs da mesma folha; aceita se a média dos 3 atinge o mínimo e nenhum fica abaixo de 80 %. Rejeição comunicada em 5 dias. Soldas quebradas no manuseio e ferrugem seguem os mesmos critérios da A185.",
+   "valores": [
+    {"parametro": "Reteste — mínimo individual", "valor": "≥ 80 % do exigido", "item": "14.2"}
+   ]
+  }
+ ]
+}

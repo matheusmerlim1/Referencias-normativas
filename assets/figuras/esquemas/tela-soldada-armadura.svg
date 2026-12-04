@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Tela soldada de aço para armadura de concreto: planta da folha com fios longitudinais e transversais, largura entre eixos, largura total, comprimento, balanço, espaçamentos, diâmetro do fio, abertura da malha; corpo de prova do ensaio de cisalhamento da solda">
+<title>Tela soldada para armadura de concreto — folha e ensaio de cisalhamento da solda (esquema ilustrativo)</title>
+<style>
+  .fl{fill:none;stroke:#1b4f72;stroke-width:4}
+  .ft{fill:none;stroke:#7d6608;stroke-width:3}
+  .sol{fill:#e67e22;stroke:#a04000;stroke-width:1}
+  .gab{fill:#eef2f5;stroke:#444;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#666"/></marker></defs>
+<text x="330" y="28" class="t m">(a) Folha de tela soldada — planta</text>
+<!-- fios longitudinais -->
+<line x1="80" y1="120" x2="600" y2="120" class="fl"/>
+<line x1="80" y1="180" x2="600" y2="180" class="fl"/>
+<line x1="80" y1="240" x2="600" y2="240" class="fl"/>
+<line x1="80" y1="300" x2="600" y2="300" class="fl"/>
+<!-- fios transversais -->
+<line x1="110" y1="92" x2="110" y2="328" class="ft"/>
+<line x1="210" y1="92" x2="210" y2="328" class="ft"/>
+<line x1="310" y1="92" x2="310" y2="328" class="ft"/>
+<line x1="410" y1="92" x2="410" y2="328" class="ft"/>
+<line x1="510" y1="92" x2="510" y2="328" class="ft"/>
+<circle cx="210" cy="180" r="6" class="sol"/><circle cx="310" cy="240" r="6" class="sol"/><circle cx="410" cy="120" r="6" class="sol"/>
+<text x="618" y="124" class="n">fio longitudinal</text>
+<text x="514" y="350" class="n m">fio transversal</text>
+<text x="232" y="200" class="n">solda por resistência (cada cruzamento)</text>
+<g id="cota-largura" class="cota"><line x1="50" y1="120" x2="50" y2="300" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="46" y1="120" x2="80" y2="120" class="e"/><line x1="46" y1="300" x2="80" y2="300" class="e"/><text x="56" y="112" class="n">largura (eixo a eixo dos fios externos)</text></g>
+<g id="cota-largura-total" class="cota"><line x1="660" y1="92" x2="660" y2="328" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="510" y1="92" x2="666" y2="92" class="e"/><line x1="510" y1="328" x2="666" y2="328" class="e"/><text x="668" y="214">largura total (ponta a ponta)</text></g>
+<g id="cota-comprimento" class="cota"><line x1="80" y1="400" x2="600" y2="400" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="80" y1="300" x2="80" y2="406" class="e"/><line x1="600" y1="300" x2="600" y2="406" class="e"/><text x="340" y="420" class="m">comprimento da folha</text></g>
+<g id="cota-balanco" class="cota"><line x1="560" y1="92" x2="560" y2="120" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="566" y="82" class="n">balanço transversal</text></g>
+<g id="cota-balanco-long" class="cota"><line x1="510" y1="370" x2="600" y2="370" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="510" y1="328" x2="510" y2="376" class="e"/><text x="555" y="388" class="n m">balanço longitudinal</text></g>
+<g id="cota-esp-long" class="cota"><line x1="150" y1="180" x2="150" y2="240" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="146" y="216" class="n en">espaç. long.</text></g>
+<g id="cota-esp-transv" class="cota"><line x1="210" y1="60" x2="310" y2="60" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="210" y1="56" x2="210" y2="92" class="e"/><line x1="310" y1="56" x2="310" y2="92" class="e"/><text x="260" y="52" class="n m">espaçamento transversal</text></g>
+<g id="cota-abertura" class="cota"><rect x="414" y="184" width="92" height="52" fill="#f9e79f" fill-opacity=".6" stroke="#b7950b"/><text x="460" y="215" class="n m">abertura</text></g>
+<g id="cota-fio" class="cota"><line x1="355" y1="268" x2="355" y2="295" class="d" marker-end="url(#a)"/><line x1="355" y1="327" x2="355" y2="305" class="d" marker-end="url(#a)"/><text x="362" y="276" class="n">Ø do fio</text></g>
+<!-- ensaio de cisalhamento -->
+<text x="950" y="28" class="t m">(b) Ensaio de cisalhamento da solda</text>
+<line x1="950" y1="70" x2="950" y2="420" class="fl" style="stroke-width:8"/>
+<line x1="880" y1="200" x2="1020" y2="200" class="ft" style="stroke-width:7"/>
+<circle cx="950" cy="200" r="7" class="sol"/>
+<rect x="870" y="206" width="70" height="26" class="gab"/><rect x="960" y="206" width="70" height="26" class="gab"/>
+<text x="1040" y="226" class="n">bigorna (apoia o</text><text x="1040" y="240" class="n">fio transversal)</text>
+<rect x="925" y="380" width="50" height="50" class="gab"/>
+<text x="985" y="410" class="n">garra da máquina</text>
+<line x1="950" y1="440" x2="950" y2="480" class="d" marker-end="url(#a)"/><text x="958" y="472" class="n">força (fio maior = vertical)</text>
+<g id="cota-cp-cisalhamento" class="cota"><line x1="950" y1="170" x2="1020" y2="170" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="1020" y1="164" x2="1020" y2="196" class="e"/><text x="1028" y="166" class="n">sobra do fio transversal</text></g>
+<g id="cota-cp-tracao" class="cota"><line x1="880" y1="100" x2="880" y2="190" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="872" y="150" class="n en">CP de tração (com ou sem solda)</text></g>
+<text x="600" y="505" class="n m">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

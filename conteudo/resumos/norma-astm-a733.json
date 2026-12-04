@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-A733",
+ "titulo": "ASTM A733 (99) — Niples de tubo de aço-carbono e inox austenítico, com e sem costura",
+ "secoes": [
+  {
+   "titulo": "Escopo e material",
+   "item": "1, 4.1",
+   "texto": "Niples (pedaços curtos de tubo roscados nas duas pontas), pretos ou galvanizados a quente, de aço-carbono com costura (A53) ou sem costura (A53/A106) e de inox austenítico (A312), em comprimentos padronizados ou especiais. Sempre feitos de tubo novo já ensaiado em pressão. Na galvanização, roscas e pontas ficam sem zinco. Solda de topo em forno só até NPS 4 (standard e extra-forte) e NPS 2 1/2 (Sch 160 e XXS); acima, solda elétrica.",
+   "valores": [
+    {"parametro": "Faixa de tamanhos", "valor": "NPS 1/8 a 12", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Paredes disponíveis", "valor": "standard (Sch 40), extra-forte (Sch 80), Sch 160, XXS", "item": "Tabela 1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t", "nota": "NPS 10 extra-forte corresponde ao Sch 60; NPS 12 standard e extra-forte não têm número de schedule."}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Rosca, comprimento e pontas",
+   "item": "4.2 a 4.4, 5.3, Tabela 2",
+   "texto": "Rosca cônica NPT (B1.20.1) à direita nas duas pontas, salvo pedido. No niple 'close' (só rosca, sem trecho liso) o comprimento total de rosca é menor, por ter menos fios imperfeitos; nos demais é prática variar esse comprimento em ± 2 fios. Comprimentos padronizados de 1 1/2 a 24 in em passos de 1/2 a 1 in; mais curto que o close não é recomendado para pressão. Verificação: anel calibrador NPT apertado à mão, batido contra superfície metálica (balanço de 100–150 mm) e reapertado — a ponta tem de ficar rente à face do calibre ± 1 volta.",
+   "valores": [
+    {"parametro": "Comprimento da rosca (L4) — niples comuns", "valor": "± 2 fios", "item": "4.2", "cota": "esquemas/tubo-rosca-conica-luva.svg#L4"},
+    {"parametro": "Comprimento do niple — até 12 in / acima", "valor": "±1/16 in (1,6 mm) / ±1/8 in (3,2 mm)", "item": "4.3.3", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Niple close — NPS 1/8 / 1/2 / 2 / 12", "valor": "3/4 / 1 1/8 / 2 / 4 1/2 in", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Chanfro externo das pontas", "valor": "35° ± 10° com o eixo (NPS 1/8 sem chanfro)", "item": "4.4", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#angulo-bisel"},
+    {"parametro": "Calibração — ponta rente à face do anel", "valor": "± 1 volta", "item": "5.3.1", "cota": "esquemas/tubo-rosca-conica-luva.svg#L1"}
+   ],
+   "figuras": ["esquemas/tubo-rosca-conica-luva.svg", "esquemas/tubo-costura-dimensoes.svg", "esquemas/tubo-costura-extremidade-ensaios.svg"]
+  },
+  {
+   "titulo": "Numeração para compras do governo (S1)",
+   "item": "S1, Tabela 3",
+   "texto": "Requisito suplementar com código de peça: identificador da norma + código de parede (standard/extra-forte) + número de traço (tamanho × comprimento, Tabela 3) + códigos de material, processo e acabamento (ex. A733S-198CFB). A Tabela 3 traz também Ø externo e parede de cada NPS.",
+   "valores": [
+    {"parametro": "NPS 1/2 — Ø externo / parede std / XS", "valor": "0,840 / 0,109 / 0,147 in", "item": "Tabela 3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "NPS 2 — Ø externo / parede std / XS", "valor": "2,375 / 0,154 / 0,218 in", "item": "Tabela 3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"}
+   ]
+  }
+ ]
+}

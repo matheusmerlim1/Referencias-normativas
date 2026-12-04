@@ -1,0 +1,63 @@
+{
+ "id": "ASTM-A554",
+ "titulo": "ASTM A554 (98e1) — Tubos mecânicos soldados de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e graus",
+   "item": "1, 5, 6, Tabela 1",
+   "texto": "Tubos mecânicos soldados de inox para aplicações em que contam aparência, propriedades mecânicas ou resistência à corrosão; redondos, quadrados, retangulares ou especiais. Feitos de chapa/bobina por solda automática sem metal de adição. Condições: como soldado, soldado e recozido, reduzido a frio, reduzido a frio e recozido. Cordão interno: não removido, controlado ou removido. Graus austeníticos MT-301 a MT-347 e ferríticos MT-429, MT-430, MT-430-Ti. Sem carepa; normalmente enviado sem proteção.",
+   "valores": [
+    {"parametro": "Dimensão externa máx.", "valor": "16 in (406,4 mm)", "item": "1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Parede mín.", "valor": "0,020 in (0,51 mm)", "item": "1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Cordão interno controlado", "valor": "≤ 0,005 in (0,13 mm) ou 15 % da parede, o maior", "item": "6.2.2", "cota": "esquemas/tubo-costura-dimensoes.svg#rebarba"},
+    {"parametro": "MT-304 — C máx. / Ni / Cr", "valor": "0,08 / 8,0–11,0 / 18,0–20,0 %", "item": "Tabela 1"},
+    {"parametro": "MT-316L — C máx. / Mo", "valor": "0,035 / 2,0–3,0 %", "item": "Tabela 1", "nota": "C máx. 0,040 % em tubo fino ou de muitos passes (Ø < 0,500 in ou parede média < 0,049 in)."},
+    {"parametro": "MT-430-Ti — Ti", "valor": "≥ 5 × C e ≤ 0,75 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg", "esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Tolerâncias — tubo redondo",
+   "item": "8, Tabelas 2, 3 e 4",
+   "texto": "Tabela 2 para cordão não removido ou controlado; Tabela 3 para cordão removido (especificar só dois de Ø externo, Ø interno e parede). Parede ±10 %. Ovalização: sem folga extra se a parede passa de 3 % do Ø; até 5 in, com parede ≤ 3 % do Ø, ovalização de 2 × a tolerância (metade para cada lado), com a média dentro da tolerância; de 5 a 16 in, ovalização ≤ 1,5 % do Ø. Comprimento de usina a partir de 5 ft; cortes definidos pela Tabela 4.",
+   "valores": [
+    {"parametro": "Ø externo — < 1/2 in (parede 0,020–0,049)", "valor": "±0,004 in (0,10 mm)", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ø externo — 1 1/2 a 2 in (parede 0,083–0,149)", "valor": "±0,012 in (0,30 mm)", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ø externo — 3 1/2 a 5 in (parede > 0,165)", "valor": "±0,025 in (0,64 mm)", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ø externo — 7 1/2 a 16 in", "valor": "±0,00125 in/in do perímetro", "item": "Tabela 2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Parede", "valor": "±10 %", "item": "Tabelas 2 e 3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Ovalização (5 a 16 in, parede ≤ 3 % do Ø)", "valor": "≤ 1,5 % do Ø", "item": "Tabela 2, Nota 3", "cota": "esquemas/tubo-costura-dimensoes.svg#ovalizacao"},
+    {"parametro": "Cordão removido — Ø ext. / int., 1 a 1 1/2 in", "valor": "±0,005 / ±0,007 in", "item": "Tabela 3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#ID"},
+    {"parametro": "Comprimento de usina", "valor": "≥ 5 ft (1,5 m)", "item": "8.3", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Corte — até 4 ft, Ø ≤ 2 in / 10 a 24 ft", "valor": "+1/16 in (1,6 mm) / +3/16 in (4,8 mm), −0", "item": "Tabela 4", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Corte acima de 24 ft", "valor": "+1/8 in a cada 10 ft, até +1/2 in", "item": "Tabela 4", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Retilinidade", "valor": "≤ 0,030 in (0,76 mm) em qualquer 3 ft", "item": "8.4", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Tolerâncias — quadrado e retangular",
+   "item": "9, Tabela 5",
+   "texto": "Fornecidos trabalhados a frio, salvo pedido. Tolerância de lado inclui convexidade/concavidade. Esquadro ±B = 0,006 × maior lado. Retilinidade com régua de 3 ft e calibre de folga. (Erro tipográfico desta tabela corrigido em 1999.)",
+   "valores": [
+    {"parametro": "Lado — até 1 1/4 / 1 1/4–2 1/2 / 2 1/2–5 1/2 / 5 1/2–8 in", "valor": "±0,015 / ±0,020 / ±0,030 / ±0,060 in", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Raio máx. do canto — parede 0,049–0,065 / 0,250–0,375 in", "valor": "1/8 in (3,2 mm) / 3/4 in (19,1 mm)", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#raio-canto"},
+    {"parametro": "Torção em 3 ft — lado 2 1/2–4 / 4–6 / > 6 in", "valor": "0,125 / 0,250 / 0,375 in", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#torcao"},
+    {"parametro": "Fora de esquadro", "valor": "±B = 0,006 × maior lado", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro"},
+    {"parametro": "Retilinidade", "valor": "0,075 in em 3 ft (2,1 mm/m)", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Acabamento e suplementares",
+   "item": "10, S1, S2",
+   "texto": "Pontas lisas sem rebarba. Marcas de manuseio, de desempeno, de mandril e matriz, pites rasos e manchas de carepa não são defeito sério se saem dentro do limite. Dureza (S1) e tração (S2) no estado recozido só se pedidas, 1 tubo a cada 2500 ft por corrida.",
+   "valores": [
+    {"parametro": "Imperfeição admitida (removível em)", "valor": "10 % da parede ou 0,002 in (0,05 mm), o maior", "item": "10.1", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Dureza máx. recozido — austeníticos / ferríticos", "valor": "192 HB (90 HRB) / 190 HB (90 HRB)", "item": "Tabela S1.1"},
+    {"parametro": "Tração recozido — austeníticos / 304L e 316L / 429 e 430", "valor": "517/207 MPa / 483/172 MPa / 414/241 MPa", "item": "Tabela S2.1"},
+    {"parametro": "Alongamento mín. — austeníticos / ferríticos", "valor": "35 / 20 %", "item": "Tabela S2.1"}
+   ]
+  }
+ ]
+}

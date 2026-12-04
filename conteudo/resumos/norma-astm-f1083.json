@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-F1083",
+ "titulo": "ASTM F1083 (97) — Tubo de aço soldado galvanizado a fogo para estruturas de cerca",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e resistência",
+   "item": "1, 4, 5, 6",
+   "texto": "Tubo de aço soldado, galvanizado por imersão a quente por dentro e por fora, de NPS 1 a NPS 8, usado como montante, travessa superior e escora de cercas (F1043, grupo 1A). Outras dimensões são aceitas se cumprirem o resto da norma. Aço de qualidade soldável (forno elétrico, Siemens-Martin ou oxigênio). Até NPS 4 pode ser soldado de topo (forno); acima de NPS 4 só por resistência elétrica. Zinco conforme B6. Tração pela E8.",
+   "valores": [
+    {"parametro": "Faixa de diâmetros", "valor": "NPS 1 a 8 (Ø 1,315 a 8,625 in; 33,4 a 219,1 mm)", "item": "1.1, Tabelas 1 e 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Solda de topo (forno) permitida", "valor": "até NPS 4; acima, só ERW", "item": "4.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Resistência à tração mín.", "valor": "48 000 psi (330 MPa)", "item": "6.1.1"},
+    {"parametro": "Escoamento mín.", "valor": "30 000 psi (205 MPa)", "item": "6.1.2"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg", "esquemas/cerca-alambrado-acessorios.svg"]
+  },
+  {
+   "titulo": "Revestimento de zinco",
+   "item": "7, 8, 9, 10, 11",
+   "texto": "Massa de zinco = zinco total (dentro + fora) dividido pela área total revestida; cada face também é verificada separadamente. Ensaio por dissolução (A90) com remoção dupla. Dois CP de cerca de 4 in por lote, um de cada ponta de um tubo sorteado; travessas e escoras amostradas nas pontas do comprimento de usina; montantes, no comprimento de onde sairá o montante (nunca depois de cortado). Lote reprovado no revestimento → reensaio de mais dois tubos, ambos aprovados.",
+   "valores": [
+    {"parametro": "Massa de zinco — média dos 2 CP", "valor": "≥ 1,8 oz/ft² (550 g/m²)", "item": "7.1"},
+    {"parametro": "Massa de zinco — cada CP", "valor": "≥ 1,6 oz/ft² (490 g/m²)", "item": "7.1"},
+    {"parametro": "Massa de zinco — cada face", "valor": "≥ 1,3 oz/ft² (400 g/m²)", "item": "7.1"},
+    {"parametro": "CP de revestimento — comprimento", "valor": "≈ 4 in (102 mm)", "item": "9.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Lote (revestimento e tração ERW)", "valor": "≤ 500 comprimentos do mesmo tipo, grau, tamanho e peso", "item": "10.1"},
+    {"parametro": "Tração — tubo soldado contínuo", "valor": "1 por 25 t (NPS ≤ 1 1/2) ou por 50 t (NPS ≥ 2)", "item": "10.1.3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Dimensões e tolerâncias",
+   "item": "12, 13, 14, 15, Tabelas 1 e 2",
+   "texto": "Tabela 1 = peso padrão (Sch 40) e Tabela 2 = extraforte (Sch 80), com Ø externo, parede e massa por metro (pontas lisas). Pontas em corte reto sem rebarba; zinco sem falhas nem rugosidade excessiva; montantes e travessas em peça única, sem emendas soldadas. Imperfeição mais funda que 12,5 % da parede, ou que viole a parede mínima, é defeito.",
+   "valores": [
+    {"parametro": "NPS 2 — Ø ext. / parede Sch 40 / Sch 80", "valor": "2,375 in (60,3 mm) / 0,154 in (3,91 mm) / 0,218 in (5,54 mm)", "item": "Tabelas 1 e 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "NPS 4 — Ø ext. / parede Sch 40 / Sch 80", "valor": "4,500 in (114,3 mm) / 0,237 in (6,02 mm) / 0,337 in (8,56 mm)", "item": "Tabelas 1 e 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "NPS 8 — Ø ext. / parede Sch 40 / Sch 80", "valor": "8,625 in (219,1 mm) / 0,322 in (8,18 mm) / 0,500 in (12,70 mm)", "item": "Tabelas 1 e 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Massa", "valor": "± 10 % da tabela", "item": "13.1", "nota": "A cópia lê \"610 %\" (o ± sai como 6). Acima de NPS 4 vale por tubo; abaixo, pelo feixe."},
+    {"parametro": "Ø externo — NPS ≤ 1 1/2", "valor": "+1/64 in (0,4 mm) / −1/32 in (0,8 mm)", "item": "13.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Ø externo — NPS ≥ 2", "valor": "± 1 %", "item": "13.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Parede mín. em qualquer ponto", "valor": "≥ 87,5 % da nominal", "item": "13.3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Travessa superior — comprimento", "valor": "aleatório, ex. 16 a 24 ft (4,9 a 7,3 m)", "item": "14.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Montante — tolerância de comprimento", "valor": "± 1 in (25,4 mm)", "item": "14.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg", "esquemas/tubo-costura-dimensoes.svg"]
+  }
+ ]
+}

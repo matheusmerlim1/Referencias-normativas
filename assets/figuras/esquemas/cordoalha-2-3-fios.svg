@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Arial, Helvetica, sans-serif" font-size="13">
+ <title>Cordoalha de 2 e 3 fios para protensão — diâmetro, passo, fio, base de medida e carretel</title>
+ <rect x="0" y="0" width="900" height="520" fill="#ffffff"/>
+ <text x="20" y="26" font-size="15" font-weight="bold">Cordoalha de 2 e 3 fios (protensão) — diâmetro, passo e ensaios</text>
+ <!-- vista lateral da cordoalha com passo -->
+ <path d="M 40 120 C 90 90, 140 90, 190 120 S 290 150, 340 120 S 440 90, 490 120 S 590 150, 640 120" fill="none" stroke="#777" stroke-width="16"/>
+ <path d="M 40 120 C 90 150, 140 150, 190 120 S 290 90, 340 120 S 440 150, 490 120 S 590 90, 640 120" fill="none" stroke="#aaa" stroke-width="16"/>
+ <text x="40" y="70" font-size="12">vista lateral (fios enrolados em hélice; sentido à direita ou à esquerda)</text>
+ <g id="cota-passo" class="cota">
+  <line x1="40" y1="175" x2="340" y2="175" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="40" y1="165" x2="40" y2="185" stroke="#1565c0"/><line x1="340" y1="165" x2="340" y2="185" stroke="#1565c0"/>
+  <text x="120" y="198" fill="#1565c0">passo (uma volta completa)</text>
+ </g>
+ <g id="cota-diametro" class="cota">
+  <line x1="660" y1="96" x2="660" y2="144" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="650" y1="96" x2="670" y2="96" stroke="#1565c0"/><line x1="650" y1="144" x2="670" y2="144" stroke="#1565c0"/>
+  <text x="675" y="125" fill="#1565c0">Ø sobre as cristas (2 fios)</text>
+ </g>
+ <!-- secoes -->
+ <text x="60" y="250" font-weight="bold">Seção — 2 fios</text>
+ <circle cx="110" cy="320" r="30" fill="#bbb" stroke="#333" stroke-width="2"/>
+ <circle cx="170" cy="320" r="30" fill="#ddd" stroke="#333" stroke-width="2"/>
+ <g id="cota-fio" class="cota">
+  <line x1="80" y1="370" x2="140" y2="370" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="80" y1="362" x2="80" y2="378" stroke="#1565c0"/><line x1="140" y1="362" x2="140" y2="378" stroke="#1565c0"/>
+  <text x="70" y="395" fill="#1565c0">Ø do fio</text>
+ </g>
+ <text x="330" y="250" font-weight="bold">Seção — 3 fios</text>
+ <circle cx="400" cy="300" r="28" fill="#bbb" stroke="#333" stroke-width="2"/>
+ <circle cx="372" cy="348" r="28" fill="#ddd" stroke="#333" stroke-width="2"/>
+ <circle cx="428" cy="348" r="28" fill="#ccc" stroke="#333" stroke-width="2"/>
+ <circle cx="400" cy="332" r="60" fill="none" stroke="#c0392b" stroke-dasharray="5 4"/>
+ <g id="cota-diametro-circunscrito" class="cota">
+  <line x1="340" y1="410" x2="460" y2="410" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="340" y1="402" x2="340" y2="418" stroke="#1565c0"/><line x1="460" y1="402" x2="460" y2="418" stroke="#1565c0"/>
+  <text x="300" y="435" fill="#1565c0">Ø do círculo circunscrito (3 fios)</text>
+ </g>
+ <!-- relaxacao base de medida -->
+ <text x="560" y="250" font-weight="bold">Ensaio de relaxação</text>
+ <rect x="560" y="300" width="20" height="40" fill="#555"/>
+ <rect x="840" y="300" width="20" height="40" fill="#555"/>
+ <line x1="580" y1="320" x2="840" y2="320" stroke="#777" stroke-width="8"/>
+ <g id="cota-base-medida" class="cota">
+  <line x1="580" y1="360" x2="840" y2="360" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="580" y1="352" x2="580" y2="368" stroke="#1565c0"/><line x1="840" y1="352" x2="840" y2="368" stroke="#1565c0"/>
+  <text x="600" y="385" fill="#1565c0">base de medida (múltiplo do Ø)</text>
+ </g>
+ <!-- carretel -->
+ <circle cx="720" cy="460" r="40" fill="none" stroke="#333" stroke-width="2"/>
+ <circle cx="720" cy="460" r="18" fill="#eee" stroke="#333"/>
+ <g id="cota-nucleo" class="cota">
+  <line x1="702" y1="460" x2="738" y2="460" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="770" y="465" fill="#1565c0">Ø do núcleo do rolo</text>
+ </g>
+ <text x="20" y="508" font-size="11" fill="#555">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

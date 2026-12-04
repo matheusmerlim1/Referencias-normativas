@@ -1,0 +1,62 @@
+{
+ "id": "ASTM-A381",
+ "titulo": "ASTM A381 (96) — Tubos de aço soldados a arco para sistemas de transmissão de alta pressão",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 5, 6, Tabela 2",
+   "texto": "Tubo de costura reta com dupla solda a arco submerso (pelo menos um passe por fora e um por dentro), para alta pressão, usado na fabricação de conexões e acessórios de tubulação de estações de compressão ou bombeamento; deve aceitar curvamento, flangeamento (vanstoning) e corrugação. Chapa de aço carbono ou ARBL soldável; solda automática (manual qualificada por acordo), juntas longitudinais e circunferenciais de penetração total qualificadas pela ASME IX. Reforço liso, sem sulcos. Todo tubo é tratado termicamente após a solda; normalização só se pedida.",
+   "valores": [
+    {"parametro": "Ø externo", "valor": "≥ 16 in (406 mm)", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Parede", "valor": "5/16 a 1 1/2 in (7,9 a 38 mm)", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Tratamento térmico após solda", "valor": "≥ 593 °C (1100 °F)", "item": "5.5"},
+    {"parametro": "Normalização (se pedida)", "valor": "899–954 °C e ar calmo", "item": "5.6"},
+    {"parametro": "Aço carbono — C máx. (panela / produto)", "valor": "0,26 / 0,30 %", "item": "Tabela 2"},
+    {"parametro": "Aço carbono — Mn máx. / P máx. / S máx. (panela)", "valor": "1,40 / 0,025 / 0,025 %", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Tração e dobramento guiado",
+   "item": "7, 8, 10, Tabela 1, Fig. 2",
+   "texto": "Nove classes (Y35 a Y65) pelo escoamento mínimo. CPs transversais do corpo (oposto à solda) e da solda (solda no centro; só resistência). Dobramento guiado de face e de raiz em CPs transversais à solda; o diâmetro do punção cresce com a classe (5t na Y35 até 10t na Y65). Tração por lote de 100 tubos; 2 dobramentos por lote de 50, tirados de pontas não reparadas.",
+   "valores": [
+    {"parametro": "Y35 — escoamento / resistência / alongamento", "valor": "240 / 415 MPa / 26 %", "item": "Tabela 1"},
+    {"parametro": "Y52 — escoamento / resistência / alongamento", "valor": "360 / 455 MPa / 20 %", "item": "Tabela 1"},
+    {"parametro": "Y65 — escoamento / resistência / alongamento", "valor": "450 / 535 MPa / 20 %", "item": "Tabela 1"},
+    {"parametro": "CP de tração — parede ≤ 3/4 in", "valor": "tira de ≈ 1 1/2 in (38 mm), parede inteira", "item": "7.2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "CP de tração — parede > 3/4 in", "valor": "redondo 0,505 in (12,83 mm), base 2 in", "item": "7.2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "CP de dobramento — largura / comprimento", "valor": "≈ 1 1/2 in (38,1 mm) / ≥ 6 in (152 mm)", "item": "8.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"},
+    {"parametro": "Ø do punção / espessura do CP", "valor": "Y35: 5 · Y42: 6 · Y46: 7 · Y48–Y52: 8 · Y56–Y60: 9 · Y65: 10", "item": "Fig. 2, Nota 2", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Dobramento — defeito máx.", "valor": "1/8 in (3,17 mm); trincas de borda < 1/4 in desconsideradas", "item": "8.2", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/asme-ii-dobramento-cp.svg"]
+  },
+  {
+   "titulo": "Hidrostático e radiografia",
+   "item": "9, 11",
+   "texto": "Todo tubo passa pelo hidrostático, P = 2St/D, salvo pedido sem ensaio (marcado 'NH'). Radiografia como controle de produção em parte da solda, escolhida pelo inspetor do fabricante; radiografia total, se pedida, pela ASME VIII UW-51.",
+   "valores": [
+    {"parametro": "Hidrostático — parede ≤ 1/2 in", "valor": "S = 85 % do escoamento mínimo", "item": "9.1"},
+    {"parametro": "Hidrostático — parede > 1/2 in", "valor": "S = 70 % do escoamento; P ≤ 3000 psi (20,6 MPa)", "item": "9.2"},
+    {"parametro": "Radiografia de controle", "valor": "≥ 5 % do comprimento de solda", "item": "11.1"}
+   ]
+  },
+  {
+   "titulo": "Dimensões, pontas e reparos",
+   "item": "12, 13, 14, 15",
+   "texto": "Comprimentos usuais de cerca de 20 ft; mais longos com juntas circunferenciais. Pontas chanfradas conforme o pedido. Lascas moderadas podem ser removidas por usinagem ou esmerilhamento sem passar da parede mínima; defeitos da chapa podem ser soldados (soldador ASME IX), solda faceada, sempre antes do tratamento térmico final.",
+   "valores": [
+    {"parametro": "Ø externo (pelo perímetro)", "valor": "±0,5 %; até 24 in (610 mm): ±1/8 in (3,2 mm)", "item": "12.1.1", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ovalização (Ø máx. − Ø mín.)", "valor": "1 %", "item": "12.1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#ovalizacao"},
+    {"parametro": "Parede mínima", "valor": "até 0,01 in (0,25 mm) abaixo da especificada", "item": "12.1.3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Redução local por defeito não nocivo", "valor": "≤ 6,5 % da parede", "item": "12.1.3"},
+    {"parametro": "Comprimento usual", "valor": "≈ 20 ft (6,1 m)", "item": "13.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Face de raiz do chanfro", "valor": "1/16 ± 1/32 in (1,6 ± 0,8 mm)", "item": "14.1", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#face-raiz"},
+    {"parametro": "Fora de esquadro da ponta", "valor": "≤ 1/16 in (1,6 mm)", "item": "14.2", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro"},
+    {"parametro": "Reparo por solda — limites", "valor": "profundidade ≤ 33 1/3 % da parede; comprimento ≤ 25 % do Ø", "item": "15.3"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg", "esquemas/tubo-costura-extremidade-ensaios.svg"]
+  }
+ ]
+}

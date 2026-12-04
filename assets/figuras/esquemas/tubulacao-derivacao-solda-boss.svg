@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="Arial, Helvetica, sans-serif" font-size="13">
+ <title>Derivação soldada e bossa (boss) em tubulação — chanfro, filete de reforço, piloto e furo</title>
+ <rect x="0" y="0" width="900" height="460" fill="#ffffff"/>
+ <text x="20" y="26" font-size="15" font-weight="bold">Derivação soldada e bossa — filete de reforço S, raiz, piloto e furo final</text>
+ <!-- tubo principal em corte -->
+ <rect x="40" y="300" width="420" height="30" fill="#ddd" stroke="#333" stroke-width="2"/>
+ <text x="50" y="350" font-size="11">parede do tubo principal (corte)</text>
+ <!-- derivacao -->
+ <rect x="200" y="110" width="26" height="170" fill="#ddd" stroke="#333" stroke-width="2"/>
+ <rect x="294" y="110" width="26" height="170" fill="#ddd" stroke="#333" stroke-width="2"/>
+ <!-- solda chanfro + filete -->
+ <polygon points="200,280 226,280 226,300 180,300" fill="#c0392b" fill-opacity="0.5" stroke="#b03a2e"/>
+ <polygon points="294,280 320,280 340,300 294,300" fill="#c0392b" fill-opacity="0.5" stroke="#b03a2e"/>
+ <polygon points="180,300 200,280 200,262" fill="#e67e22" fill-opacity="0.5" stroke="#b03a2e"/>
+ <polygon points="340,300 320,280 320,262" fill="#e67e22" fill-opacity="0.5" stroke="#b03a2e"/>
+ <g id="cota-T" class="cota">
+  <line x1="200" y1="95" x2="226" y2="95" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="200" y1="88" x2="200" y2="102" stroke="#1565c0"/><line x1="226" y1="88" x2="226" y2="102" stroke="#1565c0"/>
+  <text x="150" y="80" fill="#1565c0">T parede da derivação</text>
+ </g>
+ <g id="cota-garganta-S" class="cota">
+  <line x1="174" y1="268" x2="190" y2="284" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="40" y="250" fill="#1565c0">filete de reforço S (garganta)</text>
+ </g>
+ <g id="cota-L" class="cota">
+  <line x1="236" y1="300" x2="284" y2="300" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="236" y1="330" x2="284" y2="330" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="236" y1="322" x2="236" y2="338" stroke="#1565c0"/><line x1="284" y1="322" x2="284" y2="338" stroke="#1565c0"/>
+  <text x="228" y="380" fill="#1565c0">L (acesso à raiz interna)</text>
+ </g>
+ <g id="cota-abertura" class="cota">
+  <line x1="226" y1="290" x2="236" y2="290" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="350" y="270" fill="#1565c0">abertura / face de raiz</text>
+  <line x1="236" y1="290" x2="348" y2="268" stroke="#1565c0" stroke-dasharray="2 2"/>
+ </g>
+ <!-- boss -->
+ <text x="560" y="80" font-weight="bold">Bossa (boss) com piloto</text>
+ <rect x="520" y="300" width="340" height="30" fill="#ddd" stroke="#333" stroke-width="2"/>
+ <rect x="620" y="200" width="140" height="100" fill="#cfcfcf" stroke="#333" stroke-width="2"/>
+ <rect x="660" y="300" width="60" height="18" fill="#cfcfcf" stroke="#333" stroke-width="2"/>
+ <rect x="672" y="200" width="36" height="130" fill="#fff" stroke="#333" stroke-dasharray="4 3"/>
+ <polygon points="600,300 620,300 620,280" fill="#e67e22" fill-opacity="0.5" stroke="#b03a2e"/>
+ <polygon points="780,300 760,300 760,280" fill="#e67e22" fill-opacity="0.5" stroke="#b03a2e"/>
+ <g id="cota-furo-piloto" class="cota">
+  <line x1="656" y1="355" x2="724" y2="355" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="656" y1="347" x2="656" y2="363" stroke="#1565c0"/><line x1="724" y1="347" x2="724" y2="363" stroke="#1565c0"/>
+  <text x="590" y="380" fill="#1565c0">furo do piloto no tubo</text>
+ </g>
+ <g id="cota-furo-final" class="cota">
+  <line x1="672" y1="185" x2="708" y2="185" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="672" y1="178" x2="672" y2="192" stroke="#1565c0"/><line x1="708" y1="178" x2="708" y2="192" stroke="#1565c0"/>
+  <text x="620" y="170" fill="#1565c0">furo final após solda</text>
+ </g>
+ <text x="20" y="448" font-size="11" fill="#555">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

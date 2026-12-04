@@ -1,0 +1,59 @@
+{
+ "id": "ASTM-A269",
+ "titulo": "ASTM A269 (10) — Tubos de aço inoxidável austenítico, com e sem costura, para serviço geral",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e tratamento térmico",
+   "item": "1, 4, 5, 6",
+   "texto": "Tubos (tubing) de inox austenítico de parede nominal para serviço corrosivo geral e baixa ou alta temperatura; requisitos gerais pela A1016. Sem costura ou soldados, acabados a quente ou a frio, sempre fornecidos solubilizados: aquecimento e resfriamento rápido (água ou outro meio). Têmpera direta após conformação a quente é aceita no sem costura. Graus superausteníticos têm temperaturas próprias. Em TP321/347/348, solubilizar acima de 1065 °C pode prejudicar a resistência à corrosão intergranular — pode-se pedir estabilização (S3). Se o tratamento final ficar abaixo de 1040 °C, a temperatura é marcada após 'HT'. Para uso em ASME B31.3 podem valer ensaios adicionais.",
+   "valores": [
+    {"parametro": "Tamanhos usuais", "valor": "Ø interno ≥ 1/4 in (6,4 mm) e parede ≥ 0,020 in (0,51 mm)", "item": "1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#ID"},
+    {"parametro": "Sem requisito mecânico abaixo de", "valor": "Ø interno 1/8 in (3,2 mm) ou parede 0,015 in (0,38 mm)", "item": "1.3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Solubilização — graus comuns", "valor": "≥ 1040 °C (1900 °F) + resfriamento rápido", "item": "6.1"},
+    {"parametro": "Solubilização — S31254 e S32654 / N08904 / N08926", "valor": "≥ 1150 / 1100 / 1100 °C", "item": "6.3, 6.5, 6.7"},
+    {"parametro": "Solubilização — S34565 / S31727 e S32053", "valor": "1120–1170 °C / 1080–1180 °C", "item": "6.4, 6.10"},
+    {"parametro": "Alívio de tensões (S1: 304L, 316L, 321, 347, 348)", "valor": "845–900 °C após desempeno, sem desempeno posterior", "item": "S1.2"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "7, 8, Tabela 1",
+   "texto": "Mais de 30 graus, dos TP 201/304/316/321/347 aos superausteníticos (S31254, N08367, N08904…). Análise de produto por corrida com tolerâncias da A480 (não aplicáveis ao C quando o máximo é ≤ 0,04 %). TP321: Ti ≥ 5 × (C + N) e ≤ 0,70 %; TP348: Nb + Ta ≥ 10 × C e ≤ 1,10 %.",
+   "valores": [
+    {"parametro": "TP304 — C máx. / Ni / Cr", "valor": "0,08 / 8,0–11,0 / 18,0–20,0 %", "item": "Tabela 1"},
+    {"parametro": "TP316L — C máx. / Ni / Cr / Mo", "valor": "0,035 / 10,0–15,0 / 16,0–18,0 / 2,00–3,00 %", "item": "Tabela 1"},
+    {"parametro": "C máx. para 304L/304LN/316L/316LN em tubo fino ou de muitos passes", "valor": "0,040 %", "item": "Tabela 1, nota B", "nota": "Tubo fino = Ø externo < 0,500 in (12,7 mm) ou parede mínima < 0,049 in (1,2 mm)."}
+   ]
+  },
+  {
+   "titulo": "Ensaios mecânicos e dureza",
+   "item": "9, 10, 11, Tabela 2",
+   "texto": "Por lote: alargamento (sem costura) ou flange (soldado) numa ponta de um tubo; dureza Brinell ou Rockwell em 2 tubos; achatamento reverso no soldado a cada 1500 ft. Todo tubo passa por ensaio elétrico não destrutivo ou hidrostático, à escolha do fabricante (marca 'NDE'). Tubo abaixo de 1/4 in de Ø interno ou 0,020 in de parede não leva dureza (usar A632).",
+   "valores": [
+    {"parametro": "Lote (forno contínuo) — Ø ≥ 2 in e parede ≥ 0,200 in / Ø 1–2 in / Ø ≤ 1 in", "valor": "≤ 50 / 75 / 125 tubos", "item": "Tabela 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Achatamento reverso (soldado)", "valor": "1 a cada 1500 ft (460 m); bobina maior: nas duas pontas", "item": "9.5", "cota": "esquemas/asme-ii-tubo-ensaios.svg#dobra-reverso-amostra"},
+    {"parametro": "Dureza máx. — graus comuns", "valor": "192 HB / 200 HV / 90 HRB", "item": "11.1"},
+    {"parametro": "Dureza máx. — XM-10, XM-11, XM-19", "valor": "269 HB / 285 HV / 25 HRC", "item": "11.1"},
+    {"parametro": "Dureza máx. — XM-29, S34565, N08367, N08926", "valor": "256 HB / 270 HV / 100 HRB", "item": "11.1"},
+    {"parametro": "Superficial (parede < 0,065 in) — graus comuns", "valor": "≤ 74 HR30T ou 88 HR15T", "item": "11.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais",
+   "item": "12, Tabela 3",
+   "texto": "Ø externo, parede e comprimento de corte pela Tabela 3 (7 grupos de Ø até 14 in). Em tubo de parede fina a ovalização pode chegar ao dobro da tolerância de Ø, desde que o Ø médio da seção fique na tolerância. Parede ≥ 3/4 in ou Ø interno ≤ 60 % do externo: ±12,5 %. Tubo < 1/2 in de Ø interno que não pode ser trefilado sobre mandril: ±15 %. Decapado sem carepa (dispensado se recozido brilhante).",
+   "valores": [
+    {"parametro": "Ø externo — até 1/2 in / 1/2–1 1/2 in", "valor": "±0,005 in (0,13 mm)", "item": "Tabela 3", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ø externo — 1 1/2–3 1/2 / 3 1/2–5 1/2 in", "valor": "±0,010 / ±0,015 in (0,25 / 0,38 mm)", "item": "Tabela 3", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Ø externo — 5 1/2–8 / 8–12 / 12–14 in", "valor": "±0,030 / ±0,040 / ±0,050 in", "item": "Tabela 3", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Parede — até 1/2 in / acima", "valor": "±15 % / ±10 %", "item": "Tabela 3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Comprimento de corte — Ø < 1 1/2 in / ≥ 1 1/2 in", "valor": "+1/8 in (3,2 mm) / +3/16 in (4,8 mm), −0", "item": "Tabela 3", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Comprimento > 24 ft (7,3 m)", "valor": "+1/8 in a cada 10 ft extra, até +1/2 in", "item": "Tabela 3, nota B", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Parede fina (ovalização permitida) — grupos 2 / 3 / 6", "valor": "< 0,065 / < 0,095 / < 0,200 in nominal", "item": "Tabela 3, 12.2", "cota": "esquemas/tubo-costura-dimensoes.svg#ovalizacao"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  }
+ ]
+}

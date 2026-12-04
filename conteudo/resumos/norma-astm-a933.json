@@ -1,0 +1,46 @@
+{
+ "id": "ASTM-A933",
+ "titulo": "ASTM A933/A933M (95) — Fios e telas soldadas de aço revestidos com vinil (PVC) para armadura",
+ "secoes": [
+  {
+   "titulo": "Escopo, material e aplicação",
+   "item": "1, 4, 5, 6",
+   "texto": "Fios lisos e nervurados e telas soldadas com revestimento de PVC (ou outro termoplástico que cumpra os mesmos requisitos). Classe A: armadura de concreto; Classe B: reforço de solo. Aço pela A82, A185, A496 ou A497, limpo. O PVC se decompõe acima de 200 °C liberando ácido clorídrico, que ataca concreto e aço; a aderência do fio revestido ao concreto é muito baixa — nervura não ajuda; na tela, quem ancora são os fios transversais. Jato ao metal quase branco (SSPC-SP10), primer recomendado pelos fabricantes para ligação química e fusão conforme instruções.",
+   "valores": [
+    {"parametro": "Perfil de ancoragem (fita réplica)", "valor": "0,04 a 0,10 mm (1,5 a 4,0 mils)", "item": "5.1", "cota": "esquemas/sspc-jato-graus-limpeza.svg#perfil"},
+    {"parametro": "Intervalo máx. limpeza → revestimento", "valor": "4 h", "item": "6.1"},
+    {"parametro": "Temperatura de decomposição do PVC", "valor": "> 200 °C (392 °F), exposição prolongada", "item": "Nota 3"}
+   ],
+   "figuras": ["esquemas/sspc-jato-graus-limpeza.svg"]
+  },
+  {
+   "titulo": "Requisitos do produto revestido",
+   "item": "7, 8, 9, 12, Tabela 1",
+   "texto": "Espessura pelo G12 (sem medidor tipo caneta); registro = média de 3 leituras entre nervuras; ≥ 10 registros por CP; 90 % dentro do limite. Após a fusão, sem falhas, furos, vazios, trincas ou danos (retocados se surgirem). Aderência por dobramento de 180° em até 15 s, a 24 ± 2 °C: sem trinca nem descolamento visível. Sem programa do comprador: espessura, continuidade e dobramento a cada 2 h de produção. Falha → dois retestes. Pontas cortadas retocadas em até 1 h.",
+   "valores": [
+    {"parametro": "Classe A — espessura", "valor": "175 a 425 µm (7 a 17 mils); < 125 µm reprova", "item": "7.1.1", "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#espessura-pelicula"},
+    {"parametro": "Classe B — espessura", "valor": "≥ 450 µm (18 mils); < 400 µm reprova", "item": "7.1.2", "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#espessura-pelicula"},
+    {"parametro": "Mandril de dobramento — fio até W/D 6 (40 mm²) / maior", "valor": "2 × Ø do fio / 4 × Ø do fio", "item": "Tabela 1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Área máx. retocada", "valor": "2 % da superfície do fio (sem pontas)", "item": "12.4"},
+    {"parametro": "Detector de falhas", "valor": "67,5 V, esponja úmida, corrente contínua", "item": "7.2.2", "nota": "O texto traz \"67½-V, 80 000 V\"; o segundo valor deve ser a resistência do detector (80 000 Ω) — conferir."}
+   ],
+   "figuras": ["esquemas/sspc-corrosao-pilha-tinta.svg", "esquemas/asme-ii-dobramento-cp.svg"]
+  },
+  {
+   "titulo": "Qualificação do revestimento (Anexo A1)",
+   "item": "A1",
+   "texto": "Ensaios de laboratório aceito pelo comprador, em vergalhão nº 6 (20 mm) grau 60 revestido: resistência química (G20) 45 dias em água destilada, CaCl2 3M, NaOH 3M e Ca(OH)2 saturado, com e sem furo proposital — sem bolha, amolecimento, perda de aderência nem avanço sob o filme; tensão aplicada (G8 A, NaCl 7 %, 2 V) sem falha na 1ª hora, 30 dias de ensaio e furo proposital depois; permeabilidade a cloreto (FHWA-RD-74-18) 45 dias; dobramento de 3 barras; abrasão Taber CS-10 com 1 kg por roda; impacto por peso cadente (G14) com 9 N·m sem estilhaçar fora da área deformada; dureza Shore D. Amostra de pó com 'impressão digital' (infravermelho ou análise térmica) e de material de retoque.",
+   "valores": [
+    {"parametro": "Furo proposital no revestimento", "valor": "Ø 6 mm (0,25 in)", "item": "A1.2.1", "cota": "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg#furo-descolamento"},
+    {"parametro": "Permeabilidade a cloreto", "valor": "< 1 × 10⁻⁴ M acumulado em 45 dias, 24 °C", "item": "A1.2.3"},
+    {"parametro": "Dobramento de qualificação", "valor": "180° em mandril Ø 150 mm (6 in), em ≤ 15 s", "item": "A1.2.4.1", "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#mandril-diametro"},
+    {"parametro": "Abrasão Taber", "valor": "perda ≤ 100 mg por 1000 ciclos", "item": "A1.2.5"},
+    {"parametro": "Dureza Shore D mín.", "valor": "40 (média de 5 leituras de 15 s)", "item": "A1.2.7"},
+    {"parametro": "Barras para dobramento e impacto", "valor": "6 × 1,2 m, revestidas com 175 a 300 µm", "item": "A1.3.3.1", "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#espessura-pelicula"},
+    {"parametro": "Painéis Taber", "valor": "100 × 100 × 1,3 mm, revestimento 250 ± 50 µm", "item": "A1.3.3.1", "cota": "esquemas/sspc-tinta-ensaios-pelicula.svg#painel-largura"},
+    {"parametro": "Desvio da espessura em relação à média", "valor": "± 2 mils (≈ 50 µm)", "item": "A1.3.3.3", "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#espessura-pelicula", "nota": "A norma converte ±2 mils como [650 µm]; 2 mils = 50 µm — erro de conversão."}
+   ],
+   "figuras": ["esquemas/sspc-tinta-ensaios-pelicula.svg", "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg"]
+  }
+ ]
+}

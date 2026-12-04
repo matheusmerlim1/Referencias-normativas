@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A954",
+ "titulo": "ASTM A954 (96) — Tubos (pipe) de aço-liga austenítico cromo-níquel-silício, com e sem costura",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e composição",
+   "item": "1, 4, 5, 6",
+   "texto": "Tubos para condução, sem costura ou com costura reta, de aço austenítico de Cr < 10,50 % e alto silício (UNS S70003), para alta temperatura e serviço corrosivo geral; requisitos gerais pela A530 e dimensões usuais da B36.19 (Apêndice X1). Solda automática sem metal de adição; até NPS 14 uma costura longitudinal, acima pode ter duas (com aprovação) — cada costura ensaiada. Sem carepa nem partículas de ferro; passivação se pedida. Tratamento térmico obrigatório.",
+   "valores": [
+    {"parametro": "Costuras — até NPS 14 / acima", "valor": "1 / até 2 (com aprovação)", "item": "5.1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "S70003 — tratamento", "valor": "1050–1100 °C + resfriamento rápido", "item": "5.2.2"},
+    {"parametro": "S70003 — Si / Ni / Cr", "valor": "6,5–8,0 / 22,0–25,0 / 8,0–11,0 %", "item": "Tabela 1"},
+    {"parametro": "Lote para análise — NPS < 2 / 2–5 / ≥ 6", "valor": "400 / 200 / 100 tubos", "item": "7.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Ensaios mecânicos e pressão",
+   "item": "8, 9, Tabela 2",
+   "texto": "Tração em 1 tubo por lote até 100 e em 2 acima. Achatamento em 5 % dos tubos do lote (mín. 2); no com costura pode ser trocado por dobramento de face guiado transversal na solda (em tubo ou chapa-teste soldada no prolongamento da costura), sem trinca. Hidrostático em todo tubo pela A530; a partir de NPS 10 o comprador pode dispensá-lo se fizer teste do sistema (marca 'NH').",
+   "valores": [
+    {"parametro": "S70003 — resistência / escoamento / alongamento", "valor": "540 / 240 MPa / 40 %", "item": "Tabela 2"},
+    {"parametro": "Lote em forno contínuo", "valor": "cada 200 ft (60 m)", "item": "Nota 1", "cota": "esquemas/tubo-costura-dimensoes.svg#L", "nota": "A nota converte a faixa de controle do forno 50 °F como 30 °C (≈ 28 °C)."},
+    {"parametro": "Dispensa do hidrostático a partir de", "valor": "NPS 10", "item": "9.4", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"}
+   ],
+   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+  },
+  {
+   "titulo": "Comprimentos, acabamento e reparo",
+   "item": "10, 11, 12, Apêndice X1",
+   "texto": "Defeitos podem ser esmerilhados sem passar da parede mínima da A530. Reparo da costura com metal de adição só em tubos grandes e de parede grossa, só por TIG, com o procedimento de reparo de chapa da A530; tubo reparado identificado no certificado. Sem emendas (jointers) salvo pedido.",
+   "valores": [
+    {"parametro": "Comprimento — NPS 1/8 a 8", "valor": "até 24 ft; faixa 15 a 24 ft", "item": "10.1.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Comprimento definido", "valor": "−0 / +1/4 in (6 mm)", "item": "10.1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Reparo da costura — tubo mín.", "valor": "NPS 6 e parede 0,200 in", "item": "12.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t", "nota": "O texto dá \"0.200\" sem unidade — pelo contexto, polegada (5,08 mm)."},
+    {"parametro": "Reparo da costura — extensão máx.", "valor": "20 % do comprimento da costura", "item": "12.2", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "NPS 2 — Ø / Sch 10S / 40S / 80S", "valor": "60,33 / 2,77 / 3,91 / 5,54 mm", "item": "Tabela X1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "NPS 6 — Ø / Sch 5S / 10S / 40S / 80S", "valor": "168,28 / 2,77 / 3,40 / 7,11 / 10,97 mm", "item": "Tabela X1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t", "nota": "Sch 5S e 10S não admitem rosca B1.20.1."}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg", "esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  }
+ ]
+}

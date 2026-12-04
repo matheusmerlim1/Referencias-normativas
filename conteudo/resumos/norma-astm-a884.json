@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A884",
+ "titulo": "ASTM A884/A884M (96a e1) — Fios e telas soldadas de aço com revestimento epóxi para armadura",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e preparo",
+   "item": "1, 3, 5, 6, 7",
+   "texto": "Fios lisos e nervurados, espirais, armaduras de junta de alvenaria e telas soldadas revestidos com epóxi em pó fundido. Classe A: armadura de concreto; Classe B: reforço de solo (aterro armado). Tipo 1: revestimento flexível, permite dobrar depois; Tipo 2: não flexível — se houver dobramento, revestir depois de fabricar (A934). Aço conforme A82, A185, A496 ou A497, limpo de óleo e tinta. Jato abrasivo ao metal quase branco (SSPC-SP10) com granalha angular, sopro de ar seco multidirecional e, opcionalmente, lavagem química/conversão. Pó aplicado (eletrostático) antes de qualquer oxidação visível; temperatura da peça conferida a cada 30 min.",
+   "valores": [
+    {"parametro": "Perfil de ancoragem (fita réplica)", "valor": "0,04 a 0,10 mm (1,5 a 4,0 mils)", "item": "6.1", "cota": "esquemas/sspc-jato-graus-limpeza.svg#perfil"},
+    {"parametro": "Intervalo máx. limpeza → revestimento", "valor": "3 h", "item": "7.1"},
+    {"parametro": "Amostra de pó por lote (se pedida)", "valor": "0,2 kg (8 oz)", "item": "5.3"}
+   ],
+   "figuras": ["esquemas/sspc-jato-graus-limpeza.svg"]
+  },
+  {
+   "titulo": "Espessura, continuidade e flexibilidade",
+   "item": "8, 9, 10",
+   "texto": "Espessura medida pelo G12 com medidor de imã fixo ou arrancamento (não o tipo caneta); cada registro = média de 3 leituras entre nervuras; ≥ 5 registros por lado do CP; 90 % dos registros dentro do limite. Falhas (holidays) contadas com detector de esponja úmida em corrente contínua, na fábrica (não na obra). Dobramento de 180° (após retorno) só para Tipo 1, entre 20 e 30 °C, com as nervuras longitudinais no plano perpendicular ao raio do mandril: sem trinca nem descolamento visível. Sem programa do comprador: espessura e continuidade em ≥ 0,3 m de cada bitola por hora; dobramento a cada 2 h. Falha → dois retestes.",
+   "valores": [
+    {"parametro": "Classe A — espessura após cura", "valor": "175 a 425 µm (7 a 17 mils); < 125 µm reprova", "item": "8.1.1", "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#espessura-pelicula"},
+    {"parametro": "Classe B — espessura mín.", "valor": "450 µm (18 mils)", "item": "8.1.2", "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#espessura-pelicula"},
+    {"parametro": "Cisalhamento médio do nó soldado (A e B)", "valor": "241 × área do fio maior (mm²) — 35 000 × área (in²) em lbf", "item": "8.1.2.1", "cota": "esquemas/tela-soldada-armadura.svg#cp-cisalhamento", "nota": "O texto diz \"em libras-força\" também para a fórmula com mm²; o resultado com 241 × mm² sai em newtons."},
+    {"parametro": "Falhas — fio", "valor": "média ≤ 6 por metro (2 por ft)", "item": "8.2.1", "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#descontinuidade"},
+    {"parametro": "Falhas — tela com fios a ≤ 100 mm / > 100 mm", "valor": "média ≤ 18 / ≤ 12 por metro", "item": "8.2.2", "cota": "esquemas/tela-soldada-armadura.svg#esp-long"},
+    {"parametro": "Trecho incluído em cada lado do nó", "valor": "≥ 13 mm (1/2 in); vazios no mesmo nó contam como um", "item": "8.2.2", "cota": "esquemas/tela-soldada-armadura.svg#balanco"},
+    {"parametro": "Detector de falhas", "valor": "67,5 V, esponja úmida, corrente contínua", "item": "8.2.3", "nota": "O texto traz \"67½-V, 80 000-V\"; o segundo valor deve ser a resistência do detector (80 000 Ω) — conferir."},
+    {"parametro": "Dobramento Tipo 1", "valor": "180° em mandril da Tabela 1", "item": "8.3.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"}
+   ],
+   "figuras": ["esquemas/sspc-corrosao-pilha-tinta.svg", "esquemas/tela-soldada-armadura.svg", "esquemas/asme-ii-dobramento-cp.svg"]
+  },
+  {
+   "titulo": "Manuseio e reparo",
+   "item": "11, 13, Apêndice X1",
+   "texto": "Manuseio com pontos acolchoados, cintas protegidas, içamento por balancim ou vários apoios; nunca arrastar nem deixar cair; estocar fora do chão. Todo dano visível e todo ponto sem revestimento (inclusive pontas cortadas e marcas de suspensão) é retocado com o epóxi líquido bicomponente do fabricante. Na obra (recomendação): proteger da luz solar com lona opaca ventilada se ficar mais de dois meses; espaçadores e arame de amarração com revestimento dielétrico; vibrador com cabeça de borracha.",
+   "valores": [
+    {"parametro": "Retoque máx. na fábrica", "valor": "1 % da superfície por 0,3 m de fio (sem pontas)", "item": "13.3"},
+    {"parametro": "Espessura mín. do retoque", "valor": "175 µm (7 mils)", "item": "13.6", "cota": "esquemas/sspc-corrosao-pilha-tinta.svg#espessura-pelicula"},
+    {"parametro": "Obra — rejeitar se o dano passar de", "valor": "2 % da superfície em qualquer 0,3 m", "item": "X1.3.8"}
+   ]
+  }
+ ]
+}

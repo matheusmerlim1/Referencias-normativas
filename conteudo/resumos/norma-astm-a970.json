@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A970",
+ "titulo": "ASTM A970/A970M (98) — Barras de armadura com cabeça de ancoragem soldada ou forjada",
+ "secoes": [
+  {
+   "titulo": "Escopo, materiais e solda",
+   "item": "1, 3, 5, 6",
+   "texto": "Barras nervuradas de aço de baixa liga cortadas no comprimento, com cabeça (redonda, elíptica ou retangular, forjada ou cortada de chapa) soldada ou forjada numa ou nas duas pontas, para ancorar a barra no concreto sem gancho; cabeças rosqueadas ficam fora. Surgiram nas plataformas offshore (Hibernia) e já constam do código canadense. Solda pela AWS D1.4 (solda por fricção pela AWS C6.1). Barra pela A706 (ou aprovada pelo comprador); forjada pela A615/A706; cabeça de A29, A36, A108, A304, A572 ou A706. Análise por corrida da barra e da cabeça, com carbono equivalente da A706.",
+   "valores": [
+    {"parametro": "Grau", "valor": "420 MPa (60 ksi) — resistência única", "item": "1.2", "nota": "OCR — conferir."},
+    {"parametro": "Área da cabeça para ancorar só pela cabeça (pesquisa)", "valor": "≈ 10 × área da barra (ou Ø da cabeça ≈ 3 × Ø da barra)", "item": "Tabela 1, Nota 4", "cota": "esquemas/barra-cabecote-ancoragem.svg#cabeca-largura"},
+    {"parametro": "Barra nº 3 / nº 8 / nº 18 — espessura mín. da cabeça", "valor": "0,375 / 0,625 / 1,625 in", "item": "Tabela 2", "cota": "esquemas/barra-cabecote-ancoragem.svg#cabeca-espessura", "nota": "OCR — conferir. As dimensões nominais supõem concreto de 30 MPa e barra de 420 MPa."},
+    {"parametro": "Barra nº 3 / nº 8 / nº 18 — largura mín. da cabeça", "valor": "0,75 / 1,57 / 3,15 in", "item": "Tabela 2", "cota": "esquemas/barra-cabecote-ancoragem.svg#cabeca-largura", "nota": "OCR — conferir."}
+   ],
+   "figuras": ["esquemas/barra-cabecote-ancoragem.svg"]
+  },
+  {
+   "titulo": "Tração e dobramento",
+   "item": "7, Tabelas 3 e 4",
+   "texto": "Ensaios a ≥ 16 °C. Tração do conjunto com a cabeça apoiada numa chapa (com folga para a solda) e a ponta livre presa na máquina; falha = fratura parcial ou total da barra, da cabeça ou da ligação. A ruptura tem de ocorrer na barra, a pelo menos um diâmetro da ligação. Escoamento por queda do braço ou extensão sob carga. Dobramento (só cabeça soldada) com o mandril centrado na interseção barra–solda; se a cabeça atrapalhar, desbasta-se uma face.",
+   "valores": [
+    {"parametro": "Resistência mín. / escoamento", "valor": "≥ 550 MPa (80 ksi) / 420 a 540 MPa (60 a 78 ksi)", "item": "Tabela 3", "nota": "OCR — conferir o valor métrico da resistência. Resistência ≥ 1,25 × escoamento real."},
+    {"parametro": "Alongamento em 200 mm — barras 10–19 / 22–36 / 43 e 57", "valor": "14 / 12 / 10 %", "item": "Tabela 3", "cota": "esquemas/barra-cabecote-ancoragem.svg#d"},
+    {"parametro": "Extensão sob carga para o escoamento", "valor": "0,35 %", "item": "7.4"},
+    {"parametro": "CP de tração — comprimento mín.", "valor": "250 mm (10 in) ou 10 × Ø da barra, o maior", "item": "7.2.2", "cota": "esquemas/barra-cabecote-ancoragem.svg#cp-comprimento"},
+    {"parametro": "Ruptura admitida", "valor": "na barra, a ≥ 1 Ø da ligação", "item": "7.3.3", "cota": "esquemas/barra-cabecote-ancoragem.svg#fratura"},
+    {"parametro": "Dobramento — ângulo mín.", "valor": "90°", "item": "7.5.2", "cota": "esquemas/barra-cabecote-ancoragem.svg#angulo"},
+    {"parametro": "Mandril — barras 10–16 / 19–25 / 29–36 / 43–57", "valor": "3d / 4d / 6d / 8d", "item": "Tabela 4", "cota": "esquemas/barra-cabecote-ancoragem.svg#mandril"}
+   ],
+   "figuras": ["esquemas/barra-cabecote-ancoragem.svg"]
+  },
+  {
+   "titulo": "Frequência, aceitação e marcação",
+   "item": "8, 9, 11, 12, 15",
+   "texto": "Antes de produzir: 2 trações e 2 dobramentos para cada combinação de cabeça, barra, grau e processo, repetidos até passar. Na produção: ≥ 2 ensaios (tração ou dobramento) por turno de até 8 h — no início e no fim ou aleatórios — e 2 trações por corrida nova. Fratura na solda ou na região forjada reprova o lote sem reteste; resistência abaixo do mínimo permite reteste de 2 CP. Ferrugem e carepa não reprovam se o CP escovado atende. Rejeição em 5 dias úteis; amostras guardadas 2 semanas. Marcação na face externa da cabeça: fabricante e letra T.",
+   "valores": [
+    {"parametro": "Ensaios na produção", "valor": "≥ 2 por turno de até 8 h", "item": "8.1.2"},
+    {"parametro": "Exemplo de pedido — cabeça de chapa A36", "valor": "75 mm (3 in) quadrada", "item": "4.1, Nota 2", "cota": "esquemas/barra-cabecote-ancoragem.svg#cabeca-largura"}
+   ],
+   "figuras": ["esquemas/barra-cabecote-ancoragem.svg"]
+  }
+ ]
+}

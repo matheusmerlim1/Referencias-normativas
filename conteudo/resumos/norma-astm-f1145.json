@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-F1145",
+ "titulo": "ASTM F1145 (92, reaprovada 96) — Esticadores (turnbuckles) estampados, soldados e forjados",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "1, 3",
+   "texto": "Esticador = alça ou luva com rosca interna nas duas cabeças, onde entram terminais roscados (ponteira, olhal, gancho ou garfo), para tracionar barras, cabos de aço etc.; com ou sem contraporca. Tipo I = corpo aberto (grau 1 forjado, 2 fendido e aberto a quente, 3 soldado por resistência, 4 soldado a arco ou a gás); tipo II = corpo de tubo; tipo III = corpo de cordame (forjado, com contraporca pesada que não dependa de deformar a rosca). Classes: A = só o corpo, cabeças sem furo; B = só o corpo, roscas direita e esquerda; C a H = completos (ponteira–ponteira, olhal–olhal, gancho–gancho, gancho–olhal, garfo–garfo, garfo–olhal).",
+   "valores": [
+    {"parametro": "Tamanho", "valor": "Ø nominal da rosca × abertura livre entre cabeças (ex. 3/4 × 6 in = 19 × 152 mm)", "item": "8.1.1", "cota": "esquemas/esticador-corpo-terminais.svg#abertura"},
+    {"parametro": "Abertura livre — tolerância", "valor": "≤ 5 % do valor nominal", "item": "8.1.1", "cota": "esquemas/esticador-corpo-terminais.svg#abertura"},
+    {"parametro": "Aberturas padronizadas", "valor": "4, 4 1/2, 6, 9, 12, 18, 24, 36, 48 in", "item": "Tabelas 1 e 2", "cota": "esquemas/esticador-corpo-terminais.svg#abertura", "nota": "OCR — conferir na tabela quais combinações existem para cada Ø."}
+   ],
+   "figuras": ["esquemas/esticador-corpo-terminais.svg"]
+  },
+  {
+   "titulo": "Materiais e fabricação",
+   "item": "5, 7",
+   "texto": "Aço que atinja as cargas da Tabela 3; nas peças soldadas (corpo, olhal, garfo), carbono ≤ 0,25 %; olhais forjados de aço 1010 a 1020. Olhal: forjado, soldado por resistência ou a arco/gás (peça única dobrada; seção na solda ≥ seção da barra); com corpo forjado, olhal e garfo também forjados. Gancho forjado. Grau 3: duas peças unidas por centelhamento ou recalque, solda paralela ao eixo; grau 4: quatro peças com filetes de face não côncava. Eletrodos E7015/7016/8015/8016 (AWS A5.1/A5.5); vareta de gás pela A5.2. Garfo ≤ 5/8 in com parafuso e porca sextavados; ≥ 3/4 in com pino de cabeça redonda e contrapino.",
+   "valores": [
+    {"parametro": "Carbono máx. — peças soldadas", "valor": "0,25 %", "item": "5.1.2"},
+    {"parametro": "Garfo — fixação", "valor": "≤ 5/8 in (16 mm): parafuso + porca; ≥ 3/4 in (19 mm): pino + contrapino", "item": "5.1.4", "cota": "esquemas/esticador-corpo-terminais.svg#rosca"},
+    {"parametro": "Comprimento mín. da cabeça do corpo", "valor": "1 1/2 × Ø do terminal até 1 1/4 in; maior acima (fator ilegível)", "item": "8.1.2", "cota": "esquemas/esticador-corpo-terminais.svg#cabeca", "nota": "OCR — conferir o fator para Ø ≥ 1 1/4 in (32 mm)."},
+    {"parametro": "Grau 4 — 1/2 in: cabeça A / B / C, braço E × F, filete", "valor": "7/16 / 1/2 / 9/16 in; 1/8 × 5/16 in; 1/8 in", "item": "Tabela 5", "cota": "esquemas/esticador-corpo-terminais.svg#cabeca", "nota": "OCR — tabela muito danificada; conferir. Vai até Ø 4 in."}
+   ],
+   "figuras": ["esquemas/esticador-corpo-terminais.svg"]
+  },
+  {
+   "titulo": "Roscas e propriedades mecânicas",
+   "item": "6, 7.3, Tabela 3",
+   "texto": "Roscas abertas depois da fabricação, ANSI B1.1 UNC (ou UNF; UNS se nenhum par padrão servir), ajuste não mais folgado que 1A/1B — com revestimento, a rosca macho pode ser rebaixada. Uma cabeça e um terminal à direita, os outros à esquerda; sem contraporca, as roscas dos terminais têm de alcançar o meio do corpo. Carga de ruptura do conjunto ≥ Tabela 3; a carga de trabalho recomendada é cerca de 1/5 da ruptura.",
+   "valores": [
+    {"parametro": "Dobramento do terminal", "valor": "90° em pino de Ø 2 × Ø nominal, sem trinca", "item": "6.2", "cota": "esquemas/esticador-corpo-terminais.svg#dobramento"},
+    {"parametro": "Terminais classes D a H — prova", "valor": "1/2 da ruptura sem deformação permanente", "item": "6.3"},
+    {"parametro": "Ruptura — 1/2 in, tipo I grau 1 (garfo/olhal/gancho)", "valor": "9000 lbf (40 kN)", "item": "Tabela 3", "cota": "esquemas/esticador-corpo-terminais.svg#rosca", "nota": "OCR — conferir."},
+    {"parametro": "Ruptura — 1 in, tipo I grau 1 / demais", "valor": "38 000 lbf (169 kN) / 33 100 lbf (147 kN)", "item": "Tabela 3", "cota": "esquemas/esticador-corpo-terminais.svg#rosca", "nota": "OCR — conferir. Com ponteira as cargas são bem menores."},
+    {"parametro": "Ruptura — 2 in / 4 in", "valor": "150 000 lbf (667 kN) / 635 000 lbf (2824 kN)", "item": "Tabela 3", "cota": "esquemas/esticador-corpo-terminais.svg#rosca", "nota": "OCR — conferir. Carga de trabalho recomendada: 30 000 / 127 000 lbf."}
+   ],
+   "figuras": ["esquemas/esticador-corpo-terminais.svg"]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-A185",
+ "titulo": "ASTM A185 (97) — Tela soldada de fio liso de aço para armadura de concreto",
+ "secoes": [
+  {
+   "titulo": "Escopo, definições e fabricação",
+   "item": "1, 3, 5, 6",
+   "texto": "Tela de fios de aço trefilados a frio (nus ou galvanizados) conforme A82, montados em ângulo reto e soldados por resistência elétrica (fusão com pressão) em todos os cruzamentos, fornecida em folhas planas ou rolos. Montagem por máquina automática para garantir espaçamento e alinhamento; malha de abertura quadrada ou retangular. Fio ondulado (convoluted) em uma borda permite alargar a ponta da gaiola de tubo de concreto para a bolsa.",
+   "valores": [
+    {"parametro": "Fio", "valor": "A82 (Suplemento S1 se pedido)", "item": "5.1", "cota": "esquemas/tela-soldada-armadura.svg#fio"},
+    {"parametro": "Solda", "valor": "em todo cruzamento, por resistência elétrica", "item": "6.2"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas e cisalhamento da solda",
+   "item": "7, 10, 11",
+   "texto": "Tração, estricção e dobramento seguem a A82, mas o produto pronto tem de atendê-los depois de fabricado; pelo menos metade das trações é feita atravessando a solda, com o fio transversal sobrando de cada lado. O cisalhamento da solda vale quando a área do fio menor é até 40 % da do maior (ex.: W20 × W8, W15 × W6, W10 × W4); ensaiam-se 4 soldas ao acaso e, se a média falhar, todas as soldas da largura. O dispositivo segura o fio maior na vertical e apoia o transversal numa bigorna com rolete, sem deixá-lo girar.",
+   "valores": [
+    {"parametro": "Trações atravessando a solda", "valor": "≥ 50 %", "item": "7.1"},
+    {"parametro": "Sobra do fio transversal no CP (tração e cisalhamento)", "valor": "≈ 25 mm (1 in) de cada lado", "item": "7.1, 7.4.3", "cota": "esquemas/tela-soldada-armadura.svg#cp-cisalhamento"},
+    {"parametro": "Cisalhamento médio mín. da solda", "valor": "241 N × área nominal do fio maior (mm²) — 35 000 lbf/in²", "item": "7.4"},
+    {"parametro": "Dispositivo — fio até", "valor": "Ø 15,88 mm (5/8 in)", "item": "11.2", "cota": "esquemas/tela-soldada-armadura.svg#fio"},
+    {"parametro": "Velocidade de carregamento máx.", "valor": "689 MPa/min (100 000 psi/min)", "item": "11.3"},
+    {"parametro": "Frequência — tração e dobramento / cisalhamento", "valor": "1 a cada 6 968 m² / 1 a cada 27 870 m²", "item": "10.1, 10.2"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Dimensões e tolerâncias",
+   "item": "8",
+   "texto": "Largura = distância entre eixos dos fios longitudinais externos (ou largura total, ponta a ponta dos transversais, se assim especificada). Fio pode vir maior (nunca menor) que o pedido, sem passar 1 incremento W até W8 e 2 incrementos acima; a ovalização não se aplica. O número total de fios na folha não pode ser menor que o do espaçamento nominal.",
+   "valores": [
+    {"parametro": "Largura (eixo a eixo)", "valor": "±13 mm (1/2 in)", "item": "8.1", "cota": "esquemas/tela-soldada-armadura.svg#largura"},
+    {"parametro": "Largura total (ponta a ponta)", "valor": "±25 mm (1 in)", "item": "8.1", "cota": "esquemas/tela-soldada-armadura.svg#largura-total"},
+    {"parametro": "Comprimento da folha", "valor": "±25 mm (1 in) ou ±1 %, o maior", "item": "8.2", "cota": "esquemas/tela-soldada-armadura.svg#comprimento"},
+    {"parametro": "Balanço do transversal além do eixo do fio de borda", "valor": "≤ 25 mm (1 in), salvo especificação", "item": "8.3", "cota": "esquemas/tela-soldada-armadura.svg#balanco"},
+    {"parametro": "Balanço especificado — tolerância", "valor": "±13 mm (1/2 in)", "item": "8.3", "cota": "esquemas/tela-soldada-armadura.svg#balanco"},
+    {"parametro": "Espaçamento entre fios (eixo a eixo)", "valor": "±6,35 mm (1/4 in)", "item": "8.5", "cota": "esquemas/tela-soldada-armadura.svg#esp-transv"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Aceitação e embalagem",
+   "item": "14, 16",
+   "texto": "Falha em tração ou dobramento: mais 2 CPs da mesma folha; aceita se a média dos 3 atinge o mínimo e nenhum fica abaixo de 80 % dele. Soldas quebradas no manuseio só reprovam se passarem de 1 % dos nós da folha (ou de 14 m² de rolo), com no máximo metade delas num mesmo fio. Ferrugem e irregularidades não reprovam se o CP escovado atende dimensões e tração. Rejeição comunicada em 5 dias; material guardado 2 semanas. Folhas em fardos de até 150.",
+   "valores": [
+    {"parametro": "Reteste — mínimo individual", "valor": "≥ 80 % do exigido", "item": "14.2"},
+    {"parametro": "Soldas quebradas admitidas", "valor": "≤ 1 % dos nós (folha ou 14 m² de rolo)", "item": "14.4"},
+    {"parametro": "Folhas por fardo", "valor": "≤ 150", "item": "16.2"}
+   ]
+  }
+ ]
+}

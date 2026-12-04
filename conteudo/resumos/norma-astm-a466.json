@@ -1,0 +1,51 @@
+{
+ "id": "ASTM-A466",
+ "titulo": "ASTM A466/A466M (98) — Correntes leves sem solda",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e definições",
+   "item": "1, 3, 5",
+   "texto": "Correntes sem solda, leves e flexíveis, de aço, latão ou bronze, em sete classes: SL laço simples, DL laço duplo (opção de elo longo 'LB'), SH de janela de guilhotina (sash), SF de encanador (segurança), SJ e DJ 'jack' simples e duplo, RG de registro. Material e processo ficam a critério do fabricante. Força de ruptura mínima é atributo estatístico de lote e NÃO serve como critério de projeto ou serviço; a carga de trabalho (WLL) é a máxima carga estática + dinâmica em tração direta numa corrente reta sem dano. Lote = 3000 ft (1000 m) do mesmo grau e tamanho.",
+   "valores": [
+    {"parametro": "Lote", "valor": "3000 ft (1000 m) ou fração", "item": "3.1.2"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Dimensões",
+   "item": "6, Tabelas 1 a 7",
+   "texto": "Cada classe tem tabela com tamanho comercial, Ø (ou espessura) do material, comprimento interno nominal P, peso por 100 ft, WLL e ruptura mínima, para aço e latão. O material pode ser maior que o tabelado. Comprimento interno medido elo a elo ou sobre 100 elos ÷ 100. Na classe SF os comprimentos são máximos.",
+   "valores": [
+    {"parametro": "Tolerância das dimensões nominais (exceto SF)", "valor": "±7 %", "item": "6.1", "cota": "esquemas/corrente-elo-dimensoes.svg#P"},
+    {"parametro": "Medição do comprimento interno", "valor": "por elo ou 100 elos ÷ 100", "item": "6.1", "cota": "esquemas/corrente-elo-dimensoes.svg#100-elos"},
+    {"parametro": "SL 2/0 — material / P", "valor": "0,135 in (3,4 mm) / 1,48 in (37,6 mm)", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "DL 8/0 — material / P", "valor": "0,225 in (5,7 mm) / 2,90 in (73,7 mm)", "item": "Tabela 2", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "SJ — faixa de material", "valor": "0,034 a 0,192 in (0,9 a 4,9 mm)", "item": "Tabela 3", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "SF (encanador) — P máx.", "valor": "0,60 a 0,70 in (15,3 a 17,8 mm)", "item": "Tabela 7", "cota": "esquemas/corrente-elo-dimensoes.svg#P"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Cargas de trabalho e ruptura (exemplos)",
+   "item": "Tabelas 1 a 7",
+   "texto": "A ruptura mínima tabelada é cerca de 4 vezes a WLL. Latão tem valores menores que aço; bronze de guilhotina igual ao latão.",
+   "valores": [
+    {"parametro": "SL 2/0 aço — WLL / ruptura mín.", "valor": "340 lb (154 kg) / 1360 lb (6,0 kN)", "item": "Tabela 1"},
+    {"parametro": "SL 5/0 aço — WLL / ruptura mín.", "valor": "580 lb (263 kg) / 2320 lb (10,3 kN)", "item": "Tabela 1"},
+    {"parametro": "DL 8/0 aço — WLL / ruptura mín.", "valor": "705 lb (320 kg) / 2820 lb (12,5 kN)", "item": "Tabela 2"},
+    {"parametro": "SH 0,072 in aço — WLL / ruptura mín.", "valor": "319 lb (145 kg) / 1275 lb (5,7 kN)", "item": "Tabela 6"}
+   ]
+  },
+  {
+   "titulo": "Ensaio de ruptura e aceitação",
+   "item": "8, 9, 11, 12",
+   "texto": "Ao menos um ensaio por lote, num trecho reto de corrente puxado com força crescente; as garras apoiam o ombro do elo e os elos presos nelas não contam. Se falhar, 2 novos CPs do mesmo lote; aceita se ambos passarem. Material reprovado pode ser retrabalhado e reapresentado. Corrente inspecionada sem tinta que esconda defeito. Rejeição comunicada em 5 dias úteis; amostras guardadas 2 semanas.",
+   "valores": [
+    {"parametro": "Comprimento do CP", "valor": "≥ 1 ft (0,3 m)", "item": "8.1.1", "cota": "esquemas/corrente-elo-dimensoes.svg#cp"},
+    {"parametro": "Abertura da garra", "valor": "≤ 25 % maior que o Ø do material", "item": "8.1.2", "cota": "esquemas/corrente-elo-dimensoes.svg#abertura"},
+    {"parametro": "Reteste", "valor": "2 CPs do mesmo lote, ambos aprovados", "item": "9.1", "nota": "O texto remete a \"6.1.4\", item que não existe — o requisito de ruptura está em 8.1.3 (erro de remissão da norma)."}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  }
+ ]
+}

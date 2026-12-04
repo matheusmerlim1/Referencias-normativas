@@ -1,0 +1,39 @@
+{
+ "id": "ASTM-A704",
+ "titulo": "ASTM A704/A704M (96) — Malhas soldadas de barras ou fios lisos de aço para armadura de concreto",
+ "secoes": [
+  {
+   "titulo": "Escopo, material e montagem",
+   "item": "1, 4, 5",
+   "texto": "Malha (ou folha) de duas camadas de barras ou fios lisos laminados a quente, cruzados em ângulo reto e soldados em todos os cruzamentos, para armar concreto. Barras graus 40 e 60 (300 e 420) conforme A615. A solda não pode derrubar a tração, o escoamento e o alongamento do material num CP ensaiado atravessando o nó. Soldas quebradas no transporte só reprovam se passarem de 1 % da folha, com no máximo metade delas numa mesma barra.",
+   "valores": [
+    {"parametro": "Ø nominal da barra/fio — máx. / mín.", "valor": "5/8 in (16 mm) / 7/32 in (6 mm)", "item": "4.2", "cota": "esquemas/tela-soldada-armadura.svg#fio"},
+    {"parametro": "Soldas quebradas admitidas", "valor": "≤ 1 % por folha (≤ metade numa barra)", "item": "5.2.1"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Resistência das ligações e ensaios",
+   "item": "6, 9",
+   "texto": "Cisalhamento da solda no dispositivo da A185. A cada 7000 m² de malha: tração e dobramento de uma barra de cada diâmetro/grau e uma amostra com pelo menos dois nós no mesmo transversal (tração através do nó e cisalhamento). Falhando o cisalhamento, ensaiam-se todos os nós do transversal e vale a média. Rejeição em 5 dias úteis; amostras guardadas 2 semanas.",
+   "valores": [
+    {"parametro": "Cisalhamento médio mín. da solda", "valor": "172 N × área nominal da barra maior (mm²) — 25 000 lbf/in²", "item": "6.1"},
+    {"parametro": "Frequência dos ensaios", "valor": "a cada 75 000 ft² (7000 m²)", "item": "6.2"},
+    {"parametro": "Sobra do transversal no CP de tração", "valor": "≈ 1 in (25 mm) de cada lado do nó", "item": "6.3.1", "cota": "esquemas/tela-soldada-armadura.svg#cp-cisalhamento", "nota": "O item 9.2 remete a \"5.2.3\", que não existe (o requisito de tração através do nó está em 5.2.2); 6.3.2 remete à \"Seção 8 da A185\", que na edição 97 é a Seção 11 — remissões a conferir na norma."}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  },
+  {
+   "titulo": "Dimensões e tolerâncias",
+   "item": "7, 8",
+   "texto": "Diâmetros, espaçamentos e arranjo seguem o projeto do comprador; o espaçamento médio deve ser o de projeto. Com dois diâmetros, a área do menor não pode ser menos que 70 % da do maior. Ferrugem, carepa e irregularidades não reprovam se o CP escovado atende massa, dimensões, área e tração.",
+   "valores": [
+    {"parametro": "Ponta da barra além do último cruzamento", "valor": "≥ 1 in (25 mm)", "item": "7.1.1", "cota": "esquemas/tela-soldada-armadura.svg#balanco"},
+    {"parametro": "Espaçamento entre barras", "valor": "±1/4 in (6 mm)", "item": "7.1.1", "cota": "esquemas/tela-soldada-armadura.svg#esp-transv"},
+    {"parametro": "Área da barra menor", "valor": "≥ 70 % da maior", "item": "7.1.2"},
+    {"parametro": "Comprimento e largura totais", "valor": "±1 in (25 mm)", "item": "7.2", "cota": "esquemas/tela-soldada-armadura.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/tela-soldada-armadura.svg"]
+  }
+ ]
+}

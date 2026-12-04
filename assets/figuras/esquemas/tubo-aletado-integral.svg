@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Tubo com aletas integrais helicoidais: ponta lisa com diâmetro externo, trecho aletado com diâmetro sobre as aletas, diâmetro da raiz, altura e passo das aletas, parede sob a aleta, comprimento total">
+<title>Tubo com aletas integrais (helicoidais, conformadas a frio) — nomenclatura (esquema ilustrativo)</title>
+<style>
+  .tb{fill:#d6dbdf;stroke:#444;stroke-width:2}
+  .al{fill:#aab7b8;stroke:#444;stroke-width:1.2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#666"/></marker>
+<pattern id="aletas" width="16" height="200" patternUnits="userSpaceOnUse" x="260" y="0"><rect x="0" y="0" width="7" height="200" fill="#aab7b8" stroke="#444" stroke-width="1"/></pattern></defs>
+<text x="600" y="28" class="t m">Tubo com aletas integrais — meio corte</text>
+<line x1="60" y1="210" x2="1140" y2="210" class="c"/>
+<!-- ponta lisa esquerda -->
+<rect x="80" y="150" width="180" height="120" class="tb"/>
+<rect x="80" y="166" width="180" height="88" fill="#fff" stroke="#444"/>
+<!-- trecho aletado: raiz menor -->
+<rect x="260" y="160" width="600" height="100" class="tb"/>
+<rect x="260" y="168" width="600" height="84" fill="#fff" stroke="#444"/>
+<rect x="260" y="140" width="600" height="20" fill="url(#aletas)"/>
+<rect x="260" y="260" width="600" height="20" fill="url(#aletas)"/>
+<!-- ponta lisa direita -->
+<rect x="860" y="150" width="180" height="120" class="tb"/>
+<rect x="860" y="166" width="180" height="88" fill="#fff" stroke="#444"/>
+<text x="170" y="140" class="n m">ponta lisa (para mandrilar)</text>
+<text x="560" y="128" class="n m">aletas helicoidais conformadas a frio na própria parede</text>
+<g id="cota-OD" class="cota"><line x1="60" y1="150" x2="60" y2="270" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="56" y1="150" x2="80" y2="150" class="e"/><line x1="56" y1="270" x2="80" y2="270" class="e"/><text x="64" y="292" class="n">Ø ponta lisa</text></g>
+<g id="cota-D-aletas" class="cota"><line x1="1080" y1="140" x2="1080" y2="280" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="860" y1="140" x2="1086" y2="140" class="e"/><line x1="860" y1="280" x2="1086" y2="280" class="e"/><text x="1088" y="214">Ø sobre aletas</text></g>
+<g id="cota-raiz" class="cota"><line x1="700" y1="160" x2="700" y2="260" class="d" marker-start="url(#a)" marker-end="url(#a)"/><text x="706" y="200" class="n">Ø raiz</text></g>
+<g id="cota-altura" class="cota"><line x1="560" y1="105" x2="560" y2="140" class="d" marker-end="url(#a)"/><line x1="560" y1="185" x2="560" y2="160" class="d" marker-end="url(#a)"/><text x="566" y="190" class="n">altura da aleta</text></g>
+<g id="cota-passo" class="cota"><line x1="388" y1="300" x2="404" y2="300" class="d"/><line x1="388" y1="282" x2="388" y2="306" class="e"/><line x1="404" y1="282" x2="404" y2="306" class="e"/><line x1="360" y1="300" x2="388" y2="300" class="d" marker-end="url(#a)"/><line x1="432" y1="300" x2="404" y2="300" class="d" marker-end="url(#a)"/><text x="396" y="324" class="n m">passo (aletas por polegada)</text></g>
+<g id="cota-t" class="cota"><line x1="330" y1="236" x2="330" y2="252" class="d"/><line x1="300" y1="236" x2="330" y2="236" class="e"/><line x1="330" y1="224" x2="330" y2="236" class="d" marker-end="url(#a)"/><line x1="330" y1="275" x2="330" y2="260" class="d" marker-end="url(#a)"/><text x="336" y="232" class="n">parede mín. sob a aleta</text></g>
+<g id="cota-L" class="cota"><line x1="80" y1="370" x2="1040" y2="370" class="d" marker-start="url(#a)" marker-end="url(#a)"/><line x1="80" y1="270" x2="80" y2="376" class="e"/><line x1="1040" y1="270" x2="1040" y2="376" class="e"/><text x="560" y="390" class="m">comprimento do tubo</text></g>
+<text x="600" y="414" class="n m">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

@@ -1,0 +1,44 @@
+{
+ "id": "ASTM-A910",
+ "titulo": "ASTM A910/A910M (99) — Cordoalha de aço sem revestimento e sem solda, de 2 e 3 fios, para concreto protendido",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e fabricação",
+   "item": "1, 3, 5",
+   "texto": "Cordoalhas de 2 ou 3 fios enrolados em hélice, para concreto pré ou pós-tensionado. Tipos: baixa relaxação (padrão) e aliviada de tensões (relaxação normal, só se pedida). Graus 1725 (250) e 1860 (270), pela resistência mínima sobre a área nominal. Fios redondos trefilados a seco; após encordoar, a baixa relaxação recebe tratamento termomecânico contínuo (a normal, só térmico) — cores de revenido são normais. Rastreabilidade pela embalagem, não pela corrida. Sentido de enrolamento à direita ou à esquerda, sem emendar sentidos diferentes.",
+   "valores": [
+    {"parametro": "Passo da hélice", "valor": "12 a 16 × Ø nominal da cordoalha", "item": "3.1.1", "cota": "esquemas/cordoalha-2-3-fios.svg#passo"},
+    {"parametro": "Resistência mínima — grau 250 / 270", "valor": "1725 / 1860 MPa", "item": "1.1"}
+   ],
+   "figuras": ["esquemas/cordoalha-2-3-fios.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas e relaxação",
+   "item": "6, Tabelas 1 e 2",
+   "texto": "Ensaios pelo Anexo A7 da A370 (e E328 na baixa relaxação). Escoamento = carga a 1 % de extensão. Alongamento total = 1 % + deslocamento entre garras após o escoamento, sobre a nova base. Relaxação: 1000 h (ou período menor extrapolado com histórico), sem carga prévia, carga aplicada em 3 a 5 min sem sobrecarga, leituras a partir de 1 min, base de medida constante; podem valer registros do fabricante em cordoalha semelhante.",
+   "valores": [
+    {"parametro": "Escoamento mín. (% da ruptura) — baixa relaxação / normal", "valor": "90 / 85 %", "item": "6.3"},
+    {"parametro": "Alongamento total mín.", "valor": "3,5 %", "item": "6.4"},
+    {"parametro": "Perda por relaxação em 1000 h — carga 70 % / 80 %", "valor": "≤ 2,5 / ≤ 3,5 %", "item": "6.5"},
+    {"parametro": "Temperatura do ensaio de relaxação", "valor": "20 ± 2 °C", "item": "6.5.2"},
+    {"parametro": "Base de medida da relaxação", "valor": "≥ 60 × Ø (mín. 40 × Ø se o extensômetro não alcançar)", "item": "6.5.7", "cota": "esquemas/cordoalha-2-3-fios.svg#base-medida"},
+    {"parametro": "3 fios × 2,90 mm (Ø 6,2 mm) — ruptura grau 250 / 270", "valor": "34,5 / 37,2 kN (área 19,8 mm²)", "item": "Tabela 1", "cota": "esquemas/cordoalha-2-3-fios.svg#fio"},
+    {"parametro": "3 fios × 4,00 mm (Ø 8,6 mm) — ruptura grau 250 / 270", "valor": "64,5 / 69,7 kN (área 37,4 mm²; 298,4 kg/1000 m)", "item": "Tabela 1", "cota": "esquemas/cordoalha-2-3-fios.svg#diametro-circunscrito"},
+    {"parametro": "2 fios × 2,90 mm (Ø 5,8 mm) — ruptura grau 250 / 270", "valor": "22,2 / 24,0 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-2-3-fios.svg#diametro", "nota": "A Tabela 2 tem valores truncados ou trocados: grau 250, 3 × 4,00 mm, baixa relaxação \"11.7\" kN (deveria ser ≈ 58 kN) e Ø \"8.5\"; grau 270, 3 × 3,50 mm, carga inicial \"125\" lbf e baixa relaxação 45,0 kN menor que a normal 45,9 kN; 3 × 4,00 mm carga inicial \"566\" lbf — conferir na norma."}
+   ],
+   "figuras": ["esquemas/cordoalha-2-3-fios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias, acabamento e aceitação",
+   "item": "7, 8, 10, 12, 14",
+   "texto": "Diâmetro expresso em fração decimal de polegada. 2 fios: medido sobre as cristas; 3 fios: círculo circunscrito tangente aos fios (confirmável pelo Ø de cada fio nas tabelas). Variação de fio isolado não reprova se o resto atende. Sem emendas de cordoalha nem solda de fio depois da primeira fieira. Cortada sem amarração, nenhum fio pode saltar (se voltar à mão, está ok). Sem óleo ou graxa; ferrugem leve sem pites visíveis é aceita. 1 ensaio por lote de 18 Mg; falha → 2 retestes da mesma bobina.",
+   "valores": [
+    {"parametro": "Ø — grau 250", "valor": "±0,41 mm (±0,016 in)", "item": "7.4.1", "cota": "esquemas/cordoalha-2-3-fios.svg#diametro"},
+    {"parametro": "Ø — grau 270", "valor": "+0,66 / −0,15 mm", "item": "7.4.2", "cota": "esquemas/cordoalha-2-3-fios.svg#diametro"},
+    {"parametro": "Lote para ensaio", "valor": "18 Mg (20 t)", "item": "10.1"},
+    {"parametro": "Núcleo mín. do rolo / carretel", "valor": "600 mm (24 in)", "item": "14.1", "cota": "esquemas/cordoalha-2-3-fios.svg#nucleo"}
+   ],
+   "figuras": ["esquemas/cordoalha-2-3-fios.svg"]
+  }
+ ]
+}

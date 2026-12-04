@@ -1,0 +1,63 @@
+{
+ "id": "ASTM-A139",
+ "titulo": "ASTM A139 (96e1) — Tubos de aço soldados por arco elétrico (NPS 4 e acima)",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e fabricação",
+   "item": "1, 4, 5",
+   "texto": "Cinco graus (A a E) de tubo de aço com costura reta ou helicoidal soldada por arco (fusão elétrica), para conduzir líquido, gás ou vapor. Os graus são de usina de tubo, com propriedades diferentes das chapas padronizadas. Aço de forno elétrico, a oxigênio ou Siemens-Martin; lingotamento contínuo exige separar o material de transição entre graus. Solda automática (manual qualificada só por acordo), de largura e altura uniformes; costuras longitudinais, helicoidais e circunferenciais de fábrica sempre de topo. Para alta temperatura, ver A691.",
+   "valores": [
+    {"parametro": "Faixa de diâmetro", "valor": "NPS 4 a 92", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Espessura nominal de parede máx.", "valor": "1,0 in (25,4 mm)", "item": "1.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Composição e tração",
+   "item": "6, 7, 8, Tabelas 1 e 2",
+   "texto": "Composição só com máximos de C, Mn, P e S. Tração em corpo de prova longitudinal (transversal permitido a partir de 8 5/8 in de Ø externo). Escoamento por queda do braço, parada do ponteiro, compasso ou offset 0,2 % / extensão total 0,5 %. A solda de produção, ensaiada transversalmente com reforço removido, tem de atingir 95 % do mínimo de resistência do aço (100 % se o reforço for mantido). Alongamento mínimo em 2 in cai a cada 1/32 in de redução de parede abaixo de 5/16 in, por fórmula linear em t para cada grau.",
+   "valores": [
+    {"parametro": "C máx. (B a E) / Mn máx. A–E", "valor": "0,30 % / 1,00–1,00–1,20–1,30–1,40 %", "item": "Tabela 1", "nota": "Grau A sem limite de C na tabela."},
+    {"parametro": "P e S máx.", "valor": "0,035 %", "item": "Tabela 1"},
+    {"parametro": "Resistência mín. A / B, C, D / E", "valor": "330 / 415 / 455 MPa (48 / 60 / 66 ksi)", "item": "Tabela 2"},
+    {"parametro": "Escoamento mín. A / B / C / D / E", "valor": "205 / 240 / 290 / 315 / 360 MPa", "item": "Tabela 2", "nota": "Escoamento do grau D corrigido editorialmente em 1998 (nota e1)."},
+    {"parametro": "Alongamento mín. em 2 in (parede ≥ 5/16 in) A–E", "valor": "35 / 30 / 25 / 23 / 22 %", "item": "Tabela 2"},
+    {"parametro": "Alongamento — fórmula grau A / B", "valor": "E = 56t + 17,50 / E = 48t + 15,00 (t em in)", "item": "Tabela 2"},
+    {"parametro": "Solda de produção — resistência transversal", "valor": "≥ 95 % do mínimo do aço (reforço removido)", "item": "8.1"}
+   ]
+  },
+  {
+   "titulo": "Peso e dimensões",
+   "item": "11, 17, 18",
+   "texto": "Peso por metro W = C(D − t)t, com C = 10,68 (lb/ft, in) ou 0,02466 (kg/m, mm); inox ferrítico pesa cerca de 5 % menos e austenítico 2 % mais. Tubo deve ser praticamente redondo e comercialmente reto (retilinidade só por acordo). Pontas lisas em esquadro ou chanfradas, sem rebarba. Para solda de campo, chanfro externo e face de raiz; perímetro da ponta controlado num trecho mínimo. Pontas para acoplamento mecânico seguem o fabricante do acoplamento.",
+   "valores": [
+    {"parametro": "Peso de cada tubo", "valor": "+10 % / −5 % (t ≤ 0,188 in) ou −5,5 % (t > 0,188 in)", "item": "11.1.1, 11.1.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Peso de carga de vagão (≥ 40 000 lb)", "valor": "−1,75 %", "item": "11.1.3"},
+    {"parametro": "Espessura mínima em qualquer ponto", "valor": "nominal − 12,5 %", "item": "11.2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Perímetro externo", "valor": "±1,0 %, limitado a ±3/4 in (19,0 mm)", "item": "11.3", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Comprimento especificado", "valor": "±1/2 in (12,7 mm)", "item": "17.1.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Comprimento aleatório", "valor": "média ≥ 29 ft (8,9 m); mín. 20 ft (6,1 m); ≤ 5 % abaixo de 25 ft (7,6 m)", "item": "17.1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Ângulo do chanfro externo (solda de campo)", "valor": "35° ± 2,5°, medido da perpendicular ao eixo", "item": "18.2", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#angulo-bisel"},
+    {"parametro": "Face de raiz", "valor": "1/16 ± 1/32 in (1,6 ± 0,8 mm)", "item": "18.2", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#face-raiz"},
+    {"parametro": "Perímetro na ponta (trecho ≥ 4 in / 101,6 mm)", "valor": "±60 % da parede nominal, mas não menos que ±3/16 in", "item": "18.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D", "nota": "O texto converte 3/16 in para 9,5 mm; 3/16 in = 4,8 mm (9,5 mm seria 3/8 in) — erro da própria norma."}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg", "esquemas/tubo-costura-extremidade-ensaios.svg"]
+  },
+  {
+   "titulo": "Reparo, qualificação do procedimento e ensaios",
+   "item": "12, 14, 15, 16",
+   "texto": "Defeitos da parede podem ser reparados por solda se a profundidade não passar de 1/3 da parede; vazamentos na solda são removidos por completo e ressoldados ou o tubo é rejeitado; todo tubo reparado volta ao hidrostático. Procedimento de solda qualificado (AWS) com 2 trações de seção reduzida (100 % do mínimo do grau) e 2 dobramentos de face a 180°. Uma tração do aço por corrida e uma de solda a cada 3000 ft por diâmetro/parede. Hidrostático em todo tubo: P = 2St/D com S = 0,60 a 0,85 do escoamento mínimo.",
+   "valores": [
+    {"parametro": "Reparo por solda — profundidade máx. do defeito", "valor": "1/3 da parede especificada", "item": "12.1"},
+    {"parametro": "Qualificação — parede < 3/8 in / 3/8–5/8 in / > 5/8–1 in", "valor": "cada parede / qualifica em 3/8 in / pode qualificar em 5/8 in", "item": "15.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Dobramento de face — ângulo", "valor": "180°", "item": "15.3", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"},
+    {"parametro": "Dobramento — defeito máx. aceito", "valor": "1/8 in (3,2 mm) em qualquer direção; trincas de borda < 1/4 in (6,3 mm) desconsideradas", "item": "15.3", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"},
+    {"parametro": "Solda de produção — frequência", "valor": "1 CP por lote de 3000 ft (914 m) por diâmetro e parede", "item": "14.2"},
+    {"parametro": "Hidrostático — tensão na parede", "valor": "≥ 60 % do escoamento mín.; P ≤ 2800 psi (19,3 MPa)", "item": "16.1"},
+    {"parametro": "Hidrostático — tempo de patamar", "valor": "≥ 5 s", "item": "16.2"},
+    {"parametro": "Alternativa por acordo", "valor": "1,5 × pressão de trabalho, sem passar 2800 psi nem 85 % do escoamento", "item": "Nota 9"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  }
+ ]
+}

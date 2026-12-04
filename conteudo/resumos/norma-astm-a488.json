@@ -1,0 +1,71 @@
+{
+ "id": "ASTM-A488",
+ "titulo": "ASTM A488/A488M (99) — Fundidos de aço: qualificação de procedimentos de soldagem e de soldadores",
+ "secoes": [
+  {
+   "titulo": "Escopo e categorias de material",
+   "item": "1, 5, Tabela 1, Apêndice X1",
+   "texto": "Qualificação de procedimentos, soldadores e operadores para fabricação e reparo de fundidos de aço por soldagem a arco. Qualificação pela ASME IX vale automaticamente aqui (os P-Numbers podem não coincidir com as categorias; o Apêndice X1 compara). Cada fabricante qualifica seus procedimentos e soldadores e guarda os registros (formulários das Figs. 1 a 3). Materiais agrupados em 14 categorias: 1–3 carbono e C-Mn por resistência, 4–6 baixa liga (normalizado ou temperado e revenido), 7 inox ferrítico, 8 martensítico, 9 austenítico baixo C, 10 austenítico não estabilizado, 11 estabilizado, 12 duplex, 13 endurecível por precipitação, 14 ligas de níquel. A chapa de teste usa material da mesma categoria e o mesmo tratamento térmico antes e depois da solda que o fundido.",
+   "valores": [
+    {"parametro": "Categoria 1 — carbono", "valor": "C < 0,35 %; resistência ≤ 480 MPa (70 ksi) — ex. WCA, WCB, LCB", "item": "Tabela 1"},
+    {"parametro": "Categoria 2 — C-Mn", "valor": "480 a < 620 MPa (70–90 ksi) — ex. WCC, LCC", "item": "Tabela 1"},
+    {"parametro": "Equivalência P-Number (exemplos)", "valor": "WCB → P1; WC6 → P4; C5 → P5B; CF8M → P8; CA6NM → P6", "item": "Tabela X1.1"},
+    {"parametro": "Tubo de qualificação recomendado", "valor": "Ø nominal ≥ 5 in (125 mm) e parede ≥ 3/8 in (10 mm)", "item": "5.6", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Posições de soldagem",
+   "item": "4, Fig. 4",
+   "texto": "Plana, horizontal, vertical, sobrecabeça e tubo de eixo horizontal fixo (sem girar, passa por plana, vertical e sobrecabeça). Qualificar em horizontal, vertical ou sobrecabeça vale também para a plana; tubo horizontal fixo, ou as três posições juntas, qualificam todas.",
+   "valores": [
+    {"parametro": "Desvio angular admitido durante a solda", "valor": "±15° dos planos de referência", "item": "4.1", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#desvio"}
+   ],
+   "figuras": ["esquemas/solda-qualificacao-procedimento-cp.svg"]
+  },
+  {
+   "titulo": "Qualificação do procedimento — CPs e faixas",
+   "item": "7, 8, 9, 10, Tabela 2",
+   "texto": "Ensaios: tração de seção reduzida (resistência ≥ mínima do metal base; rompendo fora da solda aceita-se até 5 % abaixo), dobramento guiado de face, raiz ou lateral (sem abertura > 1/8 in na face convexa; trincas de canto só contam se vierem de escória) e Charpy V na solda e na ZTA quando o material base exige. Material pouco dúctil: barra do metal base dobrada até romper e o CP lateral precisa chegar a 5° desse ângulo. Acima de 1 in de espessura usam-se vários CPs formando um conjunto.",
+   "valores": [
+    {"parametro": "Chapa 1/16 a 3/8 in — faixa qualificada", "valor": "1/16 in a 2t; 2 trações + 2 face + 2 raiz", "item": "Tabela 2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Chapa > 3/8 a < 3/4 in", "valor": "3/16 in a 2t; 2 trações + 2 face + 2 raiz (ou laterais)", "item": "Tabela 2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Chapa 3/4 a < 1 1/2 in", "valor": "3/16 in a 2t; 2 trações + 4 laterais", "item": "Tabela 2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Chapa ≥ 1 1/2 in (38,1 mm)", "valor": "3/16 in a 8 in (203 mm); 2 trações + 4 laterais", "item": "Tabela 2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Tubo < 5 in — espessura máx. qualificada", "valor": "2t, até 3/4 in (19,0 mm)", "item": "Tabela 2, nota C", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "CP de tração inteiro (um só)", "valor": "até 1 in (25 mm) de espessura", "item": "7.1.1.1", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "CPs torneados múltiplos — afastamento entre centros / da superfície", "valor": "≤ 1 in (25 mm) / ≤ 5/8 in (16 mm)", "item": "7.1.2.2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Tiras de dobramento (chapa > 1,5 in)", "valor": "3/4 a 1,5 in (19 a 38 mm) de largura", "item": "8.2.1", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#cp-largura"},
+    {"parametro": "Fim do dobramento", "valor": "arame Ø 1/8 in (3,2 mm) não entra entre CP e matriz", "item": "8.2.2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#fio-verificacao"},
+    {"parametro": "Mandril para CP > 1,5 in de largura", "valor": "≥ 0,25 in (6,4 mm) mais largo que o CP", "item": "8.2.2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#mandril-largura"},
+    {"parametro": "Dobramento — abertura máx.", "valor": "1/8 in (3,2 mm) em qualquer direção", "item": "8.2.3", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"},
+    {"parametro": "Charpy — face do CP até a superfície", "valor": "≤ 1/16 in (1,6 mm); 3 CPs por local", "item": "9.2.1", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#charpy-superficie"},
+    {"parametro": "Gabarito de dobramento (CP 3/8 in)", "valor": "punção 4t (1 1/2 in); matriz 6t + 1/8 in", "item": "Fig. 11", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"}
+   ],
+   "figuras": ["esquemas/solda-qualificacao-procedimento-cp.svg", "esquemas/asme-ii-dobramento-cp.svg"]
+  },
+  {
+   "titulo": "Variáveis essenciais (requalificação do procedimento)",
+   "item": "11, Tabelas 4 e 5",
+   "texto": "Exigem novo procedimento: mudar de categoria do metal base (ou combinar categorias diferentes); mudar o nº A da análise do depósito (A1 e A2 se qualificam mutuamente) ou o nº F do eletrodo; reduzir o preaquecimento mínimo; mudar o tratamento pós-solda, o cobre-junta (ou retirá-lo) ou o processo; no arco submerso, mudar o fluxo (não a granulometria) ou a faixa de Mn do arame; no MIG/TIG, mudar o gás ou reduzir a vazão; no MIG, trocar arame sólido por tubular. Categorias 9 e 10 se qualificam mutuamente, mas com procedimentos separados.",
+   "valores": [
+    {"parametro": "Redução de preaquecimento que exige requalificação", "valor": "≥ 55 °C (100 °F)", "item": "11.1.3"},
+    {"parametro": "Arco submerso — troca de arame", "valor": "Mn 1,75–2,25 % ↔ < 1,00 %; Mo até 0,5 % não conta", "item": "11.1.9"},
+    {"parametro": "Redução de vazão de gás", "valor": "≥ 10 %", "item": "11.1.11.2"}
+   ]
+  },
+  {
+   "titulo": "Qualificação de soldadores e operadores",
+   "item": "12, 13, 14, Tabela 3",
+   "texto": "Quem qualificou o procedimento já fica qualificado. Qualificação por processo (SMAW, GTAW, GMAW, FCAW…), valendo para qualquer procedimento do mesmo processo. Para ligas com menos de 6 % de elementos, a chapa pode ser de aço carbono. Alternativa aos dobramentos: radiografia (sensibilidade 2 %, aceitação pela ASME IX), exceto MIG em curto-circuito. Requalifica: mudar para nº F maior (até F4 cobre os menores), mudar o cobre-junta, 3 meses sem usar o processo ou dúvida sobre a habilidade. Reprovado: reteste imediato com 2 chapas ou 1 após novo treinamento.",
+   "valores": [
+    {"parametro": "Espessura qualificada — chapa até < 3/4 in", "valor": "2t (1 face + 1 raiz, ou 2 laterais)", "item": "Tabela 3", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Espessura qualificada — chapa ≥ 3/4 in", "valor": "máxima a soldar (2 laterais)", "item": "Tabela 3", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Tubo horizontal fixo — CPs", "valor": "4 no total", "item": "Tabela 3, nota A"},
+    {"parametro": "Solda radiografada para qualificação", "valor": "≥ 6 in (150 mm); operador: alternativa de 3 ft (0,9 m) da 1ª solda de produção", "item": "12.6", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#rx"},
+    {"parametro": "Prazo sem usar o processo", "valor": "≥ 3 meses → requalificar", "item": "13.4"}
+   ],
+   "figuras": ["esquemas/solda-qualificacao-procedimento-cp.svg"]
+  }
+ ]
+}
