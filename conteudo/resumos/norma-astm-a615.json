@@ -1,0 +1,56 @@
+{
+ "id": "ASTM-A615",
+ "titulo": "ASTM A615/A615M (96a ε1) — Barras de aço (de tarugo) nervuradas e lisas para armadura de concreto",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e composição",
+   "item": "1, 3–6",
+   "texto": "Barras nervuradas e lisas para concreto armado, em barras cortadas ou rolos, laminadas de corridas identificadas (lingote ou lingotamento contínuo; conversor, Siemens-Martin ou forno elétrico). Três níveis de escoamento: graus 40 [300], 60 [420] e 75 [520]. Redondos lisos laminados a quente até 2 in [50,8 mm] (pinos, espirais, estribos, suportes) também saem por esta norma, com a ductilidade da barra nervurada de tamanho imediatamente menor e sem os requisitos de nervuras e marcação. Solda não é tratada pela norma: usar procedimento adequado à química (recomenda-se AWS D1.4). Nervura = saliência que impede o escorregamento da barra no concreto; costela (rib) = saliência longitudinal. A análise de cada corrida informa C, Mn, P e S.",
+   "valores": [
+    {"parametro": "P máx. — corrida / produto", "valor": "0,06 % / até 25 % acima do limite da corrida", "item": "6.1, 6.2"},
+    {"parametro": "Redondo liso coberto pela norma", "valor": "Ø até 2 in [50,8 mm]", "item": "1.3", "cota": "esquemas/vergalhao-nervurado.svg#diametro"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Nervuras e dimensões nominais",
+   "item": "7, 8, Tabela 1",
+   "texto": "Nervuras uniformemente espaçadas, semelhantes nos dois lados. Dimensões nominais = as de uma barra lisa de mesma massa por metro; nº da barra = oitavos de polegada do Ø (no sistema métrico, ≈ mm). Espaçamento médio = comprimento medido ÷ nº de nervuras de um lado; altura média por três medidas (centro e quartos) em pelo menos duas nervuras. Perímetro nominal = 3,14 × Ø. Altura, espaçamento ou cobertura insuficientes só rejeitam se confirmados por lote (um tamanho e padrão de nervura numa remessa) e com no mínimo dez nervuras adjacentes medidas de cada lado.",
+   "valores": [
+    {"parametro": "Ângulo da nervura com o eixo", "valor": "≥ 45°; de 45° a 70° as nervuras se invertem alternadamente ou de um lado para o outro; acima de 70°, sem inversão", "item": "7.2", "cota": "esquemas/vergalhao-nervurado.svg#angulo"},
+    {"parametro": "Espaçamento médio máx.", "valor": "0,7 × Ø nominal", "item": "7.3", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Folga entre extremidades das nervuras", "valor": "≤ 12,5 % do perímetro nominal; com mais de duas costelas, soma das larguras e soma das folgas ≤ 25 %", "item": "7.4", "cota": "esquemas/vergalhao-nervurado.svg#folga"},
+    {"parametro": "Nº 3 [10] — Ø / espaçamento máx. / altura mín. / folga máx.", "valor": "9,5 / 6,7 / 0,38 / 3,6 mm (0,560 kg/m)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Nº 5 [16]", "valor": "15,9 / 11,1 / 0,71 / 6,1 mm (1,552 kg/m)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Nº 8 [25]", "valor": "25,4 / 17,8 / 1,27 / 9,7 mm (3,973 kg/m; 510 mm²)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#altura"},
+    {"parametro": "Nº 11 [36]", "valor": "35,8 / 25,1 / 1,80 / 13,7 mm (7,907 kg/m)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#folga"},
+    {"parametro": "Nº 14 [43]", "valor": "Ø 43,0 mm (11,38 kg/m)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Tração e dobramento",
+   "item": "9, 10, 13–15, Tabelas 2 e 3",
+   "texto": "CPs na seção inteira da barra laminada; tensão sobre a área nominal (A370, Anexo A9). Escoamento pela queda do ponteiro ou, sem patamar definido, pela tensão a uma deformação prescrita. Rolos endireitados com cuidado antes do ensaio (endireitamento ruim dá escoamento menor que o real). Dobramento em pino livre para girar, força contínua e barra abraçando o pino, sem trinca na face externa; métodos mais severos (dois pinos) são aceitos, com reteste pelo método normal se falharem. Barras nº 14 e 18: uma tração e um dobramento por tamanho e corrida. Retestes: fratura fora do terço central; resultado até 14 MPa / 7 MPa / 2 pontos abaixo → dois CPs; dobramento e massa → dois CPs, dobramento a ≥ 16 °C.",
+   "valores": [
+    {"parametro": "Grau 40 / 60 / 75 — resistência / escoamento mín.", "valor": "500/300 — 620/420 — 690/520 MPa", "item": "Tabela 2", "nota": "Grau 40 só nos nº 3 a 6; grau 75 só nos nº 6 a 18."},
+    {"parametro": "Deformação para o escoamento sem patamar", "valor": "0,5 % da base (graus 40 e 60) / 0,35 % (grau 75)", "item": "9.2.2"},
+    {"parametro": "Alongamento em 8 in [203,2 mm] — grau 60, nº 3 / nº 6 / nº 9–18", "valor": "9 / 9 / 7 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Alongamento — grau 40 nº 3 / nº 4–6; grau 75 nº 6 / nº 9–18", "valor": "11 / 12 %; 7 / 6 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Pino de dobramento a 180° — nº 3 a 5 / nº 6 a 8 / nº 9 a 11", "valor": "3,5 d / 5 d / 7 d", "item": "Tabela 3", "cota": "esquemas/vergalhao-nervurado.svg#mandril"},
+    {"parametro": "Pino — nº 14 e 18 (dobramento a 90°)", "valor": "9 d", "item": "Tabela 3", "cota": "esquemas/vergalhao-nervurado.svg#mandril"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Massa, acabamento e marcação",
+   "item": "11, 12, 18, 20",
+   "texto": "Barras nervuradas avaliadas pela massa nominal (arredondamento E29); excesso de massa nunca rejeita. Redondos lisos pela variação de Ø: abaixo de 3/8 in pela A510, até 2 in pela A6. Ferrugem, costuras, irregularidades e carepa não rejeitam se o CP escovado atender massa, dimensões, área e tração; outras imperfeições só são nocivas se o CP falhar em tração ou dobramento. Rejeição em até 5 dias úteis; amostras guardadas 2 semanas. Marcas laminadas num lado da barra, nesta ordem: usina, nº da barra, tipo de aço (S; S e W para grau 60 que atende também a A706) e grau (por número ou por linha longitudinal). Barra métrica pode substituir a equivalente em polegada do grau correspondente.",
+   "valores": [
+    {"parametro": "Variação de massa máx. (abaixo da nominal)", "valor": "6 %", "item": "11.1"},
+    {"parametro": "Limite entre A510 e A6 para redondos lisos", "valor": "3/8 in [9,5 mm]", "item": "11.1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  }
+ ]
+}

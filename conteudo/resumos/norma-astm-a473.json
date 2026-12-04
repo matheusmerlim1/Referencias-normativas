@@ -1,0 +1,70 @@
+{
+ "id": "ASTM-A473",
+ "titulo": "ASTM A473 (99) — Forjados de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 3–5",
+   "texto": "Forjados inox austeníticos, austeno-ferríticos (duplex), ferríticos e martensíticos para uso geral e serviço a baixa ou alta temperatura; requisitos gerais pela A484/A484M. Matéria-prima: lingote, bloco, tarugo, placa ou barra (podendo ser pela A314). Forjamento por martelo, prensa, laminação, extrusão ou recalque, o mais próximo da forma final e com fibramento na direção mais favorável aos esforços. Por pedido: macrografia de amostra para fibramento e defeitos internos, e croqui do forjado bruto para aprovação. Grão o mais fino possível. Permeabilidade dos tipos 201 e 205 se pedida.",
+   "valores": [
+    {"parametro": "Permeabilidade magnética máx. — 201 e 205 recozidos", "valor": "1,2 (indicador tipo Severn)", "item": "9.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg"]
+  },
+  {
+   "titulo": "Composição (graus principais)",
+   "item": "7, Tabela 1",
+   "texto": "Tabela com ~60 graus por UNS. Duplex S32550 e S32760 têm PRE = Cr + 3,3 Mo + 16 N ≥ 40. S41500 é a versão forjada do CA6NM.",
+   "valores": [
+    {"parametro": "304 / 304L — C máx. / Cr / Ni", "valor": "0,08 / 0,030 — 18,0–20,0 / 8,0–10,5 (L: 8,0–12,0) %", "item": "Tabela 1"},
+    {"parametro": "205 — C / Mn / N", "valor": "0,12–0,25 / 14,0–15,5 / 0,32–0,40 %", "item": "Tabela 1"},
+    {"parametro": "S32760 — Cr / Ni / Mo / N / Cu / W", "valor": "24–26 / 6–8 / 3–4 / 0,20–0,30 / 0,50–1,00 / 0,50–1,00 %", "item": "Tabela 1"},
+    {"parametro": "S32950 — Cr / Ni / Mo / N", "valor": "26–29 / 3,5–5,2 / 1,00–2,50 / 0,15–0,35 %", "item": "Tabela 1"},
+    {"parametro": "410 / 431 — C máx. / Cr / Ni", "valor": "0,15 / 11,5–13,5 / ≤ 0,75 — 0,20 / 15,0–17,0 / 1,25–2,50 %", "item": "Tabela 1"},
+    {"parametro": "S41500 — C máx. / Cr / Ni / Mo", "valor": "0,05 / 11,5–14,0 / 3,5–5,5 / 0,40–0,80 %", "item": "Tabela 1"},
+    {"parametro": "440A / 440B / 440C — C / Cr", "valor": "0,60–0,75 / 0,75–0,95 / 0,95–1,20 — 16,0–18,0 %", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Tratamento térmico",
+   "item": "6",
+   "texto": "Austeníticos: solubilização com resfriamento rápido ao ar ou água. Estabilização dos 321, 347 e 348 só se pedida (meio muito corrosivo entre 425 e 870 °C) — é o tratamento final. Ferríticos: recozidos. Martensíticos: recozidos ou temperados e revenidos (têmpera em líquido só por acordo); 420 e 440 devem ser usados temperados e revenidos.",
+   "valores": [
+    {"parametro": "Solubilização — austeníticos / S31254", "valor": "≥ 1040 °C / ≥ 1150 °C", "item": "6.1, 6.2"},
+    {"parametro": "Estabilização 321/347/348", "valor": "845–955 °C, 1 h por polegada (mín. 2 h)", "item": "6.3"},
+    {"parametro": "Recozimento S32950 / S32760 / S32550", "valor": "995–1025 °C / ≥ 1100 °C / ≥ 1060 °C, resfriamento rápido", "item": "6.4, 6.5, 6.11"},
+    {"parametro": "S41425", "valor": "≥ 925 °C por 1 h, ar até < 32 °C, revenir ≥ 595 °C (1 h/in)", "item": "6.8"},
+    {"parametro": "S41500", "valor": "≥ 955 °C, ar até ≤ 95 °C, revenido final 565–620 °C", "item": "6.9"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas e resposta ao tratamento",
+   "item": "8, Tabelas 2 e 3",
+   "texto": "Escoamento por offset 0,2 % (ou extensão total de 0,5 %). Em ferríticos e martensíticos o comprador pode pedir dureza no lugar da tração. Condições: A = recozido, T e H = temperado e revenido (H mais duro). O 431 \"A\" deve ser capaz de atingir T ou H após têmpera em óleo e revenido.",
+   "valores": [
+    {"parametro": "Austeníticos usuais (A) — escoamento / resistência / along. / estricção", "valor": "205 / 515 MPa / 40 / 50 %", "item": "Tabela 2"},
+    {"parametro": "304 e 316 — seção ≤ 5 in / > 5 in (127 mm)", "valor": "resistência mín. 515 / 485 MPa", "item": "Tabela 2", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "304L e 316L", "valor": "170 / 450 MPa", "item": "Tabela 2"},
+    {"parametro": "Duplex S32550 e S32760 / S32950", "valor": "550 / 750 MPa, 25 %, ≤ 290 HB / 480 / 690 MPa, 15 %, ≤ 293 HB", "item": "Tabela 2"},
+    {"parametro": "410 (T) / (H)", "valor": "620 / 795 MPa / 690 / 860 MPa; ≤ 321 HB", "item": "Tabela 2"},
+    {"parametro": "S41425 (T)", "valor": "valores impressos: escoamento 825 MPa e resistência 655 MPa", "item": "Tabela 2", "nota": "Escoamento maior que a resistência — colunas trocadas na própria norma (o esperado é 655 / 825 MPa). Conferir."},
+    {"parametro": "Dureza após têmpera (HRC mín.) — 410 / 414 / 420 / 431", "valor": "35 / 42 / 50 / 40", "item": "Tabela 3"},
+    {"parametro": "Dureza após têmpera (HRC mín.) — 440A / 440B / 440C", "valor": "55 / 56 / 58", "item": "Tabela 3", "nota": "Para o 420 a tabela traz 1825 °F (955 °C) — conversão errada na norma (1825 °F ≈ 996 °C). Tolerância de temperatura ± 14 °C."},
+    {"parametro": "Espessura máx. da amostra do ensaio de resposta", "valor": "3/8 in (9,50 mm)", "item": "Tabela 3, nota A", "cota": "esquemas/asme-ii-forjado.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg"]
+  },
+  {
+   "titulo": "Prolongamentos, número e posição dos CPs",
+   "item": "10–13",
+   "texto": "CPs de prolongamentos do forjado (ou de forjado extra por lote, ou do próprio forjado). Eixo do CP paralelo ao maior fluxo de metal, a meia distância entre centro e superfície (maciço) ou no meio da parede (furado); ou tangencial na periferia. CP redondo de 2 in (50 mm) da A370; pequeno nas peças pequenas. Lote reprovado pode ser retratado e reensaiado.",
+   "valores": [
+    {"parametro": "Forjado 2270–3180 kg / > 3180 kg / < 2270 kg", "valor": "1 tração por peça / 1 em cada ponta / 1 por bitola, corrida e carga de forno", "item": "11.1–11.3", "nota": "Forno controlado em ± 14 °C com registrador: basta 1 por corrida e bitola."},
+    {"parametro": "Anéis — posição dos 2 CPs", "valor": "≈ 180° entre si na periferia", "item": "11.2", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#angulo-ensaios"},
+    {"parametro": "Posição do eixo do CP", "valor": "meio caminho entre centro e superfície / meio da parede", "item": "12.2.1", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#meio-parede"},
+    {"parametro": "CP padrão — base de medida", "valor": "2 in (50 mm)", "item": "12.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/forjado-anel-pinhao-ensaios.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ASTM-A447",
+ "titulo": "ASTM A447/A447M (93, reaprovada 1998) — Fundidos de liga Cr-Ni-Fe (classe 25-12) para alta temperatura",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e composição",
+   "item": "1, 3–6, Tabela 1",
+   "texto": "Fundidos resistentes ao calor, base ferro, com 25 % Cr e 12 % Ni, para estruturas, recipientes e suportes de fornos elétricos, suportes de tubos de destilação de petróleo e usos semelhantes até 1095 °C; o comprador avisa se o serviço passar de 980 °C. Tipo I: menor tensão limite de fluência entre 815 e 1095 °C, mas boa ductilidade à temperatura ambiente depois de envelhecido entre 705 e 815 °C. Tipo II: maior resistência à fluência, porém pode perder ductilidade após envelhecimento curto entre 730 e 815 °C. Requisitos gerais pela A781/A781M; forno elétrico; tratamento térmico só por acordo. Reparo por solda inspecionado como a peça e, se houver tratamento, feito antes dele.",
+   "valores": [
+    {"parametro": "Ni / Cr", "valor": "10,00–14,00 / 23,00–28,00 %", "item": "Tabela 1", "nota": "Co comercial contado como Ni."},
+    {"parametro": "C / N máx.", "valor": "0,20–0,45 / 0,20 %", "item": "Tabela 1"},
+    {"parametro": "Mn / Si / P / S máx.", "valor": "2,50 / 1,75 / 0,05 / 0,05 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Ensaios (o comprador escolhe no máximo dois)",
+   "item": "7–14",
+   "texto": "Opções: tração após envelhecimento, permeabilidade magnética, ruptura por fluência e tração a quente de curta duração (só um dos dois a quente). Amostras de bloco fundido à parte (Fig. 1, vazado pelo massalote coberto com carvão em pó para manter o topo líquido), de outro bloco, da peça ou de apêndice preso à peça (obrigatório em serviço severo). Reteste mecânico: um CP adicional da mesma corrida; magnético: três adicionais, dois têm de passar. CP com defeito de usinagem pode ser trocado.",
+   "valores": [
+    {"parametro": "Tração após envelhecimento — resistência mín. / alongamento mín. (I / II)", "valor": "550 MPa / 9 % (I) e 4 % (II)", "item": "10.1"},
+    {"parametro": "Envelhecimento da amostra", "valor": "24 h a 760 ± 14 °C, resfriar ≤ 110 °C/h até ≤ 205 °C", "item": "10.2"},
+    {"parametro": "Velocidade de afastamento das marcas — tração ambiente / a quente", "valor": "≤ 3 mm/min / ≤ 0,8 mm/min", "item": "10.3, 13.4", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Permeabilidade magnética máx. — Tipo I / II", "valor": "1,70 / 1,05", "item": "11.1", "nota": "Equivale a ferrita ≤ 8 % / ≤ 1 % em volume. CP aquecido 24 h a 1095 ± 14 °C e temperado em água, sem carepa."},
+    {"parametro": "Ruptura por fluência a 870 ± 5,5 °C — tensão mantida ≥ 16 h", "valor": "34 MPa (I) / 55 MPa (II)", "item": "12.1, 12.3", "nota": "CP bruto de fusão, 1 h de encharque antes da carga."},
+    {"parametro": "Tração a quente (870 °C) — Tipo II", "valor": "≥ 140 MPa; alongamento ≥ 8 % (Tipo I por acordo)", "item": "13.1"},
+    {"parametro": "Fratura aceitável", "valor": "até 3/4 in (19,0 mm) do centro da base de medida; além disso, substitui-se o CP", "item": "14.2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  }
+ ]
+}

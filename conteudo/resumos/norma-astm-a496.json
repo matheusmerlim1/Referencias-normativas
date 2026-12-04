@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-A496",
+ "titulo": "ASTM A496 (97a) — Fio de aço nervurado (entalhado) para armadura de concreto",
+ "secoes": [
+  {
+   "titulo": "Escopo e designação",
+   "item": "1, 3, 4, 5",
+   "texto": "Fio de aço trabalhado a frio (trefilado, laminado ou ambos), com nervuras ou entalhes que impedem o deslizamento no concreto, usado reto ou em telas soldadas (A497). Feito de fio-máquina laminado de tarugo. Designação D-n (polegadas: n = área em centésimos de in²) ou MD-n (métrico: n = área em mm²); outras bitolas em incrementos de 1 mm². Ø nominal = Ø do fio liso de mesma massa por metro. O suplemento S1 cobre o fio de alta resistência.",
+   "valores": [
+    {"parametro": "Faixa de área nominal", "valor": "6,45 a 200 mm² (0,01 a 0,31 in²)", "item": "1.1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Exemplos — D-4 / D-10 / D-31 (MD 200)", "valor": "Ø 5,72 / 9,04 / 15,95 mm", "item": "Tabelas 1 e 2", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Tolerância de massa", "valor": "± 6 % da massa nominal", "item": "9.1"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Nervuras",
+   "item": "6, 7, Tabelas 1 e 2",
+   "texto": "Duas ou mais linhas de nervuras simétricas no perímetro, uniformemente espaçadas e iguais entre linhas, cobrindo ≥ 25 % da superfície. Espaçamento médio = comprimento medido entre pontos correspondentes ÷ nº de nervuras de uma linha. Altura média medida no centro de ao menos duas nervuras típicas de cada linha. Entre 45° e 70° de inclinação as nervuras invertem o sentido alternadamente (ou de um lado para o outro); acima de 70° não precisa.",
+   "valores": [
+    {"parametro": "Nervuras por polegada, em cada linha", "valor": "3,5 a 5,5", "item": "6.3", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Espaçamento médio — máx. / mín. (todas as bitolas)", "valor": "7,24 / 4,62 mm (0,285 / 0,182 in)", "item": "Tabelas 1 e 2", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Altura média mín. — até D-3 / D-3 a D-10 / acima de D-10", "valor": "4 / 4 1/2 / 5 % do Ø nominal", "item": "6.4", "cota": "esquemas/vergalhao-nervurado.svg#altura"},
+    {"parametro": "Altura mín. — D-4 / D-10 / MD 200", "valor": "0,257 / 0,406 / 0,800 mm", "item": "Tabelas 1 e 2", "cota": "esquemas/vergalhao-nervurado.svg#altura", "nota": "A tabela polegada-libra tem erros de digitação (D-3 perímetro \"0,162 in\" = 0,612; D-9 massa \"0,0306\" = 0,306 lb/ft; D-7 altura 0,0134 in impressa como 0,304 mm em vez de 0,340)."},
+    {"parametro": "Ângulo mín. nervura × eixo", "valor": "45°", "item": "6.5", "cota": "esquemas/vergalhao-nervurado.svg#angulo"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Tração, dobramento e amostragem",
+   "item": "8, 10–12, Tabelas 3–5",
+   "texto": "Tração sobre a área nominal; escoamento a 0,5 % de extensão (extensômetro classe B-1, retirado depois) — o fabricante não é obrigado a ensaiar, mas responde pelo valor. Não pode haver patamar de escoamento nítido (o comprador pode aceitar isso como prova do escoamento). Ferrugem e irregularidades não reprovam se o CP escovado atende dimensões e propriedades; fio para tela soldada deve estar limpo o bastante para a solda por resistência. Um ensaio de tração e um de dobramento a cada 9072 kg (10 t) de cada bitola no lote, ou 7 no total, o que for menor. Material rejeitado guardado ≥ 2 semanas.",
+   "valores": [
+    {"parametro": "Resistência / escoamento mín. — fio comum", "valor": "585 / 515 MPa", "item": "Tabela 3"},
+    {"parametro": "Resistência / escoamento mín. — fio para tela soldada", "valor": "550 / 485 MPa", "item": "Tabela 4"},
+    {"parametro": "Dobramento 90° — até D-6 / acima de D-6", "valor": "pino de Ø = 2 × Ø do fio / 4 × Ø do fio", "item": "8.2, Tabela 5", "cota": "esquemas/vergalhao-nervurado.svg#mandril"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Suplemento S1 — fio de alta resistência",
+   "item": "S1",
+   "texto": "Escoamento mínimo especificado no pedido em degraus de 17,5 MPa (2500 psi), medido a 0,35 % de extensão sob carga; resistência mínima = escoamento + 70 MPa. Códigos como o ACI 318 aceitam armadura até 550 MPa de escoamento. Pode substituir o fio comum por acordo.",
+   "valores": [
+    {"parametro": "Escoamento máx. a pedir (compatível com código)", "valor": "550 MPa (80 000 psi)", "item": "S1.2.1, nota S1.2", "nota": "A nota S1.2 escreve \"80 000 psi (55 MPa)\" — erro da própria norma (são 550 MPa)."},
+    {"parametro": "Resistência mín.", "valor": "escoamento especificado + 70 MPa (10 000 psi)", "item": "S1.2.2"}
+   ]
+  }
+ ]
+}

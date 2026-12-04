@@ -1,0 +1,36 @@
+{
+ "id": "ASTM-A580",
+ "titulo": "ASTM A580/A580M (98) — Arame de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo, condições e composição",
+   "item": "1, 3–5, 7, Tabela 1",
+   "texto": "Arame inox em rolo (redondo, quadrado, octogonal, sextavado e perfilado) dos tipos mais usados para corrosão geral e alta temperatura, exceto os de usinagem fácil (A581). Barras endireitadas e cortadas: A276 ou A479. Requisitos gerais pela A555. Condições: A recozido (pode levar passe final a frio para bitola/acabamento, com leve ganho de resistência); B encruado para maior resistência; T e H temperados (austenitizar, temperar e revenir a temperatura relativamente baixa) — revenido intermediário e duro. Acabamento trefilado, em geral com o lubrificante; acabamentos brilhantes por acordo. Pedido traz Ø interno/externo e peso do rolo.",
+   "valores": [
+    {"parametro": "304 / 316 — C máx. / Cr / Ni / Mo", "valor": "0,08 / 18,0–20,0 e 16,0–18,0 / 8,0–10,5 e 10,0–14,0 / — e 2,00–3,00 %", "item": "Tabela 1"},
+    {"parametro": "304L / 316L — C máx.", "valor": "0,030 %", "item": "Tabela 1", "nota": "Se a troca de 304 por 304L (ou 316 por 316L) não for aceitável, o pedido deve dizer."},
+    {"parametro": "XM-19 (S20910) — Cr / Ni / Mn / Mo / N", "valor": "20,5–23,5 / 11,5–13,5 / 4,0–6,0 / 1,50–3,00 / 0,20–0,40 %", "item": "Tabela 1"},
+    {"parametro": "Ferríticos 430 / 446 — Cr", "valor": "16,0–18,0 / 23,0–27,0 %", "item": "Tabela 1"},
+    {"parametro": "Martensíticos 410 / 431 / 440C — C / Cr", "valor": "≤ 0,15 e 11,5–13,5 / ≤ 0,20 e 15,0–17,0 / 0,95–1,20 e 16,0–18,0 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/asme-ii-arame-diametro.svg", "esquemas/arame-rolo-cast.svg"]
+  },
+  {
+   "titulo": "Requisitos mecânicos e resposta ao tratamento",
+   "item": "6, Tabelas 2 e 3",
+   "texto": "Escoamento por offset 0,2 % (ou extensão total de 0,5 % sob carga); alongamento em base de 4 diâmetros, em geral com CP reduzido. Martensíticos devem atingir a dureza mínima após o tratamento da Tabela 3, medida em amostra fina.",
+   "valores": [
+    {"parametro": "302, 304, 316, 321, 347 etc. — A acabado a frio / recozido", "valor": "620 / 520 MPa; esc. 310 / 210 MPa; along. 30 / 35 %; estricção 40 / 50 %", "item": "Tabela 2"},
+    {"parametro": "Idem — arame até 5/32 in [3,96 mm]", "valor": "alongamento 25 % e estricção 40 %", "item": "Tabela 2, nota D", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "XM-19 — A", "valor": "690 / 380 MPa; 35 %; 55 %", "item": "Tabela 2"},
+    {"parametro": "XM-31 — B (encruado)", "valor": "1520 / 1310 MPa; 5 %; 50 %", "item": "Tabela 2"},
+    {"parametro": "403 e 410 — T / H", "valor": "690 / 830 MPa de resistência mínima", "item": "Tabela 2"},
+    {"parametro": "414 / 420 / 431 e 440 — A (máx.)", "valor": "1035 / 860 / 965 MPa", "item": "Tabela 2"},
+    {"parametro": "Dureza após têmpera — 410 / 420 / 440C", "valor": "≥ 35 HRC (955 °C, ar) / ≥ 50 HRC (1000 °C, ar) / ≥ 58 HRC (1025 °C, ar)", "item": "Tabela 3", "nota": "A tolerância de temperatura sai como \"625 °F [615 °C]\" no texto extraído — leitura provável ± 25 °F [± 15 °C]; conferir."},
+    {"parametro": "Espessura máx. da amostra de tratamento", "valor": "3/8 in (9,50 mm)", "item": "Tabela 3, nota A", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "405 — capacidade de tratamento", "valor": "dureza máx. 25 HRC após têmpera em óleo a 955 °C", "item": "Tabela 2, nota E"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  }
+ ]
+}

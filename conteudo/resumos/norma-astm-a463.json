@@ -1,0 +1,52 @@
+{
+ "id": "ASTM-A463",
+ "titulo": "ASTM A463/A463M (99a) — Chapa fina de aço aluminizada por imersão a quente",
+ "secoes": [
+  {
+   "titulo": "Designações e tipos de revestimento",
+   "item": "1, 4, 5, 6.2, 9",
+   "texto": "Chapa em bobina ou cortada, aluminizada por imersão, com requisitos gerais e tolerâncias pela A924/A924M (inox ferrítico: espessura pela A480/A480M). Designações do aço: CS tipos A, B e C (sem indicação, vai o B), FS, DDS, EDDS, SS e HSLAS tipos A e B (por grau/classe), inox ferrítico FSS 409 e 439. Revestimento Tipo 1: liga Al-Si (5–11 % Si) para aderência — uso principal em calor (e calor + corrosão), em todas as designações. Tipo 2: alumínio comercialmente puro — corrosão; só em CS, FS, SS e HSLAS. DDS e EDDS só com Tipo 1. Pedido indica oleado/seco/tratado quimicamente, dimensões e qual tabela de tolerância de espessura vale (medição a 3/8 in ou a 1 in da borda), além de Ø externo máx., Ø interno e massa da bobina.",
+   "valores": [
+    {"parametro": "Distância da borda para tolerância de espessura (opções)", "valor": "3/8 in [10 mm] ou 1 in [25 mm]", "item": "5.1.6", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Si no banho do Tipo 1", "valor": "5 a 11 %, resto Al", "item": "6.2.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Massa de revestimento",
+   "item": "8.1, 8.2, Tabela 1, Apêndice X2",
+   "texto": "Massa total das duas faces, em ensaio de três pontos (média) e de ponto único; método de arbitragem A428. A distribuição entre faces e de borda a borda não é uniforme, mas normalmente cada face tem ≥ 40 % do limite do ponto único. T2 LC não tem mínimo, mas o alumínio tem de estar presente.",
+   "valores": [
+    {"parametro": "T1 75 (leve) / T1 120 (regular) / T1 300 — 3 pontos / 1 ponto", "valor": "75/60, 120/90, 300/270 g/m²", "item": "Tabela 1", "nota": "Em polegada-libra: T1 25, T1 40, T1 100 = 0,25/0,20, 0,40/0,30, 1,00/0,90 oz/ft²."},
+    {"parametro": "T2 200 / T2 300 — 3 pontos / 1 ponto", "valor": "200/180, 300/270 g/m²", "item": "Tabela 1"},
+    {"parametro": "Equivalência massa → espessura (Tipo 1 / Tipo 2)", "valor": "1 oz/ft² ≈ 0,00398 in (101 µm) / 0,00374 in (95 µm)", "item": "Tabelas X2.1, X2.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada", "nota": "Densidades 0,109 e 0,116 lb/in³; conversão massa-espessura vale só com 2 algarismos significativos."}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Composição do aço base",
+   "item": "6.1, Tabelas 2 e 3",
+   "texto": "Cu + Ni + Cr + Mo ≤ 0,50 % na corrida (exceto 409/439, ou quando algum deles é especificado). CS pode ser pedido acalmado ao Al (≥ 0,01 % Al). EDDS é sempre estabilizado; DDS a critério do produtor. HSLAS leva Nb, N, P ou V.",
+   "valores": [
+    {"parametro": "C máx. — CS A / CS B / CS C / FS / DDS / EDDS", "valor": "0,10 / 0,02–0,15 / 0,08 / 0,02–0,10 / 0,06 / 0,02 %", "item": "Tabela 2"},
+    {"parametro": "FSS 409 — C / Cr / Ti", "valor": "≤ 0,030 / 10,5–11,7 / ≥ 6 × (C + N) até 0,50 %", "item": "Tabela 2"},
+    {"parametro": "FSS 439 — C / Cr / Ti + Nb", "valor": "≤ 0,07 / 17,0–19,0 / ≥ 0,20 + 4 × (C + N) até 1,10 %", "item": "Tabela 2"},
+    {"parametro": "HSLAS — C máx. tipo A / tipo B; Mn máx.", "valor": "0,20 / 0,15 %; 1,20 a 1,65 % conforme grau", "item": "Tabela 3"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas e dobramento",
+   "item": "7, 8.3, Tabelas 4 e 5, X1",
+   "texto": "SS e HSLAS têm tração obrigatória (longitudinal); para CS, FS, DDS, EDDS e FSS a Tabela 5 é só informativa (escoamento, alongamento, r e n). No SS grau 80 não há patamar: escoamento a 0,5 % sob carga ou offset 0,2 %; com dureza ≥ 85 HRB dispensa a tração. Dobra a frio: raios do Apêndice X1 supõem dobra \"difícil\" (eixo paralelo à laminação); trinca em borda cisalhada não é defeito do aço.",
+   "valores": [
+    {"parametro": "SS — escoamento / resistência mín. (graus 230 a 550)", "valor": "230/310, 255/360, 275/380, 340/450 (classe 1), 340/480 (classe 3), 550/570 MPa", "item": "Tabela 4"},
+    {"parametro": "HSLAS tipo A — escoamento / resistência / along.", "valor": "340/410/20 % até 550/620/10 %", "item": "Tabela 4", "nota": "Tipo B: mesmos limites de resistência com +2 a +4 pontos de alongamento."},
+    {"parametro": "Típico DDS / EDDS — escoamento; along.; r; n", "valor": "140–240 / 125–205 MPa; ≥ 32 / ≥ 38 %; 1,2–1,7 / 1,5–2,0; 0,19–0,24 / 0,21–0,26", "item": "Tabela 5"},
+    {"parametro": "Dobramento do revestimento", "valor": "180°, Ø interno = 2 × espessura, sem descascar na face externa", "item": "8.3.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Descascamento tolerado perto da borda do CP", "valor": "até 0,25 in [6 mm]", "item": "8.3.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"},
+    {"parametro": "Raio interno mín. sugerido (dobra 90°) — CS, FS, DDS, EDDS, FSS / SS", "valor": "0 t / 1 1/2 t", "item": "Tabela X1.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  }
+ ]
+}

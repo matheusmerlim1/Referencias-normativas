@@ -1,0 +1,63 @@
+{
+ "id": "ASTM-A583",
+ "titulo": "ASTM A583 (93, reaprovada 1999) — Rodas ferroviárias de aço fundido",
+ "secoes": [
+  {
+   "titulo": "Classes, fabricação e composição",
+   "item": "1, 4, 6, Tabela 1",
+   "texto": "Rodas fundidas de aço carbono, de um, dois ou vários desgastes, para locomotivas e vagões: classe U sem tratamento; L, A, B e C tratadas (roda reaquecida para refinar o grão, têmpera só no aro, revenido e resfriamento controlado). Uso: B ou C em vagões de carga de intercâmbio e recomendadas para locomotivas; em passageiros, L — alta velocidade, frenagem mais severa e carga leve; A — alta velocidade, frenagem severa, carga moderada; B — idem com carga maior; C — frenagem leve e carga maior, ou freio fora da pista; U — carga e frenagem baixas. Aço de forno elétrico, com controle dos gradientes de temperatura. Análise de cada corrida no vazamento; análise de produto no cubo.",
+   "valores": [
+    {"parametro": "C — U / L máx. / A / B / C", "valor": "0,65–0,77 / 0,47 / 0,47–0,57 / 0,57–0,67 / 0,67–0,77 %", "item": "Tabela 1"},
+    {"parametro": "Mn / P e S máx.", "valor": "0,60–0,85 / 0,05 %", "item": "Tabela 1"},
+    {"parametro": "Variação de produto — C", "valor": "−0,02 / +0,03 ponto percentual", "item": "6.3"}
+   ],
+   "figuras": ["esquemas/ferrovia-roda.svg"]
+  },
+  {
+   "titulo": "Jateamento (shot peening) e dureza do aro",
+   "item": "5, 7, 9, Tabela 2",
+   "texto": "Faces do disco de todas as rodas jateadas com granalha de aço temperado SAE nº 550 ou maior (≥ 85 % nesse tamanho na máquina, com separador de quebradas), cobertura total na tira Almen C-2, depois de qualquer correção superficial do disco. Altura de arco medida em tiras presas a uma roda de teste no início e no fim de cada corrida de produção e pelo menos a cada 8 h; falhando, dois retestes promediados, e as rodas desde o último teste bom são rejateadas. Brinell na face frontal do aro em 10 % das rodas por corrida (forno contínuo) ou por lote de tratamento (forno intermitente); com menos de 20 rodas, pelo menos duas. Roda que falha recebe duas medições de verificação; reprovadas podem ser retratadas.",
+   "valores": [
+    {"parametro": "Altura de arco mínima (Almen C, gage nº 2)", "valor": "0,008 (0,20 mm), na face frontal perto do raio do cubo e na traseira perto do raio do aro", "item": "5.1.3"},
+    {"parametro": "Brinell do aro — L / A / B", "valor": "197–277 / 255–321 / 277–341 HB", "item": "Tabela 2", "nota": "A linha da classe C não saiu no texto extraído (quebra de página) — conferir."},
+    {"parametro": "Borda da impressão Brinell", "valor": "≥ 3/16 in (4,8 mm) do raio entre face e pista, após remover o descarbonetado", "item": "7.1.3", "cota": "esquemas/ferrovia-roda.svg#dureza"},
+    {"parametro": "Medições de verificação", "valor": "uma de cada lado, ≈ 1 in (25,4 mm) do ponto original", "item": "7.1.2.2", "cota": "esquemas/ferrovia-roda.svg#dureza"}
+   ],
+   "figuras": ["esquemas/ferrovia-roda.svg"]
+  },
+  {
+   "titulo": "Partículas magnéticas e ultrassom",
+   "item": "8",
+   "texto": "Disco de toda roda inspecionado por partículas magnéticas fluorescentes via úmida após a usinagem final, superfície sem carepa, em cabine escura com luz negra (pico 340–400 nm, ≥ 807 lx na superfície); proibido o uso de pontas (prods). Banho conferido semanalmente (decantação em tubo de 100 mL; luz UV medida a 380 mm do filtro, ≥ 525 µW/cm²). Defeitos podem ser removidos por usinagem/esmerilhamento com sobremetal, seguidos de nova inspeção. Aro de toda roda por ultrassom pulso-eco de 2,25 a 5 MHz com alarme automático, após o tratamento final: axial pela face do aro e radial pela pista. Sensibilidade ≈ meia tela no refletor; padrões de aço tratado ou não, conforme as rodas. Indicação ≥ refletor de referência rejeita; perda de eco de fundo ≥ referência pode rejeitar; ecos de geometria não contam.",
+   "valores": [
+    {"parametro": "Descontinuidade a revelar (PM)", "valor": "> 0,015 in (0,38 mm) de profundidade e 1/4 in (6,35 mm) de comprimento", "item": "8.1.3.1", "cota": "esquemas/end-indicacoes-aceitacao.svg#comprimento-linear"},
+    {"parametro": "Distância da medição de luz UV", "valor": "15 in (380 mm) do filtro", "item": "8.1.3.3 (b)", "cota": "esquemas/end-superficie-pt-mt-acfm.svg#pelicula", "nota": "Encaixe aproximado — o esquema não tem a lâmpada; fica como referência do método."},
+    {"parametro": "Refletor axial", "valor": "furo de fundo plano Ø 1/8 in (3,2 mm), profundidade 1 a 1 1/2 in (25,4 a 38,1 mm), a meia espessura do aro", "item": "8.2.4.2, Fig. 1", "cota": "esquemas/ferrovia-roda.svg#fbh-axial"},
+    {"parametro": "Refletor radial", "valor": "furo de fundo plano Ø 1/8 in (3,2 mm) pelo Ø interno do aro, ≥ 1 1/4 in (31,8 mm) da pista", "item": "8.2.4.3, Fig. 2", "cota": "esquemas/ferrovia-roda.svg#fbh-radial"},
+    {"parametro": "Alternativa: furo lateral", "valor": "Ø 1/16 a 1/8 in (1,6 a 3,2 mm), à mesma distância da superfície", "item": "8.2.4.4", "cota": "esquemas/ferrovia-roda.svg#fbh-axial"},
+    {"parametro": "Perda de eco de fundo", "valor": "furo de fundo côncavo Ø 3/8 in (9,5 mm), 1/8 in (3,2 mm) de profundidade", "item": "8.2.4.5, Fig. 3", "cota": "esquemas/ferrovia-roda.svg#fbh-axial"}
+   ],
+   "figuras": ["esquemas/ferrovia-roda.svg", "esquemas/end-indicacoes-aceitacao.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais, acabamento e marcação",
+   "item": "10, 11, 13, 16, Tabela 3",
+   "texto": "Rodas medidas e marcadas pela fita (tape) AAR e despachadas em pares do mesmo tamanho. Furo desbastado sem pontos pretos; contorno de pista e friso conforme o desenho do comprador. Proibido corrigir defeito por solda; esmerilhamento local concordado, sem reduzir seções abaixo do mínimo; superfície corrigida com rugosidade ≤ 12,7 µm antes do jateamento final. Rejeição comunicada em até 10 dias úteis; amostras guardadas duas semanas. Marcação estampada no cubo (rodas de carga: face traseira do cubo).",
+   "valores": [
+    {"parametro": "Altura do friso (estreito e largo)", "valor": "+1/16 in (1,6 mm) / −0", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#friso-altura"},
+    {"parametro": "Espessura do friso — estreito / largo", "valor": "+1/16 / −0 in — +1/32 / −3/32 in (+0,8 / −2,4 mm)", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#friso-espessura"},
+    {"parametro": "Raio da garganta", "valor": "± 1/16 in (1,6 mm)", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#raio-garganta"},
+    {"parametro": "Largura do aro", "valor": "± 1/8 in (3,2 mm)", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#largura-aro"},
+    {"parametro": "Espessura do aro", "valor": "não menor que a especificada; variação na roda ≤ 1/8 in (3,2 mm)", "item": "Tabela 3, nota B", "cota": "esquemas/ferrovia-roda.svg#espessura-aro"},
+    {"parametro": "Ovalização (abertura no calibre anelar)", "valor": "≤ 1/32 in (0,8 mm)", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#excentricidade"},
+    {"parametro": "Diâmetro do cubo", "valor": "+1 in (25,4 mm) / −0", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#cubo-diametro"},
+    {"parametro": "Comprimento do cubo", "valor": "± 1/8 in (3,2 mm) friso estreito / ± 1/4 in (6,4 mm) largo", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#cubo-comprimento"},
+    {"parametro": "Furo desbastado", "valor": "+1/16 in (1,6 mm) / −1/8 in (3,2 mm); quando há furo acabado, desbastado 1/4 in (6,5 mm) menor", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#furo"},
+    {"parametro": "Excentricidade furo × pista", "valor": "≤ 1/16 in (1,6 mm) TDIR; até 5 % das rodas até 3/32 in (2,4 mm)", "item": "Tabela 3, nota C", "cota": "esquemas/ferrovia-roda.svg#excentricidade"},
+    {"parametro": "Espessura do disco", "valor": "−0 (pode variar para mais)", "item": "Tabela 3", "cota": "esquemas/ferrovia-roda.svg#disco-espessura"},
+    {"parametro": "Esmerilhamento local de defeito", "valor": "profundidade ≤ 1/8 in (3,2 mm)", "item": "11.3", "cota": "esquemas/ferrovia-roda.svg#disco-espessura"}
+   ],
+   "figuras": ["esquemas/ferrovia-roda.svg"]
+  }
+ ]
+}

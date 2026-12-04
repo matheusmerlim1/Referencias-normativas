@@ -1,0 +1,47 @@
+{
+ "id": "ASTM-A607",
+ "titulo": "ASTM A607 (98) — Chapa e tira ARBL ao nióbio e/ou vanádio, laminadas a quente e a frio",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e composição",
+   "item": "1, 3–5, Tabelas 1 e 2, S1",
+   "texto": "Chapa e tira laminadas a quente e chapa laminada a frio de alta resistência e baixa liga (Nb e/ou V), em bobina ou cortada, onde resistência e economia de peso importam. Graus 45 a 70 (escoamento mínimo em ksi); classe 2 tem a mesma resistência da 1 com melhor soldabilidade e conformabilidade (C mais baixo). Sem classe indicada, fornece-se a 1. Resistência à corrosão atmosférica igual à do aço carbono; com cobre, o dobro. Em geral aço capeado ou semiacalmado (acalmado se pedido). Procedimento de solda adequado à química e ao serviço. Requisitos gerais pela A568 (chapa) e A749 (tira). Suplementar S1: tipo 1 Nb, 2 V, 3 Nb + V, 4 V + N.",
+   "valores": [
+    {"parametro": "C máx. classe 1 — grau 45 / 50 / 55 / 60 a 70 (corrida)", "valor": "0,22 / 0,23 / 0,25 / 0,26 %", "item": "Tabela 1"},
+    {"parametro": "C máx. classe 2 (corrida / produto)", "valor": "0,15 / 0,18 %", "item": "Tabela 1"},
+    {"parametro": "Mn máx. — graus 45–55 / 60–65 / 70", "valor": "1,35 / 1,50 / 1,65 %", "item": "Tabela 1"},
+    {"parametro": "P e S máx. (corrida)", "valor": "0,04 %", "item": "Tabela 1"},
+    {"parametro": "Nb mín. / V mín. (corrida)", "valor": "0,005 / 0,01 %", "item": "Tabela 1"},
+    {"parametro": "N máx. — graus 60 a 70 (classe 1 / classe 2)", "valor": "0,012 / 0,020 %", "item": "Tabela 1"},
+    {"parametro": "Cu mín. quando especificado", "valor": "0,20 % (produto 0,18 %)", "item": "Tabela 1, nota A"},
+    {"parametro": "Não especificados máx. — Cu e Ni / Cr / Mo", "valor": "0,20 / 0,15 / 0,06 %; soma ≤ 0,50 %", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Tração e retestes",
+   "item": "6.1, 9, Tabela 3",
+   "texto": "Dois ensaios por corrida ou lote de 45 t (um se menos). CP na espessura total, a meio caminho entre o centro e a borda, longitudinal; escoamento por offset 0,2 % ou extensão 0,5 % sob carga. Em bobina, o ensaio é na ponta; o resto da bobina deve ter ≥ 90 % dos mínimos. Reteste com um CP aleatório se o resultado ficar até 14 MPa abaixo da resistência, 7 MPa do escoamento ou 2 pontos do alongamento.",
+   "valores": [
+    {"parametro": "Classe 1 — grau 45 / 50 / 60 / 70 (resistência / escoamento)", "valor": "410/310 — 450/340 — 520/410 — 590/480 MPa", "item": "Tabela 3"},
+    {"parametro": "Classe 2 — grau 45 / 70", "valor": "380/310 — 550/480 MPa", "item": "Tabela 3"},
+    {"parametro": "Alongamento em 50 mm — laminado a quente acima de 2,46 mm, grau 45 / 70", "valor": "25 / 14 %", "item": "Tabela 3", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Alongamento — laminado a quente até 2,46 mm / laminado a frio, grau 45", "valor": "23 / 22 %", "item": "Tabela 3", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Diferença de espessura na corrida que exige ensaio na mais grossa e na mais fina", "valor": "≥ 0,050 in (1,27 mm)", "item": "6.1.2", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Dobramento, bordas e acabamento",
+   "item": "6.2, 7, X1",
+   "texto": "Laminado a quente sai com borda de laminação (decapado/jateado com borda cortada; borda cortada pode ser pedida); laminado a frio só com borda cortada. Laminado a quente bruto vai seco e o decapado/jateado oleado; laminado a frio oleado (seco não recomendado, risco de ferrugem) e com acabamento fosco, exposto (E) ou não exposto (U). Raios de dobramento são sugestões para dobras de 90° na oficina; material que não se comporte pode ser rejeitado após negociação.",
+   "valores": [
+    {"parametro": "Raio interno mín. sugerido a 90° — grau 45 / 50 / 55 (classe 1)", "valor": "1,5 t / 2 t / 2 t", "item": "Tabela X1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Idem — grau 60 / 65 / 70 (classe 1)", "valor": "2,5 t / 3 t / 3,5 t", "item": "Tabela X1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Idem — classe 2, grau 45 a 70", "valor": "1,5 t / 1,5 t / 2 t / 2 t / 2,5 t / 3 t", "item": "Tabela X1", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Ângulo de referência do dobramento", "valor": "90°", "item": "Tabela X1, nota 2", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  }
+ ]
+}

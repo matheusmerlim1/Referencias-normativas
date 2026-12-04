@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-A600",
+ "titulo": "ASTM A600 (92a, reaprovada 1999) — Aço ferramenta rápido",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e composição",
+   "item": "1, 3–6, Tabela 1, Anexo A1",
+   "texto": "Aços rápidos ao tungstênio (T1, T2, T4, T5, T6, T8, T15) e ao molibdênio (M1 a M62), mais os intermediários M50 e M52 (menos liga, serviço menos severo), em barras, forjados, chapas, tiras laminadas a quente e recozidas, ou barras/forjados acabados a frio e recozidos, para fabricar ferramentas. Tipos = designações AISI; M2, M3 e M10 subdivididos por faixa de C (e M3 por V). Fusão elétrica salvo outra indicação. Limites da Tabela 1 já incluem a tolerância de produto; Ni + Cu ≤ 0,75 %; S pode ir a 0,06–0,15 % para usinabilidade. Análise do comprador por cavacos furados a meia distância entre centro e superfície. O Anexo define o que é aço rápido: liga de Fe com C, Cr, V, Mo/W (e às vezes Co) balanceados para alta dureza, resistência ao desgaste e ao amolecimento pelo calor.",
+   "valores": [
+    {"parametro": "T1 — C / Cr / V / W", "valor": "0,65–0,80 / 3,75–4,50 / 0,90–1,30 / 17,25–18,75 %", "item": "Tabela 1"},
+    {"parametro": "T15 — C / V / W / Co", "valor": "1,50–1,60 / 4,50–5,25 / 11,75–13,00 / 4,75–5,25 %", "item": "Tabela 1"},
+    {"parametro": "M2 (C normal / alto) — C / V / W / Mo", "valor": "0,78–0,88 e 0,95–1,05 / 1,75–2,20 / 5,50–6,75 / 4,50–5,50 %", "item": "Tabela 1"},
+    {"parametro": "M42 — C / W / Mo / Co", "valor": "1,05–1,15 / 1,15–1,85 / 9,00–10,00 / 7,75–8,75 %", "item": "Tabela 1"},
+    {"parametro": "M50 — C / Cr / V / Mo", "valor": "0,78–0,88 / 3,75–4,50 / 0,80–1,25 / 3,90–4,75 %", "item": "Tabela 1"},
+    {"parametro": "Mínimo para aço rápido padrão / intermediário — C / Cr / V", "valor": "0,65 / 3,50 / 0,80 — 0,70 / 3,25 / 0,80 %", "item": "Tabela A1.1"},
+    {"parametro": "W + 1,8 Mo mín. — padrão / intermediário", "valor": "11,75 / 6,50 %", "item": "Tabela A1.1"},
+    {"parametro": "Liga total em equivalente W (Cr/3 + 6,2 V + W + 1,8 Mo) — Co < 5 % / ≥ 5 %", "valor": "22,50 e 21,00 (padrão) / 13,00 e 12,00 (intermediário)", "item": "Tabela A1.1"},
+    {"parametro": "Dureza mínima atingível (revenido ≥ 510 °C, grão Snyder-Graff ≥ 8)", "valor": "63 HRC padrão / 61 HRC intermediário", "item": "Tabela A1.1"}
+   ],
+   "figuras": ["esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Dureza recozida e resposta à têmpera",
+   "item": "7, Tabelas 2 e 3",
+   "texto": "Dureza recozida não pode passar a da Tabela 2 (valores maiores para material trefilado). Resposta à têmpera em amostras tratadas em dois fornos (pré-aquecimento e alta temperatura; banho de sal ou atmosfera controlada): pré-aquecimento 732–843 °C, austenitização pela Tabela 3 (≥ 5 min no sal; 5 a 15 min em atmosfera), têmpera em óleo ou sal (566–635 °C; 538–579 °C para M3, M4, M41–M48, M62, T15) e revenido duplo 2 + 2 h a 552 °C (M50/M52: 2 × 2 h a 538 °C; M41–M48, M62, T15: 3 × 2 h a 538 °C). Dureza = média de ≥ 5 leituras a meia distância centro–superfície, após retificar a camada afetada.",
+   "valores": [
+    {"parametro": "Dureza recozida máx. — M1, M2 (C normal), M10, M50, M52", "valor": "248 HB", "item": "Tabela 2"},
+    {"parametro": "Dureza recozida máx. — T1, T2, T8, M2 (C alto), M3, M4, M7", "valor": "255 HB", "item": "Tabela 2"},
+    {"parametro": "Dureza recozida máx. — M48 / T6", "valor": "311 / 302 HB", "item": "Tabela 2"},
+    {"parametro": "M2 (C normal) — austenitização sal / atmosfera; dureza mín.", "valor": "1216 / 1227 °C; 64 HRC", "item": "Tabela 3"},
+    {"parametro": "M2 (C alto), M7, M33 — dureza mín.", "valor": "65 HRC", "item": "Tabela 3"},
+    {"parametro": "Disco para resposta à têmpera", "valor": "espessura 1/4 in (6,4 mm), seção inteira ou a meio raio", "item": "7.2", "cota": "esquemas/asme-ii-forjado.svg#t"},
+    {"parametro": "CP longitudinal (redondo < 1/2 in, chapa, tira)", "valor": "comprimento ≥ 3 in (76,2 mm), com planos paralelos retificados", "item": "7.2", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg", "esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Macroestrutura, descarbonetação e tolerâncias",
+   "item": "8–11, Tabelas 4–22",
+   "texto": "Macroataque (A561) da seção inteira recozida sem porosidade excessiva, escória, inclusões, rechupe ou trincas, dentro dos níveis da Tabela 4. Descarbonetação em corte transversal (E3) a ≥ 100× (o texto extraído mostra \"203\"), dentro das Tabelas 5–8; drill rod, retificados, polidos e chatos/quadrados usinados sem carepa nem descarbonetação. Ovalização = diferença entre maior e menor leitura; falta de esquadro = o que é preciso remover da borda para esquadrá-la. Tolerâncias de redondos, forjados, chatos, quadrados, comprimentos de corte, drill rod e forjados (discos, anéis, blocos com sobremetal) nas Tabelas 8–22. Livre de carepa pesada, pites profundos, dobras, costuras, trincas.",
+   "valores": [
+    {"parametro": "Descarbonetação máx. por lado (redondo trefilado) — até 1/2 in / 1–2 in / 3–4 in", "valor": "0,33 / 0,96 / 1,78 mm", "item": "Tabela 5", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao", "nota": "Sobremetal recomendado antes do tratamento: 25 % acima da descarbonetação máxima."},
+    {"parametro": "Drill rod redondo — tolerância padrão / precisão, até 0,124 in", "valor": "± 0,008 / ± 0,005 mm", "item": "Tabela 16", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "Drill rod redondo — 0,500 a 1,500 in", "valor": "± 0,025 / ± 0,013 mm", "item": "Tabela 16", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#diametro"},
+    {"parametro": "Ovalização do drill rod", "valor": "≤ metade da tolerância total", "item": "Tabela 16, nota", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#ovalizacao"}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg", "esquemas/barra-laminada-secoes-tolerancias.svg"]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "ASTM-A579",
+ "titulo": "ASTM A579 (99) — Forjados de aço-liga de resistência superelevada",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e famílias",
+   "item": "1, 3–5, Tabelas 4 e 5",
+   "texto": "Forjados para peças estruturais muito solicitadas com escoamento acima de 965 MPa (offset 0,2 %); não servem quando a fluência limita o projeto. São 27 graus em famílias: temperados e revenidos (11, 12, 12a, 13, 21–23, 31–33), de têmpera ao ar (41), inox martensíticos (51–53), inox endurecíveis por precipitação nº 1, 2 e 3 (61–64), maraging (71–75) e diversos (81–84, bainíticos ou martensíticos). Requisitos gerais pela A788 (esta prevalece); pedido com desenho ou descrição do forjado. Descarte suficiente do lingote; forjar o mais perto possível da forma final. Condições de entrega: alívio de tensões, recozido, solubilizado, solubilizado e envelhecido, normalizado (e revenido) ou temperado e revenido; se o tratamento final for do comprador, o fornecedor faz tratamento de capacidade em amostra. Graus 61–84 admitem adição de Ca 0,06, B 0,003 e Zr 0,02 %.",
+   "valores": [
+    {"parametro": "Grau 23 — C / Ni (exemplo T&R)", "valor": "0,45–0,50 / 0,40–0,70 %", "item": "Tabela 4"},
+    {"parametro": "Maraging 71–73 — C máx. / Ni", "valor": "0,03 / 17,0–19,0 %", "item": "Tabela 4"},
+    {"parametro": "Maraging 74 e 75 — Ni / Cr", "valor": "11,5–12,5 / 4,75–5,25 %", "item": "Tabela 4"},
+    {"parametro": "Grau 81 / 83 — C / Ni", "valor": "0,24–0,30 e 0,42–0,47 / 7,0–9,0 e 7,0–8,5 %", "item": "Tabela 4"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg"]
+  },
+  {
+   "titulo": "Tração, impacto e capacidade de seção",
+   "item": "6, Tabelas 1–3",
+   "texto": "Tração obrigatória em todos; Charpy V à temperatura ambiente só para os graus com mínimo na Tabela 2 (CP de tamanho padrão; reduzido só com aprovação). Maior CP de tração possível, eixo paralelo à maior deformação (tangencial em discos recalcados); a meia distância entre centro e superfície (maciço) ou no meio da parede (furado). Bloco forjado à parte por acordo, da mesma corrida e com redução equivalente — atenção ao efeito de massa. Tabela 3: seção máxima em que cada classe de escoamento costuma ser atingida a 1/4 da espessura; ductilidade e impacto nessas profundidades não são garantidos. Acima de 1240 MPa normalmente é preciso fusão a vácuo.",
+   "valores": [
+    {"parametro": "Classe 965 MPa (T&R 13, 21–23, 12, 12a)", "valor": "resist. 1035 MPa; along. 13 %; estricção 40 %", "item": "Tabela 1"},
+    {"parametro": "Classe 1550 MPa (22, 23, 32, 33)", "valor": "1720 MPa; 6 %; 25 %", "item": "Tabela 1"},
+    {"parametro": "Ar (41) — 1380 / 1550 MPa", "valor": "1790 / 1930 MPa; 9 / 8 %; 30 / 25 %", "item": "Tabela 1"},
+    {"parametro": "Maraging 74 / 71 / 73", "valor": "1100 / 1380 / 1900 MPa esc.; 1170 / 1450 / 1930 MPa; 15 / 12 / 9 %", "item": "Tabela 1"},
+    {"parametro": "Charpy V mín. — grau 74 (1100 / 1240 MPa)", "valor": "81 / 68 J", "item": "Tabela 2"},
+    {"parametro": "Charpy V mín. — grau 21 (965 a 1380 MPa)", "valor": "47 / 41 / 27 / 20 J", "item": "Tabela 2"},
+    {"parametro": "Profundidade de referência da capacidade", "valor": "1/4 da espessura, na direção da maior deformação", "item": "Tabela 3, nota 1", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#quarto-espessura"},
+    {"parametro": "Seção máx. — grau 23 (965 a 1550 MPa) / grau 13", "valor": "8,0 in / 1,0 in", "item": "Tabela 3", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "Seção máx. — maraging 71–75 / grau 21", "valor": "12,0 in / 4,0–4,5 in", "item": "Tabela 3", "cota": "esquemas/asme-ii-forjado.svg#secao"}
+   ],
+   "figuras": ["esquemas/forjado-anel-pinhao-ensaios.svg", "esquemas/asme-ii-forjado.svg", "esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Número de ensaios, END e marcação",
+   "item": "6.5, 7–9",
+   "texto": "Número de ensaios pelo comprimento e peso no tratamento. Forjados sem trincas, dobras, rechupe e outras descontinuidades nocivas: partículas magnéticas (A275) nos ferromagnéticos, líquido penetrante (E165) nos não magnéticos e ultrassom (A388) em todos, salvo outra indicação. Reparo por solda só a critério do comprador. Marcação estampada (fabricante, corrida, série, norma e grau) ou por lápis elétrico/eletroerosão.",
+   "valores": [
+    {"parametro": "Até 2250 kg (exceto T&R) / acima", "valor": "1 tração por corrida e carga / 1 por forjado", "item": "6.5.1"},
+    {"parametro": "T&R até 2250 kg e até 3,7 m de comprimento", "valor": "1 tração por corrida e carga (forno contínuo: carga = até 8 h)", "item": "6.5.2.1", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#comprimento"},
+    {"parametro": "T&R com mais de 3,7 m", "valor": "1 tração em cada extremidade", "item": "6.5.2.3", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#comprimento"},
+    {"parametro": "T&R acima de 4500 kg", "valor": "2 trações a 180° entre si; se comprimento > 3 × Ø, uma em cada ponta, a 180°", "item": "6.5.2.4", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#angulo-ensaios"}
+   ],
+   "figuras": ["esquemas/forjado-anel-pinhao-ensaios.svg", "esquemas/forjado-matriz-fechada-tolerancias.svg"]
+  }
+ ]
+}

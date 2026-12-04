@@ -1,0 +1,45 @@
+{
+ "id": "ASTM-A485",
+ "titulo": "ASTM A485 (94) — Aço para rolamentos de alta temperabilidade",
+ "secoes": [
+  {
+   "titulo": "Escopo e composição",
+   "item": "1, 4–6, Tabela 1",
+   "texto": "Variações de alta temperabilidade do aço alto carbono de qualidade rolamento (tipo 52100 com mais Mn, Si, Cr ou Mo). Os graus da Tabela 1 são exemplos — outras composições podem ser combinadas. Análise de cada corrida (A751); análise de produto com variações da A29/A29M. Bitola e forma por acordo; tolerâncias de barras laminadas, recozidas ou acabadas a frio pela A29/A29M.",
+   "valores": [
+    {"parametro": "Grau 1 — C / Mn / Si / Cr", "valor": "0,90–1,05 / 0,95–1,25 / 0,45–0,75 / 0,90–1,20 %", "item": "Tabela 1"},
+    {"parametro": "Grau 2 — C / Mn / Si / Cr", "valor": "0,85–1,00 / 1,40–1,70 / 0,50–0,80 / 1,40–1,80 %", "item": "Tabela 1"},
+    {"parametro": "Grau 3 / 4 — C / Mn / Cr / Mo", "valor": "0,95–1,10 / 0,65–0,90 e 1,05–1,35 / 1,10–1,50 / 0,20–0,30 e 0,45–0,60 %", "item": "Tabela 1"},
+    {"parametro": "P e S máx. / Ni / Cu máx.", "valor": "0,025 / 0,25 / 0,35 %", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Limpeza: amostragem, macro e inclusões",
+   "item": "7, Tabela 2, S2, S4, S5",
+   "texto": "Seis amostras no mínimo, de tarugo laminado ou seção forjada: topo e base do primeiro, do meio e do último lingote (vazamento por cima), três lingotes de placas inicial/meio/final (por baixo) ou início/meio/fim da corrida com ao menos uma por veio (lingotamento contínuo). Macroataque em HCl + água 1:1 a quente, limite S2, R2, C2 da E381. Inclusões pela E45 método A (Placa III; Placa I acima de 2 1/2); conta o pior campo de cada tipo; 2/3 das amostras, ao menos uma por lingote, e a média não podem passar a Tabela 2.",
+   "valores": [
+    {"parametro": "Seção de amostragem", "valor": "tarugo 4 × 4 in (102 × 102 mm), outras por acordo", "item": "7.2", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#entre-faces"},
+    {"parametro": "Temperatura do macroataque", "valor": "71 a 82 °C", "item": "7.3", "nota": "A norma escreve \"60 to 180 °F (71 to 82 °C)\" — o °F inicial está errado (71 °C = 160 °F)."},
+    {"parametro": "CP de inclusões — tamanho / posição", "valor": "≈ 3/8 × 3/4 in (9,5 × 19,1 mm), a meio caminho entre centro e superfície, face longitudinal", "item": "7.4", "cota": "esquemas/metalografia-carbonetos-rolamento.svg#campo"},
+    {"parametro": "Inclusões máx. — fina / grossa", "valor": "A 2 1/2 / 1 1/2; B 2,0 / 1,0; C 1,0 / 1,0; D 1,5 / 1,0", "item": "Tabela 2", "nota": "Com S mínimo (S5) o tipo A sobe para 3,0 fina / 2,0 grossa; S continua ≤ 0,025 %."},
+    {"parametro": "SAM (S2) — tipo B / tipo D máx.", "valor": "15 / 10", "item": "S2.3"},
+    {"parametro": "Partículas magnéticas (S4) — média das 6 amostras", "valor": "≤ 200 mm/m² de comprimento de inclusões", "item": "S4.4", "cota": "esquemas/metalografia-carbonetos-rolamento.svg#campo", "nota": "Cada inclusão conta pelo meio da sua faixa (1/16–1/8 in → 3/32 in)."}
+   ],
+   "figuras": ["esquemas/metalografia-carbonetos-rolamento.svg"]
+  },
+  {
+   "titulo": "Grão, temperabilidade, descarbonetação e dureza",
+   "item": "8–11, Tabelas 3–5",
+   "texto": "Grão fino de fratura (≈ nº 8) ao temperar de até 843 °C. Temperabilidade Jominy (A255) em toda corrida, após normalizar e esferoidizar; valores J mínimos na Tabela 3 (texto extraído truncado: grau 1 ≈ 46 HRC e grau 3 ≈ 46 HRC em J10; grau 2 52 HRC em J20 e 32 em J28 — conferir). Sem segregação excessiva de carbonetos; recozido, estrutura toda esferoidizada.",
+   "valores": [
+    {"parametro": "Austenitização do Jominy", "valor": "≥ 30 min a 815 ± 4,5 °C", "item": "9.1", "cota": "esquemas/ensaio-jominy.svg#distancia-j"},
+    {"parametro": "Descarbonetação máx. por lado — barra laminada Ø > 1 a 2 in / > 4 a 5 in", "valor": "0,43 mm / 1,40 mm", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"},
+    {"parametro": "Idem — barra recozida laminada / tubo laminado (> 1 a 2 in)", "valor": "0,56 / 0,51 mm", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"},
+    {"parametro": "Idem — acabado a frio recozido, barra / tubo (> 1 a 2 in)", "valor": "0,43 / 0,36 mm", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"},
+    {"parametro": "Dureza máx. recozido — rolo laminado / barra e tubo laminados", "valor": "97 HRB / 217 HB", "item": "Tabela 5"},
+    {"parametro": "Dureza máx. — rolo estirado aliviado / estirado após recozer", "valor": "92 HRB / 260 HB", "item": "Tabela 5"}
+   ],
+   "figuras": ["esquemas/ensaio-jominy.svg", "esquemas/arame-mola-ensaios.svg"]
+  }
+ ]
+}

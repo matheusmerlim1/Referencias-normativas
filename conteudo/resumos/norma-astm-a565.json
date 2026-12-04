@@ -1,0 +1,45 @@
+{
+ "id": "ASTM-A565",
+ "titulo": "ASTM A565 (97) — Barras, forjados e tarugos de inox martensítico para alta temperatura",
+ "secoes": [
+  {
+   "titulo": "Escopo, condições e acabamento",
+   "item": "1, 4, 8",
+   "texto": "Barras laminadas a quente ou acabadas a frio, forjados e material para forjar em aço cromo martensítico, com propriedades obtidas por tratamento térmico. Requisitos gerais pela A484/A484M. Condições: A recozido; T tratado para usinagem; HT tratado para alta temperatura; H tratado. Blocos e tarugos costumam ser recozidos antes do embarque para evitar trinca térmica. Barras a quente: laminadas/forjadas com ou sem carepa, ou desbastadas no torno (redondas); a frio: trefiladas, retificadas sem centro ou polidas (redondas). Material para forjar com superfície esmerilhada, usinada ou decapada.",
+   "valores": [
+    {"parametro": "Temperatura de serviço (resistência)", "valor": "até 649 °C; só oxidação e baixa tensão até 788 °C", "item": "1.2"},
+    {"parametro": "Remoção de defeito no material para forjar", "valor": "até 1/16 in (1,59 mm) por polegada de espessura, máx. 3/4 in (19,05 mm); depressão com largura ≥ 4 × profundidade, concordada", "item": "4.2.3", "cota": "esquemas/asme-ii-forjado.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg", "esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Composição e tratamento térmico",
+   "item": "5, 6, Tabelas 1 e 2",
+   "texto": "Ferrita delta ≤ 5 % após o tratamento completo. Se a peça for endireitada, alívio de tensões cerca de 28 °C abaixo do último revenido. Têmpera ao ar ou em óleo conforme a seção (meio sintético pode substituir o óleo).",
+   "valores": [
+    {"parametro": "XM-32 (K64152) — C / Cr / Ni / Mo / V", "valor": "0,08–0,15 / 11,00–12,50 / 2,00–3,00 / 1,50–2,00 / 0,25–0,40 %", "item": "Tabela 1"},
+    {"parametro": "S41425 — C / Cr / Ni / Mo / N", "valor": "≤ 0,05 / 12,00–14,00 / 4,00–7,00 / 0,50–1,00 / 0,06–0,12 %", "item": "Tabela 1"},
+    {"parametro": "S41800 (615) — C / Cr / Ni / W", "valor": "0,15–0,20 / 12,00–14,00 / 1,80–2,20 / 2,50–3,50 %", "item": "Tabela 1"},
+    {"parametro": "S42200 (616) — C / Cr / Mo / V / W", "valor": "0,20–0,25 / 11,00–12,50 / 0,90–1,25 / 0,20–0,30 / 0,90–1,25 %", "item": "Tabela 1"},
+    {"parametro": "S42300 (619) — C / Mn / Cr / Mo", "valor": "0,27–0,32 / 0,95–1,35 / 11,00–12,00 / 2,50–3,00 %", "item": "Tabela 1"},
+    {"parametro": "Seção que pede têmpera em óleo", "valor": "≈ 3 in (76,2 mm) ou mais", "item": "Tabela 2, nota 2", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "S42200 / S42300 — HT", "valor": "1022–1050 °C, ar ou óleo; revenido ≥ 620 °C por ≥ 2 h (S42200 H: ≥ 677 °C)", "item": "Tabela 2"},
+    {"parametro": "S41800 — HT", "valor": "981–1008 °C, ar ou óleo; duplo revenido ≥ 620 °C, ≥ 2 h cada", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "7, Tabela 3",
+   "texto": "Material A ou T deve atingir as propriedades HT após o tratamento da Tabela 2; amostra do material para forjar tratada e aprovada equivale a cupom forjado. Escoamento por offset; Charpy V tipo A a 21–27 °C. Dureza na superfície só para controle — a tração governa. Para seções acima de cerca de 97 centímetros quadrados de área, recomenda-se acordo.",
+   "valores": [
+    {"parametro": "S41800 HT", "valor": "965 / 760 MPa; 15 %; estricção 45 %; 302–352 HB", "item": "Tabela 3"},
+    {"parametro": "S41425 HT", "valor": "825 / 655 MPa; 15 %; 45 %; 68 J; ≤ 321 HB", "item": "Tabela 3"},
+    {"parametro": "S42200 HT / H", "valor": "965 / 760 MPa, 13 %, 30 %, 11 J, 302–352 HB — 825 / 585 MPa, 17 % (forjado 15 %), 35 %, 241–285 HB", "item": "Tabela 3"},
+    {"parametro": "S42300 HT", "valor": "965 / 760 MPa; 8 %; 20 %; 11 J; 302–352 HB", "item": "Tabela 3"},
+    {"parametro": "XM-32 HT / S41041 HT", "valor": "1000 / 795 MPa, 15 %, 30 %, 41 J — 795 / 515 MPa, 15 %, 50 %, 27 J, ≤ 277 HB", "item": "Tabela 3"},
+    {"parametro": "Condição A / T (dureza máx.)", "valor": "248–311 HB / 285 HB conforme o grau", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/ensaio-charpy-izod.svg"]
+  }
+ ]
+}

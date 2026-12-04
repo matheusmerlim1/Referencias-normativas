@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-A521",
+ "titulo": "ASTM A521 (96) — Forjados de aço em matriz fechada para uso industrial geral",
+ "secoes": [
+  {
+   "titulo": "Classes, tratamentos e composição",
+   "item": "1, 3, 6–8, 11, 12",
+   "texto": "Forjados em matriz fechada, sem ou com tratamento térmico. Aço carbono: CA sem tratamento; CC, CC1 e CE recozidos ou normalizados (e revenidos); CF normalizado e revenido; CF1 duplo normalizado e revenido; CG temperado e revenido (com ou sem normalização prévia). Aço-liga: AA recozido ou normalizado; AB e AC normalizados e revenidos; AD a AH normalizados, temperados e revenidos. Após forjar e antes de tratar, resfriamento até transformação praticamente completa da austenita. Composição pela A576 (carbono) ou A322 (liga), ou faixas da A576/A29. Forjados sem defeitos de superfície, rebarbas, superaquecimento; fornos controlados para limitar carepa e descarbonetação. Análise de produto a meia distância entre centro e superfície (ou no meio da parede).",
+   "valores": [],
+   "figuras": ["esquemas/forjado-matriz-fechada-tolerancias.svg"]
+  },
+  {
+   "titulo": "Propriedades de tração",
+   "item": "13–16, Tabela 1",
+   "texto": "Valores caem com a espessura/Ø maciço ou a parede do furado. Escoamento por offset 0,2 % ou extensão total sob carga (0,5 % em AD e AE; 0,6 % em AF e AG; 0,7 % em AH). Ensaio após o tratamento final, um por corrida e carga de tratamento (CA só se pedido). CP de forjado extra ou de barra com redução e tratamento equivalentes, representando a maior seção (redução da barra de ensaio não maior que a do forjado). Eixo do CP a meia distância entre centro e superfície, paralelo ao maior fluxo. Até três retratamentos sem autorização; reteste se a fratura sair da metade central da base ou se a falha vier de defeito que não seja trinca ou floco.",
+   "valores": [
+    {"parametro": "CC — até 12 in (305 mm): resistência / escoamento / along. / estricção", "valor": "415 / 205 MPa / 25 / 36 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "CE — até 8 in (203 mm)", "valor": "520 / escoamento 37 ksi / 24 / 40 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-forjado.svg#secao", "nota": "A norma escreve 37 ksi (290 MPa) — conversão incoerente (37 ksi ≈ 255 MPa). Conferir."},
+    {"parametro": "CF — até 8 in", "valor": "550 / 275 MPa / 22 / 36 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "CG — maciço até 4 in (parede até 2 in)", "valor": "620 / 380 MPa / 20 / 39 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-forjado.svg#secao", "nota": "A faixa seguinte aparece como \"8 a 7 in\" — erro de impressão da norma (deve ser 4 a 7 in)."},
+    {"parametro": "AA — até 12 in", "valor": "550 / 345 MPa / 24 / 40 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "AB / AC — até 7 in (parede até 4 in)", "valor": "550 / 380 MPa / 26 / 52 % — 620 / 415 MPa / 22 / 44 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "AH — até 4 in / 7 a 10 in", "valor": "1175 / 965 MPa / 13 / 40 % — 1105 / 895 MPa / 11 / 35 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-forjado.svg#secao"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg"]
+  },
+  {
+   "titulo": "Acabamento, reparo e suplementares",
+   "item": "17, 20, 22, S1–S3",
+   "texto": "Entrega sem carepa (decapagem, granalha, areia etc.). Proibido reparo por solda; esmerilhar defeitos de superfície é permitido, salvo restrição. Rejeição comunicada em até 60 dias do recebimento das amostras. Suplementares: partículas magnéticas (método, áreas e aceitação pelo comprador), fibramento por macroataque de forjado seccionado, exame micrográfico no trecho não deformado do CP de tração.",
+   "valores": []
+  },
+  {
+   "titulo": "Tolerâncias de forjamento (Apêndice X1, informativo)",
+   "item": "X1, X2",
+   "texto": "Tolerâncias aplicadas a forjados de martelo e prensa, expressas em frações de polegada (múltiplos de 1/32 in, arredondando para cima). Desgaste da matriz: maior comprimento externo × fator da Tabela X1.2, somado como mais nas medidas externas e menos nas internas (metade por superfície). Fechamento: só mais, pela área projetada na linha de corte (Tabela X1.3). Desencontro e extensão de rebarba pela massa do forjado aparado (Tabelas X1.4 e X1.5). Retilineidade por classe de forma: A alongada, B plana fina (Tabela X1.7), C plana com saliência, D maciça (por acordo). Forjados de recalcadora (X2): comprimento só mais e tolerância de flange pelo Ø do flange.",
+   "valores": [
+    {"parametro": "Comprimento e largura (inclui Ø)", "valor": "± 0,003 in/in", "item": "X1.2.1.1", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#comprimento"},
+    {"parametro": "Extremidades a mais de 6 in (152 mm) da partição", "valor": "fechamento + 0,003 in/in de comprimento", "item": "X1.4.1.2", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#espessura"},
+    {"parametro": "Unidade do desencontro", "valor": "múltiplos de 1/64 in", "item": "X1.5.1.3", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#desencontro"},
+    {"parametro": "Retilineidade — forma A (alongada) / saliência da forma C", "valor": "0,003 in/in do maior comprimento", "item": "X1.7.5.1, X1.7.5.3", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#retilineidade"},
+    {"parametro": "Esmerilhado ou pite em superfície a usinar", "valor": "até 1/16 in (1,59 mm) da superfície acabada ou metade do sobremetal, o menor", "item": "X1.8.1.1", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#pite"},
+    {"parametro": "Esmerilhado ou pite em superfície bruta de forja", "valor": "até 1/2 da tolerância de fechamento", "item": "X1.8.1.2", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#pite"},
+    {"parametro": "Ângulo de saída", "valor": "+2° / −1°", "item": "X1.9.1.1", "cota": "esquemas/forjado-matriz-fechada-tolerancias.svg#saida"}
+   ],
+   "figuras": ["esquemas/forjado-matriz-fechada-tolerancias.svg"]
+  }
+ ]
+}

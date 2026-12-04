@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Forjado em matriz fechada — linha de partição, fechamento, desencontro, rebarba, ângulo de saída e sobremetal">
+<title>Forjado em matriz fechada — tolerâncias de comprimento, fechamento, desencontro, rebarba, saída e sobremetal (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .f{fill:#8c8c8c;fill-opacity:.15;stroke:#666;stroke-width:1.2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .k{fill:none;stroke:#b03a2e;stroke-width:1.6;stroke-dasharray:5 3}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:12px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Forjado em matriz fechada — o que cada tolerância mede</text>
+<text class="n b" x="40" y="60">seção pela linha de partição</text>
+<line class="c" x1="40" y1="200" x2="600" y2="200"/>
+<text class="n" x="520" y="194">linha de partição</text>
+<path class="s" d="M140,200 L156,120 L424,120 L440,200 Z"/>
+<path class="s" d="M150,200 L166,280 L434,280 L450,200 Z"/>
+<rect class="f" x="80" y="196" width="60" height="8"/><rect class="f" x="450" y="196" width="60" height="8"/>
+<path class="k" d="M176,130 L404,130 L418,200 L428,270 L178,270 L162,200 Z"/>
+<text class="n" x="250" y="160">peça acabada (usinada)</text>
+<g id="cota-comprimento" class="cota"><line class="e" x1="140" y1="200" x2="140" y2="92"/><line class="e" x1="440" y1="200" x2="440" y2="92"/><line class="d" x1="140" y1="98" x2="440" y2="98" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="290" y="90">comprimento / largura / Ø (paralelos à partição)</text></g>
+<g id="cota-espessura" class="cota"><line class="e" x1="424" y1="120" x2="520" y2="120"/><line class="e" x1="434" y1="280" x2="520" y2="280"/><line class="d" x1="514" y1="120" x2="514" y2="280" marker-start="url(#a)" marker-end="url(#a)"/><text x="522" y="240">espessura através da partição</text><text x="522" y="256">(tolerância de fechamento)</text></g>
+<g id="cota-desencontro" class="cota"><line class="e" x1="440" y1="200" x2="440" y2="320"/><line class="e" x1="450" y1="200" x2="450" y2="320"/><line class="d" x1="420" y1="314" x2="440" y2="314" marker-end="url(#a)"/><line class="d" x1="470" y1="314" x2="450" y2="314" marker-end="url(#a)"/><text x="462" y="340">desencontro entre metades</text></g>
+<g id="cota-rebarba" class="cota"><line class="d" x1="80" y1="220" x2="140" y2="220" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="80" y1="204" x2="80" y2="226"/><text x="40" y="244">extensão de rebarba</text></g>
+<g id="cota-saida" class="cota"><line class="h" x1="156" y1="120" x2="156" y2="200"/><path class="d" d="M156,150 A50,50 0 0 0 150,150"/><text x="30" y="140">ângulo de saída</text><line class="e" x1="140" y1="136" x2="153" y2="150"/></g>
+<g id="cota-sobremetal" class="cota"><line class="d" x1="300" y1="120" x2="300" y2="130" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="302" y1="126" x2="560" y2="150"/><text x="564" y="154">sobremetal para usinagem</text></g>
+<g id="cota-pite" class="cota"><path class="d" d="M240,280 Q250,272 260,280"/><line class="e" x1="252" y1="288" x2="252" y2="330"/><text x="60" y="350">esmerilhado / pite de carepa (profundidade)</text></g>
+<text class="n b" x="650" y="320">retilineidade (peça alongada)</text>
+<path class="s" d="M650,360 Q780,340 910,360 L910,378 Q780,358 650,378 Z"/>
+<g id="cota-retilineidade" class="cota"><line class="h" x1="650" y1="360" x2="910" y2="360"/><line class="d" x1="780" y1="360" x2="780" y2="350" marker-start="url(#a)" marker-end="url(#a)"/><text x="660" y="404">desvio por unidade do maior comprimento</text></g>
+<text class="n" x="20" y="432">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

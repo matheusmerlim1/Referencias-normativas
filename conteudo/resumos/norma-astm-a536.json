@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-A536",
+ "titulo": "ASTM A536 (84, reaprovada 1999) — Fundidos de ferro dúctil (nodular)",
+ "secoes": [
+  {
+   "titulo": "Graus e propriedades de tração",
+   "item": "1, 4, 5, 9, Tabelas 1 e 2",
+   "texto": "Ferro fundido com grafita essencialmente esferoidal (A644). Designação = resistência–escoamento–alongamento em ksi/%. A composição fica subordinada às propriedades (só por acordo). Não há relação quantitativa precisa entre propriedades em pontos da peça e no CP fundido à parte (Apêndice X1). Tratamento: 60-40-18 em geral exige recozimento ferritizante pleno; 100-70-03 e 120-90-02 pedem têmpera e revenido, normalização e revenido ou tratamento isotérmico; 65-45-12 e 80-55-06 podem sair brutos de fusão. Temperado para martensita e revenido pode ter fadiga bem menor que o bruto de mesma dureza. Escoamento por offset 0,2 %.",
+   "valores": [
+    {"parametro": "60-40-18 / 65-45-12", "valor": "414 / 276 MPa / 18 % — 448 / 310 MPa / 12 %", "item": "Tabela 1"},
+    {"parametro": "80-55-06", "valor": "552 / 379 MPa / 6 %", "item": "Tabela 1"},
+    {"parametro": "100-70-03 / 120-90-02", "valor": "689 / 483 MPa / 3 % — 827 / 621 MPa / 2 %", "item": "Tabela 1"},
+    {"parametro": "Aplicações especiais (tubos, conexões) — 60-42-10 / 70-50-05 / 80-60-03", "valor": "415/290/10 — 485/345/5 — 555/415/3 (MPa/MPa/%)", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Blocos de ensaio e corpos de prova",
+   "item": "6, 10, 11, Figs. 1–6",
+   "texto": "Blocos fundidos à parte — quilha (Fig. 1), Y (Fig. 2) ou quilha modificada (Fig. 3, substitui o Y ou a quilha de 1 in) — em molde aberto de areia de macho, deixados no molde até escurecer, da mesma panela ou corrida e com o mesmo tratamento das peças. Se o ferro é nodularizado/inoculado no molde, valem blocos com química e resfriamento equivalentes ou CPs tirados da peça (posição no desenho). O tamanho do bloco (taxa de resfriamento) é escolha do comprador; se omisso, do fabricante. Número de ensaios definido pelo fabricante salvo acordo. CP com defeito óbvio é substituído.",
+   "valores": [
+    {"parametro": "Bloco Y — perna A por espessura da peça", "valor": "1/2 in (13 mm) p/ < 1/2 in; 1 in (25 mm) p/ 1/2–1 1/2 in; 3 in (75 mm) p/ ≥ 1 1/2 in", "item": "Fig. 2", "cota": "esquemas/fundido-bloco-y-quilha.svg#espessura"},
+    {"parametro": "Bloco Y — comprimento E / quilha — comprimento", "valor": "≈ 7 in (175 mm) / 6 in (152 mm)", "item": "Figs. 1 e 2", "cota": "esquemas/fundido-bloco-y-quilha.svg#comprimento"},
+    {"parametro": "Parede mín. de areia do molde", "valor": "1 1/2 in (38 mm) nos blocos de 1/2 e 1 in; 3 in (75 mm) no de 3 in", "item": "6.1", "cota": "esquemas/fundido-bloco-y-quilha.svg#areia"},
+    {"parametro": "CP padrão — base / Ø", "valor": "2 in (50 mm) / 0,500 in (12,7 mm); pontas 0,08–0,13 mm maiores que o centro", "item": "11.1, Fig. 5", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo", "nota": "Com bloco Y de 1/2 in usa-se CP reduzido (Fig. 6)."}
+   ],
+   "figuras": ["esquemas/fundido-bloco-y-quilha.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Escolha do bloco Y e requisitos especiais",
+   "item": "7, 8, 13, X2, Tabela X2.1",
+   "texto": "Requisitos especiais (dureza, composição, microestrutura, estanqueidade, radiografia, partículas magnéticas, dimensões, acabamento) só se pedidos. Peças lisas e marcadas com nº da peça ou modelo em relevo quando couber. Para escolher o bloco, a Tabela X2.1 dá formas de resfriamento equivalente — escolha o que se aproxima da seção controladora da peça.",
+   "valores": [
+    {"parametro": "Bloco Y de 1/2 in ≈", "valor": "placa infinita de 12,7 mm, redondo Ø 30,5 mm ou cubo de 44,4 mm", "item": "Tabela X2.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#secao-controladora"},
+    {"parametro": "Bloco Y de 1 in ≈", "valor": "placa de 22,9 mm, redondo Ø 44,4 mm ou cubo de 69,8 mm", "item": "Tabela X2.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#secao-controladora"},
+    {"parametro": "Bloco Y de 3 in ≈", "valor": "placa de 40,6 mm, redondo Ø 78,7 mm ou cubo de 121,9 mm", "item": "Tabela X2.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#secao-controladora"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-barra-ensaio.svg"]
+  }
+ ]
+}

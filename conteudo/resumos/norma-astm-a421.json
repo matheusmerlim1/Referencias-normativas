@@ -1,0 +1,56 @@
+{
+ "id": "ASTM-A421",
+ "titulo": "ASTM A421/A421M (98a) — Fio de aço aliviado de tensões, sem revestimento, para concreto protendido",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e fabricação",
+   "item": "1, 4, 7",
+   "texto": "Fio redondo de aço alto carbono, trefilado a frio e depois aliviado por tratamento térmico contínuo, para protensão. Tipo BA: ancoragem por cabeça (botão) conformada a frio na ponta. Tipo WA: ancoragem por cunha, sem deformar a ponta. O suplemento I trata do fio de baixa relaxação. Sem emendas nem soldas no fio acabado, sem dobras, sem óleo/graxa; ferrugem leve sem pite visível e cores de revenido são aceitas. No tipo BA, trinca na cabeça não reprova se a ancoragem atinge a resistência mínima.",
+   "valores": [
+    {"parametro": "Ø interno mín. do rolo", "valor": "1219 mm (48 in), um só comprimento contínuo", "item": "7.4", "cota": "esquemas/arame-rolo-cast.svg#rolo-interno"},
+    {"parametro": "Cast — corda da amostra / flecha máx. no centro", "valor": "1524 mm (60 in) / 76 mm (3 in)", "item": "7.1", "cota": "esquemas/arame-rolo-cast.svg#flecha", "nota": "Equivale a um arco de círculo com Ø ≥ 7,6 m (25 ft)."},
+    {"parametro": "P / S máx.", "valor": "0,040 / 0,050 %", "item": "8.2", "nota": "Composição a critério do fabricante; na análise de produto, tolerância de 0,008 %."}
+   ],
+   "figuras": ["esquemas/arame-rolo-cast.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "5, Tabelas 1 e 2",
+   "texto": "Tração conforme A370 (Anexo A4). Escoamento medido pela extensão de 1 % sob carga: aplica-se a tensão inicial da Tabela 2, monta-se o extensômetro ajustado em 0,001 mm/mm e carrega-se até 1 % de extensão. O alongamento total sob carga também é lido com extensômetro instalado após a tensão inicial; ruptura fora da base pode dar valor não representativo (se faltar alongamento, refaz-se).",
+   "valores": [
+    {"parametro": "Resistência mín. — Ø 4,88 mm (só WA)", "valor": "1725 MPa (250 000 psi)", "item": "Tabela 1"},
+    {"parametro": "Resistência mín. — Ø 4,98 mm (BA / WA)", "valor": "1655 / 1725 MPa", "item": "Tabela 1"},
+    {"parametro": "Resistência mín. — Ø 6,35 mm (BA e WA)", "valor": "1655 MPa (240 000 psi)", "item": "Tabela 1"},
+    {"parametro": "Resistência mín. — Ø 7,01 mm (BA e WA)", "valor": "1620 MPa (235 000 psi)", "item": "Tabela 1"},
+    {"parametro": "Escoamento mín. (extensão de 1 %)", "valor": "85 % da resistência mínima especificada", "item": "5.2.1"},
+    {"parametro": "Tensão inicial para montar o extensômetro", "valor": "200 MPa (29 000 psi)", "item": "Tabela 2"},
+    {"parametro": "Tensão mín. a 1 % — Ø 6,35 mm / 7,01 mm", "valor": "1407 / 1377 MPa", "item": "Tabela 2"},
+    {"parametro": "Menor divisão do extensômetro", "valor": "0,0001 mm/mm", "item": "5.2.2"},
+    {"parametro": "Alongamento total sob carga mín.", "valor": "4,0 % em base de 250 mm (10 in)", "item": "5.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Diâmetro, amostragem e marcação",
+   "item": "6, 9, 13",
+   "texto": "Diâmetros usuais os da Tabela 1. Um CP a cada 10 rolos (ou fração) do lote — lote = rolos de mesmo Ø de uma mesma liberação de embarque — para tração, escoamento, alongamento, dimensão e cast. Etiqueta em cada feixe com Ø, especificação, corrida e fabricante.",
+   "valores": [
+    {"parametro": "Tolerância do Ø", "valor": "± 0,05 mm (0,002 in)", "item": "6.2", "cota": "esquemas/arame-rolo-cast.svg#d"},
+    {"parametro": "Ovalização máx.", "valor": "0,05 mm (0,002 in)", "item": "6.3", "cota": "esquemas/arame-rolo-cast.svg#ovalizacao"}
+   ],
+   "figuras": ["esquemas/arame-rolo-cast.svg"]
+  },
+  {
+   "titulo": "Suplemento I — fio de baixa relaxação",
+   "item": "S1–S6",
+   "texto": "Ensaio de relaxação pela E328, sem carregamento prévio, carga aplicada de modo uniforme e base mantida constante; leituras a partir de 1 min após a carga total. Duração de 1000 h ou período menor extrapolado se registros mostrarem equivalência. Sem sobrecarga na aplicação.",
+   "valores": [
+    {"parametro": "Relaxação máx. em 1000 h — carga inicial 70 % / 80 % da resistência mín.", "valor": "2,5 % / 3,5 %", "item": "S4.1"},
+    {"parametro": "Escoamento mín. (baixa relaxação)", "valor": "90 % da resistência mínima", "item": "S5.1"},
+    {"parametro": "Temperatura do ensaio", "valor": "20 ± 2 °C", "item": "S6.2"},
+    {"parametro": "Tempo de aplicação da carga inicial", "valor": "3 a 5 min", "item": "S6.4"},
+    {"parametro": "Base de medida mín. no ensaio de relaxação", "valor": "60 × Ø nominal", "item": "S6.7", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ]
+  }
+ ]
+}
