@@ -329,7 +329,10 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    NBR 7501 −150 °C (sinal perdido); NR-30-A2 "2,40 m (dois metros e sessenta)" erro da norma. Detalhe = nota de cada valor.
    SSPC IMPORTADO (30/nov, 645f23b): 170 normas (PDFs escaneados → OCR local; texto em 2 colunas intercalado) em docs_sspc.py.
    >>> RETOMAR AQUI: resumos SSPC, 1 agente por vez — S1 FEITO (33, +18 SVG sspc-*; erros da norma anotados em SP-8, AB-1, GUIDE-9, TU-2, SP-COM), S2 FEITO (37, +4 SVG; lido por palavras-chave → itens às vezes genéricos; erros de conversão nas Paints 26/29/32/33), S3 FEITO (45, +3 SVG sspc-ps-sistema-demaos, casco-navio, metalizacao; divergências PS-COM × PS anotadas),
-   S4 FEITO (55 gpp, +13 SVG; conferir 27.1 exemplo MACT 20 000 gal × 10 t, 27.2 linha do cromo D007 ilegível; erro da norma 27.1 4,3 lb/gal ≠ 620 g/L) → SSPC COMPLETO 170/170. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
+   S4 FEITO (55 gpp, +13 SVG; conferir 27.1 exemplo MACT 20 000 gal × 10 t, 27.2 linha do cromo D007 ilegível; erro da norma 27.1 4,3 lb/gal ≠ 620 g/L) → SSPC COMPLETO 170/170.
+   ASME RESTANTE IMPORTADO (04/dez): 39 normas em ferramentas/docs_asme_acervo.py (A112 hidrossanitário 29 com OCR, B31.1-2012,
+   B16.3, B16.39, B36.19M, SA-278, PTC 22/46, 3977-1, 3287, V&V 10); descartes (BPVC 2013 = edições mais novas não trocadas,
+   B36.10M-2004 idem, partes avulsas do IX) em EXCLUIDOS. >>> FALTA: resumos dessas 39 (lote M1), 1 agente. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
    (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
    depois resumos por lote, 1 agente por vez.
    Commit + push ao fim de cada lote (só caminhos próprios).
