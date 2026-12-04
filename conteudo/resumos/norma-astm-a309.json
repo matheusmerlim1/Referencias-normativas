@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A309",
+ "titulo": "ASTM A309 (94a) — Massa e composição do revestimento de chapa terne pelo ensaio de três pontos",
+ "secoes": [
+  {
+   "titulo": "Escopo e procedimentos",
+   "item": "1, 3",
+   "texto": "Determina a massa do revestimento terne (liga chumbo-estanho) e, se pedido, o teor de estanho e chumbo, em CPs tirados pelo ensaio de três pontos da A308. Cinco procedimentos de remoção: A — ácido sulfúrico quente (permite analisar Sn e Pb, mas dá Sn alto); B — eletrolítico em NaOH; C — nitrato de prata; D — HCl com tricloreto de antimônio; E — ácido bromídrico-bromo (preferido para o teor de Sn; chapa com pré-niquelação eletrolítica exige remoção em dois estágios). O terne dá estampabilidade, soldabilidade e resistência à corrosão.",
+   "valores": [
+
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Corpos de prova",
+   "item": "6",
+   "texto": "Três CPs (borda, centro, borda) conforme a A308. Com a área padrão, a perda em gramas é numericamente a massa em oz/ft²; para outras áreas, aplicar fator de correção. Material mais estreito que o quadrado padrão: ajustar o comprimento para manter a área. Limpar com nafta/álcool e secar.",
+   "valores": [
+    {"parametro": "CP — quadrado", "valor": "2,25 ± 0,01 in (57,15 ± 0,25 mm)", "item": "6.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#lado"},
+    {"parametro": "CP — disco", "valor": "Ø 2,54 ± 0,01 in (64,52 ± 0,25 mm)", "item": "6.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#disco"},
+    {"parametro": "Área padrão", "valor": "5,08 in² (3277 mm²)", "item": "6.2", "nota": "A A90/A428 associam 3330 mm² ao CP métrico de 57,7 mm; 5,08 in² equivale a 3277 mm²."},
+    {"parametro": "Área mínima recomendada (CP menor)", "valor": "3 in² (2000 mm²)", "item": "6.2"},
+    {"parametro": "Posição dos CPs", "valor": "três pontos: borda – centro – borda", "item": "1, 6.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#faixa-amostrada"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Remoção e análise",
+   "item": "8, 13, 15, 17, 22",
+   "texto": "Pesar cada CP a 0,001 g, remover o revestimento e repesar. A perda de massa inclui ferro dissolvido do substrato: nos procedimentos A e E o ferro é titulado (dicromato) e descontado. Sn por iodato (A) ou absorção atômica (E); Pb por gravimetria como sulfato (A).",
+   "valores": [
+    {"parametro": "Pesagem", "valor": "0,001 g", "item": "8.1"},
+    {"parametro": "Proc. A — H2SO4 concentrado", "valor": "60 mL a ≥ 250 °C, imersão ≈ 1 1/2 min (repetir se preciso)", "item": "8.1, Nota 3"},
+    {"parametro": "Proc. B — anódico em NaOH 100 g/L", "valor": "77 a 88 °C, 10 a 12 min, 4 A; inverter corrente 5 a 15 s", "item": "13.1"},
+    {"parametro": "Proc. C — AgNO3", "valor": "200 g/L, 200 mL, a frio", "item": "14.1, 15.1"},
+    {"parametro": "Proc. D — SbCl3 em HCl", "valor": "≈ 40 g/L, a frio", "item": "16.1, 17.1"},
+    {"parametro": "Proc. E — HBr + Br2", "valor": "9 : 1 em volume; 40 mL; ≈ 30 s esfregando", "item": "20.3, 22.1"},
+    {"parametro": "Massa do revestimento", "valor": "perda de massa − Fe dissolvido (CP de 5,08 in²)", "item": "10.1, 24.1"},
+    {"parametro": "Teor de Sn (proc. A)", "valor": "Sn/(Sn + Pb) × 100; Pb = 100 − Sn", "item": "10.2, 10.3"},
+    {"parametro": "Concordância (proc. D)", "valor": "em geral até 0,01 oz/ft² entre réplicas e laboratórios", "item": "18.1"},
+    {"parametro": "Erro do teor de Sn (proc. E)", "valor": "≈ 0,2 a 0,3 % de Sn", "item": "25.1"}
+   ]
+  },
+  {
+   "titulo": "Cuidados",
+   "item": "5, 21",
+   "texto": "Ácido sulfúrico quente exige protetor facial. Bromo é muito agressivo: manusear em capela, luvas de borracha, lavar a pele imediatamente; neutralizar resíduos com tiossulfato de sódio 10 %. Ácido perclórico conforme E50. Acetileno 'purificado' (sem acetona) ataca mangueiras de PVC.",
+   "valores": [
+
+   ]
+  }
+ ]
+}

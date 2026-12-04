@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-G93",
+ "titulo": "ASTM G93 (96) — Métodos de limpeza e níveis de limpeza para materiais e equipamentos em ambientes enriquecidos com oxigênio",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 3, 4",
+   "texto": "Prática para escolher, obter e verificar a limpeza de componentes e sistemas de oxigênio. Desestimula solventes clorofluorcarbonados. Propõe faixas práticas de limpeza, sem detalhar todos os casos que exigem mais ou permitem menos. Contaminantes (sólidos ou fluidos) divididos em orgânicos, inorgânicos e particulados; limpeza e contaminação são grandezas inversas. Particulado = sólido finamente dividido, em geral contado por faixa de tamanho em micrômetros (F312, ARP 598).",
+   "valores": [
+    {"parametro": "Fibra — comprimento", "valor": "≥ 100 µm", "item": "3.2.5", "cota": "esquemas/oxigenio-limpeza-inspecao.svg#fibra-comprimento", "nota": "A norma imprime '100 mm' — quase certamente µm (fibra como particulado)."},
+    {"parametro": "Fibra — relação comprimento/largura", "valor": "≥ 10:1", "item": "3.2.5", "cota": "esquemas/oxigenio-limpeza-inspecao.svg#fibra-largura"}
+   ],
+   "figuras": ["esquemas/oxigenio-limpeza-inspecao.svg"]
+  },
+  {
+   "titulo": "Por que limpar e cuidados gerais",
+   "item": "5, 6",
+   "texto": "Contaminação pode inflamar o próprio contaminante ou o componente (impacto de partículas, impacto mecânico ou pneumático — ver G63) e compromete a pureza do produto. Produtos fabricados (válvulas, reguladores, bombas) de preferência limpos pelo fabricante antes da montagem final, embalados em material compatível com O₂; o comprador que limpa desmonta seguindo o fabricante. Jato, tamboreamento, esmeril e escova são agressivos para peças usinadas (danificam vedações, encruam); químicos ácidos e cáusticos têm de ser neutralizados (corrosão, fragilização, fresta em soldas); solventes atacam plásticos e elastômeros. Lubrificantes compatíveis com O₂ pela G63. Ambiente limpo, sem esmerilhamento, solda ou lixamento por perto; às vezes sala limpa de fluxo laminar (FED-STD-209).",
+   "valores": [
+
+   ],
+   "figuras": ["esquemas/oxigenio-limpeza-inspecao.svg"]
+  },
+  {
+   "titulo": "Métodos e etapas de limpeza",
+   "item": "7–9",
+   "texto": "Escolha conforme contaminante, material e revestimento, estado inicial, limpeza final exigida, resíduos e descarte, custo, efeito na peça e geometria. Mecânicos: jato (pode induzir compressão residual), escova ou esmeril (escova de aço carbono nunca em alumínio, cobre ou inox), tamboreamento, esfregaço/spray/imersão, aspiração e sopro com ar seco sem óleo ou N₂ (não tiram óxido nem graxa), pig em dutos longos (trem de pigs com bolsões de solução) e ultrassom. Aquosos: água quente, vapor, cáustico/detergente, semiaquosos (enxaguar sem deixar secar); solventes (inibidos para alumínio). Purgar entre operações. Etapas: pré-limpeza (grosseiros), intermediária e final (protegida contra recontaminação, com secagem, purga e embalagem).",
+   "valores": [
+    {"parametro": "Temperatura de soluções cáusticas", "valor": "até 180 °F (82,2 °C)", "item": "8.3.4"},
+    {"parametro": "Ponto de orvalho de sistema 'seco'", "valor": "0 °F (−18 °C) a −70 °F (−57 °C); usual −40 °F (−40 °C)", "item": "8.3.4.4.4"},
+    {"parametro": "Pig em duto longo", "valor": "pistão com vedações empurrado por gás (N₂), com raspadores/escovas", "item": "8.2.6", "cota": "esquemas/pig-espuma-mandril-lancador.svg#vedador-diametro"}
+   ],
+   "figuras": ["esquemas/oxigenio-limpeza-inspecao.svg", "esquemas/pig-espuma-mandril-lancador.svg"]
+  },
+  {
+   "titulo": "Níveis de limpeza sugeridos",
+   "item": "10, Tabela 2",
+   "texto": "Limpeza escrupulosa é a medida de segurança contra incêndio mais básica em sistemas de oxigênio. Películas de óleo pesam mais que sólidos (inflamam mais fácil, migram, vaporizam). Especificações históricas de película de óleo vão de 0,013 a 100 mg/ft² (0,14 a 1080 mg/m²); os extremos já não são usados. Com os métodos atuais é realista chegar a poucos mg/ft² e, em geral, < 1 mg/ft². Acima do limite superior só com análise de severidade e da natureza do contaminante, sobretudo havendo compressão rápida do oxigênio. Para partículas, limpeza da película e proteção imediata em geral bastam; atenção a regiões onde partículas se acumulam ou batem.",
+   "valores": [
+    {"parametro": "Meta conservadora (óleo/graxa não aprovados)", "valor": "≈ 1–5 mg/ft² (11–55 mg/m²) ou menos", "item": "10.3.1", "cota": "esquemas/oxigenio-limpeza-inspecao.svg#pelicula"},
+    {"parametro": "Meta limite superior", "valor": "até ≈ 20 mg/ft² (220 mg/m²) — sistemas sem pressurização rápida ou peças pequenas difíceis", "item": "10.3.2", "cota": "esquemas/oxigenio-limpeza-inspecao.svg#pelicula"},
+    {"parametro": "Ignição por compressão rápida observada", "valor": "≈ 6 mg/ft² (65 mg/m²)", "item": "10.1.2.2", "cota": "esquemas/oxigenio-limpeza-inspecao.svg#pelicula"},
+    {"parametro": "Recheio estruturado de coluna de destilação (CGA)", "valor": "50 a 100 mg/m² (4,6 a 9,3 mg/ft²)", "item": "10.1.2.2", "cota": "esquemas/oxigenio-limpeza-inspecao.svg#pelicula"}
+   ],
+   "figuras": ["esquemas/oxigenio-limpeza-inspecao.svg"]
+  },
+  {
+   "titulo": "Inspeção",
+   "item": "11, Tabela 1",
+   "texto": "Métodos simples não são quantitativos e só pegam exceções grosseiras (peça não limpa ou recontaminada); os complexos são quantitativos mas muitas vezes inviáveis peça a peça, e a limpeza passa a ser inferida pelo procedimento. Tipo I (passa/não passa): luz branca, luz ultravioleta (muitos óleos fluorescem; fiapos soltos removidos e manchas → relimpar tudo), esfregaço com papel ou pano branco sem fiapos, quebra do filme d'água (gotas indicam óleo) e extração por gás. Tipo II (quantitativa): solvente filtrado em membrana (partículas), resíduo não volátil, resistividade da água de enxágue com limpadores iônicos.",
+   "valores": [
+    {"parametro": "Ensaio de quebra do filme d'água", "valor": "camada contínua por ≥ 5 s", "item": "11.4.1.4", "cota": "esquemas/oxigenio-limpeza-inspecao.svg#camada-agua"}
+   ],
+   "figuras": ["esquemas/oxigenio-limpeza-inspecao.svg"]
+  }
+ ]
+}

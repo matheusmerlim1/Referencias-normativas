@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-A385",
+ "titulo": "ASTM A385 (98) — Boas práticas para obter galvanização a quente de alta qualidade",
+ "secoes": [
+  {
+   "titulo": "Escolha do aço e conjuntos mistos",
+   "item": "3, 4",
+   "texto": "O zinco reage com o aço formando camadas de liga Fe-Zn (gama, delta, zeta) cobertas por zinco puro (eta). Teores altos de alguns elementos aceleram a liga zeta e quase eliminam a eta: camada cinza fosca ou manchada, talvez mais frágil e com mancha avermelhada precoce (que não indica corrosão do aço). A proteção contra corrosão é praticamente a mesma. Peças de aços ou superfícies diferentes (enferrujada, usinada, fundida, laminada a quente/frio) ficam com aparência desigual — jatear o conjunto inteiro ajuda.",
+   "valores": [
+    {"parametro": "Teores que alteram a camada", "valor": "C > ≈ 0,25 %; P > 0,05 %; Mn > ≈ 1,3 %; Si > 0,05 % (efeito forte)", "item": "3.2"}
+   ],
+   "figuras": ["esquemas/sspc-galvanizacao-projeto-imersao.svg"]
+  },
+  {
+   "titulo": "Sobreposições, fluxo de solda e marcação",
+   "item": "5, 7, 12",
+   "texto": "Superfícies sobrepostas sem todas as bordas seladas são indesejáveis: fresta estreita não é molhada pelo zinco e o sal de limpeza retido mancha depois. Se a sobreposição selada for grande, o ar/umidade presos geram pressão perigosa: fazer furo de respiro. Escória de solda não sai na decapagem — remover por jato ou agulheiro; eletrodo de composição próxima ao metal base (rico em Si dá camada grossa e escura). Tinta não sai na decapagem: identificar com solda, plaqueta estampada presa com arame ou estampagem direta.",
+   "valores": [
+    {"parametro": "Fresta que o zinco não molha", "valor": "< 3/32 in (2,38 mm)", "item": "5.2", "cota": "esquemas/galvanizacao-reparo-projeto.svg#fresta"},
+    {"parametro": "Temperatura nominal do banho", "valor": "850 °F (454 °C)", "item": "5.3"},
+    {"parametro": "Furo de respiro em sobreposição selada", "valor": "Ø ≥ 3/8 in (9,53 mm)", "item": "5.3", "cota": "esquemas/galvanizacao-reparo-projeto.svg#respiro"},
+    {"parametro": "Plaqueta de identificação", "valor": "≥ bitola nº 12 (0,105 in; 2,69 mm)", "item": "12.2", "cota": "esquemas/galvanizacao-reparo-projeto.svg#plaqueta-espessura"},
+    {"parametro": "Arame de fixação da plaqueta", "valor": "bitola nº 9 (0,148 in; 3,76 mm)", "item": "12.2", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "Caracteres estampados — altura / profundidade mín.", "valor": "1/2 in (12,7 mm) / 1/32 in (0,79 mm)", "item": "12.2", "cota": "esquemas/galvanizacao-reparo-projeto.svg#caractere-altura"},
+    {"parametro": "Profundidade da estampagem", "valor": "≥ 1/32 in (0,79 mm)", "item": "12.2", "cota": "esquemas/galvanizacao-reparo-projeto.svg#caractere-profundidade"}
+   ],
+   "figuras": ["esquemas/galvanizacao-reparo-projeto.svg", "esquemas/sspc-galvanizacao-projeto-imersao.svg", "esquemas/asme-ii-arame-diametro.svg"]
+  },
+  {
+   "titulo": "Escoamento de soluções e zinco (respiros e drenos)",
+   "item": "10, Figs. 4 a 11",
+   "texto": "Todo conjunto precisa de furos de respiro e dreno para nenhum ar ficar preso na imersão e todo zinco escorrer na saída. Em perfis laminados, recortar os cantos de enrijecedores, nervuras e travamentos. Corrimão e tubulação fechada: abertura interna total e furo externo em cada interseção. Estruturas tubulares: abrir totalmente sempre que possível; senão, abertura mínima em % da seção. Caixões: furo e cantos cortados nas chapas de topo e diafragmas, rentes por dentro.",
+   "valores": [
+    {"parametro": "Área mínima do recorte de canto", "valor": "0,3 in² (1,9 cm²)", "item": "10.2", "cota": "esquemas/galvanizacao-reparo-projeto.svg#recorte"},
+    {"parametro": "Furo externo em interseção de corrimão", "valor": "Ø ≥ 3/8 in (9,5 mm)", "item": "10.3", "cota": "esquemas/sspc-galvanizacao-projeto-imersao.svg#furo-respiro"},
+    {"parametro": "Abertura em tubular sem abertura total", "valor": "≥ 25 a 30 % da seção (maior % em seções pequenas)", "item": "10.4"},
+    {"parametro": "Caixão — abertura (furo + cantos) por H + W", "valor": "≥ 24 in: 25 %; 16–24 in: 30 %; 8–16 in: 40 %; < 8 in: totalmente aberto", "item": "Fig. 8", "cota": "esquemas/galvanizacao-reparo-projeto.svg#caixao-H"},
+    {"parametro": "Caixão H+W = 48 / 36 / 24 / 12 in — furo A", "valor": "8 / 6 / 5 / 3 in (203 / 152 / 127 / 76 mm)", "item": "Fig. 8", "cota": "esquemas/galvanizacao-reparo-projeto.svg#furo-A"},
+    {"parametro": "Caixão H+W = 48 / 36 / 24 / 12 in — canto B", "valor": "6 / 5 / 3 / 2 in (152 / 127 / 76 / 51 mm)", "item": "Fig. 8", "cota": "esquemas/galvanizacao-reparo-projeto.svg#canto-B"},
+    {"parametro": "Espaçamento mín. de diafragmas internos", "valor": "36 in (914 mm)", "item": "Fig. 8"}
+   ],
+   "figuras": ["esquemas/galvanizacao-reparo-projeto.svg", "esquemas/sspc-galvanizacao-projeto-imersao.svg"]
+  },
+  {
+   "titulo": "Peças móveis e roscas",
+   "item": "11, 13",
+   "texto": "Peças móveis (alças, manilhas, eixos) precisam de folga radial para girar depois de galvanizadas; de preferência galvanizar separado e montar depois (pode ser preciso reaquecer, o que mancha o zinco). Porca e furo roscado: roscar com sobremedida quando o parafuso é galvanizado (rosca interna fica sem zinco, protegida pelo zinco da rosca externa) — ver A563 e a tolerância positiva do diâmetro primitivo. Carepa de conformação a quente pede decapagem longa: removê-la antes de roscar.",
+   "valores": [
+    {"parametro": "Folga radial mínima de peças móveis", "valor": "1/16 in (1,59 mm)", "item": "11.1", "cota": "esquemas/galvanizacao-reparo-projeto.svg#folga-radial"}
+   ],
+   "figuras": ["esquemas/galvanizacao-reparo-projeto.svg"]
+  }
+ ]
+}

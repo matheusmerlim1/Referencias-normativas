@@ -1,0 +1,65 @@
+{
+ "id": "ASTM-A116",
+ "titulo": "ASTM A116 (95) — Tela campestre tecida de arame de aço zincado",
+ "secoes": [
+  {
+   "titulo": "Escopo e designação",
+   "item": "1, 4, 5",
+   "texto": "Tela para cercas rurais, de ferrovia e de faixa de domínio de rodovias: fios horizontais (de linha) com fios verticais (estacas) enrolados neles, formando aberturas retangulares. Arame zincado antes da fabricação. Designação 'NNHH-E-B': nº de fios de linha e altura nominal (in) – espaçamento dos fios verticais (in) – bitola dos fios intermediários. Três graus de resistência dos fios de linha (60, 125, 175 ksi) e duas classes de zinco (1 só no grau 60; 3 em todos).",
+   "valores": [
+    {"parametro": "Exemplo de pedido", "valor": "60 rolos, 1047-6-12½, grau 60, Classe 1", "item": "Nota 2", "cota": "esquemas/tela-cerca-tipos.svg#altura-campestre"}
+   ],
+   "figuras": ["esquemas/tela-cerca-tipos.svg"]
+  },
+  {
+   "titulo": "Desenhos (Tabela 1)",
+   "item": "4.1, Tabela 1, Figs. 1 a 3",
+   "texto": "O espaçamento dos fios de linha cresce de baixo para cima (Figs. 1 a 3); a altura real é a soma desses espaçamentos. Fios de topo e base iguais ou mais grossos que os intermediários.",
+   "valores": [
+    {"parametro": "1047-12-9 — fios / altura / espaçamento dos verticais", "valor": "10 fios / 46,5 in (118 cm) / 12 in (30 cm)", "item": "Tabela 1", "cota": "esquemas/tela-cerca-tipos.svg#altura-campestre"},
+    {"parametro": "939-6-12½ — fios / altura / verticais", "valor": "9 fios / 38,5 in (98 cm) / 6 in (15 cm)", "item": "Tabela 1", "cota": "esquemas/tela-cerca-tipos.svg#espaco-estacas"},
+    {"parametro": "832 — altura real", "valor": "31,5 in (80 cm)", "item": "Tabela 1", "cota": "esquemas/tela-cerca-tipos.svg#altura-campestre"},
+    {"parametro": "1478-6-12½ (grau 125) — altura", "valor": "78,0 in (198 cm)", "item": "Tabela 1", "cota": "esquemas/tela-cerca-tipos.svg#altura-campestre"},
+    {"parametro": "1775-6-12½ e 1375 (grau 175) — altura", "valor": "74,5 in (189 cm)", "item": "Tabela 1", "cota": "esquemas/tela-cerca-tipos.svg#altura-campestre"},
+    {"parametro": "Espaçamento dos fios verticais disponível", "valor": "6, 9 ou 12 in (15, 23 ou 30 cm)", "item": "Tabela 1", "cota": "esquemas/tela-cerca-tipos.svg#espaco-estacas"},
+    {"parametro": "Bitola topo/base — fios intermediários nº 9 / 11 / 12½ / 14½ (grau 60)", "valor": "nº 9 / 9 / 10 / 11", "item": "Tabela 1", "cota": "esquemas/tela-cerca-tipos.svg#fio-topo"}
+   ],
+   "figuras": ["esquemas/tela-cerca-tipos.svg"]
+  },
+  {
+   "titulo": "Arame: ruptura, zinco e diâmetro (Tabelas 2 a 4)",
+   "item": "7.1, 9, 10, Tabelas 2 a 4",
+   "texto": "Ruptura mínima só para os fios de linha (os verticais não têm). Zinco por área de arame sem revestimento (vale para fios de linha e verticais; massas iguais às da A641), por A90. Diâmetro = média da maior e menor medida na mesma seção; não há limite de ovalização para os fios verticais.",
+   "valores": [
+    {"parametro": "Ruptura — nº 9 (0,148 in), grau 60", "valor": "1030 lbf (4590 N)", "item": "Tabela 2", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "Ruptura — nº 12½ (0,099 in), grau 60 / 125 / 175", "valor": "460 / 960 / 1345 lbf (2050 / 4280 / 5990 N)", "item": "Tabela 2", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "Ruptura — nº 14½ (0,076 in), grau 60 / 125", "valor": "270 / 565 lbf (1210 / 2520 N)", "item": "Tabela 2", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "Zinco — nº 9: Classe 1 / 3", "valor": "0,35 / 0,90 oz/ft² (107 / 275 g/m²)", "item": "Tabela 3"},
+    {"parametro": "Zinco — nº 12½: Classe 1 / 3", "valor": "0,28 / 0,80 oz/ft² (85 / 244 g/m²)", "item": "Tabela 3"},
+    {"parametro": "Tolerância do Ø — nº 9 a 11 / nº 12½ a 14½", "valor": "± 0,005 in (0,13 mm) / ± 0,004 in (0,10 mm)", "item": "Tabela 4", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "Leitura do diâmetro", "valor": "resolução 0,001 in (0,03 mm), média de máx. e mín.", "item": "7.1.2", "cota": "esquemas/asme-ii-arame-diametro.svg#ovalizacao"}
+   ],
+   "figuras": ["esquemas/asme-ii-arame-diametro.svg"]
+  },
+  {
+   "titulo": "Tela: tolerâncias e emendas",
+   "item": "7.2, 8",
+   "texto": "Altura real = distância eixo a eixo dos fios de topo e base. Emendas de fios de linha por nó enrolado, conector mecânico ou solda de topo (zincada), no máximo metade do nº de fios de linha por rolo. Nós uniformes, fios verticais bem espaçados e perpendiculares.",
+   "valores": [
+    {"parametro": "Tolerância da altura", "valor": "1 in (25 mm)", "item": "7.2.1", "cota": "esquemas/tela-cerca-tipos.svg#altura-campestre"},
+    {"parametro": "Tolerância de cada espaçamento (linha e vertical)", "valor": "1/2 in (12,4 mm)", "item": "7.2.2", "cota": "esquemas/tela-cerca-tipos.svg#espaco-linhas", "nota": "1/2 in = 12,7 mm; a norma imprime 12,4 mm."},
+    {"parametro": "Comprimento do rolo", "valor": "20 rods (101 m), −0 / +3 %", "item": "5.2, 7.2.3"}
+   ],
+   "figuras": ["esquemas/tela-cerca-tipos.svg"]
+  },
+  {
+   "titulo": "Amostragem e reensaio",
+   "item": "11, 12",
+   "texto": "1 rolo a cada 50 (ou 7 no total, o menor). De cada rolo, um trecho com ≥ 3 fios verticais: zinco em 1 fio de topo/base, 3 de linha e 2 verticais; ruptura em 1 de topo/base e 3 de linha — sem nós, enrolamentos ou soldas. Ou o fabricante ensaia o arame antes de tecer. Falha: 4 rolos a mais por 50; rejeita se mais de 4 de 24 falharem em zinco (ou algum < 75 % do exigido), ou mais de 3 de 16 em ruptura (ou algum < 90 %); alternativa: ensaiar rolo a rolo.",
+   "valores": [
+    {"parametro": "Comprimento mín. de arame para zinco / ruptura", "valor": "12 in (305 mm) / ≈ 12 in (300 mm)", "item": "11.2, 11.3"},
+    {"parametro": "Limite individual no reensaio — zinco / ruptura", "valor": "≥ 75 % / ≥ 90 % do especificado", "item": "12.2, 12.3"}
+   ]
+  }
+ ]
+}

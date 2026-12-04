@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A459",
+ "titulo": "ASTM A459 (97) — Fita plana de aço zincada para armação de cabos",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e emendas",
+   "item": "1, 5, 6",
+   "texto": "Fita de aço zincada em bobinas para armação intertravada ou plana de cabos elétricos, em três classes de zinco. Aço de forno Siemens-Martin, oxigênio básico ou elétrico; fita sem revestimento com acabamento de laminação e borda de laminação ou cortada (rebarba mínima). Zinco por imersão a quente ou eletrólise como última operação, cobrindo também as bordas; lingote de zinco pela B6. Bobina em comprimento contínuo; soldas só antes da zincagem, lisas e dentro da tolerância de espessura.",
+   "valores": [
+    {"parametro": "Soldas na bobina", "valor": "média ≤ 1 por 50 lb (23 kg)", "item": "6.1"}
+   ],
+   "figuras": ["esquemas/chapa-fita-dimensoes.svg"]
+  },
+  {
+   "titulo": "Ensaios mecânicos e ductilidade",
+   "item": "7–10",
+   "texto": "Amostragem: 1 bobina a cada 10 nas primeiras 100 do lote e 1 a cada 35 adicionais, mínimo 3; amostra com solda é descartada. Tração em corpo de largura total (ou tira central) longitudinal. A fita dobra encostada sobre si, no sentido longitudinal ou transversal, sem trinca visível no metal base; trinca em borda cisalhada, grão grosso e descascamento do zinco não reprovam.",
+   "valores": [
+    {"parametro": "Resistência à tração", "valor": "≤ 70 ksi (483 MPa)", "item": "8.1"},
+    {"parametro": "Alongamento mín.", "valor": "10 % em 10 in (254 mm)", "item": "9.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Dobramento de ductilidade", "valor": "180° encostado sobre si", "item": "10.1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#raio-dobramento"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/galvanizacao-imersao-ensaios.svg"]
+  },
+  {
+   "titulo": "Camada de zinco e aderência",
+   "item": "11, 12",
+   "texto": "Massa total nas duas faces e nas duas bordas, pela A90 (método ácido clorídrico–cloreto de antimônio), com a fórmula para artigos que não são chapa nem arame. Aderência: dobrar 180° no mandril sem descascar nem soltar ao esfregar com o dedo; partículas soltas do polimento mecânico não reprovam.",
+   "valores": [
+    {"parametro": "Classe I / II / III — massa mín. total", "valor": "0,35 [110] / 0,70 [210] / 1,00 [300] oz/ft² [g/m²]", "item": "11.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"},
+    {"parametro": "Mandril de aderência — classes I e II", "valor": "1/8 in (3,18 mm)", "item": "12.1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"},
+    {"parametro": "Mandril de aderência — classe III", "valor": "5/8 in (15,88 mm)", "item": "12.1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg", "esquemas/galvanizacao-imersao-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais (Tabelas 1 e 2)",
+   "item": "13, Tabelas 1 e 2",
+   "texto": "Largura e espessura em frações decimais de polegada. Superfície sem carepa, falhas, dobras ou fendas; zinco liso e contínuo. Rejeição se > 3 % das bobinas ou das amostras falharem. Bobinas compactas; peso, Ø interno e cintamento combinados; etiqueta por palete e início da bobina marcado.",
+   "valores": [
+    {"parametro": "Largura até 1,500 in — tolerância", "valor": "± 0,008 in (± 0,20 mm)", "item": "Tabela 1", "cota": "esquemas/chapa-fita-dimensoes.svg#largura"},
+    {"parametro": "Largura 1,501–3,000 in — tolerância", "valor": "± 0,010 in (± 0,25 mm)", "item": "Tabela 1", "cota": "esquemas/chapa-fita-dimensoes.svg#largura"},
+    {"parametro": "Espessura 0,020–0,025 in (largura ≤ 1,5 in)", "valor": "+0,002 / −0,001 in (+0,05 / −0,03 mm)", "item": "Tabela 1", "cota": "esquemas/chapa-fita-dimensoes.svg#espessura"},
+    {"parametro": "Espessura 0,0251–0,035 in (largura ≤ 1,5 in)", "valor": "+0,0025 / −0,0015 in (+0,06 / −0,04 mm)", "item": "Tabela 1", "cota": "esquemas/chapa-fita-dimensoes.svg#espessura"},
+    {"parametro": "Espessura 0,0351–0,045 in (largura ≤ 1,5 in)", "valor": "+0,003 / −0,002 in (+0,08 / −0,05 mm)", "item": "Tabela 1", "cota": "esquemas/chapa-fita-dimensoes.svg#espessura"},
+    {"parametro": "Espessura 0,0451–0,063 in (largura ≤ 1,5 in)", "valor": "+0,0035 / −0,0025 in (+0,09 / −0,06 mm)", "item": "Tabela 1", "cota": "esquemas/chapa-fita-dimensoes.svg#espessura"},
+    {"parametro": "Espessura — largura 1,501–3,000 in", "valor": "0,020–0,025: +0,002/−0,002; 0,0251–0,035: +0,003/−0,002; 0,0351–0,063: ≈ ±0,003 in", "item": "Tabela 1", "cota": "esquemas/chapa-fita-dimensoes.svg#espessura", "nota": "Coluna da fita larga sai desalinhada no texto (sinais e mm não batem: −0,002 (−0,02), +0,004 (+0,01)) — conferir na tabela."},
+    {"parametro": "Curvatura lateral (camber) em 8 ft — largura ≤ 1,500 / 1,501–3,000 in", "valor": "0,50 / 0,25 in", "item": "Tabela 2", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#abaulamento"}
+   ],
+   "figuras": ["esquemas/chapa-fita-dimensoes.svg", "esquemas/asme-ii-chapa-folha-tira.svg"]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-A767",
+ "titulo": "ASTM A767/A767M (97) — Barras de aço galvanizadas a quente para armadura de concreto",
+ "secoes": [
+  {
+   "titulo": "Escopo e pedido",
+   "item": "1, 3, 5",
+   "texto": "Barras de armadura (A615, A616, A617 ou A706) com zinco por imersão a quente (zinco B6). Norma de produto: manuseio e práticas na obra após o embarque não estão cobertos. O pedido indica a classe de camada e se a galvanização é antes ou depois do dobramento; o galvanizador mantém a identificação das barras. Com aço A615, informar o teor de silício.",
+   "valores": [
+    {"parametro": "Exemplo de pedido (SI)", "valor": "A615M grau 420, nº 19, 8 m, classe 1, galvanizada após o dobramento", "item": "Nota 1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"}
+   ],
+   "figuras": ["esquemas/galvanizacao-imersao-ensaios.svg"]
+  },
+  {
+   "titulo": "Massa de zinco e cromatização",
+   "item": "4.2, 4.3, Tabelas 1 e 2",
+   "texto": "Massa sobre a área real da barra; média de três amostras aleatórias por lote (barras de um tamanho e uma spec galvanizadas no mesmo turno). Sem inspeção do cliente, pela remoção (A90); por acordo, medidor magnético (E376) ou pesagem antes/depois — em disputa, vale a remoção. Falha → seis amostras adicionais com média conforme. A camada é cromatizada para evitar reação com a pasta de cimento fresca.",
+   "valores": [
+    {"parametro": "Classe I — barra nº 3 / nº 4 e maiores", "valor": "3,00 / 3,50 oz/ft²; SI: 1070 g/m²", "item": "Tabelas 1 e 2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada", "nota": "A tabela SI traz um único valor para a classe I (= 3,50 oz/ft²); a de polegadas separa a barra nº 3 (3,00 oz/ft² ≈ 915 g/m²)."},
+    {"parametro": "Classe II — nº 3 e maiores", "valor": "2,00 oz/ft² [610 g/m²]", "item": "Tabelas 1 e 2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"},
+    {"parametro": "Cromatização logo após a galvanização", "valor": "≥ 0,2 % de dicromato de sódio (≈ 2 kg/m³) ou ≥ 0,2 % ácido crômico, ≥ 32 °C, imersão ≥ 20 s", "item": "4.3.1"},
+    {"parametro": "Cromatização a frio", "valor": "mesma solução + 0,5 a 1,0 % de ácido sulfúrico, sem exigência de temperatura", "item": "4.3.2"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Dobramento",
+   "item": "7, Tabelas 3 e 4",
+   "texto": "Barras dobradas a frio antes da galvanização: diâmetro de dobra ≥ Tabela 3 (d = diâmetro nominal); mais apertado só com alívio de tensões. Dobradas depois de galvanizadas: alguma trinca ou descascamento na dobra não reprova (tende a aumentar com o diâmetro e com a severidade e rapidez da dobra); danos são reparados.",
+   "valores": [
+    {"parametro": "Barras 10, 13, 16 (todos os graus) e 19", "valor": "6d", "item": "Tabela 3", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"},
+    {"parametro": "Barras 22 e 25 — grau 300 / 350, 420, 520", "valor": "6d / 8d", "item": "Tabela 3", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"},
+    {"parametro": "Barras 29, 32 e 36", "valor": "8d", "item": "Tabela 3", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"},
+    {"parametro": "Barras 43 e 57 — graus 420 e 520", "valor": "10d", "item": "Tabela 3", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"},
+    {"parametro": "Alívio de tensões para dobra mais apertada", "valor": "480 a 560 °C, 1 h por 25 mm de diâmetro", "item": "7.1.2", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"}
+   ],
+   "figuras": ["esquemas/galvanizacao-imersao-ensaios.svg"]
+  },
+  {
+   "titulo": "Acabamento, inspeção e reparo",
+   "item": "6, 8, 9",
+   "texto": "Sem falhas, bolhas, fluxo, borra, manchas ácidas ou pretas; barras grudadas, rasgos ou pontas cortantes reprovam. Cinza fosco (camada quase toda liga Zn-Fe, efeito de Si, C, P do aço) não reprova. Aderência suficiente para manuseio e montagem. Inspeção no galvanizador; reprovadas podem ser decapadas e regalvanizadas. Danos de fabricação ou manuseio até o embarque e pontas cortadas: tinta rica em zinco pela A780.",
+   "valores": [
+    {"parametro": "Reparo de danos e pontas cortadas", "valor": "tinta rica em zinco (A780)", "item": "9.1, 9.2", "cota": "esquemas/galvanizacao-reparo-projeto.svg#espessura-reparo"}
+   ],
+   "figuras": ["esquemas/galvanizacao-reparo-projeto.svg"]
+  }
+ ]
+}

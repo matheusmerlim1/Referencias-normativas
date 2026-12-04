@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-A606",
+ "titulo": "ASTM A606 (98) — Chapa e tira de aço ARBL laminadas a quente e a frio, com resistência melhorada à corrosão atmosférica",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos",
+   "item": "1, 3, 5, 6",
+   "texto": "Chapa e tira ARBL (bobina ou cortada) para usos estruturais e gerais em que importa economizar peso ou ganhar durabilidade. Tipo 2: cobre ≥ 0,20 % (0,18 % na análise de produto). Tipo 4: liga adicional com resistência à corrosão bem superior à do aço carbono, com ou sem cobre; exposto adequadamente, pode ser usado sem pintura (aço patinável). Índice de corrosão pela G101 (equação válida só nos limites daquela guia). Requisitos gerais A568, tolerâncias da A109; a quente sai como laminado, salvo pedido de recozido ou normalizado. Procedimento de solda compatível com a química.",
+   "valores": [
+    {"parametro": "C / Mn / S máx. — corrida", "valor": "0,22 / 1,25 / 0,04 %", "item": "Tabela 1"},
+    {"parametro": "C / Mn / S máx. — produto", "valor": "0,26 / 1,30 / 0,06 %", "item": "Tabela 1"},
+    {"parametro": "Com C ≤ 0,15 % (corrida)", "valor": "Mn até 1,40 % (produto: C 0,19 %, Mn 1,45 %)", "item": "Tabela 1, nota A"},
+    {"parametro": "Exemplo de pedido", "valor": "Tipo 4, a quente, seco, borda de laminação, 0,106 × 48 × 96 in (longarina de caminhão)", "item": "Nota 3", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Tração",
+   "item": "7.1, 9, Tabelas 2 e 3",
+   "texto": "Dois ensaios por corrida ou lote de 50 t (um se menor); se a mesma corrida variar ≥ 0,050 in de espessura, ensaiar a mais grossa e a mais fina. Corpo de prova na espessura total, a meio caminho entre centro e borda, longitudinal. Escoamento a 0,2 % de deslocamento ou 0,5 % de extensão sob carga. Em bobinas o ensaio é na ponta; o resto deve ter ≥ 90 % dos mínimos. Reensaio único se o resultado ficar perto do limite.",
+   "valores": [
+    {"parametro": "A quente como laminado — tração / escoamento / alongamento em 2 in", "valor": "70 (480) / 50 (340) ksi (MPa) / 22 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "A quente recozido ou normalizado", "valor": "65 (450) / 45 (310) ksi (MPa) / 22 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "A frio", "valor": "65 (450) / 45 (310) ksi (MPa) / 22 % (20 % se t ≤ 0,0448 in [1,14 mm])", "item": "Tabela 3", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Diferença de espessura que exige 2 ensaios (mais grossa e mais fina)", "valor": "≥ 0,050 in (1,27 mm)", "item": "7.1.2", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Margem para reensaio — tração / escoamento / alongamento", "valor": "2 ksi (14 MPa) / 1 ksi (7 MPa) / 2 %", "item": "9.1"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Dobramento, bordas e acabamento",
+   "item": "7.2, 8, X1",
+   "texto": "Raio interno mínimo sugerido para dobra a 90° na oficina; para raios menores, dobras curvas ou com estiramento, consultar o produtor. A quente: borda de laminação (decapado/jateado tem borda cortada; borda de laminação tem de ser pedida); a frio só borda cortada. Oleamento: a quente laminado sai seco, decapado/jateado sai oleado; a frio sai oleado (seco aumenta o risco de ferrugem). Acabamento a frio fosco, salvo pedido.",
+   "valores": [
+    {"parametro": "Raio interno mín. sugerido (90°), a quente ou a frio", "valor": "2 1/2 t", "item": "Tabela X1.1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#raio-dobramento"}
+   ],
+   "figuras": ["esquemas/galvanizacao-imersao-ensaios.svg"]
+  }
+ ]
+}

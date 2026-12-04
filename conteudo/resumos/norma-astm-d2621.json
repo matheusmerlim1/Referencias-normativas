@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-D2621",
+ "titulo": "ASTM D2621 (87, reaprovada 2000) — Identificação por infravermelho dos sólidos do veículo de tintas à base de solvente",
+ "secoes": [
+  {
+   "titulo": "Escopo e uso",
+   "item": "1, 4, 5",
+   "texto": "Caracterização qualitativa do veículo (resina) separado da tinta por espectroscopia no infravermelho, dentro dos limites da técnica: o espectro de um filme seco do veículo é comparado a uma coleção de espectros de referência. Útil para identificar tintas desconhecidas ou concorrentes, investigar reclamações e controlar processo.",
+   "valores": [
+
+   ],
+   "figuras": ["esquemas/sspc-tinta-ensaios-liquida.svg"]
+  },
+  {
+   "titulo": "Aparelhagem e procedimento",
+   "item": "6, 7",
+   "texto": "Separar o veículo pela D2372, espalhar em filme uniforme numa janela de NaCl, secar em estufa, esfriar no dessecador e conferir se há bolhas ou falhas. A espessura do filme é ajustada para que a banda mais forte fique com transmitância de 5 a 15 %. Outras montagens valem (líquido entre duas placas de NaCl, filme livre, reflexão em superfície polida). Registrar o espectro logo em seguida e comparar com os de referência (Anexo A1) ou da literatura (A3), qualificando a interpretação (A2).",
+   "valores": [
+    {"parametro": "Espectrofotômetro — faixa / resolução", "valor": "2,5 a 15 µm / ≤ 0,04 µm (duplo feixe, registrador; E275)", "item": "6.1"},
+    {"parametro": "Estufa a vácuo", "valor": "60 ± 2 °C", "item": "6.3"},
+    {"parametro": "Secagem do filme", "valor": "105 a 110 °C por 15 min", "item": "7.1"},
+    {"parametro": "Transmitância da banda mais forte", "valor": "5 a 15 %", "item": "7.1"}
+   ],
+   "figuras": ["esquemas/sspc-tinta-ensaios-liquida.svg"]
+  },
+  {
+   "titulo": "Interpretação — alquídicas (exemplo)",
+   "item": "Tabela 1, A2.1",
+   "texto": "Os anexos trazem espectros de referência (prisma e rede) por família de veículo e comentam as bandas úteis; números de onda podem variar um pouco com a calibração. Nas alquídicas: OH (álcool não esterificado; cresce com a secagem oxidativa), C–H, C=O de éster, dubleto aromático típico do o-ftalato, deformações C–H e C–O–C. A banda de 8,6 µm cresce com o teor de óleo; tipo de óleo e poliol pedem saponificação e cromatografia.",
+   "valores": [
+    {"parametro": "O–H", "valor": "2,9 µm (3448 cm⁻¹)", "item": "Tabela 1"},
+    {"parametro": "C=O de éster", "valor": "5,8 µm (1724 cm⁻¹); anidrido ftálico livre ≈ 5,6 µm", "item": "Tabela 1, A2.1.3"},
+    {"parametro": "Aromático C=C (o-ftalato)", "valor": "6,2–6,3 µm (1613–1587 cm⁻¹)", "item": "Tabela 1"},
+    {"parametro": "C–O–C éster de ácido graxo (teor de óleo)", "valor": "8,6 µm (1163 cm⁻¹)", "item": "Tabela 1, A2.1.9"},
+    {"parametro": "Anel o-dissubstituído", "valor": "13,5 e 14,3 µm (741 e 699 cm⁻¹)", "item": "Tabela 1"},
+    {"parametro": "Alquídica com óleo de tungue (trieno conjugado)", "valor": "10,12 µm (988 cm⁻¹)", "item": "A2.3.1"}
+   ],
+   "figuras": ["esquemas/sspc-tinta-ensaios-liquida.svg"]
+  }
+ ]
+}

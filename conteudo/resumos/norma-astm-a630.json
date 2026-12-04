@@ -1,0 +1,65 @@
+{
+ "id": "ASTM-A630",
+ "titulo": "ASTM A630 (98) — Massa de revestimento de estanho em folha-de-flandres eletrolítica",
+ "secoes": [
+  {
+   "titulo": "Escopo e métodos",
+   "item": "Introdução, 1",
+   "texto": "Quatro métodos usuais na indústria para medir a massa de estanho da folha-de-flandres eletrolítica (lb por 'base box', bb): A — Bendix (dissolução anódica do estanho em HCl com iodato-iodeto em excesso e retrotitulação com tiossulfato); B — eletrolítico a corrente constante (método de arbitragem; separa estanho livre e estanho ligado Fe-Sn); C — Sellar (dissolução total em HCl sob CO2 e titulação com iodato); D — titulação com contato de platina. Não impede o uso de XRF para controle. Amostragem e classes de revestimento pela A624 e A626.",
+   "valores": [
+    {"parametro": "Unidades", "valor": "inch-pound padrão; SI só informativo", "item": "1.2"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Amostra",
+   "item": "7, 14.5, 15.4, 25.3",
+   "texto": "Discos estampados com área de 4 in² por face (8 in² de superfície total), o que simplifica as contas. No Stannomatic a amostra pode ter qualquer forma, desde que a área ensaiada seja plana e grande o bastante; amostra tirada perto demais da borda da tira pode ter camada não uniforme.",
+   "valores": [
+    {"parametro": "Disco de amostra", "valor": "Ø 2,257 ± 0,001 in (57,33 ± 0,02 mm) = 4 in² (25,81 cm²) por face", "item": "7.1, 14.5.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#disco"},
+    {"parametro": "Área mínima de ensaio — Stannomatic", "valor": "Ø ≥ 1 1/2 in", "item": "15.4.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#area-fluorescencia", "nota": "Área ensaiada delimitada pela célula; a cota de 'área' do esquema representa a mancha medida."}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Método A — Bendix",
+   "item": "5, 8, 9",
+   "texto": "Duas barras de carbono (cátodos) em tubos porosos; o disco, preso por ímã, fica no meio como ânodo. Corrente contínua regulada. O aparelho deve ficar em uso contínuo para o ferro não oxidar nos tubos. Para remover só uma face, mascarar a outra e usar metade da corrente. Remover o estanho no tempo mínimo: cada minuto a mais dá ≈ 0,01 lb/bb a mais.",
+   "valores": [
+    {"parametro": "Cátodos de carbono", "valor": "6 × 0,25 in (152 × 6,35 mm), afastados ≈ 1 in (25 mm)", "item": "5.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#folga", "nota": "A cota do esquema mostra a folga entre cabeçote e chapa; aqui vale como afastamento cátodo–amostra."},
+    {"parametro": "Fonte", "valor": "até 3 A, 3 a 5 V", "item": "5.2"},
+    {"parametro": "Densidade de corrente", "valor": "0,5 A/in² de amostra", "item": "8.6"},
+    {"parametro": "Tempo de remoção — revestimento 100 / 75 / 50 / 25 / 10", "valor": "90 / 75 / 60 / 60 / 45 s", "item": "8.10"},
+    {"parametro": "Erro por sobre-remoção", "valor": "+ ≈ 0,01 lb/bb por minuto a mais", "item": "8.10"},
+    {"parametro": "Reprodutibilidade (0,25 / 0,75 / 1,25 lb)", "valor": "± 0,02 / ± 0,03 / ± 0,04 lb/bb", "item": "9.1"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Método B — corrente constante (arbitragem)",
+   "item": "10 a 18",
+   "texto": "Remoção anódica a corrente constante em HCl; registra-se o potencial entre amostra e eletrodo de referência ao longo do tempo: o 1º patamar corresponde ao estanho livre e o 2º ao estanho da liga Fe-Sn (a liga só se forma se a folha passou por refusão). Dois equipamentos comerciais aceitos (coulométrico Willey & Kunze e Stannomatic). Calibração com disco de estanho puro.",
+   "valores": [
+    {"parametro": "Eletrólito", "valor": "HCl 1,0 N (W&K) / 1,8 N (Stannomatic)", "item": "14.4.1, 15.3.1"},
+    {"parametro": "Distância cátodo–amostra (W&K)", "valor": "0,75 ± 0,25 in (1,90 ± 0,64 cm)", "item": "14.6.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#folga"},
+    {"parametro": "Disco de estanho puro p/ calibração", "valor": "4 in², ≈ 0,20 in (5,1 mm) de espessura", "item": "12.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#espessura-chapa"},
+    {"parametro": "Limpeza catódica da amostra", "valor": "Na2CO3 0,5 %, 10 s, 0,5 A/in²", "item": "16.1"},
+    {"parametro": "Equivalente eletroquímico", "valor": "0,02126 lb/bb por A·s (área de 4 in²)", "item": "17.1"},
+    {"parametro": "Viés vs. Sellar (0,50 / 1,25 lb)", "valor": "± 0,01 / ± 0,02 lb/bb", "item": "18.1"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Métodos C e D — titulação",
+   "item": "19 a 37",
+   "texto": "C (Sellar): a amostra inteira é dissolvida em HCl 1+1 fervente sob CO2 (evita oxidar Sn²⁺) e o estanho é titulado com KI-KIO3 e amido; dá o estanho total, sem separar faces nem livre/ligado. D: o estanho é dissolvido em HCl com laço de platina encostado (acelera por par galvânico), reduzido com fio de alumínio e titulado.",
+   "valores": [
+    {"parametro": "Sellar — HCl 1+1 / tempo de fervura", "valor": "200 mL / ≈ 20 min", "item": "26.1.1, 26.1.4"},
+    {"parametro": "Faixa do método D", "valor": "0,50 a 1,50 lb Sn/bb", "item": "29.1"},
+    {"parametro": "Contato de platina (D)", "valor": "fio Ø 0,075 in (1,90 mm), 10 in (254 mm); laço ≈ 2 × 1/2 in (51 × 12,7 mm)", "item": "31.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#diametro-fio"},
+    {"parametro": "Fio de alumínio redutor", "valor": "≥ 99,50 % Al; 12-gage (2,05 mm), 7 in (178 mm) ≈ 1 g", "item": "32.3", "cota": "esquemas/revestimento-massa-corpo-prova.svg#comprimento-fio"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  }
+ ]
+}

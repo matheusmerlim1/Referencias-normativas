@@ -1,0 +1,70 @@
+{
+ "id": "ASTM-F1043",
+ "titulo": "ASTM F1043 (99) — Resistência e revestimentos protetores da estrutura metálica de alambrados industriais",
+ "secoes": [
+  {
+   "titulo": "Escopo e materiais (Tabela 2)",
+   "item": "1, 3, Tabela 2",
+   "texto": "Requisitos de resistência e de revestimento para postes e travessas de alambrados industriais (substitui as F669 e F1234). Postes de extremidade, canto e tração (onde a tela termina), de portão e intermediários; travessas superior, inferior, intermediária e de contraventamento. Qualquer seção que atenda os critérios: tubo redondo, perfil C conformado, perfil H laminado, ou projeto alternativo comprovado por cálculo ou ensaio (Figs. 2 — industrial pesado — e 3 — industrial leve).",
+   "valores": [
+    {"parametro": "Altura máxima da cerca / vão máximo entre postes", "valor": "12 ft (3,66 m) / 10 ft (3 m)", "item": "1.1", "cota": "esquemas/cerca-quadra-tenis.svg#altura"},
+    {"parametro": "Grupo IA — tubo de aço redondo", "valor": "F1083, peso padrão (Schedule 40)", "item": "Tabela 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Grupo IC — tubo soldado ERW", "valor": "escoamento ≥ 50 000 psi (344 MPa); massa ≥ 90 % da nominal", "item": "Tabela 2", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Grupo II — perfil C conformado a frio", "valor": "escoamento ≥ 45 000 psi (310 MPa); aba de enrijecimento ≥ 1/3 da largura do elemento plano", "item": "Tabela 2", "cota": "esquemas/perfis-laminados-perfil-c.svg#bf"},
+    {"parametro": "Grupo III — perfil H laminado", "valor": "escoamento ≥ 45 000 psi (310 MPa); massa ≥ 90 % da nominal", "item": "Tabela 2", "cota": "esquemas/perfis-laminados-perfil-h.svg#h"},
+    {"parametro": "Grupo IB — tubo de alumínio", "valor": "liga 6063, B429", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg", "esquemas/perfis-laminados-perfil-c.svg", "esquemas/perfis-laminados-perfil-h.svg", "esquemas/cerca-quadra-tenis.svg"]
+  },
+  {
+   "titulo": "Tamanhos (Tabela 1)",
+   "item": "3.1.2, Tabela 1",
+   "texto": "Relação entre a 'medida comercial' usada no mercado de cercas, o NPS e o diâmetro externo real.",
+   "valores": [
+    {"parametro": "Comercial 1 5/8 in — NPS 1 1/4 — Ø externo", "valor": "1,660 in (42,2 mm)", "item": "Tabela 1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Comercial 2 in — NPS 1 1/2 — Ø externo", "valor": "1,900 in (48,3 mm)", "item": "Tabela 1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Comercial 2 1/2 in — NPS 2 — Ø externo", "valor": "2,375 in (60,3 mm)", "item": "Tabela 1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Comercial 3 in — NPS 2 1/2 — Ø externo", "valor": "2,875 in (73,0 mm)", "item": "Tabela 1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"},
+    {"parametro": "Comercial 4 in — NPS 3 1/2 — Ø externo", "valor": "4,000 in (101,6 mm)", "item": "Tabela 1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#OD"}
+   ],
+   "figuras": ["esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Critérios de resistência e rigidez",
+   "item": "5",
+   "texto": "Resistência elástica à flexão = escoamento × módulo resistente da seção inteira; rigidez = E × momento de inércia. Para valer a seção inteira sem flambagem local, limitam-se as esbeltezes. Alternativa: ensaio de flexão em balanço; depois de aprovado o projeto, só controle de qualidade e revestimento.",
+   "valores": [
+    {"parametro": "Seção circular — D/t máximo", "valor": "0,1 · E/Y", "item": "5.4.1", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Elemento plano apoiado nas duas bordas / numa borda — b/t máx.", "valor": "1,2 / 0,34 × (expressão em E/Y)", "item": "5.4.2", "cota": "esquemas/perfis-laminados-perfil-c.svg#tf", "nota": "A extração perdeu o radical da fórmula; provavelmente 1,2·√(E/Y) e 0,34·√(E/Y) — conferir na norma."},
+    {"parametro": "Aba conta como apoio se o raio de giração ≥", "valor": "1/5 da largura do elemento plano", "item": "5.4.3", "cota": "esquemas/perfis-laminados-perfil-c.svg#bf"},
+    {"parametro": "Ensaio em balanço — vão do engaste à carga", "valor": "6 ft (1,83 m)", "item": "5.5.1", "cota": "esquemas/cerca-quadra-tenis.svg#altura", "nota": "Comprimento do balanço do poste ensaiado."}
+   ],
+   "figuras": ["esquemas/perfis-laminados-perfil-c.svg", "esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Revestimentos (Tabela 3)",
+   "item": "6, 7, Tabela 3",
+   "texto": "Externos: A — zinco a quente; B — zinco + conversão de cromato + película polimérica verificável; C — Zn-5 % Al-MM (B750, A875). Internos: A, B, C análogos e D — tinta pigmentada com zinco. Combinações disponíveis na Tabela 3 (ex.: grupos IA, II e III com A/A; IC com B/B, B/D ou C/C). Cor opcional em PVC ou poliéster (cores pela F934). Solda de tubo feito de chapa pré-zincada é recoberta com o mesmo material e espessura. Película clara verificada por gota de sulfato de cobre (escurece onde o zinco está exposto); cromato por difenilcarbazida.",
+   "valores": [
+    {"parametro": "Tipo A — tubo / perfil conformado (A123) / perfil de chapa pré-zincada", "valor": "1,8 oz/ft² (0,55 kg/m²) / 2,0 oz/ft² (0,61 kg/m²) / 4,0 oz/ft² (1,22 kg/m²)", "item": "6.1.1"},
+    {"parametro": "Tipo B — zinco mínimo", "valor": "0,9 oz/ft² (0,27 kg/m²) + cromato + polímero", "item": "6.1.2"},
+    {"parametro": "Tipo C — Zn-5Al-MM mínimo", "valor": "1,8 oz/ft² (0,55 kg/m²)", "item": "6.1.3"},
+    {"parametro": "Tipo D interno — tinta com 81 % de zinco", "valor": "≥ 0,3 mil (0,0076 mm)", "item": "6.2.4, 7.1.5", "cota": "esquemas/tinta-espessura-pelicula-seca.svg#espessura-seca"},
+    {"parametro": "Cor — PVC / poliéster", "valor": "≥ 10 mils (0,254 mm) / ≥ 3 mils (0,076 mm)", "item": "6.3", "cota": "esquemas/tinta-espessura-pelicula-seca.svg#espessura-seca"},
+    {"parametro": "Intemperismo do PVC/poliéster / película clara", "valor": "1000 h sem falha (D1499) / 500 h a 63 °C (xenônio)", "item": "7.1.3, 7.1.6"},
+    {"parametro": "Aderência do PVC — cortes paralelos", "valor": "afastados 1/8 in (3,2 mm), 1 in (25,4 mm) de comprimento, em 3 locais; deve romper (não descolar) em 2 de 3", "item": "7.1.4.1", "cota": "esquemas/tinta-aderencia-corte-x-grade.svg#comprimento-corte"},
+    {"parametro": "Aderência do poliéster", "valor": "quadriculado, D3359 método B", "item": "7.1.4.2", "cota": "esquemas/tinta-aderencia-corte-x-grade.svg#espacamento-gumes"},
+    {"parametro": "Gota de sulfato de cobre (película clara)", "valor": "15 s, densidade 1,186, 3 locais", "item": "7.1.6"}
+   ],
+   "figuras": ["esquemas/tinta-espessura-pelicula-seca.svg", "esquemas/tinta-aderencia-corte-x-grade.svg"]
+  },
+  {
+   "titulo": "Controle de qualidade",
+   "item": "8",
+   "texto": "Grupos IA e IB: declaração de conformidade, Ø nominal, massa mínima por pé e revestimento. Grupos IC, II e III: também escoamento mínimo e representativo e dimensões da seção. Grupo IV: ensaio de resistência e rigidez (método da Califórnia, anexo) ou cálculo, com momento elástico e flecha exigidos e obtidos.",
+   "valores": [
+
+   ]
+  }
+ ]
+}

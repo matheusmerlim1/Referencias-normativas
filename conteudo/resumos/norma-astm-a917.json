@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-A917",
+ "titulo": "ASTM A917 (96) — Chapa de aço com revestimento eletrolítico e massa designada por face (requisitos gerais)",
+ "secoes": [
+  {
+   "titulo": "Escopo e base",
+   "item": "1, 5, 8",
+   "texto": "Requisitos gerais para chapa laminada a quente ou a frio revestida por eletrólise (metal puro ou liga), em uma ou duas faces, com massas iguais ou diferentes por face; as specs de produto (A879 zinco, A918 zinco-níquel) fixam as camadas. O processo praticamente não altera a base. Qualidades CQ, DQ, DQSK, SQ e HSLA pelas specs de substrato (A569, A621, A622, A570, A607/A715 a quente; A366, A619, A620, A611 a frio); tolerâncias pela A568. A espessura da chapa inclui o revestimento.",
+   "valores": [
+    {"parametro": "Espessura da chapa", "valor": "aço + revestimento", "item": "5.2", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Espessura da base no ensaio de tração", "valor": "medida após remover o revestimento nas pontas de garra", "item": "8.2.2", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Ruptura fora da metade central da base de medida", "valor": "ensaio descartado se alongamento < mín.; reensaio permitido", "item": "8.2.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Designação da camada (7 caracteres)",
+   "item": "6",
+   "texto": "1º–2º: massa mínima da face menos crítica; 3º: letra do tipo de revestimento (definida na spec do produto); 4º–5º: massa mínima da face de acabamento mais crítico; 6º: letra do tipo (X se essa face for sem revestimento, código 00); 7º: E (exposta) ou U (não exposta).",
+   "valores": [
+    {"parametro": "Massa da camada", "valor": "valor pontual em cada face, em g/m²", "item": "9.1.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Ensaio de massa",
+   "item": "9.2–9.5",
+   "texto": "Pesar–remover–pesar (destrutivo, arbitragem sem acordo) ou fluorescência de raios X (não destrutivo, contínuo). Um corpo de prova por lote, dentro do mínimo e do máximo; se falhar no mínimo, dois reensaios, cada um ≥ mínimo; para o máximo, três amostras aleatórias com média ≤ máximo.",
+   "valores": [
+    {"parametro": "Distância mín. de qualquer parte da amostra à borda", "valor": "25 mm", "item": "9.3.1, 9.5.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#borda"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Dobramento do revestimento",
+   "item": "10, Tabelas 1 e 2",
+   "texto": "Qualidades comuns: dobrar 180° encostado sobre si em qualquer direção sem descascar por fora. SQ e HSLA: 180° com diâmetro interno proporcional à espessura (razões para qualquer designação de camada). SQ grau E a frio sem ensaio. Falha → dois reensaios aleatórios do mesmo lote, ambos aprovados. Pode empoar sob conformação severa.",
+   "valores": [
+    {"parametro": "Diâmetro/espessura — SQ a frio graus A / B / C / D", "valor": "1 1/2 / 2 / 2 1/2 / 3", "item": "Tabela 1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"},
+    {"parametro": "Diâmetro/espessura — SQ a quente graus 30 / 33 / 36 / 40 / 45 / 50 / 55", "valor": "1 / 1 1/2 / 1 1/2 / 2 / 2 1/2 / 3 / 3", "item": "Tabela 1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"},
+    {"parametro": "Diâmetro/espessura — HSLA graus 45 / 50 / 55 / 60 / 65 / 70 / 80", "valor": "1 1/2 / 2 / 2 / 2 1/2 / 2 1/2 / 3 / 3", "item": "Tabela 2", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril"},
+    {"parametro": "Faixa ignorada junto à borda", "valor": "6 mm", "item": "10.4", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#faixa-ignorada"},
+    {"parametro": "Largura do corpo de prova", "valor": "50 a 100 mm", "item": "10.5", "cota": "esquemas/revestimento-massa-corpo-prova.svg#largura"},
+    {"parametro": "Distância mín. do corpo de prova à borda da chapa", "valor": "50 mm", "item": "10.5", "cota": "esquemas/revestimento-massa-corpo-prova.svg#borda"}
+   ],
+   "figuras": ["esquemas/galvanizacao-imersao-ensaios.svg", "esquemas/revestimento-massa-corpo-prova.svg"]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "ASTM-A518",
+ "titulo": "ASTM A518/A518M (99) — Peças fundidas de ferro alto silício resistentes à corrosão",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e composição",
+   "item": "1, 3–6, Tabela 1",
+   "texto": "Ferro fundido com ~14,5 % Si para serviço corrosivo severo. Grau 2 indicado para cloretos fortes; grau 3 para anodos de corrente impressa. Qualquer processo de fusão. O pedido traz desenho com dimensões críticas e tolerâncias (inclusive acumuladas), peso aproximado e opções (alívio de tensões, relatório, ensaio transversal, hidrostático). Análise por corrida (ou por vazamento em fusão contínua); análise de produto pelo comprador; métodos de referência pela E350 (Si pelo Anexo A1, por fusão com carbonato de sódio, se não solubilizar).",
+   "valores": [
+    {"parametro": "C — graus 1 / 2 / 3", "valor": "0,65–1,10 / 0,75–1,15 / 0,70–1,10 %", "item": "Tabela 1"},
+    {"parametro": "Si (todos)", "valor": "14,20–14,75 %", "item": "Tabela 1"},
+    {"parametro": "Cr — graus 1 / 2 / 3", "valor": "≤ 0,50 / 3,25–5,00 / 3,25–5,00 %", "item": "Tabela 1"},
+    {"parametro": "Mo — graus 1 / 2 / 3", "valor": "≤ 0,50 / 0,40–0,60 / ≤ 0,20 %", "item": "Tabela 1"},
+    {"parametro": "Mn / Cu máx. (todos)", "valor": "1,50 / 0,50 %", "item": "Tabela 1"},
+    {"parametro": "Dimensões e tolerâncias", "valor": "pelo desenho do comprador", "item": "3.1.5", "cota": "esquemas/asme-ii-fundido.svg#dimensao"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Alívio de tensões",
+   "item": "7",
+   "texto": "Em geral usadas aliviadas; peças pequenas e simples podem ir brutas de fusão. O comprador pede o alívio; a fundição pode fazê-lo por opção. Aquecer sem trincar, manter, resfriar lentamente até 205 °C e depois ao ar parado.",
+   "valores": [
+    {"parametro": "Patamar", "valor": "≥ 1600 °F [870 °C]", "item": "7.3.2"},
+    {"parametro": "Tempo de patamar", "valor": "1 h por in [mm] da maior espessura, mín. 2 h", "item": "7.3.2", "cota": "esquemas/asme-ii-fundido.svg#dimensao", "nota": "O texto diz '1 h/in. [mm]' — em SI seria por 25 mm."},
+    {"parametro": "Resfriamento até 400 °F [205 °C]", "valor": "≤ 100 °F [55 °C] a cada 15 min", "item": "7.3.3"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Ensaio transversal e hidrostático",
+   "item": "8, 9, 11, Tabela 2",
+   "texto": "Se pedido: barra fundida na horizontal, sem usinar (lisa, redonda e reta), aliviada junto com as peças, marcada com a corrida; ensaio pela A438 com carga central, sem fator de correção; carga e flecha na ruptura. Falha válida → dois reensaios, ambos aprovados. Hidrostático, se pedido, para peças críticas sob pressão ou vácuo: qualquer vazamento reprova. A marca do fabricante é fundida em cada peça.",
+   "valores": [
+    {"parametro": "Ø da barra de ensaio", "valor": "1,20 in [30,5 mm]", "item": "Fig. 1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#d-barra-transversal"},
+    {"parametro": "Distância entre apoios", "valor": "12 in", "item": "Tabela 2, Nota 1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#vao-apoios", "nota": "A norma imprime '12 in. [3.5 mm]' — erro de conversão (12 in ≈ 305 mm)."},
+    {"parametro": "Carga mín. no centro", "valor": "930 lbf [4090 N]", "item": "Tabela 2"},
+    {"parametro": "Flecha mín. no centro", "valor": "0,026 in [0,66 mm]", "item": "Tabela 2", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#flecha"},
+    {"parametro": "Velocidade de carga", "valor": "flecha de 0,025 in [0,65 mm] em 50 a 70 s", "item": "9.2.6", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#flecha"},
+    {"parametro": "Pressão hidrostática mín.", "valor": "40 psig [275 kPa]", "item": "8.2"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-barra-ensaio.svg"]
+  }
+ ]
+}

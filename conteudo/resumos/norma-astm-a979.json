@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A979",
+ "titulo": "ASTM A979/A979M (97) — Pavimento e revestimento de concreto aplicados em campo em estruturas de aço corrugado",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 3",
+   "texto": "Concreto aplicado em campo no fundo (pavimento) ou em toda a volta (revestimento) de tubos e estruturas de chapa corrugada, novos ou em reabilitação (estes devem estar estruturalmente estáveis). Tubos novos projetados pela A796 e instalados pela A798 (fábrica) ou A807 (chapa estrutural). Revestimento aplicado em fábrica: A849. Revestimento = camada uniforme que enche e cobre as corrugações; pavimento = só parte da circunferência, em geral o fundo.",
+   "valores": [
+    {"parametro": "Ø mín. para pavimento", "valor": "48 in (1200 mm)", "item": "1.2", "cota": "esquemas/tubo-aco-corrugado.svg#diametro"},
+    {"parametro": "Ø mín. para revestimento total", "valor": "24 in (600 mm)", "item": "1.2", "cota": "esquemas/tubo-aco-corrugado.svg#diametro"}
+   ],
+   "figuras": ["esquemas/tubo-aco-corrugado.svg"]
+  },
+  {
+   "titulo": "Pavimento e revestimento",
+   "item": "4.1, 4.2, 6.2",
+   "texto": "Aplicados depois do tubo instalado e reaterrado até a cota final. Pavimento cobre a área a proteger; sem projeto especial, um percentual mínimo da circunferência no fundo. Revestimento cobre 100 % da circunferência de tubos redondos. Com deformações locais ou ovalização acima do limite, o engenheiro decide sobre armar o revestimento.",
+   "valores": [
+    {"parametro": "Extensão mín. do pavimento — tubo redondo / tubo-arco", "valor": "25 % / 40 % da circunferência (fundo)", "item": "4.1", "cota": "esquemas/tubo-aco-corrugado.svg#pavimento-arco"},
+    {"parametro": "Pavimento — espessura sobre a crista (concreto ≥ 3250 psi / 22,4 MPa)", "valor": "≥ 3 in (75 mm)", "item": "4.1.1", "cota": "esquemas/tubo-aco-corrugado.svg#pavimento"},
+    {"parametro": "Pavimento — espessura sobre a crista (concreto ≥ 5000 psi / 34,5 MPa)", "valor": "≥ 1 1/2 in (38 mm)", "item": "4.1.2", "cota": "esquemas/tubo-aco-corrugado.svg#pavimento"},
+    {"parametro": "Revestimento — espessura sobre a crista (concreto ≥ 5000 psi)", "valor": "≥ 1/8 in (3,2 mm)", "item": "4.2.1", "cota": "esquemas/tubo-aco-corrugado.svg#revestimento", "nota": "Medida sobre a crista da corrugação ou sobre parafusos/porcas da chapa estrutural."},
+    {"parametro": "Ovalização que pede avaliação de armadura", "valor": "> 1 1/2 % do diâmetro", "item": "6.2.1", "cota": "esquemas/tubo-aco-corrugado.svg#diametro"}
+   ],
+   "figuras": ["esquemas/tubo-aco-corrugado.svg"]
+  },
+  {
+   "titulo": "Materiais do concreto",
+   "item": "4.3, 4.4",
+   "texto": "Cimento portland, cinza volante (opcional), agregados e água potável; aditivos (ar incorporado, resistência a sulfatos) se o traço atender. Pavimento: cimento tipo II (C150) com álcalis limitados; revestimento: tipo I ou II; tipo IP (C595) permitido sem cinza volante. Agregados pela C33 (no revestimento, sem a granulometria da C33). Armadura do pavimento, se exigida: barra A615 grau 40 ou tela soldada A185. Relação a/c com folga para a condensação dentro do tubo.",
+   "valores": [
+    {"parametro": "Álcalis do cimento do pavimento", "valor": "≤ 0,60 % (Na2O eq.)", "item": "4.3.1"},
+    {"parametro": "Agregado do revestimento", "valor": "100 % passando na peneira nº 16 (1,18 mm); ≤ 5 % passando na nº 100 (150 µm)", "item": "4.3.4"},
+    {"parametro": "Cinza volante (classe C ou F)", "valor": "≤ 20 % da massa de aglomerantes", "item": "4.3.5"},
+    {"parametro": "Relação água/cimento", "valor": "≤ 0,50 em massa", "item": "4.4"}
+   ],
+   "figuras": ["esquemas/tubo-aco-corrugado.svg"]
+  },
+  {
+   "titulo": "Execução, cura e aceitação",
+   "item": "5, 7, 8",
+   "texto": "Limpeza da área (em reabilitação: corrosão, revestimento solto, óleo, sujeira, água); água corrente desviada por bypass aprovado. Pavimento à mão ou fôrma deslizante, em espessura total, sarrafeado e acabado (desempenado ou não; revestimento total sempre desempenado com desempenadeira metálica). Revestimento por máquina que avança uniformemente (sem segregar); à mão em curvas, concluído em até 24 h. Cura úmida imediata ≥ 72 h (fechamento hermético, água, aniagem molhada ou membrana C309). Abaixo do lençol freático: tubo e juntas estanques ou revestimento dimensionado para a pressão. Defeitos (ninhos, vazios, trincas que soltam, lascas) removidos e refeitos.",
+   "valores": [
+    {"parametro": "Cura mín.", "valor": "72 h úmida", "item": "5.4.1"},
+    {"parametro": "Temperatura mín. do ar no tubo para concretar", "valor": "40 °F (4 °C)", "item": "5.4.2.3"},
+    {"parametro": "Prazo do trabalho manual", "valor": "≤ 24 h após a aplicação por máquina", "item": "5.3.2"},
+    {"parametro": "Lisura do acabamento desempenado", "valor": "folga ≤ 1/4 in (6 mm) sob régua de 12 in (300 mm) no eixo, em ≥ 90 % das medições", "item": "7.4"}
+   ],
+   "figuras": ["esquemas/tubo-aco-corrugado.svg"]
+  }
+ ]
+}

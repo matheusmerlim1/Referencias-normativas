@@ -1,0 +1,51 @@
+{
+ "id": "ASTM-A755",
+ "titulo": "ASTM A755/A755M (99) — Chapa de aço com revestimento metálico a quente e pré-pintada em bobina (coil coating) para produtos de construção expostos",
+ "secoes": [
+  {
+   "titulo": "Escopo, substrato e sistemas",
+   "item": "1, 4, 6",
+   "texto": "Chapa revestida a quente e pintada em linha contínua (tinta aplicada por rolos e curada em estufa) para telhas, painéis e perfis de construção expostos ao tempo, em bobina, cortada ou conformada. Substrato: galvanizada (A653), Zn-5Al (A875), 55Al-Zn (A792) ou aluminizada (A463). Sistema: primer + acabamento na face exposta e washcoat (backercoat) na face oposta; filme fino (duas demãos) ou espesso (duas ou mais).",
+   "valores": [
+    {"parametro": "Primers típicos", "valor": "epóxi, acrílico, poliuretano", "item": "4.2.1"},
+    {"parametro": "Acabamentos típicos", "valor": "poliéster, silicone-poliéster, acrílico, fluoropolímero, plastisol, poliuretano", "item": "4.2.2"},
+    {"parametro": "Washcoat típico", "valor": "poliéster ou acrílico", "item": "4.2.3"}
+   ],
+   "figuras": ["esquemas/pintura-esquema-camadas.svg"]
+  },
+  {
+   "titulo": "Pedido e espessura",
+   "item": "5",
+   "texto": "Produzida em espessura decimal; a espessura da chapa inclui aço e camada metálica, e o filme orgânico é somado a ela. O pedido traz substrato, massa e acabamento da camada metálica, sistema orgânico, espessura seca em cada face, proteção (cera ou película removível), dimensões (plana ou conformada) e a tabela de tolerância de espessura da A924 aplicável.",
+   "valores": [
+    {"parametro": "Espessura da chapa", "valor": "aço + revestimento metálico (o filme orgânico é adicional)", "item": "5.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Exemplo de pedido (polegadas)", "valor": "primer 0,25 mil + silicone-poliéster 0,8 mil na face superior", "item": "Nota 1", "cota": "esquemas/pintura-esquema-camadas.svg#acabamento"},
+    {"parametro": "Exemplo de pedido (SI)", "valor": "primer 0,006 mm + fluoropolímero 0,020 mm; fundo: primer 0,006 mm + washcoat 0,008 mm", "item": "Nota 1", "cota": "esquemas/pintura-esquema-camadas.svg#acabamento"},
+    {"parametro": "Definição de mil", "valor": "0,001 in [25,4 µm]", "item": "3.2.4"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg", "esquemas/pintura-esquema-camadas.svg"]
+  },
+  {
+   "titulo": "Camadas orgânicas",
+   "item": "7",
+   "texto": "Três etapas na linha: conversão química (reage com o metal para ancorar o primer), primer (liga substrato e acabamento e protege; escolhido pelo fornecedor por compatibilidade) e um ou mais acabamentos (cor, durabilidade, resistência a giz, desbotamento e corrosão, conforme o ambiente). O washcoat protege o acabamento na bobina, dá aparência interna e lubrifica na perfilação. Por acordo, o fundo pode receber o mesmo sistema do topo.",
+   "valores": [
+    {"parametro": "Primer típico (construção)", "valor": "0,2 mil [0,005 mm] ± 0,05 mil [0,001 mm]", "item": "7.3.1", "cota": "esquemas/pintura-esquema-camadas.svg#fundo"},
+    {"parametro": "Primer de alto desempenho", "valor": "até 3 mil [0,075 mm] ± 0,30 mil [0,008 mm]", "item": "7.3.1", "cota": "esquemas/pintura-esquema-camadas.svg#fundo"},
+    {"parametro": "Acabamento nominal (construção)", "valor": "0,8 mil [0,020 mm] ± 0,2 mil [0,005 mm]", "item": "7.4.1", "cota": "esquemas/pintura-esquema-camadas.svg#acabamento"},
+    {"parametro": "Acabamento de alto desempenho", "valor": "até 12 mil [0,30 mm] ± 1,2 mil [0,03 mm]", "item": "7.4.1", "cota": "esquemas/pintura-esquema-camadas.svg#acabamento"},
+    {"parametro": "Washcoat típico", "valor": "0,3 mil [0,008 mm] ± 0,05 mil [0,001 mm]", "item": "7.5.1", "cota": "esquemas/pintura-esquema-camadas.svg#acabamento", "nota": "Washcoat fica na face oposta (não exposta); no esquema, usar a cota da camada de acabamento como referência."}
+   ],
+   "figuras": ["esquemas/pintura-esquema-camadas.svg"]
+  },
+  {
+   "titulo": "Ensaios e manuseio",
+   "item": "A1, X1, 8",
+   "texto": "Obrigatórios na produção (Anexo A1): espessura seca (NCCA II-4 ou II-13), cura por fricção com solvente (II-18), dobramento T (II-19), dobra em cunha (II-10), alongamento do filme (D522/II-23), brilho (D523), cor (D2244) e dureza a lápis (D3363/II-12). De desempenho, não obrigatórios (X1): bolhas D714, giz D659/III-8, névoa salina B117, intemperismo D822, imersão D870, névoa d'água D1735, umidade D2247, corpos expostos D1654. Bobinas viajam com o olho na vertical; painéis estocados fora do chão, inclinados para drenar e cobertos, para não reter água.",
+   "valores": [
+    {"parametro": "Espessura de película seca", "valor": "NCCA II-4 (≥ 0,3 mil) ou II-13 (microscópio)", "item": "A1.1", "cota": "esquemas/tinta-espessura-pelicula-seca.svg#espessura-seca"}
+   ],
+   "figuras": ["esquemas/tinta-espessura-pelicula-seca.svg"]
+  }
+ ]
+}

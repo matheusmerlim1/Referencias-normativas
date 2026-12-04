@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-A990",
+ "titulo": "ASTM A990 (98) — Fundidos de Fe-Ni-Cr e ligas de níquel com processo especial, para serviço corrosivo",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 3–6, A1",
+   "texto": "Fundidos de ligas Fe-Ni-Cr e de níquel com fusão restrita, ensaio de soldabilidade por corrida e END obrigatórios; o comprador escolhe o grau conforme o serviço. Requisitos gerais da A703. Fusão em forno a arco ou indução seguida de refino AOD/VOD, ou indução de lingote refinado (até 5 % de adições para ajuste e desoxidação). Retorno (canais, massalotes, sucata, cavacos) é proibido. Diferenças em relação às A351/A494/A743/A744: S ≤ 0,015 % e classes de liga restritas (Anexo A1).",
+   "valores": [
+    {"parametro": "Adições sobre lingote refinado", "valor": "≤ 5 %", "item": "6.1.2.1"},
+    {"parametro": "Tolerâncias dimensionais", "valor": "no desenho da peça", "item": "5.1.3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Grau CW-2M: composição, tração e tratamento",
+   "item": "7, 8, 12, Tabelas 1, 3, 4",
+   "texto": "Liga de níquel tipo C-4 (Ni-Cr-Mo). Uma tração por corrida em barra solubilizada como as peças. Todas as peças são solubilizadas; TTPS de solubilização obrigatório após reparo maior, dispensado nos demais se a interpasse ficar ≤ 250 °F (121 °C).",
+   "valores": [
+    {"parametro": "C / Mn / Si / P / S máx.", "valor": "0,020 / 1,00 / 0,80 / 0,030 / 0,015 %", "item": "Tabela 1"},
+    {"parametro": "Cr / Mo / Fe máx. / W máx. / Ni", "valor": "15,0–17,5 / 15,0–17,5 / 2,00 / 1,00 % / restante", "item": "Tabela 1"},
+    {"parametro": "Tração / escoamento 0,2 %", "valor": "≥ 72 000 psi (495 MPa) / ≥ 40 000 psi (275 MPa)", "item": "Tabela 3"},
+    {"parametro": "Alongamento mín. em 2 in (50 mm)", "valor": "20,0 %", "item": "Tabela 3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Solubilização", "valor": "2250 ± 25 °F (1232 ± 14 °C), ≥ 1 h por in (25 mm) de espessura, têmpera em água", "item": "Tabela 4", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Interpasse máx. sem TTPS (reparo menor)", "valor": "250 °F (121 °C)", "item": "12.2"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Ensaio de soldabilidade",
+   "item": "9, Fig. 1, Tabela 5",
+   "texto": "Placa de teste fundida com sulco (ou sulco usinado, com aprovação), solubilizada como as peças, sem trabalho a frio nem martelamento; o sulco é enchido pelo procedimento de reparo com o metal de adição da Tabela 5 (NiCrMo-7 ou NiCrMo-10 para CW-2M), sem TTPS. Retira-se um corpo longitudinal do centro e faz-se dobramento lateral transversal pela A488. Uma placa por corrida (AOD/VOD) ou a 1ª de uma série contínua do mesmo lingote no turno.",
+   "valores": [
+    {"parametro": "Espessura mín. do corpo de dobramento", "valor": "3/8 in (10 mm)", "item": "9.3.1.4", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"},
+    {"parametro": "Defeito máx. aceito na face convexa", "valor": "1/8 in (3,2 mm) em qualquer direção (trinca de canto não conta)", "item": "9.4.1", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"},
+    {"parametro": "Dimensões da placa (Fig. 1)", "valor": "1/4, 3/8, 3/4, 1 1/8, 2 3/4, 3 1/4 e 6 in [5, 10, 20, 30, 70, 85, 155 mm]", "item": "Fig. 1", "cota": "esquemas/solda-consumivel-chapa-teste.svg#espessura", "nota": "Lista de equivalências da figura; a posição de cada cota está no desenho da norma."}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg", "esquemas/solda-consumivel-chapa-teste.svg"]
+  },
+  {
+   "titulo": "END e reparo",
+   "item": "10, 11, 13, Tabelas 2 e 6",
+   "texto": "Quatro classes de END (A a D, Tabela 2; D se nada for pedido) combinando visual (A802 — descontinuidades de fusão, expansão e insertos inaceitáveis), radiografia (E94, níveis de severidade pela E186/E272; cobertura mínima pela B16.34 quando aplicável; nas classes C e D, peça reprovada leva à radiografia de outras) e LP (E165) após o último tratamento nas classes A, B e C. Reparo com soldadores e procedimentos pela A488 e só os metais da Tabela 5; goivagem a arco seguida de esmerilhamento; proibido trabalho a frio. Acabamento: jato com abrasivo não metálico novo (não usado em aço ou ferro), decapagem ou usinagem; proibido martelar, tampar ou impregnar.",
+   "valores": [
+    {"parametro": "Reparo maior — profundidade", "valor": "> 20 % da parede real ou > 1 in (25 mm), o menor", "item": "11.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "Reparo maior — extensão", "valor": "> ≈ 10 in² (65 cm²) ou 5 % da área total, o menor; ou vazamento no hidrostático", "item": "11.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "LP após solda feita depois do LP", "valor": "reparo + ≥ 1/4 in (6 mm) em volta", "item": "10.4.3"},
+    {"parametro": "Limpeza além da área a soldar", "valor": "≥ 1 in (25 mm)", "item": "11.3"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  }
+ ]
+}

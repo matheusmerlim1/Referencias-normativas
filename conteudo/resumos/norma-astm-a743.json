@@ -1,0 +1,62 @@
+{
+ "id": "ASTM-A743",
+ "titulo": "ASTM A743/A743M (98a ε1) — Fundidos Fe-Cr e Fe-Cr-Ni resistentes à corrosão para aplicação geral",
+ "secoes": [
+  {
+   "titulo": "Escopo e requisitos gerais",
+   "item": "1, 3–5, 9",
+   "texto": "Fundidos inoxidáveis (austeníticos CF/CG/CH/CK/CE/CN, martensíticos CA, ferríticos CB/CC) para corrosão em geral. Serviço severo → A744; resistentes ao calor → A297; ligas de níquel → A494. CD-4MCu saiu desta norma e foi para a A890. Requisitos gerais da A781 (prevalece esta norma em conflito). Forno elétrico, com ou sem refino AOD. Marcação: A743, grau, fabricante e número do modelo, fundidos ou com punção de baixa tensão.",
+   "valores": [
+    {"parametro": "Identificação da peça", "valor": "número do modelo ou desenho no pedido; marcação fundida ou estampada", "item": "4.1.1, 9.1", "cota": "esquemas/asme-ii-fundido.svg#letras"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Composição (Tabela 2) — graus usuais",
+   "item": "7, Tabela 2",
+   "texto": "Exemplos dos graus mais comuns; a tabela traz cerca de 30 graus, com P e S ≤ 0,04 % na maioria (graus de usinagem fácil têm P ou S/Se elevados).",
+   "valores": [
+    {"parametro": "CF-8 (19Cr-9Ni)", "valor": "C ≤ 0,08; Cr 18,0–21,0; Ni 8,0–11,0 %", "item": "Tabela 2"},
+    {"parametro": "CF-8M (19Cr-10Ni-Mo)", "valor": "C ≤ 0,08; Cr 18,0–21,0; Ni 9,0–12,0; Mo 2,0–3,0 %", "item": "Tabela 2"},
+    {"parametro": "CF-3 / CF-3M", "valor": "C ≤ 0,03; Cr 17,0–21,0; Ni 8,0–12,0 / 9,0–13,0; Mo (3M) 2,0–3,0 %", "item": "Tabela 2"},
+    {"parametro": "CK-20 (25Cr-20Ni)", "valor": "C ≤ 0,20; Mn ≤ 2,00; Cr 23,0–27,0; Ni 19,0–22,0 %", "item": "Tabela 2"},
+    {"parametro": "CA-15 (12Cr)", "valor": "C ≤ 0,15; Mn ≤ 1,00; Si ≤ 1,50; Cr 11,5–14,0; Ni ≤ 1,00; Mo ≤ 0,50 %", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Tratamento térmico (Tabela 1)",
+   "item": "6, Tabela 1",
+   "texto": "Austeníticos: solubilização e têmpera em água (ou resfriamento rápido). Martensíticos: têmpera ao ar e revenido, ou recozimento.",
+   "valores": [
+    {"parametro": "CF-8, CF-8M, CF-8C, CG-12, CF-20, CF-16F…", "valor": "≥ 1900 °F [1040 °C], têmpera em água", "item": "Tabela 1"},
+    {"parametro": "CH-10, CH-20, CE-30, CK-20", "valor": "≥ 2000 °F [1093 °C], têmpera em água", "item": "Tabela 1"},
+    {"parametro": "CA-15, CA-15M, CA-40, CA-40F", "valor": "≥ 1750 °F [955 °C] ar + revenido ≥ 1100 °F [595 °C], ou recozido ≥ 1450 °F [790 °C]", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Reparo por solda",
+   "item": "8, S13, Tabela 3",
+   "texto": "CA-28MWV só com acordo. Remoção de defeitos a quente pede pré-aquecimento pela Tabela 3; reparos seguem o mesmo padrão de inspeção das peças. Martensíticos (CA-6NM, CA-15, CA-15M, CB-6, CA-40) são revenidos de novo após reparo (revenido local permitido); nos demais o TTPS não é exigido — se a corrosão pedir, comprar pela A744. Pelo suplementar S13, reparo maior exige tratamento térmico nos austeníticos listados.",
+   "valores": [
+    {"parametro": "Reparo maior — profundidade da cavidade", "valor": "> 20 % da parede real ou > 1 in [25 mm], o menor", "item": "S13.1", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "Reparo maior — área da cavidade", "valor": "> ≈ 10 in² [65 cm²], ou peça que vazou no hidrostático", "item": "S13.1", "cota": "esquemas/asme-ii-fundido.svg#cavidade"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Suplementares: ensaios mecânicos e dureza",
+   "item": "S1–S14, Tabela S12.1",
+   "texto": "Opcionais: PM, RX, LP, US, exame do chanfro de reparo, certificado, aprovação prévia de reparo maior, corrosão intergranular (A262; para graus estabilizados ou ≤ 0,03 % C, em condição sensibilizada), tração (barras de blocos-quilha da A781 ou de peças, por acordo; até três reaustenitizações sem aprovação) e dureza Brinell nos não austeníticos.",
+   "valores": [
+    {"parametro": "CF-8 / CF-8M / CF-3M — tração / escoamento / along.", "valor": "70 [485] / 30 [205] ksi [MPa] / 35, 30, 30 %", "item": "Tabela S12.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "CA-15 e CA-15M", "valor": "90 [620] / 65 [450] ksi [MPa] / 18 %; estricção 30 %", "item": "Tabela S12.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "CA-40", "valor": "100 [690] / 70 [485] ksi [MPa] / 15 %; estricção 25 %", "item": "Tabela S12.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Dureza máx. — CA-15, CA-15M, CB-30, CC-50 / CA-6NM / CA-40, CA-40F", "valor": "241 / 285 / 269 HB", "item": "S14.1"},
+    {"parametro": "Dureza CA-28MWV", "valor": "302–352 HB (recozido ≤ 269 HB)", "item": "S14.1"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  }
+ ]
+}

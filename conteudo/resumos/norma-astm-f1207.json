@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-F1207",
+ "titulo": "ASTM F1207M (96) — Monitores de isolamento para sistemas elétricos CA não aterrados energizados",
+ "secoes": [
+  {
+   "titulo": "Escopo, definições e tipos",
+   "item": "1, 3, 4",
+   "texto": "Dispositivos instalados permanentemente para detectar falta ôhmica de isolamento à terra em sistemas CA isolados (sem ligação intencional de fase ou neutro à terra, que continuam operando com um condutor à terra — esquema IT, típico de navios). Não cobre sistemas CC nem CA com componente CC, salvo conversão isolada por transformador. O monitor sobrepõe uma tensão CC de medição entre o sistema e a terra e compara a resistência de isolamento total com o valor de resposta (set point) do alarme.",
+   "valores": [
+    {"parametro": "Tipo 1 / 2", "valor": "115 V, 60 Hz / 115 V, 400 Hz (tri ou monofásico)", "item": "4.1, 4.2"},
+    {"parametro": "Tipo 3 / 4", "valor": "440 V, 60 Hz / 440 V, 400 Hz", "item": "4.3, 4.4"},
+    {"parametro": "Tipo 5", "valor": "até 1000 V, 50 a 400 Hz", "item": "4.5"}
+   ],
+   "figuras": ["esquemas/cabo-ensaio-resistencia-isolamento.svg"]
+  },
+  {
+   "titulo": "Requisitos de desempenho",
+   "item": "5, 6",
+   "texto": "Pedido: tensão e frequência nominais, faixa do valor de resposta em kΩ e opções (botão de teste, ohmímetro, indicadores). Operação contínua e sob demanda; saída para alarme remoto sonoro/visual e/ou indicação remota da isolação; ajuste protegido contra alteração não autorizada quando pedido; dispositivo de teste embutido (com o valor do resistor marcado) ou conexão para um; indicação visual da atuação. Distâncias de escoamento e isolação no ar pela UL 1053 até 300 V (acima, IEC 664).",
+   "valores": [
+    {"parametro": "Tensão de medição com 110 % da alimentação", "valor": "aumento ≤ 10 %", "item": "6.1"},
+    {"parametro": "Resistência interna CA", "valor": "≥ 250 Ω/V da tensão nominal; mínimo 15 kΩ", "item": "6.4", "nota": "A norma escreve '15 kV' — unidade trocada (é resistência, kΩ)."},
+    {"parametro": "Resistência interna CC / corrente de medição", "valor": "≥ 30 Ω/V da tensão nominal / ≤ 12 mA", "item": "6.5"},
+    {"parametro": "Tolerância de resposta e do ohmímetro", "valor": "± 5 % do valor ajustado (25 ± 5 °C, tensão nominal)", "item": "6.6, 6.11"},
+    {"parametro": "Temperatura de operação / armazenagem", "valor": "0 a 50 °C / −20 a +60 °C", "item": "6.8"},
+    {"parametro": "Contatos dos relés de alarme", "valor": "≥ 2 A em 250 V CA ou 0,5 A em 120 V CC", "item": "6.12"}
+   ],
+   "figuras": ["esquemas/painel-baixa-tensao.svg"]
+  },
+  {
+   "titulo": "Marcação, manual e ensaios",
+   "item": "7–9",
+   "texto": "Na caixa: fabricante, tipo, diagrama de ligação, tensões nominal e de alimentação, frequência, valor/faixa de resposta, resistor de teste e série ou ano. Manual: funcionamento, resistências internas, tensão CC de medição, corrente máxima em curto, relés, aviso de que tensão CC externa nos terminais falseia a leitura ou destrói o monitor e o valor que ele suporta. Ensaio de tipo: reduzir a resistência simulada lentamente (contínua ou em degraus) e verificar a tolerância; voltímetro com resistência interna ≥ 100 vezes a interna CC do monitor; nos ajustáveis, ≥ 5 pontos da faixa. Ensaio de produção em cada unidade: marcação, resposta (início e fim da faixa), dispositivo de teste, instrumentos e tensão aplicada com terminais jumpeados entre grupos e contra partes metálicas.",
+   "valores": [
+    {"parametro": "Tensão aplicada de produção", "valor": "2 × tensão nominal + 1000 V CA por 1 s", "item": "9.2.4"},
+    {"parametro": "Pontos de ensaio (resposta ajustável)", "valor": "≥ 5 na faixa (tipo); início e fim (produção)", "item": "9.1.4, 9.2.3"}
+   ],
+   "figuras": ["esquemas/cabo-ensaio-resistencia-isolamento.svg"]
+  }
+ ]
+}

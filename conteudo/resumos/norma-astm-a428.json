@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-A428",
+ "titulo": "ASTM A428/A428M (95) — Massa de revestimento de alumínio em artigos de ferro e aço",
+ "secoes": [
+  {
+   "titulo": "Escopo e princípio",
+   "item": "1, 3",
+   "texto": "Pesagem antes e depois da remoção química do alumínio para obter a massa de revestimento de chapas, fios e outros artigos aluminizados. O alumínio protege principalmente como barreira relativamente inerte; camadas mais pesadas resistem melhor a danos mecânicos que rompem o revestimento. Mesma lógica de cálculo da A90 (zinco).",
+   "valores": [
+
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Corpos de prova",
+   "item": "5",
+   "texto": "Chapa: área mínima, mas preferir a área que dá leitura direta em oz/ft². Fio: comprimento livre acima do mínimo, pedaços somados se preciso. Outros artigos: área mínima revestida, várias peças se forem pequenas; em parafusos, fora da rosca.",
+   "valores": [
+    {"parametro": "CP de chapa — área mínima / preferida", "valor": "3 in² [2000 mm²] / ≈ 5 in² [3300 mm²]", "item": "5.1"},
+    {"parametro": "CP de chapa (inch-pound)", "valor": "5,08 in² — quadrado 2,25 ± 0,01 in ou disco Ø 2,54 ± 0,01 in", "item": "Nota 2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#lado"},
+    {"parametro": "CP de chapa (SI)", "valor": "3330 mm² — quadrado 57,7 ± 0,1 mm ou disco Ø 65,1 ± 0,1 mm", "item": "Nota 2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#disco"},
+    {"parametro": "CP de fio — comprimento", "valor": "> 12 in (≈ 300 mm); de preferência ≈ 24 in (≈ 600 mm)", "item": "5.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#comprimento-fio"},
+    {"parametro": "Outros artigos — área mínima", "valor": "3 in² [1935 mm²]", "item": "5.3", "nota": "A A90 usa 2000 mm² para a mesma área de 3 in²."}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Remoção do alumínio",
+   "item": "4, 6",
+   "texto": "Dois métodos. (1) NaOH 20 % quente até cessar a reação forte, esfregar com esponja (sem abrasivo), mergulho rápido em HCl concentrado frio, e repetir os ciclos até o HCl não reagir mais (1 a 3 ou mais ciclos). Não deixar muito tempo no NaOH — isso atrapalha a remoção seguinte. Béquer menos que meio cheio para não transbordar espuma. (2) Mistura de SbCl3 e SnCl2 em HCl, solução nova a cada ensaio; se sobrar revestimento, repetir com solução nova. Pode liberar estibina: exaustão.",
+   "valores": [
+    {"parametro": "Solução de NaOH", "valor": "20 % em massa, ≈ 90 °C (abaixo da ebulição ≈ 105 °C)", "item": "4.5, 6.4, Nota 3"},
+    {"parametro": "Imersão no HCl (método 1)", "valor": "≤ 3 s, temperatura ambiente", "item": "6.4"},
+    {"parametro": "Perda de massa num ciclo extra se já está limpo", "valor": "≈ 0,005 g (CP quadrado de 2,25 in [57,2 mm])", "item": "Nota 5", "cota": "esquemas/revestimento-massa-corpo-prova.svg#lado"},
+    {"parametro": "Soluções do método 2", "valor": "200 g SbCl3/L HCl + 100 g SnCl2·2H2O/L HCl, 100 mL de cada", "item": "4.3, 4.6, 6.5"},
+    {"parametro": "Tempo / temperatura (método 2)", "valor": "1 a 4 min; ≤ 38 °C", "item": "6.5"},
+    {"parametro": "Pesagem", "valor": "0,01 g", "item": "6.3"},
+    {"parametro": "Espessura da chapa decapada (área não mensurável)", "valor": "resolução 0,001 in [0,01 mm]", "item": "6.6", "cota": "esquemas/revestimento-massa-corpo-prova.svg#espessura-chapa"},
+    {"parametro": "Diâmetro do fio decapado", "valor": "média de 2 medidas a 90°, 0,001 in [0,01 mm]", "item": "6.7", "cota": "esquemas/revestimento-massa-corpo-prova.svg#diametro-fio"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Cálculo, relatório e precisão",
+   "item": "7, 8, 9",
+   "texto": "Fórmulas iguais às da A90: chapa (W1 − W2)/A × K ou por espessura; fio (W1 − W2)/W2 × D × M; artigos de espessura uniforme (W1 − W2)/W2 × G × Z. Na chapa a massa é a soma das duas faces (que não são necessariamente iguais).",
+   "valores": [
+    {"parametro": "Z — artigo de espessura uniforme (G em mm, g/m²)", "valor": "3,92 × 10³", "item": "7.3.2.2"},
+    {"parametro": "Arredondamento do resultado", "valor": "0,01 oz/ft² ou 1 g/m²", "item": "8.1.2, 8.1.3"},
+    {"parametro": "Repetibilidade / reprodutibilidade (chapa)", "valor": "0,031 oz/ft² [9,5 g/m²] / 0,034 oz/ft² [10,4 g/m²]", "item": "9.1.1"}
+   ]
+  }
+ ]
+}

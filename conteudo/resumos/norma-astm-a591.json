@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-A591",
+ "titulo": "ASTM A591/A591M (98) — Chapa de aço zincada eletroliticamente, camada leve",
+ "secoes": [
+  {
+   "titulo": "Escopo e classes de camada",
+   "item": "1, 4, 6.1, Tabela 1",
+   "texto": "Zinco depositado por eletrólise em camada leve sobre chapa de aço laminada a quente ou a frio (CS, DS, DDS, EDDS, SS, HSLAS, pelas specs de substrato listadas), para algum ganho de resistência à corrosão com conformação, resistência ou pintura. O processo praticamente não altera as propriedades do metal base. Para camadas mais pesadas, ver A879. Mínimo por face em ponto único. Pedido pela espessura total (base + camada).",
+   "valores": [
+    {"parametro": "10Z Flash — massa / espessura por face", "valor": "0,01 oz/ft² / 0,017 mil [03G: 3 g/m² / 0,42 µm]", "item": "Tabela 1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"},
+    {"parametro": "20Z Intermediária", "valor": "0,02 oz/ft² / 0,034 mil [06G: 6 g/m² / 0,84 µm]", "item": "Tabela 1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"},
+    {"parametro": "40Z Plena", "valor": "0,04 oz/ft² / 0,068 mil [12G: 12 g/m² / 1,68 µm]", "item": "Tabela 1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"},
+    {"parametro": "80Z Dupla", "valor": "0,08 oz/ft² / 0,136 mil [24G: 24 g/m² / 3,36 µm]", "item": "Tabela 1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"},
+    {"parametro": "Espessura total pedida", "valor": "base + revestimento, em decimal", "item": "5.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg", "esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Medição da camada",
+   "item": "6.2, 6.3",
+   "texto": "Três métodos: pesar–remover–pesar (A90, destrutivo; dá cada face se uma for protegida), fluorescência de raios X (A754, contínuo na linha) e coulométrico (B504, rápido para camadas leves). Arbitragem combinada; sem acordo, A90. Conversão aproximada massa ↔ espessura.",
+   "valores": [
+    {"parametro": "Conversão massa → espessura", "valor": "1 oz/ft² ≈ 1,7 mil; 1 g/m² ≈ 0,14 µm (1 µm ≈ 7,14 g/m²)", "item": "6.2.5", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"},
+    {"parametro": "Distância mín. do corpo de prova à borda", "valor": "1 in [25 mm]", "item": "6.3.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#borda"}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Dobramento da camada",
+   "item": "6.4",
+   "texto": "CS/DS/DDS/EDDS: dobrar 180° sobre si mesma (0t) em qualquer direção sem descascar por fora. SS: 180° com diâmetro conforme a classe; HSLAS: pelo Apêndice X1 da A607. Descascamento junto à borda do corpo de prova não reprova. A camada eletrolítica costuma aderir bem, mas pode empoar se muito deformada ou cunhada.",
+   "valores": [
+    {"parametro": "Faixa ignorada junto à borda", "valor": "1/4 in [6 mm]", "item": "6.4.2", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#faixa-ignorada"},
+    {"parametro": "Largura do corpo de prova de dobramento", "valor": "2 a 4 in [50 a 100 mm]", "item": "6.4.4", "cota": "esquemas/revestimento-massa-corpo-prova.svg#largura"},
+    {"parametro": "Distância mín. do corpo de prova à borda da chapa", "valor": "2 in [50 mm]", "item": "6.4.4", "cota": "esquemas/revestimento-massa-corpo-prova.svg#borda"},
+    {"parametro": "Dobramento CS/DS/DDS/EDDS", "valor": "180° sobre si mesma (0t)", "item": "6.4.1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#raio-dobramento"}
+   ],
+   "figuras": ["esquemas/galvanizacao-imersao-ensaios.svg", "esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Dimensões, certificado e marcação",
+   "item": "7, 8, 9",
+   "texto": "Tolerâncias pela A568 conforme o aço. Certificado/relatório quando pedido (análise de corrida, ensaios), sem assinatura obrigatória. Embalagem pela A700; etiqueta em cada bobina ou volume com fabricante, ASTM, peso, pedido e identificação.",
+   "valores": [
+
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  }
+ ]
+}

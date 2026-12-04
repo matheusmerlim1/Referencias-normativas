@@ -1,0 +1,55 @@
+{
+ "id": "ASTM-F1321",
+ "titulo": "ASTM F1321 (92) — Prova de estabilidade (levantamento de peso leve e prova de inclinação) para deslocamento leve e centro de gravidade do navio",
+ "secoes": [
+  {
+   "titulo": "Escopo e teoria",
+   "item": "1–4",
+   "texto": "Guia para determinar o navio leve (completo, sem consumíveis, carga, tripulação e líquidos, exceto fluidos de máquinas em nível de operação). Duas tarefas: levantamento de pesos (auditar o que acrescentar, retirar ou mudar de lugar, com peso e posição longitudinal, transversal e vertical) e prova de inclinação (mover pesos conhecidos transversalmente e medir a variação do ângulo de banda). Exigida ao fim da construção e após grandes conversões, em águas abrigadas e tempo calmo. Para pequenas bandas o centro de carena gira em torno do metacentro M; GM = W·x / (Δ·tan θ); KG = KM − GM. A razão W·x/tan θ é constante: os pontos do gráfico devem formar reta — desvios indicam momentos externos (amarração, vento, fundo, líquidos).",
+   "valores": [
+    {"parametro": "Faixa de pequenos ângulos (M fixo)", "valor": "≈ 0 a 4°, salvo mudança brusca do casco", "item": "4.1", "cota": "esquemas/inclinacao-prova-pendulo.svg#angulo"},
+    {"parametro": "Altura metacêntrica", "valor": "GM = W·x / (Δ·tan θ)", "item": "4.2, eq. 1", "cota": "esquemas/inclinacao-prova-pendulo.svg#GM"},
+    {"parametro": "Centro de gravidade acima da quilha", "valor": "KG = KM − GM", "item": "4.3", "cota": "esquemas/inclinacao-prova-pendulo.svg#KG"},
+    {"parametro": "Ângulo pelo pêndulo", "valor": "tan θ = Z / Y (deflexão / comprimento)", "item": "4.4, eq. 2", "cota": "esquemas/inclinacao-prova-pendulo.svg#deflexao"}
+   ],
+   "figuras": ["esquemas/inclinacao-prova-pendulo.svg", "esquemas/estabilidade-lastro.svg"]
+  },
+  {
+   "titulo": "Superfície livre e tanques",
+   "item": "4.5, 5.2",
+   "texto": "Líquido solto corre para o lado baixo e exagera a banda; água no convés também. Momento de superfície livre = l·b³/(12·Q) (l, b em ft; Q = volume específico, ft³/t) — cresce com o cubo da largura e independe da altura e posição do tanque; mesmo pouco líquido no fundo de um tanque largo ou do porão deve ser retirado. Preferir tanques vazios e limpos ou completamente cheios (prensados, sem bolsas de ar — rolar o navio antes da sondagem; 98 % 'operacional' não serve). Tanques vazios são inspecionados por dentro após o esgotamento.",
+   "valores": [
+    {"parametro": "Momento de superfície livre", "valor": "l · b³ / (12 · Q)", "item": "eq. 3", "cota": "esquemas/inclinacao-prova-pendulo.svg#tanque-largura"},
+    {"parametro": "Tanques parcialmente cheios admitidos", "valor": "normalmente 1 par BB/BE ou 1 tanque de centro (água, combustível, óleo lubrificante, sanitário…)", "item": "5.2.1.1"},
+    {"parametro": "Nível de tanque parcial — profundo / fundo duplo", "valor": "20 a 80 % / 40 a 60 % cheio, seção regular", "item": "5.2.1.2", "cota": "esquemas/inclinacao-prova-pendulo.svg#calado"}
+   ],
+   "figuras": ["esquemas/inclinacao-prova-pendulo.svg"]
+  },
+  {
+   "titulo": "Preparação: amarração, pesos e pêndulos",
+   "item": "5.3–5.7",
+   "texto": "Navio completo ao máximo; amarrado em local abrigado, sem esteira de rebocadores, com água suficiente sob o casco; preferir cabos de proa e popa em olhais temporários perto da linha de centro e da linha d'água, folgados; com cais de um só lado, espringues e camelos cilíndricos; guindaste flutuante não amarrado ao navio; rampas retiradas e cabos de terra folgados. Banda zero e trim de projeto, calado sem mudança brusca do plano de flutuação. Pesos compactos, com KG conhecido, numerados e pesados em balança certificada pouco antes; verificar a resistência do convés. Pêndulos de fio monofilamento com pivô livre, protegidos do vento, com cuba de óleo grosso (ou prumo com aletas) e sarrafo de madeira clara fixo, perto do fio sem tocar; comunicação de duas vias com um controle central.",
+   "valores": [
+    {"parametro": "Banda produzida pelos pesos", "valor": "mín. 1°, máx. 4°", "item": "5.5", "cota": "esquemas/inclinacao-prova-pendulo.svg#angulo"},
+    {"parametro": "Curso transversal disponível para os pesos", "valor": "medir a distância máxima x no convés para estimar o peso necessário", "item": "5.5.1.1", "cota": "esquemas/inclinacao-prova-pendulo.svg#deslocamento-peso"},
+    {"parametro": "Número mín. de pêndulos", "valor": "3 (de comprimentos diferentes ajuda a evitar 'combinação' entre anotadores)", "item": "5.6.1, 5.6.3"},
+    {"parametro": "Deflexão mín. do pêndulo para cada lado", "valor": "6 in", "item": "5.6.2", "cota": "esquemas/inclinacao-prova-pendulo.svg#deflexao"},
+    {"parametro": "Comprimento usual do pêndulo", "valor": "≥ 10 ft", "item": "5.6.2", "cota": "esquemas/inclinacao-prova-pendulo.svg#comprimento-pendulo"},
+    {"parametro": "Espessura do sarrafo", "valor": "1/2 a 3/4 in", "item": "5.6.6", "cota": "esquemas/inclinacao-prova-pendulo.svg#sarrafo"}
+   ],
+   "figuras": ["esquemas/inclinacao-prova-pendulo.svg"]
+  },
+  {
+   "titulo": "Execução",
+   "item": "6, 7",
+   "texto": "Documentos (planos de linhas, tabelas de sondagem, posição das marcas de calado, plano de docagem) e equipamentos (3 escalas divididas em décimos de polegada, lápis, giz, trena de sondagem, densímetros, termômetro, tubos de calado). Vistoria prévia de tanques (ventilados e livres de gás) e do navio. Bordas livres/calados logo antes ou depois da inclinação, com pesos e pessoal a bordo, de bote de borda baixa; densidade da água colhida em profundidade (não a da superfície, diluída por chuva). Converter bordas livres em calados moldados e plotar a linha d'água. Ensaio padrão com oito movimentos de peso no mesmo sentido (o 8º recheca o zero e pode ser omitido se a reta estiver boa); medir o deslocamento de centro a centro; cada leitura sob comando 'atenção' / 'marca' com o pêndulo parado; plotar durante o ensaio e refazer movimentos com pontos ruins (vento, amarras, fundo, tanques).",
+   "valores": [
+    {"parametro": "Leituras de borda livre", "valor": "≥ 5 por bordo, aproximadamente equidistantes (ou todas as marcas de calado AV/MN/AR)", "item": "7.1.2.1", "cota": "esquemas/inclinacao-prova-pendulo.svg#borda-livre"},
+    {"parametro": "Densímetro — faixa", "valor": "0,999 a 1,030", "item": "6.2.6"},
+    {"parametro": "Escalas de leitura do pêndulo", "valor": "3, divididas em ao menos décimos de polegada", "item": "6.2.1", "cota": "esquemas/inclinacao-prova-pendulo.svg#deflexao"},
+    {"parametro": "Movimentos de peso", "valor": "8 (o 8º opcional)", "item": "7.1.3.3"}
+   ],
+   "figuras": ["esquemas/inclinacao-prova-pendulo.svg"]
+  }
+ ]
+}
