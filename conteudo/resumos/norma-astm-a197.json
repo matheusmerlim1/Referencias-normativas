@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A197",
+ "titulo": "ASTM A197/A197M (98) — Ferro maleável de cubilô",
+ "secoes": [
+  {
+   "titulo": "Escopo, grau e propriedades",
+   "item": "1, 4, 6, 7, Tabela 1",
+   "texto": "Ferro maleável para peças fundidas em forno cubilô, em grau único, qualificado por barras de ensaio fundidas à parte, do mesmo lote de ferro e tratadas termicamente com as peças. A química fica a critério da fundição, desde que dê as propriedades. A norma avisa que, sem conhecer a geometria e o processo, não há relação quantitativa entre a barra e os vários pontos da peça. Unidades polegada-libra e SI são independentes.",
+   "valores": [
+    {"parametro": "Resistência à tração mín.", "valor": "40 000 psi [275 MPa]", "item": "Tabela 1"},
+    {"parametro": "Escoamento mín.", "valor": "30 000 psi [200 MPa]", "item": "Tabela 1"},
+    {"parametro": "Alongamento mín. em 2 in [50 mm]", "valor": "5 %", "item": "Tabela 1", "nota": "Cópia OCR — o algarismo em polegadas saiu ilegível; valor lido do SI [5] — conferir."}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Ensaio de tração",
+   "item": "7.2, Figs. 1 e 2",
+   "texto": "Corpo de prova fundido na forma das Figs. 1 ou 2 (com o mesmo tipo de material de moldagem da produção), identificado pelo período de vazamento e tratado no mesmo forno e ciclo das peças; ensaiado sem usinar. Área pela média do maior e menor Ø no trecho mais fino da base de medida. Escoamento por extensão de 0,5 % ou offset de 0,2 % (arbitragem: 0,2 % na curva). Três barras por período de vazamento de 4 h; basta uma ensaiada se atender. Defeito no corpo de prova ou ruptura fora dos 50 % centrais permite novo ensaio; reprovação válida pede dois reensaios — falhando um, rejeita-se o período/lote de tratamento. Se for preciso retratar, peças e barras vão juntas. Registros guardados por ≥ 1 ano.",
+   "valores": [
+    {"parametro": "Base de medida", "valor": "2,00 ± 0,01 in [50,0 ± 0,03 mm]", "item": "7.2.2.2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo", "nota": "Tolerância SI lida da cópia OCR — conferir."},
+    {"parametro": "Ø mínimo aceito (média)", "valor": "0,590 in [15 mm]", "item": "7.2.2.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Ø nominal da seção de ensaio", "valor": "5/8 in [16 mm]", "item": "X1.3, Fig. 1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Medição do Ø", "valor": "ao 0,001 in [0,02 mm]", "item": "7.2.2.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Velocidade do travessão (após ½ do escoamento)", "valor": "≤ 0,50 in/min [12,5 mm/min]", "item": "7.2.2.4"},
+    {"parametro": "Alongamento — medição / registro", "valor": "ao 0,01 in [0,25 mm] / ao 0,5 %", "item": "7.2.2.7", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Barras por período de vazamento", "valor": "≥ 3 por período de 4 h", "item": "7.2.3.1"},
+    {"parametro": "Guarda de corpos de prova (se combinado)", "valor": "3 meses após o relatório", "item": "7.2.6"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Microestrutura, sanidade e marcação",
+   "item": "8 a 16, X1",
+   "texto": "Microestrutura: nódulos de carbono revenido distribuídos uniformemente em matriz ferrítica, sem perlita excessiva, carbonetos maciços nem grafita primária (arbitragem pela A247). Peças sãs à vista, sem rechupe ou porosidade evidente; ensaio de sanidade só se pedido. Dimensões pelo desenho ou modelo do comprador; superfície limpa, sem areia. Marca do fabricante e nº da peça quando couber. Solda em ferro maleável altera muito a estrutura da ZTA: só sob controle metalúrgico e com tratamento pós-solda; solda de campo ou em montagens não é recomendada sem ensaiar a peça completa.",
+   "valores": [
+    {"parametro": "Marcação de serviço a vapor", "valor": "acima de 150 psi [1000 kPa]: fabricante + pressão de serviço", "item": "12.2"}
+   ]
+  }
+ ]
+}

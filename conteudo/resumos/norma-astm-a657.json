@@ -1,0 +1,44 @@
+{
+ "id": "ASTM-A657",
+ "titulo": "ASTM A657/A657M (98a) — Folha preta cromada eletroliticamente (TFS), simples e dupla redução",
+ "secoes": [
+  {
+   "titulo": "Escopo e pedido",
+   "item": "1, 3",
+   "texto": "Folha preta de simples ou dupla redução revestida eletroliticamente com cromo metálico e óxido de cromo (aço \"tin free\", TFS/ECCS), em bobina ou folha cortada, para latas, tampas e rolhas metálicas. Requisitos gerais pela A623/A623M. O pedido indica: simples ou dupla redução, espessura, oleamento, tipo de aço (MR, L…), têmpera (T-3, T-4…) ou designação mecânica (DR-8, DR-9…), acabamento (7B, 7C…), largura da bobina ou tamanho da folha (sentido de laminação sublinhado), Ø interno aceito e massa ou Ø externo máximos da bobina, embalagem e exigências especiais. Bobina não permite a mesma triagem da folha cortada.",
+   "valores": [
+    {"parametro": "Faixa de espessura", "valor": "0,0050 a 0,0149 in [0,13 a 0,38 mm]", "item": "1.2", "cota": "esquemas/folha-flandres-bobina-chapa.svg#espessura"},
+    {"parametro": "Ø interno padrão da bobina", "valor": "≈ 16 in [410 mm]", "item": "3.1.9", "cota": "esquemas/folha-flandres-bobina-chapa.svg#bobina-di"},
+    {"parametro": "Exemplo de pedido (bobina)", "valor": "simples redução, 0,0093 in, MR, T-3, 35 6/16 in, Ø int. 16 in, Ø ext. máx. 59 in, 25 000 lb [0,235 mm, 900 mm, 410 / 1500 mm, 11 500 kg]", "item": "3, Nota 1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#bobina-de"},
+    {"parametro": "Exemplo de pedido (folha)", "valor": "dupla redução, 0,0061 in, MR, DR 8, 31 × 32 in [0,155 mm, 788 × 813 mm]", "item": "3, Nota 2", "cota": "esquemas/folha-flandres-bobina-chapa.svg#comprimento"},
+    {"parametro": "Densidade do aço (cálculo de massa)", "valor": "0,2836 lb/in³ [7850 kg/m³]", "item": "3, Nota 4"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Massa de cromo e amostragem",
+   "item": "4, Anexos A1 a A3",
+   "texto": "O revestimento total é cromo metálico + óxidos de cromo, determinados separadamente e expressos em mg de cromo por área em cada face. Amostragem: bobina — uma tira transversal por bobina, mín. 3 bobinas (lote de 1–2: todas), 3 pontos por tira (borda, centro, borda); folha — uma a cada 50 pacotes, mín. 3 de fardos diferentes. A média de todos os pontos é o valor de ensaio. Métodos nos anexos: o óxido é removido em NaOH quente e o cromo metálico é dissolvido eletroliticamente e dosado por fotometria (difenilcarbazida).",
+   "valores": [
+    {"parametro": "Cromo metálico — médio nominal / mín. / máx. (por face)", "valor": "5 / 3 / 13 mg/ft² [54 / 32 / 140 mg/m²]", "item": "4.1.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#revestimento"},
+    {"parametro": "Cromo no óxido — médio mín. / máx. (por face)", "valor": "0,7 / 2,5 mg/ft² [8 / 27 mg/m²]", "item": "4.1.2", "cota": "esquemas/folha-flandres-bobina-chapa.svg#revestimento"},
+    {"parametro": "Ponto de ensaio — área usual", "valor": "4 in² [25,8 cm²]", "item": "4.2.1.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#amostra"},
+    {"parametro": "Ponto de ensaio — borda externa da amostra a partir da borda da tira", "valor": "≥ 1 in [25 mm]", "item": "4.2.1.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#amostra"},
+    {"parametro": "Faixa do método de cromo metálico", "valor": "1 a 15 mg Cr/ft² [10,8 a 161 mg/m²]", "item": "A1.1.1"},
+    {"parametro": "Remoção do óxido / corrente de dissolução", "valor": "NaOH 10 N a 90 °C por 10 min / 10 a 20 mA em NaOH 1 N", "item": "A1.2.1, A1.6.1"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Acabamento e óleo",
+   "item": "5 a 8",
+   "texto": "Simples redução: acabamentos de cilindro retificado 7B (liso, usos especiais) e 7C (padrão) ou jateado 5C (uso geral) e 5D (especial). Dupla redução: só retificado (7C). Óleo muito fino nas duas faces (ATBC, estearato de butila ou DOS, podendo levar tensoativo) contra abrasão no corte, bobinamento e manuseio — não é lubrificante de estampagem.",
+   "valores": [
+    {"parametro": "Rugosidade 7C — simples / dupla redução", "valor": "10 a 25 µin Ra (0,254–0,635 µm) / 6 a 25 µin Ra (0,152–0,635 µm)", "item": "5.1.1.2, 5.2.1.1"},
+    {"parametro": "Rugosidade 5C", "valor": "30 a 60 µin Ra (0,760 a 1,52 µm)", "item": "5.1.2.1"},
+    {"parametro": "Massa de óleo usual", "valor": "≈ 0,10 a 0,40 g/caixa-base [0,50 a 2,00 g/SITA; 5 a 20 mg/m²]", "item": "6.1.2", "nota": "O texto SI da norma traz \"0.50 to 200 g/SITA\" — erro tipográfico (2,00)."}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  }
+ ]
+}

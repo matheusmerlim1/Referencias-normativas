@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-A532",
+ "titulo": "ASTM A532/A532M (93a, reapr. 1999) — Ferros fundidos resistentes à abrasão",
+ "secoes": [
+  {
+   "titulo": "Escopo, pedido e tratamento térmico",
+   "item": "1, 3, 4, 5",
+   "texto": "Ferros fundidos brancos ligados para alta resistência ao desgaste abrasivo (mineração, moagem, movimentação de terra, indústria). Ficam de fora os brancos simples e de baixa liga (só carbonetos e perlita). O pedido indica classe e tipo, peça/desenho, coquilhamento localizado (com desenho marcado), condição de tratamento, nível de dureza e método (Brinell, Rockwell ou Vickers; se omitido, escolha do fabricante). Condições de entrega: bruta de fusão, bruta com alívio de tensões, temperada, temperada com alívio, ou amolecida para usinagem. Se a condição de entrega não for a de uso, o tratamento final é do comprador.",
+   "valores": [
+    {"parametro": "Classes II e III recozidas para usinar — dureza máx.", "valor": "400 HB (temperar depois de usinar)", "item": "5.4"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-branco-dureza-camada.svg"]
+  },
+  {
+   "titulo": "Composição por classe e tipo",
+   "item": "6, Tabela 1",
+   "texto": "Classe I = Ni-Cr (Ni-Hard); classe II = cromo-molibdênio 12 a 20 % Cr; classe III = 25 % Cr. Espectrometria, raios X ou via úmida servem para rotina, calibradas contra os métodos árbitros (E351; Mo pela E350). Microestrutura esperada: carbonetos, martensita, bainita, austenita (raramente um pouco de grafita ou perlita) — só verificada por acordo ou em disputa.",
+   "valores": [
+    {"parametro": "I A Ni-Cr-HC / I B Ni-Cr-LC — C", "valor": "2,8–3,6 / 2,4–3,0 %", "item": "Tabela 1"},
+    {"parametro": "I A e I B — Ni / Cr / Mo máx.", "valor": "3,3–5,0 / 1,4–4,0 / 1,0 %", "item": "Tabela 1"},
+    {"parametro": "I C Ni-Cr-GB — C / Ni máx. / Cr", "valor": "2,5–3,7 / 4,0 / 1,0–2,5 %", "item": "Tabela 1"},
+    {"parametro": "I D Ni-HiCr — C / Si máx. / Ni / Cr", "valor": "2,5–3,6 / 2,0 / 4,5–7,0 / 7,0–11,0 %", "item": "Tabela 1"},
+    {"parametro": "II A / II B / II D — Cr", "valor": "11,0–14,0 / 14,0–18,0 / 18,0–23,0 %", "item": "Tabela 1"},
+    {"parametro": "III A — Cr", "valor": "23,0–30,0 %", "item": "Tabela 1"},
+    {"parametro": "Classes II e III — C / Ni máx. / Mo máx. / Cu máx.", "valor": "2,0–3,3 / 2,5 / 3,0 / 1,2 %", "item": "Tabela 1", "nota": "II D tem Si 1,0–2,2 %; os demais Si ≤ 1,5 %."},
+    {"parametro": "Mn máx. (todos)", "valor": "2,0 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx. — classe I", "valor": "0,3 (0,10 no I D) / 0,15 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx. — classes II e III", "valor": "0,10 / 0,06 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-branco-dureza-camada.svg"]
+  },
+  {
+   "titulo": "Dureza",
+   "item": "8, 9, Tabela 2",
+   "texto": "Dureza pela Tabela 2, na superfície original da peça ou pouco abaixo. Brinell com esfera de carboneto de tungstênio e 3000 kgf, Rockwell C (cone de diamante, 150 kgf) ou Vickers, conforme o comprador. Em peça fundida em areia, a dureza tem de se manter em profundidade (o material mais mole só no centro térmico); a amostragem é combinada. Em peça coquilhada, as áreas não coquilhadas seguem o mínimo de areia.",
+   "valores": [
+    {"parametro": "Bruto (areia) mín. — I A, I B, I C, II A", "valor": "550 HB / 53 HRC / 600 HV", "item": "Tabela 2"},
+    {"parametro": "Bruto (areia) mín. — I D", "valor": "500 HB / 50 HRC / 540 HV", "item": "Tabela 2"},
+    {"parametro": "Bruto (areia) mín. — II B, II D, III A", "valor": "450 HB / 46 HRC / 485 HV", "item": "Tabela 2"},
+    {"parametro": "Temperado (areia) mín. — nível 1 / nível 2", "valor": "600 HB, 56 HRC, 660 HV / 650 HB, 59 HRC, 715 HV", "item": "Tabela 2"},
+    {"parametro": "Coquilhado mín. — I A, I B, I C / I D, II A", "valor": "600 HB / 550 HB", "item": "Tabela 2"},
+    {"parametro": "Amolecido máx. — I C, II, III", "valor": "400 HB / 41 HRC / 430 HV", "item": "Tabela 2"},
+    {"parametro": "Local de medição", "valor": "superfície original ou até 1/8 in [3 mm] abaixo", "item": "8.2", "cota": "esquemas/ferro-fundido-branco-dureza-camada.svg#superficie"},
+    {"parametro": "Dureza em profundidade (areia)", "valor": "≥ 90 % do mínimo de superfície até 40 % da seção", "item": "Tabela 2, nota A", "cota": "esquemas/ferro-fundido-branco-dureza-camada.svg#profundidade"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-branco-dureza-camada.svg"]
+  }
+ ]
+}

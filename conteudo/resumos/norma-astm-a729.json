@@ -1,0 +1,81 @@
+{
+ "id": "ASTM-A729",
+ "titulo": "ASTM A729 (93, reapr. 1999) — Eixos de aço-liga temperados e revenidos para metrô e ferrovia elétrica",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 3, 4",
+   "texto": "Eixos maciços de aço-liga, temperados e revenidos, para rolamento de rolos e corpo usinado, em carros de metrô e trens suburbanos elétricos (motores ou não, mangas internas ou externas). O pedido traz o desenho com dimensões, tolerâncias mais restritas, acabamento e local da estampagem. Aço de Siemens-Martin, forno elétrico ou oxigênio básico, com descarte suficiente. Forjado direto do lingote ou de blocos. Blocos e eixos resfriados lentamente (caixas, coifas, fornos); eixo tratado direto do forjamento esfria abaixo da transformação (≈ 1000 °F) antes de reaquecer e não pode cair abaixo de 500 °F sem resfriamento lento; com aço desgaseificado a vácuo basta resfriar os blocos empilhados. Têmpera em meio adequado e revenido abaixo da faixa crítica (fornos por batelada ou contínuos). Desempeno antes da usinagem, de preferência quente.",
+   "valores": [
+    {"parametro": "Redução mínima do lingote/bloco ao forjado", "valor": "3:1", "item": "4.3"},
+    {"parametro": "Eixo tratado direto do forjamento", "valor": "resfriar até ≈ 1000 °F (538 °C) antes de reaquecer; não abaixo de 500 °F (260 °C) sem resfriamento lento", "item": "4.4.4"},
+    {"parametro": "Desempeno", "valor": "de preferência ≥ 950 °F (510 °C); abaixo disso, alívio de tensões depois", "item": "4.6"}
+   ],
+   "figuras": ["esquemas/ferrovia-eixo-rodeiro.svg"]
+  },
+  {
+   "titulo": "Composição, microestrutura e tração",
+   "item": "5 a 7, Tabelas 1 a 3",
+   "texto": "Análise de corrida (C, Mn, P, S, Si) informada; análise de produto opcional em um eixo por corrida, a meio caminho entre centro e superfície, numa ponta ou no prolongamento (cavacos de broca ou do corpo de tração). Micrografia (100×) de cada corrida e lote de tratamento, na parte não deformada do corpo de tração, face transversal: grão uniforme e fino. Tração após o tratamento final, em corpo redondo padrão de base 2 in tirado a meio raio, paralelo ao eixo, do prolongamento (em ≥ 5 % dos eixos de cada corrida e lote) ou de um eixo. Um ensaio por corrida e classe de tamanho, representando no máximo 70 eixos. Escoamento com extensômetro de 0,0002 in, a 0,6 % de deformação total ou offset 0,2 %. Até 3 retratamentos.",
+   "valores": [
+    {"parametro": "C máx. / Mn / Si mín.", "valor": "0,60 / 1,30–1,70 / 0,15 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,045 / 0,050 %", "item": "Tabela 1"},
+    {"parametro": "Tolerância de produto (seção ≤ 100 in²) — Mn / P / S / Si", "valor": "0,06 / 0,008 / 0,008 / 0,02 %", "item": "Tabela 2"},
+    {"parametro": "Broca para cavacos de análise", "valor": "Ø 5/8 in (16 mm)", "item": "5.3"},
+    {"parametro": "Tamanho de grão", "valor": "nº 5 ou mais fino (E112)", "item": "6.3"},
+    {"parametro": "Prolongamento de ensaio — Ø (pelo Ø forjado da manga)", "valor": "acima de 4 in (102 mm) até 7 in (178 mm)", "item": "7.1.2, Tabela 3", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#manga"},
+    {"parametro": "Tração / escoamento mín.", "valor": "100 ksi (690 MPa) / 65 ksi (450 MPa)", "item": "Tabela 3"},
+    {"parametro": "Alongamento em 2 in / estricção mín.", "valor": "20 % / 45 %", "item": "Tabela 3"},
+    {"parametro": "Eixos com prolongamento de ensaio", "valor": "≥ 5 % de cada corrida e lote de tratamento", "item": "7.2.1"},
+    {"parametro": "Eixos por ensaio (lote de tratamento)", "valor": "≤ 70", "item": "7.3.2, 7.3.3"}
+   ],
+   "figuras": ["esquemas/ferrovia-eixo-rodeiro.svg"]
+  },
+  {
+   "titulo": "Ultrassom pelas faces",
+   "item": "8, Figs. 1 e 2",
+   "texto": "Verifica a penetrabilidade de face a face e detecta descontinuidades. Aparelho pulso-eco a 2,25 MHz, após tratamento e usinagem/centragem das pontas. Sensibilidade ajustada num bloco de eixo temperado e revenido com furo de fundo plano; varredura pelas duas faces (área máxima), acompanhando o eco da face oposta e corrigindo a amplitude pela distância (DAC eletrônica ou curvas próprias do equipamento). Indicações falsas de mudanças de seção não reprovam. Eixo aprovado recebe a letra \"T\" na face, junto ao nº de corrida/série. Referências alternativas (bloco Alcoa série A nº 1, bloco E127 1-0300) podem ser usadas se correlacionadas.",
+   "valores": [
+    {"parametro": "Transdutor", "valor": "quartzo 1 in (25,4 mm) quadrado ou Ø 1 1/8 in (28,6 mm); titanato de bário Ø 3/4 a 1 in", "item": "8.2.3", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#transdutor"},
+    {"parametro": "Bloco de referência — furo", "valor": "Ø 1/8 in (3,18 mm) × 1 in (25,4 mm) de profundidade, a 15 in (381 mm) da face; ajustado a 20 % da tela", "item": "8.4.1.1", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#fbh"},
+    {"parametro": "Acabamento do bloco de referência", "valor": "80–125 µin (2,03–3,18 µm)", "item": "8.4.1.1"},
+    {"parametro": "Furo detectável — até 15 in / 15 a 30 in / > 30 in da face", "valor": "Ø 1/8 / 1/4 / 3/8 in (3,18 / 6,35 / 9,52 mm)", "item": "8.4.1.2", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#distancia-fbh"},
+    {"parametro": "Acabamento das faces de varredura", "valor": "≤ 125 µin (3,18 µm)", "item": "8.4.2.1"},
+    {"parametro": "Penetração longitudinal mínima", "valor": "eco da face oposta ≥ 40 % da tela (senão rejeitar ou retratar)", "item": "8.5.1"},
+    {"parametro": "Zona próxima à face sem resolução", "valor": "≈ 1 in (25,4 mm)", "item": "8.7.4", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#zona-morta"},
+    {"parametro": "Referências alternativas", "valor": "indicação de 1 in (25,4 mm) no bloco Alcoa A nº 1; 1 1/2 in (38,1 mm) no bloco E127 nº 1-0300", "item": "8.7.1"}
+   ],
+   "figuras": ["esquemas/ferrovia-eixo-rodeiro.svg"]
+  },
+  {
+   "titulo": "Tolerâncias, acabamento e marcação",
+   "item": "9 a 15",
+   "texto": "Comprimento e sobremetal conforme o tipo de encomenda. Furos de centro com folga para a ponta do torno, sem rebaixo. Corpo liso com rugosidade limitada; desbaste sem estrias grosseiras. Inspeção de acabamento, imperfeições e dimensões pelo comprador; o fabricante pode corrigir o que for remediável. Amostras de material rejeitado guardadas 14 dias. Estampagem a frio na face ou no rebaixo da manga: mês/ano, fabricante, corrida e nº de série; etiqueta de código de barras (Code 39 recomendado) opcional. S1: macrografia (E381) do prolongamento do maior eixo de cada corrida.",
+   "valores": [
+    {"parametro": "Comprimento — eixo pedido acabado", "valor": "mín. especificado, até + 1/16 in (1,6 mm)", "item": "9.1.1", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#comprimento"},
+    {"parametro": "Comprimento — faceamento final pelo comprador", "valor": "+ 1/8 a + 1/4 in (3,2–6,4 mm) sobre o mínimo", "item": "9.1.2", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#comprimento"},
+    {"parametro": "Comprimento — outros casos", "valor": "mín. especificado, até + 1/8 in (3,2 mm)", "item": "9.1.3", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#comprimento"},
+    {"parametro": "Sobremetal de desbaste no Ø", "valor": "1/8 a 1/4 in (3,2–6,4 mm) acima do Ø acabado (motor: um só Ø pelo maior assento)", "item": "9.1.5", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#sobremetal"},
+    {"parametro": "Sobremetal longitudinal em cada mudança de seção", "valor": "1/8 a 1/4 in", "item": "9.1.5", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#sobremetal"},
+    {"parametro": "Corpo liso — Ø / sobremetal longitudinal", "valor": "até + 1/8 in (3,2 mm) / até 1/8 in", "item": "9.1.6", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#diametro-centro"},
+    {"parametro": "Rugosidade do corpo liso", "valor": "≤ 250 µin (6,35 µm)", "item": "10.2"},
+    {"parametro": "Altura mínima das letras estampadas", "valor": "1/4 in (6,4 mm)", "item": "15.1", "cota": "esquemas/asme-ii-fundido.svg#letras"},
+    {"parametro": "Guarda de amostras rejeitadas", "valor": "14 dias", "item": "13.1"}
+   ],
+   "figuras": ["esquemas/ferrovia-eixo-rodeiro.svg", "esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Imperfeições prejudiciais (Anexo A1)",
+   "item": "A1",
+   "texto": "Costuras, trincas ou dobras transversais/circunferenciais de profundidade indeterminada reprovam em qualquer lugar; linhas-fantasma e manchas sem separação real do metal não. Linha longitudinal em raio de concordância usinado reprova. Linhas longitudinais finas são toleradas nas mangas/guarda-pó, assentos de roda e engrenagem e no corpo liso dentro de limites de comprimento individual e total; excesso no corpo pode ser removido por retífica sem passar do Ø mínimo.",
+   "valores": [
+    {"parametro": "Manga / guarda-pó — linha individual máx.", "valor": "3/4 in (19,1 mm) / 1/2 in (12,7 mm); fora dos raios", "item": "A1.2.1", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#defeito"},
+    {"parametro": "Manga e guarda-pó — soma das linhas > 1/4 in", "valor": "≤ 2 in (50,8 mm) por ponta", "item": "A1.2.1.3", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#defeito"},
+    {"parametro": "Assentos de roda/engrenagem — afastamento das pontas do assento", "valor": "≥ 1 1/2 in (38,1 mm)", "item": "A1.3.1.1", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#extremidade-assento"},
+    {"parametro": "Assentos — linha individual / soma (1/4–1/2 in)", "valor": "≤ 1/2 in (12,7 mm) / ≤ 3 in (76,2 mm) por ponta", "item": "A1.3.1.2, A1.3.1.3", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#defeito"},
+    {"parametro": "Corpo liso — linha individual / soma (1/4–1/2 in)", "valor": "≤ 1/2 in / ≤ 1 1/2 in (38,1 mm) em cada 12 in (305 mm)", "item": "A1.4.1", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#defeito"}
+   ],
+   "figuras": ["esquemas/ferrovia-eixo-rodeiro.svg"]
+  }
+ ]
+}

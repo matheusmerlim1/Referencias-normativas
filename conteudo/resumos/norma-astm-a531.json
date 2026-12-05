@@ -1,0 +1,55 @@
+{
+ "id": "ASTM-A531",
+ "titulo": "ASTM A531/A531M (91, reapr. 1996) — Ultrassom de anéis de retenção de aço de turbogeradores",
+ "secoes": [
+  {
+   "titulo": "Campo de aplicação, pessoal e requisitos gerais",
+   "item": "1, 3 a 8",
+   "texto": "Ultrassom com ondas transversais (angular) e longitudinais em anéis de retenção de turbogerador, por contato ou imersão (ou combinação acordada). Pessoal conhecedor de calibração, efeitos de transdutor, estrutura, distância, linearidade, orientação de defeitos e rugosidade (SNT-TC-1A recomendada). O pedido indica método, frequência e relatório (inclusive C-scan). Todo o volume, após o processamento e tratamento final; faces circunferenciais e axiais planas e paralelas. Posição circunferencial por relógio: o entalhe de ensaio (ou linha pelo nº de série) é 12 h. Acoplante: óleo SAE 20 limpo (contato) ou água, óleo, glicerina sem bolhas (imersão).",
+   "valores": [
+    {"parametro": "Relação Ø interno / parede", "valor": "≥ 5:1", "item": "1.1", "cota": "esquemas/anel-retencao-gerador.svg#diametro-interno"},
+    {"parametro": "Espessura de parede coberta", "valor": "1 a 4 in (25 a 102 mm)", "item": "1.1", "cota": "esquemas/anel-retencao-gerador.svg#parede"},
+    {"parametro": "Velocidade de varredura máx. (sem C-scan)", "valor": "6 in/s (152 mm/s)", "item": "5.3"},
+    {"parametro": "Avanço por passada (contato)", "valor": "≈ 75 % da largura do transdutor", "item": "5.4"},
+    {"parametro": "Linearidade / atenuador", "valor": "± 5 % até ≥ 75 % da tela / exatidão ± 5 %", "item": "6.1.1, 6.1.2"},
+    {"parametro": "Cabeçote angular (contato)", "valor": "45°, 2,25 MHz (1 MHz se a atenuação exigir)", "item": "6.2.1.1"},
+    {"parametro": "Transdutor longitudinal (contato / imersão)", "valor": "5; 2,25 ou 1 MHz; Ø 3/4 a 1 1/8 in (19,0–28,6 mm) / Ø 3/4 a 1 in", "item": "6.2.1.2, 6.2.2.1", "cota": "esquemas/end-ultrassom-rotor-radial.svg#transdutor"},
+    {"parametro": "Rugosidade máx. (Ø ext., Ø int., faces)", "valor": "125 µin (3,18 µm)", "item": "7.1"},
+    {"parametro": "Ondulação máx. (axial e circunferencial)", "valor": "0,001 in (0,02 mm)", "item": "7.1", "cota": "esquemas/anel-retencao-gerador.svg#parede"}
+   ],
+   "figuras": ["esquemas/anel-retencao-gerador.svg", "esquemas/end-ultrassom-rotor-radial.svg"]
+  },
+  {
+   "titulo": "Onda transversal (angular) — entalhe e calibração",
+   "item": "9",
+   "texto": "Entalhe em V no diâmetro externo, longe da ponta para evitar interferência da borda, numa região representativa (escolhida varrendo com ganho alto). Para inspeção axial por imersão, um entalhe circunferencial igual. Em anéis já acabados pode-se usar bloco externo da mesma liga, parede e curvatura. Contato: cabeçote sobre o entalhe, feixe circunferencial; 1º e 2º saltos maximizados; ganho ajustado para o 1º salto e traçam-se as linhas de amplitude e de meia amplitude pelos dois saltos; se o sinal no sentido inverso for muito diferente, refaz-se o entalhe. Imersão: mesma sequência com coluna de água fixa. Varredura circunferencial em passadas sobrepostas, depois girando o cabeçote 180°; varredura axial com a mesma sensibilidade, nos dois sentidos.",
+   "valores": [
+    {"parametro": "Entalhe — ângulo incluído / comprimento", "valor": "60–90° / 1/4 in (6,35 mm), axial", "item": "9.1.1", "cota": "esquemas/anel-retencao-gerador.svg#entalhe-comprimento"},
+    {"parametro": "Entalhe — profundidade", "valor": "maior entre 1 % da parede e 0,020 in (0,51 mm)", "item": "9.1.2", "cota": "esquemas/anel-retencao-gerador.svg#entalhe-profundidade"},
+    {"parametro": "Bloco externo de referência — largura mín.", "valor": "4 in (102 mm), comprimento para 3 saltos", "item": "9.1.3", "cota": "esquemas/anel-retencao-gerador.svg#comprimento"},
+    {"parametro": "Separação 1º–2º salto na tela / altura do 1º salto", "valor": "≈ 1 1/2 in (38 mm) / 1,5 in (38 mm)", "item": "9.2.2, 9.2.3"},
+    {"parametro": "Coluna de água (imersão)", "valor": "3 ± 1/4 in (76 ± 6,35 mm)", "item": "9.3.1.1", "cota": "esquemas/anel-retencao-gerador.svg#coluna-agua"},
+    {"parametro": "Sobreposição mínima das passadas", "valor": "15 % da largura do transdutor", "item": "9.4.1.1, 9.4.2.1"},
+    {"parametro": "Faixa junto às superfícies (avaliada pela linha de amplitude)", "valor": "≈ 1/4 in (6,35 mm) das superfícies; abaixo disso, pela meia amplitude", "item": "9.5.1", "cota": "esquemas/anel-retencao-gerador.svg#zona-superficial"},
+    {"parametro": "Registro", "valor": "nº, amplitude (passos de 10 %) e posição axial, radial e horária", "item": "9.5.3"}
+   ],
+   "figuras": ["esquemas/anel-retencao-gerador.svg"]
+  },
+  {
+   "titulo": "Onda longitudinal — blocos, calibração e disposição",
+   "item": "10 a 12",
+   "texto": "Blocos de referência pela E127, com atenuação, ruído e velocidade semelhantes ao anel (ou corrigidos), furo de fundo plano de 1/8 in. Contato radial: 5 MHz em anel de aço-liga e 2,25 ou 1 MHz em anel não magnético; ganho ajustado no furo do bloco; no anel, ao menos dois ecos de fundo na tela. Imersão radial: bloco com furo a 3/4 in, mesma coluna de água, varredura pelo diâmetro externo ou interno. Axial só por contato, pela face de encaixe a quente, com eco de fundo da face oposta = 100 %. Relatório com dimensões do entalhe, nº, amplitudes e posições das indicações. Anel sem indicação registrável é aceito; estrutura tão grosseira que o entalhe não se distingue do ruído é rejeitável; indicações registráveis vão à engenharia do comprador.",
+   "valores": [
+    {"parametro": "Furo de fundo plano dos blocos", "valor": "Ø 1/8 in (3,18 mm)", "item": "10.1.3", "cota": "esquemas/anel-retencao-gerador.svg#furo-fundo-plano"},
+    {"parametro": "Percurso no bloco — parede 1 a 1 1/2 in / 1 1/2 a 4 in", "valor": "T ± 1/4 in / T ± 1/2 in", "item": "10.1.3", "cota": "esquemas/anel-retencao-gerador.svg#percurso-bloco"},
+    {"parametro": "Bloco de calibração por contato", "valor": "percurso T − 3/4 in (19 mm) ou T − 1 in (25 mm)", "item": "10.2.1.1", "cota": "esquemas/anel-retencao-gerador.svg#percurso-bloco"},
+    {"parametro": "Bloco de calibração por imersão", "valor": "furo a 3/4 in (19,0 mm) da face", "item": "10.2.2.1", "cota": "esquemas/anel-retencao-gerador.svg#percurso-bloco"},
+    {"parametro": "Altura de referência na tela", "valor": "1,5 in (38 mm)", "item": "10.2.1.2"},
+    {"parametro": "Indicação radial a anotar", "valor": "> 3/8 in (9,52 mm) de altura na tela", "item": "10.3.1.1"},
+    {"parametro": "Axial — registro / perda de eco de fundo", "valor": "> 10 % do 1º eco de fundo / perda de 50 % conta como indicação", "item": "10.3.2"},
+    {"parametro": "Radial — registro no relatório", "valor": "> 25 % da referência, em passos de 10 %", "item": "10.5.1.2"}
+   ],
+   "figuras": ["esquemas/anel-retencao-gerador.svg"]
+  }
+ ]
+}

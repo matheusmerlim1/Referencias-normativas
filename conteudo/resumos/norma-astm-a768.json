@@ -1,0 +1,60 @@
+{
+ "id": "ASTM-A768",
+ "titulo": "ASTM A768 (95) — Forjados de aço 12 % Cr tratados a vácuo para rotores e eixos de turbina",
+ "secoes": [
+  {
+   "titulo": "Fabricação e tratamento térmico",
+   "item": "1, 3 a 5, Tabela 1",
+   "texto": "Rotores e eixos forjados em aço 12 % Cr, com os requisitos gerais da A788 (prevalece a A768). O pedido traz desenho ou descrição com os locais dos corpos de prova. Sem Siemens-Martin nem oxigênio básico na fusão primária; aço desgaseificado a vácuo (eletrodos ESR de corridas desgaseificadas). Eixo do forjado coincidente com o do lingote. Tratamento: normalizado bem acima da crítica, usinagem preliminar, têmpera abaixo da temperatura de normalização, revenido; desbaste e furação, depois alívio de tensões e ensaio de estabilidade. Informar o modo de resfriamento.",
+   "valores": [
+    {"parametro": "Grau 1 — austenitização / 1º revenido mín. / 2º revenido", "valor": "1725–1825 / 1125 / 1100 °F", "item": "Tabela 1"},
+    {"parametro": "Grau 2 — idem", "valor": "1900–1940 / 1040 / 1010–1040 °F", "item": "Tabela 1"},
+    {"parametro": "Grau 3 — idem", "valor": "1700–1800 / 1120 / 1100 °F", "item": "Tabela 1"},
+    {"parametro": "Grau 4 — idem", "valor": "1700–1800 / 975 / 950 °F", "item": "Tabela 1"},
+    {"parametro": "Alívio de tensões", "valor": "até 100 °F (55 °C) abaixo do revenido final, mín. 1100 °F (593 °C)", "item": "5.3.1.4"},
+    {"parametro": "Alívio a ≤ 25 °F (14 °C) do revenido ou acima", "valor": "tração refeita após o alívio", "item": "5.3.1.5"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  },
+  {
+   "titulo": "Composição",
+   "item": "6, Tabela 2",
+   "texto": "Análise de produto de cada forjado, com as tolerâncias da A788. Grau 1 é o 12 % Cr simples; grau 2 tem Ni, Mo, V, Nb e N (tipo 12Cr-Mo-V-Nb); grau 3, Cr com pouco Ni; grau 4, 12Cr com 3,5–4,25 Ni e C muito baixo.",
+   "valores": [
+    {"parametro": "Grau 1 — C máx. / Ni / Cr / Mo máx.", "valor": "0,15 / 0,40–0,75 / 11,5–13,0 / 0,50 %", "item": "Tabela 2"},
+    {"parametro": "Grau 2 — C / Ni / Cr / Mo / V", "valor": "0,08–0,15 / 2,0–3,0 / 11,0–13,0 / 1,5–2,0 / 0,25–0,40 %", "item": "Tabela 2", "nota": "Nb ≥ 0,15 %; Al ≤ 0,03 %; N ≤ 0,06 % (colunas de Nb, Al e N lidas do texto extraído — conferir a qual grau pertencem)."},
+    {"parametro": "Grau 3 — C / Si / Ni máx. / Cr", "valor": "0,10–0,16 / 0,15–0,45 / 0,75 / 11,0–13,0 %", "item": "Tabela 2"},
+    {"parametro": "Grau 4 — C / Ni / Cr / Mo", "valor": "0,05–0,07 / 3,5–4,25 / 11,25–12,25 / 0,30–0,50 %", "item": "Tabela 2"},
+    {"parametro": "P / S máx.", "valor": "0,015–0,02 / 0,012–0,015 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "7, Tabela 3",
+   "texto": "Tração em número e posição do desenho; aceitação após o tratamento e antes do alívio (exceto alívio próximo do revenido). O comprador pode exigir contraprova após todos os ciclos, inclusive estabilidade. Charpy V tipo A em barras radiais do corpo, entalhe tangencial.",
+   "valores": [
+    {"parametro": "Grau 1 classe 1 / classe 2 — tração", "valor": "90–110 ksi / ≥ 85 ksi", "item": "Tabela 3"},
+    {"parametro": "Grau 1 classe 1 / classe 2 — escoamento mín.", "valor": "70 / 63 ksi", "item": "Tabela 3"},
+    {"parametro": "Grau 2 — tração / escoamento mín.", "valor": "≥ 150 / ≥ 110 ksi", "item": "Tabela 3"},
+    {"parametro": "Grau 3 classe 1 / classe 2 — tração", "valor": "90–110 / 105–125 ksi (escoamento 70 / 80 ksi)", "item": "Tabela 3"},
+    {"parametro": "Grau 4 classe 1 / classe 2 — tração", "valor": "110–140 / 120–150 ksi (escoamento 85 / 95 ksi)", "item": "Tabela 3"},
+    {"parametro": "Alongamento / estricção mín.", "valor": "15–18 % / 42–45 %", "item": "Tabela 3"},
+    {"parametro": "FATT50 máx. (G1 c1, G1 c2, G2, G3 c1, G3 c2, G4 c1, G4 c2)", "valor": "175 / 140 / 25 / 140 / 175 / 60 / 80 °F", "item": "Tabela 3"},
+    {"parametro": "Charpy mín. à temp. ambiente (mesma ordem)", "valor": "15 / 20 / 50 / 15 / 15 / 35 / 25 ft·lb", "item": "Tabela 3"},
+    {"parametro": "Barras de Charpy", "valor": "radiais do corpo; entalhe tangencial", "item": "7.2.2", "cota": "esquemas/rotor-turbina-forjado.svg#barra-radial"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  },
+  {
+   "titulo": "END, estabilidade e suplementares",
+   "item": "8 a 12, S1, S2",
+   "texto": "Ultrassom pela A418 em todas as superfícies, antes de retirar corpos de prova; indicações registráveis avaliadas pelo comprador. Furo para inspeção periscópica conforme desenho. Todo forjado passa por ensaio de estabilidade térmica (A472) após o alívio, com trecho aquecido e temperatura mínima definidos pelo comprador. Até 3 retratamentos sem aprovação; núcleo do furo recolocado no furo ao retemperar. Estampar fabricante, nº, norma e classe; furos tampados. S1: propriedades no núcleo longitudinal do furo (Ø e critérios combinados). S2: partículas magnéticas (A275) — trinca ou indicação linear de qualquer comprimento é rejeitável salvo remoção.",
+   "valores": [
+    {"parametro": "Furo para inspeção periscópica", "valor": "dimensões nominais no desenho do comprador", "item": "8.3.1", "cota": "esquemas/rotor-turbina-forjado.svg#furo"},
+    {"parametro": "Trecho aquecido na estabilidade", "valor": "mínimo indicado no desenho", "item": "9.3.1", "cota": "esquemas/rotor-turbina-forjado.svg#camara"},
+    {"parametro": "Núcleo do furo (S1) — Ø", "valor": "por acordo", "item": "S1.1.1", "cota": "esquemas/rotor-turbina-forjado.svg#nucleo"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  }
+ ]
+}

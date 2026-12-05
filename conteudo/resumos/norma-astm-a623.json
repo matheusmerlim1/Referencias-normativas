@@ -1,0 +1,106 @@
+{
+ "id": "ASTM-A623",
+ "titulo": "ASTM A623 (99) — Produtos de folha-de-flandres (tin mill products): requisitos gerais",
+ "secoes": [
+  {
+   "titulo": "Escopo e termos principais",
+   "item": "1, 3",
+   "texto": "Requisitos comuns a todos os produtos \"tin mill\" (folha preta, folha-de-flandres eletrolítica, aço cromado eletrolítico, aço tratado quimicamente), valendo salvo o que disser o pedido ou a norma específica (ordem de prevalência: pedido, norma do produto, esta). Versão métrica separada: A623M. Termos: caixa-base (base box, unidade de área); peso-base (designa espessura: peso-base × 0,00011 = espessura nominal em polegadas — não é peso de caixa); simples redução (uma laminação a frio) e dupla redução (segunda redução forte após o recozimento, mais resistente e mais anisotrópica); recozimento em caixa (lento, bobinas em atmosfera protetora) ou contínuo; acabamento brilhante (estanho refundido) e fosco (não refundido, base jateada). Massa de estanho expressa em lb por caixa-base, somando as duas faces (área revestida 62 720 in²); nº 25 = 0,25 lb/cb = 0,125 lb em cada face; revestimento diferencial escrito como 10/25 (uma face de cada). Placa J e placa K: estanho nº 50 ou mais, com melhor resistência à corrosão interna em alimentos, comprovada por ensaios especiais (pickle lag, valor de ferro em solução, tamanho de cristal de estanho e, na K, acoplamento liga-estanho e polarização em meio aerado); só se fornecem se pedidas.",
+   "valores": [
+    {"parametro": "Caixa-base (base box)", "valor": "112 folhas de 14 × 20 in = 31 360 in² (217,78 ft²)", "item": "3.1.1, A1.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#comprimento"},
+    {"parametro": "Peso-base → espessura", "valor": "espessura (in) = peso-base × 0,00011", "item": "3.1.2", "cota": "esquemas/folha-flandres-bobina-chapa.svg#espessura"},
+    {"parametro": "Placa K — pickle lag máx.", "valor": "10 s", "item": "3.1.18.2"},
+    {"parametro": "Placa K — ferro em solução (ISV) máx.", "valor": "20 µg de Fe", "item": "3.1.18.2"},
+    {"parametro": "Placa K — tamanho de cristal de estanho", "valor": "ASTM nº 9 ou maior", "item": "3.1.18.2"},
+    {"parametro": "Placa K — acoplamento liga-estanho (ATC) máx.", "valor": "0,12 µA/cm² (prática usual: média ≤ 0,05)", "item": "3.1.18.2"},
+    {"parametro": "Lote", "valor": "cada 20 000 folhas (ou equivalente em bobina) do mesmo item", "item": "3.1.21"},
+    {"parametro": "Pacote", "valor": "112 folhas", "item": "3.1.25"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Aço-base e composição",
+   "item": "4 a 7, Tabela 1",
+   "texto": "Aço de Siemens-Martin, forno elétrico ou oxigênio básico. Três tipos de aço-base: D (acalmado ao alumínio — contra caneluras/linhas de distensão e para estampagem severa), L (baixo em metaloides e residuais — melhor resistência à corrosão interna em certos alimentos) e MR (metaloides como o L mas residuais menos restritos — o mais usado). Análise de corrida de C, Mn, P, S, Si e Cu (no tipo L também os residuais). Análise de produto não é apropriada em aço efervescente/capeado, pela segregação natural.",
+   "valores": [
+    {"parametro": "C máx. — D / L / MR", "valor": "0,12 / 0,13 / 0,13 %", "item": "Tabela 1"},
+    {"parametro": "Mn / S / Mo máx. (todos)", "valor": "0,60 / 0,03 / 0,05 %", "item": "Tabela 1"},
+    {"parametro": "P máx. — D / L / MR", "valor": "0,020 / 0,015 / 0,020 %", "item": "Tabela 1"},
+    {"parametro": "Si máx.", "valor": "0,020 % (até 0,080 % se acalmado ao Si; até 0,030 % no lingotamento contínuo acalmado ao Al, com aprovação)", "item": "Tabela 1, notas A e B"},
+    {"parametro": "Cu / Ni / Cr máx. — D e MR", "valor": "0,20 / 0,15 / 0,10 %", "item": "Tabela 1"},
+    {"parametro": "Cu / Ni / Cr máx. — L", "valor": "0,06 / 0,04 / 0,06 %", "item": "Tabela 1"},
+    {"parametro": "Al máx. — D / L / MR", "valor": "0,20 / 0,10 / 0,20 % (D usualmente ≥ 0,02 %)", "item": "Tabela 1, nota C"},
+    {"parametro": "Outros elementos, cada", "valor": "≤ 0,02 %", "item": "Tabela 1, 6.2"}
+   ]
+  },
+  {
+   "titulo": "Têmpera (simples redução) e designação mecânica (dupla redução)",
+   "item": "8, Tabelas 2 a 4, A2",
+   "texto": "Na simples redução, \"têmpera\" resume um conjunto de propriedades e é designada pela dureza Rockwell 30T (ensaio rápido, apenas guia — chapas recozidas em caixa e contínuo com a mesma têmpera não são iguais). Na dupla redução não há ensaio que preveja bem a conformação: as designações DR indicam resistência nominal crescente. Condições do ensaio: bigorna com ponta de diamante; para arbitragem, envelhecer folha preta, estanhada não refundida e cromada a 400 °F por 10 min; lixar a área em base jateada; amostra pequena e ensaio perto do centro (evitar efeito de balanço). Chapas finas ensaiadas em 15T e convertidas para 30T (Tabela A2.1, aproximada). Média de pelo menos 3 impressões.",
+   "valores": [
+    {"parametro": "T-1 / T-2 (recozimento em caixa) — HR30T nominal (faixa)", "valor": "49 (45–53) / 53 (49–57)", "item": "Tabela 2"},
+    {"parametro": "T-3 / T-4 — HR30T nominal (faixa)", "valor": "57 (53–61) / 61 (57–65)", "item": "Tabelas 2 e 3"},
+    {"parametro": "T-5 (recozimento contínuo) — HR30T", "valor": "65 (61–69)", "item": "Tabela 3"},
+    {"parametro": "DR-7,5 / 8 / 8,5 / 9 / 9,5 — tração longitudinal nominal", "valor": "75 / 80 / 85 / 90 / 95 ksi (HR30T nominal 71 / 72 / 73 / 75 / 76)", "item": "Tabela 4"},
+    {"parametro": "Escala Rockwell pela espessura", "valor": "≤ 0,0083 in: 15T (15 kgf); 0,0084–0,0215 in: 30T (30 kgf)", "item": "A2.3.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#espessura"},
+    {"parametro": "Amostra de dureza — área máx. / afastamento do centro", "valor": "4 in² / ≤ 1/2 in", "item": "Tabelas 2 e 3, nota A", "cota": "esquemas/folha-flandres-bobina-chapa.svg#amostra"},
+    {"parametro": "Envelhecimento para arbitragem", "valor": "400 °F (204 °C) por 10 min", "item": "Tabelas 2 e 3, nota A"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais — bobinas",
+   "item": "9.1, Tabelas 5 a 7",
+   "texto": "Espessura medida com micrômetro manual (precisão ± 0,0001 in) em pontos ao acaso ao longo da bobina, fora da faixa junto à borda aparada e longe das soldas. O perfil transversal (espessura cai do centro para a borda) tem dois componentes: coroa (centro × 1 in da borda) e borda em pena (diferença entre 1/4 in e 1 in da borda). Em bobina o fornecedor não pode descartar o fora de bitola, por isso a tolerância vale para uma fração do lote que cresce com o tamanho do lote. Comprimento faturado × medido conferido no acumulado do mês ou trimestre.",
+   "valores": [
+    {"parametro": "Zonas sem medição de espessura", "valor": "1 in da borda aparada; 3 ft de solda", "item": "9.1.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#borda"},
+    {"parametro": "Tolerância de espessura", "valor": "+5 % / −8 % da espessura pedida (ex.: 0,0050 in: +0,0003/−0,0004; 0,0149 in: +0,0007/−0,0012)", "item": "Tabela 6", "cota": "esquemas/folha-flandres-bobina-chapa.svg#espessura"},
+    {"parametro": "Fração do lote dentro da tolerância", "valor": "≤ 12 000 lb: 95 %; até 30 000: 97,5 %; até 150 000: 99,0 %; acima: 99,5 %", "item": "Tabela 5"},
+    {"parametro": "Perfil transversal — espessura a 1/4 in da borda", "valor": "não mais que 13 % abaixo da pedida nem 10 % abaixo da do centro", "item": "9.1.3", "cota": "esquemas/folha-flandres-bobina-chapa.svg#pena"},
+    {"parametro": "Coroa — pontos de medição", "valor": "centro × 1 in de cada borda aparada", "item": "9.1.4", "cota": "esquemas/folha-flandres-bobina-chapa.svg#coroa"},
+    {"parametro": "Borda em pena — pontos de medição", "valor": "1/4 in × 1 in de cada borda", "item": "9.1.5", "cota": "esquemas/folha-flandres-bobina-chapa.svg#pena"},
+    {"parametro": "Largura da bobina", "valor": "aparada 1/4 in acima da pedida; variação sobre isso −0 / +1/8 in", "item": "9.1.6", "cota": "esquemas/folha-flandres-bobina-chapa.svg#largura"},
+    {"parametro": "Rebarba máx.", "valor": "0,002 in", "item": "9.1.7", "cota": "esquemas/folha-flandres-bobina-chapa.svg#rebarba"},
+    {"parametro": "Camber máx. (bobina)", "valor": "1/4 in em 20 ft", "item": "9.1.9", "cota": "esquemas/folha-flandres-bobina-chapa.svg#camber"},
+    {"parametro": "Ø interno padrão", "valor": "≈ 16 in", "item": "9.1.10", "cota": "esquemas/folha-flandres-bobina-chapa.svg#bobina-di"},
+    {"parametro": "Comprimento medido × faturado — 1 bobina", "valor": "± 3 %", "item": "Tabela 7", "nota": "Só a 1ª linha da Tabela 7 saiu legível no texto extraído (\"1 3 0.1\") — demais linhas conferir.", "cota": "esquemas/folha-flandres-bobina-chapa.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais — folhas cortadas",
+   "item": "9.2",
+   "texto": "Espessura medida a pelo menos 1 in da borda; folhas fora da tolerância podem ser rejeitadas. Perfil transversal, coroa e borda em pena como nas bobinas. A maior dimensão é o comprimento; o corte deixa sobremetal sobre largura e comprimento pedidos.",
+   "valores": [
+    {"parametro": "Tolerância de espessura", "valor": "+5 % / −8 % da pedida", "item": "9.2.2", "cota": "esquemas/folha-flandres-bobina-chapa.svg#espessura"},
+    {"parametro": "Rebarba máx.", "valor": "0,002 in", "item": "9.2.6", "cota": "esquemas/folha-flandres-bobina-chapa.svg#rebarba"},
+    {"parametro": "Camber máx. (folha)", "valor": "1/16 in a cada 48 in de comprimento ou fração", "item": "9.2.7", "cota": "esquemas/folha-flandres-bobina-chapa.svg#camber"},
+    {"parametro": "Fora de esquadro máx.", "valor": "1/16 in por borda (até 4 folhas por fardo com até 1/8 in)", "item": "9.2.8", "cota": "esquemas/folha-flandres-bobina-chapa.svg#esquadro"},
+    {"parametro": "Sobremetal de corte — largura / comprimento", "valor": "1/8 in / 1/4 in acima do pedido", "item": "9.2.9", "cota": "esquemas/folha-flandres-bobina-chapa.svg#largura"},
+    {"parametro": "Variação sobre o sobremetal — corte longitudinal / corte transversal (tesoura de tambor)", "valor": "−0 / +1/8 in; −0 / +1/4 in", "item": "9.2.9", "cota": "esquemas/folha-flandres-bobina-chapa.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Soldas, reensaio, inspeção e embalagem",
+   "item": "10 a 17",
+   "texto": "Bobinas podem ter soldas sobrepostas ou por esmagamento, marcadas (pode haver furo junto à solda para rejeição automática na tesoura). Suporte de núcleo só se pedido. Contagem de folhas por fardo deve fechar na média de 400 pacotes ou mais. Reprovação → duas novas séries de amostras, ambas aprovadas. Mudanças de processo que alterem propriedades devem ser comunicadas nos dois sentidos. Inspetor do comprador com acesso à usina; ensaios antes do embarque. Embalagem pela A700 (nível A do MIL-STD-163 para governo); bobinas embarcadas com o olho na vertical; marcação com fabricante, norma, peso, pedido e identificação em cada fardo ou etiqueta.",
+   "valores": [
+    {"parametro": "Ponta livre da solda sobreposta", "valor": "≤ 1 in", "item": "10.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#solda"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Anexos — tabelas de caixa-base e métodos de ensaio",
+   "item": "A1 a A10",
+   "texto": "A1: tabelas resumidas de razão (caixas-base em 112 e em 1000 folhas para tamanhos de 1/16 a 50 in), com exemplo por partes (dimensões inteiras + frações). A2: dureza Rockwell superficial (ver têmpera). A3: pickle lag — tempo até a dissolução constante do aço destanhado em HCl 6 N a 90 °C, medido pela pressão do hidrogênio num manômetro registrador (só para estanho nº 50 ou mais). A4: tamanho de cristal de estanho. A5: ferro em solução (ISV). A6: acoplamento liga-estanho (ATC). A7: óleo total na superfície. A8: cromo na folha-de-flandres (difenilcarbazida). A9: polarização em meio aerado (AMP), em suco de toranja diluído. A10: tratamento químico.",
+   "valores": [
+    {"parametro": "Exemplo A1 — 112 folhas de 28 1/16 × 34 1/2 in", "valor": "3,4577 caixas-base (1000 folhas: 30,88)", "item": "Tabela A1.7", "cota": "esquemas/folha-flandres-bobina-chapa.svg#comprimento"},
+    {"parametro": "Pickle lag — corpo de prova", "valor": "5/16 × 2 1/2 in, lado longo transversal à laminação", "item": "A3.5.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#amostra"},
+    {"parametro": "Pickle lag — banho", "valor": "HCl 6 N a 90 ± 0,5 °C", "item": "A3.3.2, A3.6.1"},
+    {"parametro": "AMP — amostra", "valor": "1 1/2 in de largura × 5 a 10 in", "item": "A9.6.1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#amostra"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  }
+ ]
+}

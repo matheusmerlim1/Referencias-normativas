@@ -1,0 +1,58 @@
+{
+ "id": "ASTM-A951",
+ "titulo": "ASTM A951 (98) — Armadura de junta para alvenaria",
+ "secoes": [
+  {
+   "titulo": "Produto e fabricação",
+   "item": "1, 3, 4",
+   "texto": "Armadura para as juntas de argamassa da alvenaria, feita de fio de aço trefilado a frio: fios longitudinais soldados a fios transversais, tipo escada (transversais perpendiculares) ou treliça (diagonal contínua). O pedido indica quantidade (pés ou metros lineares), tipo, largura (espessura nominal da parede), bitola e norma do fio, acabamento e embalagem — exemplo da norma: treliça padrão nº 8 (W1.7), fio A82, galvanizado a quente pela A153. Fio pela A82 ou inox A580 tipo 304. Montagem em máquina que garanta espaçamento e alinhamento; soldagem por resistência elétrica (fusão com pressão) em todos os cruzamentos. Os fios longitudinais são recartilhados (nervurados) — por isso fora das exigências de nervura da A496.",
+   "valores": [
+    {"parametro": "Nervuras do fio longitudinal — espaçamento máx.", "valor": "0,7 × Ø do fio (um par de nervuras em volta do fio)", "item": "4.4", "cota": "esquemas/alvenaria-armadura-junta.svg#nervura"},
+    {"parametro": "Nervuras — quantidade mínima", "valor": "8 pares por polegada (25 mm) de comprimento", "item": "4.4", "cota": "esquemas/alvenaria-armadura-junta.svg#nervura"},
+    {"parametro": "Passo entre soldas na treliça (prática da indústria)", "valor": "16 in (constante; o ângulo da diagonal varia com a largura)", "item": "X1.3", "cota": "esquemas/alvenaria-armadura-junta.svg#passo"}
+   ],
+   "figuras": ["esquemas/alvenaria-armadura-junta.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas e ensaios",
+   "item": "5, 8, Tabela 1",
+   "texto": "Tração em fios cortados do produto pronto, pela área nominal, ao menos metade atravessando uma solda (com a solda no meio); resistência = média de 4 ensaios. Estricção medida só se a ruptura for longe da solda. Cisalhamento da solda: trecho de fio longitudinal com uma solda, fio transversal travado contra giro no apoio e força no longitudinal; média de 4 corpos ao acaso. O limite é menor que o da tela soldada (A185) porque a armadura usa solda de topo, mais fina, para caber na junta de argamassa. Dobramento a 180° de fio longitudinal sem solda, à temperatura ambiente, sem ruptura nem trinca visível. Um conjunto de ensaios a cada 300 000 pés lineares (91 500 m), e pelo menos um por semana.",
+   "valores": [
+    {"parametro": "Tração / escoamento mín.", "valor": "80 ksi (550 MPa) / 70 ksi (485 MPa)", "item": "Tabela 1"},
+    {"parametro": "Estricção mín.", "valor": "30 %", "item": "Tabela 1"},
+    {"parametro": "Cisalhamento mín. da solda", "valor": "25 000 × área nominal do fio maior (in²) lbf [172 × área em mm², N]", "item": "5.4", "cota": "esquemas/alvenaria-armadura-junta.svg#cisalhamento"},
+    {"parametro": "Pino de dobramento", "valor": "Ø = Ø nominal do fio; dobra de 180°", "item": "5.6.2", "cota": "esquemas/alvenaria-armadura-junta.svg#pino"},
+    {"parametro": "Frequência dos ensaios", "valor": "1 conjunto a cada 300 000 ft (91 500 m), mín. 1 por semana", "item": "8.1"}
+   ],
+   "figuras": ["esquemas/alvenaria-armadura-junta.svg"]
+  },
+  {
+   "titulo": "Proteção, dimensões e tolerâncias",
+   "item": "6, 7",
+   "texto": "Proteção contra corrosão, quando houver: galvanização do fio na trefilaria (antes de fabricar) ou galvanização a quente da peça pronta. Medições em 3 amostras antes da galvanização (ou com o zinco removido). Largura = distância de fora a fora dos fios longitudinais externos: na escada, entre soldas opostas; na treliça, de uma solda perpendicularmente até o fio oposto, entre soldas.",
+   "valores": [
+    {"parametro": "Galvanizado na trefilaria (A641)", "valor": "≥ 0,1 oz/ft² (30 g/m²)", "item": "6.1.1"},
+    {"parametro": "Galvanizado a quente após fabricar (A153 classe B)", "valor": "média 1,50 oz/ft² (458 g/m²)", "item": "6.1.2"},
+    {"parametro": "Bitola mínima — longitudinal e transversal", "valor": "W1.1 (11 gage)", "item": "7.1, 7.2", "cota": "esquemas/alvenaria-armadura-junta.svg#diametro"},
+    {"parametro": "Projeção do fio transversal além do longitudinal externo", "valor": "≤ 1/8 in (3 mm)", "item": "7.2", "cota": "esquemas/alvenaria-armadura-junta.svg#projecao"},
+    {"parametro": "Tolerância de largura", "valor": "± 1/8 in (3 mm) da largura padrão do fabricante", "item": "7.3", "cota": "esquemas/alvenaria-armadura-junta.svg#largura"},
+    {"parametro": "Largura na treliça — ponto de medição", "valor": "da solda, perpendicular, ao fio oposto entre soldas", "item": "7.3.2", "cota": "esquemas/alvenaria-armadura-junta.svg#largura-trelica"},
+    {"parametro": "Tolerância de comprimento", "valor": "± 1/2 in (13 mm)", "item": "7.4", "cota": "esquemas/alvenaria-armadura-junta.svg#comprimento"},
+    {"parametro": "Precisão de medição do Ø e das folgas entre nervuras", "valor": "0,001 in (0,03 mm)", "item": "7.5.2, 7.5.3", "cota": "esquemas/alvenaria-armadura-junta.svg#diametro"}
+   ],
+   "figuras": ["esquemas/alvenaria-armadura-junta.svg"]
+  },
+  {
+   "titulo": "Aceitação, reensaio e embalagem",
+   "item": "9 a 12",
+   "texto": "Ensaios na fábrica antes do embarque (exceto escoamento). Rejeição comunicada em 5 dias da retirada dos corpos de prova. Falha em tração ou dobramento: 2 corpos de outros fios do mesmo feixe; tração aprovada se a média dos 3 atingir o mínimo e nenhum ficar abaixo de 80 %; dobramento se os 2 passarem. Falha no cisalhamento: 4 corpos de 4 feixes diferentes; reprova se a média de todos não atingir. Rejeição dimensional só dos feixes fora. Ferrugem e irregularidades superficiais não reprovam se o corpo escovado atender dimensões, área e tração. Material rejeitado guardado 2 semanas. Certificado do fabricante se dispensada a inspeção externa. Feixes amarrados com etiqueta (fabricante, descrição, A951).",
+   "valores": [
+    {"parametro": "Soldas quebradas toleradas por feixe", "valor": "≤ 1 % das ligações", "item": "10.4"},
+    {"parametro": "Reensaio de tração — mínimo individual", "valor": "≥ 80 % do requisito", "item": "10.2"},
+    {"parametro": "Prazo de rejeição", "valor": "5 dias da retirada dos corpos de prova", "item": "10.1"},
+    {"parametro": "Comprimento por feixe", "valor": "250 a 500 pés lineares", "item": "12.1"}
+   ],
+   "figuras": ["esquemas/alvenaria-armadura-junta.svg"]
+  }
+ ]
+}

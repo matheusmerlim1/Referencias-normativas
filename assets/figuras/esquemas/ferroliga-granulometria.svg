@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 620" width="1150" height="620" role="img" aria-label="Ferroligas — faixa granulométrica por peneiras (tamanho superior × inferior) e pedaço máximo">
+<title>Ferroligas — faixa granulométrica por peneiras e pedaço máximo (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#666;stroke-width:2.2}
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.18;stroke:#666;stroke-width:1.6}
+  .r{fill:#c0392b;fill-opacity:.25;stroke:#b03a2e;stroke-width:2}
+  .bl{fill:#2e86c1;fill-opacity:.25;stroke:#1f618d;stroke-width:1.6}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Ferroligas e metais de adição — tamanho do produto (faixa "A × B" e "A × zero")</text>
+<text class="n" x="20" y="52">Tamanho "A × B": a maior parte passa na peneira de malha A e fica retida na de malha B; tolera-se uma pequena % fora de cada lado</text>
+
+<!-- peneira superior -->
+<rect class="sl" x="80" y="110" width="420" height="120"/>
+<line class="g" x1="80" y1="230" x2="500" y2="230"/>
+<path class="h" d="M100,230 v-8 M140,230 v-8 M180,230 v-8 M220,230 v-8 M260,230 v-8 M300,230 v-8 M340,230 v-8 M380,230 v-8 M420,230 v-8 M460,230 v-8"/>
+<path class="r" d="M150,200 l40,-30 l55,10 l15,35 l-60,15 z"/>
+<text class="n" x="300" y="150">retido na malha A (graúdo fora da faixa)</text>
+<text class="n" x="520" y="235">peneira de malha A</text>
+<!-- peneira inferior -->
+<rect class="sl" x="80" y="260" width="420" height="140"/>
+<line class="g" x1="80" y1="400" x2="500" y2="400"/>
+<path class="h" d="M90,400 v-6 M110,400 v-6 M130,400 v-6 M150,400 v-6 M170,400 v-6 M190,400 v-6 M210,400 v-6 M230,400 v-6 M250,400 v-6 M270,400 v-6 M290,400 v-6 M310,400 v-6 M330,400 v-6 M350,400 v-6 M370,400 v-6 M390,400 v-6 M410,400 v-6 M430,400 v-6 M450,400 v-6 M470,400 v-6 M490,400 v-6"/>
+<path class="s" d="M120,390 l30,-25 l40,8 l5,25 z M230,392 l25,-35 l35,15 l-5,22 z M340,393 l35,-20 l30,10 l0,12 z"/>
+<text class="n" x="120" y="300">produto dentro da faixa A × B</text>
+<text class="n" x="520" y="405">peneira de malha B</text>
+<!-- fundo -->
+<rect class="bl" x="80" y="430" width="420" height="50"/>
+<circle cx="150" cy="460" r="4" fill="#1f618d"/><circle cx="210" cy="452" r="3" fill="#1f618d"/><circle cx="300" cy="465" r="4" fill="#1f618d"/><circle cx="380" cy="455" r="3" fill="#1f618d"/>
+<text class="n" x="520" y="462">finos (passam na malha B)</text>
+
+<g id="cota-superior" class="cota"><line class="d" x1="60" y1="110" x2="60" y2="230" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="50" y="175">A</text><text class="n" x="520" y="200">tamanho superior A (malha)</text></g>
+<g id="cota-inferior" class="cota"><line class="d" x1="60" y1="260" x2="60" y2="400" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="50" y="335">B</text><text class="n" x="520" y="380">tamanho inferior B (malha)</text></g>
+
+<!-- pedaço máximo -->
+<path class="s" d="M800,200 l120,-40 l120,50 l20,110 l-100,60 l-150,-30 z"/>
+<g id="cota-pedaco" class="cota"><line class="d" x1="800" y1="420" x2="1060" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="930" y="445">pedaço máximo (massa ou maior dimensão)</text></g>
+<text class="n m" x="930" y="140">pedaço de liga (lump) — limite pela massa</text>
+<text class="n" x="760" y="500">"A × zero" (A × down): só limite superior;</text>
+<text class="n" x="760" y="520">peneiras em polegadas ou "mesh" (nº de fios)</text>
+<text class="n m" x="575" y="605">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

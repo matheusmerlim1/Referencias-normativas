@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-A418",
+ "titulo": "ASTM A418 (99) — Ultrassom de forjados de aço para rotores de turbina e gerador",
+ "secoes": [
+  {
+   "titulo": "Campo de aplicação e princípio",
+   "item": "1, 3, 4",
+   "texto": "Ultrassom por contato de rotores forjados (A293, A469, A470), com sensibilidade constante no centro (rotor maciço) ou na superfície do furo (rotor furado), qualquer que seja o diâmetro: o eco do furo ou da face oposta é ajustado a 100 % da tela e o ganho é multiplicado por um fator teórico (curvas das Figs. 1 e 2, a 2,25 MHz) para que um furo de fundo plano de 1/8 in naquela posição dê 10 %. A norma alerta que a área equivalente estimada pode diferir da real em até 20 dB (fator 10). Aceitação definida no pedido. Inspecionar todo o volume possível após o tratamento final (se rodas ou ranhuras forem usinadas antes, ensaiar antes da usinagem e de novo, o quanto der, depois). Feixe sempre radial — superfícies cônicas externas viram degraus no desenho. Forjado parado ou girando.",
+   "valores": [
+    {"parametro": "Ø externo coberto (maciço)", "valor": "2,5 in (63,5 mm) a 100 in (2540 mm)", "item": "1.5", "cota": "esquemas/end-ultrassom-rotor-radial.svg#diametro"},
+    {"parametro": "Parede mínima de rotor furado", "valor": "2,5 in (63,5 mm)", "item": "1.5", "cota": "esquemas/end-ultrassom-rotor-radial.svg#parede"},
+    {"parametro": "Frequência das curvas / velocidade do som", "valor": "2,25 MHz / 2,30 × 10⁵ in/s (5,85 × 10⁵ cm/s)", "item": "1.3"},
+    {"parametro": "Refletor de referência das curvas", "valor": "furo de fundo plano Ø 1/8 in (3,175 mm) = 10 % da tela", "item": "Figs. 1 e 2", "cota": "esquemas/end-ultrassom-rotor-radial.svg#refletor"},
+    {"parametro": "Velocidade de varredura máx.", "valor": "6 in/s (15,24 cm/s)", "item": "4.4"},
+    {"parametro": "Avanço por passada", "valor": "≈ 75 % da largura do transdutor (S2: ≈ 50 %)", "item": "4.5, S2.1", "cota": "esquemas/end-ultrassom-rotor-radial.svg#indexacao"},
+    {"parametro": "Frequências para caracterizar indicações", "valor": "1; 2,25; 5 MHz", "item": "4.6"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-rotor-radial.svg"]
+  },
+  {
+   "titulo": "Equipamento, pessoal e preparação",
+   "item": "5 a 7",
+   "texto": "Pessoal qualificado pela SNT-TC-1A ou norma equivalente aceita. Aparelho pulso-eco de 1, 2,25 e 5 MHz, de preferência com pulsador sintonizado e amplificador de banda estreita de frequência conhecida; qualificação no máximo a cada 12 meses (datas afixadas). Linearidade horizontal em barra de calibração por ecos múltiplos (E317); vertical com ecos de fundo reduzidos a 50 % e 25 %. Atenuador calibrado, de preferência até 25:1 (28 dB). Cabeçotes calibrados pela E1065. Superfícies torneadas, faces perpendiculares ao eixo, limpas.",
+   "valores": [
+    {"parametro": "Linearidade horizontal / vertical", "valor": "± 2 % do percurso / ± 2 % até 100 % da tela", "item": "6.1.2, 6.2"},
+    {"parametro": "Erro máx. na verificação vertical", "valor": "maior entre ± 5 % da altura esperada e ± 2 % da tela", "item": "6.2.1"},
+    {"parametro": "Atenuador — exatidão / faixa recomendada", "valor": "± 5 % / até 25:1 (28 dB)", "item": "6.3"},
+    {"parametro": "Rugosidade externa máx.", "valor": "250 µin (6,35 µm)", "item": "7.3", "cota": "esquemas/end-ultrassom-rotor-radial.svg#rugosidade"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-rotor-radial.svg"]
+  },
+  {
+   "titulo": "Procedimento de varredura radial",
+   "item": "6.4, 8",
+   "texto": "Transdutor conforme a seção. Referência: eco da face diametralmente oposta (maciço) ou do furo (furado) a 100 % da tela numa área sem indicação; aplica-se o fator multiplicador das curvas, reajustado quando o Ø muda além do limite. Eco do furo/fundo a cerca de 3/4 da tela. Registrar indicações ≥ 10 % e marcar a posição. Girando, a rotação máxima depende do Ø. Indicações investigadas com o forjado parado; as móveis e planas são medidas axial e circunferencialmente entre o pico e meia amplitude. Indicações nos primeiros 6 in de profundidade são avaliadas com o transdutor de 0,5 in, se ele calibrar bem na seção. Ensaio axial (nas faces) é complementar, com sensibilidade combinada.",
+   "valores": [
+    {"parametro": "Transdutor — maciço < 15 in (381 mm) ou parede < 7,5 in (190,5 mm)", "valor": "Ø 0,5 in (12,7 mm), 2,25 MHz", "item": "8.1.1.1", "cota": "esquemas/end-ultrassom-rotor-radial.svg#transdutor"},
+    {"parametro": "Transdutor — seções maiores", "valor": "1/4 × 1 in (6,35 × 25,4 mm), lado de 1 in paralelo ao eixo (ou Ø 1 in), 2,25 MHz", "item": "8.1.1.2, 6.4", "cota": "esquemas/end-ultrassom-rotor-radial.svg#transdutor"},
+    {"parametro": "Largura circunferencial > 1/4 in", "valor": "recomenda-se ensaio extra em frequência mais baixa", "item": "6.4", "cota": "esquemas/end-ultrassom-rotor-radial.svg#largura-transdutor"},
+    {"parametro": "Reajuste do fator por variação de Ø", "valor": "> 2 in (51 mm) com o transdutor grande; > 1 in (25,4 mm) com o pequeno", "item": "8.1.3", "cota": "esquemas/end-ultrassom-rotor-radial.svg#diametro"},
+    {"parametro": "Nível de registro", "valor": "≥ 10 % da tela na sensibilidade prescrita", "item": "8.1.5"},
+    {"parametro": "Rotação máxima do forjado", "valor": "360/(π·d) rpm com d em in (915/(π·d) com d em cm)", "item": "8.1.6", "cota": "esquemas/end-ultrassom-rotor-radial.svg#diametro"},
+    {"parametro": "Avaliação com o transdutor de 0,5 in", "valor": "indicações até 6 in (152,4 mm) da superfície", "item": "8.1.7.1, 8.1.8", "cota": "esquemas/end-ultrassom-rotor-radial.svg#distancia"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-rotor-radial.svg"]
+  },
+  {
+   "titulo": "Relatório e área equivalente",
+   "item": "9, X1",
+   "texto": "Croqui com os diâmetros numerados a partir da ponta estampada; cada indicação localizada radialmente (ao centro ou ao furo), axialmente (à ponta estampada) e circunferencialmente (nº de série = 12 h). Amplitude em % da tela, distâncias, e tipo: normal (cai em todas as direções), móvel (a frente se desloca ≥ 1 in de profundidade com o cabeçote), contínua (plana com eixo maior > 1 in, corrigida a divergência do feixe) ou nível de indicação (grupo ≥ 10 % aparecendo continuamente). Informar perda de eco do furo/fundo, acoplante, aparelho, frequência, transdutores, inspetor e data. A área refletora mínima é estimada pela fórmula do item 9.1.4; as aproximações não valem a menos de 3 campos próximos do transdutor.",
+   "valores": [
+    {"parametro": "Indicação móvel", "valor": "frente se desloca ≥ 1 in (25,4 mm) de profundidade", "item": "9.1.3.2", "cota": "esquemas/end-ultrassom-rotor-radial.svg#distancia"},
+    {"parametro": "Indicação contínua (plana)", "valor": "eixo maior > 1 in (25,4 mm)", "item": "9.1.3.3", "cota": "esquemas/end-ultrassom-rotor-radial.svg#distancia"},
+    {"parametro": "Área refletora mínima — rotor maciço", "valor": "AF = AR · (a/L)² · P/10", "item": "9.1.4", "cota": "esquemas/end-ultrassom-rotor-radial.svg#L", "nota": "AR = área do furo de referência (0,012 in² ou 7,917 mm²); a = distância à descontinuidade; L = distância ao centro (maciço) ou ao furo; P = amplitude em %. Fórmula lida do texto extraído (símbolos perdidos) — conferir."},
+    {"parametro": "Área refletora mínima — rotor furado", "valor": "AF = AR · (a/L)² · (P/10) · √(b/d)", "item": "9.1.4", "cota": "esquemas/end-ultrassom-rotor-radial.svg#furo", "nota": "b = Ø do furo; d = Ø do forjado. Conferir a fórmula na norma."},
+    {"parametro": "Distância mínima de validade das fórmulas", "valor": "3 comprimentos de campo próximo (N = (D² − λ²)/(4λ))", "item": "X1.4", "cota": "esquemas/end-ultrassom-rotor-radial.svg#distancia"}
+   ],
+   "figuras": ["esquemas/end-ultrassom-rotor-radial.svg"]
+  }
+ ]
+}

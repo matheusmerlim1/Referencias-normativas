@@ -1,0 +1,35 @@
+{
+ "id": "ASTM-A644",
+ "titulo": "ASTM A644 (98) — Terminologia de peças de ferro fundido",
+ "secoes": [
+  {
+   "titulo": "Tipos de ferro fundido e grafita",
+   "item": "Definições",
+   "texto": "Ferro fundido: ligas de Fe, C e Si com carbono acima do que a austenita retém em solução na temperatura eutética. Cinzento: grafita em lamelas, fratura cinza. Branco: carbono quase todo combinado (cementita Fe3C), fratura branca. Mesclado: mistura de cinzento e branco. Nodular (dúctil): tratado no estado líquido para a grafita sair em esferas; vermicular (compacta): grafita intermediária entre lamela e nódulo, com pontas rombudas. Maleável: solidifica branco e o tratamento térmico forma nódulos de carbono revenido — ferrítico (matriz de ferrita, sem perlita nem carbonetos) ou perlítico (perlita ou martensita revenida controladas). ADI (nodular austemperado): matriz de ausferrita = ferrita acicular + austenita de alto carbono. Coquilhado: ferro que normalmente não teria carbonetos, levado a solidificar branco por resfriamento acelerado (coquilha = peça metálica no molde que acelera a extração de calor). Bimetálico: dois metais de composições diferentes ligados por fusão em toda a interface. Nodularidade: fração volumétrica de grafita esferoidal no total (tipos I e II da A247).",
+   "valores": [],
+   "figuras": ["esquemas/grafita-ferro-fundido-classificacao.svg"]
+  },
+  {
+   "titulo": "Fusão, tratamento e amostras",
+   "item": "Definições",
+   "texto": "Corrida (heat): todo o metal de um aquecimento em fusão por batelada, ou de um período contínuo com carga e condições constantes (pode ser definida por tempo, se menor). Lote: quantidade produzida em condições consideradas uniformes. Ferro tratado: já com ligas básicas e nodulizante, mas não necessariamente todo o inoculante; inoculado (totalmente): com todas as adições. Inoculante: liga que nucleia uma fase primária (em geral grafita), evitando carbonetos primários. Gusa de mercado, ferro-esponja (minério reduzido sem fusão, em pelotas) e sucata de aço são matérias-primas de carga. Barra de prova, cupom de prova (fundido para representar o ferro), orelha de prova (apêndice na peça, removido para qualificar) e corpo de prova (preparado da amostra). Fratura frágil (sem deformação, aparência branca e brilhante) × dúctil (cinza e fosca); temperatura de transição = 50 % de cada.",
+   "valores": [
+    {"parametro": "Temperatura de transição", "valor": "fratura com 50 % dúctil e 50 % frágil", "item": "transition temperature"}
+   ],
+   "figuras": ["esquemas/grafita-ferro-fundido-classificacao.svg"]
+  },
+  {
+   "titulo": "Termos estatísticos de conformidade",
+   "item": "Definições",
+   "texto": "Mínimo/máximo não estatístico: todo resultado individual válido tem de respeitar o limite (LSL/USL), senão a peça ou o lote é rejeitado. Mínimo/máximo estatístico: a média menos (ou mais) M desvios-padrão tem de respeitar o limite, com M combinado entre as partes (normal pressuposta). Faixa estatística: média ± M·s dentro dos limites. Valores de M até 3 foram usados nos limites iniciais da ASTM; M maior reduz a variabilidade permitida e pode exigir médias muito afastadas do limite. Índices de capacidade para processo estável: Cp = (USL − LSL)/(6 s); CPU = (USL − x̄)/(3 s); CPL = (x̄ − LSL)/(3 s); Cpk = menor entre CPU e CPL.",
+   "valores": [
+    {"parametro": "Mínimo estatístico", "valor": "x̄ − M·s ≥ LSL", "item": "minimum (statistical)"},
+    {"parametro": "Máximo estatístico", "valor": "x̄ + M·s ≤ USL", "item": "maximum (statistical)"},
+    {"parametro": "Cp", "valor": "(USL − LSL) / (6 s)", "item": "capability index"},
+    {"parametro": "Cpk", "valor": "menor entre (USL − x̄)/(3 s) e (x̄ − LSL)/(3 s)", "item": "capability index (Cpk)"},
+    {"parametro": "Desvio-padrão amostral", "valor": "s = √[Σ(xi − x̄)² / (n − 1)]", "item": "standard deviation"},
+    {"parametro": "Nº de dados recomendado para a média", "valor": "≥ 30 pontos", "item": "standard deviation, discussão 2"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "ASTM-A472",
+ "titulo": "ASTM A472 (98) — Ensaio de estabilidade térmica de eixos e rotores forjados de turbina a vapor",
+ "secoes": [
+  {
+   "titulo": "Objetivo e preparação",
+   "item": "1 a 5",
+   "texto": "Verifica se o rotor forjado de turbina a vapor fica estável (não empena) na temperatura de operação; em geral não se aplica a rotores de gerador. O pedido ou desenho fixa a temperatura mínima do ensaio e o trecho que vai à câmara aquecida. O ensaio é feito pelo fornecedor após o tratamento final, com o forjado centrado e usinado com sobremetal. Com aprovação, o alívio de tensões pode ser parte do ensaio. Marcam-se as posições A, B, C, D a 90° (de preferência numa ponta) e usinam-se de preferência 5 faixas de leitura: 1 e 5 nas pontas (fora da câmara), 3 no meio, 2 e 4 entre elas; as áreas de selagem ficam de preferência dentro da câmara. Superfície limpa; revestimento para emissividade uniforme é permitido.",
+   "valores": [
+    {"parametro": "Alívio dentro do ensaio — temperatura", "valor": "50–100 °F (28–55,5 °C) abaixo do revenido final", "item": "3.2"},
+    {"parametro": "Alívio dentro do ensaio — patamar", "valor": "≥ 2 h por polegada de espessura radial máxima, girando a 2–4 rpm", "item": "3.2", "cota": "esquemas/rotor-turbina-forjado.svg#diametro-corpo"},
+    {"parametro": "Faixas de leitura", "valor": "de preferência 5 (1 a 5), nas posições A, B, C, D a 90°", "item": "4.1, 4.2", "cota": "esquemas/rotor-turbina-forjado.svg#faixas"},
+    {"parametro": "Dispensa das faixas 2 e 4", "valor": "corpo (barril) expedido com menos de 8 ft (2,4 m)", "item": "4.3", "cota": "esquemas/rotor-turbina-forjado.svg#barril"},
+    {"parametro": "Usinagem e leitura sobre lunetas em vez de pontas", "valor": "forjado acima de 125 000 lb (56,7 t)", "item": "4.5"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  },
+  {
+   "titulo": "Aquecimento, resfriamento e leituras",
+   "item": "6, 7",
+   "texto": "O forjado gira a 2–4 rpm na câmara, com termopares protegidos encostados em cada faixa interna; aquecimento uniforme sem superaquecimento local. Leitura por relógio externo à câmara, acionado por haste apoiada em cada faixa, nas posições A a D (zerado no mínimo, ou reduzido por subtração). 1ª leitura fria após iniciar a rotação; leituras horárias no aquecimento até a temperatura estabilizar; resfriamento girando, tampa só abre com o forjado mais frio; depois de frio, girar ao menos 2 h e ler de meia em meia hora até estabilizar (2ª leitura fria oficial).",
+   "valores": [
+    {"parametro": "Rotação na câmara", "valor": "2–4 rpm", "item": "6.1"},
+    {"parametro": "Taxa de aquecimento máx.", "valor": "200 °F/h (111 °C/h)", "item": "6.3"},
+    {"parametro": "Temperatura uniforme — deflexão", "valor": "3 leituras horárias seguidas dentro de 0,0005 in (0,0127 mm)", "item": "6.3, 7.3", "cota": "esquemas/rotor-turbina-forjado.svg#excentricidade"},
+    {"parametro": "Temperatura uniforme — dilatação axial", "valor": "3 leituras horárias seguidas dentro de 0,010 in (0,254 mm)", "item": "6.3", "cota": "esquemas/rotor-turbina-forjado.svg#camara"},
+    {"parametro": "Resfriamento", "valor": "até < 100 °F (37,8 °C); tampa só sai abaixo de 500 °F (260 °C)", "item": "6.4"},
+    {"parametro": "Resolução do relógio", "valor": "0,0005 in (0,0127 mm)", "item": "7.1", "cota": "esquemas/rotor-turbina-forjado.svg#excentricidade"},
+    {"parametro": "Batimento máx. na 1ª leitura fria", "valor": "0,002 in (0,051 mm) em cada faixa (senão girar 1 h, recentrar ou reusinar)", "item": "7.2", "cota": "esquemas/rotor-turbina-forjado.svg#excentricidade"},
+    {"parametro": "2ª leitura fria — estabilização", "valor": "2 leituras seguidas (a cada 0,5 h) dentro de 0,0005 in", "item": "7.4", "cota": "esquemas/rotor-turbina-forjado.svg#excentricidade"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  },
+  {
+   "titulo": "Critério de aceitação e relatório",
+   "item": "8, 9",
+   "texto": "Em cada faixa, subtrai-se a leitura fria oficial (2ª) da quente oficial em A, B, C e D; soma-se, sem sinal, o maior valor positivo e o maior negativo. Variações nas faixas 1 e 5 (fora da câmara) permitem corrigir as faixas 2, 3 e 4. Forjado reprovado pode ser reensaiado, aliviado ou retratado antes do novo ensaio. O relatório traz todas as leituras (1ª fria, horárias, quente, 2ª fria) com as temperaturas e a variação calculada.",
+   "valores": [
+    {"parametro": "Movimento máximo do centro", "valor": "0,001 in (0,0254 mm)", "item": "8.1", "cota": "esquemas/rotor-turbina-forjado.svg#excentricidade"},
+    {"parametro": "Deflexão máxima em qualquer faixa (soma + e −)", "valor": "0,002 in (0,051 mm)", "item": "8.1.3", "cota": "esquemas/rotor-turbina-forjado.svg#excentricidade"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  }
+ ]
+}

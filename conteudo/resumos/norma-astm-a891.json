@@ -1,0 +1,52 @@
+{
+ "id": "ASTM-A891",
+ "titulo": "ASTM A891 (98) — Forjados de superliga à base de ferro endurecível por precipitação para discos e rodas de turbina",
+ "secoes": [
+  {
+   "titulo": "Material, condições e fabricação",
+   "item": "1, 3 a 7, Tabela 1",
+   "texto": "Discos e rodas forjados de superliga Fe-Ni-Cr endurecível por precipitação (tipo A-286, com Ti e B), com a A788 como requisito geral. Fusão a vácuo seguida de refusão VAR ou ESR, conforme acordo; forjamento por recalque, eixo do disco no eixo do lingote. Duas condições de solubilização e envelhecimento (tipo 1 e tipo 2), escolhidas por projeto, serviço e propriedades a quente; o pedido informa a condição e, no tipo 2, qual ensaio de ruptura vale.",
+   "valores": [
+    {"parametro": "Tipo 1 — solubilização", "valor": "1650 ± 25 °F (900 ± 14 °C), 2–5 h, resfriamento em líquido", "item": "4.1.1.1"},
+    {"parametro": "Tipo 2 — solubilização", "valor": "1800 ± 25 °F (980 ± 14 °C), 2–5 h, resfriamento em líquido", "item": "4.1.2.1"},
+    {"parametro": "Envelhecimento (tipos 1 e 2)", "valor": "1420 ± 15 °F (770 ± 8 °C) 16 h ar + 1200 ± 15 °F (650 ± 8 °C) 16 h ar", "item": "4.1.1.2, 4.1.2.2"},
+    {"parametro": "Cr / Ni / Mo", "valor": "13,50–16,00 / 24,00–27,00 / 1,00–1,50 %", "item": "Tabela 1"},
+    {"parametro": "Ti / B / V / Al máx.", "valor": "1,90–2,35 / 0,003–0,010 / 0,10–0,50 / 0,35 %", "item": "Tabela 1"},
+    {"parametro": "C / Mn / Si máx.", "valor": "0,05 / 0,50 / 0,50 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,025 / 0,015 %", "item": "Tabela 1"},
+    {"parametro": "Tolerância de produto — Ti / Cr, Ni", "valor": "± 0,07 / ± 0,20 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas, ruptura e fluência",
+   "item": "8, Tabelas 2 a 4",
+   "texto": "Tração e dureza pela A788. Ruptura por tensão em barra combinada lisa + entalhada (E292): a ruptura tem de ocorrer na parte lisa; depois de 100 h pode-se subir a carga em passos de 5 ksi a cada 8–16 h. Fluência (E139) em barra lisa. Lote = até 50 peças iguais da mesma corrida, forjadas em até 8 h e tratadas juntas. Corpos de tração, ruptura e fluência em barras tangenciais do aro; dureza no aro e no cubo.",
+   "valores": [
+    {"parametro": "Tipo 1 / tipo 2 — tração mín.", "valor": "140 ksi [965 MPa] / 130 ksi [895 MPa]", "item": "Tabela 2"},
+    {"parametro": "Tipo 1 / tipo 2 — escoamento 0,2 % mín.", "valor": "95 ksi [655 MPa] / 85 ksi [585 MPa]", "item": "Tabela 2"},
+    {"parametro": "Tipo 1 / tipo 2 — alongamento em 4D / estricção mín.", "valor": "12 / 15 % e 15 / 20 %", "item": "Tabela 2"},
+    {"parametro": "Tipo 1 / tipo 2 — dureza", "valor": "277–363 / 248–341 HB", "item": "Tabela 2"},
+    {"parametro": "Ruptura — tipo 1 e tipo 2 ensaio A", "valor": "1200 °F [649 °C], 56 ksi [385 MPa], ≥ 100 h, along. ≥ 15 %", "item": "Tabela 3"},
+    {"parametro": "Ruptura — tipo 2 ensaio B", "valor": "1200 °F [649 °C], 65 ksi [450 MPa]", "item": "Tabela 3"},
+    {"parametro": "Fluência", "valor": "1000 °F [538 °C], 85 ksi [585 MPa], 100 h: deformação 0,1–2,0 %", "item": "Tabela 4"},
+    {"parametro": "Ø das barras de ruptura e fluência", "valor": "0,252 in [6,4 mm]", "item": "8.3.1, 8.4.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Acréscimo de carga após 100 h", "valor": "5 ksi [35 MPa] a cada 8–16 h", "item": "8.3.1"},
+    {"parametro": "Forjados < 500 lb [227 kg]", "valor": "1 tração, ruptura e fluência por lote; 2 durezas em cada peça", "item": "8.5.1"},
+    {"parametro": "Forjados 500–2000 lb [227–907 kg]", "valor": "1 tração, ruptura e fluência + 2 durezas em cada forjado", "item": "8.5.2"},
+    {"parametro": "Forjados > 2000 lb [907 kg]", "valor": "além disso, tração, ruptura e fluência tangenciais do cubo", "item": "8.5.3"},
+    {"parametro": "Local dos corpos de prova", "valor": "barras tangenciais do aro (periferia)", "item": "8.6.1", "cota": "esquemas/rotor-turbina-forjado.svg#quarto-espessura"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Microestrutura, END, reensaio e suplementares",
+   "item": "9 a 14, S1, S2",
+   "texto": "Grão médio nº 4 ou mais fino (E112), microestrutura uniforme, sem filme contínuo de fase nos contornos; exame na cabeça não deformada de um corpo de tração periférico ou em amostra da periferia (1 por lote abaixo de 500 lb, 1 por forjado nos demais). Ultrassom e líquido penetrante (E165) em todo forjado, com método e aceitação combinados. Reensaio único se a falha vier de usinagem ou defeito que não seja ruptura, trinca ou floco; lote reprovado pode ser retratado com acordo. Relatório com química, microestrutura, fusão, lingote, ensaios e END; marcação pela A788 com lingote, peça e pedido. S1: 2 conjuntos de tração/ruptura a 180° no aro, fluência e análise de produto em cada forjado < 2000 lb. S2: ruptura alternativa.",
+   "valores": [
+    {"parametro": "Tamanho de grão", "valor": "ASTM nº 4 ou mais fino", "item": "9.1"},
+    {"parametro": "Ruptura suplementar (S2)", "valor": "1200 °F [650 °C], 65 ksi [450 MPa], ≥ 30 h sem acréscimo, along. ≥ 15 %", "item": "S2.1"}
+   ]
+  }
+ ]
+}

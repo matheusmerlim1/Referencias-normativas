@@ -1,0 +1,66 @@
+{
+ "id": "ASTM-A471",
+ "titulo": "ASTM A471 (94, reapr. 1999) — Forjados de aço-liga tratados a vácuo para discos e rodas de rotor de turbina",
+ "secoes": [
+  {
+   "titulo": "Fabricação",
+   "item": "1, 3, 4",
+   "texto": "Discos e rodas forjados de aço-liga para rotores de turbina. O pedido indica a classe e as opções; o desenho do comprador mostra dimensões finais e locais dos corpos de prova. Fusão em arco elétrico, indução ou eletrodo consumível, com desgaseificação a vácuo antes ou durante o vazamento (por jato, por elevação/recirculação ou na panela — nesta e em outros métodos o ensaio de hidrogênio S2 é obrigatório). O disco é recalcado de um bloco alto e forjado o mais próximo possível da forma final, com o centro do lingote no centro do forjado. Tratamento: preliminar, depois austenitização acima da crítica superior e têmpera em líquido, revenido e alívio após a usinagem.",
+   "valores": [
+    {"parametro": "Pressão final de vácuo (jato, elevação, panela)", "valor": "em geral < 1000 µm", "item": "4.2.1"},
+    {"parametro": "Jato a vácuo — surto inicial de pressão", "valor": "reduzido em até 2 min", "item": "4.2.1.1"},
+    {"parametro": "Elevação a vácuo — fator de recirculação mín.", "valor": "2,5 (t elevadas por ciclo × nº de ciclos ÷ t da corrida)", "item": "4.2.1.2"},
+    {"parametro": "Bloco antes do recalque — comprimento axial", "valor": "≥ 2 × espessura do forjado recalcado", "item": "4.4", "cota": "esquemas/rotor-turbina-forjado.svg#forjamento"},
+    {"parametro": "Revenido final mín. — classes 1–6 e 11–14 / classe 10", "valor": "1100 °F (593 °C) / 1200 °F (649 °C)", "item": "4.5.4"},
+    {"parametro": "Alívio de tensões", "valor": "até 100 °F (56 °C) abaixo do revenido; mín. 1025 °F (552 °C), ou 1150 °F (621 °C) na classe 10", "item": "4.5.5"},
+    {"parametro": "Alívio dispensável se a remoção de metal após o tratamento", "valor": "≤ 3/16 in (4,8 mm) em qualquer face (sem contar o metal de ensaio)", "item": "4.5.5", "cota": "esquemas/rotor-turbina-forjado.svg#sobremetal"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  },
+  {
+   "titulo": "Composição e tolerâncias de análise de produto",
+   "item": "5, Tabelas 1 e 2",
+   "texto": "Análise de corrida em lingote de prova; análise de produto opcional pelo comprador, entre meio raio e diâmetro externo, num prolongamento ou em cavacos do corpo de prova. As tolerâncias da Tabela 2 crescem com a área da seção (forjado desbastado, bruto ou tarugo, perpendicular ao eixo do lingote). Sb só informativo; desoxidação a vácuo limita Si a 0,10 %. Arbitragem pela E30.",
+   "valores": [
+    {"parametro": "Classes 1 a 6 — C máx. / Ni / Cr / Mo / V mín.", "valor": "0,28 / 2,00–4,00 / 0,75–2,00 / 0,20–0,70 / 0,05 %", "item": "Tabela 1", "nota": "C máx. 0,35 % nas classes 4 e 5 e 0,40 % na 6."},
+    {"parametro": "Classe 10 (Cr-Mo-V) — C / Mn / Cr / Mo / V", "valor": "0,27–0,37 / 0,70–1,00 / 0,85–1,25 / 1,00–1,50 / 0,20–0,30 %", "item": "Tabela 1"},
+    {"parametro": "Classes 11 a 13 — C / Cr / Mo mín.", "valor": "0,38–0,43 / 0,80–1,10 / 0,15 %", "item": "Tabela 1"},
+    {"parametro": "Classe 14 — C máx. / Ni / Cr", "valor": "0,45 / 1,65–3,50 / 0,50–1,25 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx. (todas)", "valor": "0,012 / 0,015 %", "item": "Tabela 1"},
+    {"parametro": "Tolerância de C (seção ≤ 100 in² → > 1600 in²)", "valor": "0,03 → 0,06 %", "item": "Tabela 2"},
+    {"parametro": "Tolerância de Ni > 2,00 % / Mo > 1,15 %", "valor": "0,07 % / 0,05 → 0,12 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Propriedades mecânicas e ensaios",
+   "item": "6, Tabela 3",
+   "texto": "Tração conforme A370 (offset 0,2 % salvo pedido de 0,02 %) e Charpy V de tamanho integral, com temperatura de transição e energia à temperatura ambiente. Classes 1–10: locais combinados; mínimo de uma tração e uma curva de transição. Classes 11–14: discos de até 30 in podem ser ensaiados em grupo (uma tração e um Charpy por corrida e tratamento, mais duas durezas a 180° perto do aro em cada disco); acima de 30 in, ensaio em cada disco. Corpos de prova em prolongamentos de espessura total na periferia, perto de 1/4 da espessura, eixo tangencial, retirados após todo o tratamento.",
+   "valores": [
+    {"parametro": "Corpo de prova de tração", "valor": "Ø 1/2 in (12,7 mm), base 2 in (50,8 mm)", "item": "6.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Classes 1 a 6 — tração mín.", "valor": "100 / 105 / 110 / 120 / 130 / 140 ksi", "item": "Tabela 3"},
+    {"parametro": "Classes 1 a 6 — escoamento 0,2 %", "valor": "80–100 a 130–150 ksi (faixas de 20 ksi)", "item": "Tabela 3"},
+    {"parametro": "Classes 1 a 6 — alongamento / estricção mín.", "valor": "20 → 15 % / 50 → 43 %", "item": "Tabela 3"},
+    {"parametro": "Classes 1 a 6 — Charpy amb. mín. / FATT50 máx.", "valor": "50–40 ft·lb / 0 °F (classes 5 e 6: 10 °F)", "item": "Tabela 3"},
+    {"parametro": "Classe 10 — tração / escoamento 0,2 % / FATT50", "valor": "≥ 105 ksi / 90–105 ksi / ≤ 200 °F; Charpy ≥ 10 ft·lb", "item": "Tabela 3"},
+    {"parametro": "Classes 11 / 12 / 13 / 14 — tração mín.", "valor": "100 / 110 / 125 / 125 ksi", "item": "Tabela 3"},
+    {"parametro": "Classes 11 / 12 / 13 / 14 — dureza", "valor": "207–255 / 229–269 / 255–302 / 255–302 HB", "item": "Tabela 3"},
+    {"parametro": "Classes 11 a 14 — Charpy amb. mín.", "valor": "15 ft·lb (20 J); FATT não exigida", "item": "Tabela 3"},
+    {"parametro": "Ensaio em grupo permitido (classes 11–14)", "valor": "Ø do disco ≤ 30 in (762 mm)", "item": "6.4.1.1", "cota": "esquemas/rotor-turbina-forjado.svg#diametro-disco"},
+    {"parametro": "Posição dos corpos de prova", "valor": "prolongamento periférico de espessura total, ~1/4 da espessura, eixo tangencial", "item": "6.4.1.3", "cota": "esquemas/rotor-turbina-forjado.svg#quarto-espessura"},
+    {"parametro": "Charpy — reensaio", "valor": "valor ≥ 80 % do mínimo: 2 barras adjacentes, ambas acima do mínimo e média de 3 acima; < 80 % reprova", "item": "10.1.2"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "END, retratamento e suplementares",
+   "item": "7 a 15, S1 a S3",
+   "texto": "Forjado sem trincas, dobras e rechupe; ultrassom de todas as superfícies com referência à A388, critério de aceitação combinado; líquido penetrante, impressão de enxofre ou ataque a pedido. Até 3 retratamentos sem aprovação. Rejeição por análise em 60 dias (sem prazo se o desvio for grosseiro). Estampar fabricante, nº de série, A471 e classe. Suplementares: S1 fluência-ruptura (≥ 6 corpos), S2 hidrogênio, S3 partículas magnéticas externas e no furo (A275).",
+   "valores": [
+    {"parametro": "MT (S3) — indicação linear rejeitável por inclusão", "valor": "≥ 1/8 in (3,2 mm), ou qualquer trinca", "item": "S3.2", "cota": "esquemas/rotor-turbina-forjado.svg#furo-disco"},
+    {"parametro": "Fluência-ruptura (S1)", "valor": "≥ 6 corpos de prova", "item": "S1.1"},
+    {"parametro": "Retratamentos sem aprovação", "valor": "até 3", "item": "11.1"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  }
+ ]
+}

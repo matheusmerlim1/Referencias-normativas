@@ -1,0 +1,63 @@
+{
+ "id": "ASTM-A220",
+ "titulo": "ASTM A220/A220M (99) — Ferro maleável perlítico",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e tração",
+   "item": "1, 4 a 7.2, Tabela 1",
+   "texto": "Peças de ferro maleável perlítico para engenharia geral, da temperatura ambiente até cerca de 400 °C; para serviço contínuo até 650 °C, o projeto deve prever perda de propriedades. Vários graus, qualificados por barras fundidas à parte (mesmo lote de ferro, tratadas com as peças); a química fica livre, desde que dê as propriedades. O nome do grau em polegada-libra junta escoamento (ksi × 1000/1000) e alongamento: 45008 = 45 ksi e 8 %.",
+   "valores": [
+    {"parametro": "40010 [280M10] — tração / escoamento / along.", "valor": "60 000 / 40 000 psi; 10 % [400 / 280 MPa]", "item": "Tabela 1"},
+    {"parametro": "45008 e 45006 [310M8, 310M6]", "valor": "65 000 / 45 000 psi; 8 % e 6 % [450 / 310 MPa]", "item": "Tabela 1"},
+    {"parametro": "50005 [340M5]", "valor": "70 000 / 50 000 psi; 5 % [480 / 340 MPa]", "item": "Tabela 1", "nota": "A tabela de tração escreve 50006; a de dureza, 50005 [340M5] — o grau com 5 % é o coerente com a regra do nome (provável erro tipográfico da norma)."},
+    {"parametro": "60004 [410M4]", "valor": "80 000 / 60 000 psi; 4 % [550 / 410 MPa]", "item": "Tabela 1"},
+    {"parametro": "70003 [480M3]", "valor": "85 000 / 70 000 psi; 3 % [590 / 480 MPa]", "item": "Tabela 1"},
+    {"parametro": "80002 [550M2]", "valor": "95 000 / 80 000 psi; 2 % [650 / 550 MPa]", "item": "Tabela 1"},
+    {"parametro": "90001 [620M1]", "valor": "105 000 / 90 000 psi; 1 % [720 / 620 MPa]", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Corpo de prova e procedimento de tração",
+   "item": "7.2, Figs. 1 a 3",
+   "texto": "Barra fundida (Figs. 1 ou 2) no mesmo tipo de molde da produção, identificada pelo período de vazamento e tratada com as peças; ensaia-se em geral sem usinar — em arbitragem pode-se usinar o corpo da Fig. 3 (seção reduzida levemente cônica, extremos um pouco maiores que o centro). Escoamento por qualquer técnica da E8 (arbitragem: offset 0,2 %). Três barras por período de 4 h, uma basta se aprovar; defeito ou ruptura fora dos 50 % centrais dão novo ensaio; reprovação válida exige 2 reensaios. Retratamento: peças e barras juntas. Registros por ≥ 1 ano; barras guardadas 3 meses se combinado.",
+   "valores": [
+    {"parametro": "Base de medida", "valor": "2,00 ± 0,01 in [50,0 ± 0,3 mm]", "item": "7.2.2.2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Ø médio mínimo da barra fundida", "valor": "19/32 in [15 mm]", "item": "7.2.2.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Ø nominal da seção de ensaio", "valor": "5/8 in [16 mm]", "item": "X1.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Conicidade do corpo usinado (extremos maiores que o centro)", "valor": "0,003–0,005 in [0,08–0,13 mm] no Ø", "item": "Fig. 3, nota 1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Velocidade do travessão (após ½ do escoamento)", "valor": "≤ 0,50 in/min [12,5 mm/min]", "item": "7.2.2.4"},
+    {"parametro": "Alongamento — medição / registro", "valor": "ao 0,01 in [0,25 mm] / ao 0,5 %", "item": "7.2.2.7", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Dureza e microestrutura",
+   "item": "7.3, 8, Tabela 2",
+   "texto": "Dureza só se o pedido exigir, com faixa e local no desenho; Brinell (E10) sempre que possível, com 500 kgf se a peça não aguentar 3000 kgf (HB 10/500/15); Rockwell só em casos raros. Conversões pela E140 não cobrem ferro fundido e são desaconselhadas. Remover material da superfície bruta antes de medir. Peça fora da faixa pode ser retratada; se falhar de novo, é rejeitada. Microestrutura: nódulos de carbono revenido em matriz de ferrita, perlita e produtos revenidos da austenita; descarbonetação superficial máxima por acordo (nital, 100×). Peças a temperar depois levam a letra L antes do grau.",
+   "valores": [
+    {"parametro": "Dureza típica — 40010 / 45008 / 45006", "valor": "149–197 / 156–197 / 156–207 HB", "item": "Tabela 2"},
+    {"parametro": "Dureza típica — 50005 / 60004 / 70003", "valor": "179–229 / 197–241 / 217–269 HB", "item": "Tabela 2"},
+    {"parametro": "Dureza típica — 80002 / 90001", "valor": "241–285 / 269–321 HB", "item": "Tabela 2"},
+    {"parametro": "Ø de impressão típico (esfera 10 mm, 3000 kgf)", "valor": "4,3–4,9 mm (40010) a 3,4–3,7 mm (90001)", "item": "Tabela 2", "cota": "esquemas/dureza-portatil-comparacao-rebote.svg#diametro-impressao"},
+    {"parametro": "Grau L (para têmpera posterior) — dureza mínima recomendada", "valor": "197 HB", "item": "8.3"}
+   ],
+   "figuras": ["esquemas/dureza-portatil-comparacao-rebote.svg"]
+  },
+  {
+   "titulo": "Sanidade, dimensões e requisitos suplementares",
+   "item": "9 a 16, Tabela 3, S1 a S3",
+   "texto": "Peças sãs à vista, sem rechupe ou porosidade evidente; ensaio de sanidade só se pedido. Dimensões pelo desenho ou modelo do comprador, com as variações da Tabela 3 salvo acordo. Reparo por tampão ou solda só com autorização escrita. Marca do fabricante e nº da peça quando couber. Suplementares: S1 orelhas de prova (tamanho proporcional à espessura) quebradas para ver a fratura; S2 destruição de uma peça de cada desenho; S3 composição levemente ajustada para resistir à corrosão atmosférica. Soldar ferro maleável perlítico altera a ZTA: só com controle metalúrgico e tratamento pós-solda.",
+   "valores": [
+    {"parametro": "Variação — dimensão até 1 in [25 mm]", "valor": "± 1/32 in [0,8 mm]", "item": "Tabela 3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Variação — 1–6 in [25–150 mm]", "valor": "± 1/16 in [1,6 mm]", "item": "Tabela 3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Variação — 6–12 in [150–300 mm]", "valor": "± 1/8 in [3,2 mm]", "item": "Tabela 3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Variação — 12–18 in [300–450 mm]", "valor": "± 5/32 in [4,0 mm]", "item": "Tabela 3", "cota": "esquemas/asme-ii-fundido.svg#dimensao", "nota": "O texto extraído mostra \"6⁄32\"; o SI 4,0 mm corresponde a 5/32 in — conferir."},
+    {"parametro": "Variação — 18–24 in [450–600 mm]", "valor": "± 3/16 in [4,8 mm]", "item": "Tabela 3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Variação — 24–38 in [600–900 mm]", "valor": "± 7/32 in [5,6 mm]", "item": "Tabela 3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Orelha de prova em cada extremo (S1)", "valor": "peças com mais de 24 in [600 mm] de comprimento", "item": "S1.1", "cota": "esquemas/asme-ii-fundido.svg#dimensao"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  }
+ ]
+}

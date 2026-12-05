@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A620",
+ "titulo": "ASTM A620/A620M (97) — Chapa fina de aço carbono laminada a frio, qualidade estampagem (DS)",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e pedido",
+   "item": "1, 4, 5",
+   "texto": "Chapa fina de aço carbono laminada a frio, em bobina ou cortada, em qualidade de estampagem (DS — drawing steel), para peças estampadas com deformação moderada a severa. Dois tipos: A e B; sem indicação no pedido, fornece-se o tipo B. Requisitos gerais pela A568/A568M. O pedido traz norma e ano, designação (DS) e tipo, acabamento, oleamento, dimensões (espessura, largura, comprimento ou bobina com Ø interno/externo e massa máx.), aplicação e exigências especiais. Exemplo da norma: DS tipo B, fosco, oleado, borda cortada, 0,035 × 53 in em bobina, Ø interno 24 in e externo 48 in, 15 000 lb máx.",
+   "valores": [
+    {"parametro": "Exemplo de pedido — espessura × largura", "valor": "0,035 × 53 in", "item": "5, Nota 2", "cota": "esquemas/folha-flandres-bobina-chapa.svg#espessura"},
+    {"parametro": "Exemplo de pedido — Ø interno / Ø externo da bobina", "valor": "24 in / 48 in", "item": "5, Nota 2", "nota": "Na versão SI do exemplo o Ø interno aparece como \"6000 mm\" — erro da norma (24 in ≈ 600 mm).", "cota": "esquemas/folha-flandres-bobina-chapa.svg#bobina-di"},
+    {"parametro": "Exemplo de pedido — massa máx. da bobina", "valor": "15 000 lb", "item": "5, Nota 2"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Composição química (corrida)",
+   "item": "8, Tabela 1",
+   "texto": "Limites de corrida para os dois tipos; o tipo B tem faixa de carbono definida e o A só máximo. Elementos residuais têm teto individual e a soma Cu + Ni + Cr + Mo é limitada. Microligantes (V, Nb, Ti) com limites baixos, alargados para Nb e Ti quando o carbono é muito baixo (aço intersticial-livre).",
+   "valores": [
+    {"parametro": "C — tipo A / tipo B", "valor": "≤ 0,08 % / 0,02–0,08 %", "item": "Tabela 1"},
+    {"parametro": "Mn / P / S máx.", "valor": "0,50 / 0,020 / 0,030 %", "item": "Tabela 1"},
+    {"parametro": "Al mín.", "valor": "0,01 %", "item": "Tabela 1"},
+    {"parametro": "Cu / Ni / Cr / Mo máx.", "valor": "0,20 / 0,20 / 0,15 / 0,06 %", "item": "Tabela 1", "nota": "Cr até 0,25 % quando C ≤ 0,05 %."},
+    {"parametro": "Soma Cu + Ni + Cr + Mo máx.", "valor": "0,50 %", "item": "Tabela 1"},
+    {"parametro": "V / Nb / Ti máx.", "valor": "0,008 % cada", "item": "Tabela 1", "nota": "Com C ≤ 0,02 %: Nb até 0,10 % e Ti até 0,15 %."}
+   ]
+  },
+  {
+   "titulo": "Propriedades típicas e acabamento",
+   "item": "9, 10, 12, Tabela 2",
+   "texto": "As propriedades mecânicas são TÍPICAS (não obrigatórias) e servem só de orientação de estampabilidade; o critério de aceitação é a capacidade de fabricar a peça. Para projeto de vasos de pressão pode-se admitir os valores mínimos indicados pela norma. Acabamento fosco comercial, oleado, chapa com borda cortada; marcação \"DS\".",
+   "valores": [
+    {"parametro": "Escoamento típico", "valor": "22 a 35 ksi (150 a 240 MPa)", "item": "Tabela 2"},
+    {"parametro": "Alongamento típico em 2 in (50 mm)", "valor": "≥ 36 %", "item": "Tabela 2"},
+    {"parametro": "Índice r̄m (anisotropia) típico", "valor": "1,3 a 1,7", "item": "Tabela 2"},
+    {"parametro": "Expoente de encruamento n típico", "valor": "0,17 a 0,22", "item": "Tabela 2"},
+    {"parametro": "Valores admissíveis para projeto de vaso de pressão", "valor": "escoamento 20 ksi, tração 40 ksi", "item": "9.5"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  }
+ ]
+}

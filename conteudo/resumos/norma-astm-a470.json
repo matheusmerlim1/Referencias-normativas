@@ -1,0 +1,77 @@
+{
+ "id": "ASTM-A470",
+ "titulo": "ASTM A470 (99) — Forjados de aço carbono e liga tratados a vácuo para rotores e eixos de turbina",
+ "secoes": [
+  {
+   "titulo": "Escopo, pedido e fabricação",
+   "item": "1, 3, 4",
+   "texto": "Forjados tratados a vácuo para rotores e eixos de turbina, com os requisitos gerais da A788 (prevalece a A470 se houver conflito). O pedido indica a classe, o offset do escoamento (0,2 % ou 0,02 %) e os suplementares; o desenho do comprador mostra dimensões, furo axial e locais dos corpos de prova. Aço de forno elétrico básico, desgaseificado a vácuo (refusão ESR/VAR pelo S7); descarte do lingote suficiente para eliminar rechupe e segregação; forjamento em prensa capaz de trabalhar toda a seção, mantendo o eixo do forjado no eixo do lingote. Tratamento: classes 2, 3, 4, 8 e 9 com duplo normalizado e revenido; 5, 6 e 7 com normalizado, têmpera e revenido. O 1º normalizado é bem acima da faixa crítica; o 2º (ou a têmpera), abaixo do primeiro e após a usinagem preliminar. Usinagem: todas as faces antes do tratamento; desbaste de novo depois, antes do alívio e do ensaio de estabilidade. Furo axial conforme desenho, ou para eliminar centro com indicação de ultrassom.",
+   "valores": [
+    {"parametro": "Revenido final mín. — classes 2 a 7 e 9 / classe 8", "valor": "1075 °F (580 °C) / 1200 °F (650 °C)", "item": "4.5.2.3"},
+    {"parametro": "Alívio de tensões após desbaste e furação", "valor": "até 100 °F (55 °C) abaixo do revenido final, mín. 1025 °F (550 °C)", "item": "4.5.2.4"},
+    {"parametro": "Alívio próximo do revenido (≤ 25 °F / 14 °C abaixo, ou acima)", "valor": "exige ensaios de tração depois do alívio", "item": "4.5.2.5, 6.1.3"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "5, Tabela 1, S1, S4, S6",
+   "texto": "Análise de cada corrida (média ponderada se o forjado usa várias) e análise de produto de cada forjado (tolerâncias da A788); arbitragem pela A751. Sb só informativo. Classes 2–4 e 9 podem ser desoxidadas por carbono a vácuo (Si ≤ 0,10 %).",
+   "valores": [
+    {"parametro": "Classes 2, 3, 4 — C / Mn / Si", "valor": "0,22–0,30 / 0,20–0,60 / 0,15–0,30 %", "item": "Tabela 1"},
+    {"parametro": "Classes 2, 3, 4 — Ni / Cr máx. / Mo", "valor": "3,20–3,70 / 0,75 / 0,40–0,60 %", "item": "Tabela 1"},
+    {"parametro": "Classes 2, 3, 4 — V", "valor": "0,04–0,12 %", "item": "Tabela 1", "nota": "O texto extraído mostra \"0,04–0,012\" — provável erro tipográfico da norma; conferir."},
+    {"parametro": "Classes 5, 6, 7 — C máx. / Si máx. / Ni / Cr / Mo / V", "valor": "0,28 / 0,10 / 3,25–4,00 / 1,25–2,00 / 0,25–0,60 / 0,05–0,15 %", "item": "Tabela 1", "nota": "Si 0,15–0,30 % se o material for refundido VAR."},
+    {"parametro": "Classe 8 (Cr-Mo-V) — C / Cr / Mo / V", "valor": "0,25–0,35 / 1,05–1,50 / 1,00–1,50 / 0,20–0,30 %", "item": "Tabela 1"},
+    {"parametro": "Classe 9 — C máx. / Ni mín. / Mo mín. / V", "valor": "0,30 / 2,00 / 0,25 / 0,03–0,12 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx. — classes 2 a 8 / classe 9", "valor": "0,012 / 0,012–0,015 e 0,025 / 0,025 %", "item": "Tabela 1"},
+    {"parametro": "S1 — Mo mínimo (alta temperatura)", "valor": "0,40 % (classes 2 a 7 e 9)", "item": "S1.1"},
+    {"parametro": "S4 (fragilização ao revenido, classes 5–7) — Mn / Mo", "valor": "Mn ≤ 0,40 %; Mo 0,25–0,45 %; Sb e Sn informados", "item": "S4.1.1"}
+   ]
+  },
+  {
+   "titulo": "Tração e tenacidade",
+   "item": "6, Tabela 2",
+   "texto": "Tração conforme a A370, com corpo de prova padrão; número e posição pelo desenho. Aceitação após o tratamento e antes do alívio (exceto se o alívio for próximo do revenido); o comprador pode pedir contraprova após todos os ciclos térmicos. Charpy V em barras radiais do corpo, entalhe tangencial. As propriedades no furo axial podem diferir das da superfície (química, resfriamento, inclusões, orientação) — se forem necessárias, usar o S2.",
+   "valores": [
+    {"parametro": "Corpo de prova de tração", "valor": "Ø 0,5 in × base 2 in (ou 12,5 × 50 mm)", "item": "6.1.4", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Classe 2 / 3 / 4 — tração mín.", "valor": "80 / 90 / 105 ksi (550 / 620 / 725 MPa)", "item": "Tabela 2"},
+    {"parametro": "Classe 5 / 6 / 7 — tração", "valor": "90–110 / 105–125 / 120–135 ksi", "item": "Tabela 2"},
+    {"parametro": "Classe 8 / 9 — tração", "valor": "105–125 ksi / ≥ 95 ksi (655 MPa)", "item": "Tabela 2"},
+    {"parametro": "Escoamento mín. offset 0,2 % — classes 2 a 9", "valor": "60 / 75 / 90 / 75 / 90 / 100 / 90 / 75 ksi", "item": "Tabela 2"},
+    {"parametro": "Escoamento mín. offset 0,02 % — classes 2 a 9", "valor": "55 / 70 / 85 / 70 / 85 / 95 / 85 / 70 ksi", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. prolongamento / corpo radial", "valor": "17–22 % / 14–20 % conforme a classe", "item": "Tabela 2"},
+    {"parametro": "Estricção mín. prolongamento / corpo radial", "valor": "40–52 % / 35–50 %", "item": "Tabela 2"},
+    {"parametro": "FATT50 máx. — classes 2 / 3 / 4", "valor": "100 / 110 / 140 °F (38 / 43 / 60 °C)", "item": "Tabela 2"},
+    {"parametro": "FATT50 máx. — classes 5 / 6 / 7", "valor": "10 / 20 / 30 °F (−12 / −7 / −1 °C)", "item": "Tabela 2"},
+    {"parametro": "FATT50 máx. — classes 8 / 9", "valor": "250 / 175 °F (121 / 80 °C)", "item": "Tabela 2"},
+    {"parametro": "Charpy mín. à temp. ambiente — classes 2 a 9", "valor": "28 / 25 / 20 / 50 / 45 / 40 / 6 / 12 ft·lbf", "item": "Tabela 2"},
+    {"parametro": "Barras de Charpy", "valor": "radiais, do corpo principal; entalhe tangencial", "item": "6.2.2", "cota": "esquemas/rotor-turbina-forjado.svg#barra-radial"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "END, estabilidade, reensaios e marcação",
+   "item": "8 a 15",
+   "texto": "Forjado sem trincas, dobras, rechupe etc. Ultrassom do forjado usinado na usina, pela A418, de todas as superfícies antes de retirar corpos de prova; indicações registráveis vão ao comprador, que avalia natureza, frequência e posição (estacionárias e móveis). Furo axial para inspeção visual interna conforme desenho; condição inaceitável é comunicada e tratada por acordo. Classes 8 e 9 passam por ensaio de estabilidade térmica (A472) após o alívio; o desenho indica o trecho mínimo dentro da câmara e a temperatura mínima. Reensaio: corpo com defeito de preparo é trocado por um adjacente; falha sem trinca/floco permite 2 adjacentes. Até 3 retratamentos sem aprovação. Rejeição por análise em 60 dias. Relatório com química, ensaios, croquis de indicações de END e ciclo térmico. Estampar fabricante, nº, A470 e classe; furos protegidos e tampados no transporte.",
+   "valores": [
+    {"parametro": "Trecho dentro da câmara de estabilidade", "valor": "mínimo indicado no desenho do comprador", "item": "9.3.1", "cota": "esquemas/rotor-turbina-forjado.svg#camara"},
+    {"parametro": "Furo axial — dimensões", "valor": "nominais no desenho do comprador", "item": "8.3.1", "cota": "esquemas/rotor-turbina-forjado.svg#furo"},
+    {"parametro": "Retratamentos sem aprovação", "valor": "até 3", "item": "11.1"},
+    {"parametro": "Prazo de rejeição por análise de produto", "valor": "60 dias", "item": "13.2"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S2 a S11, X1",
+   "texto": "S2: núcleo do furo axial retirado após o tratamento, com Ø e propriedades combinados; ao retratar, o núcleo volta para dentro do furo. S3: fluência-ruptura em corpos radiais (E139). S4: classes 5–7 com química restrita e FATT50 após resfriamento escalonado. S5: tratamento com o forjado na vertical. S6: classe 8 desoxidada por carbono a vácuo (Si ≤ 0,10 %). S7: refusão ESR/VAR, com gases comparáveis ao aço tratado a vácuo; análise do lingote refundido por zonas de eletrodo. S8: hidrogênio. S9: partículas magnéticas externas e no furo (A275) — trinca ou indicação linear de qualquer tamanho é rejeitável salvo remoção. S10: tratamento após usinar entre discos. S11: estabilidade térmica em qualquer classe (recomendado a quem não conhece o fabricante).",
+   "valores": [
+    {"parametro": "Núcleo do furo (S2) — Ø", "valor": "por acordo", "item": "S2.1.1", "cota": "esquemas/rotor-turbina-forjado.svg#nucleo"},
+    {"parametro": "Resfriamento escalonado (S4)", "valor": "1100 °F 1 h → 1000 °F 15 h → 975 °F 24 h → 925 °F 48 h → 875 °F 72 h → forno até ≤ 600 °F → ar", "item": "S4.1.2"},
+    {"parametro": "MT (S9) — indicação linear aceitável", "valor": "nenhuma (qualquer comprimento é rejeitável)", "item": "S9.2"}
+   ],
+   "figuras": ["esquemas/rotor-turbina-forjado.svg"]
+  }
+ ]
+}

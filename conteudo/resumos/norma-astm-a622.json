@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-A622",
+ "titulo": "ASTM A622/A622M (97) — Chapa fina e tira de aço carbono laminadas a quente, qualidade estampagem (DS)",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e pedido",
+   "item": "1, 4, 5",
+   "texto": "Chapa fina e tira de aço carbono laminadas a quente, em bobina ou cortadas, em qualidade de estampagem (DS), para peças com estampagem moderada a severa. Tipos A e B (B quando o pedido não indicar). Requisitos gerais pela A568/A568M. O pedido informa norma e ano, DS e tipo, condição (bruto de laminação ou decapado), oleamento, borda, dimensões (espessura, largura, comprimento ou bobina com Ø interno/externo e massa máx.) e aplicação. Exemplo da norma: espessura mínima 0,089 × 48 in em bobina, Ø interno 24 in e externo 48 in.",
+   "valores": [
+    {"parametro": "Exemplo de pedido — espessura × largura", "valor": "0,089 in mín. × 48 in [2,2 × 1180 mm]", "item": "4, Nota 1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#espessura"},
+    {"parametro": "Exemplo de pedido — Ø interno / Ø externo da bobina", "valor": "24 in / 48 in", "item": "4, Nota 1", "cota": "esquemas/folha-flandres-bobina-chapa.svg#bobina-di"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg"]
+  },
+  {
+   "titulo": "Composição química (corrida)",
+   "item": "7, Tabela 1",
+   "texto": "Mesma base da chapa DS laminada a frio (A620): carbono baixo, residuais limitados individualmente e na soma, microligantes em teores muito baixos. A diferença está no alumínio mínimo, maior no tipo B.",
+   "valores": [
+    {"parametro": "C — tipo A / tipo B", "valor": "≤ 0,08 % / 0,02–0,08 %", "item": "Tabela 1"},
+    {"parametro": "Mn / P / S máx.", "valor": "0,50 / 0,020 / 0,030 %", "item": "Tabela 1"},
+    {"parametro": "Al mín. — tipo A / tipo B", "valor": "0,01 % / 0,02 %", "item": "Tabela 1"},
+    {"parametro": "Cu / Ni / Cr / Mo máx.", "valor": "0,20 / 0,20 / 0,15 / 0,06 %", "item": "Tabela 1", "nota": "Cr até 0,25 % quando C ≤ 0,05 %."},
+    {"parametro": "Soma Cu + Ni + Cr + Mo máx.", "valor": "0,50 %", "item": "Tabela 1"},
+    {"parametro": "V / Nb / Ti máx.", "valor": "0,008 % cada", "item": "Tabela 1", "nota": "Com C ≤ 0,02 %: Nb até 0,10 % e Ti até 0,15 %."}
+   ]
+  },
+  {
+   "titulo": "Propriedades típicas, acabamento e borda",
+   "item": "8, 9, Tabela 2",
+   "texto": "Propriedades mecânicas apenas TÍPICAS, sem caráter de aceitação (o material tem de conseguir fazer a peça). Bruto de laminação sai sem óleo; decapado sai oleado salvo pedido contrário. Chapa: borda cortada é o padrão e a de laminação é opcional. Tira estreita: o pedido tem de dizer se quer borda de laminação ou cortada; tira mais larga segue a chapa (cortada padrão, laminação opcional).",
+   "valores": [
+    {"parametro": "Escoamento típico", "valor": "30 a 45 ksi (205 a 310 MPa)", "item": "Tabela 2"},
+    {"parametro": "Alongamento típico em 2 in (50 mm)", "valor": "≥ 28 %", "item": "Tabela 2", "nota": "Referido à espessura de 0,100 a 0,150 in (2,5 a 3,5 mm)."},
+    {"parametro": "Tira — largura até a qual a borda precisa ser especificada", "valor": "≤ 2,00 in (50 mm): laminação ou cortada, conforme pedido; > 2,00 in: cortada (padrão) ou laminação (opcional)", "item": "9", "cota": "esquemas/folha-flandres-bobina-chapa.svg#largura"}
+   ],
+   "figuras": ["esquemas/folha-flandres-bobina-chapa.svg", "esquemas/asme-ii-chapa-folha-tira.svg"]
+  }
+ ]
+}
