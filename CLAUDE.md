@@ -346,7 +346,8 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    T7c FEITO (47: A659…A853, 823 valores, 452 com cota, +12 SVG).
    T7d FEITO (45, 695 valores, 397 com cota, +8 SVG) → materiais 186/186.
    T8a FEITO (40, 670 valores, 240 com cota, +7 SVG).
-   >>> RETOMAR: T8b/T8c (80 restantes de astm-geral), depois geral 120,
+   T8b FEITO (40, 651 valores, 412 com cota, +26 SVG).
+   >>> RETOMAR: T8c (40 restantes de astm-geral), depois geral 120,
    1 agente por vez. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
    (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
    depois resumos por lote, 1 agente por vez.

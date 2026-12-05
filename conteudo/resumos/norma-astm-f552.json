@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-F552",
+ "titulo": "ASTM F552 (94) — Terminologia de cercas de tela de arame (alambrado, chain link)",
+ "secoes": [
+  {
+   "titulo": "Tela (fabric) e acabamentos",
+   "item": "Definições; Figs. 3, 5, 6, 11",
+   "texto": "Tela de alambrado: arames enrolados em hélice (\"pickets\") e entrelaçados formando malha contínua de losangos, sem nós, com bordas (selvage) dobradas em gancho (knuckle) ou torcidas (twist). A contagem de losangos começa no primeiro losango completo de uma borda até a abertura final (meia ou inteira) na outra. Revestimentos: galvanizada antes ou depois de tecer, aluminizada (A491), Zn-5Al-MM (zinco, 5 % alumínio e mischmetal) e revestimentos poliméricos (PVC, poliéster, poliuretano, acrílico-uretano; F668, F934, F1234). Esticar (stretching) = tensionar a tela entre postes terminais para que fique uniforme.",
+   "valores": [
+    {"parametro": "Malha (mesh)", "valor": "distância livre entre arames paralelos de um losango", "item": "mesh", "cota": "esquemas/tela-cerca-tipos.svg#malha"},
+    {"parametro": "Altura da tela", "valor": "antes de esticar, de borda externa a borda externa (gancho ou torção)", "item": "height", "cota": "esquemas/tela-cerca-tipos.svg#altura-tela"},
+    {"parametro": "Borda torcida (twist)", "valor": "1 1/2 volta de máquina = 3 torções completas", "item": "twist", "cota": "esquemas/tela-cerca-tipos.svg#torcao"},
+    {"parametro": "Arame (picket)", "valor": "arame helicoidal entrelaçado; também usado para emendar rolos no campo", "item": "picket", "cota": "esquemas/tela-cerca-tipos.svg#fio"}
+   ],
+   "figuras": ["esquemas/tela-cerca-tipos.svg"]
+  },
+  {
+   "titulo": "Estrutura: postes, travessas e tirantes",
+   "item": "Definições; Figs. 2, 4, 7, 8, 12, 13",
+   "texto": "Estrutura (framework) = postes, travessas e arame tensor. Poste terminal é o que recebe a carga da tela esticada: de extremidade (end), de canto (corner, onde a cerca muda de direção), de portão (gate) ou de puxada (pull, em trechos longos ou mudança de nível). Postes de linha são os intermediários, com tampa de laço para passar a travessa superior ou o arame tensor. Travessa superior corre de terminal a terminal sobre os postes de linha; há travessa intermediária e inferior. Emendas da travessa por ponta estampada (swedge) ou luva. Escora (brace rail) trabalha à compressão junto aos terminais, com tirante (truss rod) e esticador. Arame tensor (com ou sem ondulação \"marcelled\", A824) substitui a travessa no topo ou reforça a base. Luva de poste: tubo embutido em concreto para encaixar o poste depois. Flange: chapa para fixar poste no piso ou travessa na parede.",
+   "valores": [
+    {"parametro": "Poste terminal", "valor": "extremidade, canto, portão ou puxada", "item": "terminal post", "cota": "esquemas/cerca-alambrado-acessorios.svg#vao-postes"},
+    {"parametro": "Tirante de contraventamento (truss rod)", "valor": "barra tensionada com esticador, em portões e terminais", "item": "truss rod", "cota": "esquemas/cerca-alambrado-acessorios.svg#tirante"},
+    {"parametro": "Luva da travessa superior", "valor": "emenda quando não há ponta estampada", "item": "sleeve, toprail", "cota": "esquemas/cerca-alambrado-acessorios.svg#luva"}
+   ],
+   "figuras": ["esquemas/cerca-alambrado-acessorios.svg"]
+  },
+  {
+   "titulo": "Acessórios e portões",
+   "item": "Definições; Figs. 1, 9, 10, 14–16",
+   "texto": "Abraçadeira de escora (brace band): tira simétrica com parafuso francês para prender ponta de travessa, tirante, arame farpado ou tensor ao poste terminal. Abraçadeira de tensão (tension band): tira com desvio que prende a barra de tensão; a barra de tensão passa pela tela e a fixa ao terminal. Ponteira de travessa (rail end), tampas de poste, grampos de travessa (de linha/boulevard a 180°, de canto a 90°, de extremidade), amarrações (tie) de arame, clipe ou fita prendendo a tela à travessa e aos postes; anel \"hog ring\" prende a tela ao arame tensor. Braço de arame farpado: vertical ou inclinado (3 fios ou mais) ou em V (6 fios ou mais); fita farpada (F1379). Portões: dobradiças de poste e de quadro, dobradiça excêntrica (abre 180°), trinco, barra de queda e batente central de portão duplo, retentor de portão aberto, clipes de portão, bandeira (transom) sobre o portão, portões de correr em balanço ou suspensos (F1184).",
+   "valores": [
+    {"parametro": "Braço de arame farpado — simples / em V", "valor": "≥ 3 fios / ≥ 6 fios", "item": "barbed wire arm", "cota": "esquemas/cerca-alambrado-acessorios.svg#angulo-braco"},
+    {"parametro": "Abertura do portão", "valor": "distância livre entre os postes do portão", "item": "gate opening", "cota": "esquemas/portao-cerca-batente.svg#abertura"},
+    {"parametro": "Barra de tensão", "valor": "fixa a tela ao poste terminal com abraçadeiras de tensão", "item": "tension bar", "cota": "esquemas/cerca-alambrado-acessorios.svg#barra-secao"},
+    {"parametro": "Abraçadeira de tensão/escora", "valor": "tira de metal com parafuso francês e porca", "item": "brace band, tension band", "cota": "esquemas/cerca-alambrado-acessorios.svg#banda-largura"}
+   ],
+   "figuras": ["esquemas/cerca-alambrado-acessorios.svg", "esquemas/portao-cerca-batente.svg"]
+  }
+ ]
+}

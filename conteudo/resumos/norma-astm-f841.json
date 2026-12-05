@@ -1,0 +1,56 @@
+{
+ "id": "ASTM-F841",
+ "titulo": "ASTM F841 (84, reaprovada 1998) — Propulsores de túnel instalados permanentemente em embarcações",
+ "secoes": [
+  {
+   "titulo": "Escopo, definições e classificação",
+   "item": "1, 3, 4",
+   "texto": "Características gerais e interfaces de propulsores de hélice em túnel fixo, instalados permanentemente em navios ou estruturas; não trata de uso, controles nem equipamentos associados — cabe ao comprador casar a operação com o propulsor. Propulsor: gera empuxo de módulo e sentido controláveis, em geral hélice num túnel abaixo da linha d'água. Hélice de passo fixo (FP, pás solidárias ao cubo) ou controlável (CP, pás giradas em conjunto por mecanismo no cubo). Túnel: corpo de seção circular que abriga hélice e acionamento. Barras de apoio (landing bars): chapas soldadas ao túnel só para ligar conveses/anteparas, sem função estrutural. Grade: barras na entrada contra objetos grandes. Tipo I FP, tipo II CP; grau 1 serviço intermitente (atracação e manobra), grau 2 contínuo (manutenção de posição / posicionamento dinâmico).",
+   "valores": [
+    {"parametro": "Serviço intermitente", "valor": "pico de potência/rotação por ≤ 1 h, seguido de 1 h em regime contínuo; ≤ 8 h em 24 h", "item": "3.7"},
+    {"parametro": "Área ocupada pela grade", "valor": "≤ 6 % da seção do túnel", "item": "3.10", "cota": "esquemas/propulsor-tunel-naval.svg#grade"}
+   ],
+   "figuras": ["esquemas/propulsor-tunel-naval.svg"]
+  },
+  {
+   "titulo": "Pedido e dados do navio",
+   "item": "5, Figs. 1 e 2",
+   "texto": "O pedido informa descrição, norma, tipo, grau, ângulo do eixo de entrada (Fig. 1), extensões do túnel (Fig. 2; EX e EY definidos pelo comprador, demais cotas pelo fornecedor), barras de apoio e outras soldas (croqui do comprador), máquina motriz, potência e rotação de entrada, material de cubo e pás, escotilha de pás, livros de instrução (seis em inglês por padrão), inserto anti-erosão, pintura externa e interna, balanceamento das pás (padrão do fabricante ou ISO 484/2 classe II), ferramentas e sobressalentes. Para o fabricante dimensionar: tipo de navio, sociedade classificadora, comprimento e boca na linha d'água, calados carregado/lastro, cota da quilha e da proa ao eixo do propulsor, boca no eixo, deslocamento, serviço e se haverá grade.",
+   "valores": [
+    {"parametro": "Ângulo do eixo de entrada", "valor": "definido no pedido (Fig. 1)", "item": "5.1.5", "cota": "esquemas/propulsor-tunel-naval.svg#angulo-eixo"},
+    {"parametro": "Extensões do túnel EX, EY", "valor": "definidas pelo comprador", "item": "5.1.6, Fig. 2", "cota": "esquemas/propulsor-tunel-naval.svg#extensao"}
+   ],
+   "figuras": ["esquemas/propulsor-tunel-naval.svg"]
+  },
+  {
+   "titulo": "Materiais e construção",
+   "item": "6",
+   "texto": "Túnel de aço ensaiado de qualidade ABS (ou equivalente), fabricado, fundido ou forjado; soldas pela regra aplicável e pelo fabricante; soldas em contato com água do mar recobertas com metal de solda com níquel. Espessura mínima do túnel pela sociedade classificadora; inserto substituível na região das pontas das pás contra erosão, ou sobre-espessura; anéis de reforço nas extremidades opcionais. Pás e cubo: bronze Ni-Al ABS tipo 4, inox A296 CF-3/CF-8C ou bronze manganês ABS tipo 2. Fixadores molhados de monel, inox ou bronze. Hélice num eixo apoiado em mancais antifricção lubrificados a óleo; mancal de escora no alojamento preso ao túnel; acionamento em ângulo reto removível com o cubo sem tirar o túnel; CP pode ter escotilha para retirar pás. Túnel ligado ao casco só pelas extensões tubulares; outras soldas só com aprovação do fabricante (risco ao alinhamento). Sistema de lubrificação com vedações e pressão interna acima da pressão da água no eixo.",
+   "valores": [
+    {"parametro": "Ni no metal de recobrimento de soldas molhadas", "valor": "≥ 2 1/2 %", "item": "6.1"},
+    {"parametro": "Largura mínima do inserto anti-erosão", "valor": "10 % do diâmetro da hélice", "item": "6.1, Fig. 3", "cota": "esquemas/propulsor-tunel-naval.svg#insercao"},
+    {"parametro": "Sem inserto — sobre-espessura do túnel", "valor": "+10 % da espessura exigida, em comprimento ≥ 10 % do diâmetro do túnel", "item": "6.1", "cota": "esquemas/propulsor-tunel-naval.svg#reforco"},
+    {"parametro": "Espessura do inserto S — D ≤ 60 in (1,52 m)", "valor": "≥ 3/16 in (5 mm)", "item": "Fig. 3", "cota": "esquemas/propulsor-tunel-naval.svg#espessura-insercao"},
+    {"parametro": "Espessura do inserto S — D > 60 in (1,52 m)", "valor": "≥ 1/4 in (6 mm)", "item": "Fig. 3", "cota": "esquemas/propulsor-tunel-naval.svg#espessura-insercao"},
+    {"parametro": "Espessura mínima do túnel T", "valor": "pela sociedade classificadora", "item": "6.1, Fig. 3", "cota": "esquemas/propulsor-tunel-naval.svg#espessura-tunel"},
+    {"parametro": "Sobrepressão interna de óleo", "valor": "≥ 1 psig (7 kPa) acima da pressão da água no eixo", "item": "6.9"}
+   ],
+   "figuras": ["esquemas/propulsor-tunel-naval.svg"]
+  },
+  {
+   "titulo": "Desempenho, documentação e ensaios",
+   "item": "7, 8, 10, 11",
+   "texto": "Hélice projetada por ensaios de série padrão em laboratório naval ou dados comprovados. O fabricante envia desenho de instalação e de contorno com cotas, interfaces e pesos (inclusive Figs. 1 e 2); recomenda-se horímetro; um jogo de ferramentas especiais e sobressalentes para um ano. Empuxo nominal não desconta túnel longo, curvas e grade. Registros de fabricação: folga e contato de engrenagens, folga de ponta de cada pá em oito pontos, peso e balanceamento de pás removíveis, cotas de montagem. Teste final: giro no ar com temperatura (e pressão, no CP) do óleo e inspeção de vazamento; CP também pressão/força e tempo de troca de passo e vazamento na pressão da válvula de alívio; aviso ao comprador com 10 dias. Placa: fabricante, modelo, série, norma, data.",
+   "valores": [
+    {"parametro": "Empuxo mínimo em regime contínuo", "valor": "23 lb/hp (0,137 N/W)", "item": "8.2"},
+    {"parametro": "Potência por área do disco da hélice", "valor": "≤ 50 hp/ft² (401,5 kW/m²)", "item": "8.2"},
+    {"parametro": "Velocidade de ponta de pá", "valor": "≤ 6300 ft/min (1920 m/min)", "item": "8.2"},
+    {"parametro": "Submersão mínima admitida no empuxo nominal", "valor": "1 diâmetro de hélice até o eixo do propulsor", "item": "8.3", "cota": "esquemas/propulsor-tunel-naval.svg#submersao"},
+    {"parametro": "Folga de ponta registrada", "valor": "cada pá, em 8 pontos igualmente espaçados", "item": "10.3.2", "cota": "esquemas/propulsor-tunel-naval.svg#folga-ponta"},
+    {"parametro": "Inspeção de vazamento na pressão de alívio (CP)", "valor": "2 min", "item": "10.4.2.5, 10.5.3"},
+    {"parametro": "Aviso de teste ao comprador", "valor": "≥ 10 dias", "item": "10.2"}
+   ],
+   "figuras": ["esquemas/propulsor-tunel-naval.svg"]
+  }
+ ]
+}

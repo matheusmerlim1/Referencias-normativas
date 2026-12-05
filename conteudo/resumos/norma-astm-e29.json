@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-E29",
+ "titulo": "ASTM E29 (93a, reaprovada 1999) — Algarismos significativos em resultados de ensaio para verificar conformidade com especificações",
+ "secoes": [
+  {
+   "titulo": "Método absoluto × método de arredondamento",
+   "item": "3, 4, 5, 6.1–6.3",
+   "texto": "Algarismo significativo é qualquer dígito 0–9 que, com sua posição, expressa a quantidade, exceto zeros à esquerda e certos zeros à direita que só marcam posição. Há duas formas de comparar o resultado com o limite especificado. Método ABSOLUTO: todos os dígitos do valor observado ou calculado contam, e qualquer desvio além do limite, por menor que seja, é não conformidade. Método de ARREDONDAMENTO: arredonda-se o resultado para a unidade do último dígito usado no limite (ou para a unidade indicada na norma do produto) e só então se compara — assim 2,5 / 2,50 / 2,500 máx. implicam arredondar a décimos, centésimos e milésimos. A norma do produto deve dizer qual método vale, por frase-padrão geral, por nota de tabela ou por item; há modelos de redação para limites químicos (% em massa), de tração e de tolerância volumétrica.",
+   "valores": [
+    {"parametro": "Método absoluto", "valor": "qualquer desvio além do limite = não conforme", "item": "4.2, 5"},
+    {"parametro": "Método de arredondamento", "valor": "arredondar à unidade do último dígito do limite e comparar", "item": "4.3, 6.2"}
+   ],
+   "figuras": ["esquemas/arredondamento-decimal.svg"]
+  },
+  {
+   "titulo": "Regra de arredondamento",
+   "item": "6.4, Tabela 1",
+   "texto": "Dígito seguinte ao último retido menor que 5: mantém. Maior que 5 (ou 5 seguido de dígitos não nulos): soma 1. Exatamente 5 (sem dígitos depois, ou só zeros): soma 1 se o último retido for ímpar e mantém se for par (arredondamento ao par). Arredonda-se de uma vez, a partir do valor original, nunca em etapas. Para arredondar ao múltiplo de 50, 5, 0,5…, dobra-se o valor, arredonda-se a 100, 10, 1… e divide-se por 2. Exemplos da Tabela 1: limite de níquel 57 % mín. → 56,5 vira 56 (não conforme) e 56,6 vira 57 (conforme); bicarbonato 0,5 % máx. → 0,54 conforme, 0,55 e 0,56 não.",
+   "valores": [
+    {"parametro": "Dígito seguinte < 5", "valor": "mantém o último dígito", "item": "6.4.1"},
+    {"parametro": "Dígito seguinte > 5", "valor": "soma 1 ao último dígito", "item": "6.4.2"},
+    {"parametro": "Dígito seguinte = 5 exato", "valor": "soma 1 se ímpar; mantém se par", "item": "6.4.3"},
+    {"parametro": "Exemplo ao múltiplo de 50", "valor": "6 025 → 6 000; 6 075 → 6 100", "item": "6.3"}
+   ],
+   "figuras": ["esquemas/arredondamento-decimal.svg"]
+  },
+  {
+   "titulo": "Quantos algarismos reter no cálculo e no relatório",
+   "item": "7",
+   "texto": "Não arredondar resultados intermediários — só o final. O número de dígitos do resultado liga-se à precisão do ensaio: a unidade de arredondamento fica entre 0,05σ e 0,5σ (σ = desvio-padrão de repetibilidade, ou sua estimativa s), sem passar da unidade do limite especificado. Sem σ conhecido: na soma/subtração o resultado não passa da casa do último dígito significativo do dado menos preciso; no produto/divisão, não tem mais dígitos significativos que o dado com menos; em logaritmos e exponenciais há regras próprias. Constantes exatas (como 25,4 mm/in) têm infinitos dígitos. Desvio-padrão relatado com dois algarismos significativos e média na mesma casa decimal (um dígito a mais se houver muitas observações). Limites de especificação devem ter dígitos compatíveis com a precisão do ensaio.",
+   "valores": [
+    {"parametro": "Unidade de arredondamento do resultado", "valor": "entre 0,05σ e 0,5σ", "item": "7.4", "nota": "Exemplo da norma: 1,45729 com σ = 0,0052 → 1,457."},
+    {"parametro": "Desvio-padrão relatado", "valor": "2 algarismos significativos", "item": "7.6"},
+    {"parametro": "Dígito adicional na média — nº de observações", "valor": "> 15 (1º dígito de σ = 1), > 50 (= 2), > 100 (demais)", "item": "7.6"}
+   ]
+  }
+ ]
+}

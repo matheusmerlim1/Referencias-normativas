@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-E18",
+ "titulo": "ASTM E18 (02) — Dureza Rockwell e Rockwell superficial de materiais metálicos",
+ "secoes": [
+  {
+   "titulo": "Princípio, escalas e penetradores",
+   "item": "1, 3, 5, Tabelas 1 a 6",
+   "texto": "Ensaio empírico de penetração: aplica-se uma força preliminar, depois a adicional, e retorna-se à preliminar; o número Rockwell sai da diferença de profundidade permanente (1 unidade = 0,002 mm na Rockwell normal e 0,001 mm na superficial). Penetradores: cone esférico de diamante ou esferas de aço ou de metal duro (carboneto de tungstênio). O número sempre acompanha o símbolo da escala; com esfera, acrescenta-se S (aço) ou W (metal duro) — a esfera de metal duro dá até 1 ponto a menos. Parte A = método; Parte B = verificação das máquinas; Parte C = calibração dos blocos-padrão (rastreáveis ao NIST). Cópia OCR com texto em duas colunas misturado.",
+   "valores": [
+    {"parametro": "Força preliminar — Rockwell / superficial", "valor": "10 kgf (98 N) / 3 kgf (29 N)", "item": "5.2.2"},
+    {"parametro": "Forças totais — Rockwell", "valor": "60, 100 e 150 kgf (589, 981, 1471 N)", "item": "5.2.2"},
+    {"parametro": "Forças totais — superficial", "valor": "15, 30 e 45 kgf (147, 294, 441 N)", "item": "5.2.2"},
+    {"parametro": "Ângulo do cone de diamante", "valor": "120° ± 0,35°", "item": "13.1.2.1", "cota": "esquemas/dureza-rockwell-vickers.svg#angulo-cone", "nota": "OCR — conferir."},
+    {"parametro": "Raio médio da ponta do cone", "valor": "0,200 ± 0,010 mm (cada seção ≤ 0,200 ± 0,015 mm)", "item": "13.1.2.1", "cota": "esquemas/dureza-rockwell-vickers.svg#raio-ponta", "nota": "OCR — conferir."},
+    {"parametro": "Diâmetros das esferas", "valor": "1/16, 1/8, 1/4 e 1/2 in (1,588; 3,175; 6,350; 12,700 mm)", "item": "5.3.1, Tabela 18", "cota": "esquemas/dureza-rockwell-vickers.svg#esfera"},
+    {"parametro": "Tolerância de diâmetro da esfera", "valor": "± 0,0001 in (± 0,0025 mm)", "item": "Tabela 18", "cota": "esquemas/dureza-rockwell-vickers.svg#esfera", "nota": "OCR — conferir."}
+   ],
+   "figuras": ["esquemas/dureza-rockwell-vickers.svg"]
+  },
+  {
+   "titulo": "Peça de ensaio, apoios e distâncias",
+   "item": "5.4, 6, 7.10",
+   "texto": "Superfície lisa, limpa, sem carepa, óleo ou lubrificante, preparada sem alterar a dureza. Espessura mínima pelas Tabelas 7 a 10 / Figs. 5 e 6 (escala × dureza); nenhuma marca deve aparecer no verso. Peças cilíndricas apoiadas em bigorna em V ou entre cilindros paralelos, com correção das Tabelas 11 a 14 (interpola-se entre diâmetros; abaixo do menor diâmetro tabelado o ensaio não vale; superfícies esféricas/côncavas exigem acordo). Chapa fina: bigorna de ponto; com esfera em chapa fina, recomenda-se ponto de diamante (só em máquina superficial). As duas primeiras leituras após trocar penetrador ou bigorna são descartadas.",
+   "valores": [
+    {"parametro": "Espessura mínima (fora das tabelas) — diamante", "valor": "> 10 × profundidade da impressão", "item": "6.3", "cota": "esquemas/dureza-rockwell-vickers.svg#espessura"},
+    {"parametro": "Espessura mínima (fora das tabelas) — esfera", "valor": "> 15 × profundidade da impressão", "item": "6.3", "cota": "esquemas/dureza-rockwell-vickers.svg#espessura"},
+    {"parametro": "Distância do centro da impressão à borda", "valor": "≥ 2,5 × Ø da impressão", "item": "7.10.1", "cota": "esquemas/dureza-rockwell-vickers.svg#distancia-borda"},
+    {"parametro": "Distância entre centros de impressões", "valor": "≥ 3 × Ø da impressão", "item": "7.10", "cota": "esquemas/dureza-rockwell-vickers.svg#espacamento"},
+    {"parametro": "Ressalto da bigorna de ponto", "valor": "≈ 1/4 in (6 mm), dureza ≥ 60 HRC", "item": "5.4.3", "cota": "esquemas/dureza-rockwell-vickers.svg#bigorna-ponto"},
+    {"parametro": "Peça cilíndrica", "valor": "correção somada ao valor lido (Tabelas 11 a 14)", "item": "6.4", "cota": "esquemas/dureza-rockwell-vickers.svg#diametro-cilindro"}
+   ],
+   "figuras": ["esquemas/dureza-rockwell-vickers.svg"]
+  },
+  {
+   "titulo": "Procedimento e relatório",
+   "item": "7, 9",
+   "texto": "Ensaio à temperatura ambiente, força perpendicular à superfície, sem choque nem vibração. Aplica-se a força preliminar, zera-se a referência e acrescenta-se a força adicional; após o tempo de permanência volta-se à preliminar e lê-se o número. Materiais com fluência apreciável podem exigir permanência maior, que é especificada no produto e registrada. Não há conversão exata entre escalas (ver E140). O relatório indica a escala (com S/W para esfera) e a temperatura ambiente.",
+   "valores": [
+    {"parametro": "Temperatura de ensaio", "valor": "10 a 35 °C (50 a 95 °F)", "item": "7.2"},
+    {"parametro": "Tempo para aplicar a força adicional", "valor": "1 a 8 s", "item": "7.5", "nota": "OCR — conferir."},
+    {"parametro": "Permanência da força preliminar antes da adicional", "valor": "≤ 3 s", "item": "7.4", "nota": "OCR com colunas misturadas — conferir."},
+    {"parametro": "Material com plasticidade dependente do tempo", "valor": "retirar a força adicional 20 a 25 s após aplicar a total", "item": "7.6.3", "nota": "OCR — conferir."}
+   ]
+  },
+  {
+   "titulo": "Verificação de máquinas e blocos-padrão (Partes B e C)",
+   "item": "13 a 21, Tabelas 15 a 20",
+   "texto": "Verificação direta (forças pela E4, sistema de medição de profundidade, penetradores) e indireta com blocos-padrão: cinco impressões por bloco, distribuídas, lidas a 0,2 unidade, após ao menos duas impressões de assentamento descartadas. Blocos-padrão: calibrados em máquina de padronização rastreável ao NIST, sem magnetismo, com área, planicidade e paralelismo controlados, marcados com valor, escala e espessura ou marca identificadora; recondicionar para reuso não é recomendado.",
+   "valores": [
+    {"parametro": "Exatidão das forças", "valor": "± 0,25 % (verificação), padronização mais apertada", "item": "13.1.1, 17", "nota": "OCR — conferir."},
+    {"parametro": "Repetibilidade da máquina — HRC 25–30 / 35–55 / 59–65", "valor": "≤ 2,0 / 1,5 / 1,0 unidade", "item": "Tabela 20"},
+    {"parametro": "Repetibilidade — escalas 15N e 15T", "valor": "≤ 1,0 em todas as faixas", "item": "Tabela 20"},
+    {"parametro": "Tolerância do bloco-padrão HRC", "valor": "± 0,5 (≥ 60 HRC); ± 1,0 (< 60 HRC)", "item": "Tabela 17", "nota": "OCR — conferir."},
+    {"parametro": "Penetrador de padronização — ângulo / raio", "valor": "120° ± 0,1° / 0,200 ± 0,005 mm", "item": "17.1.4, 17.1.6", "cota": "esquemas/dureza-rockwell-vickers.svg#angulo-cone"},
+    {"parametro": "Área máx. da face de ensaio do bloco", "valor": "4 in² (2581 mm²)", "item": "16.3"},
+    {"parametro": "Desvio máx. de planicidade do bloco", "valor": "0,0002 in (0,005 mm)", "item": "16.5", "cota": "esquemas/dureza-rockwell-vickers.svg#planicidade-bloco"}
+   ],
+   "figuras": ["esquemas/dureza-rockwell-vickers.svg"]
+  }
+ ]
+}

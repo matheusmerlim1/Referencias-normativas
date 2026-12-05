@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-label="Porta de móvel naval — porta lisa e porta de painel com montantes e travessas, espessura da porta, largura do montante, chapa, dobradiça, solda a ponto, painel inserido, braço limitador de abertura a 90 graus, carga vertical na borda da fechadura e ensaio de inclinação do móvel">
+<title>Porta de móvel naval — tipos, dimensões e ensaios (esquema ilustrativo)</title>
+<style>
+  .s{fill:#e6e6e6;stroke:#444;stroke-width:1.4}
+  .k{fill:#999;fill-opacity:.45;stroke:#444;stroke-width:1.2}
+  .x{fill:url(#exp);stroke:#666;stroke-width:1}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:5 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="exp" width="12" height="8" patternUnits="userSpaceOnUse"><path d="M0,4 Q3,0 6,4 Q9,8 12,4" fill="none" stroke="#888" stroke-width=".8"/></pattern>
+</defs>
+<text class="t" x="20" y="28">Porta de móvel naval — lisa (tipo I) e de painel (tipo II)</text>
+<!-- tipo I -->
+<text x="40" y="60">tipo I — lisa</text>
+<rect class="s" x="40" y="70" width="160" height="240"/>
+<rect class="k" x="34" y="100" width="8" height="30"/><rect class="k" x="34" y="250" width="8" height="30"/>
+<g id="cota-dobradica" class="cota"><line class="d" x1="20" y1="100" x2="20" y2="130" marker-start="url(#a)" marker-end="url(#a)"/><text x="5" y="92">dobradiça</text></g>
+<g id="cota-solda-ponto" class="cota"><circle cx="60" cy="90" r="3" fill="#c0392b"/><circle cx="100" cy="90" r="3" fill="#c0392b"/><circle cx="140" cy="90" r="3" fill="#c0392b"/><circle cx="180" cy="90" r="3" fill="#c0392b"/><line class="d" x1="60" y1="80" x2="100" y2="80" marker-start="url(#a)" marker-end="url(#a)"/><text x="105" y="76">solda a ponto</text></g>
+<rect class="k" x="185" y="180" width="8" height="24"/><text x="120" y="230">trinco</text>
+<!-- corte tipo I -->
+<text x="40" y="345">corte</text>
+<rect class="s" x="40" y="355" width="160" height="4"/><rect class="s" x="40" y="381" width="160" height="4"/><rect class="k" x="40" y="359" width="10" height="22"/><rect class="k" x="190" y="359" width="10" height="22"/><rect class="k" x="110" y="359" width="14" height="22"/>
+<g id="cota-espessura-porta" class="cota"><line class="d" x1="215" y1="355" x2="215" y2="385" marker-start="url(#a)" marker-end="url(#a)"/><text x="222" y="375">espessura A</text></g>
+<g id="cota-chapa" class="cota"><line class="d" x1="90" y1="410" x2="90" y2="387" marker-end="url(#a)"/><text x="40" y="425">chapa da face (bitola)</text></g>
+<text x="105" y="445">enrijecedor</text>
+<!-- tipo II -->
+<text x="300" y="60">tipo II — painel</text>
+<rect class="s" x="300" y="70" width="160" height="240"/>
+<rect class="x" x="325" y="95" width="110" height="190"/>
+<text x="330" y="200">painel: alumínio</text><text x="330" y="216">expandido ou vidro</text>
+<g id="cota-montante" class="cota"><line class="d" x1="300" y1="325" x2="325" y2="325" marker-start="url(#a)" marker-end="url(#a)"/><text x="295" y="345">montante / travessa B</text></g>
+<g id="cota-painel" class="cota"><line class="d" x1="480" y1="150" x2="437" y2="150" marker-end="url(#a)"/><text x="470" y="140">espessura do painel</text></g>
+<!-- abertura e ensaios -->
+<text x="560" y="60">planta — abertura</text>
+<rect class="k" x="560" y="80" width="200" height="12"/>
+<line x1="760" y1="92" x2="760" y2="230" stroke="#444" stroke-width="5"/>
+<line x1="600" y1="92" x2="760" y2="180" stroke="#c0392b" stroke-width="2"/>
+<g id="cota-abertura" class="cota"><path class="d" d="M700,92 A60,60 0 0,1 760,152" marker-end="url(#a)"/><text x="620" y="140">limite 90° (braço)</text></g>
+<g id="cota-carga-borda" class="cota"><line class="d" x1="800" y1="200" x2="800" y2="240" marker-end="url(#a)"/><text x="640" y="272">carga vertical na borda do trinco</text></g>
+<text x="560" y="310">ensaio de inclinação</text>
+<path class="s" d="M620,450 L720,450 L760,330 L660,330 z"/>
+<line class="h" x1="620" y1="450" x2="620" y2="330"/>
+<g id="cota-inclinacao" class="cota"><path class="d" d="M620,390 A60,60 0 0,1 640,393"/><text x="770" y="400">móvel inclinado</text></g>
+<text class="m" x="450" y="472">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

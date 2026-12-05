@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Letras e numerais para navios pelo método da grade — altura do caractere em unidades, espessura do traço, largura do caractere, sombra, espaço entre caracteres, espaço entre linhas e espaço antes de vírgula ou ponto">
+<title>Letras e numerais de bordo — método da grade (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#ccc;stroke-width:.7}
+  .k{fill:#444}
+  .sh{fill:#aaa}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:5 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="grade" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15,0 L0,0 L0,15" class="g"/></pattern>
+</defs>
+<text class="t" x="20" y="28">Letras e numerais de bordo — grade de unidades</text>
+<rect x="80" y="70" width="420" height="180" fill="url(#grade)"/>
+<!-- letra H em bloco -->
+<rect class="sh" x="140" y="85" width="30" height="165"/><rect class="sh" x="200" y="85" width="30" height="165"/>
+<rect class="k" x="125" y="70" width="30" height="165"/><rect class="k" x="185" y="70" width="30" height="165"/><rect class="k" x="155" y="140" width="30" height="30"/>
+<!-- letra I -->
+<rect class="k" x="290" y="70" width="30" height="165"/>
+<rect class="sh" x="320" y="85" width="15" height="165"/>
+<!-- ponto -->
+<rect class="k" x="365" y="205" width="30" height="30"/>
+<g id="cota-altura" class="cota"><line class="d" x1="60" y1="70" x2="60" y2="235" marker-start="url(#a)" marker-end="url(#a)"/><text x="10" y="60">altura (unidades)</text></g>
+<g id="cota-traco" class="cota"><line class="d" x1="125" y1="260" x2="155" y2="260" marker-start="url(#a)" marker-end="url(#a)"/><text x="100" y="280">traço</text></g>
+<g id="cota-largura" class="cota"><line class="d" x1="125" y1="55" x2="215" y2="55" marker-start="url(#a)" marker-end="url(#a)"/><text x="140" y="48">largura</text></g>
+<g id="cota-sombra" class="cota"><line class="d" x1="320" y1="265" x2="335" y2="265" marker-start="url(#a)" marker-end="url(#a)"/><text x="300" y="285">sombra</text></g>
+<g id="cota-espaco-letras" class="cota"><line class="d" x1="230" y1="300" x2="290" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="215" y="320">espaço entre caracteres</text></g>
+<g id="cota-espaco-pontuacao" class="cota"><line class="d" x1="335" y1="245" x2="365" y2="245" marker-start="url(#a)" marker-end="url(#a)"/><text x="400" y="250">antes de vírgula/ponto</text></g>
+<!-- linhas -->
+<rect class="k" x="560" y="90" width="260" height="40"/><rect class="k" x="560" y="200" width="260" height="40"/>
+<text x="580" y="80">linha de texto</text>
+<g id="cota-espaco-linhas" class="cota"><line class="d" x1="840" y1="130" x2="840" y2="200" marker-start="url(#a)" marker-end="url(#a)"/><text x="700" y="172">entre linhas</text></g>
+<text class="m" x="450" y="410">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

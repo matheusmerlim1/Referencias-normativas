@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-E92",
+ "titulo": "ASTM E92 (82, reaprovada 1997) — Dureza Vickers de materiais metálicos",
+ "secoes": [
+  {
+   "titulo": "Princípio, forças e cálculo",
+   "item": "1, 3, Tabelas 2 e 3",
+   "texto": "Penetrador de diamante em pirâmide de base quadrada pressionado com força de 1 a 120 kgf; após retirar a força, medem-se as duas diagonais da impressão e calcula-se HV pela força e pela área da impressão. Dois tipos de ensaio: de verificação/laboratório/arbitragem (alta exatidão) e de rotina. Acima de 5 kgf o número praticamente não depende da força; em forças menores pode depender. A Tabela 2 dá HV para 1 kgf em função da diagonal (multiplica-se pela força em kgf); a Tabela 3 localiza a vírgula. Notação: valor + HV + força (+ tempo, se diferente de 10–15 s), ex.: 440 HV 30. Partes B (verificação de máquinas) e C (blocos-padrão). Cópia OCR.",
+   "valores": [
+    {"parametro": "Faixa de forças", "valor": "1 a 120 kgf", "item": "1.1, 3.2.1"},
+    {"parametro": "Fórmula", "valor": "HV = 2P·sen(α/2)/d² = 1,8544 P/d² (P em kgf, d em mm)", "item": "3.1"},
+    {"parametro": "Ângulo entre faces opostas da pirâmide", "valor": "136° ± 30′", "item": "4.2.1", "cota": "esquemas/dureza-rockwell-vickers.svg#angulo-vickers"},
+    {"parametro": "Diagonal usada no cálculo", "valor": "média das duas diagonais d₁ e d₂", "item": "3.1", "cota": "esquemas/dureza-rockwell-vickers.svg#diagonal"},
+    {"parametro": "Tempo normal de aplicação da força total", "valor": "10 a 15 s", "item": "7.2, Nota 1"}
+   ],
+   "figuras": ["esquemas/dureza-rockwell-vickers.svg"]
+  },
+  {
+   "titulo": "Aparelho, corpo de prova e procedimento",
+   "item": "4, 5, 7",
+   "texto": "Máquina sem balanço ou deslocamento lateral do penetrador durante a carga; microscópio de medição montado para localizar a impressão. Ponta do penetrador conferida periodicamente (impressão em bloco polido, a 600×); não usar penetrador cujo defeito de ponta passe de 5 % da diagonal. Superfície preparada para que as pontas das diagonais fiquem nítidas, sem revenir a peça no lixamento. Nenhum abaulamento ou marca deve aparecer no verso. Em material laminado (camadas), vale a espessura da camada e a interface conta como borda. Em superfícies esféricas e cilíndricas aplicam-se fatores de correção (Tabelas 4 a 6, função de d/D, convexa ou côncava, diagonal a 45° ou paralela ao eixo); cautela na interpretação. Não há conversão exata para outras escalas ou para resistência à tração (ver E140).",
+   "valores": [
+    {"parametro": "Exatidão de leitura da diagonal", "valor": "± 0,0005 mm ou ± 0,5 % (o maior)", "item": "4.3, 5.1.2", "cota": "esquemas/dureza-rockwell-vickers.svg#diagonal"},
+    {"parametro": "Espessura mínima do corpo de prova", "valor": "≥ 1,5 × diagonal da impressão", "item": "5.1.1", "cota": "esquemas/dureza-rockwell-vickers.svg#espessura"},
+    {"parametro": "Distância entre centros de impressões", "valor": "≥ 2,5 × diagonal", "item": "7.3", "cota": "esquemas/dureza-rockwell-vickers.svg#espacamento"},
+    {"parametro": "Distância do centro da impressão à borda", "valor": "≥ 2,5 × diagonal", "item": "7.3", "cota": "esquemas/dureza-rockwell-vickers.svg#distancia-borda"},
+    {"parametro": "Peça cilíndrica — exemplo da norma", "valor": "HV 30 lido 323 × fator 1,075 ≈ 347 HV 30", "item": "Nota 4, Tabela 6", "cota": "esquemas/dureza-rockwell-vickers.svg#diametro-cilindro", "nota": "OCR: o exemplo traz 303 e 323 em linhas diferentes — conferir."},
+    {"parametro": "Defeito de ponta admissível", "valor": "≤ 5 % da diagonal", "item": "Nota 2"}
+   ],
+   "figuras": ["esquemas/dureza-rockwell-vickers.svg"]
+  },
+  {
+   "titulo": "Verificação da máquina e blocos-padrão (Partes B e C)",
+   "item": "13 a 23",
+   "texto": "Verificação separada de força, penetrador e microscópio, ou pelo método do bloco-padrão. Penetrador: quatro faces igualmente inclinadas, linha de junção curta, seção quadrada. Microscópio calibrado contra escala graduada. Verificação de rotina diária com bloco-padrão (ao menos cinco impressões). Blocos-padrão especialmente preparados e tratados, com rugosidade baixa e marcação oficial ou espessura gravada para detectar remoção de material.",
+   "valores": [
+    {"parametro": "Inclinação de cada face em relação ao eixo", "valor": "± 30′", "item": "17", "cota": "esquemas/dureza-rockwell-vickers.svg#angulo-vickers"},
+    {"parametro": "Linha de junção entre faces opostas", "valor": "≤ 0,0005 mm", "item": "17", "cota": "esquemas/dureza-rockwell-vickers.svg#angulo-vickers"},
+    {"parametro": "Ângulos do quadrilátero da seção", "valor": "90° ± 12′", "item": "17", "cota": "esquemas/dureza-rockwell-vickers.svg#angulo-vickers"},
+    {"parametro": "Erro do microscópio de medição", "valor": "≤ ± 0,5 %", "item": "15.1.3"},
+    {"parametro": "Desvio admissível na verificação de rotina", "valor": "diagonal média dentro de 2 % ou 0,0005 mm (o maior)", "item": "16", "cota": "esquemas/dureza-rockwell-vickers.svg#diagonal"},
+    {"parametro": "Espessura mínima do bloco-padrão", "valor": "1/4 in (6 mm)", "item": "20.1", "cota": "esquemas/dureza-rockwell-vickers.svg#planicidade-bloco", "nota": "OCR mostra \"4 in. (6 mm)\" — leitura 1/4 in coerente com 6 mm."},
+    {"parametro": "Rugosidade da face do bloco", "valor": "≤ 4 µin (0,0001 mm) Ra", "item": "20.5.1", "cota": "esquemas/dureza-rockwell-vickers.svg#planicidade-bloco"},
+    {"parametro": "Graduação do microscópio de calibração", "valor": "0,001 mm", "item": "23.2", "cota": "esquemas/dureza-rockwell-vickers.svg#diagonal"}
+   ],
+   "figuras": ["esquemas/dureza-rockwell-vickers.svg"]
+  }
+ ]
+}

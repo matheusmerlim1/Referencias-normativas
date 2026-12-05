@@ -1,0 +1,52 @@
+{
+ "id": "ASTM-F998",
+ "titulo": "ASTM F998 (97) — Bombas centrífugas para uso a bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e pedido",
+   "item": "1, 3, 4",
+   "texto": "Projeto e construção de bombas centrífugas de bordo em seis classes de serviço: 1 água de alimentação de caldeira e água doce acima de 100 °C; 2 condensado; 3 demais águas doces; 4 água do mar com altura por estágio até 50 psi; 5 água do mar acima de 50 psi por estágio; 6 hidrocarbonetos (abaixo de 1500 SSU). Unidades inch-pound são as oficiais. Glossário de termos de bomba (BEP, BHP, altura total, NPSH disponível e requerido, vazão mínima contínua, potência não sobrecarregável, ponto nominal etc.). O comprador preenche as partes \"User Defined\" das folhas de dados (Figs. 1 e 2, inglês e métrico) e o fabricante devolve as partes \"OEM Defined\" na entrega.",
+   "valores": [
+    {"parametro": "Limite entre classes 4 e 5 (água do mar)", "valor": "50 psi (345 kPa) de altura por estágio", "item": "1.1.4, 1.1.5"},
+    {"parametro": "Classe 1 — temperatura", "valor": "> 212 °F (100 °C)", "item": "1.1.1"},
+    {"parametro": "Classe 6 — viscosidade", "valor": "< 1500 SSU", "item": "1.1.6"},
+    {"parametro": "NPSH requerido (definição)", "valor": "perda de altura do 1º estágio ≤ 3 %", "item": "3.1.18", "cota": "esquemas/bomba-centrifuga-conjunto.svg#npsh"},
+    {"parametro": "Densidade relativa — referência", "valor": "água a 64 °F (17,8 °C)", "item": "3.1.27"}
+   ],
+   "figuras": ["esquemas/bomba-centrifuga-conjunto.svg"]
+  },
+  {
+   "titulo": "Materiais (Tabela 1, guia)",
+   "item": "5, Tabela 1",
+   "texto": "Tabela orientativa; substituições com aprovação do comprador. Escolher pares de materiais sem engripamento nas partes com atrito ou folga apertada, com cuidado especial na água do mar (classes 4 e 5). Peças não metálicas (compósitos) podem ser usadas com aprovação. Classe 1: aço 12 % Cr (carcaça, rotor e anéis CA15; eixo e luvas 410), parafusos A193. Água do mar: carcaça cobre-níquel 70-30 (B369 C96400), rotor bronze níquel-alumínio (B148 liga 955), eixo e luvas Monel (B164 N04400), anéis de níquel-cobre fundido (A494), base de aço carbono fundido WCB. Água doce e hidrocarboneto: carcaça e rotor de bronze (B584 905 ou 922), luvas inox 304/316, anéis de bronze de mancal (B505 C91000). Parafusos da carcaça das demais classes: Monel F468 liga 400.",
+   "valores": [
+    {"parametro": "Classe 1 — carcaça / eixo", "valor": "aço 12 % Cr A743 CA15 / A276 410", "item": "Tabela 1"},
+    {"parametro": "Classes 4 e 5 — rotor", "valor": "bronze níquel-alumínio B148 liga 955", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/bomba-centrifuga-conjunto.svg"]
+  },
+  {
+   "titulo": "Projeto e montagem",
+   "item": "6, 7",
+   "texto": "Bomba escolhida para operar no ponto de melhor eficiência ou perto dele, com curva de potência não sobrecarregável; motor com potência pelo menos igual à máxima da bomba na rotação nominal, sem fator de serviço. Projetada para arfagem, balanço, banda e trim definidos pelo comprador. Horizontal: bomba e motor em base comum rígida, com pinos ou parafusos ajustados se preciso; vertical: apoiada só na fundação horizontal ou só na estrutura vertical. Base da classe 6 com bandeja de gotejamento e dreno. Acoplamento flexível nas horizontais (flexível ou rígido nas verticais), chavetado nos dois eixos. Proteções rígidas sobre partes girantes. Assentos usinados; pontos de içamento; motor flangeado com quatro orientações possíveis; seta de sentido de rotação. Bocais flangeados (B16.1, B16.5, B16.11 ou B16.24). Rotor removível sem desmontar motor nem tubulações (exceto bombas pequenas monobloco). Mancais radiais e de escora (na bomba ou, em monobloco/vertical rígida, no motor) travados axialmente; selos mecânicos pela F1511 com circulação nas faces; roscas unificadas ou métricas ISO.",
+   "valores": [
+    {"parametro": "Carga nas proteções de partes girantes", "valor": "suportar uma pessoa de 200 lb (texto: 88 kg)", "item": "6.8", "nota": "Erro de conversão da norma: 200 lb ≈ 91 kg."},
+    {"parametro": "Vida L10 mínima de rolamentos", "valor": "15 000 h (AFBMA 9/11)", "item": "7.8"},
+    {"parametro": "Orientações do motor flangeado", "valor": "4 posições possíveis", "item": "6.11"}
+   ],
+   "figuras": ["esquemas/bomba-centrifuga-conjunto.svg", "esquemas/bomba-centrifuga-selo.svg"]
+  },
+  {
+   "titulo": "Desempenho, ensaios, placa e documentação",
+   "item": "8 a 14",
+   "texto": "NPSH requerido (HI) não pode passar do disponível no ponto nominal; desempenho com fluido viscoso corrigido pelo HI; vibração e ruído pelos limites do HI. Pintura externa com primer e acabamento anticorrosivos resistentes a hidrocarboneto, sem chumbo nem cromato; não metálicos e placas sem pintura. Placa de identificação resistente à corrosão com fabricante, modelo, série, classe F998 e dados de projeto (vazão, sucção, altura, rotação, BHP, pressão de teste); acessórios com placa própria. Ensaio hidrostático sem vazamento (selo pela F1511); teste mecânico curto; desempenho (HI 1.6), NPSH (HI 1.6.6), vibração (HI 1.4.6) e ruído (HI 9.4). Manual de instruções e documentos de proposta (desenho com peso e CG, corte, curvas, sobressalentes). Bocais tampados de forma que não se possa conectar tubo com a tampa; tubos pequenos podem ser vedados com fita; unidade engradada e superfícies internas protegidas contra ferrugem. Fabricante com sistema ISO 9001.",
+   "valores": [
+    {"parametro": "Teste hidrostático", "valor": "1,5 × pressão de trabalho de projeto (mín. 50 psig), ≥ 30 min", "item": "11.2"},
+    {"parametro": "Resistência das partes pressurizadas", "valor": "≥ 1,5 × pressão máxima admissível de projeto", "item": "8.6"},
+    {"parametro": "Tubos pequenos vedados com fita", "valor": "até 1 in", "item": "13.1"},
+    {"parametro": "Nível de ruído", "valor": "pelos limites citados no item 8.5", "item": "8.5", "nota": "Erro da norma: o 8.5 remete à \"Tabela 1\", que é a de materiais e não traz limites de ruído."}
+   ],
+   "figuras": ["esquemas/bomba-centrifuga-conjunto.svg"]
+  }
+ ]
+}

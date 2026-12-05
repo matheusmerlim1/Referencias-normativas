@@ -1,0 +1,68 @@
+{
+ "id": "ASTM-F994",
+ "titulo": "ASTM F994 (86, reaprovada 1996) — Penetrações de descarga ao mar no casco (aço carbono)",
+ "secoes": [
+  {
+   "titulo": "Escopo, classificação e materiais",
+   "item": "1, 3, 4",
+   "texto": "Penetrações de aço carbono no costado para descargas ao mar de tubulações de NPS 1 a NPS 24. Schedules mínimos e reforços tirados do 46 CFR 56.50-95 e da Navy DDS 100-1. Não cobre caixas de mar nem chapeamento de proteção. Tipo I: sem reforço (só schedule mínimo, Tabela 1). Tipo II: chapa dobradora — classe 1 por dentro, classe 2 por fora (Tabela 2). Tipo III: chapa de inserção — classe 1 com chanfro simples, classe 2 com chanfro duplo (Tabela 3). Tipo IV: luva de reforço — classe 1 tubo A519 não usinado, classe 2 tubo usinado, classe 3 barra chata ou chapa calandrada (Tabelas 4a a 4c). Tubo de material aceito pelo 46 CFR 56.60-1; dobradoras e inserções com propriedades iguais ou melhores que as do costado. Luva: tubo sem costura A519 até NPS 10; tubo sem costura usinado do mesmo material de NPS 12 a 18; chapa calandrada com solda longitudinal de penetração total de NPS 14 (ou 20) a 24.",
+   "valores": [
+    {"parametro": "Faixa de diâmetros", "valor": "NPS 1 a NPS 24", "item": "1.1", "cota": "esquemas/penetracao-casco-descarga.svg#luva-diametro"},
+    {"parametro": "Faixa de espessura do costado (tabelas)", "valor": "1/4 in a 1 1/2 in", "item": "Tabelas 1 a 4", "cota": "esquemas/penetracao-casco-descarga.svg#espessura-casco"}
+   ],
+   "figuras": ["esquemas/penetracao-casco-descarga.svg"]
+  },
+  {
+   "titulo": "Tipo I — schedule mínimo do tubo (Tabela 1)",
+   "item": "3.1, Tabela 1",
+   "texto": "O schedule mínimo cresce com a espessura T do costado e cai com o diâmetro. Tubo pequeno de schedule muito alto pode piorar o escoamento: nesse caso prefira o schedule mínimo admissível com reforço (tipos II a IV).",
+   "valores": [
+    {"parametro": "NPS 1 — T 1/4–1/2 in → 1 1/2 in", "valor": "SCH 80 → XXS (160 de 3/4 a 1 1/8 in)", "item": "Tabela 1", "cota": "esquemas/penetracao-casco-descarga.svg#espessura-casco", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "NPS 2 — T 1/4–1/2 in → 1 1/2 in", "valor": "SCH 80 / 160 a partir de 5/8 in / XXS a partir de 1 3/8 in", "item": "Tabela 1", "cota": "esquemas/penetracao-casco-descarga.svg#espessura-casco", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "NPS 6 — T 1/4–1/2 in → 1 1/2 in", "valor": "SCH 80 até 3/4 in; 120 de 7/8 a 1 3/8 in; 160 em 1 1/2 in", "item": "Tabela 1", "cota": "esquemas/penetracao-casco-descarga.svg#espessura-casco", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "NPS 12 — T 1/4–1/2 in → 1 1/2 in", "valor": "SCH 60 até 5/8 in; 80 de 3/4 a 1 in; 100 de 1 1/8 a 1 1/2 in", "item": "Tabela 1", "cota": "esquemas/penetracao-casco-descarga.svg#espessura-casco", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "NPS 24 — T 1/4–1/2 in → 1 1/2 in", "valor": "SCH 40 até 5/8 in; 60 de 3/4 a 1 3/8 in; 80 em 1 1/2 in", "item": "Tabela 1", "cota": "esquemas/penetracao-casco-descarga.svg#espessura-casco", "nota": "Valor lido da tabela (figura)."}
+   ],
+   "figuras": ["esquemas/penetracao-casco-descarga.svg"]
+  },
+  {
+   "titulo": "Tipos II e III — dobradora e inserção (Tabelas 2 e 3)",
+   "item": "3.2, 3.3, Tabelas 2 e 3",
+   "texto": "A dobradora (Tp × D) tem diâmetro D que só depende do NPS; a espessura Tp sobe com a espessura do costado (até 1 1/4 in no costado de 1 1/2 in). A inserção (Ti × D) é mais grossa que o costado e cresce em espessura e diâmetro com T. Tubos dos tipos II e III em SCH 80 (NPS 1 a 8), 60 (NPS 10 a 14 e 22) ou 40 (NPS 16 a 20 e 24).",
+   "valores": [
+    {"parametro": "Dobradora — Ø D (NPS 1 / 2 / 4 / 6 / 12 / 24)", "valor": "5 / 7 / 9 / 12 / 18 / 30 in (costado fino)", "item": "Tabela 2", "cota": "esquemas/penetracao-casco-descarga.svg#dobradora-diametro", "nota": "Tabela de cópia OCR; as frações de Tp saíram ilegíveis — OCR — conferir. Nos costados de 1 1/8 in e mais grossos D aumenta 1 a 3 in nos NPS grandes."},
+    {"parametro": "Dobradora — espessura Tp máxima", "valor": "1 1/4 in (costado de 1 1/2 in)", "item": "Tabela 2", "cota": "esquemas/penetracao-casco-descarga.svg#dobradora-espessura", "nota": "OCR — conferir."},
+    {"parametro": "Inserção NPS 2 — T 1/4–1/2 in / 1 in / 1 1/2 in", "valor": "1 × 9 / 1 1/2 × 10 / 2 × 11 in (Ti × D)", "item": "Tabela 3", "cota": "esquemas/penetracao-casco-descarga.svg#insercao-diametro", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "Inserção NPS 6 — T 1/4–1/2 in / 1 in / 1 1/2 in", "valor": "1 × 13 / 1 1/2 × 14 1/4 / 2 1/8 × 16 1/4 in", "item": "Tabela 3", "cota": "esquemas/penetracao-casco-descarga.svg#insercao-diametro", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "Inserção NPS 12 — T 1/4–1/2 in / 1 in / 1 1/2 in", "valor": "1 × 18 / 1 1/2 × 20 1/2 / 2 1/4 × 25 in", "item": "Tabela 3", "cota": "esquemas/penetracao-casco-descarga.svg#insercao-diametro", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "Inserção NPS 24 — T 1/4–1/2 in / 1 in / 1 1/2 in", "valor": "1 × 31 / 1 7/8 × 34 1/2 / 2 7/8 × 39 in", "item": "Tabela 3", "cota": "esquemas/penetracao-casco-descarga.svg#insercao-espessura", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "Inserção — espessura mínima Ti", "valor": "1 in (costado 1/4 a 1/2 in)", "item": "Tabela 3", "cota": "esquemas/penetracao-casco-descarga.svg#insercao-espessura", "nota": "Valor lido da tabela (figura)."}
+   ],
+   "figuras": ["esquemas/penetracao-casco-descarga.svg"]
+  },
+  {
+   "titulo": "Tipo IV — luva de reforço (Tabelas 4a a 4c)",
+   "item": "3.4, Tabelas 4a–4c, Fig. 4",
+   "texto": "Luva sobre o tubo, soldada ao costado e ao tubo. Até NPS 5 a tabela dá Ø externo, parede e comprimento do tubo A519; de NPS 6 a 12 dá Ø externo do tubo e Ø interno usinado; de NPS 14 a 24 dá Ø interno, parede e comprimento da luva calandrada. Comprimento e parede crescem com a espessura do costado.",
+   "valores": [
+    {"parametro": "Luva NPS 14 — Ø interno", "valor": "14 3/16 in", "item": "Tabela 4c", "cota": "esquemas/penetracao-casco-descarga.svg#luva-diametro", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "Luva NPS 14 a 24 — parede (T 1/4–1/2 in → 1 1/2 in)", "valor": "3/4 in → 1 1/2 in", "item": "Tabela 4c", "cota": "esquemas/penetracao-casco-descarga.svg#luva-parede", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "Luva NPS 14 — comprimento (T 1/4–1/2 in → 1 1/2 in)", "valor": "2 1/2 in → 4 1/2 in", "item": "Tabela 4c", "cota": "esquemas/penetracao-casco-descarga.svg#luva-comprimento", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "Luva NPS 24 — Ø interno / comprimento", "valor": "24 3/16 in / 3 3/4 in → 6 1/4 in", "item": "Tabela 4c", "cota": "esquemas/penetracao-casco-descarga.svg#luva-comprimento", "nota": "Valor lido da tabela (figura)."},
+    {"parametro": "Luva NPS 12 — Ø interno usinado", "valor": "12 13/16 in (aprox.; OCR \"12%\")", "item": "Tabela 4b", "cota": "esquemas/penetracao-casco-descarga.svg#luva-diametro", "nota": "OCR — conferir."}
+   ],
+   "figuras": ["esquemas/penetracao-casco-descarga.svg"]
+  },
+  {
+   "titulo": "Localização, ressalto e solda",
+   "item": "5, 6, 7",
+   "texto": "Agrupar as descargas para reduzir o número de furos no casco. Manter folga às costuras de solda do costado e espaço para soldar junto a longitudinais, reforçadores e outras peças. Acima da linha de carga leve, longe de portas no costado, escadas de portaló, áreas de baleeiras ou onde a descarga incomode pessoas ou outros navios. Posicionar para reduzir a recirculação para as caixas de mar e fora das áreas de proteção catódica. Soldas conforme as Figs. 1 a 4, qualidade pelo ABS (navios militares: MIL-STD-1689). Superfícies, cantos e pontas sem rebarbas nem arestas vivas.",
+   "valores": [
+    {"parametro": "Distância mínima da penetração às costuras do costado", "valor": "3 in", "item": "5.2", "cota": "esquemas/penetracao-casco-descarga.svg#distancia-costura"},
+    {"parametro": "Ressalto do tubo além do costado", "valor": "= espessura da parede do tubo, máx. 3/8 in", "item": "5.7", "cota": "esquemas/penetracao-casco-descarga.svg#ressalto", "nota": "Fração lida da imagem da tabela/página."},
+    {"parametro": "Perna do filete", "valor": "= espessura da parede do tubo, com limite máximo", "item": "6.3", "cota": "esquemas/penetracao-casco-descarga.svg#filete", "nota": "Limite saiu ilegível na cópia (\"% in\", provável 3/8 in) — OCR — conferir."}
+   ],
+   "figuras": ["esquemas/penetracao-casco-descarga.svg"]
+  }
+ ]
+}

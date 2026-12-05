@@ -1,0 +1,73 @@
+{
+ "id": "ASTM-F975",
+ "titulo": "ASTM F975 (86, reaprovada 1993) — Turbinas a vapor auxiliares de um estágio para uso a bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo, termos e materiais",
+   "item": "1, 3, 5",
+   "texto": "Requisitos mínimos de turbinas a vapor auxiliares de um estágio (um estágio de velocidade composta ou de pressão) para navios. Termos pela NEMA SM 23 (geral, reguladores e desarme por sobrevelocidade): regulador de velocidade constante mantém a rotação sob qualquer carga, exaustão e pressão especificadas; regulador limitador impede passar de uma rotação máxima. Material da carcaça e da caixa de vapor conforme a temperatura; palhetas e anéis/blocos de vedação de aço inoxidável 11–13 % Cr temperado, cinta (shroud) do mesmo material; palhetas de impulso usinadas de barra. Fixadores compatíveis com o ambiente, a temperatura e as peças acopladas; articulações do regulador, hastes de válvula, molas e superfícies deslizantes de material inoxidável. Cópia OCR com colunas misturadas.",
+   "valores": [
+    {"parametro": "Aço carbono — temperatura de vapor", "valor": "até 775 °F (413 °C)", "item": "5.2.1", "nota": "OCR mostra \"T15°F\" — leitura 775 °F coerente com 413 °C."},
+    {"parametro": "Aço C-Mo — temperatura de vapor", "valor": "775 °F a 875 °F (413 °C a 468 °C)", "item": "5.2.2"},
+    {"parametro": "Aço Cr-Mo — temperatura de vapor", "valor": "875 °F a 1050 °F (468 °C a 565 °C)", "item": "5.2.3"},
+    {"parametro": "Palhetas e vedações", "valor": "aço inoxidável 11 a 13 % Cr", "item": "5.4, 5.5"}
+   ],
+   "figuras": ["esquemas/turbina-vapor.svg"]
+  },
+  {
+   "titulo": "Desempenho e condições de bordo",
+   "item": "6, 7",
+   "texto": "O pedido fixa pressões e temperaturas máxima e mínima do vapor, potência e rotação, e se pede curvas de desempenho. Vibração medida no eixo junto aos mancais; no alojamento do mancal, no máximo metade do limite do eixo; sob pedido, ressalto no mancal para sensor. Vida de projeto = vida do navio em serviço especificado. Funciona com o navio inclinado (trim e banda permanentes, jogo e arfagem simultâneos), sob vibração externa de bordo se pedida, e com temperatura ambiente alta; ruído sob pedido.",
+   "valores": [
+    {"parametro": "Vibração máx. no eixo (dupla amplitude) até 4000 rpm", "valor": "2,0 mils (0,050 mm)", "item": "6.3.1", "cota": "esquemas/turbina-vapor.svg#sonda"},
+    {"parametro": "Vibração máx. no eixo acima de 4000 rpm", "valor": "1,5 mils (0,038 mm)", "item": "6.3.1", "cota": "esquemas/turbina-vapor.svg#sonda"},
+    {"parametro": "Vibração no alojamento do mancal", "valor": "≤ 50 % do limite do eixo", "item": "6.3.2"},
+    {"parametro": "Trim permanente", "valor": "5° a vante ou a ré", "item": "7.3.1.1", "cota": "esquemas/guindaste-ponte-rolante-banda-trim.svg#trim"},
+    {"parametro": "Banda permanente", "valor": "15° a BB ou BE", "item": "7.3.1.2", "cota": "esquemas/guindaste-ponte-rolante-banda-trim.svg#banda"},
+    {"parametro": "Jogo (roll)", "valor": "45° período completo (22,5° meia amplitude)", "item": "7.3.1.3", "cota": "esquemas/elevador-navio-poco.svg#jogo"},
+    {"parametro": "Arfagem (pitch)", "valor": "15° período completo (7,5° meia amplitude)", "item": "7.3.1.4", "cota": "esquemas/elevador-navio-poco.svg#arfagem"},
+    {"parametro": "Temperatura ambiente máxima", "valor": "122 °F (50 °C)", "item": "7.4.2"}
+   ],
+   "figuras": ["esquemas/turbina-vapor.svg", "esquemas/guindaste-ponte-rolante-banda-trim.svg", "esquemas/elevador-navio-poco.svg"]
+  },
+  {
+   "titulo": "Projeto básico: rotor, mancais, carcaça e vedações",
+   "item": "8",
+   "texto": "Primeira velocidade crítica bem acima da operação. Mancais e alojamentos marcados para montagem; mancais radiais de metal patente (babbitt) bem fixado. Carcaça e caixa de vapor fundidas e/ou soldadas, robustas contra temperatura, cargas e esforços de tubulação, com drenagem completa; filtro de vapor de aço inoxidável na entrada. Vedação do eixo por segmentos de carvão ou metálicos não intercambiáveis, em anéis segmentados com mola; nas turbinas de condensação impede entrada de ar e óleo na exaustão. Parafusos passantes sempre que possível; furos roscados em partes de pressão minimizados, com prisioneiros em vez de parafusos de cabeça; fixadores internos travados. Roscas ANSI B1.1. Juntas especiais acima de certos limites de pressão e temperatura. Base usinada e rígida para manuseio, transporte e instalação.",
+   "valores": [
+    {"parametro": "1ª velocidade crítica", "valor": "≥ 25 % acima da máxima de operação ou ≥ 10 % acima do desarme por sobrevelocidade", "item": "8.1"},
+    {"parametro": "Pressão no mancal (área projetada, carga estática)", "valor": "≤ 250 psi (1,724 MPa)", "item": "8.3.5.1"},
+    {"parametro": "Temperatura do óleo na saída do mancal / elevação", "valor": "≤ 180 °F (82,2 °C) / ≤ 50 °F (10 °C)", "item": "8.3.5.2", "nota": "A norma converte a elevação de 50 °F como 10 °C (seria ≈ 28 °C de diferença) — conferir."},
+    {"parametro": "Velocidade do vapor na exaustão — sem / com condensação", "valor": "≤ 250 ft/s (76,2 m/s) / ≤ 450 ft/s (137 m/s)", "item": "8.4.2.2"},
+    {"parametro": "Pressão diferencial por anel de carvão", "valor": "≤ 25 psi (1,7 bar)", "item": "8.6.5.1"},
+    {"parametro": "Carvão proibido com exaustão acima de", "valor": "750 °F (400 °C)", "item": "8.6.5.2"},
+    {"parametro": "Acabamento das superfícies de vedação metal-metal", "valor": "≤ 63 µin (1,6 µm) rms", "item": "8.6.6.2"},
+    {"parametro": "Conexões roscadas — diâmetro nominal máx.", "valor": "1,5 in", "item": "8.8.3"},
+    {"parametro": "Solda de selagem de roscas (inflamáveis e vapor)", "valor": "acima de 75 psig (5,2 bar)", "item": "8.8.1"},
+    {"parametro": "Juntas de flange especiais", "valor": "vapor > 500 °F (260 °C) ou > 400 psig", "item": "8.9.1"}
+   ],
+   "figuras": ["esquemas/turbina-vapor.svg"]
+  },
+  {
+   "titulo": "Lubrificação, controle e proteção",
+   "item": "9, 10",
+   "texto": "Sistema de óleo com resfriador (feixe removível; tubos e espelhos próprios para água do mar), termômetros e visores de fluxo; tubulação de óleo adequada. Controles e proteções de ajuste manual montados em local acessível. Regulador e desarme por sobrevelocidade independentes, além de desarme por contrapressão na exaustão quando aplicável.",
+   "valores": [
+    {"parametro": "Óleo na saída do resfriador (dimensionamento)", "valor": "≤ 130 °F (54 °C)", "item": "9.4"},
+    {"parametro": "Faixa dos termômetros", "valor": "30 a 240 °F (≈ 0 a 115 °C)", "item": "9.6.1.3"},
+    {"parametro": "Limite de sobrevelocidade protegido", "valor": "rotação nominal + 15 %", "item": "10.2"}
+   ]
+  },
+  {
+   "titulo": "Ensaios, preservação, sobressalentes e manuais",
+   "item": "11 a 14",
+   "texto": "Partes de pressão testadas hidrostaticamente antes da montagem; exaustão de turbina de condensação testada à parte. Teste de funcionamento sem carga com inspeção posterior de mancais; teste com carga e registro de dados quando pedidos. Limpeza dos cárteres com solvente, proteção anticorrosiva, roscas protegidas e peças soltas etiquetadas. Jogo padrão de sobressalentes e ferramentas especiais com cada conjunto do navio. Manual com partida, parada normal e de emergência, limites de operação e manutenção.",
+   "valores": [
+    {"parametro": "Pressão de teste das partes de pressão", "valor": "≥ 150 % da pressão de projeto", "item": "11.2.1", "nota": "Acima de 650 °F (343 °C) a pressão de teste é multiplicada por um fator de temperatura."},
+    {"parametro": "Teste da carcaça de exaustão (condensação)", "valor": "25 psig (0,17 bar)", "item": "11.2.2", "nota": "A norma converte 25 psig como 0,17 bar (seria ≈ 1,7 bar) — conferir."},
+    {"parametro": "Tempo mínimo de manutenção da pressão de teste", "valor": "15 min", "item": "11.2.3"}
+   ],
+   "figuras": ["esquemas/turbina-vapor.svg"]
+  }
+ ]
+}

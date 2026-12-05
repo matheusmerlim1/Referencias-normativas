@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-label="Portão de batente de cerca de alambrado — postes do portão, abertura entre faces internas, folha com quadro tubular, montante interno, tirante diagonal, fixação da tela, altura da folha em relação à cerca, arame farpado no topo, flecha da extremidade livre, planta com giro das folhas e barra de queda no batente central">
+<title>Portão de batente de alambrado — quadro, postes e ferragens (esquema ilustrativo)</title>
+<style>
+  .p{fill:#bbb;stroke:#444;stroke-width:1.4}
+  .f{fill:none;stroke:#444;stroke-width:5}
+  .m{fill:none;stroke:#888;stroke-width:.8}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:5 4}
+  .c{fill:#ccc;fill-opacity:.6;stroke:#555;stroke-width:1}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .mm{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="tela" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0,7 L7,0 L14,7 L7,14 z" fill="none" stroke="#999" stroke-width=".8"/></pattern>
+</defs>
+<text class="t" x="20" y="28">Portão de batente de alambrado — elevação e planta</text>
+<!-- elevação -->
+<line class="m" x1="20" y1="420" x2="560" y2="420"/>
+<rect class="p" x="70" y="120" width="20" height="300"/>
+<rect class="p" x="470" y="120" width="20" height="300"/>
+<rect class="c" x="60" y="420" width="40" height="70"/><rect class="c" x="460" y="420" width="40" height="70"/>
+<rect x="100" y="150" width="340" height="250" fill="url(#tela)" stroke="none"/>
+<rect class="f" x="100" y="150" width="340" height="250"/>
+<line class="f" x1="270" y1="150" x2="270" y2="400"/>
+<line x1="100" y1="400" x2="270" y2="150" stroke="#555" stroke-width="2"/>
+<line class="h" x1="490" y1="132" x2="560" y2="132"/><text x="500" y="125">topo da cerca</text>
+<g id="cota-abertura" class="cota"><line class="d" x1="90" y1="455" x2="470" y2="455" marker-start="url(#a)" marker-end="url(#a)"/><text x="170" y="474">abertura (faces internas dos postes)</text></g>
+<g id="cota-largura-folha" class="cota"><line class="d" x1="100" y1="110" x2="440" y2="110" marker-start="url(#a)" marker-end="url(#a)"/><text x="200" y="102">largura da folha</text></g>
+<g id="cota-altura-folha" class="cota"><line class="d" x1="40" y1="150" x2="40" y2="400" marker-start="url(#a)" marker-end="url(#a)"/><text x="10" y="140">altura da folha</text></g>
+<g id="cota-folga-altura" class="cota"><line class="d" x1="530" y1="132" x2="530" y2="150" marker-start="url(#a)" marker-end="url(#a)"/><line class="h" x1="440" y1="150" x2="540" y2="150"/><text x="540" y="160">folha abaixo da cerca</text></g>
+<g id="cota-montante-interno" class="cota"><line class="d" x1="100" y1="420" x2="270" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text x="130" y="438">vão entre montantes</text></g>
+<g id="cota-tirante" class="cota"><line class="d" x1="160" y1="250" x2="215" y2="235" marker-start="url(#a)"/><text x="160" y="270">tirante diagonal (Ø)</text></g>
+<g id="cota-fixacao-tela" class="cota"><circle cx="270" cy="200" r="4" fill="#c0392b"/><circle cx="270" cy="250" r="4" fill="#c0392b"/><circle cx="270" cy="300" r="4" fill="#c0392b"/><line class="d" x1="285" y1="200" x2="285" y2="250" marker-start="url(#a)" marker-end="url(#a)"/><text x="292" y="230">espaçamento das amarrações</text></g>
+<g id="cota-quadro-tubo" class="cota"><line class="d" x1="350" y1="300" x2="437" y2="300" marker-end="url(#a)"/><text x="330" y="320">tubo do quadro (Ø, parede)</text></g>
+<g id="cota-poste-portao" class="cota"><line class="d" x1="510" y1="250" x2="490" y2="250" marker-end="url(#a)"/><line class="d" x1="450" y1="250" x2="470" y2="250" marker-end="url(#a)"/><text x="515" y="255">Ø poste do portão</text></g>
+<g id="cota-arame-farpado" class="cota"><line x1="100" y1="80" x2="440" y2="80" stroke="#555" stroke-dasharray="3 3"/><line class="m" x1="100" y1="80" x2="100" y2="150"/><line class="m" x1="440" y1="80" x2="440" y2="150"/><line class="d" x1="455" y1="80" x2="455" y2="150" marker-start="url(#a)" marker-end="url(#a)"/><text x="462" y="85">fio farpado superior</text></g>
+<g id="cota-flecha" class="cota"><line class="h" x1="440" y1="400" x2="440" y2="415"/><path class="d" d="M420,412 l20,0"/><text x="300" y="510">flecha / deflexão da ponta livre</text><line class="d" x1="400" y1="500" x2="438" y2="408" marker-end="url(#a)"/></g>
+<!-- planta -->
+<text x="600" y="60">planta — portão duplo</text>
+<rect class="p" x="600" y="200" width="16" height="16"/><rect class="p" x="844" y="200" width="16" height="16"/>
+<line class="f" x1="616" y1="208" x2="730" y2="208"/><line class="f" x1="730" y1="208" x2="844" y2="208"/>
+<path class="h" d="M730,208 A114,114 0 0,0 616,94"/><path class="h" d="M730,208 A114,114 0 0,1 616,322"/>
+<g id="cota-giro" class="cota"><path class="d" d="M680,208 A64,64 0 0,0 616,144" marker-end="url(#a)"/><text x="620" y="130">giro 180° / 90°</text></g>
+<g id="cota-batente-central" class="cota"><circle cx="730" cy="208" r="6" fill="#c0392b"/><line class="d" x1="760" y1="260" x2="733" y2="214" marker-end="url(#a)"/><text x="640" y="280">barra de queda no batente central</text></g>
+<g id="cota-retentor" class="cota"><rect class="c" x="875" y="100" width="12" height="12"/><text x="770" y="95">retentor (aberto)</text></g>
+<text class="mm" x="450" y="532">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

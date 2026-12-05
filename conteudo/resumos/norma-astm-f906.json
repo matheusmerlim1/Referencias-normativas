@@ -1,0 +1,32 @@
+{
+ "id": "ASTM-F906",
+ "titulo": "ASTM F906 (85, reaprovada 1998) — Letras e numerais para navios",
+ "secoes": [
+  {
+   "titulo": "Tipos de caractere",
+   "item": "1, 2",
+   "texto": "Forma, tamanho, espaçamento e sombreamento de letras e números usados a bordo; não define local nem tamanho das marcações. Cinco tipos: 1 simples (altura de 16 unidades); 2 bloco (12 unidades); 3 bloco do tipo 2 com sombra de 1 unidade; 4 letras em bloco de 10 unidades e números de 12; 5 tipo 4 com sombra de 1 unidade. O pedido informa a norma, o tipo e a altura do caractere.",
+   "valores": [
+    {"parametro": "Altura — tipo 1 / tipo 2 e 3", "valor": "16 unidades / 12 unidades", "item": "1.2", "cota": "esquemas/letras-numerais-navio.svg#altura"},
+    {"parametro": "Altura — tipos 4 e 5", "valor": "letras 10 unidades; números 12 unidades", "item": "1.2", "cota": "esquemas/letras-numerais-navio.svg#altura"},
+    {"parametro": "Sombra — tipos 3 e 5", "valor": "1 unidade", "item": "1.2", "cota": "esquemas/letras-numerais-navio.svg#sombra"}
+   ],
+   "figuras": ["esquemas/letras-numerais-navio.svg"]
+  },
+  {
+   "titulo": "Grade, largura e espaçamento",
+   "item": "3, Tabela 1, Figs. 1 a 5",
+   "texto": "Caracteres desenhados pelo método da grade, o que permite ampliar ou reduzir proporcionalmente. O espaço entre caracteres depende do par (Tabela 1, em unidades, de 4 a −1 1/2, com valores negativos \"D\" para pares que se encaixam, como A-V, T-Y); nos tipos 3 e 5 soma-se 1 unidade pela sombra; nas letras dos tipos 4 e 5 o espaço é o indicado após cada letra nas Figs. 4 e 5. A Tabela 1 também dá o espaço entre palavras, após vírgula e ponto e entre frases.",
+   "valores": [
+    {"parametro": "Espessura do traço", "valor": "2 unidades", "item": "3.1.1", "cota": "esquemas/letras-numerais-navio.svg#traco"},
+    {"parametro": "Largura — tipo 1 / tipo 2", "valor": "12 unidades / 8 unidades (salvo indicação na figura)", "item": "3.1.2", "cota": "esquemas/letras-numerais-navio.svg#largura"},
+    {"parametro": "Largura — tipo 3 / tipo 5", "valor": "a do tipo 2 / tipo 4 + 1 unidade de sombra", "item": "3.1.2.3, 3.1.2.5", "cota": "esquemas/letras-numerais-navio.svg#largura"},
+    {"parametro": "Largura — tipo 4", "valor": "letras variáveis; números 8 unidades", "item": "3.1.2.4", "cota": "esquemas/letras-numerais-navio.svg#largura"},
+    {"parametro": "Espaço entre caracteres", "valor": "Tabela 1 conforme o par (+1 unidade nos tipos com sombra)", "item": "3.2, Tabela 1", "cota": "esquemas/letras-numerais-navio.svg#espaco-letras"},
+    {"parametro": "Espaço entre letra e vírgula ou ponto", "valor": "2 unidades", "item": "3.3.3", "cota": "esquemas/letras-numerais-navio.svg#espaco-pontuacao"},
+    {"parametro": "Espaço entre linhas", "valor": "1/2 da altura da letra mais alta", "item": "3.3.4", "cota": "esquemas/letras-numerais-navio.svg#espaco-linhas"}
+   ],
+   "figuras": ["esquemas/letras-numerais-navio.svg"]
+  }
+ ]
+}

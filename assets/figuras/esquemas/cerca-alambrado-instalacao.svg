@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Instalação de cerca de alambrado — poste terminal com escora diagonal e ângulo com o solo, ponto de fixação da escora, postes de linha e vão, sapata de concreto com diâmetro, profundidade, coroamento acima do solo e concreto abaixo do poste, folga da tela ao solo, faixas de fixação do arame tensor superior e inferior, espaçamento das amarrações, poste em rocha e poste cravado">
+<title>Cerca de alambrado — instalação de postes, escoras e tela (esquema ilustrativo)</title>
+<style>
+  .po{fill:#d5dbdb;stroke:#444;stroke-width:1.6}
+  .c{fill:#ccc;fill-opacity:.6;stroke:#555;stroke-width:1.2}
+  .r{fill:#a9a9a9;fill-opacity:.5;stroke:#555;stroke-width:1}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#888;stroke-width:1;stroke-dasharray:5 4}
+  .g{fill:none;stroke:#7a6a4f;stroke-width:1.5}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="tela" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0,7 L7,0 L14,7 L7,14 z" fill="none" stroke="#999" stroke-width=".8"/></pattern>
+</defs>
+<text class="t" x="20" y="28">Cerca de alambrado — postes, escoras, sapatas e tela</text>
+<line class="g" x1="20" y1="330" x2="640" y2="330"/><text x="580" y="325">terreno</text>
+<rect class="po" x="80" y="90" width="20" height="300"/>
+<rect class="po" x="330" y="96" width="16" height="294"/>
+<rect class="po" x="560" y="96" width="16" height="294"/>
+<rect class="c" x="60" y="320" width="60" height="100"/><rect class="c" x="318" y="320" width="40" height="90"/><rect class="c" x="548" y="320" width="40" height="90"/>
+<rect x="100" y="110" width="476" height="214" fill="url(#tela)" stroke="none"/>
+<line x1="80" y1="96" x2="576" y2="96" stroke="#444" stroke-width="5"/>
+<text x="400" y="90">travessa superior ou arame tensor</text>
+<line x1="100" y1="210" x2="330" y2="325" stroke="#444" stroke-width="4"/>
+<text x="190" y="300">escora diagonal</text>
+<g id="cota-escora-angulo" class="cota"><path class="d" d="M290,325 A40,40 0 0,0 294,307"/><text x="250" y="355">ângulo com o solo</text></g>
+<g id="cota-escora-altura" class="cota"><line class="d" x1="60" y1="210" x2="60" y2="330" marker-start="url(#a)" marker-end="url(#a)"/><text x="10" y="228">fixação da escora</text></g>
+<g id="cota-vao-postes" class="cota"><line class="d" x1="338" y1="440" x2="568" y2="440" marker-start="url(#a)" marker-end="url(#a)"/><text x="380" y="458">vão entre postes de linha</text></g>
+<g id="cota-folga-solo" class="cota"><line class="d" x1="610" y1="324" x2="610" y2="330" /><line class="d" x1="610" y1="300" x2="610" y2="322" marker-end="url(#a)"/><text x="590" y="295">folga tela–solo</text></g>
+<g id="cota-tensor-topo" class="cota"><line class="d" x1="600" y1="110" x2="600" y2="140" marker-start="url(#a)" marker-end="url(#a)"/><text x="556" y="130">tensor sup.</text></g>
+<g id="cota-tensor-base" class="cota"><line class="d" x1="625" y1="300" x2="625" y2="324" marker-start="url(#a)" marker-end="url(#a)"/><text x="582" y="318">tensor inf.</text></g>
+<g id="cota-amarracao" class="cota"><circle cx="560" cy="150" r="4" fill="#c0392b"/><circle cx="560" cy="200" r="4" fill="#c0392b"/><circle cx="560" cy="250" r="4" fill="#c0392b"/><line class="d" x1="540" y1="150" x2="540" y2="200" marker-start="url(#a)" marker-end="url(#a)"/><text x="420" y="180">amarrações</text></g>
+<g id="cota-abracadeiras" class="cota"><rect x="76" y="140" width="28" height="7" fill="#f0c75e" stroke="#b7950b"/><rect x="76" y="190" width="28" height="7" fill="#f0c75e" stroke="#b7950b"/><line class="d" x1="110" y1="143" x2="110" y2="193" marker-start="url(#a)" marker-end="url(#a)"/><text x="116" y="160">abraçadeiras de tensão</text></g>
+<!-- sapata detalhe -->
+<g id="cota-sapata-diametro" class="cota"><line class="d" x1="60" y1="435" x2="120" y2="435" marker-start="url(#a)" marker-end="url(#a)"/><text x="40" y="455">Ø da sapata</text></g>
+<g id="cota-sapata-profundidade" class="cota"><line class="d" x1="130" y1="330" x2="130" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text x="136" y="400">profundidade</text></g>
+<g id="cota-concreto-acima" class="cota"><path class="c" d="M60,320 Q90,310 120,320 z"/><line class="d" x1="40" y1="316" x2="40" y2="330" marker-start="url(#a)" marker-end="url(#a)"/><text x="10" y="345">coroamento</text></g>
+<g id="cota-concreto-abaixo" class="cota"><line class="d" x1="90" y1="390" x2="90" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text x="96" y="415">sob o poste</text></g>
+<!-- rocha e cravado -->
+<text x="700" y="60">poste em rocha</text>
+<rect class="r" x="690" y="150" width="120" height="120"/>
+<rect class="po" x="740" y="70" width="20" height="160"/>
+<rect class="c" x="736" y="150" width="28" height="80"/>
+<g id="cota-rocha-profundidade" class="cota"><line class="d" x1="720" y1="150" x2="720" y2="230" marker-start="url(#a)" marker-end="url(#a)"/><text x="640" y="200">3 × seção</text></g>
+<g id="cota-rocha-folga" class="cota"><line class="d" x1="736" y1="245" x2="764" y2="245" marker-start="url(#a)" marker-end="url(#a)"/><text x="770" y="250">Ø poste + folga</text></g>
+<text x="700" y="290">poste cravado</text>
+<line class="g" x1="690" y1="350" x2="900" y2="350"/>
+<rect class="po" x="790" y="320" width="16" height="140"/>
+<g id="cota-cravacao" class="cota"><line class="d" x1="830" y1="350" x2="830" y2="460" marker-start="url(#a)" marker-end="url(#a)"/><text x="836" y="410">cravação</text></g>
+<text class="m" x="480" y="508">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

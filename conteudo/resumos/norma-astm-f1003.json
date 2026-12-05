@@ -1,0 +1,45 @@
+{
+ "id": "ASTM-F1003",
+ "titulo": "ASTM F1003 (86, reaprovada 1992) — Holofotes de baleeiras motorizadas",
+ "secoes": [
+  {
+   "titulo": "Materiais e requisitos de projeto",
+   "item": "4, 5, 6",
+   "texto": "Holofote de latão, liga de cobre ou outro material resistente à corrosão (ou que passe 200 h de névoa salina B117 sem pite, trinca ou deterioração); plástico, se usado, moldado denso e uniforme. Carcaça gira na vertical e na horizontal e trava em qualquer posição sem ferramenta; alça para manobrar. Lâmpada de partida instantânea (incandescente, quartzo etc.) de 12 V. Estanque, com cabo flexível de serviço pesado encapado em borracha, prensa-cabo estanque e fixação que alivie esforço no prensa-cabo; ponta livre sem terminal, salvo pedido. Construção robusta, sem rebarbas, arestas, ferrugem ou marcas de ferramenta.",
+   "valores": [
+    {"parametro": "Altura da base ao topo", "valor": "≤ 19 in (483 mm)", "item": "5.1", "cota": "esquemas/holofote-baleeira.svg#altura"},
+    {"parametro": "Giro vertical", "valor": "≥ 60° acima e ≥ 45° abaixo da horizontal", "item": "5.2", "cota": "esquemas/holofote-baleeira.svg#giro-vertical"},
+    {"parametro": "Giro horizontal", "valor": "360°", "item": "5.2", "cota": "esquemas/holofote-baleeira.svg#giro-horizontal"},
+    {"parametro": "Alcance de iluminação (objeto claro, à noite)", "valor": "180 m (texto: \"55 ft (180 m)\")", "item": "5.3", "cota": "esquemas/holofote-baleeira.svg#alcance", "nota": "Erro da norma: 180 m ≈ 590 ft, não 55 ft. O valor métrico (180 m) é o consistente com a regra SOLAS de holofote de baleeira."},
+    {"parametro": "Diâmetro mínimo do feixe na distância de alcance", "valor": "18 m (texto: \"5.5 ft (18 m)\")", "item": "5.3", "cota": "esquemas/holofote-baleeira.svg#diametro-feixe", "nota": "Erro da norma: 18 m ≈ 59 ft. Borda do feixe = ponto com 10 % da intensidade máxima."},
+    {"parametro": "Intensidade luminosa mínima", "valor": "350 000 cd", "item": "5.3"},
+    {"parametro": "Autonomia", "valor": "≥ 3 h contínuas e 6 h intermitentes", "item": "5.4"},
+    {"parametro": "Cabo de alimentação", "valor": "6 ft (2 m), condutor ≥ 16 AWG", "item": "5.7", "cota": "esquemas/holofote-baleeira.svg#cabo"}
+   ],
+   "figuras": ["esquemas/holofote-baleeira.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "7",
+   "texto": "Estanqueidade por imersão em salmoura e depois funcionamento. Funcionamento contínuo e intermitente, repetido três vezes. Impacto a frio com esfera de aço em quatro pontos a 90° no meio da carcaça e na tampa traseira: impacto baixo seguido de nova imersão (sem quebra nem umidade dentro); depois impacto alto, sem dano à carcaça e à lente. Abertura do feixe comprovada pelo cálculo do IES Lighting Handbook, na tensão nominal. Interruptor ciclado DESLIGA → LIGA → PISCA → DESLIGA sob carga normal (troca de lâmpada/bateria não reprova). Montado na baleeira, resiste à queda vertical e ao impacto lateral da embarcação.",
+   "valores": [
+    {"parametro": "Imersão — profundidade / tempo", "valor": "3 ft (0,9 m), 2 h, salmoura densidade 1,04 a 60 °F (16 °C)", "item": "7.1", "cota": "esquemas/holofote-baleeira.svg#imersao"},
+    {"parametro": "Funcionamento", "valor": "3 h contínuas a 77 °F (25 °C) + 6 h em ciclos 15 min ligado / 5 min desligado; 3 repetições", "item": "7.2.1"},
+    {"parametro": "Condicionamento a frio", "valor": "−40 ± 5 °F (−40 ± 3 °C), 2 h", "item": "7.2.2.1", "nota": "Na cópia \"−40 6 5°F\": o 6 é o sinal ±."},
+    {"parametro": "Impacto baixo / alto", "valor": "12 lbf·pol (1,3 J) / 20 lbf·pol (2,3 J), esfera de aço de 1 lb (0,5 kg)", "item": "7.2.2.2, 7.2.2.3"},
+    {"parametro": "Durabilidade do interruptor", "valor": "25 000 ciclos", "item": "7.4"},
+    {"parametro": "Choque montado na baleeira", "valor": "10 g na queda vertical; 20 g no impacto lateral", "item": "7.5"}
+   ],
+   "figuras": ["esquemas/holofote-baleeira.svg"]
+  },
+  {
+   "titulo": "Marcação e qualidade",
+   "item": "8, 9",
+   "texto": "Marcar fabricante, número da norma e o que o pedido exigir; embalagem comercial salvo pedido. Cabo, terminação e tensão definidos no pedido. Inspeção pelo fabricante com nível S-4 da MIL-STD-105D: NQA de 1 % no ensaio de funcionamento e de vazamento, 4 % nos demais. A Tabela 1 separa os ensaios feitos na produção (lote) dos feitos por pedido (estanqueidade, projeção de luz, funcionamento, impacto e interruptor).",
+   "valores": [
+    {"parametro": "NQA — funcionamento e vazamento / demais", "valor": "1 % / 4 % (nível S-4)", "item": "9.2"}
+   ],
+   "figuras": ["esquemas/holofote-baleeira.svg"]
+  }
+ ]
+}
