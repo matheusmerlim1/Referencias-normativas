@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-A911",
+ "titulo": "ASTM A911/A911M (99) — Barras de aço sem revestimento, aliviadas de tensões, para dormentes ferroviários de concreto protendido",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e composição",
+   "item": "1, 3, 5, 6, Tabela 1",
+   "texto": "Barras (fio grosso) lisas sem revestimento para protensão de dormentes de concreto. Laminadas a quente, trefiladas a frio e por fim aliviadas de tensões por aquecimento por indução, depois enroladas. Corridas identificadas de forno elétrico, Siemens-Martin ou conversor a oxigênio; análise de cada corrida no vazamento. Lote = rolos da mesma bitola, da mesma liberação de embarque e da mesma corrida. Suplemento I: barras de baixa relaxação (só se pedidas ou por acordo).",
+   "valores": [
+    {"parametro": "C / Si / Mn", "valor": "0,70–0,90 / 0,10–0,35 / 0,50–0,90 %", "item": "Tabela 1"},
+    {"parametro": "Cr / P / S / Cu máx.", "valor": "0,15 / 0,030 / 0,035 / 0,30 %", "item": "Tabela 1"},
+    {"parametro": "Variação máx. dentro do lote — C / Mn", "valor": "0,13 % / 0,30 %", "item": "Tabela 1, notas"}
+   ],
+   "figuras": ["esquemas/asme-ii-arame-diametro.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas",
+   "item": "7, 11, Tabela 2",
+   "texto": "Ensaios pela A370 (Anexo de arame/barra de protensão) com a barra inteira, tirada de qualquer ponta do rolo. Escoamento = carga a 1 % de extensão sob carga. Enrolamento: começar com dobra de 90° e dar 1½ volta no mandril, sem trinca no lado externo. Um ensaio de tração e um de enrolamento a cada 10 rolos (ou fração) do lote.",
+   "valores": [
+    {"parametro": "Escoamento (1 %) / resistência mín.", "valor": "1375 MPa [200 ksi] / 1570 MPa [228 ksi]", "item": "Tabela 2"},
+    {"parametro": "Relação escoamento/resistência máx.", "valor": "0,95", "item": "Tabela 2"},
+    {"parametro": "Alongamento após ruptura mín. / estricção mín.", "valor": "6,0 % em 100 mm [4 in] / 30,0 %", "item": "7.4, Tabela 2", "cota": "esquemas/arame-mola-ensaios.svg#base-medida"},
+    {"parametro": "Mandril do ensaio de enrolamento", "valor": "5 × Ø da barra; 1½ volta", "item": "7.5", "cota": "esquemas/arame-mola-ensaios.svg#mandril"}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+  },
+  {
+   "titulo": "Dimensões, retilinidade e acabamento",
+   "item": "8, 9",
+   "texto": "Tamanho = Ø nominal em decimais. Diâmetros obrigatórios antes e depois da trefilação. Sem soldas ou emendas na barra pronta (as de produção são retiradas). Diâmetro uniforme, sem imperfeições.",
+   "valores": [
+    {"parametro": "Ø inicial → Ø final", "valor": "15 → 9,4 mm; 15,6 → 10 mm; 16,6 → 10,5 mm", "item": "8.1", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "Tolerância do diâmetro", "valor": "± 0,05 mm [± 0,002 in]", "item": "8.2.1", "cota": "esquemas/asme-ii-arame-diametro.svg#D", "nota": "Sinal ± perdido na extração (\"60.05\")."},
+    {"parametro": "Ovalização máx.", "valor": "0,04 mm [0,002 in] na mesma seção", "item": "8.3", "cota": "esquemas/asme-ii-arame-diametro.svg#ovalizacao", "nota": "A norma converte 0,002 in como 0,05 mm no Ø e 0,04 mm na ovalização."},
+    {"parametro": "Retilinidade após desenrolar", "valor": "desvio ≤ 10 mm em 1000 mm [0,4 in em 40 in]", "item": "9.3", "cota": "esquemas/barra-laminada-secoes-tolerancias.svg#flecha"}
+   ],
+   "figuras": ["esquemas/asme-ii-arame-diametro.svg", "esquemas/barra-laminada-secoes-tolerancias.svg"]
+  },
+  {
+   "titulo": "Rejeição, embalagem, armazenagem e baixa relaxação",
+   "item": "13, 15, 16, S1 a S5, Tabela 3",
+   "texto": "Falha reprova o lote, que pode ser reapresentado ensaiando cada rolo; dúvida num ensaio → dois adicionais do mesmo rolo. Duas etiquetas por rolo. Rolos protegidos de danos e contaminação, sem exposição ao tempo no transporte e armazenagem, longe de cloretos, nitratos, fertilizantes e ácidos; inibidor de corrosão permitido se removível com solvente. Ferrugem que sai com pano seco não reprova; ferrugem com pite pode reprovar. Baixa relaxação: ensaio pela E328 sem carga prévia, carga inicial uniforme sem sobrecarga, comprimento constante, leituras a partir de 1 min.",
+   "valores": [
+    {"parametro": "Ø interno mín. do rolo — barra 9,4 mm / 10 e 10,5 mm", "valor": "2,0 m [6,5 ft] / 2,4 m [8,0 ft]", "item": "15.1", "cota": "esquemas/arame-rolo-cast.svg#rolo-interno"},
+    {"parametro": "Baixa relaxação — perda máx. em 1000 h para fpi/fpu = 0,50 / 0,60 / 0,70 / 0,80", "valor": "1,0 / 1,0 / 2,5 / 5,0 %", "item": "Tabela 3"},
+    {"parametro": "Baixa relaxação — escoamento mín.", "valor": "90 % da resistência mín.", "item": "S4.1"},
+    {"parametro": "Temperatura / aplicação da carga", "valor": "20 ± 2 °C; 3 a 5 min", "item": "S5.2, S5.4"},
+    {"parametro": "Base de medida", "valor": "desejável ≥ 60 × Ø; mín. 40 × Ø", "item": "S5.6", "cota": "esquemas/arame-mola-ensaios.svg#entre-garras"}
+   ],
+   "figuras": ["esquemas/arame-rolo-cast.svg", "esquemas/arame-mola-ensaios.svg"]
+  }
+ ]
+}

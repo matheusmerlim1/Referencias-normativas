@@ -1,0 +1,39 @@
+{
+ "id": "ASTM-A915",
+ "titulo": "ASTM A915/A915M (93, reaprovada 1998) — Fundidos de aço carbono e baixa liga com química similar aos graus laminados padrão",
+ "secoes": [
+  {
+   "titulo": "Escopo, tratamento térmico e composição",
+   "item": "1, 4, 5, 6, Tabela 1",
+   "texto": "Peças fundidas de aço carbono e baixa liga com análise química parecida com a dos graus laminados SAE/AISI (prefixo SC). Os graus são definidos só pela química; não há tração obrigatória no corpo da norma. Requisitos gerais e tolerâncias de análise de produto da A781/A781M. SC 1020 e SC 1025 podem ir sem tratamento; os demais recebem recozimento pleno, normalização, normalização e revenimento ou têmpera e revenimento (à escolha do fabricante, salvo pedido), sempre depois de a peça esfriar abaixo da faixa de transformação, com forno controlado por pirômetro registrador.",
+   "valores": [
+    {"parametro": "Aços carbono SC 1020 / 1025 / 1030 / 1040 / 1045 — C", "valor": "0,18–0,23 / 0,22–0,28 / 0,28–0,34 / 0,37–0,44 / 0,43–0,50 %", "item": "Tabela 1"},
+    {"parametro": "Aços carbono — Mn / P / S máx. / Si", "valor": "0,40–0,80 (1020, 1025) ou 0,50–0,90 % / 0,040 / 0,040 / 0,30–0,60 %", "item": "Tabela 1"},
+    {"parametro": "SC 4130 / SC 4140 — C / Cr / Mo", "valor": "0,28–0,33 e 0,38–0,43 / 0,80–1,10 / 0,15–0,25 %", "item": "Tabela 1"},
+    {"parametro": "SC 4330 / SC 4340 — C / Ni / Cr / Mo", "valor": "0,28–0,33 e 0,38–0,43 / 1,65–2,00 / 0,70–0,90 / 0,20–0,30 %", "item": "Tabela 1"},
+    {"parametro": "SC 8620 / 8625 / 8630 — C / Ni / Cr / Mo", "valor": "0,18–0,23, 0,23–0,28, 0,28–0,33 / 0,40–0,70 / 0,40–0,60 / 0,15–0,25 %", "item": "Tabela 1"},
+    {"parametro": "Ligados — P / S máx.", "valor": "0,035 / 0,040 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Reparo por solda",
+   "item": "7",
+   "texto": "Reparos inspecionados com o mesmo critério da peça: por partículas magnéticas se S1 foi pedido; por radiografia (se S2 foi pedido) quando o reparo é grande. Reparo maior exige tratamento pós-solda nos graus SC 1020/1025/1030; nos demais graus, qualquer reparo exige tratamento pós-solda (alívio de tensões ou novo tratamento completo), conforme o procedimento qualificado.",
+   "valores": [
+    {"parametro": "Reparo maior (e radiografado, com S2)", "valor": "cavidade com profundidade > 20 % da parede ou > 25 mm [1 in] (o menor), ou área > 65 cm² [10 in²]", "item": "7.1, 7.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares e tração (S50)",
+   "item": "S1 a S15, S50",
+   "texto": "Suplementares aplicáveis da A781: partículas magnéticas, radiografia, líquido penetrante, ultrassom, exame do chanfro de reparo, certificação, aprovação prévia de reparo maior, marcação, Charpy, dureza, relatório, elementos não especificados, tração da peça e cupons alternativos. S50 (próprio desta norma): tração por corrida, com barra de bloco quilha tratada nos fornos de produção junto com as peças e critérios acordados; pode-se tirar o CP da peça. Reensaios pela A370; peças podem ser re-tratadas, mas não reaustenitizadas mais de três vezes sem aprovação. CP com usinagem defeituosa ou falha pode ser trocado.",
+   "valores": [
+    {"parametro": "CP de tração (S50)", "valor": "redondo padrão com base de 50 mm [2 in]", "item": "S50.4", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Reaustenitizações máx. sem aprovação", "valor": "3", "item": "S50.5"}
+   ],
+   "figuras": ["esquemas/fundido-bloco-y-quilha.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  }
+ ]
+}

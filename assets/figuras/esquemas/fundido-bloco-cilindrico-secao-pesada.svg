@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" width="980" height="470" role="img" aria-label="Bloco de ensaio cilíndrico de fundido de seção pesada: diâmetro T, comprimento L, trecho central, posições T/8 e 3T/8, zonas de casca e núcleo">
+<title>Bloco de ensaio cilíndrico para fundido de seção pesada (esquema ilustrativo)</title>
+<style>
+  .p{fill:#e6e6e6;stroke:#555;stroke-width:2}
+  .mid{fill:#c0392b;fill-opacity:.12;stroke:#b03a2e;stroke-width:1.2;stroke-dasharray:6 4}
+  .cp{fill:#fff;stroke:#333;stroke-width:1.4}
+  .ax{fill:none;stroke:#999;stroke-width:1;stroke-dasharray:10 4 2 4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#999;stroke-width:1;stroke-dasharray:5 4}
+  .shell{fill:#8c8c8c;fill-opacity:.35;stroke:#555;stroke-width:1.5}
+  .core{fill:#f2f2f2;stroke:#555;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:12.5px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Bloco de ensaio cilíndrico — vista lateral (corte longitudinal)</text>
+<rect class="p" x="80" y="80" width="420" height="240"/>
+<line class="ax" x1="60" y1="200" x2="520" y2="200"/>
+<rect class="mid" x="210" y="80" width="160" height="240"/>
+<!-- CPs: T/8 (perto da superfície) e 3T/8 -->
+<rect class="cp" x="230" y="104" width="120" height="14"/>
+<rect class="cp" x="230" y="146" width="120" height="14"/>
+<text class="n" x="236" y="98">CP a T/8</text>
+<text class="n" x="236" y="176">CP a 3T/8 (tração, Charpy, gases, química)</text>
+
+<g id="cota-T" class="cota"><line class="e" x1="500" y1="80" x2="560" y2="80"/><line class="e" x1="500" y1="320" x2="560" y2="320"/><line class="d" x1="550" y1="80" x2="550" y2="320" marker-start="url(#a)" marker-end="url(#a)"/><text x="558" y="205">T (Ø do bloco)</text></g>
+<g id="cota-L" class="cota"><line class="e" x1="80" y1="320" x2="80" y2="390"/><line class="e" x1="500" y1="320" x2="500" y2="390"/><line class="d" x1="80" y1="382" x2="500" y2="382" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="290" y="404">L (comprimento)</text></g>
+<g id="cota-meio" class="cota"><line class="d" x1="210" y1="345" x2="370" y2="345" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="290" y="364">trecho central de retirada</text></g>
+<g id="cota-oitavo-t" class="cota"><line class="d" x1="190" y1="80" x2="190" y2="111" marker-start="url(#a)" marker-end="url(#a)"/><text x="96" y="100">T/8</text></g>
+<g id="cota-tres-oitavos-t" class="cota"><line class="d" x1="140" y1="80" x2="140" y2="153" marker-start="url(#a)" marker-end="url(#a)"/><text x="94" y="140">3T/8</text></g>
+<g id="cota-incremento" class="cota"><line class="d" x1="420" y1="80" x2="420" y2="200" marker-end="url(#a)"/><line class="d" x1="410" y1="110" x2="430" y2="110"/><line class="d" x1="410" y1="140" x2="430" y2="140"/><line class="d" x1="410" y1="170" x2="430" y2="170"/><text x="380" y="240">medições da</text><text x="380" y="256">superfície ao centro</text></g>
+
+<!-- zonas de qualidade -->
+<text class="t" x="640" y="60">Zonas de qualidade da peça</text>
+<rect class="shell" x="660" y="90" width="260" height="220" rx="10"/>
+<rect class="core" x="700" y="130" width="180" height="140" rx="6"/>
+<text class="n m" x="790" y="205">núcleo (core)</text>
+<text class="n" x="668" y="84">casca (shell): superfície</text>
+<g id="cota-casca" class="cota"><line class="d" x1="940" y1="90" x2="940" y2="130" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="880" y1="130" x2="950" y2="130"/><text x="770" y="335">profundidade da casca</text></g>
+<text class="n" x="640" y="360">casca: visual + PM/LP + UT/RX</text>
+<text class="n" x="640" y="378">núcleo: UT/RX</text>
+<text class="n" x="640" y="396">(zonas e critérios definidos pelo comprador)</text>
+
+<text class="n" x="20" y="460">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

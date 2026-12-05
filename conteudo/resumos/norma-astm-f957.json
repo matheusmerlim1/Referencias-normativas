@@ -1,0 +1,39 @@
+{
+ "id": "ASTM-F957",
+ "titulo": "ASTM F957 (91, reaprovada 1996) — Gongo de sinalização sonora para navios",
+ "secoes": [
+  {
+   "titulo": "Escopo, materiais e fabricação",
+   "item": "1, 3, 4, 7",
+   "texto": "Gongo exigido pelo regulamento internacional para evitar abalroamentos (RIPEAM, regra 33) em navios com 100 m ou mais, além do apito e do sino, com som que não se confunda com o do sino. Medidas em SI. Cilindro, suportes, haste do badalo, suporte em U, arruelas e pino de suspensão em inox UNS S31600 (chapa A167); massa do badalo de aço inox fundido/barra S31600 (A276); parafuso, porca, arruela e contrapinos de inox compatível. Soldas conforme AWS D1.1 e as figuras. O cilindro pode ser de duas peças soldadas (então recozido para aliviar tensões); cantos vivos quebrados; os dois suportes soldados entre si antes de irem ao cilindro; a massa soldada na haste antes de formar o segundo olhal. Vêm junto duas porcas e arruelas de reserva. Sem trincas, rebarbas ou arestas cortantes. Leitura da cópia por OCR: as cotas das Figs. 1 e 2 não foram aproveitadas.",
+   "valores": [
+    {"parametro": "Navios que exigem gongo", "valor": "comprimento ≥ 100 m", "item": "1.1, X1.1.1.1"}
+   ],
+   "figuras": ["esquemas/gongo-sinalizacao-navio.svg"]
+  },
+  {
+   "titulo": "Desempenho, tolerâncias e ensaio",
+   "item": "5, 6, 8, 9, 10",
+   "texto": "Dimensões pelas Figs. 1 e 2, com tolerância por faixa de cota. Amostragem: pedidos de 1 ou 2 gongos — todos; 3 a 10 — dois ao acaso (se um falhar, todos); acima de 10 — grupos de 10. O fabricante faz inspeção dimensional e ensaio acústico: gongo pendurado como na Fig. 1 com o badalo, tocado pelo cordão; medidor comercial a 1 m e na altura do ponto de golpe, sem grandes superfícies refletoras por perto além do piso. Marcação gravada no cilindro; marca do fabricante pode ir por dentro. Substitui o desenho Bureau of Ships S2408-F-921899 (só a Marinha americana cancela).",
+   "valores": [
+    {"parametro": "Nível de pressão sonora mín.", "valor": "110 dB a 1 m", "item": "5.1, X1", "cota": "esquemas/gongo-sinalizacao-navio.svg#distancia-medicao"},
+    {"parametro": "Distância de medição", "valor": "1 m, na altura do ponto de golpe", "item": "9.3", "cota": "esquemas/gongo-sinalizacao-navio.svg#distancia-medicao"},
+    {"parametro": "Raio livre de superfícies refletoras (exceto piso)", "valor": "10 m", "item": "9.3", "cota": "esquemas/gongo-sinalizacao-navio.svg#sem-reflexao"},
+    {"parametro": "Tolerância — cotas até 10 mm / 10 a 50 mm / > 50 mm", "valor": "± 1 / ± 2 / ± 3 mm", "item": "6.2", "cota": "esquemas/gongo-sinalizacao-navio.svg#diametro", "nota": "OCR — sinal lido como \"+\"; conferir."},
+    {"parametro": "Altura mín. das letras \"ASTM F957\"", "valor": "6 mm", "item": "10.1", "cota": "esquemas/gongo-sinalizacao-navio.svg#letras"},
+    {"parametro": "Embalagem militar — massa bruta máx. por caixa com vários gongos", "valor": "≈ 100 kg", "item": "A1.3"}
+   ],
+   "figuras": ["esquemas/gongo-sinalizacao-navio.svg"]
+  },
+  {
+   "titulo": "Regras de sinal sonoro (Apêndice X1, informativo)",
+   "item": "X1",
+   "texto": "Trechos das regras da Guarda Costeira: navio ≥ 12 m leva apito e sino; ≥ 100 m também gongo; < 12 m pode usar outro meio eficaz. Sino e gongo de material resistente à corrosão, tom claro; batedor mecânico recomendado, mas com acionamento manual possível; aprovação pela autoridade da bandeira.",
+   "valores": [
+    {"parametro": "Ø mín. da boca do sino — navio ≥ 20 m / 12 a 20 m", "valor": "300 mm / 200 mm", "item": "X1.1.2.2", "cota": "esquemas/sino-sinalizacao-navio.svg#boca"},
+    {"parametro": "Massa mín. do batedor do sino", "valor": "3 % da massa do sino", "item": "X1.1.2.2"}
+   ],
+   "figuras": ["esquemas/gongo-sinalizacao-navio.svg", "esquemas/sino-sinalizacao-navio.svg"]
+  }
+ ]
+}

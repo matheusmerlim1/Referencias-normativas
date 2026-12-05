@@ -1,0 +1,46 @@
+{
+ "id": "ASTM-A967",
+ "titulo": "ASTM A967 (99 ε1) — Tratamentos químicos de passivação para peças de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Conceito, pedido e preparação",
+   "item": "1, 3, 4, 5",
+   "texto": "O inox se passiva sozinho no ar; a passivação aqui é o tratamento com oxidante brando (ex.: ácido nítrico) para tirar ferro livre e outras contaminações que atrapalham a formação do filme passivo — não remove coloração de solda nem carepa (isso é decapagem, mais agressiva, que dispensa nova passivação). Soluções como dicromato de sódio apenas aceleram o filme e são chamadas aqui de pós-limpeza. Escrita como alternativa à especificação federal QQ-P-35C. O comprador escolhe o ensaio; o tratamento, se não pedido, é escolha do processador entre os da norma. Antes da passivação a peça é desengraxada/decapada conforme A380 (eletroquímico pela B254) e fica livre de óleo, graxa, ferrugem e carepa. O processador registra concentração e temperatura do banho por lote (formulação proprietária pode ter só código) e cuida do descarte.",
+   "valores": [],
+   "figuras": ["esquemas/inox-limpeza-passivacao.svg"]
+  },
+  {
+   "titulo": "Banhos de passivação, neutralização e pós-limpeza",
+   "item": "6 a 11",
+   "texto": "Banhos de ácido nítrico (Nitric 1 a 5) ou cítrico (Citric 1 a 5), ou outras soluções inclusive eletroquímicas, desde que as peças passem no ensaio. Logo após o banho, enxágue (estático, contracorrente ou spray), com ou sem neutralização, e enxágue final com água de pouco sólido dissolvido. A pós-limpeza, quando pedida, é feita até 1 h após o enxágue em peças ferríticas e martensíticas. Acabamento: superfície limpa, sem ataque, pites ou aspecto fosco causados pelo tratamento.",
+   "valores": [
+    {"parametro": "Nitric 1", "valor": "HNO₃ 20–25 % vol + dicromato de sódio 2,5 ± 0,5 % massa; ≥ 20 min a 49–54 °C [120–130 °F]", "item": "6.1.1.1", "nota": "Sinal ± perdido na extração (\"2.5 + 0.5\")."},
+    {"parametro": "Nitric 2", "valor": "HNO₃ 20–45 % vol; ≥ 30 min a 21–32 °C [70–90 °F]", "item": "6.1.1.2"},
+    {"parametro": "Nitric 3", "valor": "HNO₃ 20–25 % vol; ≥ 20 min a 49–60 °C [120–140 °F]", "item": "6.1.1.3"},
+    {"parametro": "Nitric 4", "valor": "HNO₃ 45–55 % vol; ≥ 30 min a 49–54 °C [120–130 °F]", "item": "6.1.1.4"},
+    {"parametro": "Citric 1 / 2 / 3 (ácido cítrico 4–10 % massa)", "valor": "≥ 4 min a 60–71 °C / ≥ 10 min a 49–60 °C / ≥ 20 min a 21–49 °C", "item": "7.1.1.1 a 7.1.1.3"},
+    {"parametro": "Citric 5 — pH do banho", "valor": "1,8 a 2,2", "item": "7.1.1.5"},
+    {"parametro": "Água do enxágue final — sólidos totais", "valor": "≤ 200 ppm", "item": "6.2, 7.2, 8.3"},
+    {"parametro": "Exemplo de neutralização", "valor": "NaOH 5 %, ≥ 30 min a 71–82 °C [160–180 °F], e enxágue", "item": "9, Nota 1"},
+    {"parametro": "Pós-limpeza (ferríticos e martensíticos)", "valor": "dicromato de sódio 4–6 % massa, ≥ 30 min a 60–71 °C [140–160 °F], até 1 h após o enxágue; depois enxaguar e secar", "item": "10.2"}
+   ],
+   "figuras": ["esquemas/inox-limpeza-passivacao.svg"]
+  },
+  {
+   "titulo": "Lote e ensaios de verificação (práticas A a E)",
+   "item": "13 a 19",
+   "texto": "Lote = peças semelhantes tratadas no mesmo dia (ou período de resultado uniforme), ou mesmo produto/tamanho/corrida num embarque, ou toda a produção quando são poucas peças; um ensaio por lote salvo pedido. Nenhum ensaio serve para todos os graus (martensíticos e ferríticos pobres dão falso positivo em alguns). A — imersão em água destilada alternada com secagem; B — umidade alta após limpeza com acetona ou álcool metílico; C — névoa salina (B117); D — sulfato de cobre (não para martensíticos, ferríticos < 16 % Cr nem peças para alimentos); E — ferricianeto de potássio + ácido nítrico, o mais sensível (só austeníticos 200/300; não para alimentos). Critério: sem ferrugem ou mancha de ferro livre (A, B, C), sem depósito de cobre (D), sem cor azul-escura em 30 s (E). Lote reprovado pode ser repassivado e reensaiado com o dobro de amostras, todas aprovadas.",
+   "valores": [
+    {"parametro": "Prática A — imersão", "valor": "1 h imerso + 1 h secando; ≥ 12 ciclos", "item": "14.2"},
+    {"parametro": "Prática B — umidade", "valor": "97 ± 3 % UR a 38 ± 3 °C [100 ± 5 °F], ≥ 24 h", "item": "15.3", "nota": "Sinais ± perdidos na extração (\"97 6 3\")."},
+    {"parametro": "Prática C — névoa salina", "valor": "NaCl 5 %, ≥ 2 h", "item": "16.2"},
+    {"parametro": "Prática D — solução", "valor": "4 g CuSO₄·5H₂O em 250 mL de água destilada + 1 mL H₂SO₄; validade 2 semanas; superfície molhada ≥ 6 min", "item": "17.2, 17.3"},
+    {"parametro": "Prática D — aplicável a ferríticos com", "valor": "Cr ≥ 16 %", "item": "17.1"},
+    {"parametro": "Prática E — solução", "valor": "10 g ferricianeto de potássio + 30 mL HNO₃ 70 % em 1000 mL; preparada no dia; leitura em 30 s", "item": "18.2, 18.3"},
+    {"parametro": "Prática E — remoção da mancha azul", "valor": "ácido acético 10 % + ácido oxálico 8 %, depois água quente", "item": "18.5"},
+    {"parametro": "Reensaio", "valor": "2 × a frequência original de amostras", "item": "19.1"}
+   ],
+   "figuras": ["esquemas/inox-limpeza-passivacao.svg"]
+  }
+ ]
+}

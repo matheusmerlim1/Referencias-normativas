@@ -1,0 +1,46 @@
+{
+ "id": "ASTM-F826",
+ "titulo": "ASTM F826 (94) — Tampos de aço para mobiliário naval",
+ "secoes": [
+  {
+   "titulo": "Tipos e graus de tampo",
+   "item": "3, 4, 5",
+   "texto": "Tampo = superfície superior dos móveis (gaveteiros, armários, escrivaninhas). Tipo I: núcleo de aço, perfil de borda rente ao tampo. Tipo II: núcleo de aço, perfil de borda que sobe acima do tampo e serve de guarda-borda. Tipo III: núcleo de aglomerado ou placa mineral, borda do próprio laminado (self edge) e guarda-borda de latão aplicado em cima (opcional). Tipo IV: painel encaixado, com a borda fazendo parte do móvel — grau 1 núcleo de aço, grau 2 aglomerado ou placa mineral. Pedido: tipo, cor/padrão do laminado e, no tipo III, se quer guarda-borda.",
+   "valores": [
+    {"parametro": "Núcleo e reforço de borda de aço (I, II, IV grau 1)", "valor": "≥ 16 USSG (≈ 1,5 mm), A366", "item": "4.1.4.1, 6.6.1", "cota": "esquemas/mobiliario-naval-aco.svg#espessura-tampo"},
+    {"parametro": "Densidade mín. do aglomerado/placa mineral (grau 2)", "valor": "722 kg/m³ [45 lb/ft³]", "item": "4.1.4.2"}
+   ],
+   "figuras": ["esquemas/mobiliario-naval-aco.svg"]
+  },
+  {
+   "titulo": "Materiais e construção",
+   "item": "6",
+   "texto": "Laminado melamínico de alta pressão (NEMA LD-3) colado sobre o núcleo em todos os tipos. Núcleo de aço com enrijecedor onde o vão sem apoio passa do limite. Perfil de borda do tipo I e borda-guarda do tipo II em alumínio 6063-T1 anodizado (B221); moldura traseira de alumínio fixada com parafusos inox nº 6 de cabeça oval (tipo III: moldura e guarda-borda de latão polido e envernizado, B16, parafusos de latão). Tipo III com núcleo de aglomerado (ANSI A208.1) ou placa mineral; se o canto for arredondado e não houver laminado pós-formável na cor, pode-se usar preto. Tipos III e IV grau 2 com laminado de contraface (BK30/BK40) colado embaixo. Borda do tipo IV em aço 18 USSG; tampo do tipo IV preso por parafusos sextavados nº 8 com contraporca. Tampo plano, laminado sem bordas soltas, fixado firmemente ao móvel.",
+   "valores": [
+    {"parametro": "Laminado — espessura", "valor": "1,1 a 1,6 mm (Nota 2: máx. 1,59 mm)", "item": "6.4", "cota": "esquemas/mobiliario-naval-aco.svg#laminado"},
+    {"parametro": "Enrijecedor obrigatório quando o vão sem apoio passa de", "valor": "89 mm [3½ in]; enrijecedor de 18 USSG (≈ 1,2 mm)", "item": "6.6.3", "cota": "esquemas/mobiliario-naval-aco.svg#vao-reforco"},
+    {"parametro": "Tipo II — altura da borda-guarda acima do tampo", "valor": "≥ 6,35 mm [¼ in] (6.7.4)", "item": "6.7.4", "cota": "esquemas/mobiliario-naval-aco.svg#guarda-borda", "nota": "Divergência interna: a Nota 8 da Fig. 1 diz máx. 9,53 mm e o item 8.2 limita qualquer guarda-borda a 6 mm acima do tampo."},
+    {"parametro": "Tipo III — núcleo máx. / guarda-borda de latão máx.", "valor": "25,4 mm / 6 mm acima do tampo", "item": "6.8.1, 6.8.3", "cota": "esquemas/mobiliario-naval-aco.svg#guarda-borda", "nota": "A Nota 10 da Fig. 1 escreve \"1,35 mm (¼ in)\" — erro da norma (¼ in = 6,35 mm)."},
+    {"parametro": "Tipo IV grau 2 — núcleo", "valor": "13 mm [½ in]", "item": "6.10.1", "cota": "esquemas/mobiliario-naval-aco.svg#espessura-tampo"},
+    {"parametro": "Tipo IV — passo dos parafusos de fixação", "valor": "203 mm [8 in]", "item": "6.11", "cota": "esquemas/mobiliario-naval-aco.svg#parafusos"},
+    {"parametro": "Passo dos pontos de solda", "valor": "≈ 76 mm", "item": "6.3.3", "cota": "esquemas/mobiliario-naval-aco.svg#solda"}
+   ],
+   "figuras": ["esquemas/mobiliario-naval-aco.svg"]
+  },
+  {
+   "titulo": "Dimensões (Tabelas 1 e 2) e carga",
+   "item": "7, 8, Tabelas 1 e 2",
+   "texto": "Tampo dimensionado para o móvel que o suporta. Ensaio de carga distribuída em qualquer posição, 3 min, sem deformação permanente.",
+   "valores": [
+    {"parametro": "Tipos I/II — altura do perfil de borda A / C", "valor": "≤ 32 mm / 35 mm (± 2)", "item": "Tabela 1", "cota": "esquemas/mobiliario-naval-aco.svg#borda"},
+    {"parametro": "Balanço lateral do tampo", "valor": "≤ 6 mm (± 2)", "item": "Tabelas 1 e 2", "cota": "esquemas/mobiliario-naval-aco.svg#balanco-tampo"},
+    {"parametro": "Tipos I/II — guarda-borda D", "valor": "3 mm (+ 6 / − 0)", "item": "Tabela 1", "cota": "esquemas/mobiliario-naval-aco.svg#guarda-borda"},
+    {"parametro": "Moldura traseira — largura × altura", "valor": "16 × 5 mm", "item": "Tabelas 1 e 2", "cota": "esquemas/mobiliario-naval-aco.svg#moldura"},
+    {"parametro": "Tipos III/IV — espessura do tampo", "valor": "≤ 29 mm", "item": "Tabela 2", "cota": "esquemas/mobiliario-naval-aco.svg#espessura-tampo"},
+    {"parametro": "Tipos III/IV — guarda-borda: largura / alturas I e J", "valor": "8 / 6 / 5 mm", "item": "Tabela 2", "cota": "esquemas/mobiliario-naval-aco.svg#guarda-borda"},
+    {"parametro": "Carga no tampo", "valor": "181 kg [400 lb] em 0,2 m² [2 ft²], 3 min", "item": "7.1"}
+   ],
+   "figuras": ["esquemas/mobiliario-naval-aco.svg"]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "ASTM-A909",
+ "titulo": "ASTM A909 (94, reaprovada 1999) — Forjados de aço microligado para uso industrial geral",
+ "secoes": [
+  {
+   "titulo": "Escopo, conceito e fabricação",
+   "item": "1, 3, 5",
+   "texto": "Forjados de aço carbono microligado (pequenas adições de V, Nb, Ti ou Mo) cujas propriedades vêm do controle do forjamento a quente e do resfriamento, SEM tratamento térmico após o forjamento. Química baseada nos graus de aço carbono com microliga; a classe de resistência é escolhida pelas propriedades desejadas (a mesma química pode dar classes diferentes conforme o processo, e vice-versa). Requisitos gerais da A788. Aço acalmado; forjar o mais próximo possível da medida final com trabalho a quente e resfriamento controlados. O procedimento de forjamento microligado escrito (tamanho da matéria-prima, química, reaquecimento, faixa de temperatura de forja, aquecimento, resfriamento e definição de lote) é entregue ao comprador se pedido.",
+   "valores": [
+    {"parametro": "Espessura máx. da seção coberta", "valor": "102 mm [4 in]", "item": "1.3", "cota": "esquemas/asme-ii-forjado.svg#secao"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg"]
+  },
+  {
+   "titulo": "Composição e metalurgia",
+   "item": "6, 7, Tabela 2",
+   "texto": "C, Mn, P e S pelos graus de barras laminadas a quente de aço carbono da A576 (faixas alternativas de S e elementos de usinabilidade — Pb, Bi, Se, Te — por acordo). Microligantes isolados ou combinados, por acordo, dentro da Tabela 2. Nitrogênio pode complementar V, Nb ou Ti. Grão fino conforme A29: tipo A (alumínio) ou tipo B (refinador conforme A29). Microestrutura predominante ferrita-perlita ou bainita, conforme acordo.",
+   "valores": [
+    {"parametro": "Si", "valor": "0,15–0,35 % (até 0,80 % por acordo)", "item": "6.2"},
+    {"parametro": "V — corrida / produto", "valor": "0,02–0,20 / 0,01–0,21 %", "item": "Tabela 2"},
+    {"parametro": "Nb — corrida / produto", "valor": "0,005–0,07 / 0,004–0,08 %", "item": "Tabela 2"},
+    {"parametro": "Mo — corrida / produto", "valor": "0,01–0,30 / ≤ 0,31 %", "item": "Tabela 2"},
+    {"parametro": "Ti máx. — corrida / produto", "valor": "0,030 / 0,040 %", "item": "Tabela 2"},
+    {"parametro": "N (se especificado)", "valor": "≤ 0,03 % (informado); com V, relação V:N ≥ 4:1", "item": "6.4"},
+    {"parametro": "Al total — tipo A", "valor": "≥ 0,020 % (informado)", "item": "7.1.1"},
+    {"parametro": "Microestrutura mín.", "valor": "90 % ferrita-perlita ou 90 % bainita", "item": "7.2"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg"]
+  },
+  {
+   "titulo": "Propriedades mecânicas e ensaios",
+   "item": "8, 10, 11, Tabela 1",
+   "texto": "CPs da peça no estado forjado, paralelos ao eixo longitudinal, de seção inteira ou conforme A370 (a meio caminho entre centro e superfície). Perfis e chatas: CP da A370 ou com bordas paralelas. Pode-se especificar só por dureza (classe com sufixo H, p. ex. 60H). Peças acima da dureza ou abaixo da ductilidade podem ser revenidas e reensaiadas; abaixo da dureza ou resistência mínimas, tratadas termicamente — com aprovação do comprador. Certificado com corrida dos elementos especificados e de Cu, Cr, Ni, Mo, V e Nb (abaixo de 0,02 % pode-se informar \"< 0,02\", exceto Ti e N, que vão com três casas).",
+   "valores": [
+    {"parametro": "Classe 60 — escoamento / resistência / dureza mín.", "valor": "415 MPa [60 ksi] / 515 MPa [75 ksi] / 167 HB", "item": "Tabela 1"},
+    {"parametro": "Classe 80", "valor": "550 MPa [80 ksi] / 655 MPa [95 ksi] / 201 HB", "item": "Tabela 1"},
+    {"parametro": "Classe 100", "valor": "690 MPa [100 ksi] / 860 MPa [125 ksi] / 269 HB", "item": "Tabela 1"},
+    {"parametro": "Alongamento mín. em 200 mm / 50 mm — classes 60 / 80 / 100", "valor": "16 e 18 / 13 e 15 / 8 e 10 %", "item": "Tabela 1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "CP para seção > 40 mm [1,5 in]", "valor": "pode ser usinado a Ø ou espessura ≥ 19 mm [¾ in] num comprimento ≥ 230 mm [9 in]", "item": "8.4", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Quantidade de trações", "valor": "≥ 2 por corrida e lote de forjamento", "item": "8.5"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S1 a S8",
+   "texto": "S1 química restrita; S2 limite de residuais (Cu, Ni, Cr, Mo…); S3 inclusões pela E45 com limites do comprador (não limitar sulfetos em aço ressulfurado); S4 tratamento com cálcio; S5 alívio de tensões (pode alterar propriedades); S6 Charpy V em conjuntos de três, energia e temperatura acordadas, mesma frequência da tração, CP junto ao de tração a meio caminho entre superfície e centro, eixo paralelo ao da peça e entalhe perpendicular à superfície mais próxima; S7 remoção de carepa (decapagem, granalha); S8 partículas magnéticas (A275) com aceitação acordada.",
+   "valores": [],
+   "figuras": ["esquemas/ensaio-charpy-izod.svg"]
+  }
+ ]
+}

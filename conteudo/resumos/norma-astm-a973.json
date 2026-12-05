@@ -1,0 +1,62 @@
+{
+ "id": "ASTM-A973",
+ "titulo": "ASTM A973/A973M (97) — Corrente de aço liga grau 100",
+ "secoes": [
+  {
+   "titulo": "Escopo, definições e fabricação",
+   "item": "1, 3, 5, 6",
+   "texto": "Corrente soldada de aço liga temperado e revenido, grau 100, para lingas, conjuntos de içamento e amarração de carga (não para coroas de barbotin). Norma de desempenho para uso entre −29 e 205 °C; fora disso, consultar o fabricante. Carga de ruptura mínima e carga de prova são ensaios de controle de fabricação — não servem de base de projeto; a carga de trabalho (WLL) é a carga máxima, estática mais dinâmica, em tração direta numa corrente reta e sem dano. Aço acalmado com grão austenítico 5 ou mais fino, soldagem elétrica ou a gás, têmpera e revenimento depois da solda e antes da prova. A composição é livre, desde que respeite os limites e tenha Ni, Cr e Mo em teor de liga; inclusões de óxido e silicato ≤ 4 pela SAE J422.",
+   "valores": [
+    {"parametro": "Faixa de temperatura de uso", "valor": "−29 a 205 °C [−20 a 400 °F]", "item": "1.2"},
+    {"parametro": "Lote", "valor": "1000 m [3000 ft] ou fração, do mesmo tamanho (trecho contínuo maior também é um lote)", "item": "3.1.2"},
+    {"parametro": "C / P / S máx.", "valor": "0,35 / 0,025 / 0,025 %", "item": "6.1"},
+    {"parametro": "Ni / Cr / Mo mín.", "valor": "0,40 / 0,40 / 0,15 %", "item": "6.1"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Tabela 1 — cargas e dimensões",
+   "item": "7, 8, Tabela 1",
+   "texto": "Toda a corrente passa pela carga de prova; elos que não resistem são retirados. Para cada tamanho a Tabela 1 dá Ø do material, WLL, prova, ruptura mínima, comprimento interno máximo e faixa de largura interna. O material pode ser mais grosso que o nominal (aceito em todas as aplicações).",
+   "valores": [
+    {"parametro": "Tamanhos nominais", "valor": "5,5 a 32 mm [7/32 a 1¼ in]", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "10 mm — WLL / prova / ruptura mín.", "valor": "4000 kg / 79 kN / 158 kN", "item": "Tabela 1"},
+    {"parametro": "13 mm — WLL / prova / ruptura mín.", "valor": "6800 kg / 134 kN / 268 kN", "item": "Tabela 1"},
+    {"parametro": "16 mm — WLL / prova / ruptura mín.", "valor": "10 300 kg / 201 kN / 402 kN", "item": "Tabela 1"},
+    {"parametro": "20 mm — WLL / prova / ruptura mín.", "valor": "16 000 kg / 315 kN / 630 kN", "item": "Tabela 1"},
+    {"parametro": "26 mm — WLL / prova / ruptura mín.", "valor": "27 100 kg / 531 kN / 1062 kN", "item": "Tabela 1"},
+    {"parametro": "Relação prova / WLL / ruptura", "valor": "prova = 2 × WLL; ruptura = 4 × WLL", "item": "Tabela 1"},
+    {"parametro": "Comprimento interno máx. — 10 / 13 / 16 / 20 / 26 mm", "valor": "32,0 / 41,6 / 51,2 / 64,0 / 83,2 mm", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#P"},
+    {"parametro": "Largura interna — 10 / 13 / 16 / 20 / 26 mm", "valor": "13,0–15,2 / 17,48–19,50 / 20,63–24,00 / 25,0–30,0 / 32,5–39,0 mm", "item": "Tabela 1", "cota": "esquemas/corrente-elo-dimensoes.svg#largura"},
+    {"parametro": "Tolerância do Ø do material", "valor": "−3 % (sem limite para mais)", "item": "8.2", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "32 mm — prova / ruptura (kN)", "valor": "não informados na tabela (só lb: 180 800 / 361 600)", "item": "Tabela 1", "nota": "Colunas em kN e o tamanho métrico em branco para 1¼ in no texto extraído."}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Ruptura e alongamento",
+   "item": "7.2 a 7.4, 10, Tabela 2",
+   "texto": "Um ensaio de ruptura e alongamento por lote, num trecho com o nº mínimo de elos da Tabela 2 (mais os elos presos nas garras, que não contam). A garra apoia o ombro do elo (pode ser U-bolt de Ø e resistência iguais ou maiores). Pré-carga de até 10 % da prova para assentar os elos e medir o comprimento de referência L; o passo médio inicial é (L − 2d)/n. Após a ruptura mede-se o trecho de cada lado do elo rompido e o passo médio final; alongamento = 100 × (passo final − inicial)/passo inicial. Reprovação: dois novos CPs do mesmo lote, ambos aprovados.",
+   "valores": [
+    {"parametro": "Abertura máx. da garra", "valor": "125 % do Ø do material", "item": "7.2.1", "cota": "esquemas/corrente-elo-dimensoes.svg#abertura"},
+    {"parametro": "Nº mín. de elos no CP — 5,5 mm / > 5,5 e < 20 mm / ≥ 20 mm", "valor": "9 / 7 / 3", "item": "Tabela 2", "cota": "esquemas/corrente-elo-dimensoes.svg#cp"},
+    {"parametro": "Pré-carga para medir L", "valor": "≤ 10 % da carga de prova", "item": "7.3.2.2"},
+    {"parametro": "Alongamento total mín.", "valor": "20 %", "item": "7.3.3.5"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  },
+  {
+   "titulo": "Acabamento, marcação e dobramento da solda (suplementar)",
+   "item": "9, 12, 15, S1, S2",
+   "texto": "Sem descontinuidade que impeça suportar a WLL; revestimento de identificação ou anticorrosivo à escolha do fabricante, mas sem pintura na inspeção se pedido. Elos não podem ter marca rebaixada (só em relevo), com a identificação do grau repetida ao longo da corrente. Suplementar S1/S2: dobramento do elo na solda num bloco em V a 90° com bigorna de Ø ≈ 2 × d, aplicando força sem choque no centro do elo; após o ensaio, sem trincas na solda ou perto dela.",
+   "valores": [
+    {"parametro": "Intervalo máx. de marcação", "valor": "0,9 m [3 ft]", "item": "15.2"},
+    {"parametro": "Marcação do grau 100", "valor": "10, 100 ou V (ou combinação)", "item": "15.4"},
+    {"parametro": "Dobramento — ângulo do bloco V / Ø da bigorna", "valor": "90° / ≈ 2 × Ø do elo", "item": "S2.1", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Dobramento — deformação imposta", "valor": "0,8 × Ø do elo", "item": "S2.2", "cota": "esquemas/corrente-elo-dimensoes.svg#d"},
+    {"parametro": "Amostras — ≤ 16 mm / ≥ 20 mm", "valor": "2 / 1 por lote", "item": "S2.3", "cota": "esquemas/corrente-elo-dimensoes.svg#d"}
+   ],
+   "figuras": ["esquemas/corrente-elo-dimensoes.svg"]
+  }
+ ]
+}

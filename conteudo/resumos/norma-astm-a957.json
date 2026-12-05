@@ -1,0 +1,48 @@
+{
+ "id": "ASTM-A957",
+ "titulo": "ASTM A957 (96) — Requisitos comuns para peças de aço e ligas fundidas por cera perdida (microfusão), para uso industrial geral",
+ "secoes": [
+  {
+   "titulo": "Escopo, definições e fusão",
+   "item": "1, 3, 4",
+   "texto": "Requisitos obrigatórios para peças fundidas por microfusão (cera perdida) que devam atender às normas de material A27, A148, A297, A447, A494, A560, A732, A743, A744, A747, A890 e A915; em conflito prevalece esta. Microfusão: molde cerâmico formado em volta de um modelo descartável (cera, plástico), removido antes do vazamento. Corrida-mãe (master heat): metal elaborado de uma vez num forno ou vaso de refino; subcorrida: parte da corrida-mãe refundida sem novo refino para vazar peças. Corridas-mãe em forno elétrico, com ou sem AOD, VOD, VIM etc., usadas direto ou transformadas em lingote, barra ou granalha; subcorridas em forno de indução (com ou sem vácuo/gás inerte). Retornos (canais, massalotes, peças refugadas) só podem ser refundidos em corrida-mãe. Amostras vazadas da corrida-mãe (vazamento direto) ou de uma subcorrida da mesma corrida-mãe feita com a mesma prática; CPs da peça, de cupom integral ou de molde separado.",
+   "valores": [],
+   "figuras": ["esquemas/fundido-superficie-defeitos.svg"]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "5, Tabela 1",
+   "texto": "Análise pela A751 dos elementos exigidos pela norma do grau; análise de produto pelo comprador em material representativo de cada corrida-mãe, subcorrida, lote ou peça. Para aços carbono e baixa liga vale a tolerância da Tabela 1 (que não serve de critério para a análise de corrida do fabricante); para as demais ligas considera-se a reprodutibilidade R2 da E353 ou E354. Elementos não especificados só pelo suplementar S13. Proibido substituir o grau pedido. Tolerância da Tabela 1 calculada por fórmula até certo teor e constante acima (ex.: Mn máx. 0,70 % → 0,08 × 0,70 + 0,01 = 0,066 → produto até 0,766 %).",
+   "valores": [
+    {"parametro": "Profundidade mín. dos cavacos de amostragem / amostra de C", "valor": "1,6 mm [1/16 in] abaixo da superfície fundida", "item": "5.2, 5.3", "cota": "esquemas/fundido-superficie-defeitos.svg#pite-profundidade", "nota": "Desenho usado só para indicar profundidade a partir da superfície fundida."},
+    {"parametro": "Tolerância — C até 0,65 % / acima", "valor": "0,03 × C + 0,02 / 0,04 %", "item": "Tabela 1"},
+    {"parametro": "Tolerância — Mn até 1 % / acima", "valor": "0,08 × Mn + 0,01 / 0,09 %", "item": "Tabela 1"},
+    {"parametro": "Tolerância — Ni até 2 % / acima; Cr até 2 % / acima", "valor": "0,10 × Ni + 0,03 / 0,25 %; 0,07 × Cr + 0,04 / 0,18 %", "item": "Tabela 1"},
+    {"parametro": "Tolerância — P / S", "valor": "0,13 × P + 0,005 / 0,36 × S + 0,001", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/fundido-superficie-defeitos.svg"]
+  },
+  {
+   "titulo": "Tração, acabamento, reparo",
+   "item": "6 a 9",
+   "texto": "Tração só quando a norma do produto exigir. Cupons tirados da peça, fundidos junto (integrais) ou em moldes separados do mesmo tipo e material (Figs. 1 a 4), tratados nos fornos de produção com o mesmo ciclo das peças; CP fundido no formato ou usinado conforme A370 ou barra ICI. CP com usinagem defeituosa pode ser trocado por outro da mesma corrida-mãe. Dimensões pelo desenho do comprador (ou pelo modelo/matriz fornecidos por ele). Superfície sem cerâmica aderida, carepa, trincas e rechupes a quente no exame visual; descontinuidades inaceitáveis removidas e a cavidade reexaminada. Reparo por solda conforme a norma do material, com procedimento e soldadores pela A488.",
+   "valores": [
+    {"parametro": "Cupom fundido no formato (Fig. 4)", "valor": "só ligas austeníticas com seção < 2½ in", "item": "6.2", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Arredondamento dos resultados de tração", "valor": "5 MPa [500 psi] para resistências; 1 % para alongamento e estricção", "item": "6.6"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S1 a S20",
+   "texto": "S1 partículas magnéticas (E709; aceitação por acordo, podendo usar A903); S2 radiografia (E94; padrões E186, E192, E280 ou E446); S3 líquido penetrante (E165); S4 ultrassom (A609); S5 exame da cavidade preparada para solda; S6 certificado; S7 aprovação prévia de reparo maior; S8 marcação; S9 Charpy V (três CPs tipo A; energia, expansão lateral ou % de fratura dúctil acordados; média ≥ mínimo, só um abaixo e nenhum abaixo do mínimo individual); S10 dureza; S11 faixa de ferrita pela química (A800); S12 relatório; S13 elementos não especificados; S14 tração tirada da peça; S15 cupons alternativos; S16 mapas de reparo maior; S17/S18 maior frequência de análise e tração; S19 descarbonetação (ARP 1341); S20 limpeza metalúrgica (inclusões e porosidade após polimento).",
+   "valores": [
+    {"parametro": "S5 — contração interna aceita (E125 tipo II)", "valor": "grau 2 em seções até 50,8 mm [2 in]; grau 3 acima", "item": "S5.1", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "S11 — largura mín. da faixa de ferrita (se mín. e máx.)", "valor": "10 %", "item": "S11.2"},
+    {"parametro": "S16 — reparo maior", "valor": "vazamento no hidrostático, ou cavidade > 20 % da parede ou > 25 mm (o menor), ou área > 65 cm²", "item": "S16.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "S19 — exemplo de critério de descarbonetação", "valor": "descarbonetação total zero e parcial ≤ 0,020 in", "item": "S19.2", "cota": "esquemas/arame-mola-ensaios.svg#descarbonetacao"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg", "esquemas/arame-mola-ensaios.svg"]
+  }
+ ]
+}

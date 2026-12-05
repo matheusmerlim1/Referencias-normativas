@@ -1,0 +1,67 @@
+{
+ "id": "ASTM-F821",
+ "titulo": "ASTM F821 (95) — Portas e batentes internos de aço para navios",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e tipos",
+   "item": "1, 3, 4, 5",
+   "texto": "Portas e batentes internos de aço, ocos, com isolamento acústico ou contra fogo, para camarotes, sanitários, corredores e áreas protegidas, inclusive em navios certificados pela Guarda Costeira dos EUA. Classe da porta = classe da antepara: A-0, A (A-15/30/60), B e C. Tipo I padrão (5 larguras), tipo II especial, tipos III e IV duplas. Mão da porta vista do lado de fora (lado da chave): direita/esquerda normal (abre afastando-se de quem abre) ou com chanfro reverso (abre na direção de quem abre). No pedido: classe, tipo, mão, largura livre, altura de soleira, opcionais (grelha, veneziana, visor, passagem de mangueira), ferragens (sem chave-mestra salvo pedido), cor; senão, só primer do fabricante.",
+   "valores": [
+    {"parametro": "Larguras livres do tipo I (tamanhos 1 a 5)", "valor": "559 / 610 / 660 / 762 / 914 mm [22 a 36 in]", "item": "4.2.1", "cota": "esquemas/porta-naval-interna-aco.svg#largura-livre"},
+    {"parametro": "Largura da folha × largura livre", "valor": "≈ 25 mm maior", "item": "4.2.1, Nota 1", "cota": "esquemas/porta-naval-interna-aco.svg#largura-livre"},
+    {"parametro": "Alturas de soleira", "valor": "0, 38 ou 152 mm [0, 1½, 6 in]", "item": "5.1.7", "cota": "esquemas/porta-naval-interna-aco.svg#soleira"}
+   ],
+   "figuras": ["esquemas/porta-naval-interna-aco.svg"]
+  },
+  {
+   "titulo": "Construção por classe",
+   "item": "6.2 a 6.6, Tabelas 1 a 6",
+   "texto": "Chapa laminada a frio comercial (A366). A-0: porta oca com chapas de face 16 USSG (ou 35 mm com 18 USSG se passar no ensaio de fogo), batente 16 USSG montado de modo que a chama atravesse pelo menos duas espessuras, autofechante (salvo portas normalmente trancadas), isolamento fibroso incombustível da lista da USCG. A: igual, mas preenchida até metade da espessura com isolamento estrutural aprovado para A-60. B e C: porta de 35 mm com faces 18 USSG, isolamento acústico; C admite alumínio e vidro de segurança à vontade, e olhal de cadeado para armários da tripulação. Visor, painel de fuga e passagem de mangueira (no canto inferior do lado oposto às dobradiças, com tampa articulada, para fechar a porta sobre a mangueira) são opcionais.",
+   "valores": [
+    {"parametro": "Espessura — A-0 e A / B e C", "valor": "45 mm [1¾ in] (ou 35 mm) / 35 mm [1⅜ in]", "item": "6.3.1, 6.5.1, 6.6.1", "cota": "esquemas/porta-naval-interna-aco.svg#espessura", "nota": "A extração mostra 1\" in para 1⅜ in (35 mm)."},
+    {"parametro": "Chapa de face — 16 / 18 USSG", "valor": "1,5 mm / 1,2 mm", "item": "6.3.1, 6.5.1", "cota": "esquemas/porta-naval-interna-aco.svg#espessura"},
+    {"parametro": "Batente — canal aberto / tubular", "valor": "≥ 1,5 mm (16 USSG) / ≥ 1,2 mm (18 USSG)", "item": "6.3.3, 6.5.3", "cota": "esquemas/porta-naval-interna-aco.svg#batente"},
+    {"parametro": "Curso mín. da lingueta — A-0 e A / B e C", "valor": "19 mm (nunca < 13 mm) / 10 mm", "item": "6.3.2, 6.5.2, 6.6.2", "cota": "esquemas/porta-naval-interna-aco.svg#lingueta"},
+    {"parametro": "Encosto do batente (laterais e topo)", "valor": "≥ 13 mm", "item": "6.3.4, 6.5.4", "cota": "esquemas/porta-naval-interna-aco.svg#batente"},
+    {"parametro": "Autofechamento contra banda (list)", "valor": "3½°", "item": "6.3.6"},
+    {"parametro": "Altura livre do convés estrutural / do piso acabado", "valor": "1994 mm / ≈ 1981 mm", "item": "Tabelas 1, 3, 5", "cota": "esquemas/porta-naval-interna-aco.svg#altura-livre"},
+    {"parametro": "Eixo do visor / interruptor / maçaneta (do convés estrutural)", "valor": "1626 / 1219 / 965 mm", "item": "Tabela 1", "cota": "esquemas/porta-naval-interna-aco.svg#macaneta"},
+    {"parametro": "Eixo do olhal de cadeado (classe C)", "valor": "1168 mm", "item": "Tabela 5", "cota": "esquemas/porta-naval-interna-aco.svg#cadeado"},
+    {"parametro": "Corte inferior máx. — A-0 e A / B e C", "valor": "13 mm / 25 mm acima do piso acabado (B e C em corredores ou com proteção contra ratos: 13 mm)", "item": "Tabelas 2, 4, 6", "cota": "esquemas/porta-naval-interna-aco.svg#corte-inferior"},
+    {"parametro": "Braçola máx. sob a soleira", "valor": "127 mm [5 in]", "item": "Tabelas 2, 4, 6", "cota": "esquemas/porta-naval-interna-aco.svg#bracola"},
+    {"parametro": "Visor A-0/A — vidro aramado", "valor": "≤ 645 cm² [100 in²]", "item": "6.3.8.1", "cota": "esquemas/porta-naval-interna-aco.svg#visor"},
+    {"parametro": "Painel de fuga mín.", "valor": "406 × 483 mm [16 × 19 in]", "item": "6.3.8.2, 6.5.7.3", "cota": "esquemas/porta-naval-interna-aco.svg#painel-fuga"},
+    {"parametro": "Passagem de mangueira", "valor": "≈ 200 × 200 mm", "item": "6.3.8.3", "cota": "esquemas/porta-naval-interna-aco.svg#mangueira"},
+    {"parametro": "Classe B — veneziana + corte inferior, área líquida máx.", "valor": "0,05 m² [78 in²]", "item": "6.5.7.2"}
+   ],
+   "figuras": ["esquemas/porta-naval-interna-aco.svg"]
+  },
+  {
+   "titulo": "Requisitos comuns: ferragens, vidro, soldagem, acabamento",
+   "item": "6.7, 9",
+   "texto": "Portas e batentes no esquadro e paralelos à linha de base do navio. Soleira ou capa de soleira de inox série 300. Vidro com espessura mínima; aramado conforme E163. Reforço onde se fixam fechadores, ganchos de retenção e batedores. Dobradiças de inox 300 com pino de inox (latão/bronze onde o fogo permitir), tipo de encaixe com mancal de náilon 6/6 nas classes A. Fechaduras navais pesadas, maçaneta com chave, mecanismo de inox 300. Construção soldada (pontos ou cordões equivalentes). Portas abrem para o compartimento servido e, em espaços públicos e saídas, no sentido da fuga; portas decorativas adicionais incombustíveis sem atrapalhar as obrigatórias. Aço não inox limpo e com primer; rebarbas e cantos vivos removidos.",
+   "valores": [
+    {"parametro": "Vidro — espessura mín.", "valor": "6 mm [¼ in]", "item": "6.7.3", "cota": "esquemas/porta-naval-interna-aco.svg#visor"},
+    {"parametro": "Portas duplas — folga máx. (independentes) / mata-junta (dependentes)", "valor": "3 mm / 13 mm", "item": "6.7.5", "cota": "esquemas/porta-naval-interna-aco.svg#folga-dupla"},
+    {"parametro": "Dobradiça — altura A-0/A; folha / altura B e C", "valor": "102 mm com folha de 3 mm / ≥ 89 mm", "item": "6.7.7", "cota": "esquemas/porta-naval-interna-aco.svg#dobradica"},
+    {"parametro": "Nº de dobradiças", "valor": "A-0 e A: 3 igualmente espaçadas; B e C: ≥ 2", "item": "6.7.7.1"},
+    {"parametro": "Passo dos pontos de solda", "valor": "76 mm [3 in] entre centros", "item": "6.7.9", "cota": "esquemas/porta-naval-interna-aco.svg#espessura"}
+   ],
+   "figuras": ["esquemas/porta-naval-interna-aco.svg"]
+  },
+  {
+   "titulo": "Ensaio de fogo (construção diferente da padrão)",
+   "item": "10",
+   "texto": "A certificação do fabricante de que segue esta norma vale como prova de desempenho ao fogo. Construção diferente é aceita se passar no ensaio de portas E152 com os critérios abaixo (A-0 e A): conjunto fica no vão 60 min, sem aberturas; nada de chama na face não exposta nos primeiros 30 min; depois, pequenas chamas intermitentes nas bordas, e chama leve nos 15 min finais só perto das bordas e do visor. Não se exigem temperatura da face fria nem jato de mangueira. Classe B dispensa ensaio de fogo nesta norma.",
+   "valores": [
+    {"parametro": "A-0/A alternativa — espessura e face mín.", "valor": "35 mm e 1,2 mm (18 USSG)", "item": "10.1.1", "cota": "esquemas/porta-naval-interna-aco.svg#espessura"},
+    {"parametro": "Duração do ensaio", "valor": "60 min (E152)", "item": "10.1.1.1"},
+    {"parametro": "Afastamento máx. — porta única no trinco / par sem mata-junta / par com mata-junta", "valor": "13 mm / 10 mm (com a folga inicial) / 19 mm ou o curso da lingueta", "item": "10.1.1.3 a 10.1.1.5", "cota": "esquemas/porta-naval-interna-aco.svg#folga-dupla"},
+    {"parametro": "Deslocamento perpendicular máx.", "valor": "1 × espessura da porta (cantos inferiores de porta que abre para fora do fogo: 1,5 ×)", "item": "10.1.1.2, 10.1.1.6", "cota": "esquemas/porta-naval-interna-aco.svg#espessura"},
+    {"parametro": "Chamas intermitentes após 30 min", "valor": "≈ 152 mm de comprimento, em períodos ≤ 5 min, nas bordas", "item": "10.1.1.9", "cota": "esquemas/porta-naval-ensaio-fogo.svg#folga-lateral"},
+    {"parametro": "Chama leve nos 15 min finais — faixa permitida", "valor": "até 38 mm da borda vertical e 76 mm do topo da porta e do visor", "item": "10.1.1.10", "cota": "esquemas/porta-naval-ensaio-fogo.svg#folga-lateral"}
+   ],
+   "figuras": ["esquemas/porta-naval-interna-aco.svg", "esquemas/porta-naval-ensaio-fogo.svg"]
+  }
+ ]
+}

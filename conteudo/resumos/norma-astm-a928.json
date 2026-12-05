@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-A928",
+ "titulo": "ASTM A928/A928M (98) — Tubo de aço inoxidável duplex (ferrítico-austenítico) soldado por fusão elétrica com metal de adição",
+ "secoes": [
+  {
+   "titulo": "Escopo, classes e materiais",
+   "item": "1, 4 a 6, Tabela 1",
+   "texto": "Tubo soldado por fusão elétrica com adição de metal, de chapa duplex da A240, para serviço corrosivo. Nove graus duplex (UNS S31200, S31260, S31500, S31803, S32304, S32550, S32900, S32950, S32750 e afins — ver Tabela 1); a escolha do grau e do tratamento cabe ao comprador. Requisitos gerais da A530. Cinco classes: 1 = solda dos dois lados com adição em todos os passes e radiografia total; 2 = idem sem radiografia; 3 = solda de um lado só com adição em todos os passes e radiografia total; 4 = como a 3, mas o passe exposto ao interior pode ser sem adição; 5 = solda dos dois lados com radiografia por amostragem (spot). Química da chapa pela A240 (análise do fabricante da chapa); metal de adição pela especificação AWS correspondente ou igual à chapa — pode ser mais ligado por corrosão.",
+   "valores": [],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Soldagem e tratamento térmico",
+   "item": "5.2, 5.3, Tabela 2",
+   "texto": "Juntas de penetração total, soldadas dos dois lados ou de um lado só, por processos de fusão da ASME IX (sem diferença de qualidade exigida entre os dois tipos). Anel ou mata-junta só do mesmo P-Number da chapa e removido totalmente antes da radiografia; mata-junta que fica no lugar é proibido. Procedimentos e soldadores qualificados pela ASME IX. Reforço uniforme e liso, fundido à chapa, podendo ser removido; concavidade só se a espessura da solda não ficar abaixo da chapa adjacente. Defeitos de solda removidos até o metal são e ressoldados, com o mesmo tratamento e exames da solda original. Tratamento térmico após a soldagem conforme a Tabela 2 (solubilização + resfriamento rápido), salvo pedido de tubo sem tratamento (marcado com sufixo próprio).",
+   "valores": [
+    {"parametro": "Reforço máx. da solda (cada lado)", "valor": "3 mm [⅛ in]", "item": "5.2.3", "cota": "esquemas/tubo-costura-dimensoes.svg#reforco"},
+    {"parametro": "Solubilização — S31803 / S31200", "valor": "1020–1100 °C [1870–2010 °F] / 1050–1100 °C [1920–2010 °F]; resfriamento rápido", "item": "Tabela 2", "nota": "Cópia OCR — conferir os valores da Tabela 2."},
+    {"parametro": "Solubilização — S32304 / S32900", "valor": "925–1050 °C / 925–955 °C [1700–1750 °F]", "item": "Tabela 2", "nota": "Cópia OCR — conferir."},
+    {"parametro": "Solubilização — S32750", "valor": "1100–1140 °C [2010–2085 °F]", "item": "Tabela 2", "nota": "Cópia OCR — conferir."},
+    {"parametro": "Solubilização — S32550", "valor": "≥ 1040 °C [1900 °F]", "item": "Tabela 2", "nota": "Cópia OCR — conferir."}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Ensaios mecânicos, lote e análise",
+   "item": "8, 9, 11, 13, 14",
+   "texto": "Análise de produto, a pedido do inspetor, de uma chapa por corrida ou de metal-base e solda de dois tubos por lote; fora do requisito → análise de cada tubo da corrida/lote, aceitando os conformes. A chapa atende à tração da A240; o fabricante do tubo qualifica a junta soldada por tração transversal (CP da ASME IX, QW-150/QW-462). Dobramento guiado transversal: um de face e um de raiz (ou laterais em paredes grossas), sem trinca ou defeito na solda ou na ligação; trincas nas bordas do CP não contam se pequenas. CPs da ponta do tubo pronto (ou de chapa de teste soldada como prolongamento da costura), endireitados a frio, cortados só após o tratamento final. Uma tração e um par de dobramentos por lote.",
+   "valores": [
+    {"parametro": "Lote (mesma bitola, parede e corrida)", "valor": "nº máx. de comprimentos por faixa de NPS; NPS 8 e maiores: 100 ou fração", "item": "8.1", "nota": "Cópia OCR — faixas menores ilegíveis; conferir a tabela na norma."},
+    {"parametro": "Tração transversal da solda", "valor": "≥ resistência mínima especificada da chapa", "item": "9.2"},
+    {"parametro": "Dobramento lateral opcional / obrigatório", "valor": "parede > 9,5 mm e < 19 mm / ≥ 19 mm", "item": "11.2", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"},
+    {"parametro": "Defeito máx. após dobramento", "valor": "3 mm [⅛ in] em qualquer direção; trincas de borda < 6,5 mm desconsideradas", "item": "11.3", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"},
+    {"parametro": "CP de tração reduzido", "valor": "admitido para tubos de Ø > 76 mm [3 in]", "item": "13.3.1", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
+    {"parametro": "Espessura > 32 mm — CPs múltiplos", "valor": "centros a ≤ 25 mm entre si e ≤ 16 mm da superfície", "item": "13.3.2.2", "cota": "esquemas/tubo-costura-dimensoes.svg#e", "nota": "Cópia OCR (\"1 in. (32 mm)\") — conferir a espessura-limite."}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg", "esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Dimensões, acabamento e reparo",
+   "item": "10, 12",
+   "texto": "Tubo de parede fina: a tolerância de Ø da A530 vale para a média das leituras extremas numa seção; a ovalização pode chegar ao dobro da tolerância de Ø. Lascas podem ser usinadas ou esmerilhadas por dentro ou por fora sem ficar abaixo da espessura mínima, com nova inspeção visual. Defeitos que violem a espessura mínima podem ser reparados por solda qualificada (ASME IX), com novo tratamento térmico se exigido; reparo mais profundo que um terço da parede exige novo teste de pressão; reparos inspecionados por END. Tubo sem carepa nem partículas de ferro; decapagem não obrigatória em recozimento brilhante; passivação se pedida.",
+   "valores": [
+    {"parametro": "Tubo de parede fina (definição)", "valor": "espessura ≤ 3 % do Ø externo", "item": "10.1", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Ovalização máx. (parede fina)", "valor": "2 × tolerância de Ø da A530", "item": "10.2", "cota": "esquemas/tubo-costura-dimensoes.svg#ovalizacao"},
+    {"parametro": "Reparo que exige novo teste de pressão", "valor": "profundidade > ⅓ da espessura", "item": "12.3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  },
+  {
+   "titulo": "Teste de pressão, radiografia, marcação e suplementares",
+   "item": "14.3, 15 a 17, S1 a S4",
+   "texto": "Cada tubo passa por hidrostático (A530) ou, com aprovação do comprador e parede fina, por ensaio eletromagnético (correntes parasitas, E426) — no tubo todo até NPS 4, ou só na solda acima disso. Por acordo, o hidrostático pode ser feito na instalação (nunca abaixo da pressão de projeto do sistema), marcando-se \"NH\". Radiografia total nas classes 1, 3 e 4 (ASME VIII-1 UW-51) e por amostragem na classe 5 (UW-52); pode ser feita antes do tratamento térmico. Soldas circunferenciais por acordo, com a mesma qualidade das longitudinais. Marcação com a chapa (Tabela 1), classe e sufixos. Suplementares: S1 análise de cada tubo; S2 tração e dobramento em cada tubo; S3 líquido penetrante em todas as soldas; S4 controle de ferrita no metal depositado.",
+   "valores": [
+    {"parametro": "Espessura máx. para trocar o hidrostático por ensaio elétrico", "valor": "4,2 mm [0,165 in]", "item": "14.3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
+    {"parametro": "Radiografia por amostragem (classe 5)", "valor": "≥ 300 mm de filme a cada 15 m de solda", "item": "15.2", "cota": "esquemas/tubo-costura-dimensoes.svg#L"}
+   ],
+   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+  }
+ ]
+}

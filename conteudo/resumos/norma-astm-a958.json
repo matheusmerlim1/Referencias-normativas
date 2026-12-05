@@ -1,0 +1,47 @@
+{
+ "id": "ASTM-A958",
+ "titulo": "ASTM A958 (96 ε1) — Fundidos de aço carbono e liga com requisitos de tração e química similar aos graus laminados padrão",
+ "secoes": [
+  {
+   "titulo": "Escopo, tratamento térmico e composição",
+   "item": "1, 3, 5, 6, Tabela 1",
+   "texto": "Peças fundidas de aço carbono e baixa liga com química dos graus laminados (SC 1020 a SC 8630, iguais aos da A915), mas com classes de tração definidas (Tabelas 2 e 3). Requisitos gerais e tolerâncias de análise de produto da A781 (prevalece esta norma). Tratamento obrigatório: recozimento pleno, normalização (com ou sem revenimento) ou têmpera e revenimento, à escolha do fabricante salvo pedido, depois de esfriar abaixo da faixa de transformação, com pirômetro registrador.",
+   "valores": [
+    {"parametro": "SC 1020 / 1030 / 1045 — C", "valor": "0,18–0,23 / 0,28–0,34 / 0,43–0,50 %", "item": "Tabela 1"},
+    {"parametro": "SC 4140 — C / Mn / Cr / Mo", "valor": "0,38–0,43 / 0,70–1,10 / 0,80–1,10 / 0,15–0,25 %", "item": "Tabela 1"},
+    {"parametro": "SC 4340 — C / Ni / Cr / Mo", "valor": "0,38–0,43 / 1,65–2,00 / 0,70–0,90 / 0,20–0,30 %", "item": "Tabela 1"},
+    {"parametro": "SC 8620 a 8630 — Ni / Cr / Mo", "valor": "0,40–0,70 / 0,40–0,60 / 0,15–0,25 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx. — carbono; ligados", "valor": "0,040 / 0,040 %; 0,035 / 0,040 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Classes de tração e adequação dos graus",
+   "item": "7, Tabelas 2 e 3",
+   "texto": "Uma tração por corrida, CP usinado conforme a A370; resultados arredondados (5 MPa; 1 %). A Tabela 3 indica quais graus alcançam cada classe com algum dos tratamentos; graus ligados em classes baixas tendem a passar muito do mínimo (difícil obter dureza baixa). Classe = resistência/escoamento em ksi.",
+   "valores": [
+    {"parametro": "65/35 — resistência / escoamento / along. / estricção", "valor": "450 / 240 MPa / 24 % / 35 %", "item": "Tabela 2"},
+    {"parametro": "70/36", "valor": "485 / 250 MPa / 22 % / 30 %", "item": "Tabela 2"},
+    {"parametro": "80/50", "valor": "550 / 345 MPa / 22 % / 35 %", "item": "Tabela 2"},
+    {"parametro": "90/60", "valor": "620 / 415 MPa / 18 % / 35 %", "item": "Tabela 2"},
+    {"parametro": "105/85", "valor": "725 / 585 MPa / 17 % / 35 %", "item": "Tabela 2"},
+    {"parametro": "130/115", "valor": "895 / 795 MPa / 11 % / 25 %", "item": "Tabela 2"},
+    {"parametro": "150/135", "valor": "1035 / 930 MPa / 7 % / 18 %", "item": "Tabela 2"},
+    {"parametro": "210/180", "valor": "1450 / 1240 MPa / 4 % / 8 %", "item": "Tabela 2"},
+    {"parametro": "Base do alongamento", "valor": "50 mm [2 in]", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Adequação (exemplos)", "valor": "SC 1020: só 65/35 e 70/36; SC 4340: de 65/35 até 210/180", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Reparo, cupons e suplementares",
+   "item": "8, 9, S1 a S15",
+   "texto": "Reparos inspecionados com o mesmo padrão da peça (partículas magnéticas se S1; radiografia ou ultrassom se S2/S4, nos reparos grandes). Reparo grande exige alívio de tensões ou tratamento térmico. Barras de ensaio da mesma corrida, integrais ou em blocos separados (A781, Fig. 1), tratadas nos fornos de produção com o mesmo ciclo; se não forem na mesma carga, temperaturas próximas às das peças. CP pode ser cortado de peça tratada. Reensaios pela A370; peças podem ser re-tratadas e reensaiadas por completo. Suplementares da A781: partículas magnéticas, radiografia, ultrassom, exame do chanfro, certificado, aprovação de reparo maior, marcação, Charpy, dureza, relatório, elementos não especificados, tração da peça, cupons alternativos.",
+   "valores": [
+    {"parametro": "Reparo grande", "valor": "cavidade > 20 % da parede ou > 25 mm [1 in] (o menor), ou área > 65 cm² [10 in²]", "item": "8.1, 8.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "Barra tratada em outra carga — austenitização / revenimento", "valor": "dentro de 25 °F das peças / no máx. 25 °F acima e tempo ≤ o das peças (≈ 14 °C)", "item": "9.2.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg", "esquemas/fundido-bloco-y-quilha.svg"]
+  }
+ ]
+}

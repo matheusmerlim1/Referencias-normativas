@@ -1,0 +1,65 @@
+{
+ "id": "ASTM-A924",
+ "titulo": "ASTM A924/A924M (99) — Requisitos gerais para chapa fina de aço com revestimento metálico por imersão a quente",
+ "secoes": [
+  {
+   "titulo": "Escopo e produtos cobertos",
+   "item": "1, 5",
+   "texto": "Requisitos gerais (valem salvo disposição contrária da norma de produto, que prevalece) para chapa fina em bobina ou cortada, revestida em linha contínua por imersão a quente, para resistência à corrosão. Qualidades: aço comercial CS tipos A, B e C, de conformação FS, estampagem DS, estampagem profunda DDS e extraprofunda EDDS, alta temperatura HTS, estrutural SS e alta resistência baixa liga HSLAS. Revestimentos: zinco ou zinco-ferro (A653), zinco-5 % alumínio (A875), 55 % alumínio-zinco (A792), alumínio (A463) e terne chumbo-estanho (A308); também A755 (pré-pintada) e A929 (tubo corrugado). Massa de revestimento sempre como total das duas faces (exceto revestimento diferencial). Espessura especificada com três casas em polegada (ou 0,01 mm) e inclui aço-base + revestimento. Arredondamento pela E29 (resistências em MPa ao múltiplo de 5). Análise de corrida de C, Mn, P, S e elementos especificados; análise de produto pelo comprador em furações de áreas sem revestimento (≥ 3 peças, ou 6 se mais de um amarrado/bobina), não aplicável a aços efervescentes ou capeados nem a P e S em aços não acalmados.",
+   "valores": [
+    {"parametro": "Tolerância de análise de produto — C até 0,15 % (abaixo / acima)", "valor": "0,02 / 0,03 %", "item": "Tabela 1"},
+    {"parametro": "Mn até 0,60 / > 0,60–1,15 / > 1,15–1,65 %", "valor": "± 0,03 / ± 0,04 / ± 0,05 %", "item": "Tabela 1"},
+    {"parametro": "P / S (acima)", "valor": "0,01 % cada", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Ensaios mecânicos e do revestimento",
+   "item": "6, 7, 9",
+   "texto": "CPs do produto revestido pronto. Tração longitudinal, a meio caminho entre centro e borda, CP tipo chapa fina da A370; tensões calculadas pela espessura do aço-base medida numa ponta decapada. Massa de revestimento pelo método pesa-decapa-pesa (A90, A309, A428) ou fluorescência de raios X (A754), fora de linha nos mesmos pontos ou em linha com ao menos cinco travessias completas por bobina. \"Três pontos\" = média de borda, centro e borda; \"ponto único\" = o menor resultado. Revestimento diferencial: cada face com metade da designação. Frequência de ensaios suficiente para garantir o lote. Reensaio se o resultado ficou perto do limite (variabilidade do método): dois CPs adicionais ao acaso, ambos conformes aceitam o lote; senão descartar o trecho e ensaiar o material adjacente.",
+   "valores": [
+    {"parametro": "Amostra para massa de revestimento (largura > 450 mm)", "valor": "peça de ≈ 300 mm de comprimento × largura total; 3 CPs (centro e bordas)", "item": "7.2.1.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#faixa-amostrada"},
+    {"parametro": "Distância mín. do CP à borda", "valor": "50 mm [2 in]", "item": "7.2.1.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#borda"},
+    {"parametro": "Área mín. do CP de massa", "valor": "3200 mm² [5 in²]", "item": "7.2.1.2", "cota": "esquemas/revestimento-massa-corpo-prova.svg#lado"},
+    {"parametro": "Largura até a qual basta 1 CP", "valor": "≤ 450 mm [18 in]", "item": "7.2.1.3", "cota": "esquemas/revestimento-massa-corpo-prova.svg#largura"},
+    {"parametro": "CP de dobramento do revestimento", "valor": "50 a 100 mm de largura, a ≥ 50 mm das bordas", "item": "7.3.1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#borda"},
+    {"parametro": "Faixa de reensaio por variabilidade", "valor": "resistência ± 15 MPa; escoamento ± 5 MPa; alongamento ± 2 %; revestimento ± 15 g/m² [0,05 oz/ft²]", "item": "9.2.2"},
+    {"parametro": "Medidor magnético de espessura do revestimento (apêndice)", "valor": "precisão ≈ ± 15 % (E376); aceita, mas rejeição só pela massa", "item": "X1.5", "nota": "Sinal ± perdido na extração (\"615 %\")."}
+   ],
+   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais",
+   "item": "8, Tabelas 2 a 14",
+   "texto": "Espessura total (aço + revestimento) medida a ≥ 10 mm da borda (Tabela 2) ou a ≥ 25 mm (Tabela 3, mais apertada), com micrômetro de pontas planas (sem pontas cônicas). Tolerância total = 2 × valor tabelado, mesmo se dividida desigualmente. Largura e comprimento só para mais. Camber = maior desvio de uma borda lateral em relação a uma régua, no lado côncavo. Fora de esquadro = maior desvio da borda transversal em relação a uma perpendicular à lateral (ou metade da diferença das diagonais). Planicidade = maior afastamento de uma superfície plana horizontal (não se aplica a SS e HSLAS). Tabelas próprias para larguras estreitas cortadas de bobina larga (50–300 mm).",
+   "valores": [
+    {"parametro": "Espessura (Tab. 2, ≥ 10 mm da borda, largura ≤ 1500 mm) — até 0,4 / > 1,0–1,5 / > 2,5–5,0 mm", "valor": "± 0,08 / ± 0,13 / ± 0,23 mm", "item": "Tabela 2", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Espessura (Tab. 3, ≥ 25 mm da borda, ≤ 1500 mm) — até 1,5 / > 1,5–2,0 / > 2,0–2,5 / > 2,5–5,0 mm", "valor": "± 0,05 / ± 0,08 / ± 0,15 / ± 0,18 mm", "item": "Tabela 3", "cota": "esquemas/chapa-tira-tolerancias.svg#ponto-borda"},
+    {"parametro": "Micrômetro — Ø mín. de bigorna e fuso / raio mín. da bigorna arredondada", "valor": "4,80 mm / 2,55 mm", "item": "Tabelas 2 e 3, nota 3"},
+    {"parametro": "Largura (só para mais) — > 300–600 / > 600–1200 / > 1200–1500 / > 1500–1800 mm", "valor": "3 / 5 / 6 / 8 mm", "item": "Tabela 4", "cota": "esquemas/chapa-tira-tolerancias.svg#largura"},
+    {"parametro": "Comprimento (só para mais) — > 300–1500 / > 1500–3000 / > 3000–6000 / > 6000 mm", "valor": "6 / 20 / 35 / 45 mm", "item": "Tabela 5", "cota": "esquemas/chapa-tira-tolerancias.svg#comprimento"},
+    {"parametro": "Camber — peça cortada até 1200 / 2400–3000 / 6000–9000 mm", "valor": "4 / 8 / 32 mm", "item": "Tabela 6", "cota": "esquemas/chapa-tira-tolerancias.svg#camber"},
+    {"parametro": "Camber em bobina", "valor": "25 mm em qualquer 6000 mm (estreitas: 5,0 mm em 2000 mm)", "item": "Tabela 6, nota; Tabela 14", "cota": "esquemas/chapa-tira-tolerancias.svg#camber"},
+    {"parametro": "Discos cortados, Ø (só para mais) — esp. até 1,5 mm: Ø ≤ 600 / > 600–1200 / > 1200 mm", "valor": "1,5 / 3,0 / 5,0 mm", "item": "Tabela 7", "cota": "esquemas/chapa-tira-tolerancias.svg#largura", "nota": "Na versão em polegadas o limite de espessura aparece como \"0.61\" — deve ser 0,061 in (erro de impressão)."},
+    {"parametro": "Fora de esquadro", "valor": "1,0 mm a cada 100 mm de largura ou fração", "item": "Tabela 8", "cota": "esquemas/chapa-tira-tolerancias.svg#esquadro"},
+    {"parametro": "Peças reesquadrejadas", "valor": "≤ 1,6 mm (até 1200 × 3000 mm); maiores ≤ 3,2 mm", "item": "Tabela 9", "cota": "esquemas/chapa-tira-tolerancias.svg#esquadro"},
+    {"parametro": "Planicidade — esp. ≤ 1,0 mm: largura 300–900 / 900–1500 / > 1500 mm", "valor": "10 / 15 / 20 mm", "item": "Tabela 10", "cota": "esquemas/chapa-tira-tolerancias.svg#planeza"},
+    {"parametro": "Planicidade — esp. > 1,0 mm: 300–900 / 900–1500 / 1500–1800 / > 1800 mm", "valor": "8 / 10 / 15 / 20 mm", "item": "Tabela 10", "cota": "esquemas/chapa-tira-tolerancias.svg#planeza"},
+    {"parametro": "Planicidade restrita — esp. > 0,8 mm, até 1200 × 3000 mm / maior", "valor": "5 / 8 mm", "item": "Tabela 11", "cota": "esquemas/chapa-tira-tolerancias.svg#planeza"},
+    {"parametro": "Largura estreita (cortada) — 50–100 / 100–200 / 200–300 mm", "valor": "± 0,3 / ± 0,4 / ± 0,8 mm", "item": "Tabela 12", "cota": "esquemas/chapa-tira-tolerancias.svg#largura"}
+   ],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Planicidade por I-units e % de inclinação (apêndice)",
+   "item": "X1, X2",
+   "texto": "Alternativas por acordo para chapas com ondas de borda ou centro. % de inclinação S = altura da onda H ÷ intervalo L × 100. I-unit = diferença de comprimento entre tiras cortadas longitudinalmente e a tira de referência, ÷ comprimento de referência × 10⁵; para ondas senoidais, I ≈ 24,7 S². Medição na mesa: altura com calibre escalonado sob a onda (ou régua leve sobre duas cristas em ondas de centro) e intervalo entre cristas com trena. Apêndice X1: aço efervescente ou capeado envelhece em estoque (marcas de escoamento e \"fluting\") — desempenar logo antes de conformar ou pedir DDS; bobina enrolada com Ø interno pequeno demais para a espessura pode trincar (coil break).",
+   "valores": [
+    {"parametro": "Relação I-unit × inclinação (onda senoidal)", "valor": "I = 24,7 S² (ex.: S = 1,5 % → I ≈ 55,5)", "item": "X2.1.4", "cota": "esquemas/chapa-fina-defeitos-forma.svg#onda-altura"},
+    {"parametro": "Faixa do ábaco de I-units — altura / intervalo", "valor": "até 10 mm (passos de 0,5 mm) / 250 a 1000 mm (passos de 25 mm)", "item": "X2.1.4.1", "cota": "esquemas/chapa-fina-defeitos-forma.svg#onda-ciclo"},
+    {"parametro": "Calibre escalonado", "valor": "incrementos de 1 ou 0,5 mm", "item": "X2.2.2", "cota": "esquemas/chapa-fina-defeitos-forma.svg#onda-altura"}
+   ],
+   "figuras": ["esquemas/chapa-fina-defeitos-forma.svg"]
+  }
+ ]
+}

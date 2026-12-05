@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" role="img" aria-label="Gongo de sinalização de navio: cilindro, suportes, badalo, ponto de golpe, marcação e ensaio acústico a distância de medição">
+<title>Gongo de sinalização de navio e ensaio acústico (esquema ilustrativo)</title>
+<style>
+  .inx{fill:#dfe6ec;stroke:#555;stroke-width:2}
+  .br{fill:#bbb;stroke:#555;stroke-width:1.5}
+  .hw{fill:#666;stroke:#333;stroke-width:1}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#999;stroke-width:1;stroke-dasharray:5 4}
+  .snd{fill:none;stroke:#c0392b;stroke-width:1.5;stroke-opacity:.6}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;fill:#333;stroke:#fff;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:16px;font-weight:bold}
+  .n{font-size:12.5px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="26">Gongo (cilindro de inox) — vista lateral</text>
+<!-- suporte do navio -->
+<rect class="br" x="60" y="60" width="300" height="14"/>
+<text class="n" x="66" y="54">suporte de fixação no navio</text>
+<rect class="br" x="196" y="74" width="28" height="40"/>
+<!-- suportes soldados ao cilindro -->
+<path class="br" d="M150,130 L270,130 L260,114 L160,114 Z"/>
+<!-- cilindro -->
+<rect class="inx" x="120" y="130" width="180" height="230" rx="8"/>
+<text class="n m" x="210" y="250">cilindro</text>
+<!-- badalo -->
+<line x1="210" y1="120" x2="210" y2="330" stroke="#333" stroke-width="3"/>
+<circle class="hw" cx="210" cy="330" r="16"/>
+<text class="n" x="226" y="374">massa do badalo</text>
+<line class="e" x1="210" y1="346" x2="210" y2="420"/>
+<text class="n" x="150" y="440">cordão de acionamento</text>
+<g id="cota-ponto-golpe" class="cota"><line class="d" x1="330" y1="330" x2="302" y2="330" marker-end="url(#a)"/><text x="336" y="334">ponto de golpe</text></g>
+<g id="cota-diametro" class="cota"><line class="e" x1="120" y1="360" x2="120" y2="395"/><line class="e" x1="300" y1="360" x2="300" y2="395"/><line class="d" x1="120" y1="388" x2="300" y2="388" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="210" y="408">Ø do cilindro</text></g>
+<g id="cota-altura" class="cota"><line class="e" x1="120" y1="130" x2="80" y2="130"/><line class="e" x1="120" y1="360" x2="80" y2="360"/><line class="d" x1="88" y1="130" x2="88" y2="360" marker-start="url(#a)" marker-end="url(#a)"/><text x="30" y="250">altura</text></g>
+<g id="cota-folga" class="cota"><line class="d" x1="226" y1="330" x2="300" y2="330"/><text x="240" y="316">folga</text></g>
+<g id="cota-letras" class="cota"><text x="226" y="180" class="n">ASTM F957</text><line class="d" x1="220" y1="168" x2="220" y2="182" marker-start="url(#a)" marker-end="url(#a)"/><text x="222" y="160" class="n">altura das letras</text></g>
+
+<!-- ensaio acústico -->
+<text class="t" x="480" y="26">Ensaio acústico</text>
+<circle cx="640" cy="260" r="180" fill="none" stroke="#999" stroke-dasharray="8 5"/>
+<rect class="inx" x="620" y="230" width="40" height="60" rx="4"/>
+<path class="snd" d="M670,240 Q690,260 670,280"/><path class="snd" d="M685,230 Q712,260 685,290"/><path class="snd" d="M700,220 Q735,260 700,300"/>
+<rect class="hw" x="770" y="250" width="22" height="16" rx="3"/>
+<text class="n" x="800" y="250">medidor de nível sonoro</text>
+<text class="n" x="800" y="266">(na altura do ponto de golpe)</text>
+<g id="cota-distancia-medicao" class="cota"><line class="d" x1="660" y1="276" x2="770" y2="276" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="715" y="296">distância de medição</text></g>
+<g id="cota-sem-reflexao" class="cota"><line class="d" x1="640" y1="260" x2="513" y2="133" marker-end="url(#a)"/><text x="470" y="110">raio sem superfície refletora</text><text x="470" y="126">(exceto o piso)</text></g>
+<line x1="460" y1="440" x2="820" y2="440" stroke="#555" stroke-width="2"/>
+<text class="n" x="760" y="456">piso</text>
+
+<text class="n" x="20" y="472">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

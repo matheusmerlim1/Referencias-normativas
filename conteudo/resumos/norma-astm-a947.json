@@ -1,0 +1,49 @@
+{
+ "id": "ASTM-A947",
+ "titulo": "ASTM A947M (95) — Chapa fina de aço inoxidável texturizada [métrica]",
+ "secoes": [
+  {
+   "titulo": "Escopo e identificação da textura",
+   "item": "1, 3, 5, 6, Tabela 6",
+   "texto": "Chapas inoxidáveis com textura (desenho tridimensional, qualquer que seja o processo), sobretudo para gabinetes, racks, caixas e prateleiras de equipamentos de telecomunicação e informática. Vale para qualquer inox plano de normas ISO, ASTM, CEN, DIN etc. O padrão deve ser repetível ao longo do tempo; o cliente fornece ou designa uma amostra de controle. A textura é identificada por um código de 7 campos: orientação (S = no sentido de laminação, A = a 45°, O = outra), aspecto (F = fino, C = grosso, conforme o nº de repetições), altura do relevo em mm, tamanho do motivo em mm (maior dimensão), tipo de motivo (0 redondo, 1 quadrado… 20 outros), nº de repetições numa área de referência e efeito no verso (1 = dupla face; 2 = face única sem marca visível a 1 m; 3 = sombras no verso aceitas; 4 = deformação mensurável no verso aceita). Exemplo de código: S-F-O, 6-1, 3-6-170-3.",
+   "valores": [
+    {"parametro": "Amostra de controle", "valor": "300 × 400 mm", "item": "6.2", "cota": "esquemas/chapa-piso-relevo.svg#comprimento"},
+    {"parametro": "Altura do relevo (campo 3 do código)", "valor": "em mm, informada no código", "item": "Tabela 6, nota 3", "cota": "esquemas/chapa-piso-relevo.svg#relevo"},
+    {"parametro": "Tamanho do motivo (campo 4)", "valor": "maior dimensão do motivo, em mm", "item": "Tabela 6, nota 4", "cota": "esquemas/chapa-piso-relevo.svg#figura-comprimento"},
+    {"parametro": "Área de contagem das repetições (campo 6)", "valor": "20 × 20 mm; > 100 repetições = fino (F), < 100 = grosso (C)", "item": "Tabela 6, notas 2 e 6", "cota": "esquemas/chapa-piso-relevo.svg#passo"},
+    {"parametro": "Textura dupla face (verso igual)", "valor": "em geral para espessura ≥ 2,5 mm", "item": "Tabela 6, nota 7", "cota": "esquemas/chapa-piso-relevo.svg#espessura"}
+   ],
+   "figuras": ["esquemas/chapa-piso-relevo.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais e medição",
+   "item": "9, 10, Tabelas 1 a 5",
+   "texto": "Valem as Tabelas 1 a 5 salvo indicação no pedido. Espessura inclui a textura e é medida a mais de 20 mm das bordas. Largura medida perpendicular ao eixo; comprimento ao longo de um lado. Planicidade (bolsões) com a chapa sobre superfície plana, lado côncavo para cima, expressa como desvio D ÷ comprimento ou largura. Esquadro pela diferença entre as diagonais AA e BB. Camber = maior desvio de uma borda lateral em relação a uma régua, no lado côncavo.",
+   "valores": [
+    {"parametro": "Espessura nominal preferida", "valor": "0,40 a 6,00 mm (largura 10 a 1600 mm)", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#espessura"},
+    {"parametro": "Tolerância de espessura — 0,4–0,5 / 0,7–1,1 / 1,5–2,5 / 4,5–6,0 mm", "valor": "± 0,04 / ± 0,06 / ± 0,10 / ± 0,15 mm", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#espessura"},
+    {"parametro": "Distância mín. da medição de espessura à borda", "valor": "> 20 mm", "item": "10.2", "cota": "esquemas/chapa-piso-relevo.svg#borda-medicao"},
+    {"parametro": "Largura — esp. 0,40–1,00 mm: largura ≤ 100 / 100–300 / 300–700 / 700–1600 mm", "valor": "0,5 / 0,8 / 1,0 / 1,5 mm", "item": "Tabela 2", "cota": "esquemas/chapa-piso-relevo.svg#largura"},
+    {"parametro": "Largura — esp. 1,75–3,00 mm", "valor": "1,0 / 1,5 / 1,5 / 2,0 mm", "item": "Tabela 2", "cota": "esquemas/chapa-piso-relevo.svg#largura"},
+    {"parametro": "Comprimento — até 2000 mm / acima", "valor": "5 mm / 0,0025 × comprimento", "item": "Tabela 3", "cota": "esquemas/chapa-piso-relevo.svg#comprimento"},
+    {"parametro": "Planicidade D/L e D/W — esp. 0,40–2,00 / 2,00–4,00 / 4,00–6,00 mm", "valor": "0,4 e 0,5 % / 0,3 e 0,4 % / 0,1 e 0,4 %", "item": "Tabela 4", "cota": "esquemas/chapa-piso-relevo.svg#planeza"},
+    {"parametro": "Diferença de diagonais AA − BB — comprimento ≤ 2000 / 3000–3500 / 5000–6000 mm", "valor": "6–7 / 7–8 / 12 mm (conforme largura ≤ 1000 ou até 1600 mm)", "item": "Tabela 5", "cota": "esquemas/chapa-tira-tolerancias.svg#esquadro"},
+    {"parametro": "Camber máx.", "valor": "0,2 % do comprimento nominal", "item": "9.7", "cota": "esquemas/chapa-piso-relevo.svg#camber"}
+   ],
+   "figuras": ["esquemas/chapa-piso-relevo.svg", "esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Química, propriedades opcionais, aparência e corrosão",
+   "item": "7, 8, 12, 13",
+   "texto": "Química de corrida informada e conforme a norma do tipo de aço escolhido (análise pela A751). A pedido, informam-se resistividade específica e superficial (B193, D257, a 20 °C), condutividade térmica e propriedades de tração (A370, ISO 6892 ou EN 10002-1) por lote. Requisitos gerais da A480 ou DIN 17441. Película protetora de PVC ou PE na face texturizada, se pedida, que resista a UV e calor e saia sem resíduo. Aparência comparada à amostra de controle a olho nu, a 1 m, sob luz do dia; em disputa, compara-se uma arte-mestre ampliada 6:1 com uma ampliação fotográfica 6:1 do produto, e o brilho pela D523. Corrosão interna por ciclos de calor úmido (IEC 68) e por gases poluentes (IEC 68-2-60, método 4); externa por névoa salina (B117 ou DIN 50021-SS); avaliação pela ISO 1462 ou DIN 50980.",
+   "valores": [
+    {"parametro": "Lote", "valor": "chapas da mesma espessura e bobina; sem rastreio de bobina, ≤ 5000 kg", "item": "8.2"},
+    {"parametro": "Película protetora", "valor": "resistir até 70 °C; remoção sem resíduo por até 18 meses de estoque", "item": "12.2"},
+    {"parametro": "Arte-mestre de comparação", "valor": "100 × 100 mm ampliada 6:1 (600 × 600 mm)", "item": "13.2.1.1", "cota": "esquemas/chapa-piso-relevo.svg#figura-comprimento"},
+    {"parametro": "Ciclo de calor úmido", "valor": "8 h a 23 °C/50 % UR + 16 h a 40 °C/93 % UR; 10 ciclos", "item": "13.4"},
+    {"parametro": "Gases poluentes (10 dias, 25 ± 1 °C, 75 ± 3 % UR)", "valor": "H₂S 10 ± 5; NO₂ 200 ± 20; Cl₂ 10 ± 5; SO₂ 200 ± 20 (10⁻⁹ vol/vol)", "item": "13.5.1", "nota": "Sinais ± perdidos na extração (\"10 6 5\")."}
+   ],
+   "figuras": ["esquemas/chapa-piso-relevo.svg"]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-A959",
+ "titulo": "ASTM A959 (98) — Guia para especificar composições harmonizadas de graus padrão de aço inoxidável laminado (trabalhado)",
+ "secoes": [
+  {
+   "titulo": "Objetivo e definições das famílias",
+   "item": "1, 3, 4",
+   "texto": "Guia para os subcomitês da ASTM (e outros órgãos) fixarem limites de composição dos inox trabalhados de forma uniforme entre as normas de produto, inclusive o nº de algarismos significativos (A751). Abrange todos os números UNS de inox das normas desses subcomitês, exceto graus de uso final restrito e ligas com menos de 10,5 % de Cr; não trata de fundidos nem de metal de adição. As composições só valem para um produto depois de adotadas pelo subcomitê responsável. Famílias: austenítico (cúbico de faces centradas, endurece só a frio); austenítico-ferrítico ou duplex (mistura das duas fases, com pelo menos ¼ da fase minoritária, endurece só a frio); ferrítico (cúbico de corpo centrado, pouco endurece a frio e quase nada por têmpera); martensítico (temperável e revenível, entregue recozido ou temperado); endurecível por precipitação (base austenítica ou martensítica, envelhecida). \"Grau padrão\" = composição associada ao número UNS na publicação SAE HS-1086, salvo ajuste justificado do subcomitê.",
+   "valores": [
+    {"parametro": "Cr mínimo para entrar no guia", "valor": "≥ 10,5 %", "item": "1.3"}
+   ],
+   "figuras": ["esquemas/inox-familias-uns.svg"]
+  },
+  {
+   "titulo": "Regras gerais para fixar os limites",
+   "item": "5",
+   "texto": "Carbono com duas casas a partir de 0,04 % e três casas a 0,030 % ou menos. Mn: 2 % máx. nos austeníticos e 1 % máx. nos demais (exceto Cr-Ni-Mn série S2xxxx, ressulfurados e quando precisa dissolver N). P e S conforme a família. Si: tradição de 0,75 % em planos e tubos e 1,00 % em longos e forjados (1 % quando o grau existe nas duas formas). Faixas: Cr com 2 % de amplitude (as já mais largas não foram reduzidas abaixo de 3 %), Ni até 3 %, Mo até 1 %. Evitar Mo, N ou Cu só com máximo sem mínimo, salvo efeito técnico. Listar só Nb (= colúmbio) em vez de Nb+Ta, salvo necessidade de identificar Ta.",
+   "valores": [
+    {"parametro": "P máx. recomendado — austeníticos / demais", "valor": "0,045 % / 0,040 % (alguns Cr-Ni-Mn: 0,060 %)", "item": "5.3"},
+    {"parametro": "S máx. recomendado", "valor": "0,030 % (exceto graus de usinagem fácil)", "item": "5.4"},
+    {"parametro": "Amplitude recomendada — Cr / Ni / Mo", "valor": "2 % / ≤ 3 % / ≤ 1 %", "item": "5.6 a 5.8"}
+   ],
+   "figuras": ["esquemas/inox-familias-uns.svg"]
+  },
+  {
+   "titulo": "Tabela harmonizada — exemplos por família",
+   "item": "6, Tabela 1",
+   "texto": "A Tabela 1 traz os limites de C, Mn, P, S, Si, Cr, Ni, Mo, N, Cu e outros para cada UNS, agrupados por família e em ordem numérica (austeníticos de S16800 a N08904; duplex de S31100 a S39277; ferríticos de S18200 a S46800; martensíticos de S40300 a K64152; PH de S13800 a S66545). Valores máximos salvo faixa ou mínimo indicado; Fe por diferença quando listado.",
+   "valores": [
+    {"parametro": "S30400 (304) — C / Cr / Ni", "valor": "≤ 0,08 / 18,0–20,0 / 8,0–11,0 % (304L: C ≤ 0,030; Ni 8,0–12,0)", "item": "Tabela 1"},
+    {"parametro": "S31803 (duplex 22Cr) — Cr / Ni / Mo / N", "valor": "21,0–23,0 / 4,5–6,5 / 2,5–3,5 / 0,08–0,20 % (S32205: Cr 22,0–23,0; Mo 3,0–3,5; N 0,14–0,20)", "item": "Tabela 1"},
+    {"parametro": "S32750 (super duplex) — Cr / Ni / Mo / N", "valor": "24,0–26,0 / 6,0–8,0 / 3,0–5,0 / 0,24–0,32 %", "item": "Tabela 1"},
+    {"parametro": "S32760 — condição de resistência ao pite", "valor": "Cr + 3,3 Mo + 16 N ≥ 40", "item": "Tabela 1"},
+    {"parametro": "S43000 (430) — C / Cr", "valor": "≤ 0,12 / 16,0–18,0 %", "item": "Tabela 1"},
+    {"parametro": "S41000 (410) — C / Cr", "valor": "≤ 0,15 / 11,5–13,5 % (420: C ≥ 0,15; 440C: C 0,95–1,20, Cr 16–18)", "item": "Tabela 1"},
+    {"parametro": "S17400 (630, 17-4PH) — Cr / Ni / Cu / Nb", "valor": "15,0–17,0 / 3,0–5,0 / 3,0–5,0 / 0,15–0,45 %", "item": "Tabela 1"},
+    {"parametro": "N08904 (904L) — Cr / Ni / Mo / Cu", "valor": "23,0–28,0 / 19,0–23,0 / 4,0–5,0 / 1,0–2,0 %", "item": "Tabela 1", "nota": "Cr 23,0–28,0 lido do texto extraído (o usual para 904L é 19–23 %, com Ni 23–28 %) — provável inversão de colunas na extração; conferir na norma."}
+   ],
+   "figuras": ["esquemas/inox-familias-uns.svg"]
+  }
+ ]
+}

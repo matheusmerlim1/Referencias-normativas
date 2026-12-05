@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-A983",
+ "titulo": "ASTM A983/A983M (98) — Virabrequins forjados com fluxo contínuo de fibras, de aço carbono e liga, para motores diesel de média rotação",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e tratamento térmico",
+   "item": "1, 3, 4",
+   "texto": "Virabrequins forjados de modo que as fibras (grain flow) acompanhem o contorno de munhões, braços e moentes, para motores diesel e a gás de média rotação; aço desgaseificado a vácuo; requisitos gerais da A788. Não pode partir de barra obtida por corte longitudinal de seção retangular. No primeiro virabrequim de um projeto, uma seção longitudinal atacada (E340) passando por munhão-braço-moente-braço-munhão demonstra o fluxo contínuo e é aprovada pelo comprador (não precisa repetir para variações só no número de moentes). Tratamento: normalização + revenimento subcrítico, ou austenitização + têmpera em líquido + revenimento (normalização prévia opcional), antes ou depois da usinagem de desbaste (S3 obriga depois). Contrapesos soldados nos braços: procedimento e soldadores qualificados (AWS D1.1 ou código aceito pelo comprador), inclusive reparo, preaquecimento e TTAT; o tratamento para propriedades vem depois da solda.",
+   "valores": [
+    {"parametro": "Alívio de tensões após o tratamento — temperatura máx.", "valor": "T − 30 °C [T − 50 °F], T = temperatura de revenimento; se exceder, refazer os ensaios", "item": "4.3.5"},
+    {"parametro": "Tamanho de grão após tratamento", "valor": "ASTM 5 ou mais fino (E112)", "item": "7.1"}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg"]
+  },
+  {
+   "titulo": "Composição (Tabela 1)",
+   "item": "5, Tabela 1",
+   "texto": "Oito graus de aço carbono e baixa liga (Cr-Mo, Cr-Mo-V, Ni-Cr-Mo); S4 permite acrescentar elementos em faixas acordadas. Cópia OCR com vários dígitos trocados — valores a conferir na norma.",
+   "valores": [
+    {"parametro": "Grau 1 / 2 — C", "valor": "0,43–0,53 / 0,43–0,62 %", "item": "Tabela 1", "nota": "OCR — conferir."},
+    {"parametro": "Grau 4 — C / Mn / Cr / Mo", "valor": "0,38–0,48 / 0,75–1,10 / 0,80–1,20 / 0,15–0,25 %", "item": "Tabela 1", "nota": "OCR — conferir."},
+    {"parametro": "Grau 7 — C / Cr / Mo", "valor": "0,28–0,35 / 2,8–3,3 / 0,30–0,50 %", "item": "Tabela 1", "nota": "OCR — conferir."},
+    {"parametro": "Grau 8 — C / Ni / Cr / Mo", "valor": "0,30–0,35 / 1,30–1,70 / 1,00–1,40 / 0,20–0,35 %", "item": "Tabela 1", "nota": "OCR — conferir (lido \"1.36-1.76\", \"1.00-1.46\", \"0.20-6.35\")."},
+    {"parametro": "P / S máx. (todos); Si", "valor": "0,025 / 0,025 %; 0,15–0,40 %", "item": "Tabela 1", "nota": "OCR — conferir."}
+   ],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg"]
+  },
+  {
+   "titulo": "Tração e dureza (Tabela 2)",
+   "item": "6, Tabela 2, S2, S5, S6, S7",
+   "texto": "Prolongamento integral de ensaio numa extremidade, com o Ø da barra inicial; CP longitudinal no meio-raio. Um ensaio por carga de tratamento (S5: nas duas pontas; S6: cada virabrequim). S2 permite resistência e dureza intermediárias, interpoladas da Tabela 2. S7: Charpy V longitudinal no meio-raio, entalhe radial, energia definida pelo comprador.",
+   "valores": [
+    {"parametro": "Classe 1 — LR / LE / along. / estricção / HB", "valor": "550 / 310 MPa / 20 % (18 % em 5D) / 45 % / 163–217", "item": "Tabela 2", "nota": "OCR — conferir."},
+    {"parametro": "Classe 3", "valor": "760 / 550 MPa / 18 (16) % / 45 % / 229–269", "item": "Tabela 2", "nota": "OCR — conferir."},
+    {"parametro": "Classe 5", "valor": "900 / 690 MPa / 16 (14) % / 40 % / 262–302", "item": "Tabela 2", "nota": "OCR — conferir."},
+    {"parametro": "Classe 7", "valor": "1035 / 830 MPa / 14 (12) % / 40 % / 302–341", "item": "Tabela 2", "nota": "OCR — conferir (LE em MPa lido \"836\"; classe 4 em MPa lida \"230\" para 120 ksi — deve ser 830)."},
+    {"parametro": "Base de medida do alongamento", "valor": "4D [50 mm] ou 5D [62,5 mm] no sistema SI", "item": "6.1.1, Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "S5 — massa tratada a partir da qual se ensaiam as duas pontas", "valor": "> 3000 kg [6000 lb], se o comprador especificar", "item": "S5.1"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/virabrequim-areas-criticas.svg"]
+  },
+  {
+   "titulo": "Endurecimento superficial, END e entrega",
+   "item": "8, 9, 12, S8 a S12",
+   "texto": "Endurecimento superficial (resistência ao desgaste e, nos raios de concordância, à fadiga) quando indicado no desenho: S9 nitretação, S10 têmpera por indução dos munhões, S11 têmpera por indução de munhões e raios. Padrão e perfil de dureza comprovados em peças de prova seccionadas com material, contorno e Ø próximos dos reais, inclusive junto aos furos de óleo. Partículas magnéticas com corrente alternada (A966), aceitação pela A986, após toda a usinagem (e após retífica e polimento se houver têmpera superficial). S8: ultrassom da barra e/ou do forjado. Inspeção de sociedade classificadora deve ser avisada; embalagem e proteção pelo S12 ou prática do fabricante.",
+   "valores": [],
+   "figuras": ["esquemas/virabrequim-areas-criticas.svg"]
+  }
+ ]
+}

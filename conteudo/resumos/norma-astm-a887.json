@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-A887",
+ "titulo": "ASTM A887 (89, reaprovada 1994) — Chapa grossa, chapa fina e tira de aço inoxidável com boro para aplicação nuclear",
+ "secoes": [
+  {
+   "titulo": "Escopo, formas de produto e tratamento",
+   "item": "1, 3, 5, 6, 11, 13",
+   "texto": "Aço inoxidável Cr-Ni com adição de boro natural ou enriquecido (absorvedor de nêutrons), em chapa grossa, chapa fina e tira, para uso nuclear (p. ex. racks de combustível). Pela liga especial, fabricação e soldagem exigem procedimentos aprovados. Requisitos gerais e tolerâncias da A480/A480M (prevalece esta norma). Tipo de fusão informado no relatório quando pedido. Solubilização obrigatória seguida de têmpera em água ou resfriamento rápido. Acabamento nº 1 pode ser esmerilhado para remover defeitos, sem sair da tolerância de espessura ou largura.",
+   "valores": [
+    {"parametro": "Chapa grossa", "valor": "espessura ≥ 4,8 mm [3/16 in] e largura > 250 mm [10 in]", "item": "3.1.1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Chapa fina", "valor": "espessura < 5,0 mm e largura ≥ 600 mm [24 in]", "item": "3.1.2", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#largura", "nota": "A norma converte 3/16 in como 4,8 mm (chapa grossa) e 5,0 mm (fina/tira) — inconsistência da própria norma."},
+    {"parametro": "Tira", "valor": "espessura < 5,0 mm e largura < 600 mm", "item": "3.1.3", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#largura"},
+    {"parametro": "Solubilização", "valor": "≥ 1040 °C [1900 °F] + resfriamento rápido", "item": "6.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Composição — tipos 304B a 304B7",
+   "item": "8, Tabela 1",
+   "texto": "Oito tipos com a mesma base 304 e teor de boro crescente. Análise por acordo, pela A751; boro por método acordado. Tolerâncias de análise de produto da A480.",
+   "valores": [
+    {"parametro": "Base comum — C / Mn / P / S / Si máx.", "valor": "0,08 / 2,00 / 0,045 / 0,030 / 0,75 %", "item": "Tabela 1"},
+    {"parametro": "Cr / Ni", "valor": "18,00–20,00 / 12,00–15,00 %", "item": "Tabela 1"},
+    {"parametro": "N máx. / Co máx.", "valor": "0,10 % / 0,2 % (menor por acordo)", "item": "Tabela 1"},
+    {"parametro": "Boro — 304B (S30460) / 304B1 / 304B2 / 304B3", "valor": "0,20–0,29 / 0,30–0,49 / 0,50–0,74 / 0,75–0,99 %", "item": "Tabela 1"},
+    {"parametro": "Boro — 304B4 / 304B5 / 304B6 / 304B7 (S30467)", "valor": "1,00–1,24 / 1,25–1,49 / 1,50–1,74 / 1,75–2,25 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Graus de dispersão, tração, dureza e Charpy",
+   "item": "9, 10, Tabelas 2 e 3",
+   "texto": "O grau mede a uniformidade da dispersão do boro: A = dispersão quase ótima; B = menos que ótima (a prática convencional de laminação dá grau B). A qualidade é verificada indiretamente pela ductilidade (alongamento e Charpy caem com o boro). Charpy só se pedido, pela A370; CP reduzido com critério acordado. Outros ensaios especiais por acordo.",
+   "valores": [
+    {"parametro": "Resistência / escoamento mín. (todos)", "valor": "515 MPa [75 ksi] / 205 MPa [30 ksi]", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. em 50 mm — grau A: 304B / B2 / B4 / B7", "valor": "40 / 35 / 27 / 17 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Alongamento mín. em 50 mm — grau B: 304B / B2 / B4 / B7", "valor": "40 / 27 / 16 / 6 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Dureza máx. — 304B a B3 / B4 e B5 / B6 e B7", "valor": "201 HB (92 HRB) / 217 HB (95 HRB) / 241 HB (100 HRB)", "item": "Tabela 2"},
+    {"parametro": "Charpy V mín. — 304B grau A / B", "valor": "88 J / 54 J", "item": "Tabela 3"},
+    {"parametro": "Charpy V mín. — 304B3 A / B; 304B7 A", "valor": "52 / 14 J; 14 J (grau B de 304B4 a B7 sem requisito)", "item": "Tabela 3"},
+    {"parametro": "CP Charpy integral", "valor": "10 × 10 mm, tipo A", "item": "15.2", "cota": "esquemas/ensaio-charpy-izod.svg#secao"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Ensaios, retratamento e marcação",
+   "item": "14 a 21",
+   "texto": "Bobinas: dureza nas duas pontas, Charpy (se pedido) e tração em cada bobina; se as durezas das pontas diferem demais, tração nas duas pontas. Peças cortadas: tração, Charpy e dureza a cada lote de até 100 peças da mesma corrida e espessura, tratadas no mesmo período (corridas diferentes podem passar juntas no forno contínuo, cada uma ensaiada). CP de tração longitudinal ou transversal (chapa até 19,05 mm pode usar CP tipo chapa fina); dureza pode ser feita na cabeça do CP de tração. Material reprovado pode ser re-tratado e reapresentado. Amostras do comprador guardadas 3 semanas após a rejeição. Marcação numa face (norma, tipo, identificação do ensaio, fabricante) com tinta, punção de baixa tensão de ponta romba, ferramenta vibratória ou gravação eletroquímica; perto das pontas em peças cortadas; na ponta externa e interna das bobinas.",
+   "valores": [
+    {"parametro": "Diferença de dureza entre pontas da bobina que exige tração nas duas", "valor": "> 5 HRB", "item": "14.1"},
+    {"parametro": "Raio mín. da ponta da ferramenta vibratória", "valor": "0,1 mm [0,005 in]", "item": "21.1"},
+    {"parametro": "Espessura abaixo da qual não se usa punção", "valor": "< 6,4 mm [¼ in]", "item": "21.1.3", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  }
+ ]
+}

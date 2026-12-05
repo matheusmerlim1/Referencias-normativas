@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-A882",
+ "titulo": "ASTM A882/A882M (96 ε1) — Cordoalha de protensão de 7 fios revestida com epóxi",
+ "secoes": [
+  {
+   "titulo": "Escopo, materiais e aplicação do revestimento",
+   "item": "1, 4 a 6",
+   "texto": "Cordoalha de 7 fios de baixa relaxação da A416 (graus 250 e 270) com revestimento epóxi fundido aderente, aplicado por deposição eletrostática ou outro método que atenda à Seção 7. \"Fabricante\" aqui é o aplicador do revestimento. A norma é de produto: uso, manuseio, protensão, cura do concreto, reparo e proteção das pontas ficam com as recomendações do PCI. A cordoalha chega limpa (sem óleo, graxa ou tinta); a superfície é limpa quimicamente ou por método equivalente e revestida antes de reoxidar de forma visível. Pó epóxi orgânico (pigmento ou grão podem ser inorgânicos), pré-qualificado pelo Anexo A1; certificado por lote, amostra e material de reparo compatível, se pedidos. Revestimento liso ou com grão (partículas inertes incrustadas para aderência ao concreto). Suplemento S1: cordoalha revestida e com os vazios entre fios preenchidos de epóxi.",
+   "valores": [
+    {"parametro": "Tempo máx. entre limpeza e aplicação", "valor": "10 min (salvo permissão)", "item": "6.1"},
+    {"parametro": "Relaxação máx. da cordoalha revestida (70 % da ruptura, 1000 h)", "valor": "4 % (revestida e preenchida, S3: 6,5 %)", "item": "4.1.1, S3.1"},
+    {"parametro": "Amostra de pó, se pedida", "valor": "0,23 kg [8 oz] em recipiente hermético", "item": "4.3"},
+    {"parametro": "Temperatura que o epóxi com grão deve suportar sem perder aderência", "valor": "66 °C [150 °F]", "item": "6.3.2", "nota": "Aviso da norma: acima de 74 °C o epóxi amolece; a 93 °C praticamente perde a transferência de carga."}
+   ],
+   "figuras": ["esquemas/cordoalha-zincada-ensaios.svg"]
+  },
+  {
+   "titulo": "Requisitos do revestimento aplicado",
+   "item": "7 a 9, 11",
+   "texto": "Espessura medida com medidor magnético (ou outro apto a superfície curva), na crista de cada fio externo, num trecho reto, em cinco pontos distribuídos por bobina. Sem furos, vazios, trincas ou danos visíveis; detector de descontinuidade contínuo (via água) durante a aplicação. Aderência por dobramento a 180° num mandril grande, sem trinca nem descolamento no lado externo (ruptura do aço não conta como falha da aderência), e por tração conforme A416: o revestimento não pode trincar até 1 % de extensão. Arrancamento (pull-out) da cordoalha com grão, não tensionada, centrada num cilindro de concreto, com macaco e relógio comparador na ponta livre. Ensaio de aderência ao fim de cada comprimento fabricado. Falha → dois reensaios adjacentes na mesma bobina; bobina reprovada por espessura ou continuidade é aceita se os trechos ruins forem cortados.",
+   "valores": [
+    {"parametro": "Espessura do filme curado", "valor": "0,64 a 1,14 mm [25 a 45 mils]", "item": "7.1.1", "cota": "esquemas/vergalhao-epoxi-ensaios.svg#espessura"},
+    {"parametro": "Erro admissível do medidor", "valor": "± 5 %", "item": "7.1.2", "nota": "Sinal ± perdido na extração (\"65 %\")."},
+    {"parametro": "Descontinuidades (holidays)", "valor": "> 2 a cada 30 m [100 ft] → rejeitar e corrigir o processo; ≤ 2 → reparar", "item": "7.2.3", "cota": "esquemas/vergalhao-epoxi-ensaios.svg#segmento"},
+    {"parametro": "Dobramento de aderência", "valor": "180° em mandril de 32 × Ø nominal; CP a 20–30 °C", "item": "7.3.1", "cota": "esquemas/vergalhao-epoxi-ensaios.svg#mandril"},
+    {"parametro": "Comprimento mín. da amostra de dobramento", "valor": "1500 mm [5 ft]", "item": "7.3.5", "cota": "esquemas/vergalhao-epoxi-ensaios.svg#barra-comprimento"},
+    {"parametro": "Arrancamento — resistência do concreto no ensaio", "valor": "30 a 35 MPa [4000 a 5000 psi]", "item": "7.4.1"},
+    {"parametro": "Arrancamento — Ø do cilindro (todas as bitolas)", "valor": "152 mm [6 in]", "item": "Tabela 1", "cota": "esquemas/cordoalha-aderencia-arrancamento.svg#tubo-D"},
+    {"parametro": "Ø 9,53 mm — embutimento / força mín. a 0,025 mm de deslizamento", "valor": "190 mm / 9,83 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-aderencia-arrancamento.svg#aderente"},
+    {"parametro": "Ø 12,70 mm", "valor": "152 mm / 10,45 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-aderencia-arrancamento.svg#aderente"},
+    {"parametro": "Ø 15,25 mm", "valor": "140 mm / 11,52 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-aderencia-arrancamento.svg#aderente"},
+    {"parametro": "Ø 6,35 mm / 7,94 / 11,11", "valor": "216 / 203 / 165 mm; 7,56 / 8,72 / 9,92 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-aderencia-arrancamento.svg#cordoalha"},
+    {"parametro": "Deslizamento de referência", "valor": "0,025 mm [0,001 in]", "item": "7.4.1", "cota": "esquemas/cordoalha-aderencia-arrancamento.svg#deslocamento"},
+    {"parametro": "Frequência do arrancamento", "valor": "1 a cada 15 240 m [50 000 ft] de cordoalha com grão", "item": "8.2"}
+   ],
+   "figuras": ["esquemas/vergalhao-epoxi-ensaios.svg", "esquemas/cordoalha-aderencia-arrancamento.svg"]
+  },
+  {
+   "titulo": "Pré-qualificação do revestimento (Anexo A1) e manuseio",
+   "item": "A1, 13",
+   "texto": "Repetida sempre que mudar a formulação ou o fornecedor, por laboratório aceito pelas partes. Resistência química (G20) em água destilada, CaCl₂ 3 M, NaOH 3 M e Ca(OH)₂ saturado, com CPs íntegros e com furos intencionais: sem bolha, amolecimento, perda de aderência ou novas descontinuidades, e sem avanço sob o filme nos furos. Permeabilidade a cloretos (FHWA-RD-74-18), abrasão por queda de areia (D968), impacto por queda de peso (G14) na crista, névoa salina (B117) com a cordoalha tracionada (sem ferrugem e sem descontinuidade ao fim; observações periódicas), e ensaio de temperatura: cordoalha pré-tracionada concretada numa barra quadrada de 2,44 m com termopares, aquecida em taxa controlada até ≥ 88 °C, medindo o recuo das pontas com LVDT; a temperatura em que o deslocamento médio cruza 0,25 mm é a classificação térmica (compara-se com 66 °C). No manuseio, cintas acolchoadas; danos reparados com o material de reparo; número da bobina mantido para rastreio.",
+   "valores": [
+    {"parametro": "Imersão química / permeabilidade", "valor": "45 dias a 24 ± 2 °C; furo intencional Ø 6,35 mm", "item": "A1.1.1, A1.1.2", "cota": "esquemas/vergalhao-epoxi-ensaios.svg#furo"},
+    {"parametro": "Cloreto acumulado através do filme", "valor": "< 1 × 10⁻⁴ M", "item": "A1.1.2"},
+    {"parametro": "Abrasão — areia para remover 0,25 mm", "valor": "> 1000 L", "item": "A1.1.3", "cota": "esquemas/vergalhao-epoxi-ensaios.svg#espessura"},
+    {"parametro": "Impacto", "valor": "9 N·m [80 in·lbf] com percussor de 1,8 kg [4 lb]", "item": "A1.1.4", "cota": "esquemas/vergalhao-epoxi-ensaios.svg#percussor"},
+    {"parametro": "Névoa salina", "valor": "3000 h a 70 % da ruptura; registro a cada 250 h", "item": "A1.1.5"},
+    {"parametro": "Ensaio térmico — pré-tração / taxa de aquecimento", "valor": "75 % da ruptura mín.; 0,5 a 1,4 °C/min", "item": "A1.1.6"},
+    {"parametro": "Barra de concreto — seção para Ø 9,53 / 11,11 e 12,70 / 15,24 mm", "valor": "89 × 89 / 114 × 114 / 140 × 140 mm; comprimento 2,44 m [8 ft]", "item": "Tabela A1.1", "cota": "esquemas/vergalhao-epoxi-ensaios.svg#cobrimento"}
+   ],
+   "figuras": ["esquemas/vergalhao-epoxi-ensaios.svg"]
+  }
+ ]
+}

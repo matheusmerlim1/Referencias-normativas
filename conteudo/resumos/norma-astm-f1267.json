@@ -1,0 +1,58 @@
+{
+ "id": "ASTM-F1267",
+ "titulo": "ASTM F1267 (91) — Metal expandido de aço (uso naval)",
+ "secoes": [
+  {
+   "titulo": "Classificação e fabricação",
+   "item": "1, 3, 4, 5",
+   "texto": "Metal expandido para uso a bordo: anteparas divisórias não estruturais, cestos de estiva no convés, pisos tipo grade e outros. Tipo I expandido; tipo II expandido e laminado (achatado). Classe 1 sem revestimento; classe 2 galvanizada a fogo (graus A e B pela espessura do zinco); classe 3 aço inox. Chapa de aço carbono UNS G10250 a G10350 (A568) ou inox (A167). A chapa é cortada e estirada em losangos uniformes com a diagonal maior paralela à laminação; os fios (lados dos losangos) são retos e de seção retangular, e cada abertura se liga às vizinhas por ligações não cortadas. Pedido: tipo, classe, grau, material, sentido de corte se diferente, malha (comprimento, largura, espessura, massa por área), tamanho da folha, se folhas amostradas podem seguir no lote, suplementares.",
+   "valores": [
+    {"parametro": "Zinco mín. — grau A / grau B", "valor": "0,06 mm / 0,03 mm [0.0025 / 0.0012 in] em todas as faces, exceto cantos do fio", "item": "3.4, 7.2.5", "cota": "esquemas/metal-expandido-malha.svg#revestimento"}
+   ],
+   "figuras": ["esquemas/metal-expandido-malha.svg"]
+  },
+  {
+   "titulo": "Estilos (Tabelas 1 a 4)",
+   "item": "6.2, Tabelas 1 a 4",
+   "texto": "Estilo = abertura nominal + bitola (ex.: ¾ nº 9). a = largura entre centros das ligações, b = comprimento entre centros, c = largura do fio. Tolerância de ± 10 % nas dimensões entre centros e no fio, ± 5 % na massa por área (por folha ou fardo). Valores em polegadas convertidos por nós (1 in = 25,4 mm).",
+   "valores": [
+    {"parametro": "Tipo I aço carbono — ¾ nº 9: a × b / fio / massa", "valor": "23,4 × 50,8 mm / 3,45–3,81 mm / 1,80 lb/ft² (≈ 8,8 kg/m²)", "item": "Tabela 1", "cota": "esquemas/metal-expandido-malha.svg#largura"},
+    {"parametro": "Tipo I — grade de piso \"4 lb\": a × b / fio", "valor": "33,8 × 135,4 mm / 7,42–7,72 mm (4,00 lb/ft²)", "item": "Tabela 1", "cota": "esquemas/metal-expandido-malha.svg#comprimento"},
+    {"parametro": "Tipo I — 1½ nº 9: a × b / fio", "valor": "33,8 × 76,2 mm / 3,30–3,61 mm", "item": "Tabela 1", "cota": "esquemas/metal-expandido-malha.svg#fio"},
+    {"parametro": "Tipo II aço carbono — ¾ nº 9: a × b / fio", "valor": "23,4 × 53,8 mm / 3,99 mm (1,71 lb/ft²)", "item": "Tabela 2", "cota": "esquemas/metal-expandido-malha.svg#largura"},
+    {"parametro": "Tipo II — ½ nº 13: a × b / fio", "valor": "11,7 × 32,0 mm / 2,82 mm", "item": "Tabela 2", "cota": "esquemas/metal-expandido-malha.svg#comprimento"},
+    {"parametro": "Inox tipo I — ¾ nº 9: a × b / fio", "valor": "22,9 × 50,8 mm / 3,81 mm (2,05 lb/ft²)", "item": "Tabela 3", "cota": "esquemas/metal-expandido-malha.svg#fio"},
+    {"parametro": "Inox tipo II — ¾ nº 9: a × b / fio", "valor": "22,9 × 53,3 mm / 4,19 mm (1,96 lb/ft²)", "item": "Tabela 4", "cota": "esquemas/metal-expandido-malha.svg#fio"},
+    {"parametro": "Tolerância entre centros e do fio", "valor": "± 10 %", "item": "Tabelas 1 a 4, 6.3.1", "cota": "esquemas/metal-expandido-malha.svg#fio", "nota": "Sinais ± perdidos na extração (\"610 %\")."}
+   ],
+   "figuras": ["esquemas/metal-expandido-malha.svg"]
+  },
+  {
+   "titulo": "Folhas — tamanho e tolerâncias",
+   "item": "6.1, 6.3, 6.4",
+   "texto": "Tipo I: pelo menos uma ponta com losangos fechados e ligações inteiras. Tipo II: cortado numa ponta o mais perto possível do eixo de uma fileira de ligações.",
+   "valores": [
+    {"parametro": "Folha padrão — tipo I / tipo II", "valor": "1,8 × 2,4 m [6 × 8 ft] / 1,2 × 2,4 m [4 × 8 ft]", "item": "6.1", "cota": "esquemas/metal-expandido-malha.svg#folha-comprimento"},
+    {"parametro": "Largura da folha (I e II)", "valor": "até 6 mm abaixo do pedido; acima, até 10 mm/m de largura", "item": "6.3.2, 6.4.3", "cota": "esquemas/metal-expandido-malha.svg#folha-largura"},
+    {"parametro": "Comprimento (folha de 2,4 m) — tipo I / tipo II", "valor": "+19 / −0 mm; +6 / −0 mm", "item": "6.3.3, 6.4.4", "cota": "esquemas/metal-expandido-malha.svg#folha-comprimento"},
+    {"parametro": "Retilineidade da borda lateral", "valor": "≤ 6 mm em 2,4 m", "item": "6.3.4, 6.4.5", "cota": "esquemas/metal-expandido-malha.svg#retilineidade"},
+    {"parametro": "Paralelismo das bordas", "valor": "≤ 10 mm em 2,4 m", "item": "6.3.5, 6.4.6", "cota": "esquemas/metal-expandido-malha.svg#folha-largura"},
+    {"parametro": "Esquadro — tipo I / tipo II", "valor": "≤ 10 mm/m / ≤ 5 mm/m", "item": "6.3.6, 6.4.7", "cota": "esquemas/metal-expandido-malha.svg#esquadro"},
+    {"parametro": "Ondas e flambagem — tipo I / tipo II", "valor": "≤ 19 mm / ≤ 10 mm de uma superfície plana", "item": "6.3.7, 6.4.8", "cota": "esquemas/metal-expandido-malha.svg#onda"},
+    {"parametro": "Tipo II — espessura após laminar", "valor": "80 a 90 % da bitola nominal da chapa", "item": "6.4.2", "cota": "esquemas/metal-expandido-malha.svg#espessura"}
+   ],
+   "figuras": ["esquemas/metal-expandido-malha.svg"]
+  },
+  {
+   "titulo": "Acabamento, galvanização e ensaio de espessura",
+   "item": "7 a 10, S2",
+   "texto": "Fios uniformes, lisos, sem cantos cortantes; sem fios quebrados ou reparados com solda, dupla laminação, aberturas irregulares, rebarbas ou farpas (tipo II rebarbado antes de galvanizar). Só aço carbono é galvanizado, a fogo, depois de cortar, expandir e rebarbar: sem acúmulo de zinco nos vértices, sem falhas, sem borra, fluxo ou óxido (mancha amarela de cloreto de amônio e \"penas\" de zinco que saem no manuseio sem expor o aço são aceitas); falhas não podem ser pintadas, e compostos de reparo a quente só com aprovação. Lote = folhas iguais feitas nas mesmas condições; amostra pela Tabela 5. Três fios por folha amostrada (dois cantos opostos e centro), escolhidos pelo aspecto de menor camada: dobra-se o fio até soltar uma lasca de zinco e mede-se em 4 pontos com micrômetro de pontas planas ou cônicas. Falhando, fios vizinhos vão a laboratório para medição micrográfica (mín. e máx. em cada uma das 4 faces, fora dos cantos); média abaixo do mínimo rejeita o lote. Suplementar S2: classe 1 com protetivo MIL-C-16173 grau 3, fardos em skids.",
+   "valores": [
+    {"parametro": "Amostragem — folhas no lote ≤ 40 / 41 a 300", "valor": "1 / 2 folhas", "item": "Tabela 5", "nota": "Linhas seguintes da tabela truncadas na cópia."},
+    {"parametro": "Raio máx. das pontas do micrômetro", "valor": "2 mm [1/16 in]", "item": "10.2.3"},
+    {"parametro": "Skids de embalagem (S2)", "valor": "nominal 51 × 102 mm [2 × 4 in]", "item": "S2.1.2"}
+   ],
+   "figuras": ["esquemas/metal-expandido-malha.svg"]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "ASTM-A996",
+ "titulo": "ASTM A996/A996M (98) — Barras nervuradas de aço de trilho e de eixo para armadura de concreto",
+ "secoes": [
+  {
+   "titulo": "Tipos, graus e origem do aço",
+   "item": "1, 4, 5, 6",
+   "texto": "Vergalhões laminados a partir de trilhos tipo T (tipo \"símbolo de trilho\" e tipo R) ou de eixos de vagões e locomotivas (tipo A); proibido usar material \"relaminado\" ou \"equivalente a trilho\". A soldabilidade não é requisito. Para o aço de eixo, o fabricante determina o C de cada eixo e separa os eixos em lotes por faixa de carbono (informada ao comprador se pedido). No pedido: massa, nome, tipo, bitola, grau, embalagem, norma e ano, certificado.",
+   "valores": [
+    {"parametro": "Graus — tipos trilho/R", "valor": "350 e 420 [50 e 60] (escoamento mín. 350 / 420 MPa)", "item": "1.3"},
+    {"parametro": "Graus — tipo A", "valor": "300 e 420 [40 e 60]", "item": "1.3"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Nervuras (deformações) e Tabela 1",
+   "item": "7, 8, Tabela 1",
+   "texto": "Nervuras transversais com espaçamento uniforme, iguais nos dois lados. Entre 45° e 70° com o eixo, as nervuras de um lado têm inclinação invertida em relação às do outro; acima de 70° não precisam inverter. A folga entre as pontas das nervuras de lados opostos (ou a largura da nervura longitudinal, se terminam nela) é limitada; perímetro nominal = 3,14 × Ø. Espaçamento médio = comprimento medido entre pontos correspondentes ÷ nº de nervuras (fora das marcas de laminação); altura média por ≥ 2 nervuras, 3 medidas cada (centro e quartos). Só se rejeita com ≥ 10 nervuras adjacentes medidas de cada lado, em cada lote. Dimensões nominais = as de barra lisa de mesma massa por metro.",
+   "valores": [
+    {"parametro": "Ângulo mín. das nervuras com o eixo", "valor": "45°", "item": "7.2", "cota": "esquemas/vergalhao-nervurado.svg#angulo"},
+    {"parametro": "Espaçamento médio máx.", "valor": "0,7 × Ø nominal", "item": "7.3", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Folga máx. entre pontas das nervuras", "valor": "12,5 % do perímetro nominal; várias nervuras longitudinais: soma ≤ 25 %", "item": "7.4", "cota": "esquemas/vergalhao-nervurado.svg#folga"},
+    {"parametro": "Bitolas nº 10 a 25 — Ø nominal", "valor": "9,5 / 12,7 / 15,9 / 19,1 / 22,2 / 25,4 mm", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Massa nominal — nº 10 / 13 / 16 / 19 / 22 / 25", "valor": "0,560 / 0,994 / 1,552 / 2,235 / 3,042 / 3,973 kg/m", "item": "Tabela 1"},
+    {"parametro": "Espaçamento médio máx. — nº 10 / 13 / 16 / 19 / 22 / 25", "valor": "6,7 / 8,9 / 11,1 / 13,3 / 15,5 / 17,8 mm", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Altura média mín. — nº 10 / 13 / 16 / 19 / 22 / 25", "valor": "0,38 / 0,51 / 0,71 / 0,97 / 1,12 / 1,27 mm", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#altura"},
+    {"parametro": "Folga máx. — nº 10 / 13 / 16 / 19 / 22 / 25", "valor": "3,6 / 4,9 / 6,1 / 7,3 / 8,5 / 9,7 mm", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#folga"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Tração, dobramento e massa",
+   "item": "9 a 15, Tabelas 2 e 3",
+   "texto": "CPs na seção inteira da barra laminada (A370, Anexo A9); tensões sobre a área nominal. Escoamento pela queda do ponteiro ou, sem patamar, a 0,5 % de extensão sob carga. Dobramento a 180° em pino livre para girar, sem trinca no lado externo; métodos mais severos permitidos (falhando, refaz-se pelo normal). Imperfeições de superfície, ferrugem e carepa só reprovam se a barra escovada falhar em massa, dimensões ou tração. Uma tração e um dobramento por lote. Reensaio de tração com 2 CPs quando o resultado fica perto do mínimo ou a ruptura cai fora do terço médio; dobramento e massa também com 2 CPs.",
+   "valores": [
+    {"parametro": "LR mín. — graus 300 / 350 / 420", "valor": "500 / 550 / 620 MPa", "item": "Tabela 2"},
+    {"parametro": "Alongamento mín. em 200 mm — tipos trilho e R, graus 350 / 420", "valor": "nº 10: 6 / 6 %; nº 13–19: 7 / 6 %; nº 22: 6 / 5 %; nº 25: 5 / 4,5 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Alongamento mín. em 200 mm — tipo A, graus 300 / 420", "valor": "nº 10: 11 / 8 %; nº 13–19: 12 / 8 %; nº 22: 11 / 8 %; nº 25: 10 / 7 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo", "nota": "Distribuição das colunas lida do texto extraído; conferir na Tabela 2."},
+    {"parametro": "Ø do pino de dobramento — nº 10–16 / nº 19–25", "valor": "trilho: 6d / 6d; R e A: 3½d / 5d", "item": "Tabela 3", "cota": "esquemas/vergalhao-nervurado.svg#mandril"},
+    {"parametro": "Variação de massa", "valor": "até 6 % abaixo da nominal; excesso nunca reprova", "item": "11.1"},
+    {"parametro": "Lote para ensaio", "valor": "9 t [10 tons] ou fração; trilhos do lote com massa nominal dentro de 5 kg/m [10 lb/yd]", "item": "14.1", "nota": "A norma escreve \"9 mg\" (deve ser 9 Mg)."},
+    {"parametro": "Reensaio de tração permitido se a falta for de até", "valor": "14 MPa no LR, 7 MPa no escoamento ou 2 pontos no alongamento", "item": "15.2"},
+    {"parametro": "Temperatura do CP no reensaio de dobramento", "valor": "ambiente, não abaixo de 16 °C [60 °F]", "item": "15.3"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Marcação",
+   "item": "19",
+   "texto": "Marcas em relevo num lado da barra, nesta ordem: usina, nº da bitola, tipo de aço (símbolo de trilho, R ou A) e, só no grau 420, o número 4 [60] ou uma linha contínua deslocada do centro por pelo menos cinco espaços. Barras em SI podem substituir as pedidas em polegadas.",
+   "valores": [],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  }
+ ]
+}

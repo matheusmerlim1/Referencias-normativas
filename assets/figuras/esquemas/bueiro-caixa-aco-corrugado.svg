@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 545" width="900" height="545" role="img" aria-label="Bueiro-caixa de aço corrugado: vão, flecha, raio da coroa, raio e ângulo da anca, perna, nervuras e cobertura">
+<title>Bueiro-caixa de aço corrugado — seção transversal (esquema ilustrativo)</title>
+<style>
+  .s{fill:none;stroke:#555;stroke-width:5}
+  .solo{fill:#e8dcc4;stroke:none}
+  .rib{fill:#8c8c8c;stroke:#555;stroke-width:1}
+  .fund{fill:#bbb;stroke:#666;stroke-width:1.2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#999;stroke-width:1;stroke-dasharray:5 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:12.5px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Bueiro-caixa de chapa de aço corrugada — seção transversal</text>
+<rect class="solo" x="40" y="60" width="640" height="360"/>
+<text class="n" x="560" y="80">aterro / pavimento</text>
+<!-- fundações -->
+<rect class="fund" x="110" y="400" width="60" height="40"/>
+<rect class="fund" x="550" y="400" width="60" height="40"/>
+<text class="n m" x="360" y="460">fundação de concreto (sapata) sob cada perna</text>
+<!-- casco: pernas retas, ancas curvas, coroa achatada -->
+<path class="s" d="M140,400 L140,280 Q140,200 220,180 Q360,150 500,180 Q580,200 580,280 L580,400"/>
+<path d="M140,400 L140,280 Q140,200 220,180 Q360,150 500,180 Q580,200 580,280 L580,400 Z" fill="#fff" fill-opacity=".85" stroke="none"/>
+<path class="s" d="M140,400 L140,280 Q140,200 220,180 Q360,150 500,180 Q580,200 580,280 L580,400"/>
+<!-- nervuras de reforço -->
+<rect class="rib" x="128" y="230" width="10" height="120"/>
+<rect class="rib" x="582" y="230" width="10" height="120"/>
+<path d="M150,235 Q150,198 220,175 Q360,145 500,175 Q570,198 570,235" fill="none" stroke="#8c8c8c" stroke-width="9"/>
+
+<g id="cota-vao" class="cota"><line class="e" x1="140" y1="400" x2="140" y2="490"/><line class="e" x1="580" y1="400" x2="580" y2="490"/><line class="d" x1="140" y1="484" x2="580" y2="484" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="360" y="506">vão</text></g>
+<g id="cota-flecha" class="cota"><line class="e" x1="360" y1="163" x2="460" y2="163"/><line class="d" x1="440" y1="163" x2="440" y2="400" marker-start="url(#a)" marker-end="url(#a)"/><text x="446" y="330">flecha (altura interna)</text></g>
+<g id="cota-raio-coroa" class="cota"><line class="d" x1="360" y1="330" x2="330" y2="167" marker-end="url(#a)"/><text x="250" y="320">raio da coroa</text></g>
+<g id="cota-raio-anca" class="cota"><line class="d" x1="230" y1="275" x2="160" y2="215" marker-end="url(#a)"/><text x="200" y="295">raio da anca</text></g>
+<g id="cota-angulo-anca" class="cota"><path class="d" d="M520,280 A60,60 0 0,0 558,212"/><line class="e" x1="580" y1="280" x2="500" y2="280"/><text x="460" y="250">ângulo da anca</text></g>
+<g id="cota-perna" class="cota"><line class="e" x1="40" y1="280" x2="140" y2="280"/><line class="d" x1="80" y1="280" x2="80" y2="400" marker-start="url(#a)" marker-end="url(#a)"/><text x="46" y="345">perna</text></g>
+<g id="cota-nervura" class="cota"><line class="d" x1="660" y1="300" x2="596" y2="300" marker-end="url(#a)"/><text x="604" y="330">nervura</text><text x="604" y="346">de reforço</text></g>
+<g id="cota-cobertura" class="cota"><line class="e" x1="300" y1="60" x2="420" y2="60"/><line class="d" x1="300" y1="60" x2="300" y2="166" marker-start="url(#a)" marker-end="url(#a)"/><text x="230" y="110">cobertura</text></g>
+
+<!-- detalhe da onda -->
+<text class="t" x="700" y="80">Onda da chapa</text>
+<path d="M700,160 Q720,120 740,160 Q760,200 780,160 Q800,120 820,160 Q840,200 860,160" fill="none" stroke="#555" stroke-width="3"/>
+<g id="cota-passo" class="cota"><line class="e" x1="720" y1="140" x2="720" y2="105"/><line class="e" x1="800" y1="140" x2="800" y2="105"/><line class="d" x1="720" y1="110" x2="800" y2="110" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="760" y="100">passo</text></g>
+<g id="cota-profundidade" class="cota"><line class="e" x1="860" y1="140" x2="890" y2="140"/><line class="e" x1="760" y1="180" x2="890" y2="180"/><line class="d" x1="880" y1="140" x2="880" y2="180" marker-start="url(#a)" marker-end="url(#a)"/><text x="790" y="215">profundidade</text></g>
+<g id="cota-espessura" class="cota"><line class="d" x1="745" y1="240" x2="750" y2="182" marker-end="url(#a)"/><text x="710" y="258">espessura</text></g>
+<g id="cota-comprimento" class="cota"><text x="700" y="300">comprimento do bueiro:</text><text x="700" y="318">perpendicular ao desenho</text></g>
+
+<text class="n" x="20" y="536">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>
