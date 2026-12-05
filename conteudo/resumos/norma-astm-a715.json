@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A715",
+ "titulo": "ASTM A715 (98) — Chapa fina e tira ARBL laminadas a quente e chapa fina ARBL laminada a frio, com conformabilidade melhorada",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e composição",
+   "item": "1, 4, 5, Tabelas 2 e 3",
+   "texto": "Chapa fina e tira ARBL laminadas a quente e chapa fina laminada a frio, em bobina ou cortada, com conformabilidade melhor que a das A606 e A607, para estruturas e usos gerais onde contam resistência, peso menor, conformação e solda. Quatro graus (50, 60, 70, 80 = escoamento mínimo em ksi). Aço acalmado, de grão fino, microligado (Nb, Ti, V, Zr…), podendo ter controle de inclusões; os microligantes devem ser considerados no procedimento de solda. Requisitos gerais pela A568 (chapa) e A749 (tira). Elementos não especificados com teto e informados no relatório (\"<0,02 %\" se abaixo).",
+   "valores": [
+    {"parametro": "C / Mn / P / S máx. (corrida)", "valor": "0,15 / 1,65 / 0,020 / 0,025 %", "item": "Tabela 2"},
+    {"parametro": "Microligantes", "valor": "um ou mais entre V, Ti, Nb", "item": "Tabela 2, nota"},
+    {"parametro": "Cu / Ni / Cr / Mo máx. — corrida; produto", "valor": "0,20; 0,23 / 0,20; 0,23 / 0,15; 0,19 / 0,06; 0,07 %", "item": "Tabela 3"},
+    {"parametro": "Soma Cu + Ni + Cr + Mo (corrida)", "valor": "≤ 0,50 % (não vale se algum for especificado)", "item": "Tabela 3, nota A"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Tração",
+   "item": "6.1, 9, Tabela 1",
+   "texto": "Dois ensaios por corrida ou lote de 50 t [45 Mg] (um se menor); se a mesma corrida tiver espessuras que diferem ≥ 1,27 mm, ensaiar a mais grossa e a mais fina. CP longitudinal, espessura total, retirado junto ao material a qualificar, a meio caminho entre o centro e a borda. Escoamento a 0,2 % ou extensão sob carga de 0,5 %. Em bobinas o ensaio é na ponta; no restante da bobina as propriedades não podem cair abaixo de 90 % dos mínimos. Reteste com um CP se o resultado ficar a até 14 MPa da resistência, 7 MPa do escoamento ou 2 % do alongamento.",
+   "valores": [
+    {"parametro": "Grau 50 / 60 — LE / LR mín.", "valor": "345 / 415 MPa; 415 / 485 MPa", "item": "Tabela 1"},
+    {"parametro": "Grau 70 / 80 — LE / LR mín.", "valor": "485 / 550 MPa; 550 / 620 MPa", "item": "Tabela 1"},
+    {"parametro": "Alongamento em 50 mm — laminado a quente > 2,46 mm (graus 50/60/70/80)", "valor": "24 / 22 / 20 / 18 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Alongamento — laminado a quente ≤ 2,46 mm", "valor": "22 / 20 / 18 / 16 %", "item": "Tabela 1", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"},
+    {"parametro": "Alongamento — laminado a frio", "valor": "22 / 18 / 16 / 14 %", "item": "Tabela 1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Diferença de espessura que exige ensaiar a mais grossa e a mais fina", "valor": "≥ 0,050 in [1,27 mm]", "item": "6.1.2", "cota": "esquemas/asme-ii-chapa-folha-tira.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Acabamento, bordas e dobramento",
+   "item": "8, Apêndice X1",
+   "texto": "Laminado a quente sai bruto (não decapado, sem óleo); decapado ou jateado só se pedido, e então oleado. Laminado a frio com acabamento fosco (salvo pedido para peça aparente, \"E\"), oleado salvo indicação. Bordas: chapa a quente de laminação ou cortada; tira a quente de laminação, quadrada ou fendida; chapa a frio cortada. Raios internos sugeridos para dobras de 90° na oficina (mais fechados, curvas, estiramento ou estampagem: consultar o produtor).",
+   "valores": [
+    {"parametro": "Raio interno mín. sugerido — grau 50 / 60 / 70 / 80", "valor": "1 t / 1 1/2 t / 2 t / 2 t", "item": "Tabela X1.1", "cota": "esquemas/vaso-conformacao-frio.svg#Rf"}
+   ],
+   "figuras": ["esquemas/vaso-conformacao-frio.svg"]
+  }
+ ]
+}

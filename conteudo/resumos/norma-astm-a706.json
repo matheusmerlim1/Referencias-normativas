@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-A706",
+ "titulo": "ASTM A706/A706M (98 ε2) — Barras de aço baixa liga, nervuradas e lisas, para armadura de concreto (soldáveis)",
+ "secoes": [
+  {
+   "titulo": "Escopo, grau e composição (soldabilidade)",
+   "item": "1, 5, 6",
+   "texto": "Barras nervuradas e lisas de aço baixa liga, em barras ou rolos, para concreto armado onde se exigem propriedades de tração controladas (limite superior de escoamento e relação resistência/escoamento) e boa soldabilidade (química e carbono equivalente limitados). Um só grau: 60 [420]. Redondos lisos até 2 in [50,8 mm] também saem por esta norma, com ductilidade da barra nervurada de bitola imediatamente menor. Solda com procedimento adequado à química — recomenda-se a AWS D1.4. Aço de corridas identificadas (lingote ou contínuo), Siemens-Martin, conversor ou forno elétrico. Liga a critério do fabricante (Mn, Si, Cu, Ni, Cr, Mo, V, Nb, Ti, Zr). A análise da corrida informa C, Mn, P, S, Si, Cu, Ni, Cr, Mo, V e o CE.",
+   "valores": [
+    {"parametro": "Corrida — C / Mn / P / S / Si máx.", "valor": "0,30 / 1,50 / 0,035 / 0,045 / 0,50 %", "item": "6.2"},
+    {"parametro": "Carbono equivalente máx.", "valor": "CE = C + Mn/6 + Cu/40 + Ni/20 + Cr/10 − Mo/50 − V/10 ≤ 0,55 %", "item": "6.4", "nota": "Sinais de Mo e V lidos do texto extraído (símbolos perdidos) — conferir a fórmula (1) na norma."},
+    {"parametro": "Produto — C / Mn / P / S / Si máx.", "valor": "0,33 / 1,56 / 0,043 / 0,053 / 0,55 %", "item": "6.5"},
+    {"parametro": "Redondo liso coberto", "valor": "Ø até 2 in [50,8 mm]", "item": "1.3", "cota": "esquemas/vergalhao-nervurado.svg#diametro"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Nervuras e dimensões nominais",
+   "item": "7, 8, Tabela 1",
+   "texto": "Nervuras uniformemente espaçadas, iguais nos dois lados. Dimensões nominais = as do redondo liso de mesma massa por metro; o número da barra é o nº de oitavos de polegada do Ø (no SI, ≈ mm). Medição: espaçamento médio = comprimento medido ÷ nº de nervuras de um lado (fora da área de marcação); altura média de ≥ 2 nervuras, com 3 medidas cada (centro e quartos). Só se rejeita por nervura com determinações no lote e pelo menos 10 nervuras adjacentes medidas de cada lado. Perímetro nominal = 3,14 × Ø.",
+   "valores": [
+    {"parametro": "Ângulo da nervura com o eixo", "valor": "≥ 45°; de 45° a 70° alternar o sentido; acima de 70° sem inversão", "item": "7.2", "cota": "esquemas/vergalhao-nervurado.svg#angulo"},
+    {"parametro": "Espaçamento médio máx.", "valor": "7/10 do Ø nominal", "item": "7.3", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Folga entre pontas das nervuras", "valor": "≤ 12,5 % do perímetro; costelas (> 2) e soma das folgas ≤ 25 %", "item": "7.4", "cota": "esquemas/vergalhao-nervurado.svg#folga"},
+    {"parametro": "Nº 4 [13] — Ø / espaçamento máx. / altura mín. / folga máx.", "valor": "12,7 / 8,9 / 0,51 / 4,9 mm (0,994 kg/m; 129 mm²)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Nº 6 [19]", "valor": "19,1 / 13,3 / 0,97 / 7,3 mm (2,235 kg/m; 284 mm²)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Nº 8 [25]", "valor": "25,4 / 17,8 / 1,27 / 9,7 mm (3,973 kg/m; 510 mm²)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#altura"},
+    {"parametro": "Nº 11 [36]", "valor": "35,8 / 25,1 / 1,80 / 13,7 mm (7,907 kg/m; 1006 mm²)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#folga"},
+    {"parametro": "Nº 18 [57]", "valor": "57,3 / 40,1 / 2,59 / 21,9 mm (20,24 kg/m; 2581 mm²)", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Tração e dobramento",
+   "item": "9, 12, Tabelas 2 e 3",
+   "texto": "CP = seção inteira da barra, tensão sobre a área nominal (A370, Anexo A9). Escoamento por extensão sob carga de 0,35 % (extensômetro ou diagrama) ou pela queda do ponteiro quando há patamar nítido. Rolos endireitados com cuidado, sem dobras locais (endireitamento insuficiente dá escoamento menor que o real). Dobramento em pino livre para girar, força contínua, CP bem enrolado, sem trinca no lado externo. Um ensaio de tração e um de dobramento por bitola e corrida. Reteste: fratura fora do terço central; ou resultado a até 14 MPa da resistência, 7 MPa do escoamento ou 2 pontos do alongamento → dois CPs novos, ambos aprovados; dobramento reprovado → dois CPs a ≥ 16 °C.",
+   "valores": [
+    {"parametro": "Escoamento — mín. / máx.", "valor": "420 / 540 MPa [60 / 78 ksi]", "item": "Tabela 2"},
+    {"parametro": "Resistência mín.", "valor": "550 MPa [80 ksi] e ≥ 1,25 × escoamento real", "item": "Tabela 2"},
+    {"parametro": "Alongamento em 8 in [203,2 mm] — nº 3–6 / 7–11 / 14 e 18", "valor": "14 / 12 / 10 %", "item": "Tabela 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Pino do dobramento a 180° — nº 3–5 / 6–8 / 9–11 / 14 e 18", "valor": "3 d / 4 d / 6 d / 8 d", "item": "Tabela 3", "cota": "esquemas/vergalhao-nervurado.svg#mandril", "nota": "O texto (9.2.1) remete às \"Tabelas 4 e 5\", mas os requisitos estão na Tabela 3 — erro de remissão da norma."},
+    {"parametro": "Temperatura mín. do reteste de dobramento", "valor": "16 °C [60 °F]", "item": "12.3.3"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg", "esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Massa, acabamento, relatório e marcação",
+   "item": "10, 11, 13, 15, 16",
+   "texto": "Nervuradas avaliadas pela massa nominal (excesso não rejeita); lisas pela tolerância de Ø (A510 abaixo de 3/8 in; A6 até 2 in). Ferrugem, costuras ou carepa não rejeitam se o CP escovado atender massa, seção e tração. Relatório por corrida: química completa, CE, tração e dobramento. Rejeição por análise de produto comunicada em 5 dias úteis. Marcação laminada num lado, nesta ordem: usina, nº da bitola, tipo de aço (\"W\"; \"W\" e \"S\" se atende também à A615) e grau (\"60\" [\"4\"] ou uma linha longitudinal contínua por ≥ 5 espaços, fora do centro). Barra métrica grau 420 pode substituir a de grau 60.",
+   "valores": [
+    {"parametro": "Variação de massa máx. (abaixo)", "valor": "6 %", "item": "10.1"},
+    {"parametro": "Linha de grau — extensão mín.", "valor": "5 espaços entre nervuras", "item": "16.3.4", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  }
+ ]
+}

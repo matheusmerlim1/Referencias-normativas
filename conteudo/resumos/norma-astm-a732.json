@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-A732",
+ "titulo": "ASTM A732/A732M (98) — Fundidos de precisão (cera perdida) de aço carbono e baixa liga para uso geral e de liga de cobalto para alta temperatura",
+ "secoes": [
+  {
+   "titulo": "Escopo, tratamento e composição",
+   "item": "1, 4, 5, Tabelas 1 e 2",
+   "texto": "Peças fundidas por microfusão (molde cerâmico feito em volta de modelo descartável de cera ou plástico, removido por aquecimento antes do vazamento): 15 graus de aço e 2 de liga de cobalto. Os números IC (1020, 4130, 52100…) servem só para comparação de nomenclatura. Graus de aço sempre tratados (recozido A, normalizado e revenido N, temperado e revenido Q), depois de resfriar abaixo da faixa de transformação; graus 21 e 31 (cobalto) brutos de fusão. Análise por corrida ou por corrida-mãe (carga única refinada de até 4500 kg, refundida só com desoxidantes). Na análise de produto, C amostrado a ≥ 6,4 mm da superfície (descarbonetação).",
+   "valores": [
+    {"parametro": "1A (IC 1020) — C / Mn", "valor": "0,15–0,25 / 0,20–0,60 %", "item": "Tabela 1"},
+    {"parametro": "2 / 3 / 4 (IC 1030/1040/1050) — C", "valor": "0,25–0,35 / 0,35–0,45 / 0,45–0,55 %; Mn 0,70–1,00 %", "item": "Tabela 1"},
+    {"parametro": "7Q (IC 4130) / 8Q (IC 4140) — C / Cr / Mo", "valor": "0,25–0,35 e 0,35–0,45 / 0,80–1,10 / 0,15–0,25 %", "item": "Tabela 1"},
+    {"parametro": "10Q (IC 4340) — C / Ni / Cr / Mo", "valor": "0,35–0,45 / 1,65–2,00 / 0,70–0,90 / 0,20–0,30 %", "item": "Tabela 1"},
+    {"parametro": "15A (IC 52100) — C / Cr", "valor": "0,95–1,10 / 1,30–1,60 %", "item": "Tabela 1"},
+    {"parametro": "Aços — P / S máx.", "valor": "0,04 / 0,045 %", "item": "Tabela 1"},
+    {"parametro": "Grau 21 (Co) — C / Cr / Ni / Mo", "valor": "0,20–0,30 / 25,00–29,00 / 1,75–3,75 / 5,00–6,00 %", "item": "Tabela 2"},
+    {"parametro": "Grau 31 (Co) — C / Cr / Ni / W", "valor": "0,45–0,55 / 24,50–26,50 / 9,50–11,50 / 7,00–8,00 %", "item": "Tabela 2"},
+    {"parametro": "Amostra de C — distância mín. da superfície fundida", "valor": "1/4 in [6,4 mm]", "item": "5.3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Qualidade, solda de reparo e inspeção",
+   "item": "6–10, S4–S6",
+   "texto": "Forma e dimensões conforme modelo/desenho do comprador; tolerâncias acordadas e anotadas no desenho. Superfície sem refratário aderido, carepa, trincas, rasgos a quente ou imperfeições nocivas; vazamentos não podem ser martelados, tampados ou impregnados. Reparo por solda com procedimento e soldador qualificados pela A488, metal de adição de química semelhante; peças recozidas ou para endurecer posterior são recozidas após o reparo, as tratadas são revenidas (pós-aquecimento opcional em 1A e 2A); soldas inspecionadas como a peça. Suplementares: partículas magnéticas (E709, fotos E125), radiografia (E94, padrões E446 ou E192) e líquido penetrante (E165; não há padrão ASTM para microfusão). Rejeição por análise em 30 dias.",
+   "valores": [
+    {"parametro": "Resto de canal (gate) — superfície a usinar / não usinada", "valor": "≤ 0,8 mm [0,03 in] / ≤ 0,3 mm [0,01 in]", "item": "7.1", "cota": "esquemas/fundido-superficie-defeitos.svg#canal-altura"}
+   ],
+   "figuras": ["esquemas/fundido-superficie-defeitos.svg"]
+  },
+  {
+   "titulo": "Tração (suplementares S3 e S25) e barra ICI",
+   "item": "S3, S25, Tabela 3, Fig. 1",
+   "texto": "Propriedades de cada corrida em barra fundida no mesmo tipo de molde (no formato ou usinada de bloco), tratada junto com as peças (S3) ou pelo fabricante para mostrar que a corrida atinge as propriedades quando o comprador fará o tratamento (S25, até dois retestes). CP pela A370 ou barra ICI da Fig. 1. Alongamento em 50 mm ou 4 Ø.",
+   "valores": [
+    {"parametro": "1A (recozido) — LR / LE / A", "valor": "414 / 276 MPa / 24 %", "item": "Tabela 3"},
+    {"parametro": "2Q / 3Q / 4Q (temperados)", "valor": "586/414 MPa, 10 % — 689/621 MPa, 10 % — 862/689 MPa, 5 %", "item": "Tabela 3"},
+    {"parametro": "5N / 6N (normalizados e revenidos)", "valor": "586/379 MPa, 22 % — 621/414 MPa, 20 %", "item": "Tabela 3"},
+    {"parametro": "7Q, 9Q, 14Q / 8Q, 10Q", "valor": "1030/793 MPa, 7 % / 1241/1000 MPa, 5 %", "item": "Tabela 3"},
+    {"parametro": "12Q (IC 6150) — LR / LE / A", "valor": "1310 / 1172 MPa / 4 %", "item": "Tabela 3"},
+    {"parametro": "15A — dureza", "valor": "≤ 100 HRB", "item": "Tabela 3, nota D"},
+    {"parametro": "Barra ICI — Ø da parte útil", "valor": "0,252 in [6,40 mm]", "item": "Fig. 1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d", "nota": "Lido da lista de equivalências métricas da Fig. 1 (0,005; 1/8; 0,252; 0,375; 0,385; 9/16; 1 1/4; 3 in) — a atribuição de cada número a cada cota não aparece no texto."},
+    {"parametro": "Barra ICI — comprimento total", "valor": "3 in [75 mm]", "item": "Fig. 1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo", "nota": "Leitura da figura — conferir."}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Ligas de cobalto 21 e 31 — alta temperatura",
+   "item": "S26, S27, Apêndice X1",
+   "texto": "Ligas austeníticas de solução sólida, fortes sem tratamento; envelhecem em serviço (carbonetos) entre 700 e 1150 °C; seções grossas da 31 podem pedir solubilização. Grau 21 (27 Cr – 5,5 Mo – 2,8 Ni): resiste a atmosferas oxidantes e redutoras até 1150 °C, bom ao choque térmico, alta tensão até 815 °C; usado em palhetas de turbina a gás e turbocompressores. Grau 31 (25,5 Cr – 10,5 Ni – 7,5 W): alta resistência até ~815 °C, moderada até 980 °C, boa oxidação, choque térmico e fadiga. Projeto: a tensão de ruptura em 100 000 h (extrapolada) costuma servir melhor que 50 % da tensão de fluência; corrosão a quente, tensões térmicas e principalmente superaquecimento encurtam a vida — +110 °C corta a resistência à ruptura pela metade.",
+   "valores": [
+    {"parametro": "Tração a 820 °C (S26) — 21 / 31", "valor": "LR ≥ 360 / 380 MPa; A ≥ 10 % em 4D", "item": "Tabela S26.1"},
+    {"parametro": "Ruptura a 820 °C (S27) — 21 / 31", "valor": "160 / 205 MPa; vida ≥ 15 h; A ≥ 5 %", "item": "Tabela S27.1"},
+    {"parametro": "Grau 21 — ruptura típica a 815 °C em 1000 h", "valor": "93 MPa", "item": "Tabela X1.1"},
+    {"parametro": "Grau 21 — Charpy V médio envelhecido (650–980 °C)", "valor": "> 27 J [20 ft·lbf]", "item": "X1.3.3"},
+    {"parametro": "Grau 31 — tração média bruta a 815 °C", "valor": "63 200 psi (≈ 436 MPa); 15 %", "item": "X1.4.3", "nota": "A norma escreve \"[43.5 MPa]\" — erro de conversão da própria norma."},
+    {"parametro": "Grau 31 — ruptura típica a 815 °C em 100 h", "valor": "27 000 psi (≈ 186 MPa)", "item": "Tabela X1.2", "nota": "A tabela traz 159 MPa ao lado de 27 000 psi (repete o valor de 500 h) — erro da própria norma."}
+   ]
+  }
+ ]
+}

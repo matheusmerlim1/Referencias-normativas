@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 620" width="1150" height="620" role="img" aria-label="Fundido temperado — posição dos corpos de prova em relação à espessura T">
+<title>Fundido temperado e revenido — posição dos corpos de prova em relação à espessura T (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.15;stroke:#666;stroke-width:1.6}
+  .r{fill:#c0392b;fill-opacity:.25;stroke:#b03a2e;stroke-width:1.6}
+  .y{fill:#f0c75e;fill-opacity:.6;stroke:#b7950b;stroke-width:1.6}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Fundido temperado — onde tirar os corpos de prova (T = espessura da parede)</text>
+
+<!-- 1. parede da peça com CP a 1/4 T -->
+<text class="n" x="40" y="65">Parede da peça (seção)</text>
+<rect class="s" x="40" y="80" width="420" height="120"/>
+<rect class="r" x="120" y="102" width="220" height="16"/>
+<g id="cota-T" class="cota"><line class="d" x1="480" y1="80" x2="480" y2="200" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="488" y="145">T</text></g>
+<g id="cota-quarto-T" class="cota"><line class="d" x1="100" y1="80" x2="100" y2="110" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="48" y="235">eixo do CP ≥ 1/4 T da face</text></g>
+<g id="cota-gage-T" class="cota"><line class="d" x1="40" y1="160" x2="120" y2="160" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="130" y="185">base de medida ≥ T de outra face tratada</text></g>
+
+<!-- 2. cupom separado 3T x 3T x T -->
+<text class="n" x="600" y="65">Cupom fundido à parte</text>
+<path class="sl" d="M610,120 l60,-40 h180 l-60,40 z"/>
+<rect class="s" x="610" y="120" width="180" height="60"/>
+<path class="sl" d="M790,120 l60,-40 v60 l-60,40 z"/>
+<rect class="r" x="640" y="136" width="120" height="12"/>
+<g id="cota-cupom" class="cota"><line class="d" x1="610" y1="200" x2="790" y2="200" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="640" y="220">3T × 3T × T (mín.)</text></g>
+
+<!-- 3. almofada térmica soldada -->
+<text class="n" x="40" y="290">Almofada térmica (buffer) soldada sobre a face</text>
+<rect class="s" x="40" y="360" width="420" height="110"/>
+<rect class="y" x="110" y="320" width="280" height="40"/>
+<path class="d" d="M110,360 l-8,0 l8,-8 z M390,360 l8,0 l-8,-8 z"/>
+<rect class="r" x="170" y="378" width="160" height="14"/>
+<g id="cota-almofada" class="cota"><line class="d" x1="110" y1="308" x2="390" y2="308" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="410" y="315">almofada T × T × 3T</text></g>
+<g id="cota-buffer-distancia" class="cota"><line class="d" x1="350" y1="360" x2="350" y2="385" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="358" y="395">distância à face com almofada</text></g>
+
+<!-- 4. prolongamento -->
+<text class="n" x="600" y="290">Prolongamento de peça usinada antes do tratamento</text>
+<rect class="s" x="610" y="320" width="300" height="150"/>
+<rect class="s" x="910" y="370" width="150" height="60"/>
+<rect class="r" x="960" y="392" width="80" height="12"/>
+<g id="cota-prolongamento-1" class="cota"><line class="d" x1="1080" y1="370" x2="1080" y2="398" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="960" y="355">≥ 1ª face tratada</text></g>
+<g id="cota-prolongamento-2" class="cota"><line class="d" x1="1040" y1="450" x2="1060" y2="450" marker-start="url(#a)" marker-end="url(#a)"/><line class="d" x1="1040" y1="404" x2="1040" y2="450"/><text class="n" x="900" y="495">≥ 2ª face tratada (ponta)</text></g>
+
+<!-- 5. cupom de solda: Charpy a t/4 -->
+<text class="n" x="40" y="520">Chapa de qualificação de solda — Charpy no metal de solda</text>
+<path class="s" d="M40,540 h200 l20,50 h-220 z"/>
+<path class="s" d="M300,540 h200 v50 h-220 z"/>
+<path class="y" d="M240,540 h60 l-20,50 h-20 z"/>
+<rect class="r" x="200" y="550" width="120" height="10"/>
+<g id="cota-solda-quarto-t" class="cota"><line class="d" x1="520" y1="540" x2="520" y2="555" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="530" y="555">eixo do CP ≥ t/4 da superfície</text></g>
+
+<text class="n m" x="575" y="612">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

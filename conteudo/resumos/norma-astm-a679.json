@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-A679",
+ "titulo": "ASTM A679/A679M (93) — Arame de aço de alta resistência, trefilado duro (para molas)",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e composição",
+   "item": "1, 4, 5, Tabela 2",
+   "texto": "Arame redondo sem revestimento, trefilado a frio até alta resistência, para molas mecânicas e formas de arame sob tensão estática alta ou carga dinâmica pouco frequente. Requisitos gerais pela A510/A510M. Qualquer processo de aciaria, lingote ou contínuo; sem rechupe nocivo nem segregação excessiva; acabamento próprio para conformar ou enrolar (não é fornecido com revestimento metálico). Análise de cada corrida; análise de produto pela Tabela 10 da A510.",
+   "valores": [
+    {"parametro": "C / Mn", "valor": "0,65–1,00 / 0,20–1,30 %", "item": "Tabela 2"},
+    {"parametro": "P máx. / S máx. / Si", "valor": "0,040 / 0,050 / 0,15–0,35 %", "item": "Tabela 2"},
+    {"parametro": "Variação dentro de um lote — C / Mn", "valor": "≤ 0,13 / ≤ 0,30 %", "item": "Tabela 2, notas A e B"}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+  },
+  {
+   "titulo": "Resistência à tração e enrolamento",
+   "item": "6, Tabelas 1 e 3",
+   "texto": "Um CP de tração e um de enrolamento (wrap) a cada 10 rolos ou fração do lote, cobrindo toda corrida do lote; enrolamento com amostra de qualquer ponta do rolo, ensaios pela A370. A resistência cai com o aumento do Ø; valores intermediários podem ser interpolados. Mandril do enrolamento em múltiplos de X = Ø do arame.",
+   "valores": [
+    {"parametro": "Ø 0,50 mm [0,020 in]", "valor": "2400–2650 MPa [350–387 ksi]", "item": "Tabela 1", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Ø 1,00 mm", "valor": "2150–2400 MPa", "item": "Tabela 1", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Ø 2,00 mm", "valor": "1950–2200 MPa", "item": "Tabela 1", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Ø 3,00 mm [0,162 in ≈ 249–275 ksi]", "valor": "1800–2000 MPa", "item": "Tabela 1", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Ø 5,00 mm (maior da tabela SI) / 0,207 in", "valor": "1650–1850 MPa / 238–264 ksi", "item": "Tabela 1", "cota": "esquemas/arame-mola-ensaios.svg#D"},
+    {"parametro": "Mandril do enrolamento — Ø > 0,50 a 3,00 mm / > 3,00 a 5,00 mm", "valor": "2X / 4X", "item": "Tabela 3", "cota": "esquemas/arame-mola-ensaios.svg#mandril", "nota": "No texto extraído aparece \"23\" e \"43\" (o \"X\" virou \"3\"); leitura 2X/4X pela nota da tabela."}
+   ],
+   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias, acabamento e fornecimento",
+   "item": "7, 8, 13, Tabela 4",
+   "texto": "Arame sem dobras e com cast correto: uma espira cortada do rolo, deitada numa superfície plana, não deve saltar demais nem ondular. Cada rolo é um comprimento contínuo, bem amarrado; soldas só antes da trefilação. Superfície lisa, sem ferrugem, costuras, pites ou marcas de fieira que prejudiquem a mola; CP com defeito ou solda pode ser substituído. Massa e embalagem do rolo por acordo; etiqueta com Ø, pedido, norma, corrida e fabricante; embalagem pela A700.",
+   "valores": [
+    {"parametro": "Tolerância de Ø e ovalização — até 0,70 mm", "valor": "± 0,02 mm / 0,02 mm", "item": "Tabela 4", "cota": "esquemas/asme-ii-arame-diametro.svg#D"},
+    {"parametro": "Tolerância de Ø e ovalização — 0,70 a 2,00 mm", "valor": "± 0,03 mm / 0,03 mm", "item": "Tabela 4", "cota": "esquemas/asme-ii-arame-diametro.svg#ovalizacao"},
+    {"parametro": "Tolerância de Ø e ovalização — acima de 2,00 mm", "valor": "± 0,05 mm / 0,05 mm", "item": "Tabela 4", "cota": "esquemas/asme-ii-arame-diametro.svg#ovalizacao"},
+    {"parametro": "Em polegadas — 0,020–0,028 / > 0,028–0,075 / > 0,075–0,207 in", "valor": "± 0,0008 / 0,001 / 0,002 in (mesma ovalização)", "item": "Tabela 4", "cota": "esquemas/asme-ii-arame-diametro.svg#D"}
+   ],
+   "figuras": ["esquemas/asme-ii-arame-diametro.svg", "esquemas/arame-rolo-cast.svg"]
+  }
+ ]
+}

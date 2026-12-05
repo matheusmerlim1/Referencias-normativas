@@ -1,0 +1,61 @@
+{
+ "id": "ASTM-A793",
+ "titulo": "ASTM A793 (96) — Chapa de piso laminada de aço inoxidável",
+ "secoes": [
+  {
+   "titulo": "Escopo, graus e padrões",
+   "item": "1, 3–5, Tabela 2",
+   "texto": "Chapas de piso de inox até 1/2 in para cozinhas, banheiros, praças de máquinas, degraus de escada, plataformas de armamento e pisos de convés (uso naval). Padrões A, B e C (figuras angulares) são intercambiáveis, à escolha do fabricante. Recozimento é o último tratamento. Requisitos gerais pela A480; embalagem pela A700 (ou MIL-STD-163 para governo). Análise de corrida informada; lote de análise = mesma corrida (sem identificação, ≤ 22,7 t, com cinco amostras); produto pelas tolerâncias da A480.",
+   "valores": [
+    {"parametro": "Espessura máx.", "valor": "1/2 in [12,7 mm]", "item": "1.1", "cota": "esquemas/chapa-piso-relevo.svg#espessura"},
+    {"parametro": "304 / 304L — C máx. / Ni / Cr", "valor": "0,08 e 0,030 / 8,00–10,50 e 8,00–12,00 / 18,00–20,00 %", "item": "Tabela 2"},
+    {"parametro": "316 / 316L — C máx. / Ni / Cr / Mo", "valor": "0,08 e 0,030 / 10,00–14,00 / 16,00–18,00 / 2,00–3,00 %", "item": "Tabela 2"},
+    {"parametro": "Todos — Mn / P / S / Si / N máx.", "valor": "2,00 / 0,045 / 0,030 / 0,75 / 0,10 %", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/chapa-piso-relevo.svg"]
+  },
+  {
+   "titulo": "Espessura, massa e altura do relevo",
+   "item": "7.1, 7.2, 7.4, Tabela 1",
+   "texto": "Espessura medida na base das figuras, a pelo menos 9,5 mm da borda, sem contar o relevo. Verso plano, mas chapas abaixo de ≈ 25,5 kg/m² podem ter o verso oco sob as figuras (\"hollow back\"). Massa real até 8 % acima da tabela.",
+   "valores": [
+    {"parametro": "Ponto de medição da espessura — distância mín. da borda", "valor": "3/8 in [9,5 mm]", "item": "7.4", "cota": "esquemas/chapa-piso-relevo.svg#borda-medicao"},
+    {"parametro": "Verso oco — 0,64 mm nominal (mín. 0,38)", "valor": "5,37 kg/m²; relevo ≥ 0,64 mm", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#espessura"},
+    {"parametro": "Verso oco — 1,27 / 1,59 / 1,98 mm", "valor": "11,23 / 14,16 / 17,09 kg/m²; relevo ≥ 0,89 mm", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#relevo"},
+    {"parametro": "Verso oco — 2,38 / 2,77 / 3,18 mm", "valor": "19,23 / 22,41 / 25,64 kg/m²; relevo ≥ 0,89 / 0,76 / 0,76 mm", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#relevo"},
+    {"parametro": "Verso plano — 2,38 / 2,77 / 3,18 mm", "valor": "23,80 / 26,85 / ≈ 29,9 kg/m²; relevo ≥ 0,89 / 1,14 / 1,40 mm", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#relevo", "nota": "A tabela traz 6.125 lb/ft² com \"(23.90)\" kg/m² — o correto seria ≈ 29,9 (erro da norma ou da extração)."},
+    {"parametro": "Verso plano — 3,56 a 4,37 mm", "valor": "32,96–39,06 kg/m²; relevo ≥ 1,40 mm", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#relevo"},
+    {"parametro": "Verso plano — 4,76 a 6,35 mm", "valor": "42,11–54,32 kg/m²; relevo ≥ 1,52 mm", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#relevo"},
+    {"parametro": "Espessura mín. na base — 3,18 / 6,35 mm nominais", "valor": "2,79 / 5,97 mm", "item": "Tabela 1", "cota": "esquemas/chapa-piso-relevo.svg#espessura"},
+    {"parametro": "Excesso de massa máx.", "valor": "8 %", "item": "7.2"}
+   ],
+   "figuras": ["esquemas/chapa-piso-relevo.svg"]
+  },
+  {
+   "titulo": "Tolerâncias, figuras e corte",
+   "item": "7.3, 7.5, 7.6, 8, Tabela 3",
+   "texto": "Figuras em posição angular em relação às linhas horizontal e vertical, com passo uniforme (Figs. 1 e 2), cobrindo pelo menos 30 % de uma face. Corte em linha a ≈ 45° do eixo das figuras, cortando o mínimo de relevo.",
+   "valores": [
+    {"parametro": "Largura ≤ 1219 mm, comprimento ≤ 6096 mm — a mais (esp. < 3/8 / 3/8–1/2 in)", "valor": "largura 3,2 e comprimento 4,8 / 4,8 e 6,4 mm", "item": "Tabela 3", "cota": "esquemas/chapa-piso-relevo.svg#comprimento"},
+    {"parametro": "Largura 1219–1524 mm — a mais", "valor": "4,8 e 6,4 / 6,4 e 7,9 mm", "item": "Tabela 3", "cota": "esquemas/chapa-piso-relevo.svg#largura"},
+    {"parametro": "Largura e comprimento a menos", "valor": "≤ 1/4 in [6,3 mm]", "item": "7.3", "cota": "esquemas/chapa-piso-relevo.svg#largura"},
+    {"parametro": "Flecha das figuras", "valor": "3/8 in × (pés de comprimento)/5", "item": "7.5", "cota": "esquemas/chapa-piso-relevo.svg#camber-relevo"},
+    {"parametro": "Comprimento da figura na base", "valor": "15,9 a 38,1 mm [5/8 a 1 1/2 in]", "item": "7.6", "cota": "esquemas/chapa-piso-relevo.svg#figura-comprimento"},
+    {"parametro": "Variação do passo entre figuras", "valor": "± 1/32 in [0,8 mm]", "item": "7.6", "cota": "esquemas/chapa-piso-relevo.svg#passo"},
+    {"parametro": "Área mín. coberta pelo relevo", "valor": "30 % de uma face", "item": "7.6"}
+   ],
+   "figuras": ["esquemas/chapa-piso-relevo.svg"]
+  },
+  {
+   "titulo": "Dobramento e permeabilidade magnética",
+   "item": "6",
+   "texto": "Lote mecânico = mesma espessura e corrida (sem identificação, ≤ 22,7 t). Dois CPs longitudinais de dobramento por lote (cinco sem identificação de corrida), cada um de uma chapa, dobrados a frio 180° sobre si mesmos com as figuras para dentro: o relevo não pode soltar nem o aço trincar. Permeabilidade (se pedida) no estado recozido de usina, com indicador MIL-I-17214, em amostra grande o bastante para o encruamento do corte não influir.",
+   "valores": [
+    {"parametro": "CP de dobramento", "valor": "457 × 51 mm [18 × 2 in]; 180°, sobre si mesmo", "item": "6.2", "cota": "esquemas/chapa-piso-relevo.svg#cp-dobramento"},
+    {"parametro": "Amostra de permeabilidade (mín.)", "valor": "30 × 50 mm, espessura ≤ 13 mm", "item": "6.3.2", "cota": "esquemas/chapa-piso-relevo.svg#cp-dobramento"},
+    {"parametro": "Permeabilidade magnética máx.", "valor": "1,20", "item": "6.3.3"}
+   ],
+   "figuras": ["esquemas/chapa-piso-relevo.svg"]
+  }
+ ]
+}

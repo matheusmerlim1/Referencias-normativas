@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-A722",
+ "titulo": "ASTM A722/A722M (98) — Barras de aço de alta resistência, sem revestimento, para concreto protendido",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e composição",
+   "item": "1, 4, 5",
+   "texto": "Barras de alta resistência sem revestimento para concreto pré e pós-tracionado e tirantes de ancoragem no solo protendidos. Tipo I liso e tipo II nervurado. Laminadas de corridas identificadas; depois estiradas a frio a pelo menos 80 % da resistência mínima e aliviadas de tensões. Química a critério do fabricante, só com teto de P e S; análise de cada corrida (informada ao comprador se pedido no S3).",
+   "valores": [
+    {"parametro": "P / S máx. (corrida)", "valor": "0,040 / 0,050 %", "item": "5.1.2"},
+    {"parametro": "P e S no produto — excesso máx. sobre a corrida", "valor": "0,008 %", "item": "5.2"},
+    {"parametro": "Pré-estiramento a frio mín.", "valor": "80 % da resistência mínima", "item": "4.2"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Tração",
+   "item": "6, 15.3",
+   "texto": "CP = barra inteira (nada de CP usinado); tensões sobre a área nominal (tipo I) ou efetiva (tipo II). Escoamento por extensão sob carga com deformação total de 0,7 % ou por offset de 0,2 %. Um CP por 36 t de cada bitola e corrida, mínimo dois por corrida, após o processamento final. Reteste: fratura fora do terço central → novo ensaio; resultado reprovado → dois CPs novos da mesma corrida e bitola, e qualquer falha rejeita. Curva carga × alongamento fornecida se pedida; no tipo II usar E = 205 GPa no cálculo do alongamento (as curvas de usina variam demais para medir E).",
+   "valores": [
+    {"parametro": "Resistência à tração mín.", "valor": "1035 MPa [150 ksi]", "item": "6.2.1"},
+    {"parametro": "Escoamento mín. — tipo I / tipo II", "valor": "85 % / 80 % da resistência mín.", "item": "6.2.2"},
+    {"parametro": "Alongamento mín. após ruptura", "valor": "4,0 % em 20 Ø ou 7,0 % em 10 Ø", "item": "6.2.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Módulo de elasticidade para cálculo (tipo II)", "valor": "205 GPa [29 700 ksi]", "item": "15.3"},
+    {"parametro": "Estricção mín. (S2, tipo I)", "valor": "20 %", "item": "S2.1"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg"]
+  },
+  {
+   "titulo": "Dimensões, nervuras e tolerâncias",
+   "item": "7–9, Tabelas 1 a 3",
+   "texto": "Tipo II: nervuras uniformes, iguais nos dois lados; área projetada mínima = 0,75 π d h / s. Medição como nas barras de armadura (espaçamento médio por contagem; altura em 2 nervuras × 3 pontos), uma barra a cada 30 t do lote; rejeição só com ≥ 10 nervuras adjacentes medidas de cada lado. Se as nervuras formam rosca para luva, o fabricante demonstra que barra cortada em qualquer ponto pode ser emendada e a emenda atinge a resistência mínima. Área nominal do tipo II = massa menos 3,5 % (nervuras ineficazes); o Ø nominal do tipo II é só identificação.",
+   "valores": [
+    {"parametro": "Tipo I — Ø 3/4 in / 1 in / 1 3/8 in", "valor": "284 / 503 / 955 mm²; 2,23 / 3,97 / 7,52 kg/m", "item": "Tabela 1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Tipo II — 15 mm (5/8) / 26 mm (1) / 36 mm (1 3/8)", "valor": "181 / 548 / 1019 mm²; 1,46 / 4,48 / 8,28 kg/m", "item": "Tabela 2", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Tipo II — 46 mm (1 3/4) / 65 mm (2 1/2)", "valor": "1664 / 3331 mm²; 13,54 / 27,10 kg/m", "item": "Tabela 2", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Espaçamento médio máx. das nervuras", "valor": "0,7 × Ø nominal (15 mm: 11,1; 26 mm: 17,8; 65 mm: 44,5 mm)", "item": "7.1, Tabela 3", "cota": "esquemas/vergalhao-nervurado.svg#espacamento"},
+    {"parametro": "Altura média mín. — 15 / 26 / 36 / 65 mm", "valor": "0,7 / 1,3 / 1,8 / 2,9 mm", "item": "Tabela 3", "cota": "esquemas/vergalhao-nervurado.svg#altura"},
+    {"parametro": "Área projetada mín. — 15 / 26 / 65 mm", "valor": "2,4 / 4,4 / 9,7 mm²/mm", "item": "Tabela 3", "cota": "esquemas/vergalhao-nervurado.svg#altura"},
+    {"parametro": "Tolerância de Ø — tipo I", "valor": "+0,75 / −0,25 mm [+0,030 / −0,010 in]", "item": "9.1", "cota": "esquemas/vergalhao-nervurado.svg#diametro"},
+    {"parametro": "Tolerância de massa — tipo II", "valor": "+3 % / −2 %", "item": "9.2"}
+   ],
+   "figuras": ["esquemas/vergalhao-nervurado.svg"]
+  },
+  {
+   "titulo": "Entrega, rejeição e dobramento suplementar",
+   "item": "11, 13, 14, S1",
+   "texto": "Embalagem comercial do fabricante (A700 se pedido). Barras separadas por bitola; feixes com etiqueta durável e à prova d'água (corrida, bitola, A722, fabricante e a frase \"barras de protensão de alta resistência\"); as duas pontas de cada barra pintadas de amarelo. Etiquetas ao tempo perdem legibilidade com o tempo. Rejeição por análise de produto em 5 dias úteis; amostras guardadas 2 semanas. Dobramento suplementar (S1): CP inteiro a ≥ 15 °C, dobrado 135° sobre pino livre (ou pino central com apoios livres), sem trinca externa; um por 20 t por bitola e corrida, mínimo dois; outros métodos permitidos, mas falha neles não rejeita.",
+   "valores": [
+    {"parametro": "Pino do dobramento a 135° — 15 a 26 mm / 32 e 36 mm / 46 e 65 mm", "valor": "6 t / 8 t / 10 t (t = Ø nominal)", "item": "Tabela S1", "cota": "esquemas/barra-cabecote-ancoragem.svg#mandril"},
+    {"parametro": "Ângulo do dobramento suplementar", "valor": "135°", "item": "Tabela S1", "cota": "esquemas/barra-cabecote-ancoragem.svg#angulo"},
+    {"parametro": "Temperatura mín. do CP de dobramento", "valor": "15 °C [59 °F]", "item": "S1.1"}
+   ],
+   "figuras": ["esquemas/barra-cabecote-ancoragem.svg"]
+  }
+ ]
+}

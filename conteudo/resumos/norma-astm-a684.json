@@ -1,0 +1,35 @@
+{
+ "id": "ASTM-A684",
+ "titulo": "ASTM A684/A684M (86, reaprovada 1998) — Tira de aço alto carbono laminada a frio",
+ "secoes": [
+  {
+   "titulo": "Tipos, acabamentos e estrutura",
+   "item": "1, 3, 5, 6, 7, 9",
+   "texto": "Tira de alto carbono laminada a frio em quatro condições: esferoidizada macia (máxima conformação a frio, menor dureza do grau), recozida macia (conformação moderada, dureza máxima), dureza intermediária (pouca conformação ou peça rígida e elástica, faixa de dureza pedida; obtida por laminação após o recozimento e/ou variando o recozimento) e dura (full hard, para peças planas, dureza mínima acordada; perlítica, esferoidizada ou mista). Química: graus e faixas da A682, que também dá os requisitos gerais. Estruturas: perlita na laminada sem recozimento intermediário; recozida majoritariamente esferoidizada; esferoidizada praticamente sem perlita (um exame micrográfico por lote). Passe de encruamento leve (pinch pass) opcional para planeza, óleo, superfície e reduzir linhas de distensão (marcas alongadas que surgem ao deformar material totalmente recozido além do escoamento). Acabamento nº 1 fosco (rolos rugosos; bom para tinta e para estampar) ou nº 2 brilhante comum; oleada ou seca; bordas nº 1 a nº 6 da A682.",
+   "valores": [],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Dureza",
+   "item": "8.1, Figs. 1 e 2, Tabela 1",
+   "texto": "Recozida e esferoidizada: dureza máxima conforme o teor de C (curvas aproximadas das Figs. 1 e 2). Dureza intermediária: o comprador dá máximo e mínimo, com faixa de 10 pontos na mesma escala, sem sobrepor escalas: abaixo de HRB 100 usar só B/T; acima de HRC 20 só C/N. Um ensaio por lote, pela A370. A escala depende da espessura.",
+   "valores": [
+    {"parametro": "Escala B / 30T / 15T", "valor": "> 0,8 mm / 0,5–0,8 mm / < 0,5 mm [> 0,030 / 0,020–0,030 / < 0,020 in]", "item": "Tabela 1", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Escala C / 30N / 15N", "valor": "> 1,0 mm / 0,6–1,0 mm / < 0,6 mm [> 0,040 / 0,025–0,040 / < 0,025 in]", "item": "Tabela 1", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Faixa mínima da dureza intermediária", "valor": "10 pontos na mesma escala", "item": "8.1.2"},
+    {"parametro": "Limite entre escalas", "valor": "HRB 100 (15T93 / 30T82) e HRC 20 (15N69,5 / 30N41,5)", "item": "8.1.2"}
+   ],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Dobramento a frio",
+   "item": "8.2, Tabela 2",
+   "texto": "Esferoidizada e recozida: CP de espessura total, transversal à laminação, bordas arredondadas e sem rebarba (pode limar ou usinar), dobrado 180° sem trinca visível no lado tracionado; um por lote. Os raios valem só para o CP; na fabricação pode ser preciso raio maior. Tira estreita demais para CP transversal: longitudinal, com raio reduzido de 1 t.",
+   "valores": [
+    {"parametro": "Raio interno — recozida / esferoidizada (180°)", "valor": "3 t / 2 t", "item": "Tabela 2", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Espessura até a qual a tabela vale", "valor": "0,100 in [2,5 mm]; acima, consultar o produtor", "item": "Tabela 2, nota A", "cota": "esquemas/asme-ii-dobramento-cp.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  }
+ ]
+}

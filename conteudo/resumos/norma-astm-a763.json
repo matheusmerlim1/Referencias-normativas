@@ -1,0 +1,64 @@
+{
+ "id": "ASTM-A763",
+ "titulo": "ASTM A763 (93, reaprovada 1999) — Práticas para detectar suscetibilidade a ataque intergranular em aços inoxidáveis ferríticos",
+ "secoes": [
+  {
+   "titulo": "As quatro práticas e quando usar",
+   "item": "1, Tabelas 1 e 2",
+   "texto": "Quatro ensaios para inox ferrítico: W — ataque eletrolítico em ácido oxálico, triagem rápida que só aprova (estrutura aceitável dispensa os demais; inaceitável manda para X, Y ou Z), indicada para os graus estabilizados/de alta pureza (18Cr-2Mo, XM27, XM33, 26-3-3); X — sulfato férrico + ácido sulfúrico em ebulição (pega carbonetos/nitretos de Cr e também fases chi/sigma e carbonitretos de Ti, sem distinguir a causa; graus estabilizados podem dar taxa alta por motivo alheio à sensitização); Y — cobre + sulfato de cobre + 50 % de ácido sulfúrico; Z — cobre + sulfato de cobre + 16 % de ácido sulfúrico, avaliado por dobramento. Avaliação por perda de massa, microscópio ou dobramento, conforme a Tabela 1; ligas fora da tabela, por acordo. Os tipos 430, 434, 436 e 446 não estabilizados não sofrem ataque intergranular recozidos e em geral não são usados soldados em meio agressivo.",
+   "valores": [
+    {"parametro": "Prática W — ataque", "valor": "1 A/cm² por 1,5 min em ácido oxálico 10 %; solução < 50 °C", "item": "3.1.8, 6.1, 7.1"},
+    {"parametro": "Prática X — duração", "valor": "24 h, 72 h ou 120 h (XM27, 29Cr-4Mo, 29Cr-4Mo-2Ni)", "item": "Tabela 1"},
+    {"parametro": "Prática Y — duração", "valor": "96 h ou 120 h (XM27, XM33, 26-3-3, 29-4C, 29Cr-4Mo, 29Cr-4Mo-2Ni)", "item": "Tabela 1"},
+    {"parametro": "Prática Z — duração / critério", "valor": "24 h / sem fissuras no dobramento (430, 434, 436, XM8, 18Cr-2Mo)", "item": "Tabela 1, 28.1.3"},
+    {"parametro": "Práticas por liga (exemplos)", "valor": "430: X, Z; 446: X, Y; XM27: W, X, Y; 18Cr-2Mo: W, Z; 29-4C: Y", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Aparelhagem e preparação dos corpos de prova",
+   "item": "3, 4",
+   "texto": "W: fonte CC de 15 V e 20 A, amperímetro 0–30 A, resistência variável, catodo de inox (béquer de 1 L) e microscópio de 250 a 500×. X, Y e Z: frasco Erlenmeyer de 1 L com junta esmerilhada 45/50 e condensador Allihn ou Soxhlet de no mínimo quatro bulbos (não vale condensador de dedo frio), berços de vidro furados, pedras de ebulição resistentes ao ácido (há relato de ebulição violenta), graxa de silicone e chapa elétrica. CP representando a superfície de serviço; sensitização ou soldagem como na fabricação, por acordo. W: seção transversal com as duas superfícies e a solda, lixada até grana 400 (3/0). X, Y, Z: todas as faces e bordas lixadas com grana 80 ou 120, sem jateamento, sem carepa; marcar o CP depois de tratar e lixar; desengraxar sem clorados.",
+   "valores": [
+    {"parametro": "Área total recomendada do CP (X, Y, Z)", "valor": "5 a 20 cm²", "item": "4.2", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#comprimento"},
+    {"parametro": "CP soldado — metal base não afetado de cada lado", "valor": "≤ 13 mm [1/2 in] além da solda e ZTA", "item": "4.2", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#metal-base-lado"},
+    {"parametro": "Prática W — acabamento da seção polida", "valor": "lixa grana 80/120 → até 400 (3/0)", "item": "4.5", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#area-polida"}
+   ],
+   "figuras": ["esquemas/inox-corrosao-intergranular-ensaios.svg"]
+  },
+  {
+   "titulo": "Prática W — classificação das estruturas",
+   "item": "5–10",
+   "texto": "Ataque com corrente (em ampères) igual à área imersa (em cm²), sem mergulhar a garra; capela (gás tóxico e irritante); dois béqueres alternados para manter a solução fria. Enxaguar em água quente e depois acetona ou álcool. Microscópio de 250 a 500×. Aceitáveis: degraus (só degraus entre grãos, sem valas) e dupla (algumas valas, mas nenhum grão inteiramente cercado). Inaceitável: valas — um ou mais grãos inteiramente cercados — exige X, Y ou Z.",
+   "valores": [
+    {"parametro": "Estrutura inaceitável (valas)", "valor": "≥ 1 grão totalmente cercado por valas", "item": "10.2.1", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#grao-valas"}
+   ],
+   "figuras": ["esquemas/inox-corrosao-intergranular-ensaios.svg"]
+  },
+  {
+   "titulo": "Soluções e procedimento das práticas X, Y e Z",
+   "item": "13, 15, 18, 19, 21, 25, 26, 28",
+   "texto": "X: 400 mL de água destilada + 236 mL de H2SO4 (95–98 %) acrescentado devagar + 25 g de sulfato férrico; ferver até dissolver. Y: mesma base com 72 g de CuSO4·5H2O e uma peça de cobre limpa num berço próprio. Z: 100 g de CuSO4·5H2O em 700 mL de água + 100 mL de H2SO4, completando 1000 mL (≈ 6 % CuSO4 e 16 % H2SO4), com granalha ou limalha de cobre eletrolítico cobrindo todas as faces do CP; partir da solução ambiente e contar o tempo do início da fervura. Medir a área (incluindo furos) e pesar a 0,001 g antes; um CP por berço, sem encostar (3 ou 4 por frasco); marcar o nível do líquido — perda apreciável invalida (refazer com solução nova e CP relixado). Na X, repor sulfato férrico se a perda total passar de 2 g (consome 10 g por grama de inox dissolvido); depósitos de óxido no frasco saem com HCl 10 % fervente. Cobre aderido na Z sai com ácido nítrico concentrado a frio.",
+   "valores": [
+    {"parametro": "Volume de solução (X e Y)", "valor": "600 mL", "item": "13.1, 19.1"},
+    {"parametro": "Peça de cobre (Y)", "valor": "≈ 3,2 × 19 × 38 mm [1/8 × 3/4 × 1 1/2 in] (ou área equivalente em granalha)", "item": "18.1.3"},
+    {"parametro": "Z — volume mín. de solução por área de CP", "valor": "8 mL/cm² [50 mL/in²]", "item": "28.1"},
+    {"parametro": "Z — CPs por recipiente / período", "valor": "até 3 / 24 h (48 ou 72 h sem trocar solução)", "item": "28.1.1, 28.1.3"},
+    {"parametro": "Balança / lupa", "valor": "0,001 g / ≥ 40×", "item": "12.1, 18.1"}
+   ]
+  },
+  {
+   "titulo": "Avaliação: perda de massa, microscópio e dobramento",
+   "item": "30–32",
+   "texto": "Perda de massa convertida em taxa de penetração; a taxa que caracteriza ataque intergranular depende da liga e é acordada. Microscópio binocular a 40× nas práticas X e Y: queda de grãos indica ataque (quantidade tolerável acordada). Dobramento (Z): 180° sobre raio igual a 2 vezes a espessura, nunca mais severo que a norma do produto; material pouco dúctil — achar antes o ângulo máximo sem trinca num CP não ensaiado; soldados dobrados com solda e ZTA tracionadas; chapa em duplicata para tracionar as duas faces (carbonetação de uma face na laminação); barras redondas com a superfície original por fora; tubos achatados (A370). Exame a 5–20×: fissuras ou trincas = ataque intergranular; na dúvida, corte longitudinal a 100–250×. Desprezar trincas de borda, linhas de deformação, rugas e casca de laranja.",
+   "valores": [
+    {"parametro": "Taxa de corrosão", "valor": "mm/mês = 7290 × W / (A × t × d)  (W g, A cm², t h, d g/cm³)", "item": "30.1"},
+    {"parametro": "Densidade — 14–20 Cr / > 20 Cr", "valor": "7,7 / 7,6 g/cm³", "item": "30.1"},
+    {"parametro": "Conversões", "valor": "mm/mês × 12 = mm/ano; × 0,47 = in/ano; × 472 = mpy", "item": "Nota 7"},
+    {"parametro": "Dobramento — ângulo", "valor": "180°", "item": "32.1", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#angulo"},
+    {"parametro": "Dobramento — raio", "valor": "2 × espessura do CP", "item": "32.1", "cota": "esquemas/inox-corrosao-intergranular-ensaios.svg#diametro-dobra"},
+    {"parametro": "Exame do dobrado / metalografia na dúvida", "valor": "5–20× / 100–250×", "item": "32.2"}
+   ],
+   "figuras": ["esquemas/inox-corrosao-intergranular-ensaios.svg"]
+  }
+ ]
+}

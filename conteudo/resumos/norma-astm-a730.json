@@ -1,0 +1,68 @@
+{
+ "id": "ASTM-A730",
+ "titulo": "ASTM A730 (93, reaprovada 1999) — Forjados de aço carbono e liga para uso ferroviário",
+ "secoes": [
+  {
+   "titulo": "Graus e aplicação",
+   "item": "1",
+   "texto": "Oito graus de forjados de aço carbono (A a H) e seis de aço liga (I a N) para ferrovia; eixos ficam na A21, e para o semiacabado recomenda-se a A711. A: sem tratamento, forjados em matriz, peças secundárias e peças a cementar. B: sem tratamento, forjados comuns. C e D: recozidos, normalizados ou normalizados e revenidos. E: normalizado e revenido. F: dupla normalização e revenido. G: temperado e revenido. H: normalizado, temperado e revenido. E a H (e L a N nos ligados) servem a serviço pesado em locomotivas e vagões. I, J, K: liga normalizados e revenidos; L, M, N: normalizados, temperados e revenidos. Substitui as antigas A236 (A–H) e A238 (I–N).",
+   "valores": [],
+   "figuras": ["esquemas/asme-ii-forjado.svg"]
+  },
+  {
+   "titulo": "Fabricação, tratamento e resfriamento",
+   "item": "4",
+   "texto": "Aço de Siemens-Martin, conversor ou forno elétrico; descarte contra rechupe e segregação; forjado direto do lingote ou de bloco. Blocos de carbono esfriam uniformemente, sem água nem corrente de ar; de liga, em caixas, capotas ou fornos fechados; reaquecimento sem estouros internos nem superaquecimento. Forjados C a N resfriados lentamente (caixas, transportadores cobertos, capotas); se tratados direto do forjamento, antes de reaquecer esfriam abaixo da transformação (≈ 538 °C) e não podem passar abaixo de 260 °C sem resfriamento lento (pode ser preciso fonte de calor). Aço desgaseificado a vácuo dispensa parte desse controle (blocos empilhados para esfriar). Recozimento, normalização, dupla normalização (2º ciclo mais frio), têmpera e revenido definidos por carga de forno, em forno intermitente ou contínuo. Desempeno antes da usinagem, de preferência ≥ 510 °C; abaixo disso, alívio de tensões depois.",
+   "valores": [
+    {"parametro": "Redução total mín. (lingote/bloco → forjado)", "valor": "3 : 1", "item": "4.3"},
+    {"parametro": "Antes de reaquecer (tratado direto do forjamento)", "valor": "abaixo da transformação ou ≈ 538 °C [1000 °F]; nunca < 260 °C [500 °F] sem resfriamento lento", "item": "4.4.5"},
+    {"parametro": "Furação central recomendada (temperados) — Ø acima de", "valor": "7 in [178 mm]", "item": "4.5.2", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#diametro-externo"},
+    {"parametro": "Têmpera em líquido proibida (carbono) — maciço acima de Ø / parede acima de", "valor": "10 in [254 mm] / 8 in [203 mm]", "item": "4.5.3", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#parede"},
+    {"parametro": "Temperatura preferencial de desempeno", "valor": "≥ 510 °C [950 °F]", "item": "4.7.2"}
+   ],
+   "figuras": ["esquemas/forjado-anel-pinhao-ensaios.svg"]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "5, Tabelas 1 a 3",
+   "texto": "Carbono: Tabela 1, analisada por corrida e informada. Liga (I a N): só P e S com teto; demais elementos por acordo. Análise de produto com as tolerâncias das Tabelas 2 (carbono) e 3 (liga), a meio-raio (maciço) ou meia-parede (furado), com broca de 5/8 in [16 mm] ou cavacos do CP.",
+   "valores": [
+    {"parametro": "Grau A — C / Mn", "valor": "≤ 0,15 / 0,30–0,60 %", "item": "Tabela 1"},
+    {"parametro": "Grau B — C / Mn", "valor": "0,15–0,25 / 0,30–0,60 %", "item": "Tabela 1"},
+    {"parametro": "Graus C, D, E — C / Mn", "valor": "0,40–0,55 / 0,60–0,90 %", "item": "Tabela 1", "nota": "Colunas da Tabela 1 desalinhadas no texto extraído — conferir a correspondência grau × faixa."},
+    {"parametro": "Grau F — C / Mn; G e H — Mn (C não fixado)", "valor": "0,45–0,59 / 0,60–0,90 %; 0,60–0,90 %", "item": "Tabela 1", "nota": "Leitura das colunas a conferir (texto desalinhado)."},
+    {"parametro": "P / S máx. (todos)", "valor": "0,045 / 0,050 %", "item": "Tabela 1, 5.1.2"},
+    {"parametro": "Si mín. (graus tratados)", "valor": "0,15 %", "item": "Tabela 1"},
+    {"parametro": "Residuais S1 — carbono / liga", "valor": "Ni ≤ 0,25, Cr ≤ 0,20, Mo ≤ 0,06 % / + Cu ≤ 0,35 %", "item": "S1"}
+   ]
+  },
+  {
+   "titulo": "Tração por grau e tamanho (Tabela 4)",
+   "item": "6, Tabela 4",
+   "texto": "Classe de tamanho = Ø/espessura do maciço (sem colares) ou parede do forjado furado antes do tratamento. Prolongamento de ensaio com o Ø da peça em ≥ 5 % dos forjados de cada classe, corrida e lote; CP (Fig. 6 da A370) a meio-raio ou meia-parede, paralelo ao fibramento; só após o tratamento final. Forno contínuo: lote ≤ 70 peças por corrida. Escoamento: ponto de escoamento em C, D, E, F, I, J; limite a 0,6 % de deformação total ou 0,2 % offset em G, H, K, L, M, N.",
+   "valores": [
+    {"parametro": "C — até 8 in / 8 a 14 in", "valor": "LR ≥ 515; LE ≥ 260 MPa; A 20 / 19 %; RA 33 / 31 %", "item": "Tabela 4", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "E — até 8 in [203 mm]", "valor": "LR ≥ 585; LE ≥ 305 MPa; A 25 %; RA 40 %", "item": "Tabela 4", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "G — maciço até 4 in [102 mm] ou parede até 2 in", "valor": "LR ≥ 620; LE ≥ 380 MPa; A 20 %; RA 39 %", "item": "Tabela 4", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#parede"},
+    {"parametro": "H — até 7 in [178 mm]", "valor": "LR ≥ 795; LE ≥ 515 MPa; A 16 %; RA 35 %", "item": "Tabela 4", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "I — até 8 in", "valor": "LR ≥ 550; LE ≥ 380 MPa; A 28 %; RA 60 %", "item": "Tabela 4", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "K — até 5 in [127 mm] ou parede até 2 1/2 in", "valor": "LR ≥ 655; LE ≥ 495 MPa; A 23 %; RA 55 %", "item": "Tabela 4", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#parede"},
+    {"parametro": "M — até 7 in", "valor": "LR ≥ 725; LE ≥ 550 MPa; A 20 %; RA 50 %", "item": "Tabela 4", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "N — até 4 in / 7 a 10 in", "valor": "LR ≥ 860 / 760; LE ≥ 725 / 585 MPa; A 16 %", "item": "Tabela 4", "cota": "esquemas/asme-ii-forjado.svg#secao"},
+    {"parametro": "Posição do CP", "valor": "meio-raio (maciço) ou meia-parede (furado)", "item": "6.3.2", "cota": "esquemas/forjado-anel-pinhao-ensaios.svg#meio-parede"},
+    {"parametro": "Extensômetro — resolução", "valor": "0,0002 in [0,005 mm]", "item": "6.4.2"}
+   ],
+   "figuras": ["esquemas/asme-ii-forjado.svg", "esquemas/forjado-anel-pinhao-ensaios.svg"]
+  },
+  {
+   "titulo": "Micrografia, acabamento, retratamento e marcação",
+   "item": "7–14, S2–S5",
+   "texto": "Graus D a K: um exame micrográfico por classe, corrida e lote, em face transversal cortada da parte não deformada do CP de tração; grão tratado uniforme. Centros de torno padrão de 60°. Lote reprovado pode ser retratado até 3 vezes. Rejeição por análise em 5 dias úteis; amostras guardadas 14 dias. Marcas estampadas em cada forjado e CP; o inspetor estampa sua marca nos aceitos; etiquetas com código de barras 39 opcionais. Suplementares: usinagem prévia, macroataque (E381) do prolongamento do maior forjado, furação, ensaios extras e ensaios em A e B (até 3 recozimentos).",
+   "valores": [
+    {"parametro": "Tamanho de grão (E112), graus D a K", "valor": "nº 5 ou mais fino", "item": "7.1"},
+    {"parametro": "Centros para torno", "valor": "60°", "item": "8.1", "cota": "esquemas/ferrovia-eixo-rodeiro.svg#centro"}
+   ],
+   "figuras": ["esquemas/ferrovia-eixo-rodeiro.svg"]
+  }
+ ]
+}

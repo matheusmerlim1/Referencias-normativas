@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A659",
+ "titulo": "ASTM A659/A659M (97) — Chapa fina e tira de aço carbono comercial (C máx. 0,16 a 0,25 %), laminadas a quente",
+ "secoes": [
+  {
+   "titulo": "Escopo, condição de entrega e pedido",
+   "item": "1, 3, 4, 7, 8",
+   "texto": "Chapa fina e tira laminadas a quente, em bobina ou cortadas, de aço carbono comprado pela composição química: teto da faixa de C acima de 0,15 % e até 0,25 %, teto de Mn até 0,90 %. Não vale para as bobinas grossas da A635. Requisitos gerais: A568 (chapa) e A749 (tira). Sai como laminada (sem recozer nem decapar); decapada ou jateada só se pedida, e então em geral oleada. Bordas: de laminação ou cortadas (tira: de laminação ou fendida). O pedido informa grau/composição, aço ao cobre, condição, óleo, bordas, dimensões, bobina (Ø interno, Ø externo e massa máx.) e aplicação. A tolerância de espessura (normal ou restrita) segue as tabelas da A568, por acordo.",
+   "valores": [
+    {"parametro": "Faixa coberta — teto de C / teto de Mn", "valor": "> 0,15 a 0,25 % / ≤ 0,90 %", "item": "1.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-folha-tira.svg"]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "5, Tabelas 1 e 2",
+   "texto": "Graus típicos SAE/AISI 1015 a 1023 (ou outra composição dentro dos limites do apêndice X1 da A568/A749). Elementos não especificados têm teto e entram no relatório da corrida; abaixo de 0,02 % (Cu, Ni, Cr, Mo) ou 0,008 % (V, Nb) pode-se informar \"<\". Na soldagem, escolher a química compatível com o processo.",
+   "valores": [
+    {"parametro": "1015 / 1016 — C / Mn", "valor": "0,12–0,18 / 0,30–0,60 e 0,60–0,90 %", "item": "Tabela 1"},
+    {"parametro": "1017 / 1018 — C / Mn", "valor": "0,14–0,20 / 0,30–0,60 e 0,60–0,90 %", "item": "Tabela 1"},
+    {"parametro": "1020 / 1021 — C / Mn", "valor": "0,17–0,23 / 0,30–0,60 e 0,60–0,90 %", "item": "Tabela 1"},
+    {"parametro": "1023 — C / Mn", "valor": "0,19–0,25 / 0,30–0,60 %", "item": "Tabela 1"},
+    {"parametro": "P máx. / S máx. (todos)", "valor": "0,030 / 0,035 %", "item": "Tabela 1"},
+    {"parametro": "Aço ao cobre — Cu mín.", "valor": "0,20 %", "item": "Tabela 1, nota A"},
+    {"parametro": "Não especificados — Cu / Ni / Cr / Mo máx. (corrida; produto)", "valor": "0,20; 0,23 / 0,20; 0,23 / 0,15; 0,19 / 0,06; 0,07 %", "item": "Tabela 2"},
+    {"parametro": "Não especificados — V / Nb máx. (corrida; produto)", "valor": "0,008; 0,018 %", "item": "Tabela 2"},
+    {"parametro": "Soma Cu + Ni + Cr + Mo (corrida)", "valor": "≤ 0,50 % (não se aplica se algum deles for especificado)", "item": "Tabela 2, nota A"}
+   ]
+  },
+  {
+   "titulo": "Dobramento a frio (orientação)",
+   "item": "6, Apêndice X1",
+   "texto": "Raios internos mínimos sugeridos para dobras de 90° na oficina; dobras mais fechadas, curvas, deslocadas ou com estiramento/estampagem: consultar o fabricante. Material que falhe dentro dessas condições pode ser recusado, sujeito a negociação.",
+   "valores": [
+    {"parametro": "Raio interno mín. — teto de Mn até 0,60 %", "valor": "2 t", "item": "Tabela X1.1", "cota": "esquemas/vaso-conformacao-frio.svg#Rf"},
+    {"parametro": "Raio interno mín. — teto de Mn > 0,60 a 0,90 %", "valor": "2 1/2 t", "item": "Tabela X1.1", "cota": "esquemas/vaso-conformacao-frio.svg#Rf"}
+   ],
+   "figuras": ["esquemas/vaso-conformacao-frio.svg"]
+  }
+ ]
+}

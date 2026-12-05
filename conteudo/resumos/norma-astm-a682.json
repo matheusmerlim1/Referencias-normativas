@@ -1,0 +1,65 @@
+{
+ "id": "ASTM-A682",
+ "titulo": "ASTM A682/A682M (98a) — Tira de aço alto carbono laminada a frio (aço para molas): requisitos gerais",
+ "secoes": [
+  {
+   "titulo": "Escopo e fabricação",
+   "item": "1, 3, 4, 5",
+   "texto": "Requisitos gerais da tira laminada a frio de aço carbono para molas, em bobina ou cortada, com teto de C acima de 0,25 % até 1,35 %; vale para a A684 (tira recozida sem têmpera). Tolerâncias próprias, diferentes das da A568 e A109. Ordem de prevalência: pedido, norma do produto, esta norma. Só espessura decimal. Aço em geral acalmado (Al para controlar o grão austenítico), decapado química ou mecanicamente antes da laminação a frio (abaixo da recristalização). Lote = mesmo tipo, bitola, acabamento, corrida e ciclo de tratamento. Rebarba = metal deslocado além do plano da superfície pelo corte.",
+   "valores": [
+    {"parametro": "Tira — espessura máx.", "valor": "0,3000 in [7,6 mm]", "item": "1.1", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Tira — largura", "valor": "> 1/2 a 23 15/16 in [12,5 a 600 mm] (mais larga, por acordo, é chapa fina)", "item": "1.1", "cota": "esquemas/chapa-tira-tolerancias.svg#largura"},
+    {"parametro": "Teto da faixa de C", "valor": "> 0,25 a 1,35 %", "item": "1.2"}
+   ],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "6, Tabelas 1 a 3",
+   "texto": "Composição por limites/faixas usuais (Tabela 1) ou por grau (Tabela 2, 1030 a 1095); outros elementos por acordo e informados. Análise de cada corrida (Al sempre informado); análise de produto dentro das variações da Tabela 3, sem cair acima e abaixo da faixa na mesma corrida.",
+   "valores": [
+    {"parametro": "Amplitude usual da faixa de C — teto 0,25–0,30 / 0,60–0,80 / 0,80–1,35 %", "valor": "0,06 / 0,11 / 0,14 % (+0,01 se Mn máx. > 1,00 %)", "item": "Tabela 1"},
+    {"parametro": "1050 — C / Mn", "valor": "0,47–0,55 / 0,60–0,90 %", "item": "Tabela 2"},
+    {"parametro": "1074 — C / Mn", "valor": "0,69–0,80 / 0,50–0,80 %", "item": "Tabela 2"},
+    {"parametro": "1095 — C / Mn", "valor": "0,90–1,04 / 0,30–0,50 %", "item": "Tabela 2"},
+    {"parametro": "Todos os graus — P / S máx. / Si", "valor": "0,035 / 0,040 / 0,15–0,30 %", "item": "Tabela 2"},
+    {"parametro": "Variação de produto — C acima do teto (até 0,40 / 0,40–0,80 / > 0,80 %)", "valor": "0,04 / 0,05 / 0,06 %", "item": "Tabela 3"}
+   ]
+  },
+  {
+   "titulo": "Grão e descarbonetação",
+   "item": "7",
+   "texto": "Prática de grão fino (austenítico e ferrítico), salvo indicação. Quando pedida, a descarbonetação total + parcial fica limitada.",
+   "valores": [
+    {"parametro": "Profundidade máx. de descarbonetação (total + parcial)", "valor": "0,001 in ou 1,5 % da espessura, o maior; tira < 0,011 in sem descarbonetação total", "item": "7.2.1", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#descarbonetacao"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias de espessura, largura, camber e comprimento",
+   "item": "9, Tabelas 4 a 9",
+   "texto": "Espessura medida a ≥ 3/8 in [10 mm] da borda (tira < 1 in: em qualquer ponto). Não há tolerância de planeza praticável para tira de mola. Largura em borda fendida medida na face cisalhada, não na fratura. Camber = maior desvio da borda em relação a uma reta, no lado côncavo, por 8 ft [2000 mm]; quando não basta, desempena-se a tira em máquina.",
+   "valores": [
+    {"parametro": "Espessura ± — < 0,25 mm (largura até 300 / 450–600 mm)", "valor": "0,007 / 0,020 mm", "item": "Tabela 4", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Espessura ± — 1,00–1,79 mm", "valor": "0,035 / 0,045 / 0,060 mm (por faixa de largura)", "item": "Tabela 4", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Espessura ± — 6,40–7,50 mm", "valor": "0,080 / 0,090 / 0,100 mm", "item": "Tabela 4", "cota": "esquemas/chapa-tira-tolerancias.svg#espessura"},
+    {"parametro": "Largura ± — borda nº 1 (até 200 mm, ≤ 3 mm)", "valor": "0,13 mm", "item": "Tabela 5", "cota": "esquemas/chapa-tira-tolerancias.svg#largura"},
+    {"parametro": "Largura ± — bordas nº 4 e 6 (50–150 mm)", "valor": "1,20 mm", "item": "Tabela 5", "cota": "esquemas/chapa-tira-tolerancias.svg#largura"},
+    {"parametro": "Largura ± — borda nº 2 (de laminação): 12,5–50 / 500–600 mm", "valor": "0,8 / 4,0 mm", "item": "Tabela 6", "cota": "esquemas/chapa-tira-tolerancias.svg#largura"},
+    {"parametro": "Largura ± — borda nº 3 (fendida): até 1,5 mm de espessura, largura até 100 / 450–600 mm", "valor": "0,13 / 0,50 mm", "item": "Tabela 7", "cota": "esquemas/chapa-tira-tolerancias.svg#largura"},
+    {"parametro": "Camber — largura até 50 mm (SI) / 1 1/2 a 23 15/16 in", "valor": "10 mm em 2000 mm / 1/4 in em 8 ft", "item": "Tabela 8", "cota": "esquemas/chapa-tira-tolerancias.svg#camber", "nota": "No texto extraído a tabela SI aparece truncada (só a 1ª linha)."},
+    {"parametro": "Comprimento (só +) — até 300 mm de largura: 600–1500 / > 3000 mm", "valor": "10 / 25 mm", "item": "Tabela 9", "cota": "esquemas/chapa-tira-tolerancias.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Bordas, retestes e fornecimento",
+   "item": "10, 12, 17, 18",
+   "texto": "Bordas: nº 1 preparada com contorno (redondo ou quadrado) e largura precisa, própria para eletrodeposição; nº 2 de laminação natural; nº 3 fendida com rebarba; nº 4 aproximadamente arredondada; nº 5 quadrada sem rebarba; nº 6 quadrada menos exata que a nº 1; raspada (skived) com perfil especial. Reteste: duas amostras extras de cada ponta da bobina original; se alguma falhar, a bobina é recusada. Marcação por estêncil ou etiqueta; embalagem pela A700; bobina pedida com Ø interno, Ø externo e massa máx.",
+   "valores": [
+    {"parametro": "Amostras de reteste", "valor": "2 de cada ponta da bobina", "item": "12.1"}
+   ],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg"]
+  }
+ ]
+}

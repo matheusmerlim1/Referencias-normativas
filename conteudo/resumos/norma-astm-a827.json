@@ -1,0 +1,42 @@
+{
+ "id": "ASTM-A827",
+ "titulo": "ASTM A827/A827M (93a, reaprovada 1998) — Chapas de aço carbono para forjamento e usos semelhantes",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e composição",
+   "item": "1, 3–6, Tabela 1",
+   "texto": "Chapas de aço carbono de qualidade para forjamento, para forjar, temperar e revenir e usos onde importam composição uniforme e ausência de defeitos nocivos. Seis graus (composições SAE). Requisitos gerais da A6 (esta prevalece em conflito). Aço acalmado; fornecida em geral laminada a quente. Sem ensaio mecânico, salvo pedido. Soldagem pressupõe procedimento adequado ao grau (A6, Apêndice X3). Cópia OCR — números a conferir.",
+   "valores": [
+    {"parametro": "1009 — C / Mn máx.", "valor": "0,15 / 0,60 %", "item": "Tabela 1", "nota": "OCR — conferir."},
+    {"parametro": "1020 — C / Mn", "valor": "0,17–0,23 / 0,30–0,60 %", "item": "Tabela 1", "nota": "OCR — conferir."},
+    {"parametro": "1035 / 1040 — C", "valor": "0,31–0,38 / 0,36–0,44 %; Mn 0,60–0,90 %", "item": "Tabela 1", "nota": "OCR — conferir."},
+    {"parametro": "1045 / 1050 — C", "valor": "0,42–0,50 / 0,47–0,55 %; Mn 0,60–0,90 %", "item": "Tabela 1", "nota": "OCR — conferir."},
+    {"parametro": "Todos — P / S máx.; Si", "valor": "0,035 / 0,040 %; 0,15–0,40 %", "item": "Tabela 1", "nota": "OCR — conferir."}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  },
+  {
+   "titulo": "Qualidade superficial e de borda; reparo por solda",
+   "item": "7, Tabela 2",
+   "texto": "Sem imperfeições nocivas e com acabamento de laminação (salvo áreas esmerilhadas no condicionamento). Imperfeições rasas da superfície esmerilhadas até o metal são, com concordância suave, sem passar da espessura mínima; as que levariam abaixo dela reprovam, mas podem ser reparadas por solda. Na borda, as indicações laminares (paralelas às faces) visíveis a olho nu seguem a Tabela 2: as pequenas são aceitas, as médias se removem por esmerilhamento, as maiores reprovam ou são retiradas e preenchidas com solda; nas bordas cortadas na fabricação, acima do limite o comprador pode rejeitar a chapa. Reparo por soldador e procedimento qualificados pela ASME IX, metal de adição de composição semelhante, inspeção da remoção completa do defeito; o pedido diz se o reparo é proibido ou se precisa de aprovação.",
+   "valores": [
+    {"parametro": "Laminação na borda que dispensa exploração — comprimento", "valor": "≤ 1 in [25 mm]", "item": "7.4.1", "cota": "esquemas/chapa-borda-laminacao.svg#comprimento"},
+    {"parametro": "Chapa ≤ 150 mm — aceitável (qualquer comprimento)", "valor": "profundidade ≤ 1/16 in [2 mm]", "item": "Tabela 2, col. 1–2", "cota": "esquemas/chapa-borda-laminacao.svg#profundidade", "nota": "OCR — conferir."},
+    {"parametro": "Chapa ≤ 150 mm — remover esmerilhando (comprimento > 25 mm)", "valor": "profundidade > 2 a 3 mm [1/16 a 1/8 in]", "item": "Tabela 2, col. 3–4", "cota": "esquemas/chapa-borda-laminacao.svg#cavidade", "nota": "OCR — conferir."},
+    {"parametro": "Chapa ≤ 150 mm — aceitável em borda cortada na fabricação", "valor": "profundidade ≤ 1/8 in [3 mm]", "item": "Tabela 2, col. 5–6", "cota": "esquemas/chapa-borda-laminacao.svg#profundidade", "nota": "OCR — conferir."},
+    {"parametro": "Chapa > 150 mm — aceitável / esmerilhar / borda de fabricação", "valor": "≤ 3 mm; > 3 a 13 mm; ≤ 13 mm [1/8; 1/8–1/2; 1/2 in]", "item": "Tabela 2", "cota": "esquemas/chapa-borda-laminacao.svg#profundidade", "nota": "OCR com símbolos de fração ilegíveis; frações deduzidas dos mm — conferir."},
+    {"parametro": "Espessura que separa as duas linhas da Tabela 2", "valor": "6 in [150 mm]", "item": "Tabela 2", "cota": "esquemas/chapa-borda-laminacao.svg#espessura"}
+   ],
+   "figuras": ["esquemas/chapa-borda-laminacao.svg"]
+  },
+  {
+   "titulo": "Certificado e suplementares",
+   "item": "8, S1–S95",
+   "texto": "Relatório com a análise de corrida e os ensaios pedidos, com certificação. Suplementares da A6: desgaseificação a vácuo, análise de produto, Charpy V, ultrassom. Especiais: dureza (S82, critério do pedido) e tração (S95, critério do pedido): dois ensaios por lote (um, se o lote for uma só chapa laminada); lote = chapas da mesma corrida com espessuras que não diferem mais que o limite.",
+   "valores": [
+    {"parametro": "Lote de tração (S95) — diferença máx. de espessura", "valor": "3/8 in [10 mm]", "item": "S95.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t", "nota": "OCR (\"2% in. [10 mm]\") — fração deduzida do valor em mm; conferir."}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  }
+ ]
+}

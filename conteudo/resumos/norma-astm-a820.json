@@ -1,0 +1,41 @@
+{
+ "id": "ASTM-A820",
+ "titulo": "ASTM A820 (96) — Fibras de aço para concreto reforçado com fibras",
+ "secoes": [
+  {
+   "titulo": "Tipos de fibra e como se especificam",
+   "item": "1, 3, 4, 5, 8.1",
+   "texto": "Pedaços de aço pequenos o bastante para se espalhar ao acaso no concreto: tipo I — arame trefilado a frio (liso ou deformado); tipo II — chapa cortada (lisa ou deformada); tipo III — extraída do banho fundido; tipo IV — outras. Fibras retas ou deformadas. Arame reto: diâmetro d (ou equivalente dₑ) e comprimento l, que dão a esbeltez l/d. Arame deformado: d e comprimento de ponta a ponta depois de dobrar (lₙ). Chapa cortada: espessura t, largura w e comprimento; dₑ = √(4A/π) com A = t·w. Extraída e outras: faixa de dₑ, calculado pela massa de uma quantidade conhecida e pelo comprimento médio, com aço de 7850 kg/m³. Pedido: tipo(s) aceitos, Ø ou faixa de dₑ, comprimento, deformações, certificado. Tamanhos e esbeltezes usuais: ACI 544.1R.",
+   "valores": [
+    {"parametro": "Massa específica para dₑ e área", "valor": "7850 kg/m³ [0,2836 lb/in³]", "item": "8.1.5"},
+    {"parametro": "Esbeltez nominal — chapa cortada", "valor": "l / dₑ, com dₑ = √(4·t·w/π)", "item": "8.1.3", "cota": "esquemas/fibra-aco-concreto-tipos.svg#w"}
+   ],
+   "figuras": ["esquemas/fibra-aco-concreto-tipos.svg"]
+  },
+  {
+   "titulo": "Tolerâncias e medição",
+   "item": "8.2, 12",
+   "texto": "Medição em pelo menos 10 fibras escolhidas ao acaso por ensaio, para a média; ≥ 90 % delas dentro das tolerâncias de comprimento, Ø (ou dₑ) e esbeltez. Um ensaio por 4,5 t ou por remessa menor.",
+   "valores": [
+    {"parametro": "Comprimento", "valor": "± 10 % do especificado", "item": "8.2.1", "cota": "esquemas/fibra-aco-concreto-tipos.svg#l"},
+    {"parametro": "Diâmetro ou diâmetro equivalente", "valor": "± 10 %", "item": "8.2.2", "cota": "esquemas/fibra-aco-concreto-tipos.svg#d"},
+    {"parametro": "Esbeltez", "valor": "± 15 %", "item": "8.2.3", "cota": "esquemas/fibra-aco-concreto-tipos.svg#ln"},
+    {"parametro": "Frequência de ensaio", "valor": "1 por 5 t [4,5 Mg] ou por remessa menor", "item": "12.2, 13.1"}
+   ],
+   "figuras": ["esquemas/fibra-aco-concreto-tipos.svg"]
+  },
+  {
+   "titulo": "Tração, dobramento e superfície",
+   "item": "9–11, 13, 14",
+   "texto": "Tração (A370 quando cabível) em 10 fibras prontas ao acaso, ou — se a matéria-prima for chapa ou arame — em amostras maiores dela (uma por material de origem a cada 4,5 t). Área com cinco casas decimais: arame pelo Ø real; chapa pela espessura e largura reais (ou, na fibra, pela massa medida a 0,0001 g e pelo comprimento); extraída pelo dₑ. Carga de ruptura com três algarismos significativos. Dobramento (pode ser manual) em 10 fibras, ≥ 90 % aprovadas — indicação de ductilidade para manuseio e mistura, não da ductilidade do concreto. Costuras, irregularidades, ferrugem, carepa ou revestimentos não reprovam se a tração e o dobramento atenderem e as fibras se separarem na mistura (C1116). Reprovação → reensaio com o dobro de fibras; rejeitadas guardadas 2 semanas.",
+   "valores": [
+    {"parametro": "Resistência média mín. (fu)", "valor": "345 MPa [50 000 psi]", "item": "9.1, 13.1"},
+    {"parametro": "Resistência mín. individual (10 fibras) / amostra de origem", "valor": "310 MPa [45 000 psi] / 345 MPa", "item": "13.1"},
+    {"parametro": "Dobramento — Ø interno / ângulo", "valor": "3,18 mm [0,125 in] / 90°, sem quebrar", "item": "10.1", "cota": "esquemas/fibra-aco-concreto-tipos.svg#mandril"},
+    {"parametro": "Dobramento — temperatura mín.", "valor": "16 °C [60 °F]", "item": "10.1"},
+    {"parametro": "Pesagem da fibra (área pela massa)", "valor": "a 0,0001 g", "item": "13.1.1"}
+   ],
+   "figuras": ["esquemas/fibra-aco-concreto-tipos.svg"]
+  }
+ ]
+}

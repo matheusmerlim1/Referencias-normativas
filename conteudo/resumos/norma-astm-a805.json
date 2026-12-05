@@ -1,0 +1,81 @@
+{
+ "id": "ASTM-A805",
+ "titulo": "ASTM A805 (93, reaprovada 1998) — Fio chato de aço carbono laminado a frio",
+ "secoes": [
+  {
+   "titulo": "Definição, tipos e fabricação",
+   "item": "1, 3, 5",
+   "texto": "Fio chato = seção retangular laminada a frio, em rolo ou cortado. Tipos: baixo carbono (C ≤ 0,25 %), aço mola sem têmpera (teto de C > 0,25 %; tipos duro, macio recozido, macio intermediário e esferoidizado) e aço mola temperado e revenido (C em geral > 0,60 %, têmpera em óleo e revenido em linha, para molas que não são tratadas depois de formadas). Fio de \"aplicação definida\" pode ser pedido só por medida e nome. Fabricado de fio-máquina ou arame redondo por laminação a frio, ou de tira cortada (slitting) e reduzida a frio; a relação largura/espessura e o tipo de borda definem o processo. Superfície boa exige matéria-prima sem carepa (decapagem química ou mecânica). Bordas de tira cortada podem ser rebarbadas, laminadas ou limadas no perfil. Glossário: recozimento em caixa, contínuo, em sal, esferoidização, encruamento superficial (skin-pass, contra linhas de distensão), patenteamento, têmpera (\"temper\" = nº que indica a dureza).",
+   "valores": [
+    {"parametro": "Largura máx.", "valor": "0,500 in [12,7 mm]", "item": "1.1", "cota": "esquemas/barra-mola-feixe-secao.svg#largura"},
+    {"parametro": "Espessura", "valor": "< 0,250 in [6,35 mm]", "item": "1.1", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"},
+    {"parametro": "Exemplo de pedido (baixo C, têmpera 4, borda 4, acab. 2)", "valor": "0,125 × 0,450 in; rolo vibrado ≤ 2000 lb, Ø int. 16–20 in, Ø ext. ≤ 36 in, face 6–10 in", "item": "Nota 1", "cota": "esquemas/produto-aco-embalagem-skid.svg#bobina-di"}
+   ],
+   "figuras": ["esquemas/barra-mola-feixe-secao.svg", "esquemas/produto-aco-embalagem-skid.svg"]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "6, Tabelas 1 e 2",
+   "texto": "Pedido por teto, piso ou faixa; faixas padronizadas da Tabela 1 (de fio-máquina, pelos graus da A510). Aço efervescente ou capeado não serve para análise de produto (só em caso de troca evidente ou para Cu); nos demais, a análise de produto obedece à Tabela 2, sem variar acima e abaixo da faixa. Arbitragem pela A751.",
+   "valores": [
+    {"parametro": "Amplitude de C — teto até 0,15 / 0,30 / 0,40 / 0,60 %", "valor": "0,05 / 0,06 / 0,07 / 0,08 %", "item": "Tabela 1"},
+    {"parametro": "Amplitude de C — teto 0,60–0,80 / 0,80–1,35 %", "valor": "0,11 / 0,14 %", "item": "Tabela 1"},
+    {"parametro": "Amplitude de Mn — teto até 0,50 / 1,15 / 1,65 %", "valor": "0,20 / 0,30 / 0,35 %", "item": "Tabela 1"},
+    {"parametro": "Tolerância de produto — C até 0,15 / 0,15–0,40 / > 0,80 % (abaixo / acima)", "valor": "0,02 e 0,03 / 0,03 e 0,04 / 0,03 e 0,06 %", "item": "Tabela 2"}
+   ]
+  },
+  {
+   "titulo": "Bordas e tolerâncias dimensionais",
+   "item": "7, 8, Tabelas 3 a 5",
+   "texto": "Borda nº 1: perfil preparado (redondo ou quadrado), largura muito precisa e/ou acabamento próprio para galvanoplastia. Nº 2: não existe em fio chato. Nº 3: aproximadamente quadrada, de corte (slitting). Nº 4: arredondada, por laminação de borda ou por achatar seção redonda. Nº 5: quadrada de corte com a rebarba removida (laminação ou lima). Nº 6: quadrada laminada, menos precisa que a nº 1. Tolerâncias mais justas e a flecha lateral (maior desvio de uma borda em relação a uma régua, medido no lado côncavo) são acordadas. Comprimentos: só tolerância para mais.",
+   "valores": [
+    {"parametro": "Espessura 0,13–0,25 / 0,25–0,74 mm", "valor": "± 0,013 / ± 0,03 mm", "item": "Tabela 3", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"},
+    {"parametro": "Espessura 0,74–1,59 / 1,59–6,35 mm", "valor": "± 0,04 / ± 0,05 mm", "item": "Tabela 3", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"},
+    {"parametro": "Largura, borda 1 — < 1,60 / 1,60–3,20 / 3,20–12,7 mm", "valor": "± 0,08 / ± 0,10 / ± 0,13 mm (fio fino); ± 0,13 mm (esp. ≥ 3,20)", "item": "Tabela 4", "cota": "esquemas/barra-mola-feixe-secao.svg#largura"},
+    {"parametro": "Largura, bordas 4 e 6 — < 1,60 / 1,60–3,20 / 3,20–12,7 mm", "valor": "± 0,15 / ± 0,20 / ± 0,25 mm", "item": "Tabela 4", "cota": "esquemas/barra-mola-feixe-secao.svg#largura"},
+    {"parametro": "Largura, bordas 3 e 5 (3,18–12,7 mm)", "valor": "± 0,13 mm (esp. < 1,60) / ± 0,008 in (esp. 1,59–3,20)", "item": "Tabela 4", "cota": "esquemas/barra-mola-feixe-secao.svg#largura", "nota": "A tabela converte 0,008 in como \"(0.02)\" mm — erro da norma (≈ 0,20 mm)."},
+    {"parametro": "Bordas nº 4 (arredondada) / nº 1 (perfil)", "valor": "raio de borda conforme o processo / perfil especificado", "item": "7.1", "cota": "esquemas/barra-mola-feixe-secao.svg#raio-borda"},
+    {"parametro": "Comprimento 600–1500 / 1500–3000 / 3000–6100 mm", "valor": "+6,4 / +12,7 / +19,1 mm (nada a menos)", "item": "Tabela 5", "cota": "esquemas/chapa-tira-tolerancias.svg#comprimento"},
+    {"parametro": "Flecha lateral (camber)", "valor": "acordada; medida no lado côncavo com régua", "item": "8.3", "cota": "esquemas/chapa-tira-tolerancias.svg#camber"}
+   ],
+   "figuras": ["esquemas/barra-mola-feixe-secao.svg", "esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Baixo carbono — têmpera (dureza) e dobramento",
+   "item": "9, Tabelas 6 e 7",
+   "texto": "Escala Rockwell conforme a espessura (15T abaixo de 0,64 mm, 30T de 0,64 a 1,02 mm, B acima); abaixo de 0,25 mm vale a resistência à tração. Ensaios pela A370. Dobra \"transversal à laminação\" = vinco perpendicular ao comprimento do fio.",
+   "valores": [
+    {"parametro": "Nº 1 (duro) — mín.", "valor": "B90 (1,02–1,78 mm), B84 (≥ 1,78 mm); LR ≥ 586 MPa (< 0,25 mm); sem exigência de dobra", "item": "Tabelas 6 e 7", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"},
+    {"parametro": "Nº 2 (meio duro) — esp. ≥ 1,02 mm", "valor": "B70–B85; LR 448–621 MPa; dobra 90° transversal sobre raio = espessura", "item": "Tabelas 6 e 7", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Nº 3 (quarto duro) — esp. ≥ 1,02 mm", "valor": "B60–B75; LR 379–552 MPa; dobra 180° transversal sobre uma espessura", "item": "Tabelas 6 e 7", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"},
+    {"parametro": "Nº 4 (skin-pass) / nº 5 (dead-soft) — máx.", "valor": "B65 / B55; LR ≤ 448 / 414 MPa; dobra sobre si mesmo em qualquer direção", "item": "Tabelas 6 e 7", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg"]
+  },
+  {
+   "titulo": "Aço mola sem têmpera e temperado",
+   "item": "10, 11, Tabelas 8 a 14, Fig. 1",
+   "texto": "Duro: muito rígido, para peças planas sem conformação, laminado a frio até no mínimo B98. Macio recozido: dureza máxima, recozimento final na espessura final, para conformação moderadamente severa. Macio intermediário: faixa de dureza um pouco acima (Tabelas 9 a 11 dão a amplitude possível conforme C e espessura — quanto maior a dureza e o C, mais estreita). Esferoidizado: para a conformação mais severa com tratamento depois (abaixo de 0,64 mm valem os valores do recozido). Temperado e revenido: faixa de dureza por C e espessura (Tabela 13), especificando a mesma escala do ensaio; abaixo de 0,20 mm o 15N fica impreciso e usa-se tração (Fig. 1). Amplitudes usuais: 4 pontos em C ou 30N, 3 pontos em 15N. Acabamentos do temperado: preto, sem carepa, brilhante, polido, polido e colorido (azul ou palha).",
+   "valores": [
+    {"parametro": "Duro — dureza mín.", "valor": "B98", "item": "10.1.1"},
+    {"parametro": "Esferoidizado — dureza máx. esperada, C máx. 0,30 / 0,60 / ≥ 0,95 % (esp. ≥ 1,02 mm)", "valor": "B68 / B80 / B88", "item": "Tabela 12", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"},
+    {"parametro": "Macio intermediário (≥ 1,02 mm), C 0,26–0,30 % — amplitude de dureza", "valor": "12 pontos B (teto baixo) a 6 pontos (teto B93/97)", "item": "Tabela 11"},
+    {"parametro": "Temperado — 0,89–1,40 mm, C máx. 0,75 / 1,05 %", "valor": "HRC 37–49 / 47–55", "item": "Tabela 13", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"},
+    {"parametro": "Temperado — 2,92–3,17 mm, C máx. 0,75 / 1,05 %", "valor": "HRC 32–44 / 42–50", "item": "Tabela 13", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"},
+    {"parametro": "Temperado — 0,13–0,38 mm (escala 15N)", "valor": "78–84 a 83–87", "item": "Tabela 13", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"},
+    {"parametro": "Limite para usar tração em vez de 15N", "valor": "espessura < 0,008 in [0,20 mm]", "item": "11.2", "cota": "esquemas/barra-mola-feixe-secao.svg#espessura"}
+   ],
+   "figuras": ["esquemas/barra-mola-feixe-secao.svg"]
+  },
+  {
+   "titulo": "Revestimentos, acabamento e embalagem",
+   "item": "12–17",
+   "texto": "Baixo C e mola sem têmpera aceitam acabamento \"liquor\" (cobre ou bronze por imersão, sem proteção real), laca, tinta e metálicos a quente (zinco, estanho) ou eletrolíticos (zinco, estanho, níquel, cádmio, cobre, cromo); se revestido antes do corte, as bordas ficam nuas. Temperado raramente recebe revestimento metálico. Acabamento nº 2 (brilhante regular, não serve para galvanoplastia) ou nº 3 (melhor brilho, para galvanoplastia). Oleado salvo pedido contrário. Rolos podem ter mais defeitos que barras cortadas. Rolo de fita enrolada ou vibrado; embalagem nua, embrulhada, em caixa, skid, palete, tambor.",
+   "valores": [
+    {"parametro": "Rolos curtos (25–75 % da massa máx.)", "valor": "≤ 10 % da massa do item", "item": "17.3"},
+    {"parametro": "Barras curtas (comprimento pedido > 915 mm)", "valor": "≤ 10 % do item, não menores que 915 mm [36 in]", "item": "17.4", "cota": "esquemas/chapa-tira-tolerancias.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/chapa-tira-tolerancias.svg", "esquemas/produto-aco-embalagem-skid.svg"]
+  }
+ ]
+}

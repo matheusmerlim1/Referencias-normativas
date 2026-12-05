@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" width="1100" height="480" role="img" aria-label="Fibras de aço para concreto — arame reto e deformado, chapa cortada, extraída do banho; comprimento, diâmetro, espessura, largura e dobramento">
+<title>Fibras de aço para concreto reforçado — tipos e dimensões (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.45;stroke:#555;stroke-width:1.6}
+  .w{fill:none;stroke:#666;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Fibras de aço para concreto — tipos e dimensões</text>
+
+<!-- tipo I reto -->
+<text class="n" x="40" y="65">Tipo I — arame trefilado reto</text>
+<line class="w" x1="60" y1="100" x2="420" y2="100"/>
+<g id="cota-l" class="cota"><line class="d" x1="57" y1="130" x2="423" y2="130" marker-start="url(#a)" marker-end="url(#a)"/><text class="n m" x="240" y="150">comprimento l</text></g>
+<g id="cota-d" class="cota"><line class="d" x1="440" y1="85" x2="440" y2="97" marker-end="url(#a)"/><line class="d" x1="440" y1="115" x2="440" y2="103" marker-end="url(#a)"/><text class="n" x="450" y="105">Ø d (ou equivalente dₑ)</text></g>
+
+<!-- tipo I deformado -->
+<text class="n" x="40" y="195">Tipo I deformado (pontas em gancho / ondulado)</text>
+<path class="w" d="M60,250 l20,-20 h300 l20,20"/>
+<g id="cota-ln" class="cota"><line class="d" x1="57" y1="280" x2="403" y2="280" marker-start="url(#a)" marker-end="url(#a)"/><text class="n m" x="230" y="300">comprimento de ponta a ponta lₙ (após dobrar)</text></g>
+
+<!-- tipo II chapa cortada -->
+<text class="n" x="600" y="65">Tipo II — chapa cortada (seção t × w)</text>
+<path class="s" d="M620,90 h360 l12,-10 h-360 z"/>
+<rect class="s" x="620" y="90" width="360" height="12"/>
+<path class="s" d="M980,90 l12,-10 v12 l-12,10 z"/>
+<g id="cota-w" class="cota"><line class="d" x1="1010" y1="80" x2="1010" y2="102" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="1018" y="96">w</text></g>
+<g id="cota-t" class="cota"><line class="d" x1="600" y1="90" x2="600" y2="102" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="604" y="122">t</text></g>
+<text class="n" x="620" y="150">dₑ = √(4·t·w/π)  →  esbeltez l/dₑ</text>
+
+<!-- tipo III -->
+<text class="n" x="600" y="195">Tipo III — extraída do banho (seção irregular)</text>
+<path class="s" d="M620,240 q60,-20 120,0 t120,0 t120,0 l0,10 q-60,-12 -120,4 t-120,-4 t-120,6 z"/>
+<text class="n" x="620" y="290">dₑ calculado pela massa e pelo comprimento médio</text>
+
+<!-- dobramento -->
+<text class="n" x="40" y="345">Ensaio de dobramento da fibra</text>
+<circle class="s" cx="170" cy="420" r="26" fill-opacity=".2"/>
+<path class="w" d="M70,394 h100 a26,26 0 0 1 26,26 v50"/>
+<g id="cota-mandril" class="cota"><line class="d" x1="144" y1="420" x2="196" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="215" y="425">Ø interno da dobra</text></g>
+<g id="cota-angulo" class="cota"><path class="d" d="M230,394 A40,40 0 0 1 200,450"/><text class="n" x="245" y="455">ângulo de dobra</text></g>
+
+<text class="n m" x="550" y="472">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

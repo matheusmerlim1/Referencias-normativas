@@ -1,0 +1,94 @@
+{
+ "id": "ASTM-A681",
+ "titulo": "ASTM A681 (94, reaprovada 1999) — Aços ferramenta ligados",
+ "secoes": [
+  {
+   "titulo": "Escopo e famílias (tipos AISI)",
+   "item": "1, 3, 5",
+   "texto": "Produtos forjados ou laminados de aço ferramenta ligado (barras, chapas, tiras, fio-máquina, arame, forjados) para ferramentas, matrizes e dispositivos; os rápidos ficam na A600. Classificação por química, com os tipos AISI: H (trabalho a quente — H10–H19 ao Cr, H21–H26 ao W, H41–H43 base Mo de baixo C); A (trabalho a frio, temperáveis ao ar; A7 de alto C e V = muito resistente ao desgaste e pouco tenaz; A8/A9 mais tenazes); D (alto C e alto Cr, resistência à abrasão; os com Mo temperam ao ar com boa estabilidade dimensional); O (baixa liga, têmpera em óleo; seções acima de ~2 in [50 mm] ficam menos duras no núcleo); S (resistentes a choque); L (finalidade especial, baixa liga); F (alto C com W, gumes finos); P (moldes: P2–P6 de baixíssimo C para cementar depois de usinar; P20/P21 entregues pré-endurecidos). Aço de forno elétrico, a partir de lingote suficientemente reduzido.",
+   "valores": [
+    {"parametro": "Seção acima da qual os tipos O endurecem menos no núcleo", "valor": "≈ 2 in [50 mm]", "item": "3.1.4", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#diametro"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Composição química (Tabela 1, faixas principais)",
+   "item": "6, Tabela 1",
+   "texto": "Limites já incluem a tolerância de análise de produto. P e S ≤ 0,030 % em todos (S pode ser 0,06–0,15 % se pedido, para usinabilidade); Ni + Cu ≤ 0,75 % salvo indicação. Análise do comprador por cavacos furados a meio caminho entre centro e superfície.",
+   "valores": [
+    {"parametro": "H13 — C / Si / Cr / V / Mo", "valor": "0,32–0,45 / 0,80–1,25 / 4,75–5,50 / 0,80–1,20 / 1,10–1,75 %", "item": "Tabela 1"},
+    {"parametro": "H11 — C / Cr / V / Mo", "valor": "0,33–0,43 / 4,75–5,50 / 0,30–0,60 / 1,10–1,60 %", "item": "Tabela 1"},
+    {"parametro": "H21 — C / Cr / W", "valor": "0,26–0,36 / 3,00–3,75 / 8,50–10,00 %", "item": "Tabela 1"},
+    {"parametro": "A2 — C / Mn / Cr / V / Mo", "valor": "0,95–1,05 / 0,40–1,00 / 4,75–5,50 / 0,15–0,50 / 0,90–1,40 %", "item": "Tabela 1"},
+    {"parametro": "A7 — C / Cr / V", "valor": "2,00–2,85 / 5,00–5,75 / 3,90–5,15 %", "item": "Tabela 1"},
+    {"parametro": "D2 — C / Cr / V / Mo", "valor": "1,40–1,60 / 11,00–13,00 / 0,50–1,10 / 0,70–1,20 %", "item": "Tabela 1"},
+    {"parametro": "D3 — C / Cr", "valor": "2,00–2,35 / 11,00–13,50 %", "item": "Tabela 1"},
+    {"parametro": "O1 — C / Mn / Cr / W", "valor": "0,85–1,00 / 1,00–1,40 / 0,40–0,70 / 0,40–0,60 %", "item": "Tabela 1"},
+    {"parametro": "S7 — C / Cr / Mo", "valor": "0,45–0,55 / 3,00–3,50 / 1,30–1,80 %", "item": "Tabela 1"},
+    {"parametro": "P20 — C / Mn / Cr / Mo", "valor": "0,28–0,40 / 0,60–1,00 / 1,40–2,00 / 0,30–0,55 %", "item": "Tabela 1"},
+    {"parametro": "P21 — C / Ni / Al", "valor": "0,18–0,22 / 3,90–4,25 / 1,05–1,25 %", "item": "Tabela 1, nota F"}
+   ]
+  },
+  {
+   "titulo": "Dureza recozida e resposta à têmpera",
+   "item": "7, Tabelas 2 e 3",
+   "texto": "Dureza máxima no estado recozido ou trefilado (Brinell, ou Rockwell equivalente). Resposta à têmpera em disco transversal (seção inteira ou meio-raio); em barra < 1/2 in ou chapa, CP longitudinal com faces paralelas retificadas. O tratamento da Tabela 3 é só para esse ensaio; dureza = média de ≥ 5 leituras a meio caminho entre centro e superfície. Tolerâncias de temperatura: pré-aquecimento ± 25 °F (± 14 °C), austenitização e revenido ± 10 °F (± 5,6 °C); tempo na austenitização 5–15 min (10–20 min nos D) em forno de atmosfera. Revenido a 400 °F: um ciclo de 2 h; a 950/1025/1200 °F: duplo, 2 h cada. Tipos P não são ensaiados.",
+   "valores": [
+    {"parametro": "Espessura do disco de dureza", "valor": "1/4 in [6,4 mm]", "item": "7.2", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#disco"},
+    {"parametro": "CP longitudinal — usado abaixo de Ø / comprimento mín.", "valor": "1/2 in [12,7 mm] / 3 in [76 mm]", "item": "7.2", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#cp-comprimento"},
+    {"parametro": "Dureza recozida máx. — H13 / A2 / D2 / O1 / S7", "valor": "235 / 248 / 255 / 212 / 229 HB", "item": "Tabela 2"},
+    {"parametro": "Dureza trefilada máx. — H13 / A2 / D2 / O1", "valor": "262 / 262 / 269 / 241 HB", "item": "Tabela 2"},
+    {"parametro": "H13 — austenitização (sal / forno) / revenido / mín.", "valor": "996 / 1010 °C, ar; 552 °C; 52 HRC", "item": "Tabela 3"},
+    {"parametro": "A2 — austenitização / revenido / mín.", "valor": "941–954 °C, ar; 204 °C; 60 HRC", "item": "Tabela 3"},
+    {"parametro": "D2 — austenitização / revenido / mín.", "valor": "996–1010 °C, ar; 204 °C; 59 HRC", "item": "Tabela 3"},
+    {"parametro": "O1 — austenitização / revenido / mín.", "valor": "788–802 °C, óleo; 204 °C; 59 HRC", "item": "Tabela 3"},
+    {"parametro": "S7 / H23 / F1–F2 — mín.", "valor": "56 / 42 / 64 HRC", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Macroestrutura e descarbonetação",
+   "item": "8, 9, Tabelas 4 a 8",
+   "texto": "Macroataque (A561) da seção inteira recozida, sem porosidade, segregação, inclusões, rechupe ou trincas acima do nível da Tabela 4 (porosidade e padrão de lingote por bitola; acima de 6 in, por acordo). Descarbonetação vista a ≥ 20×, máxima por lado conforme forma, bitola e acabamento; o sobremetal mínimo recomendado para usinar antes do tratamento é 25 % maior que a descarbonetação máxima. Material retificado, polido ou usinado: sem carepa e sem descarbonetação.",
+   "valores": [
+    {"parametro": "Macroataque — até 2 in: porosidade (baixa / alta liga)", "valor": "nível 4 / 3; padrão de lingote 6", "item": "Tabela 4", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#diametro"},
+    {"parametro": "Redondos laminados ou trefilados — até 1/2 in / 1/2 a 1 in", "valor": "0,33 / 0,64 mm por lado", "item": "Tabela 5", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#descarbonetacao"},
+    {"parametro": "Redondos — 1 a 2 in: laminado / forjado", "valor": "0,97 / 1,47 mm", "item": "Tabela 5", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#descarbonetacao"},
+    {"parametro": "Redondos — 2 a 3 in: laminado / forjado", "valor": "1,27 / 1,91 mm", "item": "Tabela 5", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#descarbonetacao"},
+    {"parametro": "Redondos forjados — 8 a 10 in", "valor": "4,06 mm", "item": "Tabela 5", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#descarbonetacao"},
+    {"parametro": "Chata laminada até 1/2 in de espessura — largura até 1/2 / 9 a 12 in (A; B)", "valor": "0,51; 0,51 / 1,22; 2,44 mm", "item": "Tabela 6", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#descarbonetacao", "nota": "Colunas A e B da tabela (faces de espessura e de largura, pela leitura do texto) — conferir na tabela."},
+    {"parametro": "Sobremetal mín. recomendado", "valor": "125 % da descarbonetação máx.", "item": "Tabelas 5–8, nota 1", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#sobremetal"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Tolerâncias dimensionais (Tabelas 9 a 28, exemplos)",
+   "item": "10, Tabelas 9–27",
+   "texto": "Há tabelas para barras laminadas, forjadas, desbastadas, trefiladas, retificadas sem centro, chatas, drill rod, barras retificadas de precisão, comprimento cortado, retilineidade, forjados (sobremetal em discos, anéis e blocos) e chapas laminadas. Ovalização: metade da tolerância total (3/4 nas forjadas). Retilineidade medida no lado côncavo com régua (não vale para chata com largura ≥ 6 × espessura).",
+   "valores": [
+    {"parametro": "Barra laminada até 1/2 in — abaixo / acima", "valor": "0,13 / 0,30 mm", "item": "Tabela 9", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#tolerancia"},
+    {"parametro": "Barra laminada 6 1/2 a 8 in — abaixo / acima", "valor": "0,51 / 3,81 mm", "item": "Tabela 9", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#tolerancia"},
+    {"parametro": "Barra forjada 1 a 2 in / 7 a 9 in — abaixo / acima", "valor": "0,76 / 1,52 mm; 4,75 / 7,92 mm", "item": "Tabela 10", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#tolerancia"},
+    {"parametro": "Trefilada redonda 1/4 a 1/2 in / 1 a 2 3/4 in", "valor": "± 0,05 / ± 0,08 mm", "item": "Tabela 12", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#diametro"},
+    {"parametro": "Retificada sem centro 1/4 a 1/2 in", "valor": "± 0,038 mm", "item": "Tabela 13", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#diametro"},
+    {"parametro": "Drill rod até 0,124 in — padrão / precisão", "valor": "± 0,008 / ± 0,005 mm", "item": "Tabela 17", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#diametro"},
+    {"parametro": "Chata retificada de precisão — espessura até 1 1/4 in / largura", "valor": "± 0,03 mm / +0,13 −0 mm; rugosidade ≤ 0,89 µm rms", "item": "Tabela 19", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#espessura"},
+    {"parametro": "Comprimento cortado (até 4,27 m) — bitola até 9 in / > 18 in", "valor": "+9,5 / +25,4 mm, −0", "item": "Tabela 20", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#comprimento"},
+    {"parametro": "Retilineidade — laminada recozida / acabada a frio", "valor": "3,2 / 1,6 mm em qualquer 1,54 m (máx. proporcional ao comprimento)", "item": "Tabela 21", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#retilineidade"},
+    {"parametro": "Forjado (disco/bloco) até 3 in — sobremetal / tolerância", "valor": "3,2 mm / +3,2 −0 mm (Ø interno do anel: tolerância dobrada)", "item": "Tabela 22", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#forjado-sobremetal"},
+    {"parametro": "Chapa laminada até 0,025 in / 2 a 4 in — tolerância (só +) / sobremetal", "valor": "0,15 / 0,33 mm; 6,35 / 2,36 mm", "item": "Tabela 24", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#espessura", "nota": "Espessura medida a 9,5–76 mm da borda; descarbonetação máx. = 80 % do sobremetal por lado."},
+    {"parametro": "Chapa — planeza em 3,05 m: até 1/8 in / 1,5 a 4 in", "valor": "19,05 / 6,35 mm", "item": "Tabela 26", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#planeza"},
+    {"parametro": "Chapa aparada — camber", "valor": "3,18 mm em qualquer 1,52 m", "item": "Tabela 27", "cota": "esquemas/chapa-tira-tolerancias.svg#camber"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg", "esquemas/chapa-tira-tolerancias.svg"]
+  },
+  {
+   "titulo": "Acabamento, rejeição e suplementares",
+   "item": "11, 14, 15, S1, S2",
+   "texto": "Sem carepa pesada, pites profundos, dobras, porosidade, costuras, trincas, pontos moles ou duros que permaneçam após o sobremetal recomendado. Rejeição comunicada em até 30 dias do recebimento; amostras guardadas 30 dias. Embalagem pela A700; marcação com fabricante, pedido, A681, corrida, tipo e bitola. Suplementares: ultrassom (S1) e limpeza inclusionária pela E45 com limites acordados (S2).",
+   "valores": [
+    {"parametro": "Prazo para rejeição / guarda de amostras", "valor": "30 dias / 30 dias", "item": "14.1, 14.3"}
+   ]
+  }
+ ]
+}

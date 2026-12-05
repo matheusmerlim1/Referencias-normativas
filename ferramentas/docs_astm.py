@@ -139,7 +139,7 @@ FICHAS = [
          doc("ASTM-A635", "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS/ASTM/A635A635.PDF", "Specification for Steel, Sheet and Strip, Heavy-Thickness Coils, Carbon, Hot-Rolled", "98"),
          doc("ASTM-A636", "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS/ASTM/A636.PDF", "Specification for Nickel Oxide Sinter", "76 (Reapproved 2000)"),
          doc("ASTM-A650", "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS/ASTM/A650A650.PDF", "Specification for Tin Mill Products, Black Plate, Double Reduced", "98"),
-         doc("ASTM-A659", "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS/ASTM/A659A659.PDF", "Specification for Commerical Steel (CS), Sheet and Strip, Carbon (0.16 Maximum to 0.25 Maximum Percent), Hot-Rolled", "97"),
+         doc("ASTM-A659", "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS/ASTM/A659A659.PDF", "Specification for Commercial Steel (CS), Sheet and Strip, Carbon (0.16 Maximum to 0.25 Maximum Percent), Hot-Rolled", "97"),
          doc("ASTM-A668", "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS/ASTM/A668A668.PDF", "Specification for Steel Forgings, Carbon and Alloy, for General Industrial Use", "96e"),
          doc("ASTM-A679", "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS/ASTM/A679A679.PDF", "Specification for Steel Wire, High Tensile Strength, Hard Drawn", "93"),
          doc("ASTM-A681", "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS/ASTM/A681.PDF", "Specification for Tool Steels Alloy", "94 (Reapproved 1999)"),

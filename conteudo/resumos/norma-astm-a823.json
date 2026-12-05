@@ -1,0 +1,59 @@
+{
+ "id": "ASTM-A823",
+ "titulo": "ASTM A823 (99) — Fundidos de ferro cinzento em molde permanente (vazamento estático)",
+ "secoes": [
+  {
+   "titulo": "Classificação dos graus",
+   "item": "1, 4, 6, 7, Tabela 1",
+   "texto": "Ferro fundido cinzento vazado estaticamente em molde permanente (coquilha). Graus definidos pelas barras de ensaio fundidas à parte, escolhidas pela seção controladora da peça. Pode ser bruto de fusão se atender à Tabela 1, mas recozimento (A) ou normalização (N) são usuais e servem de base à classificação. Designação: A ou N + S (maciça) ou C (com macho) + letra da barra (A, B, C ou S) — ex.: N-SB, A-CC. Química livre para dar as propriedades (por acordo pode ser fixada). Não há relação quantitativa exata entre propriedades em pontos diferentes da peça nem entre peça e barra (Apêndice X1).",
+   "valores": [
+    {"parametro": "Barra A (SA, CA, NSA, NCA) — LR mín.", "valor": "207 MPa [30 000 psi]", "item": "Tabela 1"},
+    {"parametro": "Barra B — LR mín.", "valor": "172 MPa [25 000 psi]", "item": "Tabela 1"},
+    {"parametro": "Barra C / S — LR mín.", "valor": "138 / 124 MPa [20 000 / 18 000 psi]", "item": "Tabela 1"},
+    {"parametro": "Recozido sem macho A-SA, SB, SC / A-SS — dureza", "valor": "163–207 / 143–207 HB", "item": "Tabela 1"},
+    {"parametro": "Recozido com macho (A-CA, CB, CC) — dureza", "valor": "143–207 HB", "item": "Tabela 1"},
+    {"parametro": "Normalizado — N-SA, SB, SC, N-CA / N-SS, CB, CC", "valor": "170–229 / 149–229 HB", "item": "Tabela 1"},
+    {"parametro": "Composição típica — C / Si / Mn", "valor": "3,30–3,70 / 2,20–2,80 / 0,40–1,00 %; P ≤ 0,45, S ≤ 0,15 %", "item": "Tabela X1.1"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-barra-ensaio.svg"]
+  },
+  {
+   "titulo": "Barras de ensaio e seção controladora",
+   "item": "9, Tabela 2, Fig. 1, Fig. X1.1",
+   "texto": "Barras fundidas à parte, do mesmo ferro, em molde permanente semelhante ao de produção, vertical; as três primeiras vazadas só aquecem o molde (usa-se a partir da quarta). A, B e C são cilindros simples; S é especial (seção controladora > 2 in), com dimensões e CP acordados. Seção controladora = maior cilindro que cabe nela com altura ≥ diâmetro. Por acordo, barras tiradas da própria peça (local no desenho). Barras de peças tratadas acompanham o mesmo lote de tratamento.",
+   "valores": [
+    {"parametro": "Barra A — Ø nominal (meio) / mín. (base) / máx. (topo)", "valor": "22,4 / 21,6 / 24,4 mm", "item": "Tabela 2", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#diametro-meio"},
+    {"parametro": "Barra B — Ø nominal / mín. / máx.", "valor": "30,5 / 29,0 / 33,5 mm", "item": "Tabela 2", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#diametro-meio"},
+    {"parametro": "Barra C — Ø nominal / mín. / máx.", "valor": "50,8 / 48,3 / 53,3 mm", "item": "Tabela 2", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#diametro-meio"},
+    {"parametro": "Comprimento mín. / máx. recomendado — A / B / C", "valor": "125–150 / 150–230 / 175–255 mm", "item": "Tabela 2", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#comprimento"},
+    {"parametro": "Seção controladora → LR mín. esperada", "valor": "até 22 mm: 207 MPa; 22–30,5 mm: 172 MPa; 30,5–50,8 mm: 138 MPa", "item": "Fig. X1.1", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#secao-controladora"},
+    {"parametro": "Barra S — usar quando a seção controladora passa de", "valor": "2 in [50,8 mm]", "item": "9.1, 14.4", "cota": "esquemas/ferro-fundido-barra-ensaio.svg#secao-controladora"}
+   ],
+   "figuras": ["esquemas/ferro-fundido-barra-ensaio.svg"]
+  },
+  {
+   "titulo": "Tração, dureza e lote",
+   "item": "10, 13–16, Fig. 2",
+   "texto": "CP usinado concêntrico à barra (A → CP A, B → CP B, C → CP B ou C a critério do fabricante, salvo pedido), ensaio pela E8 com carga axial. Pelo menos três barras por lote; basta ensaiar uma se aprovada; CP defeituoso ou mal usinado é substituído; falha válida → dois reensaios, e qualquer falha reprova. Se for preciso (re)tratar, lote e barras vão juntos. Dureza Brinell (E10) em locais do desenho, à temperatura ambiente, após remover material superficial. Lote (sem acordo): peças < 910 kg somando ≤ 3600 kg, vazadas continuamente em até 4 h, da mesma fusão e cargas consecutivas semelhantes.",
+   "valores": [
+    {"parametro": "CP A / B / C — Ø útil", "valor": "12,7 ± 0,25 / 19,1 ± 0,4 / 32 ± 0,6 mm", "item": "Fig. 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "CP A / B / C — trecho paralelo mín. / seção reduzida mín.", "valor": "13 / 19 / 32 mm; 32 / 42 / 64 mm", "item": "Fig. 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "CP A / B / C — comprimento total mín. / raio de concordância mín.", "valor": "95 / 106 / 160 mm; 25 / 25 / 50 mm", "item": "Fig. 2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Tempo até a ruptura mín. — CP A / B ou C", "valor": "15 s / 20 s", "item": "15.3"},
+    {"parametro": "Remoção de superfície antes do Brinell", "valor": "em geral 0,25 a 0,76 mm [0,010 a 0,030 in]", "item": "10.1.2", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#sobremetal"},
+    {"parametro": "Temperatura do ensaio de dureza", "valor": "10 a 35 °C", "item": "10.1.3"},
+    {"parametro": "Lote padrão — peça / total / tempo", "valor": "< 910 kg cada / ≤ 3600 kg / ≤ 4 h", "item": "16.1.2"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Acabamento, reparo e microestrutura típica",
+   "item": "11, 12, 17, Apêndices X1–X3, Tabela X2.1",
+   "texto": "Peças nas dimensões do desenho ou do ferramental do comprador; inspeção visual (sobretudo nas áreas críticas) para trincas, rasgos a quente, areia e carepa aderidas, gotas frias e bolhas. Nenhum reparo por tampão ou solda sem permissão escrita — a solda altera a microestrutura perto do cordão (pós-aquecimento pode atenuar). Requisitos especiais por acordo (dureza, química, microestrutura, estanqueidade, radiografia, acabamento). Propriedades dependem do resfriamento (machos, coquilhas, mudanças de seção, ressaltos, cruzamentos de nervuras), do carbono equivalente e do canal/massalote; sem dados, escolher a barra pela seção controladora. Grafita predominante tipo D tamanho 5–8 com algum tipo A 4–6 (A247); matriz recozida essencialmente ferrítica, normalizada ferrita + 10–20 % de perlita (mais perlita no centro das seções grossas: até 50–60 %).",
+   "valores": [
+    {"parametro": "Normalizado N-SC / N-SS — perlita", "valor": "10–25 % na superfície, até 50 % no centro / 10 % e até 60 %", "item": "Tabela X2.1"}
+   ],
+   "figuras": ["esquemas/grafita-ferro-fundido-classificacao.svg"]
+  }
+ ]
+}

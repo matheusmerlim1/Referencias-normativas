@@ -1,0 +1,70 @@
+{
+ "id": "ASTM-A686",
+ "titulo": "ASTM A686 (92) — Aços ferramenta ao carbono (W1, W2, W5)",
+ "secoes": [
+  {
+   "titulo": "Tipos, graus de qualidade e composição",
+   "item": "1, 3, 5, 6, Tabela 1",
+   "texto": "Barras, chapas, fio-máquina, arame e forjados de aço ferramenta ao carbono, para ferramentas, matrizes e dispositivos. Tipos AISI \"W\" (temperáveis em água): exigem resfriamento rápido e, salvo bitolas muito finas, ficam com casca dura e núcleo mole. W1 = carbono puro; W2 = com ~0,25 % V; W5 = com ~0,50 % Cr. Um sufixo indica o C mínimo da faixa (ex.: W1-9 = 0,90–1,00 % C). W1 e W2 têm grau A (\"extra\": química apertada, temperabilidade controlada, em três níveis — rasa, normal e profunda) e grau C (\"regular\", sem controle de temperabilidade). Fusão elétrica, lingote bem reduzido. Limites já incluem tolerância de produto; análise do comprador por cavacos a meio-raio.",
+   "valores": [
+    {"parametro": "W1 — faixas de C (sufixos 8 a 11 1/2)", "valor": "0,80–0,90 a 1,15–1,25 % (degraus de 0,05 %)", "item": "Tabela 1, nota B"},
+    {"parametro": "W1/W2 — Mn / Si / P, S máx.", "valor": "0,10–0,40 / 0,10–0,40 / 0,030 %", "item": "Tabela 1"},
+    {"parametro": "W2 — V", "valor": "0,15–0,35 %", "item": "Tabela 1"},
+    {"parametro": "W5 — C / Cr", "valor": "1,05–1,15 / 0,40–0,60 %", "item": "Tabela 1"},
+    {"parametro": "Cr máx. — grau A / grau C", "valor": "0,15 / 0,30 %", "item": "Tabela 1"},
+    {"parametro": "W, Mo / Cu, Ni máx.", "valor": "0,15; 0,10 / 0,20; 0,20 %", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Dureza recozida e resposta à têmpera",
+   "item": "7.1, 7.2, Tabelas 2 e 3",
+   "texto": "Dureza máxima recozida ou trefilada; drill rod tem limites por Ø. Resposta à têmpera em disco transversal (ou CP longitudinal em barra fina/chapa), média de ≥ 5 leituras a meio caminho entre centro e superfície, após austenitizar e temperar em salmoura.",
+   "valores": [
+    {"parametro": "W1/W2/W5 — recozido / trefilado", "valor": "≤ 202 / ≤ 241 HB", "item": "Tabela 2"},
+    {"parametro": "Drill rod — Ø até 1/8 in / > 1/2 in", "valor": "≤ HB 341 (HRC 37) / ≤ HB 207 (HRB 96)", "item": "Tabela 2", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#diametro"},
+    {"parametro": "Disco de dureza — espessura", "valor": "1/4 in [6,4 mm]", "item": "7.2", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#disco"},
+    {"parametro": "CP longitudinal (barra < 1/2 in ou chapa) — comprimento mín.", "valor": "3 in [76,2 mm]", "item": "7.2", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#cp-comprimento"},
+    {"parametro": "W1 0,70–0,85 % C — austenitização / mín.", "valor": "802 °C, salmoura; 64 HRC", "item": "Tabela 3"},
+    {"parametro": "W1/W2 0,95–1,50 % C / W5 — austenitização / mín.", "valor": "788 °C / 802 °C, salmoura; 65 HRC", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Penetração da têmpera e grão de fratura (grau A)",
+   "item": "7.2.2, Tabela 3 (penetração)",
+   "texto": "Duas barras por ensaio: pré-tratamento a 871 ± 5 °C por 40 min e óleo; depois uma a 788 °C e outra a 843 °C (± 5 °C), 30 min, têmpera em salmoura 5–10 % NaCl. Cada barra é entalhada com rebolo no meio e fraturada; uma metade é lixada e atacada em ácido muriático 1+1 a 74 °C para medir a profundidade endurecida (em 1/64 in); na outra, o grão da casca é comparado com os padrões de fratura Shepherd (nº 1 grosso a 10 fino).",
+   "valores": [
+    {"parametro": "Barra de ensaio — Ø × comprimento", "valor": "3/4 in [19,1 mm] × 3 in [76,2 mm]", "item": "7.2.2", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#penetracao-diametro"},
+    {"parametro": "Rasa — W1 0,70–0,95 C: penetração a 788 °C", "valor": "≤ 10/64 in; a 843 °C até 5/64 in mais funda", "item": "Tabela", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#penetracao"},
+    {"parametro": "Normal — W1 0,70–0,95 C / 0,95–1,10 C", "valor": "9 a 13 / 7 a 11 (1/64 in); a 843 °C até 8/64 in mais funda", "item": "Tabela", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#penetracao"},
+    {"parametro": "Profunda — W1 0,70–0,95 C / 0,95–1,10 C", "valor": "≥ 12 / 10 a 16 (1/64 in); a 843 °C até 10/64 in mais funda", "item": "Tabela", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#penetracao"},
+    {"parametro": "Grão de fratura Shepherd, não mais grosso que — 788 °C / 843 °C", "valor": "8 (ou 8 1/2) / 6 1/2", "item": "Tabela"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Macroestrutura, descarbonetação e tolerâncias",
+   "item": "8–10, Tabelas 4 a 21",
+   "texto": "Macroataque (A561) da seção recozida dentro dos níveis da Tabela 4. Descarbonetação vista a ≥ 20×, máxima por lado (mesmas tabelas da A681); sobremetal mínimo recomendado 25 % acima dela; material retificado ou usinado sem descarbonetação. Tolerâncias de bitola, comprimento, retilineidade e sobremetal de forjados iguais às do aço ferramenta ligado; ovalização = metade da tolerância.",
+   "valores": [
+    {"parametro": "Macroataque — porosidade até 2 in / 4 a 6 in; padrão de lingote", "valor": "nível 4 / 5; 6", "item": "Tabela 4", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#diametro"},
+    {"parametro": "Descarbonetação — redondo laminado até 1/2 in / 5 a 6 in", "valor": "0,33 / 3,05 mm por lado", "item": "Tabela 5", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#descarbonetacao"},
+    {"parametro": "Descarbonetação — redondo forjado 6 a 10 in", "valor": "4,06 mm por lado", "item": "Tabela 5", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#descarbonetacao"},
+    {"parametro": "Barra laminada até 1/2 in / 6 1/2 a 8 in — abaixo / acima", "valor": "0,13 / 0,30 mm; 0,51 / 3,81 mm", "item": "Tabela 10", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#tolerancia"},
+    {"parametro": "Desbastada (rough-turned) 3/4 a 1 1/2 in", "valor": "−0 / +0,254 mm", "item": "Tabela 11", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#tolerancia"},
+    {"parametro": "Drill rod até 0,124 in — padrão / precisão", "valor": "± 0,008 / ± 0,005 mm", "item": "Tabela 17", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#diametro"},
+    {"parametro": "Retilineidade — laminada / acabada a frio", "valor": "3,2 / 1,6 mm em qualquer 1,54 m", "item": "Tabela 20", "cota": "esquemas/aco-ferramenta-barra-ensaios.svg#retilineidade"}
+   ],
+   "figuras": ["esquemas/aco-ferramenta-barra-ensaios.svg"]
+  },
+  {
+   "titulo": "Inspeção, rejeição e suplementares",
+   "item": "11–15, S1, S2",
+   "texto": "Sem defeitos que sobrevivam ao sobremetal recomendado. Lote = remessa de uma corrida por tipo, bitola e forma. Rejeição em até 30 dias do recebimento; amostras guardadas 30 dias. Embalagem pela A700, marcação com fabricante, pedido, A686, corrida e tipo. Suplementares: ultrassom pela A388 (S1) e limpeza inclusionária pela E45 (S2).",
+   "valores": [
+    {"parametro": "Prazo de rejeição / guarda de amostras", "valor": "30 / 30 dias", "item": "14.1, 14.3"}
+   ]
+  }
+ ]
+}

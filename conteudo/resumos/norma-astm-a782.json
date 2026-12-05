@@ -1,0 +1,47 @@
+{
+ "id": "ASTM-A782",
+ "titulo": "ASTM A782/A782M (90, reaprovada 1996) — Chapas temperadas e revenidas de aço Mn-Cr-Mo-Si-Zr para vasos de pressão",
+ "secoes": [
+  {
+   "titulo": "Escopo, fabricação e tratamento",
+   "item": "1, 3–5",
+   "texto": "Chapas de aço liga de alta resistência, temperadas e revenidas, para vasos de pressão soldados por fusão, em três classes de resistência. Requisitos gerais (ensaios, tolerâncias, defeitos e reparo, marcação) pela A20, que esta norma prevalece em caso de conflito. Aço acalmado, de grão austenítico fino. Tratamento sempre pelo fabricante da chapa: austenitização, têmpera em água ou óleo e revenido.",
+   "valores": [
+    {"parametro": "Espessura máx.", "valor": "2 in [50 mm]", "item": "1.3", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"},
+    {"parametro": "Austenitização mín.", "valor": "900 °C [1650 °F]", "item": "5.1"},
+    {"parametro": "Revenido mín. / tempo", "valor": "620 °C [1150 °F] / ≥ 1/2 h", "item": "5.1"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  },
+  {
+   "titulo": "Composição química",
+   "item": "6, Tabela 1",
+   "texto": "Corrida e produto (faixas de produto entre colchetes).",
+   "valores": [
+    {"parametro": "C máx.", "valor": "0,20 % [0,22]", "item": "Tabela 1"},
+    {"parametro": "Mn", "valor": "0,70–1,20 % [0,62–1,30]", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,035 / 0,035 %", "item": "Tabela 1"},
+    {"parametro": "Si", "valor": "0,40–0,80 % [0,34–0,86]", "item": "Tabela 1"},
+    {"parametro": "Cr", "valor": "0,50–1,00 % [0,46–1,06]", "item": "Tabela 1"},
+    {"parametro": "Mo", "valor": "0,20–0,60 % [0,17–0,64]", "item": "Tabela 1"},
+    {"parametro": "Zr", "valor": "0,04–0,12 % [0,03–0,16]", "item": "Tabela 1"}
+   ]
+  },
+  {
+   "titulo": "Tração, Charpy e suplementares",
+   "item": "7, Tabela 2, S1–S14",
+   "texto": "CP de tração retangular de 40 mm de largura até 20 mm de espessura (alongamento em 50 mm incluindo a fratura); acima disso, retangular de espessura total ou redondo de 12,5 mm. Charpy V transversal com critério de expansão lateral, em temperatura acordada. Suplementares da A20 aplicáveis: desgaseificação a vácuo, análise de produto, tratamento pós-solda simulado, Charpy, queda de peso, tração a quente, ultrassom (A435, A577, A578), partículas magnéticas e dobramento.",
+   "valores": [
+    {"parametro": "Classe 1 — LR / LE mín. / A", "valor": "670–820 / 550 MPa / 18 %", "item": "Tabela 2"},
+    {"parametro": "Classe 2 — LR / LE mín. / A", "valor": "740–890 / 620 MPa / 17 %", "item": "Tabela 2"},
+    {"parametro": "Classe 3 — LR / LE mín. / A", "valor": "795–940 / 690 MPa / 16 %", "item": "Tabela 2"},
+    {"parametro": "Limite de espessura p/ CP retangular de 40 mm", "valor": "≤ 3/4 in [20 mm]", "item": "7.1.2.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "CP retangular — largura / base de medida", "valor": "1 1/2 in [40 mm] / 2 in [50 mm]", "item": "7.1.2.1, 7.1.2.3", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "CP redondo (chapa > 20 mm) — Ø", "valor": "1/2 in [12,5 mm]", "item": "7.1.2.2", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#d"},
+    {"parametro": "Charpy V transversal — expansão lateral mín.", "valor": "0,38 mm [0,015 in]", "item": "7.2.1", "cota": "esquemas/asme-ii-charpy-expansao-lateral.svg#expansao-lateral"},
+    {"parametro": "Temperatura do Charpy", "valor": "acordada, ≤ 0 °C [32 °F]", "item": "7.2.2"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/asme-ii-charpy-expansao-lateral.svg"]
+  }
+ ]
+}

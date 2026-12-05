@@ -1,0 +1,45 @@
+{
+ "id": "ASTM-A844",
+ "titulo": "ASTM A844/A844M (93, reaprovada 1999) — Chapas de aço 9 % Ni para vasos de pressão, por têmpera direta",
+ "secoes": [
+  {
+   "titulo": "Escopo e processo de têmpera direta",
+   "item": "1, 3, 4",
+   "texto": "Chapas de aço 9 % Ni, sobretudo para vasos de pressão soldados (serviço criogênico), temperadas logo após a laminação, sem deixar esfriar abaixo da temperatura crítica, e depois revenidas — diferente do processo convencional, em que a chapa esfria (em geral até a ambiente) e é reaustenitizada antes da têmpera. O material magnetiza com facilidade: evitar ímãs no manuseio depois do tratamento se o magnetismo residual atrapalhar. Requisitos gerais da A20 (esta prevalece). Aço acalmado, grão austenítico fino. Tratamento intermediário opcional (ou pedido) melhora alongamento e tenacidade e reduz o envelhecimento por deformação e a fragilização de revenido. Chapas descarepadas antes do embarque.",
+   "valores": [
+    {"parametro": "Espessura nominal máx.", "valor": "2 in [50 mm]", "item": "1.3", "cota": "esquemas/asme-ii-chapa-vaso.svg#t-max"},
+    {"parametro": "Início da têmpera direta", "valor": "650 a 910 °C, sem esfriar antes abaixo de 650 °C", "item": "4.2.1"},
+    {"parametro": "Revenido — temperatura / tempo", "valor": "565–635 °C; ≥ 1,2 min/mm (mín. 15 min)", "item": "4.2.2", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Resfriamento após revenido", "valor": "≥ 165 °C/h (ar ou água) até a ambiente", "item": "4.2.2"},
+    {"parametro": "Tratamento intermediário — temperatura / tempo", "valor": "630–700 °C; ≥ 2,4 min/mm (mín. 15 min)", "item": "4.2.2.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"},
+    {"parametro": "Tratamento intermediário — resfriamento", "valor": "chapa > 16 mm: água até < 150 °C; ≤ 16 mm: ar ou água até < 150 °C", "item": "4.2.2.1", "cota": "esquemas/asme-ii-chapa-vaso.svg#t"}
+   ],
+   "figuras": ["esquemas/asme-ii-chapa-vaso.svg"]
+  },
+  {
+   "titulo": "Composição e propriedades",
+   "item": "5, 7, Tabelas 1 e 2",
+   "texto": "Química da Tabela 1 (podendo ser alterada pelo suplementar S17, aço desoxidado ao carbono a vácuo). Charpy V pela A20: dois ensaios por chapa tratada, junto dos cupons de tração, eixo transversal à última laminação, critério de expansão lateral.",
+   "valores": [
+    {"parametro": "C máx. / Mn máx. (corrida; produto)", "valor": "0,13 / 0,90 % (0,98)", "item": "Tabela 1"},
+    {"parametro": "P / S máx.", "valor": "0,020 / 0,020 %", "item": "Tabela 1"},
+    {"parametro": "Si (corrida; produto)", "valor": "0,15–0,40 % (0,13–0,45)", "item": "Tabela 1"},
+    {"parametro": "Ni (corrida; produto)", "valor": "8,50–9,50 % (8,40–9,60)", "item": "Tabela 1"},
+    {"parametro": "LR / LE mín. / A em 50 mm", "valor": "690–825 / 585 MPa / 20,0 %", "item": "Tabela 2"},
+    {"parametro": "CP retangular de 40 mm — espessura até", "valor": "3/4 in [20 mm] (alongamento em 50 mm incluindo a fratura)", "item": "7.1.1", "cota": "esquemas/ensaio-tracao-corpo-prova.svg#Lo"},
+    {"parametro": "Charpy — temperatura padrão", "valor": "−195 °C [−320 °F]", "item": "7.2.4"},
+    {"parametro": "Charpy — expansão lateral mín. (cada CP)", "valor": "0,381 mm [0,015 in]", "item": "7.2.5", "cota": "esquemas/asme-ii-charpy-expansao-lateral.svg#expansao-lateral"}
+   ],
+   "figuras": ["esquemas/ensaio-tracao-corpo-prova.svg", "esquemas/asme-ii-charpy-expansao-lateral.svg"]
+  },
+  {
+   "titulo": "Marcação e suplementares",
+   "item": "8, S1–S56",
+   "texto": "Além da marcação da A20, cada chapa leva DQT (ou DQTT se feito o tratamento intermediário), estampado ou pintado conforme a espessura. Suplementares da A20: desgaseificação a vácuo, análise de produto, PWHT simulado, queda de peso e temperatura NDT, ultrassom (A435, A577, A578), dobramento, aço desoxidado a vácuo, elementos não especificados, química restrita. Adicionais de energia Charpy na temperatura do pedido (média de 3 CPs, um só abaixo do mínimo médio):",
+   "valores": [
+    {"parametro": "S55 — Charpy longitudinal: média / individual mín.", "valor": "34 / 27 J [25 / 20 ft·lbf]", "item": "S55"},
+    {"parametro": "S56 — Charpy transversal: média / individual mín.", "valor": "27 / 20 J [20 / 15 ft·lbf]", "item": "S56"}
+   ]
+  }
+ ]
+}

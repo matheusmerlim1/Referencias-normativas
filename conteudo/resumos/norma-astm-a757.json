@@ -1,0 +1,90 @@
+{
+ "id": "ASTM-A757",
+ "titulo": "ASTM A757/A757M (00) — Fundidos de aço ferrítico e martensítico para pressão e outros usos em baixa temperatura",
+ "secoes": [
+  {
+   "titulo": "Escopo, tratamento e composição",
+   "item": "1, 3, 5, 6, Tabelas 1 e 2",
+   "texto": "Fundidos de aço carbono e liga para peças de pressão e outras, pensados sobretudo para dutos de petróleo e gás em regiões frias. Sempre tratados por normalização e revenido (N) ou têmpera em líquido e revenido (Q); todos soldáveis com procedimento adequado, mas a temperabilidade de alguns graus limita a seção útil. Resfriar abaixo da faixa de transformação após o vazamento, antes de reaquecer. Aço de forno elétrico (ou outro aprovado). T = espessura máxima da parede de pressão (sem enchimentos, flanges e apêndices) — usada nos temperados com mais de 50 mm. Análise de corrida com cavacos a ≥ 6,4 mm da superfície; análise de produto pelas tolerâncias da Tabela 2.",
+   "valores": [
+    {"parametro": "Revenido mín. — geral / B4N, B4Q", "valor": "595 °C [1100 °F] / 565 °C [1050 °F]", "item": "5.2.1"},
+    {"parametro": "E3N — austenitização / resfriamento", "valor": "≥ 1010 °C, ar até ≤ 95 °C (antes de revenido intermediário) e ≤ 40 °C antes do revenido final a 565–620 °C", "item": "5.2.2"},
+    {"parametro": "A1Q / A2Q (carbono; C-Mn) — C / Mn máx.", "valor": "0,30 / 1,00 %; 0,25 / 1,20 %", "item": "Tabela 1", "nota": "A2Q: cada 0,01 % de C abaixo do máximo permite +0,04 % de Mn, até 1,40 %."},
+    {"parametro": "B2 / B3 / B4 (2 1/2, 3 1/2, 4 1/2 Ni) — Ni", "valor": "2,0–3,0 / 3,0–4,0 / 4,0–5,0 %; C ≤ 0,25 / 0,15 / 0,15 %", "item": "Tabela 1"},
+    {"parametro": "C1Q (Ni-Mo) — Ni / Mo", "valor": "1,5–2,0 / 0,15–0,30 %", "item": "Tabela 1"},
+    {"parametro": "D1 (Cr-Mo) — Cr / Mo", "valor": "2,0–2,75 / 0,90–1,20 %", "item": "Tabela 1"},
+    {"parametro": "E1Q / E2 (Ni-Cr-Mo) — Ni / Cr / Mo", "valor": "2,5–3,5 / 1,35–1,85 / 0,35–0,60 %; 2,75–3,90 / 1,50–2,0 / 0,40–0,60 %", "item": "Tabela 1"},
+    {"parametro": "E3N (martensítico Cr-Ni) — C / Cr / Ni / Mo", "valor": "≤ 0,06 / 11,5–14,0 / 3,5–4,5 / 0,40–1,0 %", "item": "Tabela 1"},
+    {"parametro": "P / S máx. — maioria / E2 / E3N", "valor": "0,025 / 0,020 / 0,030 %", "item": "Tabela 1"},
+    {"parametro": "Residuais totais máx. (inclui P e S)", "valor": "1,00 % (E1Q, E2: 0,70; E3N: 0,50)", "item": "Tabela 1"},
+    {"parametro": "Cavacos para análise — profundidade mín.", "valor": "1/4 in [6,4 mm] abaixo da superfície", "item": "6.1, 6.2", "cota": "esquemas/asme-ii-fundido.svg#dimensao"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Tração e Charpy",
+   "item": "7, 8, Tabelas 3 e 4",
+   "texto": "Um ensaio de tração por corrida (CP da Fig. 2 da A370) e um jogo de três Charpy V tipo A, eixo paralelo ao da barra de tração. Média dos três ≥ mínimo médio, só um abaixo dele e nunca abaixo do mínimo individual. Graus D1 sem valor: temperatura e energia acordadas. Também se ensaiam ZTA e metal de solda da qualificação do procedimento, nas mesmas condições: CP do metal de solda a ≥ t/4 da superfície, transversal à solda, entalhe normal à superfície; ZTA (chapa > 16 mm) a meio caminho entre superfície e centro, entalhe na ZTA. Seção maior que a da Tabela 4: requisito acordado (S22) e temperatura marcada na peça (prefixo O = abaixo de 0°).",
+   "valores": [
+    {"parametro": "A1Q — LR / LE / A / RA", "valor": "450 / 240 MPa / 24 / 35 %", "item": "Tabela 3"},
+    {"parametro": "A2Q, B2–B4 — LR / LE", "valor": "485 / 275 MPa (A 22–24 %, RA 35 %)", "item": "Tabela 3"},
+    {"parametro": "C1Q — LR / LE / A", "valor": "515 / 380 MPa / 22 %", "item": "Tabela 3"},
+    {"parametro": "D1N1–D1Q3 — LR / LE", "valor": "585–795 / 380; 655–860 / 515; 725–930 / 585 MPa", "item": "Tabela 3"},
+    {"parametro": "E1Q / E2-1 / E2-2 / E2-3 — LR / LE", "valor": "620/450; 620–825/485; 725–930/585; 795–1000/690 MPa", "item": "Tabela 3"},
+    {"parametro": "E3N — LR / LE / A / RA", "valor": "760 / 550 MPa / 15 / 35 %", "item": "Tabela 3"},
+    {"parametro": "A1Q — Charpy a −46 °C (seção ≤ 32 mm)", "valor": "17 J média / 14 J individual", "item": "Tabela 4", "cota": "esquemas/fundido-temperado-posicao-cp.svg#T"},
+    {"parametro": "A2Q, C1Q — Charpy a −46 °C (seção ≤ 75 / 125 mm)", "valor": "20 / 16 J", "item": "Tabela 4", "cota": "esquemas/fundido-temperado-posicao-cp.svg#T"},
+    {"parametro": "B2 (−73 °C, ≤ 125 mm) / B3 (−101 °C) / B4 (−115 °C, ≤ 32 mm)", "valor": "20 / 16 J", "item": "Tabela 4", "cota": "esquemas/fundido-temperado-posicao-cp.svg#T"},
+    {"parametro": "E1Q, E2-1 — Charpy a −73 °C", "valor": "41 / 34 J (E2-1 até 125 mm)", "item": "Tabela 4", "cota": "esquemas/fundido-temperado-posicao-cp.svg#T"},
+    {"parametro": "E2-2, E3N / E2-3 — Charpy a −73 °C (≤ 32 mm)", "valor": "27 / 20 J; 20 / 16 J", "item": "Tabela 4", "cota": "esquemas/fundido-temperado-posicao-cp.svg#T"},
+    {"parametro": "CP de metal de solda — eixo a partir da superfície", "valor": "≥ t/4", "item": "8.3.1", "cota": "esquemas/fundido-temperado-posicao-cp.svg#solda-quarto-t"},
+    {"parametro": "ZTA — espessura acima da qual o CP fica a meia distância superfície–centro", "valor": "5/8 in [16 mm]", "item": "8.3.2.1", "cota": "esquemas/fundido-temperado-posicao-cp.svg#solda-quarto-t"}
+   ],
+   "figuras": ["esquemas/fundido-temperado-posicao-cp.svg", "esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Blocos de ensaio e posição dos corpos de prova",
+   "item": "12",
+   "texto": "Blocos integrais ou separados, tratados no forno de produção junto com as peças. Normalizados e revenidos, e temperados com T ≤ 50 mm: blocos da A703 (Fig. 2, Tabela 2). Temperados com T > 50 mm: um dos métodos abaixo (ou o da A703, se acordado). Peça usinada antes do tratamento: CP de prolongamento abaixo da face tratada, à distância da superfície mais solicitada e o dobro dessa distância de uma segunda face, com mínimos fixos. Com isolamento térmico, o fabricante demonstra que o resfriamento do CP não é mais rápido que no método por posição.",
+   "valores": [
+    {"parametro": "Limite de T para usar os blocos da A703 (temperados)", "valor": "T ≤ 2 in [50 mm]", "item": "12.3", "cota": "esquemas/fundido-temperado-posicao-cp.svg#T", "nota": "O item 12.4 grafa \"[350 mm]\" para 2 in — erro tipográfico da norma (50 mm)."},
+    {"parametro": "Eixo do CP de tração — da face de T (ou face interna/externa de cilindro)", "valor": "≥ 1/4 T", "item": "12.4.1", "cota": "esquemas/fundido-temperado-posicao-cp.svg#quarto-T"},
+    {"parametro": "Base de medida — de outra face tratada / da ponta", "valor": "≥ T", "item": "12.4.1", "cota": "esquemas/fundido-temperado-posicao-cp.svg#gage-T"},
+    {"parametro": "Cupom fundido à parte — dimensão mín.", "valor": "3T × 3T × T", "item": "12.4.2", "cota": "esquemas/fundido-temperado-posicao-cp.svg#cupom"},
+    {"parametro": "Almofada térmica de aço — dimensão mín.", "valor": "T × T × 3T (solda de penetração parcial vedando a face)", "item": "12.4.3", "cota": "esquemas/fundido-temperado-posicao-cp.svg#almofada"},
+    {"parametro": "CP sob a almofada — distância da face protegida / de outras faces", "valor": "≥ 1/2 in [13 mm] / ≥ 1/4 T (no terço central)", "item": "12.4.3", "cota": "esquemas/fundido-temperado-posicao-cp.svg#buffer-distancia"},
+    {"parametro": "Prolongamento — distância mín. da 1ª face tratada", "valor": "3/4 in [19 mm]", "item": "12.4.4", "cota": "esquemas/fundido-temperado-posicao-cp.svg#prolongamento-1"},
+    {"parametro": "Prolongamento — distância mín. da 2ª face tratada", "valor": "1 1/2 in [38 mm]", "item": "12.4.4", "cota": "esquemas/fundido-temperado-posicao-cp.svg#prolongamento-2"}
+   ],
+   "figuras": ["esquemas/fundido-temperado-posicao-cp.svg"]
+  },
+  {
+   "titulo": "Qualidade, pré-aquecimento, hidrostático e reparo",
+   "item": "10, 13, 14, 17, Tabela 5",
+   "texto": "Superfície examinada visualmente: sem areia aderida, carepa, trincas e rasgos a quente; demais descontinuidades pelo critério do pedido (MSS SP-55 serve). Remoção com processo a quente exige o pré-aquecimento da Tabela 5. Peças de pressão ensaiadas hidrostaticamente depois de usinadas, sem vazamento (a fundição responde pelo ensaio final mesmo se testar antes na pressão acordada). Reparo por solda com procedimento e soldador da A488 ou ASME IX, inspecionado como a peça; toda peça reparada recebe alívio de tensões ou novo tratamento completo. Marca com fabricante, grau e corrida (ou série) em peças ≥ 25 kg; abaixo disso, corrida ou lote do mês; carimbo de baixa tensão sobre ressalto.",
+   "valores": [
+    {"parametro": "Pré-aquecimento mín. — A1Q, A2Q, E3N", "valor": "10 °C [50 °F]", "item": "Tabela 5"},
+    {"parametro": "Pré-aquecimento mín. — B2–B4, C1Q, E1Q", "valor": "150 °C [300 °F]", "item": "Tabela 5"},
+    {"parametro": "Pré-aquecimento mín. — D1, E2", "valor": "200 °C [400 °F]", "item": "Tabela 5"},
+    {"parametro": "Reparo maior — profundidade da cavidade", "valor": "> 20 % da parede ou > 25 mm [1 in], o menor", "item": "14.3", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "Reparo maior — extensão da cavidade", "valor": "> ≈ 65 cm² [10 in²], ou vazamento no hidrostático", "item": "14.3", "cota": "esquemas/asme-ii-fundido.svg#cavidade", "nota": "A norma grafa \"10 in. [65 cm]\" — unidade de área (in², cm²) perdida no texto."},
+    {"parametro": "Peso a partir do qual cada peça leva corrida/série", "valor": "50 lb [25 kg]", "item": "17.1"},
+    {"parametro": "Rejeição por análise / guarda das amostras", "valor": "30 dias / 2 semanas", "item": "16"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares",
+   "item": "S1–S22",
+   "texto": "Partículas magnéticas (E709, fotos E125; base MSS SP-53), radiografia (E94/E142, padrões E446, E186, E280; reparos pela E390; base MSS SP-54), expansão lateral e área de cisalhamento, queda de peso (E208, P1/P2/P3, dois CPs sem quebra), exame da cavidade preparada para solda, certificado (em 5 dias úteis), aprovação prévia de reparo maior, dureza, tração por carga de tratamento, registros de forno, tração tirada da peça, tratamento simulado de PWHT (≥ 80 % do tempo real) e partículas magnéticas depois da têmpera para trincas.",
+   "valores": [
+    {"parametro": "Radiografia antes da usinagem final — espessura < 150 mm / ≥ 150 mm", "valor": "dentro de 20 % / 10 % da espessura acabada", "item": "S5.3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Pontas para solda radiografadas — extensão mín.", "valor": "t ou 1/2 in [13 mm], o maior", "item": "S5.5", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Queda de peso — solda iniciadora a menos de", "valor": "1/2 in [13 mm] da superfície bruta", "item": "S9.1", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Cavidade p/ solda — contração tipo II (E125) aceita", "valor": "grau 2 até 50 mm; grau 3 acima de 50 mm", "item": "S10.1", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "PWHT simulado — tempo total mín.", "valor": "80 % do tempo real na temperatura", "item": "S18.2"}
+   ],
+   "figuras": ["esquemas/asme-ii-fundido.svg", "esquemas/end-radiografia.svg"]
+  }
+ ]
+}

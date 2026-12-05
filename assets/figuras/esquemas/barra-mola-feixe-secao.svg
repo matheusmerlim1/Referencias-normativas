@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-label="Barra para molas — chata de bordas redondas (feixe de molas) e barra retangular de cantos arredondados">
+<title>Barra para molas — chata de bordas redondas e barra de cantos arredondados (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Barras laminadas para molas — seções</text>
+
+<text class="n" x="60" y="70">Chata de bordas redondas (lâmina de feixe) — concavidade exagerada</text>
+<path class="s" d="M140,130 Q330,140 520,130 A40,40 0 0 1 520,210 Q330,200 140,210 A40,40 0 0 1 140,130 z"/>
+<line class="c" x1="80" y1="170" x2="580" y2="170"/>
+<g id="cota-largura" class="cota"><line class="d" x1="100" y1="250" x2="560" y2="250" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="300" y="270">largura</text></g>
+<g id="cota-espessura" class="cota"><line class="d" x1="150" y1="130" x2="150" y2="210" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="160" y="120">espessura (na junção face/borda)</text></g>
+<g id="cota-raio-borda" class="cota"><line class="d" x1="520" y1="170" x2="548" y2="142" marker-end="url(#a)"/><text class="n" x="566" y="140">raio da borda redonda</text></g>
+<g id="cota-concavidade" class="cota"><line class="h" x1="140" y1="130" x2="520" y2="130"/><line class="d" x1="330" y1="122" x2="330" y2="136" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="340" y="105">concavidade (centro × bordas)</text></g>
+<g id="cota-diferenca-espessura" class="cota"><line class="d" x1="510" y1="130" x2="510" y2="210" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="566" y="215">diferença de espessura entre bordas</text></g>
+
+<text class="n" x="700" y="70">Barra quadrada/retangular de cantos arredondados</text>
+<rect class="s" x="760" y="110" width="220" height="140" rx="22" ry="22"/>
+<g id="cota-raio-canto" class="cota"><line class="d" x1="782" y1="132" x2="766" y2="116" marker-end="url(#a)"/><text class="n" x="700" y="100">raio do canto</text></g>
+<g id="cota-lado" class="cota"><line class="d" x1="1000" y1="110" x2="1000" y2="250" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="900" y="280">lado / espessura</text></g>
+
+<text class="n" x="60" y="340">Barra redonda (molas helicoidais e de torção)</text>
+<circle class="s" cx="160" cy="420" r="55"/>
+<g id="cota-diametro" class="cota"><line class="d" x1="105" y1="490" x2="215" y2="490" marker-start="url(#a)" marker-end="url(#a)"/><text class="n" x="140" y="510">Ø</text></g>
+
+<text class="n m" x="550" y="510">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>
