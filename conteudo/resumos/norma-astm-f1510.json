@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-F1510",
+ "titulo": "ASTM F1510 (98) — Bombas rotativas de deslocamento positivo para navios comerciais",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e classes de serviço",
+   "item": "1, 4, 5",
+   "texto": "Projeto e construção de bombas rotativas de deslocamento positivo para bordo; não cobre bombas de sistemas hidráulicos nem de descarga de carga. Tipos: II parafusos com engrenagens de sincronismo; III parafusos sem sincronismo; IV rotores com sincronismo; V engrenagens externas (retas, helicoidais, espinha de peixe, lóbulos); VIII engrenagem interna / lóbulo interno; X palhetas deslizantes; XI sapata deslizante. Classes: A espuma AFFF; B bromo; G gasolina/gasolina de aviação/gasool; M diversos e as de faixa de viscosidade abaixo. O pedido traz tipo e classe, vazão, pressões, viscosidade, acionador, ajustes da válvula de alívio do sistema e requisitos suplementares.",
+   "valores": [
+    {"parametro": "Classe CD — destilado limpo (JP-5, combustível)", "valor": "32 a 100 SSU (2 a 21 cSt)", "item": "4.1.2.3"},
+    {"parametro": "Classe CH — combustível pesado limpo (propulsão)", "valor": "100 a 1 500 SSU (21 a 325 cSt)", "item": "4.1.2.4"},
+    {"parametro": "Classe DD — destilado sujo (transferência, esgoto, purificador)", "valor": "32 a 100 SSU (2 a 21 cSt)", "item": "4.1.2.5"},
+    {"parametro": "Classe DH — óleo pesado sujo (óleo usado, drenos)", "valor": "32 a 4 000 SSU (2 a 863 cSt)", "item": "4.1.2.6"},
+    {"parametro": "Classes LM / LA — óleo lubrificante (principal / auxiliar e transferência)", "valor": "130 a 4 000 SSU (27 a 863 cSt)", "item": "4.1.2.8, 4.1.2.9"},
+    {"parametro": "Classe W — água do mar muito contaminada (esgoto de porão, óleo-água)", "valor": "32 a 4 000 SSU (2 a 863 cSt)", "item": "4.1.2.11"}
+   ],
+   "figuras": ["esquemas/bomba-dosadora-rotativa.svg"]
+  },
+  {
+   "titulo": "Projeto e construção",
+   "item": "3, 7 a 9",
+   "texto": "Pressão de abertura = quando a válvula de alívio começa a abrir; pressão diferencial = descarga − entrada. A bomba não traz válvula de alívio salvo pedido — o comprador informa ao fabricante a pressão de abertura e a de bypass total da válvula do sistema; o acionador é dimensionado para a pressão de bypass total na viscosidade máxima (motor de duas velocidades para LM: potência na baixa, usada na partida a frio). Redutor entre acionador e bomba, quando houver, conforme AGMA. Rolamentos pela AFBMA. Sentido de rotação indicado por seta fundida ou placa.",
+   "valores": [
+    {"parametro": "Ruído aéreo em operação normal", "valor": "≤ 85 dBA", "item": "7.5"},
+    {"parametro": "Vida L10 mínima dos rolamentos (AFBMA 9/11)", "valor": "15 000 h", "item": "8.7"},
+    {"parametro": "Classe DH — capacidade e operação", "valor": "vazão garantida a 4 000 SSU (863 cSt); sem dano em operação contínua a 32 SSU (2 cSt)", "item": "9.4"},
+    {"parametro": "Classes LM e LA — capacidade e potência", "valor": "vazão a 130 SSU (27 cSt); potência do acionador a 4 000 SSU (863 cSt)", "item": "9.5"}
+   ],
+   "figuras": ["esquemas/bomba-dosadora-rotativa.svg"]
+  },
+  {
+   "titulo": "Ensaios e requisitos suplementares",
+   "item": "12, S1",
+   "texto": "Partes pressurizadas ensaiadas hidrostaticamente; vazamento pelas vedações internas de carcaças segmentadas é tolerado. Ensaio de desempenho com fluido de viscosidade até 50 SSU acima da mínima. Suplementares (navios militares/NAVSEA, a pedido): vibração ambiental MIL-STD-167 tipo I na faixa de 4 a 25 Hz, vibração interna tipo II, ruído, choque, resistência e reensaio de desempenho comparando potência, com relatório de cada ensaio.",
+   "valores": [
+    {"parametro": "Ensaio hidrostático", "valor": "≥ 1,5 × PMTA e ≥ 50 psig (345 kPa); sem vazamento por ≥ 5 min", "item": "12.2"},
+    {"parametro": "Vibração ambiental — deslocamento máx. (dupla amplitude)", "valor": "4–15 Hz: 0.060 in (1,524 mm); 16–25 Hz: 0.040 in (1,016 mm)", "item": "S1.2"},
+    {"parametro": "Ensaio de resistência", "valor": "≥ 500 h na condição nominal, com ≥ 3 paradas de 8 h ou mais", "item": "S1.14"}
+   ],
+   "figuras": ["esquemas/bomba-dosadora-rotativa.svg"]
+  }
+ ]
+}

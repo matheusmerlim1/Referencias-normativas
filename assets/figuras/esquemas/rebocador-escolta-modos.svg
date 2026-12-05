@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500" role="img" aria-label="Rebocador de escolta — modos direto e indireto, avanço e afastamento do navio sem governo">
+<title>Rebocador de escolta — modos direto e indireto; avanço e afastamento do navio sem governo (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:1.8}
+  .r{fill:#c0392b;fill-opacity:.35;stroke:#7a2a1f;stroke-width:1.6}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:7 5}
+  .cabo{fill:none;stroke:#222;stroke-width:2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:12px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Escolta de navio em águas restritas — modos de reboque (vista em planta)</text>
+<g transform="translate(70,0)"><path class="s" d="M60,150 L250,150 L290,170 L250,190 L60,190 Z"/><text class="n" x="120" y="175">navio sem governo</text>
+<path class="cabo" d="M60,170 L-0,170"/>
+<path class="cabo" d="M60,170 Q40,170 30,190"/>
+<path class="r" d="M10,200 L50,200 L58,210 L50,220 L10,220 Z" transform="rotate(20 30 210)"/>
+<text class="n" x="20" y="250">modo direto: empuxo</text><text class="n" x="20" y="265">alinhado ao cabo</text>
+<path class="d" d="M30,215 L10,245" marker-end="url(#a)"/>
+</g>
+<path class="s" d="M520,150 L790,150 L830,170 L790,190 L520,190 Z"/><text class="n" x="580" y="175">navio sem governo</text>
+<path class="cabo" d="M520,170 L440,240"/>
+<path class="r" d="M405,235 L445,235 L453,245 L445,255 L405,255 Z" transform="rotate(80 429 245)"/>
+<line class="h" x1="520" y1="170" x2="440" y2="170"/>
+<g id="cota-angulo-cabo" class="cota"><path class="d" d="M470,170 A50,50 0 0 0 482,203"/><text x="380" y="140">ângulo do cabo</text></g>
+<text class="n" x="380" y="290">modo indireto: casco do rebocador quase</text><text class="n" x="380" y="305">de través ao cabo, arrasto gera a força</text>
+<g id="cota-azimute" class="cota"><circle class="d" cx="900" cy="230" r="34"/><path class="d" d="M900,196 A34,34 0 1 1 866,230" marker-end="url(#a)"/><text x="840" y="290">propulsão azimutal</text></g>
+<line class="d" x1="60" y1="420" x2="560" y2="420"/><text class="n" x="60" y="412">rumo inicial</text>
+<path class="h" d="M60,420 Q400,420 520,330"/>
+<path class="s" d="M500,315 L540,315 L550,325 L540,335 L500,335 Z" transform="rotate(-40 525 325)"/>
+<g id="cota-avanco" class="cota"><line class="d" x1="60" y1="455" x2="525" y2="455" marker-start="url(#a)" marker-end="url(#a)"/><line class="h" x1="525" y1="325" x2="525" y2="462"/><text x="230" y="475">avanço</text></g>
+<g id="cota-afastamento" class="cota"><line class="d" x1="600" y1="420" x2="600" y2="325" marker-start="url(#a)" marker-end="url(#a)"/><line class="h" x1="525" y1="325" x2="608" y2="325"/><text x="612" y="380">afastamento lateral</text></g>
+<g id="cota-limite-canal" class="cota"><line class="d" x1="40" y1="370" x2="40" y2="440" marker-start="url(#a)" marker-end="url(#a)"/><text x="50" y="362">limites navegáveis do canal</text></g>
+<text class="mm" x="490" y="494">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

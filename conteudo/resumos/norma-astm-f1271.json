@@ -1,0 +1,53 @@
+{
+ "id": "ASTM-F1271",
+ "titulo": "ASTM F1271 (90, reaprovada 1995) — Válvulas de transbordo (spill valves) para proteção de tanques marítimos contra sobrepressão de líquido",
+ "secoes": [
+  {
+   "titulo": "Escopo, definição e pedido",
+   "item": "1, 3, 4",
+   "texto": "Projeto, construção, desempenho e ensaio de válvulas de transbordo: dispositivo independente que alivia líquido do tanque numa pressão ajustada acima da que o tanque atinge quando o respiro de vapor opera na vazão máxima de projeto (vapor = 1,25 × a vazão máxima de carregamento). Atende à SOLAS II-2/59.1.6 (emendas 1981/1983) sobre evitar que o líquido suba no respiro acima da coluna de projeto do tanque. Não serve para respiro de vapor nem para sobrepressão/vácuo de vapor. Pedido: diâmetro nominal e extremidades, produto do tanque, ensaios extras, pressão de alívio na vazão máxima, pressão de abertura, vazão máxima de carregamento, perda de carga na entrada, contrapressão das linhas de descarga, inclinações acima da padrão e meios contra vazamento por agitação da carga.",
+   "valores": [
+    {"parametro": "Vazão de vapor considerada no respiro", "valor": "1,25 × vazão máxima de carregamento", "item": "3.1.1"}
+   ],
+   "figuras": ["esquemas/valvula-transbordo-tanque-carga.svg"]
+  },
+  {
+   "titulo": "Materiais e requisitos de projeto",
+   "item": "5, 6",
+   "texto": "Materiais compatíveis com o produto (restrições da Tabela 1 da 46 CFR 153); partes pressurizadas listadas na B31.1 ou Seção VIII. Carcaça, disco, haste e sede de material resistente à corrosão; molas resistentes à corrosão por si (mola apenas galvanizada não vale). Não metálicos só em juntas, vedações, buchas e diafragmas; parafusos ao menos iguais aos da Tabela 1 da B16.5. Extremidades pelas B16 e soldas pela F722 e Seção VIII/IX. Elementos internos removíveis sem tirar a válvula; juntas planas usinadas com contato metal-metal. Estanque ao vapor abaixo da pressão de alívio; fixações travadas; sem dispositivo de fechamento positivo; instalação que evite abertura prematura por agitação da carga e respeite borda livre/compartimentação. Opera com gelo e resiste a incrustação. Disco guiado (gaiola nervurada ou buchas), fechamento metal-metal mesmo se a vedação resiliente se perder; ajuste da pressão travado com arame ou contraporca; partes ocas de lastro estanques; não admite água de mar embarcada; meio de verificar que o disco não ficou preso aberto. Diafragma não metálico proibido onde sua falha libere vapor tóxico/inflamável ou aumente a pressão de alívio.",
+   "valores": [
+    {"parametro": "Ponto solidus mínimo das partes pressurizadas", "valor": "1 700 °F (927 °C)", "item": "5.2"},
+    {"parametro": "Pressão hidrostática que a carcaça suporta sem romper nem deformar", "valor": "≥ 125 psi (8,78 kgf/cm²)", "item": "6.1"},
+    {"parametro": "Inclinação estática em que opera plenamente (salvo pedido)", "valor": "até 2 1/2°", "item": "6.6", "cota": "esquemas/valvula-transbordo-tanque-carga.svg#inclinacao"},
+    {"parametro": "Dreno tamponado (se o condensado não volta ao tanque)", "valor": "≥ NPS 1/2 in (12 mm), do lado da saída para a atmosfera", "item": "6.7", "cota": "esquemas/valvula-transbordo-tanque-carga.svg#dreno"},
+    {"parametro": "Áreas livres pela sede e pela descarga no curso máximo", "valor": "≥ área da conexão de entrada", "item": "6.14", "cota": "esquemas/valvula-transbordo-tanque-carga.svg#area"},
+    {"parametro": "Pressão de abertura total na vazão máxima", "valor": "≤ 120 % da pressão de abertura", "item": "6.16.3"}
+   ],
+   "figuras": ["esquemas/valvula-transbordo-tanque-carga.svg"]
+  },
+  {
+   "titulo": "Ensaios de protótipo",
+   "item": "8.1",
+   "texto": "A maior e a menor válvula de cada projeto (pelo diâmetro de entrada), com as folgas mais desfavoráveis da produção, passam por corrosão, hidrostático e ensaios de congelamento, estanqueidade ao vapor e ao mar; todos os modelos fazem o ensaio de desempenho (vazões em várias pressões, sensibilidade, resistência ao escoamento, velocidade) com fluido representativo. Laboratório capacitado emite relatório com fixações aprovadas, líquidos aprovados, desenho do banco, pressões de abertura/fechamento e vazões, marcações e nº rastreável. Ao final a válvula é desmontada e nenhuma peça pode estar danificada ou deformada.",
+   "valores": [
+    {"parametro": "Névoa salina (B117)", "valor": "240 h + 48 h de secagem; só depósitos removíveis por lavagem", "item": "8.1.5"},
+    {"parametro": "Hidrostático de protótipo", "valor": "conforme 6.1, água ≤ 40 SSU, ≤ 125 °F (52 °C), mín. 1 min", "item": "8.1.6"},
+    {"parametro": "Congelamento", "valor": "molhar com mangueira, 2 h em câmara a 20 °F (−7 °C); abrir a até ±10 % da pressão de abertura", "item": "8.1.8"},
+    {"parametro": "Estanqueidade ao vapor", "valor": "ar a 90 % da pressão de abertura, volume de ensaio 5 × D ft³ (D = Ø da sede em in, ±10 %); queda ≤ 2 % em 2 h", "item": "8.1.9", "cota": "esquemas/valvula-transbordo-tanque-carga.svg#sede"},
+    {"parametro": "Estanqueidade ao mar — imersão do selo", "valor": "≥ 2 ft de água", "item": "8.1.10", "cota": "esquemas/valvula-transbordo-tanque-carga.svg#imersao"},
+    {"parametro": "Estanqueidade ao mar — jato", "valor": "10 min, mangueira de 2 1/2 in, bocal totalmente aberto de 3/4 in, 80 psig de pressão de pitô; vazamento ≤ 1 oz", "item": "8.1.10", "cota": "esquemas/valvula-transbordo-tanque-carga.svg#bocal", "nota": "Frações lidas do OCR (\"2'/-in\", \"%4-in\") — conferir."},
+    {"parametro": "Estanqueidade ao mar — distância máxima do bocal", "valor": "10 ft", "item": "8.1.10", "cota": "esquemas/valvula-transbordo-tanque-carga.svg#distancia-bocal"}
+   ],
+   "figuras": ["esquemas/valvula-transbordo-tanque-carga.svg"]
+  },
+  {
+   "titulo": "Produção, certificação e marcação",
+   "item": "7, 8.2, 9 a 11",
+   "texto": "Cada unidade é inspecionada visual e dimensionalmente e, antes do embarque, ensaiada montada para confirmar a pressão de abertura e o curso livre e completo do disco; também um ensaio hidrostático com a válvula travada fechada, sem vazamento visível. Manual com instruções de instalação (tamanhos, local aprovado, comprimento máximo/mínimo de tubo até a atmosfera), operação, manutenção e limpeza, cópia do relatório de protótipo e produtos permitidos. Marcação permanente: fabricante, modelo, sentido do fluxo, vazão máxima, designação ASTM, pressão de alívio na vazão plena, pressão de abertura e orientação, se crítica.",
+   "valores": [
+    {"parametro": "Ensaio hidrostático de produção (válvula travada fechada)", "valor": "1 1/2 × pressão de alívio nominal, mín. 1 min", "item": "8.2", "nota": "Trecho truncado no OCR — conferir."}
+   ],
+   "figuras": ["esquemas/valvula-transbordo-tanque-carga.svg"]
+  }
+ ]
+}

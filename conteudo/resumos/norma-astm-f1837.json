@@ -1,0 +1,48 @@
+{
+ "id": "ASTM-F1837",
+ "titulo": "ASTM F1837 (97) — Vedações termocontráteis de entrada de cabos (métrica)",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos",
+   "item": "1, 4",
+   "texto": "Requisitos gerais de vedações termocontráteis para passagem de cabos elétricos em caixas de ligação, anteparas e outros invólucros, com adesivo aplicado de fábrica que veda contra a capa do cabo. Tipo I: para parede fina, conjunto de porca plástica rígida, O-ring e área moldada termocontrátil — I-1 a I-6 com 1, 2, 3, 4, 6 ou 8 saídas iguais. Tipo II: para furo roscado, peça única com rosca cônica NPT em plástico rígido — II-1 a II-4 com 1 a 4 saídas. Tipo III: em ângulo reto para parede fina (porca + O-ring). Tipo IV: em ângulo reto para furo roscado NPT. Código de peça: CES + S (padrão) ou T (roscada) + nº de saídas + tamanho.",
+   "valores": [
+    {"parametro": "Espessura da parede — invólucro de parede fina", "valor": "até 5 mm (3/16 in)", "item": "1.1", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#espessura-parede"},
+    {"parametro": "Espessura da parede — invólucro de parede grossa", "valor": "5 a 19 mm (3/16 a 3/4 in)", "item": "1.1", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#espessura-parede"}
+   ],
+   "figuras": ["esquemas/vedacao-entrada-cabo-termocontratil.svg"]
+  },
+  {
+   "titulo": "Materiais e dimensões (Tabelas 1 a 6)",
+   "item": "6, 7.1, Tabelas 1 a 6",
+   "texto": "Partes rígidas de poliamida (D4066 grupo 1, classe 8, grau 1) ou poliéster (D4507); roscas UN 2A/2B ou NPT (ASME B1). Tubo de poliolefina reticulada (D3149 tipo III, ensaios D2671); adesivo de alta aderência que alivia esforços e veda; O-ring conforme D4732 tipo II. Cada tabela dá, por código, Ø interno expandido mínimo e recuperado máximo, Ø interno do corpo, comprimento total recuperado e Ø do furo recomendado (ou rosca NPT). Dimensões nominais em milímetros.",
+   "valores": [
+    {"parametro": "Tipo I de uma saída — Ø expandido mín. / Ø recuperado máx.", "valor": "13,0 / 3,0 mm (CES S 1-1) até 70,0 / 36,0 mm (CES S 1-8)", "item": "Tabela 1", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#diametro-expandido"},
+    {"parametro": "Tipo I de uma saída — Ø interno do corpo", "valor": "19,0 a 74,0 mm", "item": "Tabela 1", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#diametro-corpo"},
+    {"parametro": "Tipo I de uma saída — comprimento recuperado", "valor": "32 a 178 mm", "item": "Tabela 1", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#comprimento"},
+    {"parametro": "Tipo I de uma saída — Ø do furo recomendado", "valor": "25,5 mm (S 1-1 a 1-3) até 89,0 mm (S 1-8)", "item": "Tabela 1", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#furo"},
+    {"parametro": "Tipo II de uma saída — Ø expandido / recuperado", "valor": "9,5 / 3,0 mm (CES T 1-1) até 70,0 / 25,5 mm (CES T 1-9)", "item": "Tabela 3", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#diametro-expandido"},
+    {"parametro": "Tipo II de uma saída — comprimento recuperado", "valor": "87 a 152 mm", "item": "Tabela 3", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/vedacao-entrada-cabo-termocontratil.svg"]
+  },
+  {
+   "titulo": "Desempenho e ensaios",
+   "item": "7.2, 8, 9, S1 a S4",
+   "texto": "Peças sem empeno, trincas, lascas, bolhas, riscos, mossas ou linhas de fluxo. Ensaios de conformidade em amostra aleatória, a pedido: vibração (IEC 68-2-6) nos três planos, com O-ring e cabo de comprimento adequado de ponta livre presa; impacto mecânico (vedação na ponta de um cabo, balançando a partir de uma parede vertical contra chapa de aço plana, depois desmontada e examinada); eficácia de vedação conforme NEMA 250. Suplementares: choque MIL-S-901 grau A, tipo A, classe I (sem trinca, quebra, deformação ou afrouxamento), propriedades do tubo (Tabela S3.1) e imersão.",
+   "valores": [
+    {"parametro": "Vibração — faixa e intensidade", "valor": "2 (± 0,3) a 13,2 Hz com amplitude ± 1 mm; 13,2 a 100 Hz com ± 0,7 g", "item": "9.1.1.5", "nota": "Sinais ± lidos como \"6\" na cópia; aceleração impressa \"6 7 g\" — provável ± 0,7 g, conferir."},
+    {"parametro": "Vibração — sem ressonância", "valor": "90 min a 30 Hz", "item": "9.1.1.4"},
+    {"parametro": "Cabo do ensaio de vibração", "valor": "1 a 2 m (3 a 6 ft)", "item": "9.1.1.1", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#comprimento-cabo"},
+    {"parametro": "Impacto — comprimento do cabo", "valor": "2 m (6 ft)", "item": "9.2.1", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#comprimento-cabo"},
+    {"parametro": "Impacto — altura de queda e nº de golpes", "valor": "1,5 m (5 ft); 10 impactos", "item": "9.2.2", "cota": "esquemas/vedacao-entrada-cabo-termocontratil.svg#queda"},
+    {"parametro": "Imersão (submersível)", "valor": "4,5 m (15 ft) de coluna d'água, 44,8 kPa (6,5 psi), por 24 h", "item": "S4.1"},
+    {"parametro": "Tubo — tração / alongamento / dureza", "valor": "≥ 1 700 psi; ≥ 350 %; Shore D 52", "item": "Tabela S3.1"},
+    {"parametro": "Tubo — rigidez dielétrica / absorção de água", "valor": "≥ 400 V/mil; ≤ 0,1 %", "item": "Tabela S3.1"},
+    {"parametro": "Tubo — envelhecimento / choque térmico / baixa temperatura", "valor": "168 h a 175 °C (≥ 1 200 psi; ≥ 200 %); 4 h a 225 °C; −55 °C", "item": "Tabela S3.1"},
+    {"parametro": "Tubo — inflamabilidade", "valor": "não propaga chama (D635); índice de oxigênio 28", "item": "Tabela S3.1"}
+   ],
+   "figuras": ["esquemas/vedacao-entrada-cabo-termocontratil.svg"]
+  }
+ ]
+}

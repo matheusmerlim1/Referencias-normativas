@@ -1,0 +1,60 @@
+{
+ "id": "ASTM-F1511",
+ "titulo": "ASTM F1511 (98) — Selos mecânicos para bombas de bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "1, 4",
+   "texto": "Selos mecânicos de face para bombas centrífugas e de deslocamento positivo de bordo; exclui retentores de lábio, de óleo, circunferenciais, labirintos e selos a gás. Unidades em polegada-libra (métrica em preparo); o suplemento S1 traz as exigências da Marinha dos EUA. Classificação por tipo (A interno simples, B externo simples, C duplo, D em tandem, E especial — vácuo ou gás), grau (1 selo de face básico, 2 cartucho, 3 bipartido) e classe (0 não bipartido; 1 parcialmente bipartido com sobreposta inteiriça; 2 parcialmente bipartido com sobreposta bipartida; 3 totalmente bipartido com sobreposta inteiriça; 4 totalmente bipartido com sobreposta bipartida). Figs. 1 a 6 ilustram os arranjos.",
+   "valores": [],
+   "figuras": ["esquemas/selo-mecanico-bomba.svg"]
+  },
+  {
+   "titulo": "Materiais das faces (Tabela 2)",
+   "item": "6, Tabela 2, Tabela 3",
+   "texto": "Carbono-grafite, carbeto de tungstênio aglomerado com níquel ou cobalto, cerâmica de alumina, carbeto de silício (reação, sinterizado ou reação com grafite). Elastômeros escolhidos pela compatibilidade com o fluido (Tabela 3). O limite PV (pressão × velocidade) vale para soluções aquosas a 120 °F (49 °C); com líquidos lubrificantes (óleo) pode ser 60 % maior.",
+   "valores": [
+    {"parametro": "Carbeto de tungstênio — ligante", "valor": "6 a 10 % de níquel ou cobalto", "item": "6.4.2"},
+    {"parametro": "Carbeto de silício por reação — silício livre", "valor": "8 a 12 % (com grafite: 5 a 10 % Si livre e 10 a 30 % grafite)", "item": "6.4.4"},
+    {"parametro": "PV — carbono × carbeto de tungstênio ou de silício", "valor": "500 000 psi·ft/min (17,75 MPa·m/s)", "item": "Tabela 2"},
+    {"parametro": "PV — carbono × cerâmica", "valor": "100 000 psi·ft/min (3,55 MPa·m/s)", "item": "Tabela 2"},
+    {"parametro": "PV — carbono siliconizado × carbetos", "valor": "350 000 psi·ft/min (12,43 MPa·m/s)", "item": "Tabela 2"},
+    {"parametro": "Fluorcarbono em água — limite", "valor": "275 °F (135 °C)", "item": "Tabela 3"},
+    {"parametro": "PTFE com vidro — faixa", "valor": "−350 °F (−212 °C) a +500 °F (260 °C)", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/selo-mecanico-bomba.svg"]
+  },
+  {
+   "titulo": "Desempenho e requisitos de instalação",
+   "item": "8",
+   "texto": "Selos balanceados acima de 150 psi (1,03 MPa), salvo alternativa do fabricante. Vazamento admissível após o amaciamento recomendado. A bomba deve oferecer as tolerâncias abaixo para o selo trabalhar.",
+   "valores": [
+    {"parametro": "Planicidade das faces (classe 0)", "valor": "≤ 3 franjas de luz monocromática de hélio", "item": "8.2", "cota": "esquemas/selo-mecanico-bomba.svg#face-planicidade", "nota": "Uma franja de hélio = 11,566 µin."},
+    {"parametro": "Vazamento máximo (classe 0)", "valor": "5 gotas/min (após o amaciamento; vida mínima 16 000 h)", "item": "7.1.1, 7.1.2"},
+    {"parametro": "Selos bipartidos (classes 1 a 4) — eixo/luva", "valor": "Ø ≥ 1 1/2 in (38,1 mm)", "item": "8.3.1", "cota": "esquemas/selo-mecanico-bomba.svg#diametro-eixo"},
+    {"parametro": "Espaço axial livre para selos bipartidos classes 2 e 4", "valor": "≥ 3 in (76,2 mm) da face da caixa ao 1º obstáculo", "item": "8.3.2", "cota": "esquemas/selo-mecanico-bomba.svg#folga-axial"},
+    {"parametro": "Acabamento da luva — selo com empurrador / sem empurrador", "valor": "32 rms (0,80 µm) / 64 rms (1,60 µm) máx.", "item": "8.5.1", "cota": "esquemas/selo-mecanico-bomba.svg#acabamento"},
+    {"parametro": "Batimento radial do eixo", "valor": "0.010 in (0,25 mm) TIR máx.", "item": "8.5.2", "cota": "esquemas/selo-mecanico-bomba.svg#batimento-radial"},
+    {"parametro": "Folga axial do eixo", "valor": "± 0.015 in (0,38 mm) máx.", "item": "8.5.3", "cota": "esquemas/selo-mecanico-bomba.svg#folga-axial"},
+    {"parametro": "Concentricidade do furo da caixa de selagem", "valor": "0.005 in (0,13 mm) TIR máx.", "item": "8.5.4", "cota": "esquemas/selo-mecanico-bomba.svg#concentricidade"},
+    {"parametro": "Perpendicularidade da face da caixa ao eixo", "valor": "0.003 in (0,08 mm) TIR máx.", "item": "8.5.5", "cota": "esquemas/selo-mecanico-bomba.svg#perpendicularidade"}
+   ],
+   "figuras": ["esquemas/selo-mecanico-bomba.svg"]
+  },
+  {
+   "titulo": "Suplemento S1 — Marinha dos EUA",
+   "item": "S1 a S8, Tabelas S1 a S4",
+   "texto": "Selos magnéticos proibidos. Dimensões padronizadas longas e curtas (Tabelas S1/S2, fole elastomérico de mola única, até 150 psi) e outras (S3/S4); posicionamento axial por batente positivo, nunca por parafuso de fixação. Anel primário de carbono-grafite, carbeto de silício ou carbeto de tungstênio com 6–10 % Ni; anel de contato de carbeto de tungstênio ou de silício. Qualificação da classe 0 para vida estatística projetada de 16 000 h: amaciamento, ensaios de vazamento e desempenho (incluindo desalinhamentos axiais), operação, choque (MIL-S-901, com água a 30 psig) e hidrostático; o desgaste médio é extrapolado para 16 000 h. Fotografias e cotas críticas certificadas do componente.",
+   "valores": [
+    {"parametro": "Condições de ensaio — rotação", "valor": "3 600 rpm (Tabelas S1/S2) ou 1 800 rpm (S3/S4), ± 5 %", "item": "S7.3.4"},
+    {"parametro": "Condições de ensaio — temperatura e pressão", "valor": "170 °F (77 °C) na cavidade; 150 psig (1,03 MPa) ± 5 psi", "item": "S7.3.4"},
+    {"parametro": "Amaciamento e verificação", "valor": "8 h contínuas, parada, depois 20 min e medição do vazamento", "item": "S7.5"},
+    {"parametro": "Ensaio de operação", "valor": "500 h com no mínimo 25 partidas", "item": "S7.7"},
+    {"parametro": "Hidrostático do selo", "valor": "1,5 × pressão de ensaio operacional por 5 min", "item": "S7.6"},
+    {"parametro": "Qualificação por semelhança", "valor": "qualifica tamanhos menores do mesmo projeto até 1 in (25,4 mm) abaixo (ex.: 2.000 in qualifica de 2.000 a 1.125 in)", "item": "S7.3.5", "cota": "esquemas/selo-mecanico-bomba.svg#diametro-eixo"},
+    {"parametro": "Precisão das cotas críticas certificadas", "valor": "0.0001 in", "item": "S7.4.1", "nota": "Erro da norma: equivalente impresso \"2,5 mm\"; 0.0001 in ≈ 2,5 µm."}
+   ],
+   "figuras": ["esquemas/selo-mecanico-bomba.svg"]
+  }
+ ]
+}

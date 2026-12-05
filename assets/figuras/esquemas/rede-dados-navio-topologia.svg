@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500" role="img" aria-label="Rede de dados de bordo — plataforma de bordo e de terra, barramentos, topologias e cabos">
+<title>Rede de dados de bordo — plataforma de bordo e de terra, barramentos, topologias e cabos (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:1.6}
+  .g{fill:none;stroke:#555;stroke-width:2.4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#666;stroke-width:1.2;stroke-dasharray:7 5}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:12px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Rede de dados navio–terra: plataforma de bordo, barramentos e meios físicos</text>
+<rect class="s" x="30" y="50" width="560" height="230" rx="10"/><text class="n" x="44" y="70">NAVIO — plataforma de TI de bordo (servidores de processo, comunicações e banco de dados)</text>
+<rect class="s" x="250" y="90" width="120" height="50"/><text class="n m" x="310" y="112">servidores</text><text class="n m" x="310" y="128">(cliente/servidor)</text>
+<line class="g" x1="60" y1="170" x2="560" y2="170"/><text class="n" x="62" y="162">rede local (LAN) de bordo — espinha dorsal</text>
+<line class="d" x1="310" y1="140" x2="310" y2="170"/>
+<rect class="s" x="60" y="210" width="130" height="44"/><text class="n m" x="125" y="228">barramento de</text><text class="n m" x="125" y="244">navegação</text>
+<rect class="s" x="215" y="210" width="160" height="44"/><text class="n m" x="295" y="228">controle, monitoração</text><text class="n m" x="295" y="244">e alarme</text>
+<rect class="s" x="400" y="210" width="160" height="44"/><text class="n m" x="480" y="228">barramento de</text><text class="n m" x="480" y="244">comunicações</text>
+<line class="d" x1="125" y1="170" x2="125" y2="210"/><line class="d" x1="295" y1="170" x2="295" y2="210"/><line class="d" x1="480" y1="170" x2="480" y2="210"/>
+<text class="n" x="44" y="272">cada barramento opera e mostra seus dados essenciais mesmo sem a rede</text>
+<rect class="s" x="740" y="80" width="210" height="110" rx="10"/><text class="n m" x="845" y="104">TERRA — plataforma de TI</text><text class="n m" x="845" y="122">de terra: banco de dados</text><text class="n m" x="845" y="138">da frota, apoio à decisão</text>
+<path class="h" d="M560,120 Q650,40 740,120"/><text class="n m" x="650" y="66">satélite / VHF / HF-MF / celular</text>
+<text class="n" x="30" y="312">Topologias locais</text>
+<circle class="s" cx="80" cy="370" r="10"/><circle class="s" cx="40" cy="340" r="7"/><circle class="s" cx="120" cy="340" r="7"/><circle class="s" cx="40" cy="400" r="7"/><circle class="s" cx="120" cy="400" r="7"/><path class="d" d="M80,370 L40,340 M80,370 L120,340 M80,370 L40,400 M80,370 L120,400"/><text class="n m" x="80" y="430">estrela</text>
+<circle class="d" cx="210" cy="370" r="34"/><circle class="s" cx="210" cy="336" r="7"/><circle class="s" cx="244" cy="370" r="7"/><circle class="s" cx="210" cy="404" r="7"/><circle class="s" cx="176" cy="370" r="7"/><text class="n m" x="210" y="430">anel</text>
+<line class="g" x1="290" y1="370" x2="540" y2="370"/><rect class="s" x="310" y="340" width="20" height="16"/><rect class="s" x="370" y="340" width="20" height="16"/><rect class="s" x="430" y="340" width="20" height="16"/><rect class="s" x="490" y="340" width="20" height="16"/><path class="d" d="M320,356 L320,370 M380,356 L380,370 M440,356 L440,370 M500,356 L500,370"/><text class="n m" x="415" y="430">barramento (bus) com derivações em T</text>
+<g id="cota-comprimento-segmento" class="cota"><line class="d" x1="290" y1="392" x2="540" y2="392" marker-start="url(#a)" marker-end="url(#a)"/><text x="330" y="412">comprimento do segmento</text></g>
+<g id="cota-espacamento-derivacao" class="cota"><line class="d" x1="320" y1="325" x2="380" y2="325" marker-start="url(#a)" marker-end="url(#a)"/><text x="290" y="318">espaçamento das derivações</text></g>
+<text class="n" x="620" y="312">Meios físicos</text>
+<circle class="s" cx="660" cy="370" r="22"/><circle cx="660" cy="370" r="5" fill="#555"/><circle class="d" cx="660" cy="370" r="14"/><text class="n m" x="660" y="410">coaxial</text>
+<g id="cota-diametro-cabo" class="cota"><line class="d" x1="630" y1="340" x2="690" y2="340"/><line class="d" x1="638" y1="340" x2="638" y2="352" /><line class="d" x1="682" y1="340" x2="682" y2="352"/><text x="610" y="332">Ø do cabo</text></g>
+<path class="d" d="M740,350 q10,10 0,20 q-10,10 0,20 M752,350 q-10,10 0,20 q10,10 0,20" stroke-width="2"/><text class="n m" x="746" y="410">par trançado</text>
+<circle class="s" cx="840" cy="370" r="14"/><circle cx="840" cy="370" r="3" fill="#c0392b"/><text class="n m" x="840" y="410">fibra óptica</text>
+<g id="cota-comprimento-enlace" class="cota"><line class="d" x1="610" y1="450" x2="950" y2="450" marker-start="url(#a)" marker-end="url(#a)"/><text x="680" y="442">comprimento máximo do enlace</text></g>
+<text class="mm" x="490" y="488">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

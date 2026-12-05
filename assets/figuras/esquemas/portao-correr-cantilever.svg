@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640" role="img" aria-label="Portão de correr de alambrado — suspenso (tipo I) e em balanço (tipo II)">
+<title>Portão de correr de alambrado — suspenso (tipo I) e em balanço (tipo II) (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#666;stroke-width:2.4}
+  .p{fill:#8c8c8c;fill-opacity:.35;stroke:#555;stroke-width:2}
+  .tela{fill:url(#tela);stroke:none}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .chao{fill:none;stroke:#666;stroke-width:1.6}
+  .r{fill:#fff;stroke:#555;stroke-width:1.8}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="tela" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="none" stroke="#999" stroke-width="1"/></pattern></defs>
+<text class="t" x="20" y="28">Portão de correr de alambrado — tipo I (suspenso) e tipo II (em balanço)</text>
+
+<text class="b" x="20" y="60">(a) Tipo I — suspenso por trilho superior</text>
+<line class="chao" x1="20" y1="300" x2="460" y2="300"/>
+<rect class="p" x="40" y="80" width="14" height="220"/>
+<rect class="p" x="300" y="80" width="14" height="220"/>
+<rect class="p" x="30" y="80" width="420" height="12"/>
+<text x="330" y="76">trilho/viga superior</text>
+<circle class="r" cx="110" cy="100" r="7"/><circle class="r" cx="250" cy="100" r="7"/>
+<text x="120" y="120">carros com rodízios</text>
+<line class="g" x1="110" y1="107" x2="110" y2="160"/><line class="g" x1="250" y1="107" x2="250" y2="160"/>
+<rect class="tela" x="62" y="160" width="232" height="128"/>
+<rect class="g" x="60" y="160" width="236" height="130"/>
+<line class="g" x1="178" y1="160" x2="178" y2="290"/>
+<g id="cota-tirante" class="cota"><line class="d" x1="60" y1="290" x2="178" y2="160" stroke="#b03a2e" stroke-width="2"/><text x="66" y="240">tirante (Ø)</text></g>
+<g id="cota-folga-trilho" class="cota"><line class="d" x1="330" y1="92" x2="330" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="336" y="200">vão livre sob o trilho</text></g>
+<g id="cota-abertura-tipo1" class="cota"><line class="d" x1="54" y1="320" x2="300" y2="320" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="177" y="338">abertura (faces internas dos postes)</text></g>
+
+<text class="b" x="490" y="60">(b) Tipo II — em balanço (contrapeso fora do vão)</text>
+<line class="chao" x1="480" y1="300" x2="960" y2="300"/>
+<rect class="p" x="560" y="140" width="14" height="160"/>
+<rect class="p" x="620" y="140" width="14" height="160"/>
+<rect class="p" x="890" y="140" width="14" height="160"/>
+<rect class="p" x="545" y="140" width="10" height="150" fill-opacity=".15"/>
+<text x="476" y="134">poste-guia</text>
+<rect class="tela" x="632" y="182" width="252" height="96"/>
+<rect class="g" x="500" y="180" width="386" height="100"/>
+<line class="g" x1="634" y1="180" x2="634" y2="280"/>
+<line class="g" x1="500" y1="280" x2="634" y2="180"/>
+<circle class="r" cx="567" cy="180" r="7"/><circle class="r" cx="627" cy="180" r="7"/>
+<circle class="r" cx="567" cy="280" r="7"/><circle class="r" cx="627" cy="280" r="7"/>
+<text x="500" y="320">roletes externos (classe 1) ou carros internos (classe 2)</text>
+<g id="cota-contrapeso" class="cota"><line class="d" x1="500" y1="160" x2="634" y2="160" marker-start="url(#a)" marker-end="url(#a)"/><text x="505" y="154">balanço/contrapeso</text></g>
+<g id="cota-abertura" class="cota"><line class="d" x1="634" y1="350" x2="890" y2="350" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="762" y="368">abertura do vão</text></g>
+<g id="cota-altura" class="cota"><line class="d" x1="940" y1="180" x2="940" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="908" y="172">altura</text></g>
+<g id="cota-poste" class="cota"><line class="d" x1="560" y1="120" x2="574" y2="120" marker-start="url(#a)" marker-end="url(#a)"/><line class="d" x1="580" y1="112" x2="600" y2="100"/><text x="602" y="100">Ø externo do poste</text></g>
+<g id="cota-receptor" class="cota"><rect x="880" y="210" width="34" height="40" fill="none" stroke="#666" stroke-width="1.6"/><line class="d" x1="880" y1="262" x2="914" y2="262" marker-start="url(#a)" marker-end="url(#a)"/><text x="975" y="410" text-anchor="end">largura do receptor (trava)</text><line class="h" x1="897" y1="262" x2="897" y2="395"/></g>
+<g id="cota-arame-farpado" class="cota"><line class="h" x1="500" y1="138" x2="634" y2="138"/><line class="d" x1="490" y1="138" x2="490" y2="180" marker-start="url(#a)" marker-end="url(#a)"/><text x="420" y="430">fio farpado superior acima do quadro</text><line class="h" x1="490" y1="160" x2="490" y2="415"/></g>
+
+<text class="b" x="20" y="470">(c) Critérios de desempenho (vista lateral e em planta)</text>
+<line class="h" x1="60" y1="510" x2="420" y2="510"/>
+<path class="g" d="M60,510 Q240,520 420,540"/>
+<g id="cota-flecha" class="cota"><line class="d" x1="410" y1="510" x2="410" y2="539" marker-start="url(#a)" marker-end="url(#a)"/><text x="300" y="566">flecha na ponta (sem e com peso)</text></g>
+<line class="h" x1="500" y1="510" x2="740" y2="510"/>
+<path class="g" d="M500,510 Q620,526 740,510"/>
+<g id="cota-corda-vertical" class="cota"><line class="d" x1="620" y1="510" x2="620" y2="518" marker-start="url(#a)" marker-end="url(#a)"/><text x="560" y="545">corda vertical (topo)</text></g>
+<line class="h" x1="780" y1="490" x2="780" y2="600"/>
+<path class="g" d="M780,490 Q796,545 780,600"/>
+<g id="cota-corda-lateral" class="cota"><line class="d" x1="780" y1="545" x2="792" y2="545" marker-start="url(#a)" marker-end="url(#a)"/><text x="800" y="550">corda lateral (empeno)</text></g>
+<g id="cota-contraventamento" class="cota"><line class="d" x1="60" y1="590" x2="240" y2="590" marker-start="url(#a)" marker-end="url(#a)"/><text x="60" y="584">espaçamento dos montantes internos</text></g>
+<text class="mm" x="490" y="630">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

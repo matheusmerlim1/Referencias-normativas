@@ -1,0 +1,54 @@
+{
+ "id": "ASTM-F1685",
+ "titulo": "ASTM F1685 (96) — Manifolds de redução de pressão para sistemas de ar ou nitrogênio",
+ "secoes": [
+  {
+   "titulo": "Escopo, definições e configuração",
+   "item": "1, 3, 4",
+   "texto": "Projeto, construção, ensaio e operação de manifolds redutores de pressão para ar ou nitrogênio de bordo — o conjunto de componentes e tubos entre as portas de entrada e saída: válvulas de bloqueio de entrada e de saída e de estrangulamento do bypass (com volante), válvula redutora (mola mecânica ou domo de gás), válvula de alívio, sangrias a montante e a jusante e válvula de isolamento do manômetro (acionadas por chave). Unidades polegada-libra; SI só informativo. Definições: estanque a bolha = nenhum vazamento visível em 5 min (imersão ou líquido de bolha); exatidão de regulação = variação admissível da pressão de saída com qualquer combinação de pressão de entrada, demanda e temperatura; pressão de ajuste = saída sem vazão (lock-up) à temperatura ambiente; a classe de entrada vale até as sedes das válvulas de bloqueio de saída e de bypass.",
+   "valores": [
+    {"parametro": "Classes de pressão nominal (entrada e saída)", "valor": "400, 1 500, 3 000 e 6 000 psig (2,8; 10,3; 20,7; 41,4 MPa)", "item": "4.2"},
+    {"parametro": "Conexões de extremidade", "valor": "união brasada a prata para 400 (MIL-F-1183, com O-ring), 1 500 e 3 000 psi (desenhos NAVSEA); união de solda de topo/encaixe para 6 000 psi", "item": "4.3, Tabela 1", "cota": "esquemas/manifold-reducao-pressao-ar.svg#conexoes", "nota": "A Tabela 1 imprime 3000 psi = 20,5 MPa; em 4.2 é 20,7 MPa."}
+   ],
+   "figuras": ["esquemas/manifold-reducao-pressao-ar.svg"]
+  },
+  {
+   "titulo": "Projeto e componentes",
+   "item": "6, S4",
+   "texto": "Ligações principais, da redutora, do bypass e da válvula de alívio desmontáveis (uniões), com roscas expostas protegidas por tampas plásticas; rosca de tubo (cônica) não é admitida no manifold. Redutora com a mesma classe de pressão na entrada e na saída (= classe de entrada do manifold), portas em linha, linhas de pilotagem internas, inserto de vedação macia substituível em campo e protegido do jato; ajuste com rosca à direita (horário aumenta o set) e trava. Válvula de alívio conforme F1508. Válvulas manuais montadas em cartucho nos blocos. Sangrias para despressurizar tubos e componentes. Projeto robusto contra contaminação e mau manuseio.",
+   "valores": [
+    {"parametro": "Pressão do ensaio de casco (hidrostático)", "valor": "1,5 × pressões nominais de entrada e de saída", "item": "6.4.1"},
+    {"parametro": "Conexão para manômetro de saída", "valor": "rosca de 1/4 in (DN 8)", "item": "6.4.7", "cota": "esquemas/manifold-reducao-pressao-ar.svg#manometro"},
+    {"parametro": "Força tangencial máxima no aro do volante", "valor": "50 lb (220 N) na pressão máxima de operação", "item": "6.5.3.3"},
+    {"parametro": "Taxa de pressurização controlável pelas válvulas manuais", "valor": "200 psig (1 379 kPa) por segundo, a jusante despressurizado", "item": "6.5.3.5"},
+    {"parametro": "Inversão de pressão (saída > entrada) sem dano nem vazamento", "valor": "mantida por ≥ 1 h", "item": "6.5.1.10"}
+   ],
+   "figuras": ["esquemas/manifold-reducao-pressao-ar.svg"]
+  },
+  {
+   "titulo": "Desempenho (Tabela 4)",
+   "item": "7, S4.3",
+   "texto": "Vazões máxima e mínima especificadas em pés cúbicos padrão por minuto a 60 °F. A válvula de alívio deve passar, na pressão máxima de entrada, a maior entre a capacidade totalmente aberta da redutora e a do bypass, limitando a jusante à acumulação da F1508. Válvulas de volante estanques a bolha nos dois sentidos com a força máxima; vazamento externo estanque a bolha em 5 min.",
+   "valores": [
+    {"parametro": "Faixa de ajuste do set — mola mecânica", "valor": "≥ ± 5 % ou ± 2 psi (14 kPa), o maior", "item": "7.4"},
+    {"parametro": "Faixa de ajuste do set — domo de gás", "valor": "≥ ± 25 % ou ± 10 psi (69 kPa), o maior", "item": "7.4"},
+    {"parametro": "Exatidão de regulação — set 10–25 / 26–50 / 51–100 psig", "valor": "−30/+5 % / −20/+5 % / −16/+2 %", "item": "7.3, Tabela 4"},
+    {"parametro": "Exatidão de regulação — set 101–250 / 251–750 / 751–1 000 / > 1 000 psig", "valor": "−12/+2 % / −10/+2 % / −9/+1 % / −7/+1 %", "item": "7.3, Tabela 4", "nota": "Set abaixo de 10 psig: exatidão definida no pedido."},
+    {"parametro": "Temperatura ambiente sem prejuízo do desempenho", "valor": "40 a 120 °F (4 a 49 °C)", "item": "S4.3.1.1"},
+    {"parametro": "Umidade do gás de entrada (ponto de orvalho a 4 500 psig)", "valor": "+20 °F (−7 °C) a −60 °F (−50 °C)", "item": "S4.3"}
+   ],
+   "figuras": ["esquemas/manifold-reducao-pressao-ar.svg"]
+  },
+  {
+   "titulo": "Ensaios de produção e de qualificação",
+   "item": "8, S1",
+   "texto": "Produção: hidrostático de casco, abertura da válvula de alívio, estanqueidade das sedes e vazamento externo com ar na pressão nominal de cada seção (medir após estabilizar a temperatura). Qualificação (laboratório aceito pelo cliente): exame inicial, acumulação da válvula de alívio (redutora e bypass totalmente abertos), funcional e ciclagem do bypass, inversão de pressão, exatidão de regulação em combinações de entrada/set, taxa de pressurização, choque MIL-S-901 grau A classe I, vibração MIL-STD-167-1 tipo I, ruído MIL-STD-740-1 e desmontagem final. Marcação de componentes e da função de cada volante; plano de qualidade com controle de desenhos, compras, materiais, END e calibração.",
+   "valores": [
+    {"parametro": "Duração do hidrostático de casco", "valor": "5 min (ar ou N2 admitidos com precauções)", "item": "8.3"},
+    {"parametro": "Ciclagem da válvula de bypass", "valor": "100 ciclos com pressão máxima de entrada", "item": "S1.1.4"},
+    {"parametro": "Vibração — sem ressonância", "valor": "até 33 Hz (salvo outro valor no pedido)", "item": "S1.1.9"}
+   ],
+   "figuras": ["esquemas/manifold-reducao-pressao-ar.svg"]
+  }
+ ]
+}

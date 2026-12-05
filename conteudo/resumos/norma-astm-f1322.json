@@ -1,0 +1,38 @@
+{
+ "id": "ASTM-F1322",
+ "titulo": "ASTM F1322 (90, reaprovada 1998) — Guia para seleção de incineradores de bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo e fatores de seleção",
+   "item": "1, 3, 5",
+   "texto": "Critérios para escolher o incinerador de bordo adequado; acompanha a especificação F1323 e não se aplica a navios incineradores de resíduos industriais. Avaliar: quantidade diária máxima de cada tipo de resíduo; horas de operação por dia e carga em batelada ou contínua; possibilidade de misturar material úmido e seco para reduzir combustível auxiliar; local perto da principal fonte de lixo (menos mão de obra na carga); facilidade de retirar cinzas (manual com pá ou semiautomática). Fatores: tipo (duas câmaras com ar controlado ou câmara única ciclônica compacta de alta temperatura), porte (pessoas a bordo), carregamento, queima de borra/óleo usado, instalação interna/externa, uso em porto, recuperação de calor (vapor ou água quente), retirada de cinzas, ventilador de tiragem induzida, módulo/pacote, dimensões e peso.",
+   "valores": [],
+   "figuras": ["esquemas/incinerador-navio.svg"]
+  },
+  {
+   "titulo": "Estimativa diária de resíduos",
+   "item": "4",
+   "texto": "Somar resíduos da tripulação, dos passageiros, das embalagens de suprimentos e o óleo usado.",
+   "valores": [
+    {"parametro": "Cozinha — por tripulante", "valor": "2 lb/dia", "item": "4.1.1"},
+    {"parametro": "Alojamento da tripulação — por camarote", "valor": "1,5 lb/dia", "item": "4.1.2"},
+    {"parametro": "Cozinha — passageiros, por refeição servida", "valor": "3/4 lb", "item": "4.2.1"},
+    {"parametro": "Alojamento de passageiros — por camarote", "valor": "1,5 lb/dia", "item": "4.2.2"}
+   ],
+   "figuras": ["esquemas/incinerador-navio.svg"]
+  },
+  {
+   "titulo": "Classificação dos resíduos de bordo",
+   "item": "6",
+   "texto": "A seleção parte da análise do resíduo; misturas comuns foram agrupadas por tipo com poder calorífico e umidade típicos (a classificação difere da definição de lixo do Anexo V da MARPOL). Concentração de um único resíduo muda esses valores; mais de 10 % em peso de catálogos, revistas ou papel empacotado altera a densidade e a velocidade de queima. Tipos 5 (subprodutos líquidos/pastosos: alcatrão, tinta, solvente, borra, óleo) e 6 (sólidos: borracha, plástico, madeira) têm poder calorífico determinado caso a caso.",
+   "valores": [
+    {"parametro": "Tipo 0 — lixo seco (papel, papelão, madeira; até 10 % de plástico/papel tratado)", "valor": "10 % umidade; 5 % incombustíveis; 8 500 Btu/lb", "item": "6.4.1"},
+    {"parametro": "Tipo 1 — refugo (até 20 % de resto de cozinha)", "valor": "25 % umidade; 10 % incombustíveis; 6 500 Btu/lb", "item": "6.4.2"},
+    {"parametro": "Tipo 2 — refugo + lixo orgânico em partes iguais (navios de passageiros)", "valor": "até 50 % umidade; 7 % incombustíveis; 4 300 Btu/lb", "item": "6.4.3"},
+    {"parametro": "Tipo 3 — restos animais e vegetais de cozinha e enfermaria", "valor": "até 70 % umidade; até 5 % incombustíveis; 2 500 Btu/lb", "item": "6.4.4"},
+    {"parametro": "Tipo 4 — carcaças e restos de animais/vida aquática", "valor": "até 85 % umidade; 5 % incombustíveis; ≈ 1 000 Btu/lb", "item": "6.4.5"}
+   ],
+   "figuras": ["esquemas/incinerador-navio.svg"]
+  }
+ ]
+}

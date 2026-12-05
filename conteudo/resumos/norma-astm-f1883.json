@@ -1,0 +1,31 @@
+{
+ "id": "ASTM-F1883",
+ "titulo": "ASTM F1883 (98) — Seleção de bitola de fios e cabos em AWG ou métrica",
+ "secoes": [
+  {
+   "titulo": "Escopo e critérios de seleção",
+   "item": "1, 3, 4",
+   "texto": "Prática para estaleiros, armadores e projetistas escolherem a seção de condutores de cabos uni ou multipolares de navios comerciais, em AWG (B8) ou métrica (IEC 228), com tabela de equivalência dos tamanhos padronizados de cobre recozido. Alguns tamanhos podem exceder o mínimo exigido pela Guarda Costeira dos EUA, ABS ou IEEE 45; ampacidade e resistência da tabela são típicas, só informativas. Escolher preferencialmente os tamanhos preferidos (marcados com asterisco), considerando o tipo de isolação e a ampacidade. A seção sai da ampacidade necessária, da queda de tensão, do tipo de isolação e da instalação prevista; em cabo novo, verificar também o espaço disponível; em substituição, usar seção igual ou maior que a do cabo retirado.",
+   "valores": [
+    {"parametro": "Cabo de substituição", "valor": "seção ≥ à do cabo substituído", "item": "4.5", "cota": "esquemas/cabo-potencia-secao-camadas.svg#condutor"}
+   ],
+   "figuras": ["esquemas/cabo-potencia-secao-camadas.svg", "esquemas/cabo-ampacidade-circuito-termico.svg"]
+  },
+  {
+   "titulo": "Tabela 1 — equivalência AWG × métrica",
+   "item": "Tabela 1",
+   "texto": "Para cada tamanho: seção métrica (mm²) ou AWG/MCM, área em circular mils, ampacidade típica e resistência em corrente contínua a 20 °C (Ω por 1 000 ft e por km). Ampacidade de cabo unipolar ao ar com ambiente de 30 °C e condutor até 60 °C. Correção de resistência para outra temperatura: R(T) = R(t) / [1 + α·(t − T)], com α = 0,003 93 a 20 °C (coeficientes em B193).",
+   "valores": [
+    {"parametro": "Pares próximos (métrico ≈ AWG)", "valor": "2,5 mm² ≈ 14 AWG; 4 mm² ≈ 12 AWG; 6 mm² ≈ 10 AWG; 10 mm² ≈ 8 AWG; 16 mm² ≈ 6 AWG", "item": "Tabela 1", "cota": "esquemas/cabo-potencia-secao-camadas.svg#condutor"},
+    {"parametro": "Pares próximos (seções maiores)", "valor": "25 mm² ≈ 4 AWG; 35 mm² ≈ 2 AWG; 50 mm² ≈ 1/0; 70 mm² ≈ 2/0; 95 mm² ≈ 3/0; 120 mm² ≈ 4/0; 150 mm² ≈ 300 MCM; 240 mm² ≈ 500 MCM", "item": "Tabela 1", "cota": "esquemas/cabo-potencia-secao-camadas.svg#condutor"},
+    {"parametro": "Ampacidade típica — 2,5 / 4 / 6 / 10 / 16 mm²", "valor": "22 / 30 / 43 / 63 / 89 A", "item": "Tabela 1"},
+    {"parametro": "Ampacidade típica — 14 / 12 / 10 / 8 / 6 AWG", "valor": "20 / 25 / 40 / 55 / 80 A", "item": "Tabela 1"},
+    {"parametro": "Ampacidade típica — 25 / 35 / 50 / 70 / 95 / 120 mm²", "valor": "115 / 144 / 185 / 230 / 265 / 327 A", "item": "Tabela 1", "nota": "25 mm² lido como \"11 5\" (quebra de linha) — 115 A."},
+    {"parametro": "Ampacidade típica — 4/0 AWG / 500 MCM / 1 000 MCM / 2 000 MCM", "valor": "300 / 515 / 780 / 1 155 A", "item": "Tabela 1"},
+    {"parametro": "Resistência CC a 20 °C — 2,5 mm² / 14 AWG", "valor": "6,782 / 8,442 Ω/km", "item": "Tabela 1"},
+    {"parametro": "Resistência CC a 20 °C — 95 mm² / 4/0 AWG", "valor": "0,1808 / 0,1639 Ω/km", "item": "Tabela 1"}
+   ],
+   "figuras": ["esquemas/cabo-potencia-secao-camadas.svg", "esquemas/cabo-ampacidade-circuito-termico.svg"]
+  }
+ ]
+}

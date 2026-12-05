@@ -1,0 +1,40 @@
+{
+ "id": "ASTM-F1718",
+ "titulo": "ASTM F1718 (99) — Bombas rotativas de deslocamento positivo para combustível destilado",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e tamanhos",
+   "item": "1, 3, 4, Tabela 1",
+   "texto": "Projeto e construção de bombas rotativas de deslocamento positivo para combustível destilado a bordo (dimensões em polegadas, forças em libras; versão métrica em preparo). Mesmos tipos da F1510: II/III parafusos com/sem sincronismo, IV rotores com sincronismo, V engrenagens externas, VIII engrenagem interna, X palhetas, XI sapata deslizante. Pressão de entrada = pressão de sucção; PMTA não deve passar de dois terços da pressão de ensaio hidrostático das partes pressurizadas. Tamanhos padronizados A a H (Tabela 1).",
+   "valores": [
+    {"parametro": "Condição nominal de capacidade", "valor": "descarga 150 psig (1 034 kPa), entrada 10 psia (69 kPa abs.), 32 SSU (2 cSt)", "item": "4.1.2.1"},
+    {"parametro": "Vazão nominal — tamanhos A a H", "valor": "10, 25, 50, 75, 100, 200, 300, 400 gpm", "item": "Tabela 1"},
+    {"parametro": "Vazão máxima — tamanhos A a H", "valor": "13, 30, 59, 86, 114, 221, 328, 433 gpm", "item": "Tabela 1"},
+    {"parametro": "Faixa de viscosidade de projeto (destilado e querosene de aviação)", "valor": "32 a 100 SSU (2 a 21 cSt)", "item": "7.1"}
+   ],
+   "figuras": ["esquemas/bomba-dosadora-rotativa.svg"]
+  },
+  {
+   "titulo": "Construção",
+   "item": "5, 7, 8",
+   "texto": "O pedido inclui as pressões de abertura e de bypass total da válvula de alívio do sistema; o acionador é dimensionado para a vazão máxima na pressão de bypass total e viscosidade máxima. Conexões auxiliares de rosca reta com O-ring. Mancais selados, autolubrificados, com lubrificação externa ou pelo próprio fluido; rolamentos pela AFBMA. Selos mecânicos pela F1511 (incluindo o suplemento S1), posicionados axialmente por batente positivo no eixo (ressalto, degrau).",
+   "valores": [
+    {"parametro": "Vida L10 mínima dos rolamentos", "valor": "15 000 h", "item": "8.6"},
+    {"parametro": "Pino antigiro do anel de contato do selo", "valor": "eixos de 1 in e maiores", "item": "8", "cota": "esquemas/bomba-dosadora-rotativa.svg#eixo-rotativa"}
+   ],
+   "figuras": ["esquemas/bomba-dosadora-rotativa.svg", "esquemas/bomba-centrifuga-selo.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "12, S1",
+   "texto": "Desempenho na condição nominal com fluido a 32 SSU, atingindo a vazão da Tabela 1. Hidrostático das partes ou da bomba inteira, admitida vazão pelas placas cegas e dispositivos de vedação do ensaio. Suplementares a pedido: vibração ambiental MIL-STD-167 tipo I (4 a 25 Hz), vibração interna, ruído, choque e resistência.",
+   "valores": [
+    {"parametro": "Hidrostático das partes pressurizadas", "valor": "225 psig por 10 min", "item": "12.1.1.3"},
+    {"parametro": "Hidrostático da bomba montada", "valor": "50 psig por 5 min", "item": "12.1.1.3"},
+    {"parametro": "Vibração ambiental — deslocamento (dupla amplitude)", "valor": "4–15 Hz: 0.060 in (1,524 mm); 16–25 Hz: 0.040 in (1,016 mm)", "item": "S1"},
+    {"parametro": "Ensaio de resistência", "valor": "≥ 500 h na condição nominal, com ≥ 3 paradas de 8 h ou mais", "item": "S1"}
+   ],
+   "figuras": ["esquemas/bomba-dosadora-rotativa.svg"]
+  }
+ ]
+}

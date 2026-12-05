@@ -1,0 +1,57 @@
+{
+ "id": "ASTM-F1433",
+ "titulo": "ASTM F1433 (97) — Condicionador de ar autônomo com refrigeração mecânica para bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "1, 4",
+   "texto": "Condicionadores autônomos de refrigeração mecânica para circular, resfriar e desumidificar o ar em compartimentos de navio sem ar-condicionado central. Unidades em SI. Tipo I à prova de gotejamento; tipo II à prova de explosão. Serviço 1: 440 V 60 Hz CA; 2: 230 V CC; 3: 115 V CC; 4: 220 V 60 Hz CA. Arranjo A com plenum de descarga; B sem plenum.",
+   "valores": [
+    {"parametro": "Capacidade mínima de resfriamento por tamanho", "valor": "tamanho 2: 7 000 W; 3: 10 500 W; 5: 17 500 W; 7 1/2: 26 000 W", "item": "4.1"}
+   ],
+   "figuras": ["esquemas/desumidificador-naval.svg", "esquemas/ar-condicionado-central-sistema.svg"]
+  },
+  {
+   "titulo": "Construção",
+   "item": "5, 6",
+   "texto": "Gabinete de aço ou alumínio protegido contra corrosão. Condensador resfriado a água do mar, com cabeçotes de bronze para válvulas (B61) ou níquel-alumínio-bronze (B148 liga 95800) tratado termicamente contra dealuminização (AWWA C504); filtro de água do mar protegendo condensador e válvula reguladora, dimensionado para não restringir a vazão em sobrecarga. Recipiente de líquido maior que a carga de refrigerante; filtro de refrigerante antes do dispositivo de expansão e visor com indicador de umidade entre filtro e válvula de expansão. Elétrica pela NEMA MG 1 e ICS 1, para ambiente de 50 °C, motores com protetor térmico embutido; temporizador impede religar o compressor (manual ou automático) antes de 5 min após qualquer parada. Termostato ajustável manualmente.",
+   "valores": [
+    {"parametro": "Tratamento térmico do níquel-alumínio-bronze", "valor": "650 °C por 1 h", "item": "6"},
+    {"parametro": "Volume interno do recipiente de líquido", "valor": "≥ 125 % do volume da carga de refrigerante", "item": "6.5.3"},
+    {"parametro": "Filtro de água do mar — tamanho mínimo", "valor": "NPS de 19 mm", "item": "6.5.6"},
+    {"parametro": "Elevação de temperatura dos motores (NEMA MG 1)", "valor": "≤ 21 °C normal; ≤ 70 °C em sobrecarga", "item": "6, 7.5"},
+    {"parametro": "Retardo para religar o compressor", "valor": "5 min", "item": "6"},
+    {"parametro": "Faixa do termostato", "valor": "18 a 29 °C, ± 3 °C", "item": "6.5.14.3"}
+   ],
+   "figuras": ["esquemas/desumidificador-naval.svg"]
+  },
+  {
+   "titulo": "Condições de classificação e desempenho (Tabela 1)",
+   "item": "7, Tabela 1",
+   "texto": "Capacidade e vazões verificadas nas condições da Tabela 1, com o duto externo na pressão estática indicada. O ar deve circular em quantidade proporcional à capacidade. A unidade opera com o navio inclinado.",
+   "valores": [
+    {"parametro": "Pressão de projeto da água do mar", "valor": "1,38 MPa (máx.)", "item": "Tabela 1"},
+    {"parametro": "Pressão de entrada da água do mar", "valor": "241 a 345 kPa", "item": "Tabela 1"},
+    {"parametro": "Temperatura de entrada da água do mar — nominal / sobrecarga", "valor": "35 °C / 38 °C", "item": "Tabela 1"},
+    {"parametro": "Velocidade máxima da água nos tubos do condensador", "valor": "1,8 m/s", "item": "Tabela 1"},
+    {"parametro": "Temperatura máxima de condensação do refrigerante", "valor": "46 °C", "item": "Tabela 1"},
+    {"parametro": "Ar de entrada — nominal / sobrecarga", "valor": "27 °C bs, 19 °C bu / 38 °C bs, 29 °C bu", "item": "Tabela 1"},
+    {"parametro": "Vazão mínima de ar (tamanhos 2 / 3 / 5 / 7 1/2)", "valor": "0,28 / 0,425 / 0,708 / 1,06 m³/s, a 250 Pa de pressão estática externa", "item": "Tabela 1"},
+    {"parametro": "Razão de calor sensível / total", "valor": "65 a 70 %", "item": "Tabela 1"},
+    {"parametro": "Circulação mínima de ar", "valor": "0,7 m³/min por 290 W de capacidade", "item": "7.2"},
+    {"parametro": "Inclinação do navio em operação", "valor": "15° para cada lado da vertical em dois planos perpendiculares, ≥ 1 h (ou ciclando a 45° por 1 h)", "item": "7.3", "cota": "esquemas/desumidificador-naval.svg#inclinacao"}
+   ],
+   "figuras": ["esquemas/desumidificador-naval.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "12",
+   "texto": "Ensaios de tipo: capacidade nas condições de classificação, com leituras a cada ≤ 10 min; sobrecarga com ar a 38 °C bs/30 °C bu e água a 38 °C sem desarmar; condensação por 4 h com água a 35 °C e ar a 27 °C bs/24 °C bu sem gotejar fora da bandeja; inclinação; e demais ensaios do item. Ensaio de produção: cada unidade opera ≥ 1 h com o compressor em funcionamento contínuo, ar na entrada do evaporador ≥ 24 °C bs; unidade que consome 7 % mais potência que a média das aceitas é rejeitada.",
+   "valores": [
+    {"parametro": "Ensaio de condensação", "valor": "4 h contínuas", "item": "12.5.4.2"},
+    {"parametro": "Rejeição por consumo", "valor": "> 7 % acima da média das unidades aceitas", "item": "12.6.2"}
+   ],
+   "figuras": ["esquemas/desumidificador-naval.svg"]
+  }
+ ]
+}

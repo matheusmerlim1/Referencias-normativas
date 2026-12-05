@@ -1,0 +1,50 @@
+{
+ "id": "ASTM-F1332",
+ "titulo": "ASTM F1332 (99) — Uso de unidades SI (métricas) em aplicações marítimas (suplemento do Comitê F-25 à IEEE/ASTM SI 10)",
+ "secoes": [
+  {
+   "titulo": "Escopo e conceito do SI",
+   "item": "Introdução, 1, 3 a 5",
+   "texto": "Referência rápida do SI para a indústria naval, baseada na IEEE/ASTM SI 10 (que prevalece em caso de conflito; ver também NIST SP 811 e SP 330). Cobre unidades de base e derivadas, unidades fora do SI aceitas, regras de escrita, conversão e arredondamento e tabelas de grandezas navais com fatores de conversão. Nos EUA, a lei de 1975 e a de 1988 fizeram do SI o sistema preferido no comércio. Características: uma única unidade por grandeza, sistema coerente (derivadas sem fatores numéricos), prefixos decimais e símbolos padronizados. Sete unidades de base: metro, quilograma, segundo, ampere, kelvin, mol e candela; derivadas com nome próprio (Tabela 2): radiano, esterradiano, hertz, newton, pascal, joule, watt, coulomb, volt, farad, ohm, siemens, weber, tesla, henry, lúmen, lux, grau Celsius, becquerel, gray, sievert. Temperatura Celsius = kelvin − 273,15.",
+   "valores": [
+    {"parametro": "Escolha do prefixo", "valor": "valor numérico entre 0,1 e 1 000 (exceções: tabelas de uma mesma grandeza; milímetro em desenhos de engenharia)", "item": "5.6.1"},
+    {"parametro": "Prefixos (Tabela 3)", "valor": "exa 10¹⁸ … atto 10⁻¹⁸; hecto, deca, deci evitados; centi em geral evitado", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/arredondamento-decimal.svg"]
+  },
+  {
+   "titulo": "Unidades fora do SI aceitas; massa, força e peso",
+   "item": "6, 7, Tabelas 4 e 5",
+   "texto": "Aceitos com o SI: minuto, hora, dia, grau/minuto/segundo de ângulo (minutos e segundos só onde necessário, como navegação; preferir grau decimal), litro e tonelada métrica (só em uso comercial e marítimo, sem prefixos; evitar \"tonne\"). Temporariamente: milha náutica, nó, hectare, bar (só meteorologia), curie, roentgen, rad, rem. Área em m² (hectare = hm²), volume em m³ (litro = dm³), massa em kg (para grandes massas, megagrama). Massa (kg, inércia) é distinta de força (N); peso W = m·g é força e varia com o local; evitar \"peso\" quando se quer dizer massa.",
+   "valores": [
+    {"parametro": "Milha náutica", "valor": "1 852 m (exato)", "item": "Tabela 5"},
+    {"parametro": "Nó", "valor": "1 852/3 600 m/s", "item": "Tabela 5"},
+    {"parametro": "Bar", "valor": "100 kPa", "item": "Tabela 5"},
+    {"parametro": "Tonelada métrica", "valor": "10³ kg", "item": "Tabela 4"}
+   ],
+   "figuras": ["esquemas/arredondamento-decimal.svg"]
+  },
+  {
+   "titulo": "Regras de escrita",
+   "item": "8",
+   "texto": "Símbolos corretos (K kelvin, k quilo, M mega, m mili), sem plural, em tipo romano, sem ponto (exceto fim de frase); espaço entre número e símbolo, salvo grau, minuto e segundo de ângulo e grau Celsius; símbolo em vez do nome, exceto quando o número vem por extenso. Nomes em minúscula; prefixo colado ao nome (quilonewton). Produto com ponto centrado (N·m) ou espaço nos nomes; quociente com barra ou expoente negativo, nunca duas barras numa expressão (usar parênteses). Potências com expoente. Prefixos compostos proibidos (GJ, não kMJ); evitar prefixo no denominador (exceto kg). Números: zero antes da vírgula decimal; grupos de três algarismos separados por espaço, nunca vírgula (a norma usa ponto como marcador decimal).",
+   "valores": [],
+   "figuras": ["esquemas/arredondamento-decimal.svg"]
+  },
+  {
+   "titulo": "Conversão, arredondamento e razões navais",
+   "item": "9 a 12, Tabelas 6 e 7",
+   "texto": "Conversão branda = mudar só a linguagem de medida, a peça é a mesma; conversão dura = projetar em números redondos do SI (peça nova com nova identificação). Multiplicar pelo fator exato e só depois arredondar, mantendo o número de algarismos significativos coerente com a precisão. Arredondamento: algarismo seguinte < 5 mantém; > 5 (ou 5 seguido de algo ≠ 0) sobe; exatamente 5 → arredonda para o par (4,365 00 e 4,355 00 → 4,36). O último algarismo retido não é mais preciso que meia unidade da sua casa. Para intercambiabilidade, ver a SI 10. Em SI, a razão velocidade-comprimento V/√L (nós, pés) dá lugar ao número de Froude v/√(gL) e a razão deslocamento-comprimento Δ/(0,01 L)³ (t longas, pés) ao coeficiente volumétrico ∇/L³. As Tabelas 6 e 7 trazem fatores para grandezas navais: marcas de calado em decímetros; abaulamento de convés, escantilhões, espessuras, dimensões de máquinas e tubos em mm; diâmetro de cabos em mm; película de tinta em µm; áreas de convés e casco em m²; módulos e momentos de área de seções em mm³/m·cm²/m⁴; arqueação e volumes em m³; fatores de estiva em m³/kg, entre outros.",
+   "valores": [
+    {"parametro": "Froude × razão velocidade-comprimento", "valor": "Fr = 0,298 × V/√L", "item": "11.5"},
+    {"parametro": "Mudança numérica ao usar SI nas razões dimensionais", "valor": "V/√L × 1,81; Δ/(0,01 L)³ × 35,9", "item": "11.4"},
+    {"parametro": "Pé → decímetro (marcas de calado)", "valor": "1 ft = 3,048 dm", "item": "Tabela 6"},
+    {"parametro": "Polegada → milímetro (espessuras, tubos, cabos)", "valor": "1 in = 25,4 mm", "item": "Tabela 6"},
+    {"parametro": "Mil → micrometro (película de tinta)", "valor": "1 mil = 25,4 µm", "item": "Tabela 6"},
+    {"parametro": "Tonelada de arqueação (100 ft³) / de frete (40 ft³)", "valor": "2,831 685 m³ / 1,132 674 m³", "item": "Tabela 6"},
+    {"parametro": "Barril (42 gal) / galão americano", "valor": "0,158 987 3 m³ / 3,785 412 L", "item": "Tabela 6"}
+   ],
+   "figuras": ["esquemas/arredondamento-decimal.svg"]
+  }
+ ]
+}

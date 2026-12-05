@@ -1,0 +1,69 @@
+{
+ "id": "ASTM-F1323",
+ "titulo": "ASTM F1323 (98) — Incineradores de bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 3",
+   "texto": "Projeto, fabricação, desempenho, operação e ensaio de incineradores para lixo e outros resíduos gerados no serviço normal do navio (manutenção, operação, doméstico e associado à carga), até 1 500 kW por unidade; acompanha o guia F1322. Não cobre navios incineradores de resíduo industrial, alimentação elétrica, fundação, ligação de chaminé nem emissões. Define resíduos associados à carga (escoras, paletes, forração, cintas), resíduos de carga, domésticos, de alimentos, de manutenção (fuligem, tinta raspada, estopas), trapos oleosos, plástico, apetrechos de pesca e lixo (MARPOL Anexo V). Incinerador = instalação para queimar sólidos semelhantes a lixo doméstico e líquidos da operação do navio, com ou sem recuperação de calor.",
+   "valores": [
+    {"parametro": "Capacidade máxima por unidade coberta", "valor": "1 500 kW", "item": "1.3"}
+   ],
+   "figuras": ["esquemas/incinerador-navio.svg"]
+  },
+  {
+   "titulo": "Materiais, construção e parte elétrica",
+   "item": "4",
+   "texto": "Partes metálicas expostas à combustão em materiais da Seção I da ASME, soldagem e END da câmara pela Seção I e qualificação pela Seção IX. Tubulação de combustível, borra e resíduos líquidos pela B31.1: válvula de alívio entre bomba e queimador descarregando na sucção ou no tanque; trechos curtos de cobre/cuproníquel junto ao queimador; tubo não metálico proibido. Partes móveis e elétricas protegidas; refratário resistente a choque térmico e vibração; projeto contra corrosão interna; queima de líquidos com queimador auxiliar a diesel. Carga manual ou automática sem risco ao operador — com antecâmara isolada da fornalha ou intertravamento da porta de carga; intertravamento também nas portas de cinzas; visor seguro (vidro de alta temperatura com tampa metálica). Seccionadora travável junto à unidade; falha elétrica corta o combustível; controle em circuito de dois fios aterrado (ou transformador isolador); contatos de segurança em série; dispositivos NEMA 2 (NEMA 4 ao tempo) aprovados por laboratório; motores de regime contínuo com placa e proteção térmica; ignição por centelha ou filamento (transformador UL 506, cabo UL 814); fiação de cobre pela NEC; aterramento com condutor verde (ou verde-amarelo).",
+   "valores": [
+    {"parametro": "Tubo de pressão de combustível", "valor": "aço sem costura, schedule ≥ 80", "item": "4.3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Válvulas e conexões roscadas — até", "valor": "NPS 2 (60 mm de Ø externo)", "item": "4.3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Uniões roscadas proibidas em linhas de pressão a partir de", "valor": "NPS 1 (33 mm de Ø externo)", "item": "4.3", "cota": "esquemas/tubulacao-processo-tubo-diametros-parede.svg#t"},
+    {"parametro": "Temperatura de projeto do refratário", "valor": "temperatura de projeto da câmara + 20 %", "item": "4.5"},
+    {"parametro": "Intertravamento das portas de carga e de cinzas", "valor": "não abrem em operação nem com a fornalha acima de 220 °C", "item": "4.8.2, 4.10"},
+    {"parametro": "Ambiente de projeto dos motores", "valor": "≥ 122 °F (50 °C)", "item": "4.12.3.4"},
+    {"parametro": "Bitola mínima da fiação entre componentes", "valor": "18 AWG (cobre)", "item": "4.12.5.1"}
+   ],
+   "figuras": ["esquemas/incinerador-navio.svg", "esquemas/tubulacao-processo-tubo-diametros-parede.svg"]
+  },
+  {
+   "titulo": "Condições de operação",
+   "item": "5",
+   "texto": "Câmara em pressão negativa para que gases e fumaça não escapem. Superfície externa protegida (p. ex. jaqueta dupla com ar ou jaqueta de metal expandido). Placas de advertência contra abrir portas em operação e sobrecarregar; placas de instrução sobre limpeza de cinzas e escória, aberturas de ar e procedimento de operação.",
+   "valores": [
+    {"parametro": "Temperatura da câmara de combustão", "valor": "máx. 2 190 °F (1 200 °C); mín. 1 560 °F (850 °C)", "item": "5.1"},
+    {"parametro": "Preaquecimento da câmara", "valor": "1 200 °F (650 °C); batelada: atingir 1 110 °F (600 °C) em 5 min após a partida", "item": "5.1"},
+    {"parametro": "Pré-purga e intervalo entre partidas", "valor": "≥ 4 trocas de ar das câmaras e chaminé, nunca menos de 15 s", "item": "5.1"},
+    {"parametro": "Pós-purga após fechar a válvula de óleo", "valor": "≥ 15 s", "item": "5.1"},
+    {"parametro": "O₂ nos gases de saída (base seca)", "valor": "≥ 6 %", "item": "5.1"},
+    {"parametro": "Proteção da superfície externa", "valor": "pessoas expostas a no máx. 20 °C acima do ambiente; sem contato com superfície acima de 140 °F (60 °C)", "item": "5.2", "nota": "Erro da norma: imprime \"68 °F (20 °C) acima do ambiente\"; uma elevação de 20 °C equivale a 36 °F."},
+    {"parametro": "Resfriamento brusco dos gases (contra dioxinas)", "valor": "até ≤ 660 °F (350 °C) dentro de 2,5 m da saída da câmara", "item": "5.6", "cota": "esquemas/incinerador-navio.svg#resfriamento"}
+   ],
+   "figuras": ["esquemas/incinerador-navio.svg"]
+  },
+  {
+   "titulo": "Controles, alarmes e instalação",
+   "item": "6, 7",
+   "texto": "Chave geral junto ao incinerador e parada de emergência fora do compartimento, que corta também as bombas de combustível (ventilador de tiragem induzida religável à parte). Cortam o combustível: termostato de gás de exaustão e de câmara, pressostato de pressão negativa (abre o circuito e alarma antes de chegar à atmosférica), supervisão de chama (falha de qualquer componente = parada segura, rearme manual; tipo termostático de chaminé proibido), baixa pressão de óleo, sobrecarga de motor (rearme manual) e falta de energia do painel. Duas solenoides de combustível em série por queimador, ligadas em paralelo. Alarme sonoro silenciável e indicador visível da causa. Exaustor continua após desligar até esfriar. Manual com desenhos, diagramas e sobressalentes. Queimador piloto, bandejas sob queimadores, bombas e filtros.",
+   "valores": [
+    {"parametro": "Fechamento das válvulas após falha de chama", "valor": "≤ 4 s", "item": "6.3.2.2"},
+    {"parametro": "Tempo de tentativa de ignição (principal e piloto)", "valor": "≤ 10 s", "item": "6.3.2.3"},
+    {"parametro": "Banda estática de projeto", "valor": "até 15° para cada bordo", "item": "7.2", "cota": "esquemas/incinerador-navio.svg#banda"},
+    {"parametro": "Jogo dinâmico de projeto", "valor": "22,5° para cada bordo", "item": "7.2", "cota": "esquemas/incinerador-navio.svg#banda"},
+    {"parametro": "Caturro dinâmico simultâneo", "valor": "7,5° pela proa ou popa", "item": "7.2", "cota": "esquemas/incinerador-navio.svg#caturro"}
+   ],
+   "figuras": ["esquemas/incinerador-navio.svg"]
+  },
+  {
+   "titulo": "Ensaios, marcação e apêndices",
+   "item": "8 a 11, X1 a X5",
+   "texto": "Ensaio de operação do protótipo, de fábrica (se pré-montado) e após instalação: supervisão de chama provocando falhas (alarme e tempos), limites e intertravamentos, estabilidade da combustão, programação (pré-purga, ignição, pós-purga, modulação, com cronômetro), as duas solenoides, baixa tensão (corta combustível antes de mau funcionamento) e chaves. Marcação: fabricante, modelo, capacidade em liberação líquida de calor por hora e F1323. Apêndices: em sala separada da praça de máquinas, anteparas e conveses classe A isolados como espaço de máquinas categoria A, detecção/extinção aprovadas, abafadores de ventilação e parada de emergência fora da sala; dutos de exaustão isolados, independentes dos de outros equipamentos, até o topo da chaminé, fora de áreas classificadas; com caldeira de recuperação, poder operar com serpentina seca e alarme de falta de água; chaminé de material especial com gás acima de 775 °F (413 °C); prever retrofit de controle de emissões.",
+   "valores": [
+    {"parametro": "Distância mínima de chaminé e superfícies a tanques de óleo ou anteparas de acomodação", "valor": "500 mm", "item": "X1.3", "cota": "esquemas/incinerador-navio.svg#afastamento"},
+    {"parametro": "Corta-centelhas — não deixa passar esferas maiores que", "valor": "1/2 in", "item": "X5.1", "cota": "esquemas/incinerador-navio.svg#centelha", "nota": "Erro da norma: equivalente impresso \"13,7 mm\"; 1/2 in = 12,7 mm."},
+    {"parametro": "Corta-centelhas — não bloqueia esferas menores que", "valor": "3/8 in (9,5 mm)", "item": "X5.1", "cota": "esquemas/incinerador-navio.svg#centelha"}
+   ],
+   "figuras": ["esquemas/incinerador-navio.svg"]
+  }
+ ]
+}

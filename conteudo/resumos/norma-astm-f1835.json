@@ -1,0 +1,43 @@
+{
+ "id": "ASTM-F1835",
+ "titulo": "ASTM F1835 (97) — Guia de emenda de cabos elétricos na construção naval",
+ "secoes": [
+  {
+   "titulo": "Escopo e princípio",
+   "item": "1, 4, 5, 6",
+   "texto": "Orienta materiais e métodos para emendas extensivas de cabos na construção modular de navios (antes restritas a reparo e conversão), em nível genérico, para cabos navais, militares e IEC. Objetivo: emendas simples e seguras, estanques, resistentes à corrosão e ao impacto, com vários fornecedores e baixo custo. A emenda deve ter isolação com propriedades elétricas e mecânicas iguais às do cabo original; só não se emenda em áreas classificadas (perigosas), conforme regulamentos. Sistema recomendado: conectores tubulares de topo prensados por compressão, tubo termocontrátil de parede fina sobre cada condutor e tubo (termo ou contrátil a frio) sobre toda a emenda substituindo a capa.",
+   "valores": [],
+   "figuras": ["esquemas/cabo-eletrico-emenda.svg"]
+  },
+  {
+   "titulo": "Preparo e montagem",
+   "item": "7, 10",
+   "texto": "Preparar os cabos nas dimensões das Figs. 1 (potência) e 2 (controle multicondutor), sem ferir a isolação ao retirar capa, blindagem ou armadura (ferramenta com limite de profundidade de corte). Casar os condutores pelo código de cores para evitar cruzamento; pontas na posição final ou perto dela; emendas escalonadas e, quando preciso, abertas em duas fileiras para dar espaço e não reduzir a ampacidade. Apoiar o cabo o mais perto possível da emenda; manter o material limpo; centralizar os tubos; aquecer do centro para as pontas. Inspeção: posição e preparo, prensagem com ferramenta de ciclo completo e matriz compatível, espaçamento dos conectores, tubos sem corte nem queima, sobreposições e adesivo visível nas pontas do tubo de capa.",
+   "valores": [
+    {"parametro": "Cobre exposto de cada condutor", "valor": "profundidade total do barril + 3,2 mm (1/8 in)", "item": "7.2.2", "cota": "esquemas/cabo-eletrico-emenda.svg#desencapado"},
+    {"parametro": "Comprimento do tubo de reisolação do condutor", "valor": "comprimento do conector + 57,2 mm (2 1/4 in)", "item": "10.4.1", "cota": "esquemas/cabo-eletrico-emenda.svg#tubo-isolacao"},
+    {"parametro": "Sobreposição da capa substituta sobre a capa original", "valor": "≥ 76,2 ou 101,6 mm (3 ou 4 in) em cada ponta, conforme Fig. 1 ou 2", "item": "10.4.2", "cota": "esquemas/cabo-eletrico-emenda.svg#sobreposicao-capa"},
+    {"parametro": "Escalonamento das emendas", "valor": "conectores defasados ao longo do cabo (Figs. 1 e 2)", "item": "10.2, 10.6.1.1", "cota": "esquemas/cabo-eletrico-emenda.svg#escalonamento"}
+   ],
+   "figuras": ["esquemas/cabo-eletrico-emenda.svg"]
+  },
+  {
+   "titulo": "Materiais e ferramentas",
+   "item": "8",
+   "texto": "Conectores de topo por compressão conforme UL 486A e IEEE 45 (20.11): cobre estanhado sem costura, batente central, marcação da bitola, furo de inspeção, cor conforme Tabela 1/2; a partir de 10 AWG, barril longo para várias prensagens. Tubo da isolação: poliolefina reticulada de parede fina, antichama FR-1 (UL 224), com espessura recuperada ≥ isolação original. Tubo da capa: parede grossa com adesivo (mastique) interno, FR-1. Ferramentas de prensar com ciclo completo (só abre depois de fechar totalmente); maçarico a propano só com muito cuidado e nunca em tubo de parede fina.",
+   "valores": [
+    {"parametro": "Conector — comprimento mín. / profundidade do barril (22 a 14 AWG)", "valor": "16,0 / 6,5 mm (Ø barril ≈ 4,0 mm); 1 prensagem por lado", "item": "Tabela 2", "cota": "esquemas/cabo-eletrico-emenda.svg#comprimento-conector"},
+    {"parametro": "Conector — 12 e 10 AWG", "valor": "19,0 / 8,0 mm (Ø ≈ 5,5 mm); 1 prensagem", "item": "Tabela 2", "cota": "esquemas/cabo-eletrico-emenda.svg#profundidade-barril"},
+    {"parametro": "Conector — 8 / 6 e 4 / 3 e 2 AWG", "valor": "45 / 21 mm; 60 / 29 mm; 67 / 32 mm; 2 prensagens", "item": "Tabela 2", "cota": "esquemas/cabo-eletrico-emenda.svg#comprimento-conector"},
+    {"parametro": "Conector — 1 a 4/0 AWG", "valor": "73 a 86 mm / 35 a 41 mm (Ø ≈ 13 a 17,5 mm); 4 prensagens", "item": "Tabela 2", "cota": "esquemas/cabo-eletrico-emenda.svg#diametro-barril"},
+    {"parametro": "Conector — 250 a 1 000 MCM", "valor": "86 a 156 mm / 41 a 76 mm (Ø ≈ 17,5 a 38 mm)", "item": "Tabela 2", "cota": "esquemas/cabo-eletrico-emenda.svg#comprimento-conector", "nota": "Nº de prensagens a partir de 1 AWG depende da ferramenta (seguir o fabricante); cores recomendadas variam entre fabricantes."},
+    {"parametro": "Tubo de parede fina — Ø expandido / recuperado / parede", "valor": "de 1,2 / 0,6 / 0,40 mm até 102 / 51 / 1,40 mm", "item": "Tabela 3", "cota": "esquemas/cabo-eletrico-emenda.svg#parede-tubo"},
+    {"parametro": "Tubo de capa (parede grossa) — faixa de Ø de cabo", "valor": "até 7,5 mm … 51 a 98 mm; parede recuperada 1,5 a 3,5 mm", "item": "Tabela 3", "cota": "esquemas/cabo-eletrico-emenda.svg#diametro-cabo"},
+    {"parametro": "Desempenho do tubo da capa", "valor": "contração 3:1; −55 a +135 °C; início de contração +121 °C; 600 V contínuo; rigidez dielétrica ≥ 7,9 kV/mm (200 V/mil)", "item": "8.1.3.6"},
+    {"parametro": "Sobreposição da blindagem substituta", "valor": "≥ 13 mm (1/2 in), ligada por solda ou anéis de compressão", "item": "8.1.4", "cota": "esquemas/cabo-eletrico-emenda.svg#sobreposicao-blindagem"},
+    {"parametro": "Soprador de ar quente — temperatura no bocal", "valor": "260 a 399 °C (500 a 750 °F)", "item": "8.2.3"}
+   ],
+   "figuras": ["esquemas/cabo-eletrico-emenda.svg"]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ASTM-F1756",
+ "titulo": "ASTM F1756 (97a) — Guia de rede de computadores para gestão de frota (navio–terra)",
+ "secoes": [
+  {
+   "titulo": "Escopo e conceito",
+   "item": "1",
+   "texto": "Orienta armadores na escolha e implantação de um sistema de gestão de frota (FMS) em arquitetura cliente/servidor: rede corporativa de longa distância formada por plataformas de TI de bordo (SITP), em número qualquer, e uma ou mais plataformas de terra (LITP), operando de forma crítica 24 h por dia, 365 dias por ano. A SITP oferece serviços de comunicação (entre navios e com terra por várias tecnologias sem fio), de aquisição de dados dos sistemas de bordo e executivos (administração de processos), e permite administração remota dos computadores do navio; apoia-se em LAN, servidores, estações, transceptores, sistema operacional de rede e SGBD. A LITP troca dados operacionais e administrativos com os navios e mantém o banco da frota para ferramentas de apoio à decisão. Não cobre caminhos de dados de controle direto do navio. Unidades SI.",
+   "valores": [
+    {"parametro": "Independência dos barramentos de bordo", "valor": "equipamentos dos barramentos de navegação, de controle/monitoração/alarme e de comunicações operam e mostram dados essenciais sem depender do FMS", "item": "1.10 a 1.12"}
+   ],
+   "figuras": ["esquemas/rede-dados-navio-topologia.svg"]
+  },
+  {
+   "titulo": "Arquitetura, conectividade e serviços",
+   "item": "5 a 8",
+   "texto": "Rede baseada em protocolos padronizados (ver F1757); gerência de rede no escritório principal de terra, supervisionando produtos de vários fornecedores; função de segurança com confidencialidade, integridade, autenticação e controle de acesso. Cada SITP e a LITP têm banco de dados próprio, com replicação. A SITP liga o barramento de navegação, o de controle/monitoração/alarme (máquinas, lastro, detecção de incêndio, carregamento — trim, estabilidade, esforços no casco —, portas estanques e corta-fogo, carga refrigerada, HVAC) e o de comunicações (Inmarsat A/B/M/C, VHF, MF/HF SSB, celular, GMDSS). Serviços executivos, de aquisição de dados e de comunicação (roteamento por menor custo, diversificação de rota, registro e rateio de custos). Aplicações de terceiros acessam a SITP por APIs, em quatro níveis de conformidade — o nível 1 cobre gerência de processos, registros, mensagens e replicação.",
+   "valores": [],
+   "figuras": ["esquemas/rede-dados-navio-topologia.svg"]
+  },
+  {
+   "titulo": "Configuração mínima recomendada (Apêndice X4)",
+   "item": "X4",
+   "texto": "LAN de bordo com servidor de processos, de comunicações e de banco de dados (podem estar num mesmo computador); fibra de vidro é o meio preferido para a espinha dorsal pela imunidade a interferência e pela segurança. Os requisitos de hardware refletem a tecnologia de 1997 (ex.: processador de 90 MHz) e servem só como referência histórica. Programas embarcados documentados com nome de chamada e descrição de uma linha.",
+   "valores": [
+    {"parametro": "Fibra de vidro — velocidade e alcance", "valor": "100 Mbps em trechos de até 2 km", "item": "X4.2.2.2", "cota": "esquemas/rede-dados-navio-topologia.svg#comprimento-enlace"},
+    {"parametro": "Fibra plástica — velocidade e alcance", "valor": "< 10 Mbps em trechos < 100 m", "item": "X4.2.2.2", "cota": "esquemas/rede-dados-navio-topologia.svg#comprimento-enlace"},
+    {"parametro": "Autonomia mínima do no-break dos servidores", "valor": "15 min (transição fechada, alimentado pela rede principal ou de emergência)", "item": "X4.5.1.1, X4.5.1.2"}
+   ],
+   "figuras": ["esquemas/rede-dados-navio-topologia.svg"]
+  }
+ ]
+}

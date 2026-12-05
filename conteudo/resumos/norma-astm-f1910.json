@@ -1,0 +1,46 @@
+{
+ "id": "ASTM-F1910",
+ "titulo": "ASTM F1910 (98e1) — Obstáculos de fita farpada de farpa longa",
+ "secoes": [
+  {
+   "titulo": "Escopo, pedido e materiais",
+   "item": "1, 5, 6",
+   "texto": "Materiais e configurações de fita farpada para barreiras de segurança (termos da F1379). O pedido cita item das Tabelas 1 e 2 ou descreve: quantidade (e comprimento por unidade), tipo (helicoidal ou concertina, simples ou dupla), diâmetro embalado (interno e externo na dupla), comprimento da farpa, nº de espiras, comprimento instalado e passo com tolerância, nº de pontos de ligação e seção. Fita de aço inoxidável ferrítico (A176 ou A240) ou austenítico (A666), ou aço galvanizado; núcleo de arame de mola austenítico ou galvanizado (A764). A nota 1 traz uma especificação-modelo: bobina concertina de 30 in, 24 grupos de quatro farpas por espira a cada 4 in, farpa ≥ 1.2 in, fita inox 430 dobrada a frio sobre núcleo de mola de 0.098 in, envolvimento ≥ 230°, espiras alternadas presas em cinco pontos, 51 espiras cobrindo 25 ± 1 ft.",
+   "valores": [
+    {"parametro": "Modelo — envolvimento mínimo da fita no núcleo", "valor": "230°", "item": "Nota 1", "cota": "esquemas/fita-farpada-concertina.svg#aba"},
+    {"parametro": "Modelo — espaçamento dos clipes na bobina estendida", "valor": "12 ± 2 in", "item": "Nota 1", "cota": "esquemas/fita-farpada-concertina.svg#espacamento-clipes"},
+    {"parametro": "Modelo — carga mínima de arrancamento do clipe", "valor": "200 lb", "item": "Nota 1"},
+    {"parametro": "Modelo — resistência do arame do núcleo", "valor": "≈ 140 ksi", "item": "Nota 1", "nota": "Erro da norma: a nota imprime \"140 psi\"; as Tabelas indicam 140 ksi (965 MPa)."}
+   ],
+   "figuras": ["esquemas/fita-farpada-concertina.svg"]
+  },
+  {
+   "titulo": "Fita reforçada (Tabela 1)",
+   "item": "Tabela 1",
+   "texto": "Fita inox 430 com núcleo de arame inox série 300 (140 ksi) ou galvanizado classe III. Helicoidal simples de 18 e 24 in; concertina simples de 18, 24, 30, 40 e 60 in; concertina dupla 24/30 in. A tabela dá, por item, grupos de farpas por espira, nº de espiras, passo, comprimento da bobina e pontos de ligação.",
+   "valores": [
+    {"parametro": "Raio máximo da ponta da farpa", "valor": "0.005 in", "item": "Tabela 1, nota 1", "cota": "esquemas/fita-farpada-concertina.svg#farpa"},
+    {"parametro": "Comprimento mínimo da farpa", "valor": "1.2 in", "item": "Tabela 1, nota 2", "cota": "esquemas/fita-farpada-concertina.svg#farpa"},
+    {"parametro": "Espaçamento máximo entre grupos de farpas", "valor": "4 in", "item": "Tabela 1, nota 3", "cota": "esquemas/fita-farpada-concertina.svg#espacamento-farpas"},
+    {"parametro": "Espessura da fita", "valor": "0.025 in", "item": "Tabela 1", "cota": "esquemas/fita-farpada-concertina.svg#espessura"},
+    {"parametro": "Diâmetro do arame do núcleo", "valor": "0.098 in", "item": "Tabela 1", "cota": "esquemas/fita-farpada-concertina.svg#nucleo"},
+    {"parametro": "Tolerância de diâmetro das bobinas", "valor": "± 2.0 in", "item": "Tabela 1, 7.1", "cota": "esquemas/fita-farpada-concertina.svg#diametro"},
+    {"parametro": "Grupos de farpas por espira (18 / 24 / 30 / 40 / 60 in)", "valor": "13 / 19 ± 1 / 24 ± 1 / 31 ± 1 / 45 ± 1", "item": "Tabela 1"},
+    {"parametro": "Helicoidal simples — espiras / passo / comprimento", "valor": "33 espiras; 12 ou 18 in; 33 ou 50 ft", "item": "Tabela 1", "cota": "esquemas/fita-farpada-concertina.svg#passo-espiras"},
+    {"parametro": "Concertina 18–24–30 in — espiras / comprimento", "valor": "31 ou 51 espiras; 20 ou 25 ft (3 pontos de ligação); 30 in também 81/101 espiras, 40/50 ft (5 pontos)", "item": "Tabela 1", "cota": "esquemas/fita-farpada-concertina.svg#comprimento", "nota": "Colunas da tabela intercaladas na extração — conferir."},
+    {"parametro": "Concertina 40 / 60 in — pontos de ligação", "valor": "5 ou 7 (40 in); 9 (60 in); 51 ou 81 espiras, 25 ou 40 ft", "item": "Tabela 1", "cota": "esquemas/fita-farpada-concertina.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/fita-farpada-concertina.svg"]
+  },
+  {
+   "titulo": "Fita não reforçada (Tabela 2), acabamento e certificação",
+   "item": "Tabela 2, 7 a 9",
+   "texto": "Fita inox série 300 sem arame de núcleo, com o passo fixado por cabos de aço inox 7×7: helicoidal dupla 24/30 (GPBTO tipo II, 66 ft, quatro cabos) e concertinas simples de 24, 30, 40 e 60 in com 101 espiras, passo de 12 in e 50 ft. Espiras sem dobras (salvo de projeto); cada bobina em comprimento contínuo bem amarrado para transporte; soldas na tira antes da conformação permitidas; superfície lisa, sem ferrugem, cavidades ou marcas de matriz. Certificado de conformidade com quantidade, tamanho e tipo, se pedido.",
+   "valores": [
+    {"parametro": "Emendas por bobina", "valor": "até 3 (sobreposição soldada ou grampo permanente)", "item": "8.1.1"},
+    {"parametro": "Não reforçada — passo entre espiras / comprimento", "valor": "12 in; 50 ft (101 espiras)", "item": "Tabela 2", "cota": "esquemas/fita-farpada-concertina.svg#passo-espiras"}
+   ],
+   "figuras": ["esquemas/fita-farpada-concertina.svg"]
+  }
+ ]
+}

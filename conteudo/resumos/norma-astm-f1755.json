@@ -1,0 +1,60 @@
+{
+ "id": "ASTM-F1755",
+ "titulo": "ASTM F1755 (96) — Medidores indicadores de barra de LED (bargraph) para uso a bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo, tipos e estilos",
+   "item": "1, 3, 4",
+   "texto": "Projeto, construção, desempenho e ensaio de medidores de estado sólido com barra de LEDs (e display digital opcional) para medições elétricas de bordo, em caixa retangular de quadro ou de borda (edgewise) para painel; pode servir a outras grandezas convertidas em sinal elétrico (posição, peso, concentração), com mostrador especial. Unidades métricas são as oficiais. Tipo retangular/quadro: escala angular; tipo de borda: escala linear, com marcação para montagem vertical ou horizontal. Estilo: barra simples ou dupla e display digital de 3, 3½, 4 ou 4½ dígitos ou nenhum. Definições: medidor de zero central (acende do centro para os dois lados conforme a polaridade) e de zero na ponta; valor de fundo de escala (com zero intermediário, soma dos dois extremos); divisão de escala; comprimento da escala = caminho dos LEDs de ponta a ponta.",
+   "valores": [
+    {"parametro": "Abertura da escala angular (tipo quadro)", "valor": "90° a 270°", "item": "4.2.1", "cota": "esquemas/medidor-bargraph-led.svg#angulo-escala"},
+    {"parametro": "Valor de cada divisão de escala", "valor": "1, 2 ou 5 unidades ou múltiplos/submúltiplos decimais", "item": "7.9.3"}
+   ],
+   "figuras": ["esquemas/medidor-bargraph-led.svg"]
+  },
+  {
+   "titulo": "Materiais e construção",
+   "item": "6, 7",
+   "texto": "Metais resistentes à corrosão; plásticos densos e uniformes; vidro de segurança na janela; juntas que não corroam o metal. Parte visível da caixa em preto semibrilho, sem níquel ou acabamento brilhante. Roscas FED-STD-H28 (preferir série grossa), com arruela de pressão sob as porcas. Caixa vedada; montagem frontal no painel, sem ferramenta especial, com ferragens fornecidas. Janela de acrílico (MMA), policarbonato (com tratamento antirrisco) ou vidro de segurança; antirreflexo e janela à prova de respingo opcionais; iluminação interna com no mínimo 2 lâmpadas. Mostrador com marcas brancas em fundo preto; numerais e letras conforme F1166.",
+   "valores": [
+    {"parametro": "Antirreflexo — refletância especular", "valor": "≤ 0,6 % para incidência de 0 a 15°; ≤ 1,0 % a 30°", "item": "7.5.1.1", "cota": "esquemas/medidor-bargraph-led.svg#angulo-reflexao"},
+    {"parametro": "Antirreflexo — perda de luz", "valor": "≤ 2,0 %", "item": "7.5.1.2"}
+   ],
+   "figuras": ["esquemas/medidor-bargraph-led.svg"]
+  },
+  {
+   "titulo": "Requisitos elétricos e de display",
+   "item": "8",
+   "texto": "Alimentação com proteção contra inversão de polaridade; entrada analógica ou digital; pontos de alarme opcionais ajustáveis pela frente, com contatos de relé tipo C e indicação do ponto na barra. LED de zero sempre aceso (indica ligado e referência de zero). Display digital em LED vermelho. Ajuste de zero e de span; controle de brilho opcional. Cores dos LEDs conforme F1166.",
+   "valores": [
+    {"parametro": "Tensões de alimentação", "valor": "5 ± 0,25 Vcc; 28 ± 1,0 Vcc; 115 ± 8,0 Vca", "item": "8.1.1"},
+    {"parametro": "Resistência de isolamento terminais–caixa", "valor": "≥ 2 MΩ", "item": "8.1.3", "nota": "Impresso \"2 MV\" (símbolo Ω trocado)."},
+    {"parametro": "Ajuste de span", "valor": "≥ ± 1,0 % do fundo de escala", "item": "8.3.2"},
+    {"parametro": "Exatidão da barra", "valor": "100 / (nº de LEDs − 1) % do fundo de escala", "item": "8.3.3.1", "nota": "Fórmula com símbolos trocados na cópia — conferir."},
+    {"parametro": "Exatidão do display digital", "valor": "≤ 1,0 % (3 e 3½ dígitos); ≤ 0,1 % (4 e 4½ dígitos)", "item": "8.3.3.2"},
+    {"parametro": "Tempo de resposta (degrau zero ↔ fundo de escala)", "valor": "≤ 2 s", "item": "8.3.4"},
+    {"parametro": "Intensidade axial mínima do segmento", "valor": "60 mcd", "item": "8.3.5.1"},
+    {"parametro": "Distância de medição da intensidade", "valor": "200 mm", "item": "8.3.5.1", "cota": "esquemas/medidor-bargraph-led.svg#distancia-medicao", "nota": "Erro da norma: equivalente impresso \"3.8 in\"; 200 mm ≈ 7,9 in."},
+    {"parametro": "Variação de intensidade entre segmentos", "valor": "≤ 2,4 : 1", "item": "8.3.5.2"},
+    {"parametro": "Comprimento de onda dominante — vermelho / verde / âmbar", "valor": "626 ± 2 nm / 574 ± 2 nm / 585 ± 2 nm", "item": "8.3.6"},
+    {"parametro": "Sobrecarga momentânea", "valor": "200 % do fundo de escala", "item": "8.3.7"},
+    {"parametro": "Temperatura de operação / armazenagem", "valor": "0 a +65 °C / −55 a +85 °C", "item": "8.4.1"}
+   ],
+   "figuras": ["esquemas/medidor-bargraph-led.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "9",
+   "texto": "Condições de referência e leitura em cerca de 6 pontos equidistantes, incluindo os extremos; zero reajustado ao fim de cada ensaio. Exatidão, sobrecarga, efeito da temperatura (patamares 0, 65 e 25 °C com calibração), vibração, névoa salina (B117) e ciclagem de temperatura-umidade.",
+   "valores": [
+    {"parametro": "Condições de referência", "valor": "23 ± 2 °C; aquecimento de 30 min", "item": "9.2.1, 9.2.7"},
+    {"parametro": "Sobrecarga momentânea / sustentada", "valor": "200 % por 2 min / +20 % por 8 h", "item": "9.6.6"},
+    {"parametro": "Efeito da temperatura", "valor": "0 ± 2 °C por ≥ 24 h; degraus de 10° a cada 30 min até 65 °C (≥ 4 h) e volta a 25 °C (≥ 4 h)", "item": "9.6.7"},
+    {"parametro": "Vibração", "valor": "amplitude 0,23 a 0,25 mm (excursão total 0,46 a 0,50 mm), 500 a 2 500 ciclos/min por 20 min", "item": "9.6.8"},
+    {"parametro": "Névoa salina", "valor": "48 h + 48 h de secagem", "item": "9.6.9"},
+    {"parametro": "Ciclagem temperatura-umidade", "valor": "secagem a 40–50 °C por ≥ 2 h; 5 ciclos de 24 h (≥ 16 h a 65 ± 5 °C e ≈ 8 h a 25 ± 5 °C); operação a 80 % do span a 50 ± 5 °C por 8 h", "item": "9.6.10"}
+   ],
+   "figuras": ["esquemas/medidor-bargraph-led.svg"]
+  }
+ ]
+}

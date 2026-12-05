@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-F1757",
+ "titulo": "ASTM F1757 (96) — Guia de protocolos de comunicação digital para sistemas computadorizados de bordo",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos de protocolo",
+   "item": "1, 5",
+   "texto": "Roteiro para implantar redes de comunicação em sistemas computadorizados de navios e instalações marítimas: relação entre protocolos de comunicação digital e a infraestrutura da rede, blocos básicos de topologia e de meios de transmissão, sistemas operacionais e ambientes; os protocolos são organizados pelas camadas do modelo OSI. Protocolos de fato (de mercado), de direito (de organismos de normalização) e proprietários (de empresas, com interoperabilidade limitada) — a abordagem de padrões abertos virou a regra e os proprietários tendem a desaparecer. O texto reflete a tecnologia de meados dos anos 1990.",
+   "valores": [],
+   "figuras": ["esquemas/rede-dados-navio-topologia.svg"]
+  },
+  {
+   "titulo": "Interligação de redes locais",
+   "item": "6, Tabelas 1 a 6",
+   "texto": "Uma rede local é definida pelo meio de transmissão, pela topologia e pelo protocolo de acesso ao meio. Topologias: estrela, anel e barramento/árvore; entre redes, espinha dorsal, hierárquica e malha. Cabos: coaxial grosso e fino, par trançado (EIA/TIA-568, fio 24 AWG, conectores RJ-45/RJ-11, categorias 1 a 5, sem ou com blindagem — UTP/STP — conforme o ambiente) e fibra óptica. Acesso ao meio: LAN IEEE 802.3/802.4/802.5 (CSMA/CD, token bus, token ring); rede local de alta velocidade FDDI ou IEEE 802.6/ATM; WAN X.25, frame relay, ATM. Roteadores e gateways interligam redes e devem suportar vários protocolos. Também descreve relação cliente/servidor ou ponto a ponto entre nós, sistemas operacionais de rede, DOS, MAC OS, UNIX, Windows e X Window.",
+   "valores": [
+    {"parametro": "Coaxial grosso (10BASE5) — cabo", "valor": "Ø 0,4 in, RG 50 Ω", "item": "6.4.1.1", "cota": "esquemas/rede-dados-navio-topologia.svg#diametro-cabo", "nota": "Impresso \"50-V\" (símbolo Ω trocado)."},
+    {"parametro": "Coaxial grosso (10BASE5) — segmento", "valor": "até 500 m; até 100 dispositivos", "item": "6.4.1.1", "cota": "esquemas/rede-dados-navio-topologia.svg#comprimento-segmento"},
+    {"parametro": "Coaxial fino (10BASE2) — cabo", "valor": "Ø 0,25 in, RG58A/U 50 Ω", "item": "6.4.1.2", "cota": "esquemas/rede-dados-navio-topologia.svg#diametro-cabo"},
+    {"parametro": "Coaxial fino (10BASE2) — segmento", "valor": "até 185 m; até 30 dispositivos", "item": "6.4.1.2", "cota": "esquemas/rede-dados-navio-topologia.svg#comprimento-segmento"},
+    {"parametro": "Coaxial fino — espaçamento das derivações (conector T BNC)", "valor": "múltiplos de 0,5 m", "item": "6.4.1.2", "cota": "esquemas/rede-dados-navio-topologia.svg#espacamento-derivacao"},
+    {"parametro": "Fibra monomodo / multimodo", "valor": "laser, 100 GHz (telefonia) / LED, 1–2 GHz (dados)", "item": "Tabela 1"},
+    {"parametro": "Banda de serviço — LAN / rede local de alta velocidade", "valor": "1 a 10 Mbps / 50 Mbps a 1 Gbps", "item": "6.5.1, 6.5.2"},
+    {"parametro": "FDDI", "valor": "100 Mbps em fibra ou par trançado, anel duplo contrarrotativo", "item": "10.1.3"},
+    {"parametro": "Token ring — lóbulos por tipo de cabo IBM", "valor": "Tipo 1: 100 ft (4 Mbps) / 500 ft (16 Mbps); Tipo 2: 500 ft / 164 ft; Tipo 3: 328 ft ou 100 m", "item": "Tabela 6", "cota": "esquemas/rede-dados-navio-topologia.svg#comprimento-enlace", "nota": "Valores como impressos — as distâncias do Tipo 1 e do Tipo 2 aparecem em ordem inversa, conferir."}
+   ],
+   "figuras": ["esquemas/rede-dados-navio-topologia.svg"]
+  },
+  {
+   "titulo": "Modelo OSI e protocolos",
+   "item": "7, 8, Tabela 7",
+   "texto": "O modelo OSI divide a comunicação em sete camadas: as três inferiores prestam serviço de interconexão e as quatro superiores o usam; a camada de transporte (4) é a fronteira entre a parte de rede e a de aplicação. Para cada camada o guia lista protocolos ISO/ITU-T (ex.: FTAM, terminal virtual, JTM, CMIP na aplicação; X.226 na apresentação; X.225 na sessão) e as suítes usuais (TCP/IP, SNA/APPN da IBM e outras).",
+   "valores": [],
+   "figuras": ["esquemas/rede-dados-navio-topologia.svg"]
+  }
+ ]
+}

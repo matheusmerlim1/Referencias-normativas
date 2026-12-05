@@ -1,0 +1,62 @@
+{
+ "id": "ASTM-F1197",
+ "titulo": "ASTM F1197 (89, reaprovada 1994) — Sistemas de comando de portas estanques de correr",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos de comando",
+   "item": "1, 3, 4, 5",
+   "texto": "Sistemas de comando das portas estanques de correr da F1196. Manual = o operador aplica esforço cíclico contínuo: mecânico (eixos, engrenagens) ou hidráulico (bomba manual, cilindro, tubos e válvulas). Motorizado = basta um esforço mínimo: elétrico (motor com cremalheira e pinhão), hidráulico (cilindro alimentado por bomba/acumulador) ou eletro-hidráulico. Estação de comando = local de onde a porta pode ser fechada; indicador remoto mostra aberta/fechada/intermediária. O pedido informa quantidade, tipo e classe da porta, sentido de abertura, tamanho, coluna d'água, tipo de comando, tensões do sistema e de comando, distância às estações remotas e requisitos do painel remoto.",
+   "valores": [],
+   "figuras": ["esquemas/porta-estanque-corredica.svg"]
+  },
+  {
+   "titulo": "Comandos manuais",
+   "item": "7",
+   "texto": "Toda porta tem operação manual local e remota. Bomba manual com manivela giratória ou alavanca alternativa; comandos manuais ficam parados quando a porta é movida por outro meio. Comando local abre e fecha pelos dois lados da antepara, à vista da porta, e funciona mesmo com rompimento de linha hidráulica distante da porta. Comando remoto manual acima do convés das anteparas só fecha (abrir remotamente é proibido), com indicador ligado mecanicamente à porta.",
+   "valores": [
+    {"parametro": "Esforço máximo no comando manual", "valor": "25 lb (11 kg); até 50 lb (23 kg) no aperto final por cunha", "item": "7.2"},
+    {"parametro": "Volante — diâmetro mínimo", "valor": "18 in (457 mm)", "item": "7.2.2", "cota": "esquemas/porta-estanque-corredica.svg#volante"},
+    {"parametro": "Comando local manual — distância máxima à porta", "valor": "10 ft (3 m), à vista da porta", "item": "7.4.2", "cota": "esquemas/porta-estanque-corredica.svg#distancia-comando"}
+   ],
+   "figuras": ["esquemas/porta-estanque-corredica.svg"]
+  },
+  {
+   "titulo": "Comandos motorizados e componentes",
+   "item": "8 a 10",
+   "texto": "Comando local motorizado posicionado para que quem atravessa a porta possa mantê-lo na posição \"abrir\"; alavancas movem-se no sentido do movimento da porta. Estação central no passadiço com chave de modo (\"controle local\" — cada porta operada localmente, sem fechar automaticamente; \"portas fechadas\" — fecha todas, permitindo abrir localmente e fechando de novo ao soltar o comando), diagrama com luz vermelha = totalmente aberta e verde = totalmente fechada, e botão de teste das lâmpadas. Elétrica pela IEEE 45; motores e circuitos abaixo do convés das anteparas submersíveis (NEMA 6); sinalizadores e equipamentos acima, estanques (NEMA 4). Hidráulica com fator de segurança mínimo 4:1 (vasos pela Seção VIII), tubos inox A312 ou SAE J524/J525.",
+   "valores": [
+    {"parametro": "Comando local motorizado — altura mínima sobre o convés", "valor": "48 in (122 cm)", "item": "8.1.1.2", "cota": "esquemas/porta-estanque-corredica.svg#altura-comando"},
+    {"parametro": "Componentes hidráulicos — fator de segurança mínimo", "valor": "4:1", "item": "10.1"},
+    {"parametro": "Fluido hidráulico — ponto de fulgor mínimo", "valor": "315 °F (≈ 157 °C)", "item": "10.5"}
+   ],
+   "figuras": ["esquemas/porta-estanque-corredica.svg"]
+  },
+  {
+   "titulo": "Requisitos de operação",
+   "item": "11",
+   "texto": "Comandos manuais e motorizados abrem e fecham a porta com o navio adernado e fecham contra uma coluna d'água. Rompimento de linha hidráulica longe da porta não pode impedir o fechamento local (manual ou motorizado) nem o remoto motorizado. Fechamento motorizado em velocidade aproximadamente uniforme. Classe 3: buzina ou sirene antes do movimento, soando até a porta fechar.",
+   "valores": [
+    {"parametro": "Banda contra a qual a porta deve abrir e fechar", "valor": "15°", "item": "11.1", "cota": "esquemas/porta-estanque-corredica.svg#banda"},
+    {"parametro": "Coluna d'água contra a qual o mecanismo deve fechar", "valor": "10 ft de água", "item": "11.1", "cota": "esquemas/porta-estanque-corredica.svg#coluna-agua"},
+    {"parametro": "Rompimento de linha que não pode impedir o fechamento", "valor": "a mais de 10 ft (3 m) da porta", "item": "7.4.3, 11.3", "cota": "esquemas/porta-estanque-corredica.svg#distancia-comando"},
+    {"parametro": "Tempo máximo de fechamento manual", "valor": "90 s", "item": "11.2"},
+    {"parametro": "Tempo de fechamento motorizado (início do movimento → fechada)", "valor": "20 s a 40 s", "item": "11.4"},
+    {"parametro": "Fechamento simultâneo de todas as portas", "valor": "≤ 60 s após acionar a chave de modo", "item": "11.4.1"},
+    {"parametro": "Aviso sonoro antes do movimento (classe 3)", "valor": "5 s a 10 s", "item": "11.5"}
+   ],
+   "figuras": ["esquemas/porta-estanque-corredica.svg"]
+  },
+  {
+   "titulo": "Ensaios e fontes de energia",
+   "item": "12, S3, S4",
+   "texto": "Protótipo de cada projeto montado na vertical em estrutura de fábrica, inclinável: comandos manuais fecham com banda; na classe 3, operadores elétricos e hidráulicos fecham com tensão reduzida; com banda oposta a porta não pode correr sozinha e, fechada, abre manualmente e por motor; o mecanismo fecha sob coluna d'água simulada. Fontes de energia (classe 3), uma entre: sistema central com duas fontes independentes (bomba capaz de fechar todas as portas simultaneamente) e acumuladores para toda a instalação; sistema hidráulico individual por porta com acumulador para três manobras (fechar-abrir-fechar); ou sistema individual elétrico equivalente. Após a instalação: fechar e abrir pelos comandos locais, fechar pelo remoto, conferir tempos e esforços, operar por cada estação motorizada e conferir o indicador mecânico.",
+   "valores": [
+    {"parametro": "Banda nos ensaios de protótipo", "valor": "15° para um lado e 15° para o oposto", "item": "12.1.1", "cota": "esquemas/porta-estanque-corredica.svg#banda"},
+    {"parametro": "Tensão reduzida no ensaio dos operadores (classe 3)", "valor": "87,5 % da tensão normal", "item": "12.1.1"},
+    {"parametro": "Sistema central — bomba fecha todas as portas em", "valor": "60 s", "item": "S3.1", "nota": "O texto diz \"não menos que 60 s\"; pelo 11.4.1 o sentido é de no máximo 60 s — redação ambígua da norma."},
+    {"parametro": "Acumulador do sistema individual — manobras", "valor": "3 (fechar-abrir-fechar)", "item": "S3.2"}
+   ],
+   "figuras": ["esquemas/porta-estanque-corredica.svg"]
+  }
+ ]
+}

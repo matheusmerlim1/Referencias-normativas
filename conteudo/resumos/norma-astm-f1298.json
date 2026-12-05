@@ -1,0 +1,55 @@
+{
+ "id": "ASTM-F1298",
+ "titulo": "ASTM F1298 (90, reaprovada 1995) — Juntas esféricas flexíveis de expansão para uso naval",
+ "secoes": [
+  {
+   "titulo": "Escopo, pedido e materiais",
+   "item": "1, 3, 4",
+   "texto": "Projeto, fabricação e ensaio de juntas esféricas (ball joints) que absorvem dilatação e contração térmica ou movimento mecânico de tubulações, em sistemas que operam acima de 0 °F. Pedido: modelo, materiais e vedações se diferentes, temperaturas mín./máx., pressão máxima, fluido interno e meio externo, classe ANSI e face/furação dos flanges ou schedule/espessura das pontas de solda, extremidades especiais, revestimento da esfera, relatório de qualificação e desenho de envelope. Partes pressurizadas de aço forjado ou fundido da Seção VIII Div. 1 ou B31.1; parafusos pela B31.1; esfera revestida pelo padrão do fabricante; sobre-espessura de corrosão pela UG-25; vedações e gaxetas compatíveis com pressão, temperatura, fluido e ambiente. Soldagem pela B31.1 e Seção IX; brasagem e solda branda proibidas.",
+   "valores": [
+    {"parametro": "Temperatura mínima de serviço", "valor": "acima de 0 °F (≈ −18 °C)", "item": "1.1", "nota": "Erro da norma: o equivalente impresso é \"(18 °C)\"; 0 °F ≈ −18 °C."},
+    {"parametro": "Anel retentor de ferro nodular A395 — limite", "valor": "≤ 350 psig (2,41 N/mm²) e ≤ 450 °F (232 °C)", "item": "4.1"}
+   ],
+   "figuras": ["esquemas/junta-esferica-flexivel.svg"]
+  },
+  {
+   "titulo": "Projeto e classificação",
+   "item": "5",
+   "texto": "Projeto pela B31.1; contenção de vazamento (gaxeta) pelo padrão do fabricante, qualificada no ensaio de protótipo. PMTA e temperatura pelo ensaio de prova da UG-101 (sem precisar romper; peça ensaiada não é vendida) ou por cálculo da Seção VIII Div. 1. Parafusos ou porca retentora apertados no torque correto. Soldas pela Seção VIII e F722, penetração total salvo filetes; com radiografia, conexões de topo classe I (cilindros de gaxeta e drenos podem ser de filete ou encaixe).",
+   "valores": [
+    {"parametro": "Conexão roscada — NPS 3/4 in (19 mm) e menores", "valor": "≤ 1 500 psig (10,3 N/mm²)", "item": "5.6", "cota": "esquemas/junta-esferica-flexivel.svg#diametro"},
+    {"parametro": "Conexão roscada — NPS 1 in (25 mm) e menores", "valor": "≤ 1 200 psig (8,27 N/mm²)", "item": "5.6", "cota": "esquemas/junta-esferica-flexivel.svg#diametro"},
+    {"parametro": "Conexão roscada — NPS 2 in (50 mm) e menores", "valor": "≤ 600 psig (4,14 N/mm²)", "item": "5.6", "cota": "esquemas/junta-esferica-flexivel.svg#diametro"},
+    {"parametro": "Conexão roscada — NPS 3 in (76 mm) e menores", "valor": "≤ 400 psig (2,76 N/mm²)", "item": "5.6", "cota": "esquemas/junta-esferica-flexivel.svg#diametro"},
+    {"parametro": "Rosca proibida em sistemas com radiografia", "valor": "acima de NPS 2 in (50 mm)", "item": "5.7", "cota": "esquemas/junta-esferica-flexivel.svg#diametro"}
+   ],
+   "figuras": ["esquemas/junta-esferica-flexivel.svg"]
+  },
+  {
+   "titulo": "Ensaios de qualificação e de produção",
+   "item": "7",
+   "texto": "Qualificação (uma junta de cada projeto, sem vazamento): ciclos de flexão na PMTA e temperatura máxima, cada ciclo indo do ângulo máximo de um lado, passando pelo zero, ao máximo do outro e voltando; juntas acima de 200 °F também fazem ciclos térmicos com vapor saturado (atmosférica → PMTA → atmosférica, aquecendo até a temperatura de saturação e esfriando ao ambiente). Produção: hidrostático de cada junta (partes podem ser ensaiadas separadamente se um protótipo montado foi ensaiado), sem ar no sistema e sem vazamento visível. Limpeza interna e externa e preservação pelo padrão do fabricante.",
+   "valores": [
+    {"parametro": "Ciclos de flexão", "valor": "8 000 ciclos no ângulo nominal, ≤ 4 ciclos/min; depois PMTA mantida ≥ 1/2 h", "item": "7.1.1.1", "cota": "esquemas/junta-esferica-flexivel.svg#angulo"},
+    {"parametro": "Ciclos térmicos (juntas acima de 200 °F)", "valor": "100 ciclos de vapor saturado; ao final PMTA por 1/2 h", "item": "7.1.1.2"},
+    {"parametro": "Hidrostático de produção", "valor": "1,5 × PMTA a 100 °F (38 °C); fluido ≤ 40 SSU a 125 °F (52 °C)", "item": "7.2.1"},
+    {"parametro": "Duração do hidrostático", "valor": "15 s (< NPS 2 in, 50 mm); 1 min (NPS 2 1/2 a 8 in, 63,5 a 203 mm); 3 min (maiores)", "item": "7.2.1", "cota": "esquemas/junta-esferica-flexivel.svg#diametro"},
+    {"parametro": "Ensaio a ar alternativo (NPS 2 in e menores, não flangeadas)", "valor": "menor de 1,2 × PMTA ou 80 psig; mín. 15 s", "item": "7.2.2", "cota": "esquemas/junta-esferica-flexivel.svg#diametro", "nota": "Erro da norma: equivalente impresso \"0,55 N/m²\" (correto 0,55 N/mm²)."}
+   ],
+   "figuras": ["esquemas/junta-esferica-flexivel.svg"]
+  },
+  {
+   "titulo": "Inspeção — radiografia das conexões soldadas",
+   "item": "8",
+   "texto": "Toda junta acabada é examinada visual e dimensionalmente; soldas com exame visual pela B31.1. Radiografia 100 % das conexões soldadas de entrada/saída com diâmetro nominal ou parede acima do limite, nos serviços abaixo.",
+   "valores": [
+    {"parametro": "Conexões que exigem radiografia 100 %", "valor": "Ø nominal ≥ 4 in ou parede nominal > 0.375 in", "item": "8.2.2", "cota": "esquemas/junta-esferica-flexivel.svg#parede"},
+    {"parametro": "Óleo combustível", "valor": "> 150 psig (1 N/mm²) ou > 150 °F (65 °C)", "item": "8.2.2"},
+    {"parametro": "Vapor", "valor": "> 150 psig (1 N/mm²) ou > 650 °F (343 °C)", "item": "8.2.2"},
+    {"parametro": "Carga inflamável", "valor": "> 225 psig (1,55 N/mm²) ou > 150 °F (65 °C)", "item": "8.2.2"},
+    {"parametro": "Água", "valor": "> 225 psig (1,55 N/mm²) ou > 350 °F", "item": "8.2.2", "nota": "Erro da norma: equivalente impresso \"(194 °C)\"; 350 °F ≈ 177 °C."}
+   ],
+   "figuras": ["esquemas/junta-esferica-flexivel.svg"]
+  }
+ ]
+}

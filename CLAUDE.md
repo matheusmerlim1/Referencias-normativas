@@ -347,8 +347,11 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    T7d FEITO (45, 695 valores, 397 com cota, +8 SVG) → materiais 186/186.
    T8a FEITO (40, 670 valores, 240 com cota, +7 SVG).
    T8b FEITO (40, 651 valores, 412 com cota, +26 SVG).
-   >>> RETOMAR: T8c (40 restantes de astm-geral), depois geral 120,
-   1 agente por vez. Depois: ASME restante (~95), ASTM (~880) — mesmo pipeline
+   T8c FEITO (40, 474 valores, 204 com cota, +22 SVG) → ASTM COMPLETA 657/657 (04–05/dez). 2147 resumos, 833 SVG.
+   >>> RETOMAR: triagem do RESTO do acervo T: (catálogo ainda lista 1370 não importados, mas muitos são cópias/edições
+   superadas/equivalentes já cobertas: Petrobras 230, ASTM 200 = SA/cópias, SSPC 65, ASME 58 = EXCLUIDOS). Novos de fato:
+   ABNT ~171 (conferir contra bloco A), specs de cliente SBM 66/Gran 65/MODEC 59/Equinor 32, CNEM 23, OHSAS 14, AISC 10,
+   ISO 12, ABS 11, API 10, livros 58, catálogos de fabricante. Mesmo pipeline
    (docs_<bloco>.py → normas.json → gerar_docs → separar_normas → info_normas → extrair_textos → indexar_textos → build),
    depois resumos por lote, 1 agente por vez.
    Commit + push ao fim de cada lote (só caminhos próprios).

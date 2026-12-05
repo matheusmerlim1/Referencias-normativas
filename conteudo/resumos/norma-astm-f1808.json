@@ -1,0 +1,35 @@
+{
+ "id": "ASTM-F1808",
+ "titulo": "ASTM F1808 (97a) — Guia de controle de peso de navios de superfície",
+ "secoes": [
+  {
+   "titulo": "Escopo e finalidade",
+   "item": "1, 4, 5",
+   "texto": "Requisitos técnicos recomendados de controle de peso para navios de superfície: tipos de estimativa de peso, relatórios, procedimentos e uma classificação de pesos padronizada (casco, acessórios/outfit e máquinas — grupos da classificação de pesos de navios mercantes da MARAD). Serve a projetos em polegada-libra ou SI, desde que um único sistema seja usado em toda a documentação. É preciso conhecer o peso e sua posição antes de construir para garantir estabilidade positiva: determinar peso e momentos de todos os componentes e o efeito no peso, centro de gravidade, banda e trim, refinando com desenhos e pesagem real na construção.",
+   "valores": [],
+   "figuras": ["esquemas/navio-peso-centro-gravidade.svg"]
+  },
+  {
+   "titulo": "Procedimento contratual (navios comerciais)",
+   "item": "6",
+   "texto": "Após a assinatura, o estaleiro apresenta estimativa independente de peso e centro de gravidade, e armador e estaleiro acordam o navio leve o quanto antes. Alterações de projeto que afetem peso ou centros só começam depois que o estaleiro estima o efeito e obtém aprovação; periodicamente envia a lista de alterações aprovadas e seu efeito acumulado sobre o navio leve acordado.",
+   "valores": [
+    {"parametro": "Prazo para a estimativa independente", "valor": "30, 45, 60 ou 90 dias corridos após a adjudicação (definido pelo armador)", "item": "6.1"},
+    {"parametro": "Alteração desprezível (sem aprovação escrita de peso)", "valor": "efeito total num grupo < 0,01; 0,02; 0,03 ou 0,04 % do peso do navio leve (percentual especificado)", "item": "6.3"}
+   ],
+   "figuras": ["esquemas/navio-peso-centro-gravidade.svg"]
+  },
+  {
+   "titulo": "Requisitos suplementares — Marinha dos EUA",
+   "item": "S1 a S4, Anexo A1",
+   "texto": "Aplicam-se só quando o contrato pede. Definições (estimativa de base, peso calculado, condições de carga, percentual de conclusão = peso atual menos o estimado sobre o peso atual etc.). Estimativas e relatórios com condições de navio leve, plena carga e de responsabilidade do contratado; margens de aquisição ajustadas ao longo do projeto para manter a base constante; navio leve do relatório final ajustado à prova de inclinação. Fase de pré-detalhamento (estimativas de base, intermediárias e final; estudos de troca peso × momento; distribuição de pesos; momentos de inércia) e fase de detalhamento e construção (estimativa aceita, de base alocada, relatórios trimestrais e final, material fornecido pelo governo, relatório do navio aceito comparando deslocamento, KG, trim e banda). Arquivos de dados em formato padronizado (Anexo A1).",
+   "valores": [
+    {"parametro": "Sinal do braço vertical", "valor": "− abaixo da linha de base; + ou em branco acima", "item": "S3.1.6", "cota": "esquemas/navio-peso-centro-gravidade.svg#braco-vertical"},
+    {"parametro": "Sinal do braço longitudinal", "valor": "F ou − a vante do plano de referência; A, + ou em branco a ré", "item": "S3.1.6", "cota": "esquemas/navio-peso-centro-gravidade.svg#braco-longitudinal"},
+    {"parametro": "Sinal do braço transversal", "valor": "P, + ou em branco a bombordo; S ou − a boreste", "item": "S3.1.6", "cota": "esquemas/navio-peso-centro-gravidade.svg#braco-transversal"},
+    {"parametro": "Combustível e óleo lubrificante na condição de capacidade máxima (condição E)", "valor": "≤ 95 % da capacidade do tanque; tanques compensados = 95 % combustível + 5 % água salgada", "item": "S2.9"}
+   ],
+   "figuras": ["esquemas/navio-peso-centro-gravidade.svg"]
+  }
+ ]
+}

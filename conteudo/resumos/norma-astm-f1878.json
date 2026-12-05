@@ -1,0 +1,34 @@
+{
+ "id": "ASTM-F1878",
+ "titulo": "ASTM F1878 (98) — Guia de avaliação e seleção de embarcações de escolta",
+ "secoes": [
+  {
+   "titulo": "Escopo, propulsão e modos de reboque",
+   "item": "1, 3, 4",
+   "texto": "Avaliação e seleção de rebocadores de escolta para navios em águas restritas: a escolta deve manter um navio que perdeu propulsão ou governo dentro dos limites navegáveis da via. Serve a análises por desempenho (necessidade de controle do navio, capacidade das escoltas, limites e obstáculos da via, vento e mar, tempos de reação) e para montar o plano de escolta e escolher equipamentos. Propulsão convencional (empuxo fixo proa-popa) ou omnidirecional (empuxo orientável em todo o giro — Z-drive azimutal, cicloidal de eixo vertical). Modo direto: a força no cabo vem do empuxo do rebocador, só a componente alinhada ao cabo atua. Modo indireto: o rebocador é arrastado pelo navio e gira quase de través ao cabo, gerando força pelo arrasto do casco — exige estabilidade suficiente para não emborcar (tripping). Funções avaliadas: rebocar, parar, girar e manter rumo do navio dentro de parâmetros especificados (por autoridade, grupo de estudo ou operador).",
+   "valores": [
+    {"parametro": "Propulsão omnidirecional — orientação do empuxo", "valor": "360° em torno do casco", "item": "3.3.2", "cota": "esquemas/rebocador-escolta-modos.svg#azimute"},
+    {"parametro": "Modo indireto — posição do rebocador", "valor": "aproximadamente de través em relação ao cabo de reboque", "item": "3.4.2", "cota": "esquemas/rebocador-escolta-modos.svg#angulo-cabo"}
+   ],
+   "figuras": ["esquemas/rebocador-escolta-modos.svg"]
+  },
+  {
+   "titulo": "Dados de entrada e medidas de desempenho",
+   "item": "5, 6, 7",
+   "texto": "Formulários de dados do navio (incluindo o pôster de passadiço), das escoltas e da via: rotas e zonas de escolta, restrições de navegação, condições ambientais e perigos particulares. Medidas operacionais específicas do navio, da via e da estação, demonstradas por simulação, ensaios em modelo ou em escala real: modos de falha (só leme, leme + propulsão, grau de falha), atrasos (reconhecer a falha a bordo, avisar, deslocar a escolta até o navio, passar o cabo e tensioná-lo), situações adversas (tempestade, escuridão, visibilidade, gelo no convés, comunicação difícil). Estabilidade dinâmica da escolta sob os esforços do cabo além da análise estática. Modelos de simulação do navio e da escolta, com redução de capacidade pelo estado da embarcação; matrizes de simulação, estudos paramétricos e comparação demanda × capacidade.",
+   "valores": [
+    {"parametro": "Avanço e afastamento sem propulsão", "valor": "da ordem de parar máquina com leme a meio, na velocidade de trânsito, até 1 nó — águas calmas, profundas, sem trim", "item": "5.3.2.1", "cota": "esquemas/rebocador-escolta-modos.svg#avanco"},
+    {"parametro": "Avanço e afastamento em parada de emergência", "valor": "toda força a ré, leme travado a bombordo e a boreste, da velocidade de trânsito até 1 nó", "item": "5.3.2.2", "cota": "esquemas/rebocador-escolta-modos.svg#afastamento"},
+    {"parametro": "Restrições de navegação da via", "valor": "largura e profundidade disponíveis, obstáculos fixos e zonas de escolta definem o espaço para controlar o navio", "item": "5.5.2, 6.3.8", "cota": "esquemas/rebocador-escolta-modos.svg#limite-canal"}
+   ],
+   "figuras": ["esquemas/rebocador-escolta-modos.svg"]
+  },
+  {
+   "titulo": "Equipamentos e plano de escolta",
+   "item": "6.6, 8",
+   "texto": "Guincho de reboque com fundação, tambor e estruturas para as máximas cargas dinâmicas e estáticas com fatores de segurança, desempenho compatível com a operação. O cabo de reboque é o elo fraco do sistema — deve romper antes de qualquer componente do rebocador; se a resistência do ponto de reboque do navio for duvidosa, restringir a operação. Conectores, ferros e amarras adequados. Defensas em todo o rebocador, com geometria que não exceda o limite estrutural do costado ou popa do navio sob o tiro estático máximo. Plano de escolta: informações e premissas, equipamentos e posicionamento, escolha das escoltas, velocidade por trecho (conforme 33 CFR 168, função do tempo e da capacidade das escoltas, indicada no plano), alternativas e reunião prévia.",
+   "valores": [],
+   "figuras": ["esquemas/rebocador-escolta-modos.svg"]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "ASTM-F1503",
+ "titulo": "ASTM F1503 (95) — Estudo de potencial de máquina/processo",
+ "secoes": [
+  {
+   "titulo": "Objetivo e responsabilidades",
+   "item": "1, 3, 4, 5",
+   "texto": "Método para estabelecer o potencial (capacidade) de processos novos ou existentes por controle estatístico de processo, dando confiança de que a máquina atende às especificações de engenharia. Pp = índice de variabilidade frente à tolerância; Ppk = considera também a posição da média em relação ao nominal; especificação bilateral = com limites superior e inferior. Em compra de equipamento, a engenharia de fabricação do comprador responde pelo estudo, com apoio da qualidade. Processo aceito só condicionalmente exige plano de melhoria/controle de produto com ações, responsáveis e prazos. O resultado é um \"melhor caso\" (fornecedor, condições controladas) — prever variações extras na fábrica do comprador. Ver também ASME FAP-1 e F1469 (repetitividade e reprodutibilidade).",
+   "valores": [
+    {"parametro": "Pp mínimo para aceitar processo novo em produção", "valor": "1,67", "item": "4.3"}
+   ],
+   "figuras": ["esquemas/capacidade-processo-carta-controle.svg"]
+  },
+  {
+   "titulo": "Material e procedimento",
+   "item": "6, 7, Tabela 1",
+   "texto": "Material (tarugos, barras, arame, peças) escolhido ao acaso, com variabilidade igual à da produção; pré-seleção proibida. Escolher o produto que dê o resultado mais conservador; se a relação produto × potencial for desconhecida, fazer dois ou mais estudos com produtos diferentes. Operar até o processo estabilizar e terminar os ajustes; usar carta X̄–R com subgrupos de 2 a 5 (ou carta de valores individuais e amplitude móvel quando não der para medir subgrupos), com frequência de amostragem que capture todas as fontes de variação. Calcular R̄ e X̄̄ e os limites de controle para cada característica. Se houve descontrole, o estudo não vale: achar e eliminar a causa e repetir — exceto se só até dois subgrupos na carta R e um ponto na carta X̄ saíram, com causa corrigida (recalcular excluindo-os), ou se o descontrole é inerente, conhecido, repetível e previsível (desgaste de ferramenta ou rebolo).",
+   "valores": [
+    {"parametro": "Tamanho do subgrupo na carta X̄–R", "valor": "n = 2 a 5", "item": "7.2.1"},
+    {"parametro": "Número mínimo de subgrupos", "valor": "25", "item": "7.2.1.2, 7.2.2.1"}
+   ],
+   "figuras": ["esquemas/capacidade-processo-carta-controle.svg"]
+  },
+  {
+   "titulo": "Cálculo e critério de aceitação",
+   "item": "8, 9, Tabela 2",
+   "texto": "Desvio-padrão estimado σ̂ = R̄/d2; Pp = tolerância total ÷ 6σ̂; Ppk = menor entre (LSE − X̄)/3σ̂ e (X̄ − LIE)/3σ̂. Pp e Ppk coincidem com a média centrada no nominal; Ppk cai quando a média se afasta.",
+   "valores": [
+    {"parametro": "Constante d2 (n = 2 … 10)", "valor": "1,13; 1,69; 2,06; 2,33; 2,53; 2,70; 2,85; 2,97; 3,08", "item": "Tabela 2"},
+    {"parametro": "Aceitar", "valor": "Ppk ≥ 1,67 (capaz, mantido sob CEP)", "item": "9.2.1"},
+    {"parametro": "Aceitação condicional", "valor": "Ppk de 1,33 a 1,67 (média o mais perto possível do nominal; triagem 100 % eventual)", "item": "9.2.2"},
+    {"parametro": "Rejeitar", "valor": "Ppk < 1,33 (triagem 100 % pelo operador)", "item": "9.2.3"}
+   ],
+   "figuras": ["esquemas/capacidade-processo-carta-controle.svg"]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "ASTM-F1139",
+ "titulo": "ASTM F1139 (88, reaprovada 1998) — Purgadores de vapor e drenos",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 3",
+   "texto": "Requisitos mínimos de projeto, fabricação, classificação de pressão, marcação e ensaio de purgadores de vapor e drenos. Purgador = válvula autônoma que descarrega o condensado e fica estanque ao vapor vivo (a maioria também deixa passar gases não condensáveis); dreno = dispositivo sem peças móveis que descarrega a vazão fixa ou ajustável. Siglas usadas: PMA/TMA (pressão/temperatura máximas admissíveis do corpo), PMO (pressão máxima de operação, limitada pelo mecanismo interno), PMOB (contrapressão máxima de operação), DPMX/DPMN (diferencial máximo/mínimo), QH/QC (capacidade de condensado quente/frio, em lb/h ou kg/h). Unidades em polegada-libra são as normativas. Derivada das normas FCI 69-1 e 85-1.",
+   "valores": [],
+   "figuras": ["esquemas/purgador-vapor-estacao.svg"]
+  },
+  {
+   "titulo": "Pedido, materiais e fabricação",
+   "item": "4, 5",
+   "texto": "O pedido informa: características de desempenho e se exige certificado, diâmetro nominal, PMO, capacidade (QC ou QH), tipo de conexão (rosca, encaixe para solda, flange), materiais externos e internos, tipo do purgador, pressão máxima de ensaio, PMA, diferenciais de pressão e se o comprador quer presenciar os ensaios de produção. Corpo e partes que retêm pressão seguem materiais da ASME B31.1 ou da Seção VIII Div. 1; tensões admissíveis de materiais não tabelados pelo procedimento da Seção VIII (Subseção C e Apêndice P). Extremidades conforme ASME B16.1/3/4/5/11/15/18/22/24/34 ou MSS SP-51 valem dentro das faixas P–T dessas normas, desde que o corpo atenda. Solda, soldadores e END pela Seção VIII Div. 1 e Seção IX.",
+   "valores": [],
+   "figuras": ["esquemas/purgador-vapor-estacao.svg"]
+  },
+  {
+   "titulo": "Classificação de pressão (PMA/TMA)",
+   "item": "6.1, 8.1",
+   "texto": "PMA e TMA são estabelecidos por pelo menos um destes caminhos: ensaio de prova da UG-101 da Seção VIII (no ensaio de ruptura não é preciso romper a peça — usa-se a maior pressão atingida), cálculo pela Seção VIII Div. 1, ensaio hidrostático de prova de amostra representativa da produção ou experiência comprovada em serviço semelhante. No ensaio de prova, PMA = pressão de prova × fator de qualidade × (resistência mínima especificada ÷ média dos corpos de prova) × (tensão na temperatura de projeto ÷ tensão na temperatura de ensaio), dividido por 5. Vazamento pela junta não reprova, a menos que venha de ruptura de parte pressurizada. Peças submetidas a ensaio de prova não podem ser vendidas.",
+   "valores": [
+    {"parametro": "Fator de qualidade de fundição f", "valor": "1,0 (forjado/laminado); 0,8 (fundido)", "item": "8.1.2"},
+    {"parametro": "Temperatura máxima da água no ensaio hidrostático", "valor": "125 °F (50 °C)", "item": "8.1.4, 8.2.1"}
+   ],
+   "figuras": ["esquemas/purgador-vapor-estacao.svg"]
+  },
+  {
+   "titulo": "Ensaios de produção",
+   "item": "6.2, 8.2 a 8.5",
+   "texto": "Todo purgador/dreno passa por um ensaio de corpo — hidrostático, a vapor ou a ar. Amostras são inspecionadas visual e dimensionalmente e conferidas quanto à marcação; amostras de purgador (exceto os de labirinto/orifício) recebem a verificação operacional com vapor: fecha com vapor, abre quando chega condensado e volta a fechar. Nos ensaios a vapor ou a ar, o fabricante deve poder certificar que um protótipo de cada lote fez o ensaio hidrostático. Não pode haver vazamento visível pela parede nem dano estrutural.",
+   "valores": [
+    {"parametro": "Ensaio hidrostático de corpo — pressão", "valor": "1,5 × PMA, a 68 °F (20 °C)", "item": "8.2"},
+    {"parametro": "Ensaio hidrostático — duração mínima", "valor": "NPS 1/8 a 2: 15 s; NPS 2 1/2 a 8: 1 min; NPS 10 e maiores: 3 min", "item": "8.2.2"},
+    {"parametro": "Ensaio de corpo a vapor (só até NPS 2)", "valor": "vapor saturado na PMO, sem passar de 250 psig (1 820 kPa); mín. 15 s", "item": "8.3"},
+    {"parametro": "Ensaio de corpo a ar (só até NPS 2)", "valor": "ar ambiente a 80 psi (551 kPa); mín. 15 s", "item": "8.4"}
+   ],
+   "figuras": ["esquemas/purgador-vapor-estacao.svg"]
+  },
+  {
+   "titulo": "Características de desempenho",
+   "item": "7, 8.6",
+   "texto": "Quando o fabricante declara desempenho, ensaia amostra representativa: pressão mínima de operação (reduzindo a pressão até deixar de abrir/fechar corretamente), PMO (aumentando até a PMO, sempre funcionando), contrapressão máxima (elevando a pressão num vaso ligado à saída com entrada fixa), capacidade de ventar ar (vazão de ar na pressão mínima e máxima, registrando a temperatura de entrada), temperatura de operação (condensado saturado esfriando lentamente até o purgador abrir o suficiente para a capacidade especificada), capacidade de condensado (QH/QC em várias pressões e temperaturas) e perda de vapor vivo. Certificado a pedido.",
+   "valores": [],
+   "figuras": ["esquemas/purgador-vapor-estacao.svg"]
+  },
+  {
+   "titulo": "Marcação e qualidade",
+   "item": "9, 10",
+   "texto": "Marcação permanente mínima: fabricante, PMO ou DPMX, PMA, sentido do fluxo (seta ou \"inlet/outlet\") e designação ASTM. Se o tamanho não permitir, usar plaqueta presa ao corpo, nunca escondida pela fixação. Pode repetir itens e acrescentar códigos de catálogo sem gerar confusão; extremidades normalizadas podem seguir a MSS SP-25. Não vender com a designação peça que não atenda à norma.",
+   "valores": [],
+   "figuras": ["esquemas/purgador-vapor-estacao.svg"]
+  }
+ ]
+}
