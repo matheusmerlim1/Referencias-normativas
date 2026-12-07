@@ -255,7 +255,10 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    LOTE 11 (07/dez): asme-ii-arame-diametro (97 resumos, 144 cotas) trocado e APAGADO → barra-produtos-asme-ii (34),
    arame-vareta-solda-nua (15), arame-revestido-metalico (13), arame-trefilado-fio-maquina (13), eletrodo-revestido-smaw (8),
    arame-tubular-fcaw, tig-eletrodo-tungstenio-inserto, brasagem-junta-metal-adicao; molas/protensão → arame-mola-ensaios.
-   Próximo: seguir trocando genéricos (ensaio-tracao-corpo-prova 95, asme-ii-chapa-folha-tira 72, asme-ii-fundido 60).
+   LOTE 12 (07/dez): ensaio-tracao-corpo-prova (95 resumos, 115 cotas) trocado e APAGADO → tracao-cp-redondo-usinado (39),
+   tracao-cp-retangular-chapa (22), tracao-alongamento-ruptura (13), tracao-barra-arame-inteira (12), tracao-cp-tubo (7),
+   fundido-barra-ici-tracao, fixador-cp-usinado-tracao, maquina-ensaio-tracao, tracao-cp-plastico-halter.
+   Próximo: seguir trocando genéricos (asme-ii-chapa-folha-tira 72, asme-ii-fundido 60, asme-ii-chapa-vaso 60, asme-ii-forjado 38).
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
