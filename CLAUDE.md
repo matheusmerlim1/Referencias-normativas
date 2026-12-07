@@ -371,6 +371,10 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    completar/ dessas normas em conteudo/completar_local/; catálogo do acervo dividido: catalogo.json (público) × catalogo_local.json
    (specs de cliente + PDFs importados como norma local; `python -P ferramentas/catalogar.py --separar` refaz a divisão — rodar
    depois de importar norma local). O histórico do git ainda contém o que foi publicado antes. Livros/catálogos: sem decisão.
+   BLOCO C IMPORTADO (07/dez, só local): 168 specs de cliente em ferramentas/local/docs_cliente_*.py (7 fichas-fonte: Petrobras
+   tubulação 30 + projeto 34, SBM 35, MODEC 25, Equinor 24, Gran 20); normas_local.json = 170 (com as 2 Equinor); 18 com OCR;
+   PDFs reunidos em referencias/cliente/; 296 páginas de desenho inteiras (ferramentas/local/completar_cliente.json). Folhas de classe
+   de tubulação sem legenda "Table" ficaram com 0–1 recorte (conteúdo no texto completo). FALTA: resumos LOCAIS (conteudo/resumos_local/).
    (antigo) >>> RETOMAR: triagem do RESTO do acervo T: (catálogo ainda lista 1370 não importados, mas muitos são cópias/edições
    superadas/equivalentes já cobertas: Petrobras 230, ASTM 200 = SA/cópias, SSPC 65, ASME 58 = EXCLUIDOS). Novos de fato:
    ABNT ~171 (conferir contra bloco A), specs de cliente SBM 66/Gran 65/MODEC 59/Equinor 32, CNEM 23, OHSAS 14, AISC 10,
