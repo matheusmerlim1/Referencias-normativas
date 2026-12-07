@@ -8,9 +8,9 @@
    "texto": "Fundidos de ligas Fe-Ni-Cr e de níquel com fusão restrita, ensaio de soldabilidade por corrida e END obrigatórios; o comprador escolhe o grau conforme o serviço. Requisitos gerais da A703. Fusão em forno a arco ou indução seguida de refino AOD/VOD, ou indução de lingote refinado (até 5 % de adições para ajuste e desoxidação). Retorno (canais, massalotes, sucata, cavacos) é proibido. Diferenças em relação às A351/A494/A743/A744: S ≤ 0,015 % e classes de liga restritas (Anexo A1).",
    "valores": [
     {"parametro": "Adições sobre lingote refinado", "valor": "≤ 5 %", "item": "6.1.2.1"},
-    {"parametro": "Tolerâncias dimensionais", "valor": "no desenho da peça", "item": "5.1.3", "cota": "esquemas/asme-ii-fundido.svg#dimensao"}
+    {"parametro": "Tolerâncias dimensionais", "valor": "no desenho da peça", "item": "5.1.3", "cota": "esquemas/fundido-forjado-tolerancia-marcacao.svg#dimensao"}
    ],
-   "figuras": ["esquemas/asme-ii-fundido.svg"]
+   "figuras": ["esquemas/fundido-forjado-tolerancia-marcacao.svg"]
   },
   {
    "titulo": "Grau CW-2M: composição, tração e tratamento",
@@ -21,10 +21,10 @@
     {"parametro": "Cr / Mo / Fe máx. / W máx. / Ni", "valor": "15,0–17,5 / 15,0–17,5 / 2,00 / 1,00 % / restante", "item": "Tabela 1"},
     {"parametro": "Tração / escoamento 0,2 %", "valor": "≥ 72 000 psi (495 MPa) / ≥ 40 000 psi (275 MPa)", "item": "Tabela 3"},
     {"parametro": "Alongamento mín. em 2 in (50 mm)", "valor": "20,0 %", "item": "Tabela 3", "cota": "esquemas/tracao-cp-redondo-usinado.svg#Lo"},
-    {"parametro": "Solubilização", "valor": "2250 ± 25 °F (1232 ± 14 °C), ≥ 1 h por in (25 mm) de espessura, têmpera em água", "item": "Tabela 4", "cota": "esquemas/asme-ii-fundido.svg#dimensao"},
+    {"parametro": "Solubilização", "valor": "2250 ± 25 °F (1232 ± 14 °C), ≥ 1 h por in (25 mm) de espessura, têmpera em água", "item": "Tabela 4", "cota": "esquemas/fundido-corpo-pressao-parede.svg#secao"},
     {"parametro": "Interpasse máx. sem TTPS (reparo menor)", "valor": "250 °F (121 °C)", "item": "12.2"}
    ],
-   "figuras": ["esquemas/asme-ii-fundido.svg", "esquemas/tracao-cp-redondo-usinado.svg"]
+   "figuras": ["esquemas/fundido-corpo-pressao-parede.svg", "esquemas/tracao-cp-redondo-usinado.svg"]
   },
   {
    "titulo": "Ensaio de soldabilidade",
@@ -42,12 +42,12 @@
    "item": "10, 11, 13, Tabelas 2 e 6",
    "texto": "Quatro classes de END (A a D, Tabela 2; D se nada for pedido) combinando visual (A802 — descontinuidades de fusão, expansão e insertos inaceitáveis), radiografia (E94, níveis de severidade pela E186/E272; cobertura mínima pela B16.34 quando aplicável; nas classes C e D, peça reprovada leva à radiografia de outras) e LP (E165) após o último tratamento nas classes A, B e C. Reparo com soldadores e procedimentos pela A488 e só os metais da Tabela 5; goivagem a arco seguida de esmerilhamento; proibido trabalho a frio. Acabamento: jato com abrasivo não metálico novo (não usado em aço ou ferro), decapagem ou usinagem; proibido martelar, tampar ou impregnar.",
    "valores": [
-    {"parametro": "Reparo maior — profundidade", "valor": "> 20 % da parede real ou > 1 in (25 mm), o menor", "item": "11.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
-    {"parametro": "Reparo maior — extensão", "valor": "> ≈ 10 in² (65 cm²) ou 5 % da área total, o menor; ou vazamento no hidrostático", "item": "11.2", "cota": "esquemas/asme-ii-fundido.svg#cavidade"},
+    {"parametro": "Reparo maior — profundidade", "valor": "> 20 % da parede real ou > 1 in (25 mm), o menor", "item": "11.2", "cota": "esquemas/fundido-reparo-solda-cavidade.svg#profundidade"},
+    {"parametro": "Reparo maior — extensão", "valor": "> ≈ 10 in² (65 cm²) ou 5 % da área total, o menor; ou vazamento no hidrostático", "item": "11.2", "cota": "esquemas/fundido-reparo-solda-cavidade.svg#area"},
     {"parametro": "LP após solda feita depois do LP", "valor": "reparo + ≥ 1/4 in (6 mm) em volta", "item": "10.4.3"},
     {"parametro": "Limpeza além da área a soldar", "valor": "≥ 1 in (25 mm)", "item": "11.3"}
    ],
-   "figuras": ["esquemas/asme-ii-fundido.svg"]
+   "figuras": ["esquemas/fundido-reparo-solda-cavidade.svg"]
   }
  ]
 }

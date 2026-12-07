@@ -10,7 +10,7 @@
     {"parametro": "Normalização (Cl. 1) ou austenitização antes da têmpera (Cl. 2)", "valor": "870 a 940 °C [1600 a 1725 °F]", "item": "4.2"},
     {"parametro": "Envelhecimento (precipitação)", "valor": "540 a 665 °C [1000 a 1225 °F], tempo a critério do fabricante", "item": "4.2"}
    ],
-   "figuras": ["esquemas/asme-ii-forjado.svg"]
+   "figuras": ["esquemas/forjado-vaso-temperado-cp.svg"]
   },
   {
    "titulo": "Composição e propriedades mecânicas",
@@ -32,16 +32,16 @@
    "item": "6.3 a 6.7",
    "texto": "Eixo e meio do comprimento do CP por um dos métodos escolhidos pelo comprador. Método 1 (obrigatório para peças finas): meia espessura e afastado das demais superfícies tratadas. Método 2: T × 2T, T = distância da região de carga significativa à superfície tratada mais próxima, com afastamentos mínimos a uma primeira e a uma segunda superfície. Método 3: ¼T × T, T = espessura máxima tratada. Método 4: forjado ou barra de teste separado, mesma corrida, redução e carga de forno, retirada como no Método 3 (só para peças pequenas). Distâncias podem ser obtidas com tampões soldados (aço carbono ou baixa liga, solda de penetração parcial vedando a face), removidos e inspecionados por partículas magnéticas se a região não for usinada. Amostras retiradas após o tratamento térmico (com TTPS simulado se S1). Orientação: tangencial em discos recalcados; nos demais, na direção de maior trabalho. Quantidade de ensaios pela massa da peça tratada.",
    "valores": [
-    {"parametro": "Método 1 — espessura máx. tratada / afastamento de outras superfícies", "valor": "≤ 50 mm [2 in] / ≥ 50 mm", "item": "6.3.1", "cota": "esquemas/asme-ii-forjado.svg#t"},
-    {"parametro": "Método 2 — afastamento mín. à 1ª / 2ª superfície tratada", "valor": "20 mm [¾ in] / 40 mm [1½ in]", "item": "6.3.2", "cota": "esquemas/asme-ii-forjado.svg#afastamento"},
-    {"parametro": "Método 3 (Classe 2) — espessura máx. tratada", "valor": "200 mm [8 in], salvo acordo", "item": "6.3.3", "cota": "esquemas/asme-ii-forjado.svg#quarto-t"},
+    {"parametro": "Método 1 — espessura máx. tratada / afastamento de outras superfícies", "valor": "≤ 50 mm [2 in] / ≥ 50 mm", "item": "6.3.1", "cota": "esquemas/forjado-vaso-temperado-cp.svg#T"},
+    {"parametro": "Método 2 — afastamento mín. à 1ª / 2ª superfície tratada", "valor": "20 mm [¾ in] / 40 mm [1½ in]", "item": "6.3.2", "cota": "esquemas/forjado-vaso-temperado-cp.svg#superficie-1"},
+    {"parametro": "Método 3 (Classe 2) — espessura máx. tratada", "valor": "200 mm [8 in], salvo acordo", "item": "6.3.3", "cota": "esquemas/forjado-vaso-temperado-cp.svg#T"},
     {"parametro": "Método 4 — massa máx. desbastada", "valor": "455 kg [1000 lb]", "item": "6.3.4"},
-    {"parametro": "Distância mín. do CP à face com tampão", "valor": "13 mm [½ in]", "item": "6.4", "cota": "esquemas/asme-ii-forjado.svg#afastamento"},
+    {"parametro": "Distância mín. do CP à face com tampão", "valor": "13 mm [½ in]", "item": "6.4", "cota": "esquemas/forjado-vaso-temperado-cp.svg#tampao"},
     {"parametro": "Peças < 230 kg [500 lb]", "valor": "1 tração + 1 Charpy (3 CPs) por corrida e carga de forno (forno contínuo: corrida de até 8 h)", "item": "6.7.1"},
     {"parametro": "Peças de 230 a 4500 kg", "valor": "1 tração + 1 Charpy por peça", "item": "6.7.2"},
-    {"parametro": "Peças > 4500 kg [10 000 lb]", "valor": "2 trações + 2 Charpy, em pontas opostas se comprimento > 2030 mm [80 in]; senão a 180°", "item": "6.7.3", "cota": "esquemas/asme-ii-forjado.svg#secao"}
+    {"parametro": "Peças > 4500 kg [10 000 lb]", "valor": "2 trações + 2 Charpy, em pontas opostas se comprimento > 2030 mm [80 in]; senão a 180°", "item": "6.7.3", "cota": "esquemas/forjado-secao-tratamento-termico.svg#comprimento"}
    ],
-   "figuras": ["esquemas/asme-ii-forjado.svg"]
+   "figuras": ["esquemas/forjado-vaso-temperado-cp.svg", "esquemas/forjado-secao-tratamento-termico.svg"]
   },
   {
    "titulo": "Reparo, relatório e requisitos suplementares",
@@ -49,10 +49,10 @@
    "texto": "Dimensões conforme o comprador; acabamento que permita inspeção visual. Reparo por solda só com aprovação do comprador, após remoção total do defeito, com procedimento e soldadores qualificados pela ASME IX. Relatório com corrida, ensaios, tipo de tratamento e método de amostragem. Suplementares: S1 TTPS simulado nos CPs; S2 ultrassom (A388; feixe reto com reflexão de fundo; feixe angular com entalhes); S3 partículas magnéticas (A275); S4 curva de transição Charpy; S5 % de fratura dúctil e expansão lateral; S6 Charpy abaixo de −45 °C; S7 queda de peso (E208); S8 anéis e cilindros com CP tangencial; S9 CP transversal à direção de maior trabalho.",
    "valores": [
     {"parametro": "UT (S2) — perda total do eco de fundo", "valor": "eco de fundo < 5 % da altura da tela, com indicação de descontinuidade", "item": "S2.1.1.3"},
-    {"parametro": "Queda de peso (S7) — plano de fratura, mín.", "valor": "10 mm [7/16 in] da face temperada mais próxima e 40 mm [1½ in] de outra face", "item": "S7.1", "cota": "esquemas/asme-ii-forjado.svg#afastamento"},
+    {"parametro": "Queda de peso (S7) — plano de fratura, mín.", "valor": "10 mm [7/16 in] da face temperada mais próxima e 40 mm [1½ in] de outra face", "item": "S7.1", "cota": "esquemas/forjado-vaso-temperado-cp.svg#queda-peso"},
     {"parametro": "Queda de peso — critério opcional", "valor": "dois \"não rompe\" a 5 °C [10 °F] acima da temperatura especificada, ou determinar a NDT", "item": "S7.1"}
    ],
-   "figuras": ["esquemas/asme-ii-forjado.svg"]
+   "figuras": ["esquemas/forjado-vaso-temperado-cp.svg"]
   }
  ]
 }

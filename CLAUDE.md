@@ -258,7 +258,11 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    LOTE 12 (07/dez): ensaio-tracao-corpo-prova (95 resumos, 115 cotas) trocado e APAGADO → tracao-cp-redondo-usinado (39),
    tracao-cp-retangular-chapa (22), tracao-alongamento-ruptura (13), tracao-barra-arame-inteira (12), tracao-cp-tubo (7),
    fundido-barra-ici-tracao, fixador-cp-usinado-tracao, maquina-ensaio-tracao, tracao-cp-plastico-halter.
-   Próximo: seguir trocando genéricos (asme-ii-chapa-folha-tira 72, asme-ii-fundido 60, asme-ii-chapa-vaso 60, asme-ii-forjado 38).
+   LOTE 13 (07/dez): asme-ii-fundido + asme-ii-forjado (98 resumos, 104 cotas) trocados e APAGADOS → fundido-corpo-pressao-parede (18),
+   forjado-secao-tratamento-termico (17), fundido-reparo-solda-cavidade (14), fundido-forjado-tolerancia-marcacao (11),
+   forjado-vaso-temperado-cp (10), fundido-molde-areia-coquilha (9), barra-forjada-tarugo-amostras, fundido-microfusao-cacho
+   (+ reaproveitados flange-forjado-ensaios, fundido-bloco-y-quilha, tubo-centrifugado…).
+   Próximo (opcional): genéricos SSPC/pintura (sspc-jato-graus-limpeza 65, sspc-ps-sistema-demaos 58, pintura-condicoes-aplicacao 57).
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
