@@ -201,7 +201,7 @@ Vários curadores podem rodar em paralelo (um tema cada); só o coordenador edit
 - **Camada pública**: .gitignore, README.md, build com 2 saídas (para se dados.js público citar imagem local), --publico no
   verificador, notas copiadas em inglês reescritas (II-D, B16.5), resumos reescritos, GitHub Pages no ar.
 - **Cotas nos resumos — LOTE 1 FEITO** (aae2ef7): acessos/ergonomia/NRs — ASTM F1166, ABS-ERGO, NR-12/13/18/24/34/35/37,
-  EQN PE-FD-00-S-SP-00001, EQN vertical ladder, NBR 14718, NBR 15708-2, ISO 14122-2/-3 → 212 valores, +18 SVG.
+  2 specs de cliente (hoje só na camada local), NBR 14718, NBR 15708-2, ISO 14122-2/-3 → 212 valores, +18 SVG.
 - **Cotas nos resumos — LOTE 2 FEITO** (30/out, içamento): DNV-OS-H205, ABS-LIFT, NBR 11900-2/-3, 13715-2, ISO 2408, E271,
   Z359.14, NORSOK R-002, B30.7/10/26, ISO 3266, NBR 13543/6327/15516-1/-2/16325-2, guia padeye → 52 valores, +6 SVG, 3 SVG ampliados.
   Encaixes aproximados (rever se quiser): banda/inclinação → guindaste-ponte-rolante-banda-trim#banda; ISO 3266 ±5° →
@@ -360,7 +360,12 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    (só podem usar SVG genérico nosso; nada de nome/código de cliente em esquemas/), tudo no .gitignore; ferramentas/registro.py
    (carregar_normas = público + local) usado por build/separar_normas/info_normas/extrair_textos/completar_escaneadas/conferir;
    build tira normas/resumos/catálogo locais do dados.js; verificar --publico acusa id/PDF local em arquivo versionável.
-   ATENÇÃO: conteudo/catalogo.json (público, já versionado) ainda lista título/caminho das specs de cliente. Livros/catálogos: sem decisão.
+   07/dez (decisão do usuário): o que JÁ estava público também saiu — as 2 specs Equinor das fichas de escada/guarda-corpo foram para
+   normas_local.json + resumos_local/; seus requisitos/figuras/notas/perfis de calculadora estão em conteudo/fichas_local/<ficha>.json
+   (complemento que o build junta SÓ na camada local: itens com "_pos", "mesclar" p/ dicionários, "resumo_extra"); entradas de
+   completar/ dessas normas em conteudo/completar_local/; catálogo do acervo dividido: catalogo.json (público) × catalogo_local.json
+   (specs de cliente + PDFs importados como norma local; `python -P ferramentas/catalogar.py --separar` refaz a divisão — rodar
+   depois de importar norma local). O histórico do git ainda contém o que foi publicado antes. Livros/catálogos: sem decisão.
    (antigo) >>> RETOMAR: triagem do RESTO do acervo T: (catálogo ainda lista 1370 não importados, mas muitos são cópias/edições
    superadas/equivalentes já cobertas: Petrobras 230, ASTM 200 = SA/cópias, SSPC 65, ASME 58 = EXCLUIDOS). Novos de fato:
    ABNT ~171 (conferir contra bloco A), specs de cliente SBM 66/Gran 65/MODEC 59/Equinor 32, CNEM 23, OHSAS 14, AISC 10,

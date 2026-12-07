@@ -6,12 +6,12 @@ Movido do CLAUDE.md em 30/out/2026. Estado atual e próximos passos: ver CLAUDE.
 Feito (08/out/2026):
 - Estrutura, build/validação, site com busca (sinônimos PT/EN), filtro por norma, links PDF#página.
 - 4 fichas, ~300 valores, todas revisadas pelo `revisor-fichas` contra o PDF e corrigidas:
-  `escada-degraus` (+ calculadora `escada`), `escada-marinheiro` (+ calculadora `escada-marinheiro`, perfis NR-12/NR-18/ABS/Peregrino II/FPSO),
+  `escada-degraus` (+ calculadora `escada`), `escada-marinheiro` (+ calculadora `escada-marinheiro`, perfis NR-12/NR-18/ABS + perfis de cliente, hoje só na camada local),
   `guarda-corpo`, `passarela-plataforma-rampa`.
-- Padrões Equinor do FPSO Peregrino usados: spec PE-FD-00-S-SP-00001 (pág. 6 = guarda-corpo 20006-001; pág. 7 = escada de degraus 20007-001;
-  pág. 8 = escada marinheiro 20008-001).
+- Padrões de desenho de um cliente (guarda-corpo, escada de degraus, escada marinheiro) também usados — desde 07/dez/2026 só na
+  camada local (conteudo/fichas_local/, normas_local.json).
 - 09/out/2026: ASTM F1166-07 e ISO 14122-2:2016 (de `referencias/`) incorporadas às 4 fichas de acesso → 487 valores, 10 normas.
-  Tudo revisado pelo `revisor-fichas` (incl. FPSO 20007-001) e corrigido. Chave de calculadora nova: `espelhos_lance` (máx. espelhos por lance).
+  Tudo revisado pelo `revisor-fichas` (incl. o desenho de escada do cliente) e corrigido. Chave de calculadora nova: `espelhos_lance` (máx. espelhos por lance).
   Erros da própria F1166 anotados nas notas: 11.2.2 "less than 544 kg"; 11.13.4.1 "985 mm (38 in.)"; Fig. 90 "15.2 m min."; Fig. 96 "3660 mm (120 in)".
 - Busca também em documentos: `build.py` junta `conteudo/referencias.json` (e `catalogo.json`, quando existir) em `dados.js` → lista "Documentos no acervo" com link para o arquivo (sem valores).
 

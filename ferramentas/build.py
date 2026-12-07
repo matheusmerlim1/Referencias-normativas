@@ -39,6 +39,7 @@ FIGURAS = RAIZ / "assets" / "figuras"
 SAIDA = RAIZ / "dados" / "dados.js"              # camada pública (versionada)
 SAIDA_LOCAL = RAIZ / "dados" / "dados_local.js"  # build completo (camada local, .gitignore)
 RESUMOS = CONTEUDO / "resumos"
+FICHAS_LOCAL = CONTEUDO / "fichas_local"    # complementos LOCAIS de fichas temáticas (itens de spec de cliente; .gitignore)
 RESUMOS_LOCAL = CONTEUDO / "resumos_local"  # resumos de normas LOCAIS (specs de cliente; .gitignore)
 PREFIXO_PROPRIO = "esquemas/"  # desenhos próprios: as únicas imagens da camada pública
 RX_COTA = re.compile(r"^(esquemas/[^#]+\.svg)#([A-Za-z0-9_.\-]+)$")
@@ -160,7 +161,8 @@ def validar(normas, fichas):
 def documentos():
     """Inventários de documentos (referencias.json e catalogo.json, se existirem), em forma enxuta para a busca."""
     docs = []
-    for nome, origem in (("referencias.json", "referencias"), ("catalogo.json", "acervo T:")):
+    # catalogo_local.json = specs de cliente do acervo (.gitignore): só na camada local
+    for nome, origem in (("referencias.json", "referencias"), ("catalogo.json", "acervo T:"), ("catalogo_local.json", "acervo T:")):
         caminho = CONTEUDO / nome
         if not caminho.is_file():
             continue
@@ -172,6 +174,7 @@ def documentos():
                 "edicao": d.get("edicao", ""), "tipo": d.get("tipo", ""), "situacao": d.get("situacao", ""),
                 "arquivo": d.get("arquivo", ""), "paginas": d.get("paginas"),
                 "assuntos": d.get("assuntos", []), "origem": origem,
+                **({"local": True} if nome == "catalogo_local.json" else {}),
             })
     return docs
 
@@ -348,6 +351,40 @@ def ficha_publica(f, omitidas):
     return g
 
 
+def complementar(fichas):
+    """Camada local: junta conteudo/fichas_local/<id>.json às fichas temáticas de mesmo id. O complemento traz
+    "requisitos"/"figuras"/"tabelas"/"notas" (cada item com "_pos" = índice na lista completa, para voltar ao lugar),
+    "mesclar" ({campo-dicionário: {chave: valor}}, ex. calculadora_perfis) e "resumo_extra" (texto acrescentado ao resumo). Devolve a lista nova (as fichas públicas não mudam)."""
+    if not FICHAS_LOCAL.is_dir():
+        return fichas
+    comp = {a.stem: ler(a) for a in FICHAS_LOCAL.glob("*.json")}
+    sem_ficha = sorted(set(comp) - {f["id"] for f in fichas})
+    if sem_ficha:
+        print(f"ERRO: fichas_local/ sem ficha temática correspondente: {sem_ficha}")
+        sys.exit(1)
+    saida = []
+    for f in fichas:
+        c = comp.get(f["id"])
+        if not c:
+            saida.append(f)
+            continue
+        g = dict(f)
+        for campo in ("requisitos", "figuras", "tabelas", "notas"):
+            if c.get(campo):
+                lista = list(f.get(campo, []))
+                # em ordem crescente de _pos: cada inserção já conta as anteriores, então o índice é o da lista completa
+                for item in sorted(c[campo], key=lambda x: x.get("_pos", 10 ** 9)):
+                    pos = item.get("_pos", len(lista))
+                    lista.insert(min(pos, len(lista)), {k: v for k, v in item.items() if k != "_pos"})
+                g[campo] = lista
+        for campo, extra in (c.get("mesclar") or {}).items():  # campos-dicionário (ex. calculadora_perfis)
+            g[campo] = {**(f.get(campo) or {}), **extra}
+        if c.get("resumo_extra"):
+            g["resumo"] = f.get("resumo", "") + " " + c["resumo_extra"]
+        saida.append(g)
+    return saida
+
+
 def gravar(caminho, dados):
     caminho.parent.mkdir(exist_ok=True)
     caminho.write_text(
@@ -383,13 +420,15 @@ def main():
                 sys.exit(1)
             if pasta == RESUMOS_LOCAL:
                 resumos_locais.add(a.name)
+    fichas_pub = fichas
+    fichas = complementar(fichas)  # camada local: fichas temáticas + itens de spec de cliente (conteudo/fichas_local/)
     erros = validar(normas, fichas) + validar_resumos(normas, resumos)
     # camada local não pode vazar: resumo público / ficha temática não cita norma local; resumo local só em resumos_local/
     for nome, r in resumos:
         if (r.get("id") in ids_locais) != (nome in resumos_locais):
             erros.append(f"resumo {nome}: norma {'LOCAL' if r.get('id') in ids_locais else 'pública'} tem de ficar em "
                          f"conteudo/{'resumos_local' if r.get('id') in ids_locais else 'resumos'}/")
-    for f in fichas:
+    for f in fichas_pub:
         if f.get("tipo") != "norma":
             cit = {r.get("norma") for r in f.get("requisitos", [])} | {x.get("norma") for x in f.get("figuras", [])}                 | {t.get("norma") for t in f.get("tabelas", [])}
             for nid in sorted(cit & ids_locais):
@@ -423,13 +462,13 @@ def main():
 
     # ---- camada PÚBLICA: dados/dados.js (sem fichas de norma nem imagens de norma; normas só metadados)
     omitidas = {}
-    tematicas = [ficha_publica(f, omitidas) for f in fichas if f.get("tipo") != "norma"]
+    tematicas = [ficha_publica(f, omitidas) for f in fichas_pub if f.get("tipo") != "norma"]
     publico = {
         "publico": True,
         "normas": [{k: n[k] for k in ("id", "titulo", "edicao", "orgao", "escopo") if n.get(k)} for n in normas if not n.get("local")],
         "fichas": tematicas, "sinonimos": sinonimos,
         # só o catálogo do acervo, sem os documentos importados como norma LOCAL (specs de cliente)
-        "documentos": [d for d in docs if d["origem"] != "referencias" and d["arquivo"].replace("\\", "/").lower() not in arq_locais],
+        "documentos": [d for d in docs if d["origem"] != "referencias" and not d.get("local") and d["arquivo"].replace("\\", "/").lower() not in arq_locais],
         "resumos": resumos_pub, "svgs": svgs, "ocr_origem": {},
     }
     gravar(SAIDA, publico)

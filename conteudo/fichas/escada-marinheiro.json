@@ -2,7 +2,7 @@
   "id": "escada-marinheiro",
   "titulo": "Escada marinheiro (fixa vertical)",
   "categoria": "Acessos e circulação",
-  "resumo": "Escada fixa vertical (tipo marinheiro, 75°–90°) com barras/degraus horizontais, para acesso a máquinas, plataformas, tanques e estruturas offshore. Reúne largura, espaçamento das barras, afastamentos, altura máxima de lance, plataformas de descanso, gaiola de proteção, trava-quedas (linha de vida vertical), degraus individuais embutidos e escada inclinada (45°–60°) conforme NR-12, NR-18, NR-34, ABS e desenho padrão Equinor/Peregrino.",
+  "resumo": "Escada fixa vertical (tipo marinheiro, 75°–90°) com barras/degraus horizontais, para acesso a máquinas, plataformas, tanques e estruturas offshore. Reúne largura, espaçamento das barras, afastamentos, altura máxima de lance, plataformas de descanso, gaiola de proteção, trava-quedas (linha de vida vertical), degraus individuais embutidos e escada inclinada (45°–60°) conforme NR-12, NR-18, NR-34, ABS.",
   "palavras_chave": [
     "escada marinheiro",
     "escada de marinheiro",
@@ -96,21 +96,6 @@
       "nota": "Desenho próprio, feito do zero, no lugar da figura da norma (Anexo III, Figura 1). Sem valores: o site escreve o valor do requisito na cota destacada."
     },
     {
-      "arquivo": "esquemas/escada-marinheiro-vista-frontal.svg",
-      "legenda": "Esquema ilustrativo (não é desenho da norma) — vista frontal: largura entre montantes, eixos dos montantes, espaçamento das barras, piso → 1ª barra, seção da barra e do montante, suportes e obstrução lateral.",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Esquema",
-      "pagina": 1,
-      "grupo": [
-        "Largura",
-        "Barras (degraus) — espaçamento",
-        "Barras (degraus) — seção e acabamento",
-        "Fixação e cargas",
-        "Afastamentos e espaço livre"
-      ],
-      "nota": "Desenho próprio, feito do zero, no lugar da figura da norma (Front view / Section A-A). Sem valores: o site escreve o valor do requisito na cota destacada."
-    },
-    {
       "arquivo": "esquemas/escada-marinheiro-vista-lateral.svg",
       "legenda": "Esquema ilustrativo (não é desenho da norma) — vista lateral: eixo da barra → estrutura (espaço para os pés), dorso do montante → estrutura, espaço livre à frente e pé-direito.",
       "norma": "ABS-ERGO",
@@ -120,17 +105,6 @@
         "Afastamentos e espaço livre"
       ],
       "nota": "Desenho próprio, feito do zero, no lugar da figura da norma (Sec. 4, 3.7, Figura 3). Sem valores: o site escreve o valor do requisito na cota destacada."
-    },
-    {
-      "arquivo": "esquemas/escada-marinheiro-saida-topo.svg",
-      "legenda": "Esquema ilustrativo (não é desenho da norma) — saída no topo: montantes acima do piso, passagem (step across), altura do portão; detalhe de escotilha com alça.",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Esquema",
-      "pagina": 1,
-      "grupo": [
-        "Saída no topo"
-      ],
-      "nota": "Desenho próprio, feito do zero, no lugar da figura da norma (Detail 1). Sem valores: o site escreve o valor do requisito na cota destacada."
     },
     {
       "arquivo": "esquemas/escada-marinheiro-gaiola.svg",
@@ -443,22 +417,6 @@
       "cota": "esquemas/escada-marinheiro-vista-frontal.svg#largura"
     },
     {
-      "grupo": "Largura",
-      "parametro": "Largura entre montantes",
-      "valor": "400 mm (300 a 400 mm admissível só em área local)",
-      "min": 300,
-      "max": 400,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Seção B-B / Nota 12",
-      "pagina": 1,
-      "nota": "Lido do desenho (cota da seção B-B).",
-      "calc": [
-        "eqn:largura"
-      ],
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#largura"
-    },
-    {
       "grupo": "Barras (degraus) — espaçamento",
       "parametro": "Espaçamento entre barras horizontais",
       "valor": "0,25 m a 0,30 m",
@@ -505,22 +463,6 @@
     },
     {
       "grupo": "Barras (degraus) — espaçamento",
-      "parametro": "Espaçamento entre barras (RS), todas iguais",
-      "valor": "mín. 250 / máx. 300 mm",
-      "min": 250,
-      "max": 300,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Front view",
-      "pagina": 1,
-      "nota": "Lido do desenho.",
-      "calc": [
-        "eqn:passo"
-      ],
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#espacamento"
-    },
-    {
-      "grupo": "Barras (degraus) — espaçamento",
       "parametro": "Piso até a primeira barra",
       "valor": "≤ 0,55 m",
       "max": 550,
@@ -549,36 +491,11 @@
     },
     {
       "grupo": "Barras (degraus) — espaçamento",
-      "parametro": "Piso até a primeira barra",
-      "valor": "mín. 180 / máx. 290 mm, sem exceder o espaçamento entre duas barras",
-      "min": 180,
-      "max": 290,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Front view / Nota 11",
-      "pagina": 1,
-      "nota": "Cota lida do desenho; condição na Nota 11.",
-      "calc": [
-        "eqn:primeira"
-      ],
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#primeira-barra"
-    },
-    {
-      "grupo": "Barras (degraus) — espaçamento",
       "parametro": "Barra alinhada com o piso de chegada",
       "valor": "Uma barra nivelada com cada plataforma/convés de embarque ou desembarque",
       "norma": "ABS-ERGO",
       "item": "Sec. 4, 3.4 iv)",
       "pagina": 22
-    },
-    {
-      "grupo": "Barras (degraus) — espaçamento",
-      "parametro": "Barra superior na saída",
-      "valor": "Nivelada com o topo do gradeamento/plataforma (T.O. grating/platf./rung); sem bocel no gradeamento",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Detail 1 / Nota 8B",
-      "pagina": 1,
-      "nota": "Lido do desenho."
     },
     {
       "grupo": "Barras (degraus) — seção e acabamento",
@@ -610,16 +527,6 @@
       "norma": "ABS-ERGO",
       "item": "Sec. 4, Figura 4 (E) / Figura 7 (C)",
       "pagina": 24,
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#diametro-barra"
-    },
-    {
-      "grupo": "Barras (degraus) — seção e acabamento",
-      "parametro": "Perfil da barra",
-      "valor": "Perfil de alumínio Hydro HMA5239 (25 × 27), antiderrapante no topo",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Front view / Section A-A",
-      "pagina": 1,
-      "nota": "Lido do desenho.",
       "cota": "esquemas/escada-marinheiro-vista-frontal.svg#diametro-barra"
     },
     {
@@ -702,17 +609,6 @@
     },
     {
       "grupo": "Afastamentos e espaço livre",
-      "parametro": "Obstrução parcial — frente e atrás da escada",
-      "valor": "Frente da escada ao eixo da barra: 600 mm; atrás da escada ao eixo da barra: 150 mm",
-      "min": 150,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Nota 10",
-      "pagina": 1,
-      "cota": "esquemas/escada-marinheiro-vista-lateral.svg#espaco-frente"
-    },
-    {
-      "grupo": "Afastamentos e espaço livre",
       "parametro": "Altura livre sobre a escada / plataforma",
       "valor": "2130 mm (Figura 3 A) — o texto 3.3.2 i) diz mínimo 2500 mm (84.0 in.)",
       "min": 2130,
@@ -771,16 +667,6 @@
       "norma": "ABS-ERGO",
       "item": "Sec. 4, 3.2 ii)",
       "pagina": 22
-    },
-    {
-      "grupo": "Fixação e cargas",
-      "parametro": "Montante (stringer) em função do vão entre suportes",
-      "valor": "Vão 2400–6000 mm: cantoneira L 130 × 65 × 8; vão < 2400 mm: barra chata FB 100 × 10",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Nota 6",
-      "pagina": 1,
-      "nota": "Suportes: chapa PL8 316L; parafusos M16/M12 × 50 DIN 933 com porca DIN 934, contraporca DIN 7967 e arruela DIN 125A, tudo A4 (Supp. Type 1–4).",
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#suportes"
     },
     {
       "grupo": "Altura do lance e plataformas de descanso",
@@ -898,34 +784,6 @@
     },
     {
       "grupo": "Altura do lance e plataformas de descanso",
-      "parametro": "Altura máxima — lance único (sem plataforma intermediária)",
-      "valor": "9000 mm",
-      "max": 9000,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Nota 7",
-      "pagina": 1,
-      "calc": [
-        "eqn:lance_unico"
-      ],
-      "cota": "esquemas/escada-marinheiro-plataformas.svg#lance-unico"
-    },
-    {
-      "grupo": "Altura do lance e plataformas de descanso",
-      "parametro": "Altura máxima entre plataformas (quando há plataforma intermediária)",
-      "valor": "6000 mm",
-      "max": 6000,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Nota 7",
-      "pagina": 1,
-      "calc": [
-        "eqn:entre_plataformas"
-      ],
-      "cota": "esquemas/escada-marinheiro-plataformas.svg#entre-plataformas"
-    },
-    {
-      "grupo": "Altura do lance e plataformas de descanso",
       "parametro": "Escada escalonada — separação horizontal entre as duas escadas (montante a montante)",
       "valor": "≥ 225 mm e ≤ 450 mm",
       "min": 225,
@@ -992,18 +850,6 @@
       "item": "Sec. 4, Figura 6 (A–E)",
       "pagina": 26,
       "cota": "esquemas/escada-marinheiro-plataformas.svg#abertura"
-    },
-    {
-      "grupo": "Altura do lance e plataformas de descanso",
-      "parametro": "Eixo da escada (barras/corrimão) à plataforma ou estrutura de suporte",
-      "valor": "≥ 200 mm",
-      "min": 200,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Section A-A / Detail 1",
-      "pagina": 1,
-      "nota": "Lido do desenho.",
-      "cota": "esquemas/escada-marinheiro-plataformas.svg#sep-plataforma"
     },
     {
       "grupo": "Altura do lance e plataformas de descanso",
@@ -1146,21 +992,6 @@
     },
     {
       "grupo": "Saída no topo",
-      "parametro": "Corrimão de saída acima do piso",
-      "valor": "1100 mm (tubo do corrimão superior Ø 55 × 4)",
-      "min": 1100,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Front view / Section A-A",
-      "pagina": 1,
-      "nota": "Lido do desenho.",
-      "calc": [
-        "eqn:saida"
-      ],
-      "cota": "esquemas/escada-marinheiro-saida-topo.svg#montantes-acima"
-    },
-    {
-      "grupo": "Saída no topo",
       "parametro": "Cancela basculante (drop bar) ou portão",
       "valor": "Obrigatório em escadas que atendem elevações ≥ 760 mm; correntes não são permitidas",
       "min": 760,
@@ -1179,14 +1010,6 @@
       "norma": "ABS-ERGO",
       "item": "Sec. 4, 4.8",
       "pagina": 38
-    },
-    {
-      "grupo": "Saída no topo",
-      "parametro": "Portão de segurança",
-      "valor": "Obrigatório em todas as aberturas de escada, abrindo para a passarela/plataforma; largura 720 mm (Hydro Aluminium)",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Nota 5 / Seção D1-D1",
-      "pagina": 1
     },
     {
       "grupo": "Saída no topo",
@@ -1360,48 +1183,6 @@
       "pagina": 35,
       "nota": "Faixa que atende às Figuras 13 e 14 ao mesmo tempo.",
       "cota": "esquemas/escada-marinheiro-gaiola.svg#arcos"
-    },
-    {
-      "grupo": "Gaiola de proteção",
-      "parametro": "Altura da escada a partir da qual exige gaiola",
-      "valor": "> 3000 mm",
-      "min": 3000,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Nota 7",
-      "pagina": 1,
-      "calc": [
-        "eqn:gaiola_se"
-      ],
-      "cota": "esquemas/escada-marinheiro-gaiola.svg#altura-exige"
-    },
-    {
-      "grupo": "Gaiola de proteção",
-      "parametro": "Início da gaiola (acima do piso)",
-      "valor": "2200 mm mín. / 3000 mm máx.",
-      "min": 2200,
-      "max": 3000,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Front view",
-      "pagina": 1,
-      "nota": "Lido do desenho.",
-      "calc": [
-        "eqn:gaiola_inicio"
-      ],
-      "cota": "esquemas/escada-marinheiro-gaiola.svg#inicio"
-    },
-    {
-      "grupo": "Gaiola de proteção",
-      "parametro": "Geometria da gaiola",
-      "valor": "Raio 360 mm, centro a 350 mm da linha das barras; montantes verticais a cada 45°; arcos a no máx. 1500 mm; arcos PL 8 × 50, montantes PL 5 × 50",
-      "max": 1500,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Seção C-C / Section A-A",
-      "pagina": 1,
-      "nota": "Lido do desenho. Saída frontal (D1-D1) com gaiola aberta e portão de 720 mm.",
-      "cota": "esquemas/escada-marinheiro-gaiola.svg#raio"
     },
     {
       "grupo": "Trava-quedas / linha de vida vertical",
@@ -1902,75 +1683,11 @@
     },
     {
       "grupo": "Fabricação",
-      "parametro": "Soldas",
-      "valor": "Filete de 4 mm ou penetração parcial de 4 mm, salvo indicação; soldas esmerilhadas rentes na região do gradeamento",
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Notas 2 e 4",
-      "pagina": 1
-    },
-    {
-      "grupo": "Fabricação",
-      "parametro": "Categoria de inspeção",
-      "valor": "Cat. III para aço secundário; Cat. II para aço secundário soldado contra aço primário",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Nota 3",
-      "pagina": 1
-    },
-    {
-      "grupo": "Fabricação",
-      "parametro": "Gradeamento e bocel da plataforma",
-      "valor": "Gradeamento S41×100/35×5 ou 135×5, grau 355, galvanizado; bocel do painel com revestimento antiderrapante (sem bocel na saída frontal)",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Nota 8",
-      "pagina": 1
-    },
-    {
-      "grupo": "Fabricação",
-      "parametro": "Categoria de inspeção de solda (escadas marinheiro)",
-      "valor": "Categoria III — Secundária (visual 100%; MT/UT por amostragem 2–5%)",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Adendo, Tabela 1 (pág. 4) e Tabela 2 (pág. 5)",
-      "pagina": 5,
-      "nota": "Desenho padrão de escada marinheiro do FPSO Peregrino: PE-FD-06-S-ST-20008-001 (substitui YYYY-01-00001)."
-    },
-    {
-      "grupo": "Fabricação",
       "parametro": "Inspeção e manutenção",
       "valor": "Inspeção inicial e periódica; retirar de uso se houver defeito que comprometa o desempenho; reparo pelo fabricante, empresa especializada ou trabalhador capacitado, liberada após inspeção",
       "norma": "NR-35",
       "item": "Anexo III, 5.1.2 c), 5.1.4, 5.1.4.1 e 5.1.4.1.1",
       "pagina": 17
-    },
-    {
-      "grupo": "Gaiola de proteção",
-      "parametro": "Gaiola acima do piso de chegada",
-      "valor": "1100 mm (arco superior no nível do corrimão de saída)",
-      "min": 1100,
-      "unidade": "mm",
-      "norma": "EQN-VERTICAL-LADDER",
-      "item": "Section A-A / Front view",
-      "pagina": 1,
-      "nota": "Lido do desenho.",
-      "calc": [
-        "eqn:gaiola_topo"
-      ],
-      "cota": "esquemas/escada-marinheiro-gaiola.svg#acima"
-    },
-    {
-      "grupo": "Barras (degraus) — espaçamento",
-      "parametro": "Espaçamento entre barras (eixo a eixo), todas iguais — FPSO Peregrino",
-      "valor": "≤ 305 mm",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Typical caged ladder detail",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "max": 305,
-      "calc": [
-        "fpso:passo"
-      ],
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#espacamento"
     },
     {
       "grupo": "Barras (degraus) — espaçamento",
@@ -2004,19 +1721,6 @@
       "pagina": 18,
       "nota": "A NR-35 não fixa a distância do piso à primeira barra (NR-12: ≤ 0,55 m; NR-18: ≤ 0,4 m).",
       "cota": "esquemas/escada-marinheiro-vista-frontal.svg#espacamento"
-    },
-    {
-      "grupo": "Barras (degraus) — seção e acabamento",
-      "parametro": "Barra (degrau) — FPSO Peregrino",
-      "valor": "Barra quadrada 22 mm",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Typical caged ladder detail",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 22,
-      "max": 22,
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#diametro-barra"
     },
     {
       "grupo": "Barras (degraus) — seção e acabamento",
@@ -2062,19 +1766,6 @@
     },
     {
       "grupo": "Largura",
-      "parametro": "Montantes — FPSO Peregrino",
-      "valor": "Tubo Ø49 × 5; eixos a 203 + 203 = 406 mm",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Typical caged ladder detail",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 406,
-      "max": 406,
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#largura-eixos"
-    },
-    {
-      "grupo": "Largura",
       "parametro": "Comprimento da barra (largura útil)",
       "valor": "≥ 406 mm (16 in.); preferido 457 mm (18 in.)",
       "min": 406,
@@ -2106,55 +1797,6 @@
       "item": "Anexo III, 5.2.1.1 b)",
       "pagina": 18,
       "cota": "esquemas/escada-marinheiro-vista-frontal.svg#largura"
-    },
-    {
-      "grupo": "Afastamentos e espaço livre",
-      "parametro": "Espaço livre à frente da escada (eixo à obstrução) — FPSO Peregrino",
-      "valor": "762 mm",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 762,
-      "cota": "esquemas/escada-marinheiro-vista-lateral.svg#espaco-frente"
-    },
-    {
-      "grupo": "Afastamentos e espaço livre",
-      "parametro": "Eixo da barra à obstrução atrás da escada — FPSO Peregrino",
-      "valor": "178 mm mín. / 203 mm máx. (preferido)",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 178,
-      "max": 203,
-      "cota": "esquemas/escada-marinheiro-vista-lateral.svg#toe"
-    },
-    {
-      "grupo": "Afastamentos e espaço livre",
-      "parametro": "Folga entre o dorso do montante e a obstrução — FPSO Peregrino",
-      "valor": "≥ 102 mm",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 102,
-      "cota": "esquemas/escada-marinheiro-vista-lateral.svg#folga-montante"
-    },
-    {
-      "grupo": "Afastamentos e espaço livre",
-      "parametro": "Obstrução lateral mais próxima (do eixo) — FPSO Peregrino",
-      "valor": "≥ 381 mm de cada lado",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Typical caged ladder detail",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 381,
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#espaco-lateral"
     },
     {
       "grupo": "Afastamentos e espaço livre",
@@ -2229,32 +1871,6 @@
     },
     {
       "grupo": "Fixação e cargas",
-      "parametro": "Espaçamento entre suportes da escada — FPSO Peregrino",
-      "valor": "2438 mm mín. / 3658 mm máx.",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 2438,
-      "max": 3658,
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#suportes"
-    },
-    {
-      "grupo": "Fixação e cargas",
-      "parametro": "Primeiro suporte acima do piso — FPSO Peregrino",
-      "valor": "1219 mm mín. / 1524 mm máx.",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 1219,
-      "max": 1524,
-      "cota": "esquemas/escada-marinheiro-vista-frontal.svg#primeiro-suporte"
-    },
-    {
-      "grupo": "Fixação e cargas",
       "parametro": "Espaçamento entre suportes da escada",
       "valor": "2440 mm (96 in.) preferido / 3660 mm (120 in.) máx.",
       "max": 3660,
@@ -2302,57 +1918,6 @@
       "nota": "A DNV-OS-C101 não traz carga nem cotas de escada vertical (ladder): a Tabela 1 de cargas de convés cobre só walkways, staircases e platforms. Interpretação (não da norma): se a escada for verificada em LRFD, a carga característica (ex. 90 kg ABS) entra como Q com γf = 1.2 (Ch.2 Sec.1 Tabela 1).",
       "grupo": "Fixação e cargas",
       "norma": "DNV-OS-C101"
-    },
-    {
-      "grupo": "Saída no topo",
-      "parametro": "Barra superior — FPSO Peregrino",
-      "valor": "Nivelada com o topo do piso (T.O. deck = T.O. rung)",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Typical caged ladder detail",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino)."
-    },
-    {
-      "grupo": "Saída no topo",
-      "parametro": "Montantes acima do piso de chegada — FPSO Peregrino",
-      "valor": "1372 mm, abertos a 305 mm de cada lado do eixo",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Typical caged ladder detail",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 1372,
-      "calc": [
-        "fpso:saida"
-      ],
-      "cota": "esquemas/escada-marinheiro-saida-topo.svg#montantes-acima"
-    },
-    {
-      "grupo": "Saída no topo",
-      "parametro": "Portão de segurança autofechante — altura — FPSO Peregrino",
-      "valor": "965 mm mín. / 1168 mm máx. acima do piso",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Typical caged ladder detail",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 965,
-      "max": 1168,
-      "cota": "esquemas/escada-marinheiro-saida-topo.svg#portao"
-    },
-    {
-      "grupo": "Saída no topo",
-      "parametro": "Passagem da escada para a plataforma (step across) — FPSO Peregrino",
-      "valor": "64 mm mín. / 305 mm máx.",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 64,
-      "max": 305,
-      "cota": "esquemas/escada-marinheiro-saida-topo.svg#passagem"
     },
     {
       "grupo": "Saída no topo",
@@ -2448,58 +2013,6 @@
     },
     {
       "grupo": "Gaiola de proteção",
-      "parametro": "Início da gaiola (acima do piso) — FPSO Peregrino",
-      "valor": "2134 mm",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 2134,
-      "calc": [
-        "fpso:gaiola_inicio"
-      ],
-      "cota": "esquemas/escada-marinheiro-gaiola.svg#inicio"
-    },
-    {
-      "grupo": "Gaiola de proteção",
-      "parametro": "Gaiola acima do piso de chegada — FPSO Peregrino",
-      "valor": "1372 mm",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "min": 1372,
-      "calc": [
-        "fpso:gaiola_topo"
-      ],
-      "cota": "esquemas/escada-marinheiro-gaiola.svg#acima"
-    },
-    {
-      "grupo": "Gaiola de proteção",
-      "parametro": "Espaçamento dos arcos — FPSO Peregrino",
-      "valor": "Iguais em todo o comprimento, o mais próximo possível de 1219 mm",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Section A-A",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "cota": "esquemas/escada-marinheiro-gaiola.svg#arcos"
-    },
-    {
-      "grupo": "Gaiola de proteção",
-      "parametro": "Geometria da gaiola — FPSO Peregrino",
-      "valor": "Raio R343 (arco inferior R445), centro a 352 mm do eixo das barras; barras verticais 40×6 a 40°/40°/10°; arcos de barra 120×6 (topo/base) e 65×6 (intermediários)",
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Des. PE-FD-06-S-ST-20008-001, Sections Top / Middle / Bottom",
-      "pagina": 8,
-      "nota": "Lido do desenho PE-FD-06-S-ST-20008-001 rev. C3 (FPSO Peregrino).",
-      "cota": "esquemas/escada-marinheiro-gaiola.svg#raio"
-    },
-    {
-      "grupo": "Gaiola de proteção",
       "parametro": "Altura da escada a partir da qual exige gaiola",
       "valor": "> 4,57 m (15 ft)",
       "min": 4570,
@@ -2569,27 +2082,23 @@
   "notas": [
     {
       "tipo": "atencao",
-      "texto": "Escolha a norma pelo contexto: NR-12 para acesso a máquinas e equipamentos (só quando não couber escada de degraus, rampa ou plataforma — item 1.3); NR-18/NR-34 para obra e estaleiro; ABS e o desenho padrão Equinor/Peregrino para unidades offshore. Quando mais de uma se aplicar, adote o valor mais restritivo. NR-35 Anexo III (2025): escadas fixas verticais de uso individual em trabalho em altura em geral, sem alterar a NR-12/NR-18 nos respectivos campos (item 2.2)."
+      "texto": "Escolha a norma pelo contexto: NR-12 para acesso a máquinas e equipamentos (só quando não couber escada de degraus, rampa ou plataforma — item 1.3); NR-18/NR-34 para obra e estaleiro; ABS (e a spec do cliente, quando houver) para unidades offshore. Quando mais de uma se aplicar, adote o valor mais restritivo. NR-35 Anexo III (2025): escadas fixas verticais de uso individual em trabalho em altura em geral, sem alterar a NR-12/NR-18 nos respectivos campos (item 2.2)."
     },
     {
       "tipo": "atencao",
-      "texto": "Padrão do FPSO Peregrino (PE-FD-06-S-ST-20008-001) diverge das normas: passo de 305 mm (máx. 300 mm na NR-12 13 h), NR-18 18.8.6.2 g) e ABS Fig. 3 G); barra quadrada de 22 mm (NR-12 13 k) pede 25–38 mm; o ABS aceita 22 mm nas Figuras 4 e 7); gaiola iniciando a 2134 mm (ABS e Peregrino II: ≥ 2200 mm). Em reparo/modificação no FPSO, alinhar com a Equinor qual critério prevalece."
+      "texto": "ASTM F1166 × demais: passo 279–305 mm (NR-12/NR-18 até 300 mm; ABS 275–300 mm) — 280 a 300 mm atende a todas; barra Ø 25 mm; largura entre montantes ≥ 406 mm, pref. 457 mm (NR-12 0,40–0,60 m; ABS 400–450 mm)."
     },
     {
       "tipo": "atencao",
-      "texto": "ASTM F1166 × demais: passo 279–305 mm (NR-12/NR-18 até 300 mm; ABS 275–300 mm) — 280 a 300 mm atende a todas; barra Ø 25 mm (o padrão Peregrino usa quadrada de 22 mm); largura entre montantes ≥ 406 mm, pref. 457 mm (NR-12 0,40–0,60 m; ABS 400–450 mm). As cotas da Fig. 93/96/97 da F1166 coincidem com o desenho do FPSO Peregrino 20008-001 (762 mm à frente, 178/203 mm atrás, 102 mm atrás do montante, step across 64 mm mín., suportes 2438/3658 mm, gaiola R343/R445); diferem o step across máximo (F1166 203 mm × Peregrino 305 mm), o portão (965–1041 mm × 965–1168 mm) e o 1º suporte (F1166 1830 mm máx. × Peregrino 1524 mm)."
+      "texto": "Gaiola — limites divergentes: obrigatória acima de 3,5 m (NR-12), 4,5 m (ABS) ou ≥ 6 m (NR-34). Início: 2,0 m (NR-12/NR-34), 2,2–2,5 m (ABS). Acima do topo: 1,10–1,20 m (NR-12), 1,0 m (NR-34), 1400 mm (ABS). Para atender a todas: gaiola acima de 3,5 m de altura, iniciando entre 2,2 e 2,5 m, ultrapassando o topo em 1,40 m, Ø 0,70–0,72 m e arcos a ≤ 1,2 m. A NR-12 dá 1,10–1,20 m acima do piso superior; os 1,40 m do ABS ficam acima dessa faixa se ela for lida como máximo. ASTM F1166: gaiola acima de 4,57 m, início a 2,13 m (Fig. 96: 2134 mm), 1067 mm acima do convés superior e 1372 mm acima de patamar intermediário."
     },
     {
       "tipo": "atencao",
-      "texto": "Gaiola — limites divergentes: obrigatória acima de 3,0 m (Equinor), 3,5 m (NR-12), 4,5 m (ABS) ou ≥ 6 m (NR-34). Início: 2,0 m (NR-12/NR-34), 2,2–2,5 m (ABS), 2,2–3,0 m (Equinor). Acima do topo: 1,10–1,20 m (NR-12), 1,0 m (NR-34), 1400 mm (ABS), 1100 mm (Equinor). Para atender a todas: gaiola acima de 3,0 m de altura, iniciando entre 2,2 e 2,5 m, ultrapassando o topo em 1,40 m, Ø 0,70–0,72 m e arcos a ≤ 1,2 m. A NR-12 dá 1,10–1,20 m acima do piso superior; os 1,40 m do ABS ficam acima dessa faixa se ela for lida como máximo. O padrão do FPSO Peregrino inicia a gaiola a 2134 mm e a estende 1372 mm acima do piso. ASTM F1166: gaiola acima de 4,57 m, início a 2,13 m (Fig. 96: 2134 mm), 1067 mm acima do convés superior e 1372 mm acima de patamar intermediário — o padrão do FPSO Peregrino (2134 / 1372 mm) coincide com a F1166."
+      "texto": "Primeira barra e espaçamento: NR-12 permite até 0,55 m do piso e NR-18 até 0,40 m. O espaçamento entre barras vai de 250–300 mm (NR-12/NR-18) a 275–300 mm (ABS) — 280 a 300 mm atende a todas."
     },
     {
       "tipo": "atencao",
-      "texto": "Primeira barra e espaçamento: NR-12 permite até 0,55 m do piso, NR-18 até 0,40 m e Equinor 180–290 mm. O espaçamento entre barras vai de 250–300 mm (NR-12/NR-18/Equinor) a 275–300 mm (ABS) — 280 a 300 mm atende a todas."
-    },
-    {
-      "tipo": "atencao",
-      "texto": "Altura de lance: NR-12/NR-18 permitem 10 m em lance único e 6 m entre plataformas; NR-34 exige patamar a cada 9 m; ABS limita a 6,0 m sem plataforma; Equinor 9 m sem plataforma / 6 m com. Trava-quedas: NR-18 exige SPIQ acima de 2 m; ABS exige trilho/cabo acima de 6,1 m. ASTM F1166: lance contínuo ≤ 9,14 m e proteção positiva (trilho/cabo) acima de 6,1 m; gaiola sozinha não conta como proteção. NR-35 Anexo III: plataformas de descanso obrigatórias acima de 10,00 m, a no máximo 6,00 m entre si, laterais ou basculantes; SPQ obrigatório em escada fixa vertical de uso individual (a NR-35 se aplica acima de 2,0 m — 35.2.1); em escada existente (ou com projeto em execução) usada só como acesso, o SPQ (alínea f do 5.2.1.1) pode ser dispensado se comprovada a incompatibilidade do SPIQ (5.2.1.1.2)."
+      "texto": "Altura de lance: NR-12/NR-18 permitem 10 m em lance único e 6 m entre plataformas; NR-34 exige patamar a cada 9 m; ABS limita a 6,0 m sem plataforma; Trava-quedas: NR-18 exige SPIQ acima de 2 m; ABS exige trilho/cabo acima de 6,1 m. ASTM F1166: lance contínuo ≤ 9,14 m e proteção positiva (trilho/cabo) acima de 6,1 m; gaiola sozinha não conta como proteção. NR-35 Anexo III: plataformas de descanso obrigatórias acima de 10,00 m, a no máximo 6,00 m entre si, laterais ou basculantes; SPQ obrigatório em escada fixa vertical de uso individual (a NR-35 se aplica acima de 2,0 m — 35.2.1); em escada existente (ou com projeto em execução) usada só como acesso, o SPQ (alínea f do 5.2.1.1) pode ser dispensado se comprovada a incompatibilidade do SPIQ (5.2.1.1.2)."
     },
     {
       "tipo": "atencao",
@@ -2605,10 +2114,6 @@
     },
     {
       "tipo": "info",
-      "texto": "Desenho EQN-VERTICAL-LADDER: desenho padrão Cameron para a sonda Peregrino II (doc. Statoil C140-CS-N-XG-0160-01, rev. 02Z, as built 2016), que remete à ISO 14122-4 (2004) 4.7.1.2 para a gaiola estendida. Cotas lidas do desenho vetorial."
-    },
-    {
-      "tipo": "info",
       "texto": "Catálogo de fabricante (ABS Safety, \"ABS Fixed Vertical Ladder SL1-XXX\", em 02 - Brochures) — apenas referência, não é requisito: segundo o fabricante, DIN EN ISO 14122-4 / DIN 18799-1 exigem proteção contra quedas a partir de 3 m de altura de queda; acima de 10 m em lance único só trava-quedas EN 353-1; fixação superior a no máx. 560 mm abaixo da saída; fixações a no máx. 1960 mm na vertical, em pares; eixo da barra a ≥ 185 mm da parede e borda frontal a ≥ 200 mm; carga de cálculo 3 kN por montante (6 kN por escada)."
     },
     {
@@ -2619,8 +2124,6 @@
   "calculadora_perfis": {
     "nr12": "NR-12 — máquinas e equipamentos",
     "nr18": "NR-18 — construção",
-    "abs": "ABS — offshore (ERGO)",
-    "eqn": "Equinor — padrão Peregrino II",
-    "fpso": "FPSO — padrão Equinor/Maersk Peregrino"
+    "abs": "ABS — offshore (ERGO)"
   }
 }

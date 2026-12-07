@@ -99,8 +99,16 @@ def verificar_publico():
         if not ignorado(rel, eh_dir, regras):
             vaza_local.append(f"{rel} não está no .gitignore")
     locais = json.load(open("conteudo/normas_local.json", encoding="utf-8")) if os.path.exists("conteudo/normas_local.json") else []
-    termos = {n["id"] for n in locais} | {n["arquivo"].replace("\\", "/").rsplit("/", 1)[-1] for n in locais if n.get("arquivo")}
-    rx_local = re.compile("|".join(r"(?<![\w.-])" + re.escape(t) + r"(?![\w-])" for t in sorted(termos, key=len, reverse=True))) if termos else None
+    ids_loc = {n["id"] for n in locais}
+    pdfs_loc = {n["arquivo"].replace("\\", "/").rsplit("/", 1)[-1] for n in locais if n.get("arquivo")}
+    rx_tok = re.compile(r"[A-Za-z0-9][A-Za-z0-9._\-]*[A-Za-z0-9]")
+
+    def cita_local(t):
+        """id de norma local como token inteiro (conjunto, rápido) ou nome do PDF de origem (substring)."""
+        ach = ids_loc & set(rx_tok.findall(t))
+        if ach:
+            return sorted(ach)[0]
+        return next((a for a in pdfs_loc if a in t), None)
     n_arq = 0
     for raiz, dirs, arqs in os.walk("."):
         rel_raiz = os.path.relpath(raiz, ".").replace("\\", "/")
@@ -112,10 +120,10 @@ def verificar_publico():
                 continue
             n_arq += 1
             ext = os.path.splitext(a)[1].lower()
-            if rx_local and ext in (".json", ".js", ".py", ".md", ".svg", ".html", ".css", ".txt"):
-                m = rx_local.search(open(rel, encoding="utf-8", errors="replace").read())
+            if locais and ext in (".json", ".js", ".py", ".md", ".svg", ".html", ".css", ".txt"):
+                m = cita_local(open(rel, encoding="utf-8", errors="replace").read())
                 if m:
-                    vaza_local.append(f"{rel} cita norma LOCAL (spec de cliente): {m.group(0)}")
+                    vaza_local.append(f"{rel} cita norma LOCAL (spec de cliente): {m}")
             if ext in EXT_IMG and rel not in PROPRIAS and not rel.startswith("assets/figuras/esquemas/"):
                 imagens.append(rel)
             elif ext == ".svg":

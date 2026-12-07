@@ -3,6 +3,7 @@
 Uso (da pasta do projeto, com PYTHONIOENCODING=utf-8):
     python -P ferramentas/catalogar.py extrair   # 1) texto das 2 primeiras págs (cache) + OCR das digitalizadas
     python -P ferramentas/catalogar.py           # 2) gera conteudo/catalogo.json a partir do cache
+    python -P ferramentas/catalogar.py --separar # só refaz a divisão público × local (catalogo_local.json, specs de cliente)
 
 O acervo é SOMENTE LEITURA: o script só lê T:\\ENG\\Literature e grava
 conteudo/catalogo.json. O cache de texto fica em %TEMP%\\uva_cat (caminho curto,
@@ -41,6 +42,28 @@ BS = chr(92)
 LONG = BS + BS + "?" + BS          # prefixo de caminho longo do Windows
 PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAIDA = os.path.join(PROJ, "conteudo", "catalogo.json")
+SAIDA_LOCAL = os.path.join(PROJ, "conteudo", "catalogo_local.json")  # specs de cliente (.gitignore)
+CLIENTES = {"Equinor", "SBM", "MODEC", "Gran Services", "Gran IHC"}
+
+
+def _pdfs_locais():
+    p = os.path.join(PROJ, "conteudo", "normas_local.json")
+    nn = json.load(open(p, encoding="utf-8")) if os.path.isfile(p) else []
+    return {n.get("arquivo", "").replace(chr(92), "/").lower() for n in nn}
+
+
+def eh_cliente(e, _loc=[]):
+    """Documento de projeto de cliente (spec/procedimento/desenho) ou PDF importado como norma LOCAL: só no catálogo
+    LOCAL (decisão do usuário 07/dez/2026)."""
+    if not _loc:
+        _loc.append(_pdfs_locais())
+    if e.get("arquivo", "").replace(chr(92), "/").lower() in _loc[0]:
+        return True
+    if e["orgao"] == "Gran IHC":
+        return e["tipo"] != "catalogo"  # catálogos de produto do fabricante ficam públicos
+    return e["orgao"] in CLIENTES or (e["orgao"] == "Petrobras" and e["tipo"] != "norma")
+
+
 TMP = os.path.join(tempfile.gettempdir(), "uva_cat")
 CACHE = os.path.join(TMP, "pag1.json")
 OCR = os.path.join(TMP, "ocr.json")
@@ -1175,8 +1198,9 @@ def main():
         return (sem_acento(e["orgao"]).upper(), c, e["edicao"], e["arquivo"])
 
     cat.sort(key=chave)
-    with open(SAIDA, "w", encoding="utf-8") as f:   # compacto: uma entrada por linha
-        f.write("[\n" + ",\n".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) for e in cat) + "\n]\n")
+    # specs de CLIENTE só na camada local: conteudo/catalogo_local.json (fora do git); o resto no catálogo público
+    escrever(SAIDA, [e for e in cat if not eh_cliente(e)])
+    escrever(SAIDA_LOCAL, [e for e in cat if eh_cliente(e)])
     print("arquivos considerados:", len(arquivos), "| entradas:", len(cat), "| cópias removidas:", len(arquivos) - len(cat),
           "| por conteúdo idêntico (nome diferente):", sum(1 for u in unidades if u.get("hash")),
           "| tamanho ilegível:", sum(1 for _, s in arquivos if s < 0))
@@ -1187,5 +1211,26 @@ def main():
     print("sem título:", sum(1 for e in cat if not e["titulo"]))
 
 
+def escrever(saida, parte):
+    with open(saida, "w", encoding="utf-8") as f:   # compacto: uma entrada por linha
+        f.write("[\n" + ",\n".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) for e in parte) + "\n]\n")
+
+
+def separar():
+    """Redivide catalogo.json + catalogo_local.json pela regra eh_cliente (sem reler o acervo)."""
+    cat = []
+    for p in (SAIDA, SAIDA_LOCAL):
+        if os.path.isfile(p):
+            cat += json.load(open(p, encoding="utf-8"))
+    pub = [e for e in cat if not eh_cliente(e)]
+    loc = [e for e in cat if eh_cliente(e)]
+    escrever(SAIDA, pub)
+    escrever(SAIDA_LOCAL, loc)
+    print(f"catálogo: {len(pub)} públicos + {len(loc)} locais (specs de cliente / normas locais)")
+
+
 if __name__ == "__main__":
-    main()
+    if "--separar" in sys.argv:
+        separar()
+    else:
+        main()

@@ -2,7 +2,7 @@
   "id": "guarda-corpo",
   "titulo": "Guarda-corpo, corrimão e rodapé",
   "categoria": "Acessos e circulação",
-  "resumo": "Sistema de proteção contra quedas (guarda-corpo / balaustrada) em periferias, plataformas, passarelas, escadas e aberturas no piso: quando é obrigatório, alturas do travessão superior e intermediário, rodapé, corrimão (seção e diâmetro), espaçamento de montantes e vãos, cargas de projeto e ensaios de desempenho, ancoragem, materiais, fechamento com tela e corrimão de tempestade (storm rail), segundo NR-12, NR-18, NR-34, NR-37, ABS, ASTM F1166, ISO 14122-2, desenho padrão Equinor/Peregrino ABNT NBR 15708-2 (guarda-corpo em PRFV pultrudado para óleo e gás: geometria, fixações, ensaios de tipo e de recebimento, marcação) e, para edificações, ABNT NBR 14718:2019.",
+  "resumo": "Sistema de proteção contra quedas (guarda-corpo / balaustrada) em periferias, plataformas, passarelas, escadas e aberturas no piso: quando é obrigatório, alturas do travessão superior e intermediário, rodapé, corrimão (seção e diâmetro), espaçamento de montantes e vãos, cargas de projeto e ensaios de desempenho, ancoragem, materiais, fechamento com tela e corrimão de tempestade (storm rail), segundo NR-12, NR-18, NR-34, NR-37, ABS, ASTM F1166, ISO 14122-2, ABNT NBR 15708-2 (guarda-corpo em PRFV pultrudado para óleo e gás: geometria, fixações, ensaios de tipo e de recebimento, marcação) e, para edificações, ABNT NBR 14718:2019.",
   "palavras_chave": [
     "guarda-corpo",
     "guarda corpo",
@@ -904,19 +904,6 @@
     },
     {
       "grupo": "Alturas e travessões",
-      "parametro": "Guarda-corpo padrão FPSO Peregrino — altura e barras",
-      "valor": "1100 mm do topo do piso (T.O.S.); barras a 340 / 720 / 1100 mm (vãos 340 + 380 + 380)",
-      "min": 1100,
-      "max": 1100,
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Desenho PE-FD-06-S-ST-20006-001 C3",
-      "pagina": 6,
-      "nota": "Lido das cotas do desenho padrão (não de texto). A spec (FPTS-31, 4.4) remete aos desenhos padrão de guarda-corpo, substituídos pelo 20006-001 na Rev. C1.",
-      "cota": "esquemas/guarda-corpo-elevacao.svg#altura"
-    },
-    {
-      "grupo": "Alturas e travessões",
       "parametro": "Altura do guarda-corpo fixo",
       "valor": "1067 mm (42 in.) do piso ao EIXO do travessão superior",
       "min": 1067,
@@ -1228,18 +1215,6 @@
     },
     {
       "grupo": "Rodapé",
-      "parametro": "Rodapé (kick plate) padrão FPSO Peregrino",
-      "valor": "Barra chata FB 100 x 6, na linha de centro do tubo; dispensado se houver braçola (coaming)",
-      "min": 100,
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Desenho PE-FD-06-S-ST-20006-001 C3",
-      "pagina": 6,
-      "nota": "Lido do desenho. Nas seções A-A/B-B o rodapé fica com folga de 20 mm acima do topo da chapa/grade.",
-      "cota": "esquemas/guarda-corpo-elevacao.svg#rodape"
-    },
-    {
-      "grupo": "Rodapé",
       "parametro": "Rodapé (toeboard)",
       "valor": "102 mm (4 in.), a 6 mm (¼ in.) acima do piso",
       "min": 102,
@@ -1429,19 +1404,6 @@
     },
     {
       "grupo": "Corrimão (seção, diâmetro, folgas)",
-      "parametro": "Tubo do guarda-corpo padrão FPSO Peregrino",
-      "valor": "Tubo Ø 48 x 5 (montantes e barras); curvas R100",
-      "min": 48,
-      "max": 48,
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Desenho PE-FD-06-S-ST-20006-001 C3",
-      "pagina": 6,
-      "nota": "Lido do desenho. Removível: montante Ø48 em luva Ø60 x 4 com 150 mm de encaixe e parafuso M12 (seção C-C).",
-      "cota": "esquemas/guarda-corpo-corte-borda.svg#diametro"
-    },
-    {
-      "grupo": "Corrimão (seção, diâmetro, folgas)",
       "parametro": "Tubo do guarda-corpo",
       "valor": "Tubo de aço NPS 38 mm (1½ in.) Schedule 40; não usar seção quadrada",
       "norma": "ASTM-F1166",
@@ -1588,18 +1550,6 @@
       "norma": "ABS-ERGO",
       "item": "Sec. 4, 4.1 ii), iii) e v)",
       "pagina": 31
-    },
-    {
-      "grupo": "Montantes e vãos",
-      "parametro": "Montantes padrão FPSO Peregrino",
-      "valor": "Centros de montantes ≤ 1500 mm; painel duplo ≤ 3000 mm; folga entre painéis 150 mm; painel de asa (wing) ≤ 600 mm",
-      "max": 1500,
-      "unidade": "mm",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Desenho PE-FD-06-S-ST-20006-001 C3",
-      "pagina": 6,
-      "nota": "Lido do desenho. Montante fixado ao topo (seção A-A, solda 5 mm) ou lateral com chapa de reforço 9 mm e 150 mm abaixo do T.O.S. (seção B-B).",
-      "cota": "esquemas/guarda-corpo-elevacao.svg#montantes"
     },
     {
       "grupo": "Montantes e vãos",
@@ -2482,23 +2432,6 @@
     },
     {
       "grupo": "Fabricação",
-      "parametro": "Categoria de inspeção de solda (guarda-corpo / handrail)",
-      "valor": "Categoria III — Secundária (outfitting: escadas, escadas marinheiro, guarda-corpo, plataformas de acesso)",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Adendo, Tabela 2",
-      "pagina": 5,
-      "nota": "Extensão de ensaios na Tabela 1: visual 100%; MT/UT por amostragem (≈2–5%)."
-    },
-    {
-      "grupo": "Fabricação",
-      "parametro": "Desenho padrão de guarda-corpo",
-      "valor": "PE-FD-06-S-ST-20006-001 (substitui YYYY-01-00003/4)",
-      "norma": "EQN-PE-FD-00-S-SP-00001",
-      "item": "Adendo, Rev. C1 — seção 4.4",
-      "pagina": 3
-    },
-    {
-      "grupo": "Fabricação",
       "parametro": "Elementos em aço galvanizado",
       "valor": "Não podem sofrer danos no tratamento superficial (solda, lixamento e outros)",
       "norma": "NBR-14718",
@@ -2651,7 +2584,7 @@
   "notas": [
     {
       "tipo": "atencao",
-      "texto": "ALTURA DO TRAVESSÃO SUPERIOR diverge entre normas: NR-12 1,10–1,20 m (acesso a máquinas; ≥ 1,00 m para instalações anteriores a 24/12/2010); NR-12 Figura 3 1000–1100 mm (só plataformas de abastecimento ou que acumulam sujidades); NR-18 1,20 m (obra) e NR-34 andaime 1,20 m; NR-34 plataforma < 2 m, andaime multidirecional e balaustrada de flutuante ≥ 1,00 m; ABS 1070 mm (unidades marítimas, notação ERGO); desenho Equinor/Peregrino 1100 mm. Em FPSO sob NR-37 com equipamento/máquina, 1100 mm atende NR-12 (7 c) e supera o ABS. ASTM F1166 (marítimo): 1067 mm ao eixo do travessão (1000 mm em locais sob a Convenção de Linhas de Carga); a ISO 14122-2 remete o guarda-corpo à ISO 14122-3 e só cita 900–1100 mm junto a frestas de 120–180 mm. NBR 14718 (edificações): H ≥ 1,10 m acima da ZEN; sobre mureta com recuo ≤ 0,10 m, APR ≥ 0,90 m acima da mureta (mureta > 0,70 m: só H > 1,10 m). Os 1067/1070 mm de ASTM/ABS NÃO atendem a NBR 14718 nem a NR-12 (7 c). NBR 15708-2 (guarda-corpo em PRFV, óleo e gás): corrimão a 1 100 mm (Figura 2, cota A) — igual ao padrão Equinor e dentro da faixa da NR-12."
+      "texto": "ALTURA DO TRAVESSÃO SUPERIOR diverge entre normas: NR-12 1,10–1,20 m (acesso a máquinas; ≥ 1,00 m para instalações anteriores a 24/12/2010); NR-12 Figura 3 1000–1100 mm (só plataformas de abastecimento ou que acumulam sujidades); NR-18 1,20 m (obra) e NR-34 andaime 1,20 m; NR-34 plataforma < 2 m, andaime multidirecional e balaustrada de flutuante ≥ 1,00 m; ABS 1070 mm (unidades marítimas, notação ERGO). Em FPSO sob NR-37 com equipamento/máquina, 1100 mm atende NR-12 (7 c) e supera o ABS. ASTM F1166 (marítimo): 1067 mm ao eixo do travessão (1000 mm em locais sob a Convenção de Linhas de Carga); a ISO 14122-2 remete o guarda-corpo à ISO 14122-3 e só cita 900–1100 mm junto a frestas de 120–180 mm. NBR 14718 (edificações): H ≥ 1,10 m acima da ZEN; sobre mureta com recuo ≤ 0,10 m, APR ≥ 0,90 m acima da mureta (mureta > 0,70 m: só H > 1,10 m). Os 1067/1070 mm de ASTM/ABS NÃO atendem a NBR 14718 nem a NR-12 (7 c). NBR 15708-2 (guarda-corpo em PRFV, óleo e gás): corrimão a 1 100 mm (Figura 2, cota A) — dentro da faixa da NR-12."
     },
     {
       "tipo": "atencao",
@@ -2659,15 +2592,15 @@
     },
     {
       "tipo": "atencao",
-      "texto": "RODAPÉ diverge: NR-12 ≥ 0,20 m; NR-18 ≥ 0,15 m (rente ao piso); NR-34 0,20 m (andaime, 34.11.12, e plataforma < 2 m com piso > 1 m) ou 0,15 m (andaime multidirecional); NR-12 Figura 3 ≥ 75 mm; ABS 100 mm com folga ≤ 6 mm; Equinor FB 100x6. Um rodapé de 100 mm (ABS/Equinor) NÃO atende NR-12 (7 e) nem NR-18 — verificar qual regra se aplica ao equipamento. Folga ao piso também diverge: ABS ≤ 6 mm, NR-18 rente à superfície, NR-12 Figura 3 ≤ 50 mm; o desenho Equinor deixa 20 mm acima da chapa/grade (atende só a NR-12 Figura 3). ASTM F1166: 102 mm a 6 mm do piso; ISO 14122-2: ≥ 100 mm quando a fresta junto à borda passa de 20 mm (localmente ≥ 50 mm). NBR 14718 (edificações) não fixa altura de rodapé: exige barreira que não deixe passar esfera de Ø 50 mm rolando pelo piso (rodapé, mureta ou elemento do guarda-corpo). NBR 15708-2 (PRFV, óleo e gás): rodapé tipo barra grega com altura mínima de 200 mm (D) — a ALTURA atende NR-12 e NR-18 — mas, pelas cotas da Figura 3, fica 10 mm acima do piso (90 mm na fixação d): não é 'rente' como pede a NR-18, passa dos ≤ 6 mm do ABS/ASTM e, em d), dos ≤ 50 mm da NR-12 Figura 3."
+      "texto": "RODAPÉ diverge: NR-12 ≥ 0,20 m; NR-18 ≥ 0,15 m (rente ao piso); NR-34 0,20 m (andaime, 34.11.12, e plataforma < 2 m com piso > 1 m) ou 0,15 m (andaime multidirecional); NR-12 Figura 3 ≥ 75 mm; ABS 100 mm com folga ≤ 6 mm. Um rodapé de 100 mm (ABS) NÃO atende NR-12 (7 e) nem NR-18 — verificar qual regra se aplica ao equipamento. Folga ao piso também diverge: ABS ≤ 6 mm, NR-18 rente à superfície, NR-12 Figura 3 ≤ 50 mm. ASTM F1166: 102 mm a 6 mm do piso; ISO 14122-2: ≥ 100 mm quando a fresta junto à borda passa de 20 mm (localmente ≥ 50 mm). NBR 14718 (edificações) não fixa altura de rodapé: exige barreira que não deixe passar esfera de Ø 50 mm rolando pelo piso (rodapé, mureta ou elemento do guarda-corpo). NBR 15708-2 (PRFV, óleo e gás): rodapé tipo barra grega com altura mínima de 200 mm (D) — a ALTURA atende NR-12 e NR-18 — mas, pelas cotas da Figura 3, fica 10 mm acima do piso (90 mm na fixação d): não é 'rente' como pede a NR-18, passa dos ≤ 6 mm do ABS/ASTM e, em d), dos ≤ 50 mm da NR-12 Figura 3."
     },
     {
       "tipo": "atencao",
-      "texto": "TRAVESSÃO INTERMEDIÁRIO: NR-12 e NR-18 fixam 0,70 m; ABS usa 500 mm (passarela, Fig. 2) ou 425 mm acima do rodapé (Fig. 11) e, em borda de convés, várias barras com vão ≤ 380 mm e ≤ 230 mm junto ao piso (Fig. 12); Equinor usa duas barras intermediárias (340 e 720 mm). O padrão Equinor/ABS de barras múltiplas não tem barra exatamente a 0,70 m. Equinor: barra inferior a 340 mm; verificar a abertura ≤ 230 mm do ABS 4.4 ii) quando não houver rodapé. ASTM F1166: um intermediário 457 mm abaixo do eixo do topo (≈ 610 mm do piso); guarda-corpo especial com dois (394 e 203 mm). NBR 15708-2 (PRFV): no mínimo uma travessa, a 700 mm do piso (B) — igual a NR-12/NR-18; vão livre resultante ≈ 400 mm entre travessa e corrimão e ≈ 490–500 mm entre travessa e topo do rodapé (por diferença de cotas) — no limite do vão livre ≤ 500 mm da NR-12 Figura 3 e acima dos 380 mm do ABS."
+      "texto": "TRAVESSÃO INTERMEDIÁRIO: NR-12 e NR-18 fixam 0,70 m; ABS usa 500 mm (passarela, Fig. 2) ou 425 mm acima do rodapé (Fig. 11) e, em borda de convés, várias barras com vão ≤ 380 mm e ≤ 230 mm junto ao piso (Fig. 12). O padrão ABS de barras múltiplas não tem barra exatamente a 0,70 m. ASTM F1166: um intermediário 457 mm abaixo do eixo do topo (≈ 610 mm do piso); guarda-corpo especial com dois (394 e 203 mm). NBR 15708-2 (PRFV): no mínimo uma travessa, a 700 mm do piso (B) — igual a NR-12/NR-18; vão livre resultante ≈ 400 mm entre travessa e corrimão e ≈ 490–500 mm entre travessa e topo do rodapé (por diferença de cotas) — no limite do vão livre ≤ 500 mm da NR-12 Figura 3 e acima dos 380 mm do ABS."
     },
     {
       "tipo": "atencao",
-      "texto": "DIÂMETRO DO CORRIMÃO: NR-12 Figura 3 indica 25–38 mm para a barra superior (plataformas do item 9); ABS exige 40–50 mm; Equinor usa tubo Ø48. Não há conflito prático fora do caso do item 9 da NR-12, mas Ø48 fica fora da faixa da Figura 3. A NBR 15708-2 (PRFV) não fixa diâmetro nem seção — só proíbe superfícies planas no corrimão e na travessa (como a NR-12, 7 d)."
+      "texto": "DIÂMETRO DO CORRIMÃO: NR-12 Figura 3 indica 25–38 mm para a barra superior (plataformas do item 9); ABS exige 40–50 mm. Não há conflito prático fora do caso do item 9 da NR-12, mas os 40–50 mm do ABS ficam fora da faixa da Figura 3. A NBR 15708-2 (PRFV) não fixa diâmetro nem seção — só proíbe superfícies planas no corrimão e na travessa (como a NR-12, 7 d)."
     },
     {
       "tipo": "info",
@@ -2683,15 +2616,15 @@
     },
     {
       "tipo": "dica",
-      "texto": "Catálogo de fabricante no acervo: 02 - Brochures\\CATÁLOGOS FIBRA\\TA Guarda corpo_PDA_complete.pdf — PDA ABS nº 21-2106871-PDA de guarda-corpos em PRFV (GRANIHC), com padrões conforme NBR 15708-2 (2014/2015), padrão Petrobras e GC-NR12-2017. Apenas referência comercial, não norma. Os requisitos da NBR 15708-2 estão incorporados a esta ficha."
+      "texto": "Catálogo de fabricante no acervo (02 - Brochures\\CATÁLOGOS FIBRA): PDA ABS nº 21-2106871-PDA de guarda-corpos em PRFV (GRANIHC), com padrões conforme NBR 15708-2 (2014/2015), padrão Petrobras e GC-NR12-2017. Apenas referência comercial, não norma. Os requisitos da NBR 15708-2 estão incorporados a esta ficha."
     },
     {
       "tipo": "atencao",
-      "texto": "ESCOPO DA NBR 14718:2019: aplica-se a guarda-corpos de EDIFICAÇÕES (inclusive edificações industriais, comerciais, escolas, hospitais, terminais) e declara expressamente que NÃO se aplica à indústria do petróleo e gás natural nem a obras de infraestrutura e viárias (item 1). Em FPSO/plataformas valem NR-37, NR-12, ABS/regras de classe e as specs do cliente (ex. Equinor); em acesso a máquinas, NR-12/ISO 14122; em obra, NR-18. Num prédio industrial com máquinas (ex.: mezanino de galpão) podem valer NBR 14718 e NR-12 ao mesmo tempo — sugestão: atender ao mais restritivo de cada parâmetro. Para guarda-corpo em PRFV (fibra de vidro pultrudada) em plataformas, FPSO e instalações de óleo e gás, a norma brasileira aplicável é a ABNT NBR 15708-2 — que trata do produto (geometria, fixação, ensaios de tipo/recebimento, marcação), mas não substitui NR-37/NR-12/regras de classe quanto à obrigatoriedade."
+      "texto": "ESCOPO DA NBR 14718:2019: aplica-se a guarda-corpos de EDIFICAÇÕES (inclusive edificações industriais, comerciais, escolas, hospitais, terminais) e declara expressamente que NÃO se aplica à indústria do petróleo e gás natural nem a obras de infraestrutura e viárias (item 1). Em FPSO/plataformas valem NR-37, NR-12, ABS/regras de classe e as specs do cliente; em acesso a máquinas, NR-12/ISO 14122; em obra, NR-18. Num prédio industrial com máquinas (ex.: mezanino de galpão) podem valer NBR 14718 e NR-12 ao mesmo tempo — sugestão: atender ao mais restritivo de cada parâmetro. Para guarda-corpo em PRFV (fibra de vidro pultrudada) em plataformas, FPSO e instalações de óleo e gás, a norma brasileira aplicável é a ABNT NBR 15708-2 — que trata do produto (geometria, fixação, ensaios de tipo/recebimento, marcação), mas não substitui NR-37/NR-12/regras de classe quanto à obrigatoriedade."
     },
     {
       "tipo": "atencao",
-      "texto": "VÃOS / ABERTURAS: a NBR 14718 (edificação, pensada para crianças e público) limita vão-luz vertical e horizontal a ≤ 0,11 m, exige fechamento onde houver apoio escalável até 0,45 m e limita o avanço sobre a borda a 0,05 m (esfera de 0,09 m). As normas industriais/marítimas admitem vãos muito maiores: NR-12 Figura 3 ≤ 500 mm, NR-34 < 50 cm, ABS ≤ 380 mm (≤ 230 mm junto ao piso), Equinor 340/380 mm, ASTM F1166 intermediário 457 mm abaixo do topo. Um guarda-corpo industrial de travessas horizontais (que são escaláveis) NÃO atende a NBR 14718 — em áreas de edificação com acesso de público, prever tela/painel ou balaústres a ≤ 0,11 m. NBR 15708-2 (PRFV): montantes a ≤ 1 500 mm, travessa a 700 mm, rodapé ≥ 200 mm; descontinuidade do corrimão 75–120 mm (acima disso, peça de fechamento) — INCOMPATÍVEL com o ABS Figura 2 (C), que limita a folga a ≤ 50 mm (a 15708-2 exige no mínimo 75 mm): nenhum valor atende às duas; compatível com a ASTM F1166 (≤ 152 mm). ISO 14122-3:2001: travessões com vão ≤ 500 mm, balaústres ≤ 180 mm, interrupção do corrimão 75–120 mm (igual à NBR 15708-2) — também incompatível com o ≤ 50 mm do ABS."
+      "texto": "VÃOS / ABERTURAS: a NBR 14718 (edificação, pensada para crianças e público) limita vão-luz vertical e horizontal a ≤ 0,11 m, exige fechamento onde houver apoio escalável até 0,45 m e limita o avanço sobre a borda a 0,05 m (esfera de 0,09 m). As normas industriais/marítimas admitem vãos muito maiores: NR-12 Figura 3 ≤ 500 mm, NR-34 < 50 cm, ABS ≤ 380 mm (≤ 230 mm junto ao piso), ASTM F1166 intermediário 457 mm abaixo do topo. Um guarda-corpo industrial de travessas horizontais (que são escaláveis) NÃO atende a NBR 14718 — em áreas de edificação com acesso de público, prever tela/painel ou balaústres a ≤ 0,11 m. NBR 15708-2 (PRFV): montantes a ≤ 1 500 mm, travessa a 700 mm, rodapé ≥ 200 mm; descontinuidade do corrimão 75–120 mm (acima disso, peça de fechamento) — INCOMPATÍVEL com o ABS Figura 2 (C), que limita a folga a ≤ 50 mm (a 15708-2 exige no mínimo 75 mm): nenhum valor atende às duas; compatível com a ASTM F1166 (≤ 152 mm). ISO 14122-3:2001: travessões com vão ≤ 500 mm, balaústres ≤ 180 mm, interrupção do corrimão 75–120 mm (igual à NBR 15708-2) — também incompatível com o ≤ 50 mm do ABS."
     },
     {
       "tipo": "atencao",
