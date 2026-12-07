@@ -252,7 +252,10 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    tubo-pequeno-diametro-sanitario, tubo-centrifugado (cotas t-min, t-media, ovalizacao, retilineidade, bisel, sobremetal…).
    O genérico fica só na temática tubulacao-processo. Bloco B do acervo (ABS MVR, CNEN, MSS, ISA, OHSAS, AWS, IMCA…) e bloco C
    (specs de cliente, só local) estão com OUTRA sessão (projeto-uva-ef, 07/dez) — não mexer em docs_acervo_b.py/conteudo/docs/acervo-b-*.
-   Próximo: seguir trocando genéricos (asme-ii-arame-diametro 97, ensaio-tracao-corpo-prova 95, asme-ii-chapa-folha-tira 72, asme-ii-fundido 60).
+   LOTE 11 (07/dez): asme-ii-arame-diametro (97 resumos, 144 cotas) trocado e APAGADO → barra-produtos-asme-ii (34),
+   arame-vareta-solda-nua (15), arame-revestido-metalico (13), arame-trefilado-fio-maquina (13), eletrodo-revestido-smaw (8),
+   arame-tubular-fcaw, tig-eletrodo-tungstenio-inserto, brasagem-junta-metal-adicao; molas/protensão → arame-mola-ensaios.
+   Próximo: seguir trocando genéricos (ensaio-tracao-corpo-prova 95, asme-ii-chapa-folha-tira 72, asme-ii-fundido 60).
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
