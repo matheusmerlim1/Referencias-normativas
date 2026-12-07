@@ -1,0 +1,72 @@
+{
+ "id": "ABS-MVR-5C2-2022",
+ "titulo": "ABS Marine Vessel Rules 2022 — Parte 5C, capítulos 7 a 18: passageiros, gaseiros, químicos e outros tipos",
+ "secoes": [
+  {
+   "titulo": "Organização",
+   "item": "5C-7 a 5C-18",
+   "texto": "Requisitos por tipo de navio: 5C-7 passageiros; 5C-8 gaseiros (texto do Código IGC com interpretações da ABS); 5C-9 químicos a granel (Código IBC); 5C-10 transportadores de veículos; 5C-11 navios de água; 5C-12 gaseiros com tanques de membrana; 5C-13 navios que usam gás ou outros combustíveis de baixo ponto de fulgor (Código IGF); 5C-14 combate a incêndio; 5C-15 recolhimento de óleo; 5C-16 escolta; 5C-17 reboque; 5C-18 pesqueiros.",
+   "figuras": ["esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg"]
+  },
+  {
+   "titulo": "Gaseiros — extensão de avaria",
+   "item": "5C-8-2/3.1",
+   "texto": "A localização dos tanques e a estabilidade avariada usam avarias de costado e de fundo com extensões padronizadas; vale a menor entre o valor relativo e o absoluto. Avaria de fundo maior no trecho de 0,3L a partir da perpendicular de vante.",
+   "valores": [
+    {"parametro": "Avaria lateral — extensão transversal", "valor": "B/5 ou 11,5 m (o menor), medida para dentro na linha de carga de verão; vertical sem limite para cima", "item": "5C-8-2/3.1.1.2, 3.1.1.3", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#avaria-lateral"},
+    {"parametro": "Avaria de fundo — extensão transversal (0,3L de vante / resto)", "valor": "B/6 ou 10 m / B/6 ou 5 m (o menor)", "item": "5C-8-2/3.1.2.2", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#boca"},
+    {"parametro": "Avaria de fundo — extensão vertical", "valor": "B/15 ou 2 m (o menor), do fundo moldado na linha de centro", "item": "5C-8-2/3.1.2.3", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#avaria-fundo"},
+    {"parametro": "Avaria de fundo — extensão longitudinal", "valor": "1/3 L^(2/3) ou 14,5 m (o menor)", "item": "5C-8-2/3.1.2.1", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#avaria-fundo", "nota": "Cota aproximada (o esquema é uma seção transversal)."}
+   ],
+   "figuras": ["esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg"]
+  },
+  {
+   "titulo": "Gaseiros — localização dos tanques de carga",
+   "item": "5C-8-2/4.1",
+   "texto": "Tanques de carga recuados para dentro: no tipo 1G, do costado pela extensão transversal de avaria e do fundo pela vertical; nos tipos 2G/2PG, do fundo pela vertical; em todos, nunca a menos de uma distância mínima d que cresce com o volume do tanque.",
+   "valores": [
+    {"parametro": "Distância mínima d — Vc ≤ 1 000 m³", "valor": "0,8 m", "item": "5C-8-2/4.1.1.1", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#d-minimo"},
+    {"parametro": "d — 1 000 < Vc < 5 000 m³", "valor": "0,75 + Vc × 0,2/4 000 m", "item": "5C-8-2/4.1.1.2", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#d-minimo"},
+    {"parametro": "d — 5 000 ≤ Vc < 30 000 m³", "valor": "0,8 + Vc/25 000 m", "item": "5C-8-2/4.1.1.3", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#d-minimo"},
+    {"parametro": "d — Vc ≥ 30 000 m³", "valor": "2 m", "item": "5C-8-2/4.1.1.4", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#d-minimo", "nota": "Vc = 100 % do volume bruto de projeto do tanque."}
+   ],
+   "figuras": ["esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg"]
+  },
+  {
+   "titulo": "Químicos — avaria e localização dos tanques",
+   "item": "5C-9-2/5.1, 6.1",
+   "texto": "Mesmo critério do IBC: navios tipo 1 têm tanques recuados do costado pela extensão transversal e do fundo pela vertical; tipo 2, só do fundo; tipo 3 sem exigência. Tanques de slop diluído de lavagem ficam fora da regra.",
+   "valores": [
+    {"parametro": "Avaria lateral — extensão transversal", "valor": "B/5 ou 11,5 m (o menor)", "item": "5C-9-2/5.1.1.2", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#avaria-lateral"},
+    {"parametro": "Avaria de fundo — extensão vertical", "valor": "B/15 ou 6 m (o menor)", "item": "5C-9-2/5.1.2.3", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#avaria-fundo"},
+    {"parametro": "Distância mínima do tanque ao casco (tipos 1 e 2)", "valor": "≥ 760 mm do chapeamento", "item": "5C-9-2/6.1.1, 6.1.2", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#d-minimo"}
+   ],
+   "figuras": ["esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg"]
+  },
+  {
+   "titulo": "Transportadores de veículos — ventilação",
+   "item": "5C-10-4",
+   "texto": "Espaços de veículos com ventilação mecânica independente por porão, arranjada para evitar estratificação e bolsões de gás; dutos e registros de aço; saídas em local seguro, longe de fontes de ignição.",
+   "valores": [
+    {"parametro": "Entrada dos dutos de exaustão", "valor": "a até 450 mm acima do convés de veículos", "item": "5C-10-4 (ventilação)", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#exaustao-conves"}
+   ],
+   "figuras": ["esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg"]
+  },
+  {
+   "titulo": "Combustível gás ou de baixo fulgor — eclusas de ar",
+   "item": "5C-13 (IGF, 12)",
+   "texto": "Eclusa de ar é um espaço fechado por anteparas estanques a gás com duas portas praticamente estanques a gás, autofechantes e sem dispositivo de retenção, entre área perigosa e área segura; acessos a espaços de contenção inertizados vedados contra vazamento de gás inerte.",
+   "valores": [
+    {"parametro": "Espaçamento entre as duas portas", "valor": "≥ 1,5 m e ≤ 2,5 m", "item": "5C-13 (IGF 12.1)", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#eclusa-portas"},
+    {"parametro": "Soleira das portas da eclusa", "valor": "≥ 300 mm (salvo regra de Linha de Carga)", "item": "5C-13 (IGF 12.1)", "cota": "esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg#eclusa-soleira"}
+   ],
+   "figuras": ["esquemas/gaseiro-quimico-tanque-localizacao-avaria.svg"]
+  },
+  {
+   "titulo": "Passageiros e demais tipos",
+   "item": "5C-7, 5C-14 a 5C-18",
+   "texto": "Navios de passageiros: escantilhões de conveses, cavernas e anteparas por fórmulas próprias (com cálculos adicionais a partir de 122 m), além de regras de compartimentação e de aberturas. Combate a incêndio, recolhimento de óleo, escolta, reboque e pesca trazem equipamentos, estabilidade e arranjo de convés específicos (ver também a Parte 5D para OSV).",
+   "figuras": ["esquemas/navio-conves-aberturas-alturas.svg"]
+  }
+ ]
+}

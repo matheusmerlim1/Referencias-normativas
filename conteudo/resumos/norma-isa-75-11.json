@@ -1,0 +1,33 @@
+{
+ "id": "ISA-75.11",
+ "titulo": "ANSI/ISA-75.11-1985 (R1997) — Característica inerente de vazão e rangeabilidade de válvulas de controle",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 2",
+   "texto": "Define como o fabricante declara a característica inerente de vazão e a rangeabilidade de válvulas de controle e os critérios para a válvula real aderir ao declarado. Característica inerente: relação entre vazão e curso do obturador, do fechado ao curso nominal, com queda de pressão constante. Rangeabilidade inerente: razão entre o maior e o menor Cv dentro dos quais o desvio fica no limite da seção 4. Coeficiente relativo φ = Cv no curso / Cv no curso nominal; curso relativo h = curso / curso nominal. Cv conforme ISA-75.01 e ensaio pela 75.02.",
+   "figuras": ["esquemas/valvula-controle-caracteristica-ruido.svg"]
+  },
+  {
+   "titulo": "Declaração do fabricante",
+   "item": "3",
+   "texto": "Para cada tamanho, tipo e trim o fabricante publica a característica em gráfico ou tabela, de preferência com o nome genérico (linear, igual porcentagem…). Se o maior Cv que atende à seção 4 for menor que o Cv nominal, ele deve ser informado.",
+   "valores": [
+    {"parametro": "Pontos de curso obrigatórios na tabela de Cv", "valor": "5 %, 10 %, 20 % e a cada 10 % até 100 % do curso nominal", "item": "3.2", "cota": "esquemas/valvula-controle-caracteristica-ruido.svg#curso"}
+   ]
+  },
+  {
+   "titulo": "Desvios permitidos",
+   "item": "4, Tabela 1, Figura 1",
+   "texto": "No ensaio pela 75.02, cada Cv medido pode desviar do publicado no máximo ±10 φ^(−0,2) %, onde φ é o coeficiente relativo publicado; não se aplica a Cv abaixo de 5 nem acima de 30 d² (d = diâmetro nominal em polegadas). A curva medida não pode ter grande desvio de inclinação: entre dois pontos vizinhos, a inclinação não pode passar de 2:1 nem ficar abaixo de 0,5:1 em relação à inclinação da curva publicada.",
+   "valores": [
+    {"parametro": "Desvio permitido em φ = 0,05", "valor": "± 18,2 % (φ de 0,0409 a 0,0591)", "item": "Tabela 1", "cota": "esquemas/valvula-controle-caracteristica-ruido.svg#tolerancia"},
+    {"parametro": "Desvio permitido em φ = 0,1 / 0,2 / 0,5", "valor": "± 15,8 % / ± 13,8 % / ± 11,5 %", "item": "Tabela 1", "cota": "esquemas/valvula-controle-caracteristica-ruido.svg#tolerancia"},
+    {"parametro": "Desvio permitido em φ = 1,0", "valor": "± 10,0 % (φ de 0,900 a 1,100)", "item": "Tabela 1", "cota": "esquemas/valvula-controle-caracteristica-ruido.svg#tolerancia"},
+    {"parametro": "Exceções ao critério de desvio", "valor": "Cv < 5 ou Cv > 30 d² (d em polegadas)", "item": "4.1"},
+    {"parametro": "Inclinação entre pontos vizinhos × curva publicada", "valor": "entre 0,5:1 e 2:1", "item": "4.2"}
+   ],
+   "figuras": ["esquemas/valvula-controle-caracteristica-ruido.svg"]
+  }
+ ]
+}

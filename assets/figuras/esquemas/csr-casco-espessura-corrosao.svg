@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Regras estruturais comuns (CSR) — chapa com espessura líquida, acréscimos de corrosão de cada face, reserva e espessura bruta; seção mestra de graneleiro/petroleiro com quilha, fundo, costado, convés, duplo fundo, tanque de lastro e faixa junto ao teto do tanque, linhas d'água de lastro e de projeto">
+<!--AB-->
+<title>CSR — espessura líquida, corrosão e seção mestra (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .k{fill:#8c8c8c;fill-opacity:.65;stroke:#555;stroke-width:1.5}
+  .z{fill:#8c8c8c;fill-opacity:.12;stroke:#777;stroke-width:1;stroke-dasharray:4 3}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .w{fill:none;stroke:#555;stroke-width:4}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">CSR — espessura líquida + corrosão e seção mestra</text>
+<!-- chapa em corte ampliada -->
+<rect class="z" x="60" y="90" width="260" height="22"/>
+<rect class="s" x="60" y="112" width="260" height="70"/>
+<rect class="z" x="60" y="182" width="260" height="10"/>
+<rect class="z" x="60" y="192" width="260" height="22"/>
+<text x="70" y="106" style="font-size:12px">corrosão face 1</text><text x="150" y="152">espessura líquida</text><text x="70" y="190" style="font-size:11px">reserva</text><text x="70" y="208" style="font-size:12px">corrosão face 2</text>
+<g id="cota-tc1" class="cota"><line class="d" x1="335" y1="90" x2="335" y2="112" marker-start="url(#a)" marker-end="url(#a)"/><text x="342" y="105">tc1</text></g>
+<g id="cota-t-liquida" class="cota"><line class="d" x1="335" y1="112" x2="335" y2="182" marker-start="url(#a)" marker-end="url(#a)"/><text x="342" y="150">t líquida</text></g>
+<g id="cota-t-reserva" class="cota"><line class="d" x1="335" y1="182" x2="335" y2="192" marker-start="url(#a)" marker-end="url(#a)"/><text x="342" y="191" style="font-size:12px">tres</text></g>
+<g id="cota-tc2" class="cota"><line class="d" x1="335" y1="192" x2="335" y2="214" marker-start="url(#a)" marker-end="url(#a)"/><text x="342" y="210">tc2</text></g>
+<g id="cota-t-bruta" class="cota"><line class="d" x1="40" y1="90" x2="40" y2="214" marker-start="url(#a)" marker-end="url(#a)"/><text x="20" y="235">t bruta</text></g>
+<g id="cota-t-renovacao" class="cota"><line class="d" x1="410" y1="112" x2="410" y2="214" marker-start="url(#a)" marker-end="url(#a)"/><text x="418" y="160">limite de renovação</text></g>
+<!-- seção mestra -->
+<path class="w" d="M480,520 L820,520 Q860,520 860,480 L860,250 M480,520 Q440,520 440,480 L440,250"/>
+<path class="w" d="M440,250 L860,250"/>
+<path class="g" d="M440,470 L860,470 M470,470 L470,520 M830,470 L830,520"/>
+<path class="g" d="M440,420 L520,470 M860,420 L780,470"/>
+<path class="g" d="M440,320 L520,250 M860,320 L780,250"/>
+<text x="560" y="380">porão / tanque de carga</text>
+<text x="600" y="500" style="font-size:12px">duplo fundo (lastro)</text>
+<rect class="z" x="470" y="470" width="360" height="22"/>
+<g id="cota-faixa-topo-tanque" class="cota"><line class="d" x1="870" y1="470" x2="870" y2="520" marker-start="url(#a)" marker-end="url(#a)"/><text x="740" y="545" style="font-size:12px">faixa abaixo do teto do tanque</text></g>
+<g id="cota-quilha" class="cota"><line class="d" x1="620" y1="530" x2="680" y2="530" marker-start="url(#a)" marker-end="url(#a)"/><text x="688" y="540" style="font-size:12px">quilha</text></g>
+<g id="cota-costado" class="cota"><line class="d" x1="425" y1="330" x2="425" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text x="350" y="380">costado</text></g>
+<g id="cota-conves" class="cota"><line class="d" x1="560" y1="240" x2="760" y2="240" marker-start="url(#a)" marker-end="url(#a)"/><text x="600" y="232">convés resistente</text></g>
+<g id="cota-fundo-duplo" class="cota"><line class="d" x1="510" y1="470" x2="510" y2="520" marker-start="url(#a)" marker-end="url(#a)"/><text x="440" y="455" style="font-size:12px">teto do duplo fundo</text></g>
+<line class="c" x1="400" y1="440" x2="890" y2="440"/><text x="752" y="435" style="font-size:12px">LA de lastro mín.</text>
+<line class="c" x1="400" y1="360" x2="890" y2="360"/><text x="752" y="355" style="font-size:12px">LA de projeto</text>
+<g id="cota-faixa-costado" class="cota"><line class="d" x1="885" y1="360" x2="885" y2="440" marker-start="url(#a)" marker-end="url(#a)"/><text x="788" y="402" style="font-size:12px">faixa molhada</text></g>
+<!-- comprimento -->
+<path class="s" d="M60,300 L330,300 L360,330 L330,360 L60,360 L50,330 z" style="fill-opacity:.12"/>
+<g id="cota-comprimento" class="cota"><line class="d" x1="60" y1="380" x2="330" y2="380" marker-start="url(#a)" marker-end="url(#a)"/><text x="150" y="400">comprimento L</text></g>
+<text class="mm" x="450" y="555">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

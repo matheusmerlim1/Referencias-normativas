@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Navio para gelo e carga refrigerada — cinturão de gelo entre as linhas d'água de gelo superior e inferior (extensão acima e abaixo, espessura de gelo, altura da carga de gelo, prolongamento das cavernas) e porão frigorífico (folga de ar sobre paletes, chapa de proteção do forro, isolamento prolongado em elementos que entram no porão, tubo de sondagem, antecâmara de duas portas)">
+<!--AB-->
+<title>Cinturão de gelo e porão frigorífico (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .k{fill:#8c8c8c;fill-opacity:.6;stroke:#555;stroke-width:1.5}
+  .i{fill:#8c8c8c;fill-opacity:.12;stroke:#777;stroke-width:1;stroke-dasharray:3 3}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Cinturão de gelo (costado) e porão frigorífico</text>
+<!-- costado em corte -->
+<path class="g" d="M120,60 L120,500" style="stroke-width:4"/>
+<rect class="k" x="114" y="170" width="12" height="190"/>
+<text x="20" y="80">costado</text>
+<line class="c" x1="60" y1="210" x2="400" y2="210"/><text x="300" y="203">LAG superior (UIWL)</text>
+<line class="c" x1="60" y1="300" x2="400" y2="300"/><text x="300" y="293">LAG inferior (LIWL)</text>
+<g id="cota-acima-uiwl" class="cota"><line class="d" x1="90" y1="170" x2="90" y2="210" marker-start="url(#a)" marker-end="url(#a)"/><text x="18" y="195">acima</text></g>
+<g id="cota-abaixo-liwl" class="cota"><line class="d" x1="90" y1="300" x2="90" y2="360" marker-start="url(#a)" marker-end="url(#a)"/><text x="18" y="335">abaixo</text></g>
+<text x="20" y="390" style="font-size:12px">cinturão de gelo</text>
+<!-- cavernas -->
+<path class="g" d="M126,130 L170,130 M126,400 L170,400"/><path class="d" d="M150,130 L150,400" style="stroke-dasharray:6 3"/>
+<text x="175" y="160" style="font-size:12px">caverna intermediária</text>
+<g id="cota-caverna-acima" class="cota"><line class="d" x1="200" y1="130" x2="200" y2="170" marker-start="url(#a)" marker-end="url(#a)"/><text x="208" y="128">prolonga acima do cinturão</text></g>
+<g id="cota-caverna-abaixo" class="cota"><line class="d" x1="200" y1="360" x2="200" y2="400" marker-start="url(#a)" marker-end="url(#a)"/><text x="208" y="395">prolonga abaixo</text></g>
+<!-- gelo -->
+<path class="s" d="M126,240 L330,240 L330,270 L126,270 z" style="fill-opacity:.12"/>
+<text x="230" y="260">gelo plano</text>
+<g id="cota-espessura-gelo" class="cota"><line class="d" x1="345" y1="240" x2="345" y2="270" marker-start="url(#a)" marker-end="url(#a)"/><text x="352" y="262">ho</text></g>
+<g id="cota-altura-carga" class="cota"><line class="d" x1="140" y1="245" x2="140" y2="265" marker-start="url(#a)" marker-end="url(#a)"/><text x="145" y="235" style="font-size:12px">h (carga)</text></g>
+<g id="cota-canal-brash" class="cota"><line class="d" x1="260" y1="420" x2="260" y2="470" marker-start="url(#a)" marker-end="url(#a)"/><path class="i" d="M180,420 L380,420 L380,470 L180,470 z"/><text x="190" y="490">canal de gelo quebrado HM</text></g>
+<!-- porão frigorífico -->
+<rect class="s" x="470" y="70" width="400" height="330" style="fill-opacity:.08"/>
+<rect class="i" x="480" y="80" width="380" height="310"/>
+<text x="560" y="100">porão frigorífico (isolado)</text>
+<rect class="s" x="520" y="300" width="80" height="80"/><rect class="s" x="620" y="300" width="80" height="80"/>
+<text x="530" y="345" style="font-size:12px">palete</text>
+<line class="g" x1="480" y1="280" x2="860" y2="280"/><text x="720" y="275" style="font-size:12px">convés / teto</text>
+<g id="cota-folga-ar" class="cota"><line class="d" x1="560" y1="280" x2="560" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="568" y="294" style="font-size:12px">folga de ar</text></g>
+<rect class="k" x="480" y="340" width="8" height="50"/>
+<g id="cota-chapa-protecao" class="cota"><line class="d" x1="470" y1="340" x2="470" y2="390" marker-start="url(#a)" marker-end="url(#a)"/><text x="400" y="420">chapa de proteção do forro</text></g>
+<rect class="s" x="720" y="150" width="150" height="14"/><text x="720" y="145" style="font-size:12px">elemento vindo de espaço quente</text>
+<g id="cota-isolamento-extensao" class="cota"><line class="d" x1="760" y1="180" x2="860" y2="180" marker-start="url(#a)" marker-end="url(#a)"/><text x="700" y="200">isolamento prolongado</text></g>
+<circle class="g" cx="830" cy="330" r="10"/>
+<g id="cota-tubo-sondagem" class="cota"><line class="d" x1="820" y1="350" x2="840" y2="350" marker-start="url(#a)" marker-end="url(#a)"/><text x="760" y="370">Ø tubo de sondagem</text></g>
+<!-- antecâmara -->
+<path class="g" d="M520,450 L520,510 M640,450 L640,510"/><path class="s" d="M480,450 L880,450 L880,454 L480,454 z"/><path class="s" d="M480,510 L880,510 L880,514 L480,514 z"/>
+<text x="490" y="440">praça de máquinas</text><text x="660" y="440">máquinas de refrigeração</text>
+<g id="cota-antecamara" class="cota"><line class="d" x1="520" y1="482" x2="640" y2="482" marker-start="url(#a)" marker-end="url(#a)"/><text x="545" y="500" style="font-size:12px">entre portas</text></g>
+<text class="mm" x="450" y="555">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

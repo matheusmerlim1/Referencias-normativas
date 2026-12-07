@@ -1,0 +1,100 @@
+{
+ "id": "NFPA-15",
+ "titulo": "NFPA 15 (2007) — Sistemas fixos de água nebulizada (water spray) para proteção contra incêndio",
+ "secoes": [
+  {
+   "titulo": "Escopo e objetivos de projeto",
+   "item": "1, 4.1, 7.1",
+   "texto": "Requisitos mínimos de projeto, instalação e ensaio de sistemas fixos de água nebulizada (bicos abertos ou automáticos) e de sistemas de altíssima velocidade. O sistema deve cumprir ao menos um objetivo: extinção, controle da queima, proteção contra exposição (resfriamento) ou prevenção de incêndio. Operação automática com acionamento manual suplementar (manual só quando o automático trouxer risco ao pessoal). Considerar o escoamento de líquido em chamas e gases quentes entre áreas, que pode acionar sistemas vizinhos e aumentar a demanda; a vazão de projeto de todos os sistemas simultâneos não pode exceder o suprimento.",
+   "figuras": ["esquemas/nebulizacao-agua-sistema-fixo.svg"]
+  },
+  {
+   "titulo": "Componentes, tubulação e suportes",
+   "item": "5, 6.3, Tabelas 6.3.2.2.1, 6.3.2.2.2, 6.3.3.7",
+   "texto": "Componentes listados; bicos sujeitos a dano mecânico com protetor listado. Tubos suportados em estrutura de aço/concreto ou em pipe stands de tubo Schedule 40 roscado, base de flange de ferro maleável e tampa roscada, ancorados em base de concreto; vãos maiores permitidos com diagonal a 45°. Furar/roscar elemento estrutural só se o projeto estrutural considerar (certificado por engenheiro). Toda a rede deve ser drenável, com drenos em local seguro e não ligados ao esgoto.",
+   "valores": [
+    {"parametro": "Pipe stand — altura máx., tubo de 1 in com suporte de 1 / 2 / 3 / 4 in", "valor": "10 / 14 / 28 / 30 ft", "item": "Tabela 6.3.2.2.1", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#pipe-stand-altura", "nota": "Tabela com colunas 1, 2, 2½, 3 e 4 in de suporte; para tubo > 3 in só o suporte de 4 in (10 ft). 1 ft = 0,305 m."},
+    {"parametro": "Pipe stand — altura máx., tubo de 2 in com suporte de 1 / 2 / 3 / 4 in", "valor": "8 / 12 / 26 / 30 ft", "item": "Tabela 6.3.2.2.1", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#pipe-stand-altura"},
+    {"parametro": "Distância entre pipe stands — anel de 1 in / 1½ in / 2 in / 2½–8 in", "valor": "10 ft (3048 mm) / 12 ft (3658 mm) / 14 ft / 15 ft (4572 mm)", "item": "Tabela 6.3.2.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#pipe-stand-vao", "nota": "Na leitura do PDF a coluna de 2 in aparece como \"4967 mm\" (14 ft = 4267 mm); conferir."},
+    {"parametro": "Vão maior que a tabela", "valor": "permitido com diagonal a 45° entre suporte e anel", "item": "6.3.2.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#pipe-stand-vao"},
+    {"parametro": "Dreno principal — riser até 2 in / 2½–3½ in / ≥ 4 in", "valor": "¾ in ou maior / 1¼ in ou maior / 2 in", "item": "Tabela 6.3.3.7", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#pipe-stand-vao", "nota": "Frações lidas de OCR com falhas; conferir."},
+    {"parametro": "Tubo dos dispositivos de alarme hidráulico", "valor": "≥ ¾ in (20 mm), resistência à corrosão ≥ galvanizado", "item": "5.11.4", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#pipe-stand-vao"}
+   ],
+   "figuras": ["esquemas/nebulizacao-agua-sistema-fixo.svg"]
+  },
+  {
+   "titulo": "Afastamento elétrico",
+   "item": "6.1.2, Tabela 6.1.2.2",
+   "texto": "Afastamento no ar entre o equipamento de água nebulizada (bicos e tubos) e partes energizadas não isoladas, em função da tensão e do NBI (BIL); interpolar para NBI fora da tabela; até 161 kV os valores vêm do NFPA 70. Vale até 1000 m de altitude; acima, aumentar 1 % a cada 100 m. Sem NBI de projeto, usar o maior afastamento do grupo de tensão nominal. Bicos não podem envolver buchas energizadas ou para-raios do transformador por impacto direto.",
+   "valores": [
+    {"parametro": "Até 13,8 kV (máx. 14,5 kV; NBI 110 kV)", "valor": "178 mm (7 in)", "item": "Tabela 6.1.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#afastamento-eletrico"},
+    {"parametro": "34,5 kV (NBI 200 kV)", "valor": "330 mm (13 in)", "item": "Tabela 6.1.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#afastamento-eletrico"},
+    {"parametro": "69 kV (NBI 350 kV)", "valor": "635 mm (25 in)", "item": "Tabela 6.1.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#afastamento-eletrico"},
+    {"parametro": "138 kV (NBI 650 kV)", "valor": "1270 mm (50 in)", "item": "Tabela 6.1.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#afastamento-eletrico"},
+    {"parametro": "230 kV (NBI 900 kV)", "valor": "1980 mm", "item": "Tabela 6.1.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#afastamento-eletrico", "nota": "Valor em polegadas ilegível na leitura do PDF."},
+    {"parametro": "345 kV (NBI 1050 kV) / 500 kV (NBI 1500 kV) / 765 kV (NBI 2050 kV)", "valor": "2134 mm (84 in) / 3150 mm / 4242 mm (167 in)", "item": "Tabela 6.1.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#afastamento-eletrico"}
+   ],
+   "figuras": ["esquemas/nebulizacao-agua-sistema-fixo.svg"]
+  },
+  {
+   "titulo": "Bicos, filtros, alarmes e detecção",
+   "item": "6.2, 6.4, 6.5",
+   "texto": "Usar bicos abertos; automáticos só se a ativação e a distribuição forem satisfatórias. A posição dos bicos considera forma da área, padrão do jato, vento e tiragem, perda de água fora do alvo. Válvula de controle acessível durante o incêndio e supervisionada aberta; válvula de acionamento o mais perto possível do risco. Alarme local em todo sistema automático. Detectores fixos/termovelocimétricos ao ar livre com espaçamento reduzido em ao menos 50 % do listado para teto liso; sprinklers piloto ao ar livre por nível, desencontrados.",
+   "valores": [
+    {"parametro": "Filtro na linha principal", "valor": "quando os bicos têm passagem < 3/8 in (9,5 mm)", "item": "6.4.6.1", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#bico-rack"},
+    {"parametro": "Filtro individual em cada bico", "valor": "passagem < 3/16 in (5 mm)", "item": "6.4.6.3", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#bico-rack", "nota": "Fração ilegível na leitura do PDF; vale o valor em mm."},
+    {"parametro": "Alarme sonoro após início do fluxo", "valor": "≤ 90 s", "item": "6.4.1.2"},
+    {"parametro": "Sprinklers piloto ao ar livre — distância horizontal", "valor": "≤ 8 ft (2,5 m)", "item": "6.5.2.4.8", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#piloto-horizontal"},
+    {"parametro": "Sprinklers piloto ao ar livre — elevação do 1º nível e entre níveis", "valor": "≤ 17 ft (5,2 m)", "item": "6.5.2.4.7", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#piloto-vertical"},
+    {"parametro": "Horizontal ampliada (1º nível ≤ 15 ft / 4,6 m, entre níveis ≤ 12 ft / 3,7 m, desencontrados)", "valor": "10 ft (3 m)", "item": "6.5.2.4.9", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#piloto-horizontal"},
+    {"parametro": "Piloto abaixo do teto/deck", "valor": "> 22 in (559 mm) permitido se espaçamento ≤ 10 ft (3 m)", "item": "6.5.2.4.5", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#piloto-vertical"}
+   ],
+   "figuras": ["esquemas/nebulizacao-agua-sistema-fixo.svg"]
+  },
+  {
+   "titulo": "Taxas de aplicação (densidades)",
+   "item": "7.2 a 7.4",
+   "texto": "Faixa geral para sólidos e líquidos combustíveis comuns na extinção: 0,15 a 0,50 gpm/ft² [6,1 a 20,4 (L/min)/m²] de superfície protegida. Os valores abaixo são taxas líquidas mínimas. Em vasos o escoamento (rundown) conta nas superfícies verticais, mas superfícies esféricas ou cilíndricas horizontais abaixo do equador não são molháveis por escoamento; projeções (bocas de visita, flanges, suportes, PSV) exigem bicos adicionais. Aço estrutural encapsulado com proteção passiva aceita pela autoridade, ou justificado por análise de engenharia certificada, dispensa água.",
+   "valores": [
+    {"parametro": "Bandejas de cabos (extinção)", "valor": "0,15 gpm/ft² [6,1 (L/min)/m²] de área projetada", "item": "7.2.2.1"},
+    {"parametro": "Controle da queima de poça (derrame)", "valor": "≥ 0,30 gpm/ft² [12,2 (L/min)/m²]", "item": "7.3.3.2"},
+    {"parametro": "Vasos (incl. topo e fundo de verticais)", "valor": "≥ 0,25 gpm/ft² [10,2 (L/min)/m²] de superfície exposta", "item": "7.4.2.1", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#nivel-bicos"},
+    {"parametro": "Distância entre níveis de bicos em superfície vertical (com escoamento)", "valor": "≤ 12 ft (3,7 m) medidos ao longo da superfície", "item": "7.4.2.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#nivel-bicos"},
+    {"parametro": "Saias e selas não isoladas a molhar", "valor": "altura > 12 in (305 mm) no ponto mais baixo", "item": "7.4.2.6", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#saia"},
+    {"parametro": "Aço estrutural horizontal / vertical", "valor": "≥ 0,10 / ≥ 0,25 gpm/ft² [4,1 / 10,2 (L/min)/m²] na área molhada", "item": "7.4.3.1, 7.4.3.4"},
+    {"parametro": "Rack de tubos — 1 nível / 2 níveis / 3–5 níveis / 6+ níveis", "valor": "0,25 / 0,20 + 0,15 / 0,20 + 0,15 (alternados) / 0,20 + 0,10 (alternados) gpm/ft² (nível inferior + superiores)", "item": "Tabela 7.4.3.7.3"},
+    {"parametro": "Bico abaixo do nível protegido do rack", "valor": "≤ 2½ ft (0,8 m)", "item": "7.4.3.7.6", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#bico-rack"},
+    {"parametro": "Bandejas de cabos sob exposição a derrame", "valor": "≥ 0,30 gpm/ft² [12,2 (L/min)/m²]", "item": "7.4.3.8.1"},
+    {"parametro": "Anteparo de chama sob bandejas — espessura equivalente", "valor": "chapa de aço 1/16 in (1,6 mm); permite 0,15 gpm/ft² na face superior", "item": "7.4.3.8.3.1", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#anteparo-espessura"},
+    {"parametro": "Anteparo de chama — largura além da bandeja", "valor": "≥ 6 in (152 mm) de cada lado", "item": "7.4.3.8.3.2", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#anteparo"},
+    {"parametro": "Transformador — prisma envolvente / piso não absorvente", "valor": "≥ 0,25 / ≥ 0,15 gpm/ft² [10,2 / 6,1 (L/min)/m²]", "item": "7.4.4.3.1"},
+    {"parametro": "Transformador — vão entre componentes protegido individualmente", "valor": "> 12 in (305 mm)", "item": "7.4.4.3.4", "cota": "esquemas/nebulizacao-agua-sistema-fixo.svg#vao-componentes"},
+    {"parametro": "Mangueiras simultâneas (transformador, correia)", "valor": "250 gpm (946 L/min) por ≥ 1 h", "item": "7.4.4.3.6, 7.2.3.1.4"}
+   ],
+   "figuras": ["esquemas/nebulizacao-agua-sistema-fixo.svg"]
+  },
+  {
+   "titulo": "Cálculo hidráulico e pressão",
+   "item": "8",
+   "texto": "Cálculo hidráulico obrigatório para garantir pressão e vazão em cada bico; perda por atrito por Hazen-Williams; curvas de suprimento e demanda em papel semilogarítmico; planta de trabalho com elevações em escala.",
+   "valores": [
+    {"parametro": "Pressão mínima de operação de bico em risco externo", "valor": "20 psi (1,4 bar)", "item": "8.1.2"}
+   ]
+  },
+  {
+   "titulo": "Sistemas de altíssima velocidade",
+   "item": "12",
+   "texto": "Para extinguir ou controlar deflagrações em áreas abertas ou dentro de equipamentos (não para detonações nem para limitar sobrepressão em vasos fechados). Aplicação local (bicos o mais perto possível do ponto de ignição, contrapostos) ou por área. Detecção por energia radiante (ou equivalente), sem temporizadores de retardo. Tempo de resposta = da apresentação da fonte de energia ao detector até a saída de água no bico.",
+   "valores": [
+    {"parametro": "Tempo de resposta", "valor": "≤ 100 ms", "item": "12.2.2"},
+    {"parametro": "Vazão por bico — aplicação local", "valor": "≥ 25 gpm (95 L/min)", "item": "12.3.2.1"},
+    {"parametro": "Densidade — aplicação por área", "valor": "≥ 0,50 gpm/ft² [20,4 (L/min)/m²]", "item": "12.3.2.3", "nota": "Na leitura do PDF a conversão aparece truncada (\"2 (L/min)/m²\"); 20,4 é a conversão da própria norma em 7.2.1.3."},
+    {"parametro": "Pressão no bico mais remoto e pressão estática mantida", "valor": "≥ 50 psi (3,5 bar)", "item": "12.3.3.1, 12.3.3.2"},
+    {"parametro": "Pressão estática com tampas/discos de ruptura nos bicos", "valor": "≤ 75 % da menor pressão nominal deles", "item": "12.3.3.3"},
+    {"parametro": "Volume por válvula de acionamento", "valor": "≤ 500 gal (1893 L), salvo se o tempo de resposta for atendido", "item": "12.3.4"},
+    {"parametro": "Duração", "valor": "≥ 15 min (ou o tempo de evacuação, se maior)", "item": "12.3.5"},
+    {"parametro": "Filtro da linha piloto", "valor": "retém partículas de 75 % do orifício do solenoide", "item": "12.3.13.2"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "HLEF-STABILITY-LIFTS",
+ "titulo": "Heavy Lift Exchange Forum (nov/2024) — Guia de estabilidade de içamentos",
+ "secoes": [
+  {
+   "titulo": "Conceito e fluxo de avaliação",
+   "item": "Introdução; Figura 2 (passos 1 a 5)",
+   "texto": "Içamento estável = permanece equilibrado, com margem, sob perturbações pré-definidas. Fluxo: (1) esboçar o plano de amarração (geometria, CG, peso, pontos) e calcular o equilíbrio com cargas fatoradas; (2) se os pontos dependem de atrito, determinar o atrito (usar o MENOR coeficiente do par de materiais) e o ângulo de deslizamento, que nunca pode ser atingido; (3) se o CG está acima dos pontos de içamento, avaliar a estabilidade (CG abaixo = em geral estável); (4) definir e documentar limites operacionais; (5) plano final no procedimento. Se não houver estabilidade: alongar a primária ou abrir a secundária para fora; senão rever a amarração.",
+   "valores": [
+    {"parametro": "Ângulo da suspensão primária", "valor": "entre 5° e 45° com a vertical", "item": "Passo 1", "cota": "esquemas/icamento-estabilidade-suspensao.svg#angulo-primaria"},
+    {"parametro": "Comprimento das suspensões", "valor": "primária quanto mais longa mais estável; secundária quanto mais curta mais estável", "item": "Passo 1; Método 1", "cota": "esquemas/icamento-estabilidade-suspensao.svg#suspensao-primaria"},
+    {"parametro": "Inclinação da secundária", "valor": "aberta para fora aumenta a estabilidade; para dentro reduz", "item": "Passo 1; Figs. 21–22", "cota": "esquemas/icamento-estabilidade-suspensao.svg#angulo-secundaria"}
+   ],
+   "figuras": ["esquemas/icamento-estabilidade-suspensao.svg"]
+  },
+  {
+   "titulo": "Métodos de avaliação",
+   "item": "Métodos 1 a 5; Tabela 1",
+   "texto": "(1) CG virtual: estabilidade = distância vertical do ponto de suspensão (gancho) ao CG, análoga à altura metacêntrica GM de navios — avaliação geométrica rápida. (2) Kaps: modelo matemático com peso próprio da primária, ângulos da secundária e elasticidade; conservador para γ > 0 e não conservador para γ < 0. (3) Nikitin: suspensão de duas correntes, 'triângulo de estabilidade estática' (Lagrange). (4) Simulação numérica padrão (ex. Orcaflex) com vento, acelerações e alongamentos. (5) Simulação estendida (SAL) com atrito, rigidez e mecanismos de falha. Os métodos 1 e 2 só avaliam a estabilidade inicial. Avaliar planos longitudinal e transversal quando houver triângulos em planos perpendiculares.",
+   "valores": [
+    {"parametro": "Altura metacêntrica de içamentos pesados de 'boa prática' (35 casos, método Kaps)", "valor": "concentração entre ~3 m e 15 m (referência, não limite)", "item": "Método 2, Figura 4", "cota": "esquemas/icamento-estabilidade-suspensao.svg#metacentrica"}
+   ],
+   "figuras": ["esquemas/icamento-estabilidade-suspensao.svg"]
+  },
+  {
+   "titulo": "Forças externas — vento",
+   "item": "External forces",
+   "texto": "Velocidade do vento referida a 10 m de altura e extrapolada pelo perfil logarítmico; força = A · c · (ρ/2) · v², somando faixas horizontais (ex. 5 m) com a velocidade de cada altura; considerar a carga na posição mais alta do guindaste e o centro de pressão (≠ CG). Sem dados, área projetada cheia; blindagem entre áreas perfuradas caso a caso. Oscilações por rajadas podem passar de 1,5 × os valores estáticos; rajadas de Beaufort 5 dentro de vento Beaufort 4 aumentam mais. Em içamento com um só gancho, usar cabos de controle (tugger lines).",
+   "valores": [
+    {"parametro": "Altura de referência do vento", "valor": "normalmente 10 m", "item": "Wind speed", "cota": "esquemas/icamento-estabilidade-suspensao.svg#altura-vento"},
+    {"parametro": "Rugosidade z0 em área portuária moderadamente construída", "valor": "0,4 m", "item": "Wind speed", "cota": "esquemas/icamento-estabilidade-suspensao.svg#altura-vento"},
+    {"parametro": "Densidade do ar", "valor": "1,25 kg/m³ (normalmente)", "item": "Wind force"},
+    {"parametro": "Faixas de altura para somar a força", "valor": "ex. 5 m", "item": "Wind force", "cota": "esquemas/icamento-estabilidade-suspensao.svg#altura-vento"},
+    {"parametro": "Amplificação dinâmica por rajadas", "valor": "≥ 1,5 × o estático (facilmente)", "item": "Final remark"}
+   ]
+  },
+  {
+   "titulo": "Lingadas e pontos de içamento",
+   "item": "Slings; FDLP × FLP",
+   "texto": "Tolerância de fabricação de lingadas de cabo cable-laid pela IMCA LR008 (M179); de fibras de alto desempenho, combinar no pedido (IMCA LR009, M237). Em casos críticos usar rigidez (módulo E) documentada ou conservadora (baixa); para aço, os valores padrão da DNV-ST-N001 16.2.6. Pontos fixos (olhais) têm posição precisa; recomenda-se conferir a posição como construída. Pontos dependentes de atrito exigem avaliação do contato, da superfície (seca, molhada, engraxada) e de medidas contra deslizamento.",
+   "valores": [
+    {"parametro": "Tolerância de comprimento de lingada/grommet cable-laid", "valor": "± 1,5 d (d = diâmetro)", "item": "New slings (ref. IMCA LR008)", "cota": "esquemas/icamento-estabilidade-suspensao.svg#suspensao-primaria"},
+    {"parametro": "Diferença entre lingadas de um par casado", "valor": "≤ 0,5 d", "item": "New slings", "cota": "esquemas/icamento-estabilidade-suspensao.svg#suspensao-primaria"},
+    {"parametro": "Precisão de posição de ponto fixo (planejado)", "valor": "10 a 15 mm", "item": "Fixed lift points", "cota": "esquemas/icamento-estabilidade-suspensao.svg#ponto-icamento"},
+    {"parametro": "Verificação como construído/instalado", "valor": "precisão de 1 mm", "item": "Fixed lift points", "cota": "esquemas/icamento-estabilidade-suspensao.svg#ponto-icamento"},
+    {"parametro": "Rigidez EA padrão de lingada de aço", "valor": "80 000 · πd²/4; 25 000 · πd²/4; 25 000 · πd²/2 (conforme o tipo de lingada)", "item": "Tabela 2 (ref. DNV-ST-N001 16.2.6)", "nota": "Coluna de tipo de lingada não legível na leitura do PDF; ver DNV-ST-N001 16.2.6."}
+   ],
+   "figuras": ["esquemas/icamento-estabilidade-suspensao.svg"]
+  },
+  {
+   "titulo": "Ângulos de deslizamento e inclinação efetiva",
+   "item": "Calculation of sliding and effective inclination angles",
+   "texto": "O ângulo de inclinação efetivo δ = inclinação da carga α − ângulo da superfície β (topo plano, cilindro, cone, caixa, casco). Desliza quando a força 'morro abaixo' supera o atrito. Em cilindro, o atrito depende do ângulo de abraço γ = (90° + φ) · 2, com contato usual de 90°; carga de linha = força na lingada ÷ diâmetro; carga total dividida igualmente entre 4 lingadas. Em seção cônica o ângulo do cone se subtrai da inclinação; em caixa, comprimento de contato = 2h + b (com balancim, h = 0).",
+   "valores": [
+    {"parametro": "Exemplo: inclinação 10°, cone 7°", "valor": "δ = 3° (ou 17° no sentido oposto)", "item": "Figura 12", "cota": "esquemas/icamento-estabilidade-suspensao.svg#inclinacao"},
+    {"parametro": "Ângulo de abraço em cilindro", "valor": "γ = (90° + φ) × 2", "item": "Cylindrical", "cota": "esquemas/icamento-estabilidade-suspensao.svg#abraco"}
+   ],
+   "figuras": ["esquemas/icamento-estabilidade-suspensao.svg"]
+  }
+ ]
+}

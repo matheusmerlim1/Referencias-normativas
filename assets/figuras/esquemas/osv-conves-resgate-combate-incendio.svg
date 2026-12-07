@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Embarcação de apoio offshore (OSV) — alcance e altura do jato do canhão de combate a incêndio, zona de resgate (comprimento, borda livre, rede abaixo da linha d'água, afastamento do costado), trilho de carga, área de carga com zona perigosa, afastamento de acomodações, brazola de derrame, suspiro e chapa reforçada do convés de trabalho">
+<!--AB-->
+<title>OSV — combate a incêndio, resgate e convés de carga (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .k{fill:#8c8c8c;fill-opacity:.6;stroke:#555;stroke-width:1.5}
+  .z{fill:#8c8c8c;fill-opacity:.12;stroke:#777;stroke-width:1;stroke-dasharray:4 3}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">OSV — combate a incêndio, resgate e convés de carga</text>
+<!-- vista lateral: casco e jato -->
+<path class="c" d="M20,250 L880,250"/><text x="25" y="268">linha d'água</text>
+<path class="s" d="M40,210 L330,210 L320,260 L60,260 z"/>
+<rect class="s" x="70" y="160" width="80" height="50"/><rect class="s" x="95" y="130" width="30" height="30"/>
+<circle class="k" cx="125" cy="125" r="6"/>
+<path class="g" d="M130,122 Q420,-10 720,250" style="stroke-dasharray:8 4"/>
+<text x="560" y="110">jato do canhão</text>
+<rect class="s" x="700" y="200" width="80" height="50"/><text x="700" y="195">alvo</text>
+<circle class="k" cx="40" cy="212" r="12"/><text x="18" y="190" style="font-size:12px">rolo de popa</text>
+<g id="cota-rolo-popa" class="cota"><line class="d" x1="28" y1="232" x2="52" y2="232" marker-start="url(#a)" marker-end="url(#a)"/><text x="10" y="248" style="font-size:12px">D rolo</text></g>
+<g id="cota-alcance-canhao" class="cota"><line class="d" x1="125" y1="290" x2="720" y2="290" marker-start="url(#a)" marker-end="url(#a)"/><text x="380" y="308">alcance do canhão</text></g>
+<g id="cota-altura-jato" class="cota"><line class="d" x1="420" y1="60" x2="420" y2="250" marker-start="url(#a)" marker-end="url(#a)"/><text x="428" y="160">altura do jato</text></g>
+<g id="cota-distancia-impacto" class="cota"><line class="d" x1="330" y1="235" x2="700" y2="235" marker-start="url(#a)" marker-end="url(#a)"/><text x="470" y="228" style="font-size:12px">até a área de impacto</text></g>
+<!-- planta: convés de carga e zona de resgate -->
+<path class="s" d="M40,350 L700,350 Q800,350 840,420 Q800,490 700,490 L40,490 z" style="fill-opacity:.1"/>
+<rect class="s" x="580" y="360" width="140" height="120"/><text x="595" y="425">acomodação</text>
+<rect class="s" x="150" y="390" width="130" height="60"/><text x="160" y="425">tanque de carga</text>
+<rect class="z" x="110" y="372" width="210" height="96"/><text x="115" y="368" style="font-size:12px">zona perigosa</text>
+<g id="cota-zona-perigosa" class="cota"><line class="d" x1="280" y1="460" x2="320" y2="460" marker-start="url(#a)" marker-end="url(#a)"/><text x="285" y="482" style="font-size:12px">raio</text></g>
+<g id="cota-afastamento-acomodacao" class="cota"><line class="d" x1="320" y1="420" x2="580" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text x="360" y="412">afastamento da acomodação</text></g>
+<rect class="k" x="40" y="350" width="60" height="140"/><text x="45" y="505" style="font-size:12px">convés de trabalho (chapa reforçada)</text>
+<g id="cota-chapa-conves" class="cota"><line class="d" x1="40" y1="340" x2="100" y2="340"/><text x="45" y="335" style="font-size:12px">t</text></g>
+<!-- zona de resgate -->
+<rect class="z" x="430" y="350" width="100" height="10"/>
+<g id="cota-zona-resgate" class="cota"><line class="d" x1="430" y1="338" x2="530" y2="338" marker-start="url(#a)" marker-end="url(#a)"/><text x="430" y="330">zona de resgate</text></g>
+<!-- corte da zona de resgate -->
+<path class="s" d="M760,140 L880,140 L880,300 L760,300 z" style="fill-opacity:.08"/>
+<line class="g" x1="760" y1="140" x2="760" y2="300"/>
+<g id="cota-borda-livre-resgate" class="cota"><line class="d" x1="745" y1="160" x2="745" y2="250" marker-start="url(#a)" marker-end="url(#a)"/><text x="640" y="150" style="font-size:12px">borda livre no resgate</text></g>
+<path class="d" d="M735,160 L735,280" style="stroke-dasharray:2 3;stroke-width:2"/>
+<g id="cota-rede-abaixo" class="cota"><line class="d" x1="725" y1="250" x2="725" y2="280" marker-start="url(#a)" marker-end="url(#a)"/><text x="640" y="278" style="font-size:12px">rede abaixo</text></g>
+<g id="cota-afastamento-costado" class="cota"><line class="d" x1="735" y1="200" x2="760" y2="200" marker-start="url(#a)" marker-end="url(#a)"/><text x="768" y="205" style="font-size:12px">afast.</text></g>
+<!-- trilho, brazola, suspiro -->
+<path class="g" d="M790,140 L790,100 M850,140 L850,100 M790,100 L850,100"/>
+<g id="cota-trilho-carga" class="cota"><line class="d" x1="865" y1="100" x2="865" y2="140" marker-start="url(#a)" marker-end="url(#a)"/><text x="800" y="92" style="font-size:12px">trilho</text></g>
+<rect class="k" x="330" y="200" width="6" height="10"/>
+<g id="cota-brazola-derrame" class="cota"><line class="d" x1="345" y1="200" x2="345" y2="210" marker-start="url(#a)" marker-end="url(#a)"/><text x="350" y="198" style="font-size:12px">brazola</text></g>
+<path class="g" d="M250,210 L250,170 Q250,160 260,160"/>
+<g id="cota-suspiro" class="cota"><line class="d" x1="240" y1="170" x2="240" y2="210" marker-start="url(#a)" marker-end="url(#a)"/><text x="180" y="185" style="font-size:12px">suspiro</text></g>
+<text class="mm" x="450" y="555">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

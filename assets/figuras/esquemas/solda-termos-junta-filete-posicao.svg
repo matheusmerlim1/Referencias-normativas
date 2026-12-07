@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-label="Termos de soldagem — junta de topo em V (ângulo do bisel, ângulo do chanfro, face e abertura da raiz), solda de filete (perna, tamanho, garganta, convexidade, concavidade) e posição de soldagem (inclinação do eixo e rotação da face, tubo a 45°)">
+<!--AB-->
+<title>Termos de soldagem — chanfro, filete e posição (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .k{fill:#8c8c8c;fill-opacity:.65;stroke:#555;stroke-width:1.5}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Termos de soldagem — chanfro, filete e posição</text>
+<!-- junta em V -->
+<path class="s" d="M30,120 L155,120 L190,200 L190,230 L30,230 z"/>
+<path class="s" d="M330,120 L225,120 L200,200 L200,230 L330,230 z"/>
+<line class="c" x1="195" y1="70" x2="195" y2="250"/>
+<g id="cota-angulo-bisel" class="cota"><path class="d" d="M195,130 A70,70 0 0 1 222,135" /><text x="230" y="100">ângulo do bisel</text></g>
+<g id="cota-angulo-chanfro" class="cota"><path class="d" d="M164,140 A60,60 0 0 1 216,138"/><text x="60" y="100">ângulo do chanfro</text></g>
+<g id="cota-face-raiz" class="cota"><line class="d" x1="345" y1="200" x2="345" y2="230" marker-start="url(#a)" marker-end="url(#a)"/><line class="d" x1="200" y1="200" x2="352" y2="200" style="stroke-dasharray:3 3"/><text x="290" y="255">face da raiz</text></g>
+<g id="cota-abertura-raiz" class="cota"><line class="d" x1="170" y1="245" x2="190" y2="245"/><line class="d" x1="220" y1="245" x2="200" y2="245"/><line class="d" x1="180" y1="245" x2="190" y2="245" marker-end="url(#a)"/><line class="d" x1="210" y1="245" x2="200" y2="245" marker-end="url(#a)"/><text x="130" y="270">abertura da raiz</text></g>
+<g id="cota-profundidade-bisel" class="cota"><line class="d" x1="15" y1="120" x2="15" y2="200" marker-start="url(#a)" marker-end="url(#a)"/><text x="20" y="290">profundidade do bisel</text></g>
+<!-- filete -->
+<path class="s" d="M440,240 L640,240 L640,262 L440,262 z"/>
+<path class="s" d="M460,80 L482,80 L482,240 L460,240 z"/>
+<path class="k" d="M482,240 L482,160 Q530,175 562,240 z"/>
+<g id="cota-perna" class="cota"><line class="d" x1="482" y1="280" x2="562" y2="280" marker-start="url(#a)" marker-end="url(#a)"/><text x="490" y="300">perna</text></g>
+<g id="cota-tamanho-filete" class="cota"><path class="d" d="M482,170 L552,240" style="stroke-dasharray:5 3"/><line class="d" x1="430" y1="170" x2="430" y2="240" marker-start="url(#a)" marker-end="url(#a)"/><text x="385" y="160">tamanho</text></g>
+<g id="cota-garganta" class="cota"><line class="d" x1="482" y1="240" x2="520" y2="200" marker-end="url(#a)"/><text x="520" y="150">garganta (teórica / efetiva)</text></g>
+<g id="cota-convexidade" class="cota"><line class="d" x1="540" y1="190" x2="600" y2="170"/><text x="600" y="190">convexidade / concavidade</text></g>
+<text x="660" y="255">raiz e margens (toes)</text>
+<!-- posição: eixo e rotação -->
+<line class="g" x1="60" y1="470" x2="360" y2="470"/>
+<line class="g" x1="90" y1="470" x2="300" y2="370"/>
+<g id="cota-inclinacao-eixo" class="cota"><path class="d" d="M200,470 A110,110 0 0 0 189,423"/><text x="210" y="455">inclinação do eixo</text></g>
+<text x="250" y="365">eixo da solda</text>
+<circle class="g" cx="210" cy="413" r="35"/>
+<g id="cota-rotacao-face" class="cota"><line class="d" x1="210" y1="413" x2="232" y2="385" marker-end="url(#a)"/><text x="80" y="345">rotação da face</text></g>
+<text x="60" y="500">plano horizontal de referência (abaixo da solda)</text>
+<!-- tubo a 45 graus (6G) -->
+<path class="s" d="M600,490 L760,330 L790,360 L630,520 z"/>
+<line class="g" x1="560" y1="520" x2="860" y2="520"/>
+<path class="g" d="M680,410 L710,440"/>
+<g id="cota-tubo-45" class="cota"><path class="d" d="M700,520 A80,80 0 0 0 677,463"/><text x="720" y="505">eixo do tubo inclinado</text></g>
+<text x="610" y="320">tubo fixo inclinado</text>
+<text class="mm" x="450" y="535">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

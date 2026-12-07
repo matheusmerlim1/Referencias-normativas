@@ -358,7 +358,10 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    AISC 360-22, IMCA LR 006, HLEF, WSTDA RS-1, AWS A3.0/A4.2, ABENDI NA-001, LR MQPS, ASQ Z1.4, MSS SP-55/95/97, JIS B2220, BS 1873,
    ISA 5.1/75.11/75.17, ARI 560, NFPA 15, OHSAS 18001/18002, SA 8000, ANP NT 10/2023, IEEE C2, SI 9ª ed., CNEN 8); 12 com OCR;
    completar/acervo_b_escaneadas.json (105 págs.; tabelas da Z1.4 de lado, sem girar). referencias/ocr/MSS-SP-71.pdf é na verdade
-   projeto ABNT de válvula de retenção (não importado). FALTA: resumos do bloco B.
+   projeto ABNT de válvula de retenção (não importado). RESUMOS DO BLOCO B FEITOS (07/dez): 41 resumos, 573 valores (376 com cota),
+   +29 SVG (<!--AB-->); ABS MVR cobertas nas 6–10 seções de maior uso. "conferir": tabelas ilegíveis de MSS SP-95/97, JIS B2220,
+   ANSI Z1.4, ARI 560; NFPA 15 Tab. 6.3.2.2.2 "4967 mm" (14 ft = 4267 mm, erro da norma?); BS 1873 47,9 × 57,9 mm; ISA 5.1 balão
+   11 × 10,5 mm; células mescladas das ABS MVR 5AB/5D/6 e itens só no nível de seção (5C-10-4, 5C-13, 5C-5-6, 5D-2-3/7-3, 3-2-16).
    BLOCO C = SPECS DE CLIENTE (Petrobras I-ET/ET/diretrizes, SBM, Gran andaimes, MODEC, Equinor; ~398 arquivos): usuário autorizou (07/dez)
    SÓ CAMADA LOCAL — nada no repo público (nem título em normas.json, nem resumo). MECANISMO PRONTO (07/dez): fichas-fonte em
    ferramentas/local/docs_*.py (gerar_docs as acha e grava as normas em conteudo/normas_local.json), resumos em conteudo/resumos_local/

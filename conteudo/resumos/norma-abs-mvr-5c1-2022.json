@@ -1,0 +1,76 @@
+{
+ "id": "ABS-MVR-5C1-2022",
+ "titulo": "ABS Marine Vessel Rules 2022 — Parte 5C, capítulos 1 a 6: petroleiros, graneleiros e porta-contêineres",
+ "secoes": [
+  {
+   "titulo": "Organização",
+   "item": "5C-1 a 5C-6",
+   "texto": "Regras específicas por tipo de navio, para os casos fora das CSR (Partes 5A/5B) e para os sistemas de carga: 5C-1 petroleiros com L ≥ 150 m; 5C-2 petroleiros com L < 150 m; 5C-3 graneleiros e mineraleiros com L ≥ 150 m; 5C-4 graneleiros com L < 150 m; 5C-5 porta-contêineres de 130 m a 450 m; 5C-6 porta-contêineres com L < 130 m. Cada capítulo trata de arranjo, resistência longitudinal, escantilhões, análise direta, fadiga e, nos petroleiros, de bombas, tubulações de carga, respiros, gás inerte e áreas perigosas.",
+   "figuras": ["esquemas/petroleiro-conves-respiros-zonas.svg"]
+  },
+  {
+   "titulo": "Petroleiros — respiros de tanques de carga",
+   "item": "5C-1-7/11",
+   "texto": "Tanques de carga com respiro por válvulas de pressão/vácuo (com by-pass) e, para grandes vazões de carregamento e lastro, saídas de descarga livre ou de alta velocidade que lançam a mistura de vapor verticalmente para cima, longe de tomadas de ar, aberturas de espaços com fonte de ignição e máquinas de convés. Dispositivos no gás inerte impedem sobrepressão acima da pressão de teste do tanque e vácuo excessivo se as bombas descarregarem com os sopradores de gás inerte parados.",
+   "valores": [
+    {"parametro": "Saída de descarga livre — altura", "valor": "≥ 6 m acima do convés dos tanques (ou do passadiço, se a menos de 4 m dele)", "item": "5C-1-7/11.17 iii)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#respiro-livre"},
+    {"parametro": "Faixa do passadiço longitudinal considerada", "valor": "saída situada a menos de 4 m do passadiço", "item": "5C-1-7/11.17 iii)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#faixa-passadico"},
+    {"parametro": "Saída de alta velocidade — altura", "valor": "≥ 2 m acima do convés dos tanques; velocidade de saída ≥ 30 m/s", "item": "5C-1-7/11.17 i), iv)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#respiro-alta-velocidade"},
+    {"parametro": "Afastamento horizontal de tomadas de ar e aberturas", "valor": "≥ 10 m (descarga livre e alta velocidade)", "item": "5C-1-7/11.17 iii), iv)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#afastamento-tomada"},
+    {"parametro": "Vácuo máximo no tanque (descarga com sopradores parados)", "valor": "700 mm de coluna d'água", "item": "5C-1-7 (proteção do gás inerte) ii)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#respiro-alta-velocidade", "nota": "Pressão expressa em altura de coluna d'água (não é cota geométrica); cota aproximada."}
+   ],
+   "figuras": ["esquemas/petroleiro-conves-respiros-zonas.svg"]
+  },
+  {
+   "titulo": "Petroleiros — áreas perigosas no convés aberto",
+   "item": "5C-1-7/31.5.2",
+   "texto": "Áreas perigosas (equipamento elétrico certificado) no convés aberto: sobre todos os tanques de carga e de lastro dentro da área de carga, em toda a boca, com acréscimo à vante e à ré e até certa altura; em volta de aberturas de espaços perigosos; e nas brazolas de contenção de manifolds. Molinete e aberturas do paiol de amarras não ficam nessas áreas.",
+   "valores": [
+    {"parametro": "Área sobre os tanques — extensão longitudinal além dos tanques", "valor": "+3 m à vante e à ré, em toda a boca", "item": "5C-1-7/31.5.2 i)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#zona-extensao"},
+    {"parametro": "Área sobre os tanques — altura", "valor": "até 2,4 m acima do convés", "item": "5C-1-7/31.5.2 i)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#zona-altura"},
+    {"parametro": "Em volta de aberturas de espaços perigosos", "valor": "até 3 m da abertura", "item": "5C-1-7/31.5.2 ii)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#raio-abertura"}
+   ],
+   "figuras": ["esquemas/petroleiro-conves-respiros-zonas.svg"]
+  },
+  {
+   "titulo": "Petroleiros menores — acessos à praça de máquinas",
+   "item": "5C-2-1/3",
+   "texto": "Acesso à praça de máquinas pelo convés exposto por porta na gaiúta, levando a um espaço tão resistente quanto a gaiúta e separado da praça de máquinas por segunda porta; arranjos seguros para a tripulação alcançar todas as partes usadas no trabalho do navio.",
+   "valores": [
+    {"parametro": "Soleira da porta externa / da segunda porta", "valor": "≥ 600 mm / ≥ 230 mm", "item": "5C-2-1/3.1", "cota": "esquemas/navio-conves-aberturas-alturas.svg#soleira-porta"}
+   ],
+   "figuras": ["esquemas/navio-conves-aberturas-alturas.svg"]
+  },
+  {
+   "titulo": "Graneleiros — tampas e brazolas de escotilha",
+   "item": "5C-3-4/19",
+   "texto": "Tampas e brazolas dimensionadas com espessura líquida (bruta menos o valor nominal de corrosão), com tensões admissíveis, flambagem e deflexão verificadas; reforçadores secundários contínuos; tirantes e travas de fechamento dimensionados e pressão na linha de vedação suficiente para estanqueidade ao tempo. Ponto de amostragem de ar com tubo soldado ao lado da tampa.",
+   "valores": [
+    {"parametro": "Corrosão nominal — tampa de chapa simples (chapas e reforçadores)", "valor": "2,0 mm", "item": "5C-3-4/19.3.1(a)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#corrosao-tampa"},
+    {"parametro": "Corrosão nominal — tampa de chapa dupla (chapas superior e inferior / estrutura interna)", "valor": "2,0 mm / 1,5 mm", "item": "5C-3-4/19.3.1(a)", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#corrosao-tampa"},
+    {"parametro": "Chapa da brazola — espessura mínima", "valor": "≥ 9,5 mm", "item": "5C-3-4/19.5", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#chapa-brazola"},
+    {"parametro": "Tirantes ou parafusos de fechamento", "valor": "Ø líquido ≥ 19 mm em escotilhas > 5 m²", "item": "5C-3-4/19.7.1", "cota": "esquemas/petroleiro-conves-respiros-zonas.svg#tirante"}
+   ],
+   "figuras": ["esquemas/petroleiro-conves-respiros-zonas.svg"]
+  },
+  {
+   "titulo": "Graneleiros menores — anteparas de porões",
+   "item": "5C-4-2/7.1",
+   "texto": "Chapeamento de anteparas de porões dimensionado como antepara de tanque profundo, com a altura de carga medida até o topo da escotilha ou até um ponto acima do convés no costado, o que for maior; fiadas superiores com margem de corrosão.",
+   "valores": [
+    {"parametro": "Altura de referência para a carga da antepara", "valor": "até o topo da escotilha ou 1,22 m acima do convés no costado a meia-nau (o maior)", "item": "5C-4-2/7.1", "cota": "esquemas/navio-conves-aberturas-alturas.svg#brazola-escotilha", "nota": "Cota aproximada (altura acima do convés)."}
+   ],
+   "figuras": ["esquemas/navio-conves-aberturas-alturas.svg"]
+  },
+  {
+   "titulo": "Porta-contêineres",
+   "item": "5C-5-4, 5C-5-6",
+   "texto": "Navios de 130 m a 450 m para serviço oceânico irrestrito, com arranjo estrutural básico e análise de resistência próprios. Guias de células, reforços e chapas de reforço de peças de fixação não podem ser soldados diretamente nos cantos das escotilhas, nem os cantos alterados para caber guias. Fora de 0,4L a meia-nau, pilares e conveses têm altura de carga de referência acima do convés de borda livre.",
+   "valores": [
+    {"parametro": "Chapa de reforço de peças de fixação de contêiner", "valor": "soldada a ≥ 100 mm das bordas curvas dos cantos de escotilha", "item": "5C-5-4/1.5", "cota": "esquemas/navio-conves-aberturas-alturas.svg#raio-canto-abertura"},
+    {"parametro": "Pilares pouco espaçados — altura de carga", "valor": "do convés apoiado até 3,80 m acima do convés de borda livre", "item": "5C-5-6 (pilares)", "cota": "esquemas/navio-conves-aberturas-alturas.svg#balaustrada-altura", "nota": "Cota aproximada (altura acima do convés)."}
+   ],
+   "figuras": ["esquemas/navio-conves-aberturas-alturas.svg"]
+  }
+ ]
+}

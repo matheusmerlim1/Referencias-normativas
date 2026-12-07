@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Sistema fixo de água nebulizada (water spray) — vaso com bicos por nível e escoamento, saia, rack de tubos com bico abaixo do nível, anteparo de chama, transformador com afastamento elétrico, suporte de tubo (pipe stand) e sprinklers piloto">
+<!--AB-->
+<title>Sistema fixo de água nebulizada — arranjos e cotas (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .p{fill:none;stroke:#555;stroke-width:3}
+  .w{fill:none;stroke:#888;stroke-width:1.2;stroke-dasharray:3 3}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Água nebulizada fixa — vaso, rack, transformador, suportes</text>
+<!-- vaso vertical -->
+<path class="s" d="M80,90 Q80,60 130,60 Q180,60 180,90 L180,300 L80,300 z"/>
+<rect class="s" x="92" y="300" width="76" height="60"/>
+<line class="p" x1="60" y1="100" x2="60" y2="380"/>
+<path class="g" d="M60,120 L72,120 M60,220 L72,220 M60,330 L84,330"/>
+<path class="w" d="M72,120 L82,105 M72,120 L82,140 M72,220 L82,205 M72,220 L82,240 M84,330 L92,320 M84,330 L92,342"/>
+<path class="d" d="M182,135 Q186,170 182,205" /><text x="190" y="175" style="font-size:12px">escoamento</text>
+<g id="cota-nivel-bicos" class="cota"><line class="d" x1="35" y1="120" x2="35" y2="220" marker-start="url(#a)" marker-end="url(#a)"/><text x="10" y="80">entre níveis de bicos</text></g>
+<g id="cota-saia" class="cota"><line class="d" x1="200" y1="300" x2="200" y2="360" marker-start="url(#a)" marker-end="url(#a)"/><text x="208" y="335">saia / sela</text></g>
+<line class="g" x1="40" y1="360" x2="230" y2="360"/>
+<!-- rack -->
+<path class="g" d="M290,120 L290,360 M470,120 L470,360 M290,160 L470,160 M290,260 L470,260"/>
+<g fill="#fff" stroke="#555" stroke-width="1.5"><circle cx="320" cy="150" r="9"/><circle cx="350" cy="150" r="9"/><circle cx="380" cy="150" r="9"/><circle cx="410" cy="150" r="9"/><circle cx="440" cy="150" r="9"/><circle cx="320" cy="250" r="9"/><circle cx="350" cy="250" r="9"/><circle cx="380" cy="250" r="9"/><circle cx="410" cy="250" r="9"/><circle cx="440" cy="250" r="9"/></g>
+<line class="p" x1="300" y1="290" x2="460" y2="290"/>
+<path class="w" d="M330,290 L320,265 M330,290 L345,265 M400,290 L390,265 M400,290 L415,265"/>
+<g id="cota-bico-rack" class="cota"><line class="d" x1="485" y1="260" x2="485" y2="290" marker-start="url(#a)" marker-end="url(#a)"/><text x="492" y="282">bico abaixo do nível</text></g>
+<rect class="s" x="300" y="166" width="160" height="5"/>
+<g id="cota-anteparo" class="cota"><line class="d" x1="460" y1="185" x2="480" y2="185" marker-start="url(#a)" marker-end="url(#a)"/><text x="492" y="190">anteparo além da bandeja</text></g>
+<g id="cota-anteparo-espessura" class="cota"><line class="d" x1="420" y1="200" x2="420" y2="173" marker-end="url(#a)"/><text x="355" y="215">chapa anteparo</text></g>
+<line class="g" x1="260" y1="360" x2="500" y2="360"/>
+<!-- transformador -->
+<rect class="s" x="580" y="200" width="140" height="160"/>
+<rect class="s" x="600" y="160" width="14" height="40"/><rect class="s" x="650" y="160" width="14" height="40"/><rect class="s" x="690" y="160" width="14" height="40"/>
+<text x="600" y="150" style="font-size:12px">buchas energizadas</text>
+<rect class="s" x="720" y="230" width="20" height="100"/><rect class="s" x="750" y="230" width="20" height="100"/>
+<g id="cota-vao-componentes" class="cota"><line class="d" x1="740" y1="345" x2="750" y2="345" marker-start="url(#a)" marker-end="url(#a)"/><text x="728" y="376">vão entre radiadores</text></g>
+<line class="p" x1="560" y1="110" x2="560" y2="360"/>
+<g id="cota-afastamento-eletrico" class="cota"><line class="d" x1="562" y1="120" x2="600" y2="160" marker-start="url(#a)" marker-end="url(#a)"/><text x="540" y="96">afastamento elétrico</text></g>
+<line class="g" x1="540" y1="360" x2="800" y2="360"/>
+<!-- pipe stand -->
+<line class="p" x1="90" y1="460" x2="300" y2="460"/>
+<rect class="s" x="186" y="460" width="10" height="70"/><rect class="s" x="170" y="530" width="42" height="8"/>
+<g id="cota-pipe-stand-altura" class="cota"><line class="d" x1="230" y1="460" x2="230" y2="538" marker-start="url(#a)" marker-end="url(#a)"/><text x="240" y="500">altura do suporte</text></g>
+<g id="cota-pipe-stand-vao" class="cota"><line class="d" x1="90" y1="440" x2="191" y2="440" marker-start="url(#a)" marker-end="url(#a)"/><text x="80" y="430">vão entre suportes</text></g>
+<!-- sprinklers piloto -->
+<path class="g" d="M560,410 L840,410 M560,480 L840,480"/>
+<g fill="#555"><circle cx="600" cy="410" r="5"/><circle cx="700" cy="410" r="5"/><circle cx="800" cy="410" r="5"/><circle cx="650" cy="480" r="5"/><circle cx="750" cy="480" r="5"/></g>
+<text x="560" y="400">sprinklers piloto (detecção)</text>
+<g id="cota-piloto-horizontal" class="cota"><line class="d" x1="600" y1="430" x2="700" y2="430" marker-start="url(#a)" marker-end="url(#a)"/><text x="615" y="448">horizontal</text></g>
+<g id="cota-piloto-vertical" class="cota"><line class="d" x1="850" y1="410" x2="850" y2="480" marker-start="url(#a)" marker-end="url(#a)"/><text x="800" y="505">vertical</text></g>
+<text class="mm" x="450" y="555">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

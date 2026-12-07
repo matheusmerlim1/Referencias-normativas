@@ -1,0 +1,92 @@
+{
+ "id": "ABS-MVR-6-2022",
+ "titulo": "ABS Marine Vessel Rules 2022 — Parte 6: navegação no gelo e carga refrigerada",
+ "secoes": [
+  {
+   "titulo": "Organização da Parte 6",
+   "item": "6-1, 6-2",
+   "texto": "Capítulo 1 — reforço para gelo: classes polares PC1 a PC7 (estrutura, máquinas e notação polar reforçada), gelo de primeiro ano (A0 a E0) e classes bálticas finlandesas-suecas (I AA, I A, I B, I C), com apêndices de marca de calado de gelo e potência mínima. Capítulo 2 — navios para carga refrigerada: casco, equipamentos de carga, porões frigoríficos, máquinas de refrigeração, sistemas auxiliares, incêndio, elétrica, automação, amônia, atmosfera controlada, porta-contêiner refrigerado, tanque de líquidos comestíveis, pesqueiro refrigerado e testes.",
+   "figuras": ["esquemas/navio-cinturao-gelo-porao-frigorifico.svg"]
+  },
+  {
+   "titulo": "Classes polares — cinturão de gelo",
+   "item": "6-1-2/5",
+   "texto": "O cinturão de gelo é a parte reforçada do costado (e apêndices) que se sobrepõe às linhas d'água de gelo superior e inferior e recebe as cargas de gelo de projeto; os fatores de área (proa, proa intermediária, meio-navio, popa; cinturão, inferior, fundo) variam com a classe. Proas verticais e bulbos devem ser evitados nas classes PC1 a PC5.",
+   "valores": [
+    {"parametro": "Sobreposição do cinturão — abaixo da LAG inferior", "valor": "1,5 m", "item": "6-1-2/5.1", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#abaixo-liwl"},
+    {"parametro": "Sobreposição do cinturão — acima da LAG superior", "valor": "1,0 m ou 1,5 m conforme a classe polar; na proa cresce linearmente até 2,0 m na roda de proa", "item": "6-1-2/5.1", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#acima-uiwl"}
+   ],
+   "figuras": ["esquemas/navio-cinturao-gelo-porao-frigorifico.svg"]
+  },
+  {
+   "titulo": "Classes bálticas — atribuição e potência",
+   "item": "6-1-6/3, 9",
+   "texto": "I AA: navega em gelo difícil sem quebra-gelo; I A, I B, I C: condições de gelo progressivamente mais leves, com apoio de quebra-gelo quando preciso; destinadas ao Báltico no inverno ou mares semelhantes. Calados máximo e mínimo de gelo (proa, meio, popa) constam do certificado; se a linha de carga de verão em água doce ficar acima da LAG superior, o costado leva triângulo de aviso e marca de calado de gelo. Potência mínima de propulsão pela fórmula de 6-1-6/9.1.2, para manter 5 nós num canal de gelo quebrado de espessura HM.",
+   "valores": [
+    {"parametro": "Canal de gelo quebrado HM — I AA", "valor": "1,0 m + camada consolidada de 0,1 m", "item": "6-1-6/9.1", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#canal-brash"},
+    {"parametro": "Canal de gelo quebrado HM — I A / I B / I C", "valor": "1,0 m / 0,8 m / 0,6 m", "item": "6-1-6/9.1", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#canal-brash"}
+   ],
+   "figuras": ["esquemas/navio-cinturao-gelo-porao-frigorifico.svg"]
+  },
+  {
+   "titulo": "Classes bálticas — carga de gelo e cinturão",
+   "item": "6-1-6/11.5, 13.1, 13.3",
+   "texto": "Supõe-se gelo plano de espessura ho; a faixa realmente comprimida (altura de carga h) é só uma fração dele. A pressão de projeto é p = cd·c1·ca·po. O cinturão de gelo tem extensão acima da LAG superior e abaixo da LAG inferior por classe e região; a I AA reforça também o pé de roda (fore foot). A espessura do chapeamento inclui acréscimo de abrasão e corrosão tc.",
+   "valores": [
+    {"parametro": "Espessura de gelo ho — I AA / I A / I B / I C", "valor": "1,0 / 0,8 / 0,6 / 0,4 m", "item": "6-1-6/11.5", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#espessura-gelo"},
+    {"parametro": "Altura de carga h — I AA / I A / I B / I C", "valor": "0,35 / 0,30 / 0,25 / 0,22 m", "item": "6-1-6/11.5", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#altura-carga"},
+    {"parametro": "Cinturão acima da LAG superior — I AA / I A / I B e I C", "valor": "0,60 / 0,50 / 0,40 m", "item": "6-1-6/13.1", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#acima-uiwl", "nota": "Leitura da tabela com células mescladas: o valor acima da LAG é o mesmo em proa, meio e popa."},
+    {"parametro": "Cinturão abaixo da LAG inferior — proa / meio e popa", "valor": "I AA 1,20 / 1,0 m; I A 0,90 / 0,75 m; I B e I C 0,70 / 0,6 m", "item": "6-1-6/13.1", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#abaixo-liwl", "nota": "Leitura da tabela com células mescladas (meio e popa agrupados)."},
+    {"parametro": "Acréscimo de abrasão e corrosão tc", "valor": "normalmente 2 mm (menor com revestimento resistente comprovado)", "item": "6-1-6/13.3", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#espessura-gelo", "nota": "Cota aproximada: tc soma-se à espessura do chapeamento do cinturão."}
+   ],
+   "figuras": ["esquemas/navio-cinturao-gelo-porao-frigorifico.svg"]
+  },
+  {
+   "titulo": "Classes bálticas — cavernas",
+   "item": "6-1-6/15.3",
+   "texto": "O reforço das cavernas vai além do cinturão, acima da LAG superior e abaixo da LAG inferior, por classe e região; com cinturão superior de proa, até o topo dele. Se ultrapassar um convés ou teto de tanque por pouco, pode parar nesse convés. Perfis assimétricos com vão grande precisam de apoio contra tombamento (borboletas, intercostais, longarinas).",
+   "valores": [
+    {"parametro": "Cavernas — I AA: acima da LAG superior / abaixo da LAG inferior (proa; meio; popa)", "valor": "acima 1,2 m; abaixo: proa até o duplo fundo ou abaixo do topo das hastilhas; meio 2,0 m; popa 1,6 m", "item": "6-1-6/15.3", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#caverna-abaixo", "nota": "Leitura da tabela com células mescladas (valor acima único para as três regiões)."},
+    {"parametro": "Cavernas — I A, I B, I C: acima / abaixo (proa; meio; popa)", "valor": "acima 1,0 m; abaixo 1,6 / 1,3 / 1,0 m", "item": "6-1-6/15.3", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#caverna-abaixo", "nota": "Leitura da tabela com células mescladas (valor acima único para as três regiões)."},
+    {"parametro": "Reforço que passa de convés ou teto de tanque", "valor": "pode terminar nele se a sobra for ≤ 250 mm", "item": "6-1-6/15.3", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#caverna-acima"},
+    {"parametro": "Apoio contra tombamento de perfis", "valor": "cavernas inclinadas ou assimétricas com vão > 4,0 m: apoio a ≤ 1,3 m, de preferência", "item": "6-1-6/15.1.2(c)", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#caverna-acima", "nota": "Cota aproximada (espaçamento ao longo da caverna)."}
+   ],
+   "figuras": ["esquemas/navio-cinturao-gelo-porao-frigorifico.svg"]
+  },
+  {
+   "titulo": "Gelo de primeiro ano (A0 a E0) — barcaças",
+   "item": "6-1-5/31",
+   "texto": "Para barcaças com classe de gelo, o cinturão divide-se em proa, meio e popa (limites a 0,025L dos pontos característicos); na proa da A0 vai até o fundo e inclui a rampa. A pressão de projeto de proa segue a de navios, reduzida no meio e na popa por fatores tabelados.",
+   "valores": [
+    {"parametro": "Limite superior do cinturão — A0 / B0 e C0 / D0", "valor": "≥ 0,75 m / ≥ 0,6 m / ≥ 0,5 m acima da LAG mais funda", "item": "6-1-5/31.5", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#acima-uiwl"},
+    {"parametro": "Limite inferior do cinturão — B0, C0, D0", "valor": "≥ 0,5 m abaixo da LAG mais leve", "item": "6-1-5/31.5", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#abaixo-liwl"},
+    {"parametro": "Altura vertical da pressão de gelo — A0 / B0 / C0 / D0", "valor": "0,61 / 0,51 / 0,45 / 0,40 m", "item": "6-1-5/31.7", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#altura-carga"}
+   ],
+   "figuras": ["esquemas/navio-cinturao-gelo-porao-frigorifico.svg"]
+  },
+  {
+   "titulo": "Carga refrigerada — porões",
+   "item": "6-2-5",
+   "texto": "Porões frigoríficos isolados, com forro protegido contra empilhadeiras, madeiras embutidas no isolamento tratadas sob pressão, estrados (gratings) removíveis para limpeza e reforçados sob a escotilha. Elementos estruturais que entram no porão vindos de espaços não refrigerados são isolados num trecho mínimo, para evitar ponte térmica. Tubos de sondagem em espaços abaixo de 0 °C com diâmetro mínimo; sondagens de óleo não terminam em porões refrigerados.",
+   "valores": [
+    {"parametro": "Folga de ar sobre paletes", "valor": "≥ 100 mm acima da altura de palete definida pelo armador", "item": "6-2-5/3.1", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#folga-ar"},
+    {"parametro": "Isolamento de elementos que entram no porão", "valor": "≥ 1 m para dentro do porão (menos, se o cálculo térmico provar)", "item": "6-2-5/5.13.6", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#isolamento-extensao"},
+    {"parametro": "Chapa de proteção do forro (empilhadeira)", "valor": "altura ≥ 500 mm e espessura 6 mm junto ao piso (alternativas: consideração especial)", "item": "6-2-5/5.15.6", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#chapa-protecao"},
+    {"parametro": "Estrado sob a escotilha", "valor": "projetado para impacto sob a abertura e 600 mm além", "item": "6-2-5/11.9", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#chapa-protecao", "nota": "Cota aproximada (faixa de reforço do piso)."},
+    {"parametro": "Tubo de sondagem em espaço abaixo de 0 °C", "valor": "Ø interno ≥ 65 mm", "item": "6-2-5/15.5", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#tubo-sondagem"}
+   ],
+   "figuras": ["esquemas/navio-cinturao-gelo-porao-frigorifico.svg"]
+  },
+  {
+   "titulo": "Carga refrigerada — máquinas de refrigeração",
+   "item": "6-2-6, 6-2-11",
+   "texto": "Ao menos duas unidades de refrigeração com capacidade somada suficiente para a carga recebida, dimensionadas para condições ambientes de referência (ou as da rota, se mais severas). Pressões de projeto por refrigerante tabeladas. Precisão de medição de temperatura mais apertada para frutas que para congelados. Instalações de amônia têm praça de máquinas própria, portas estanques a gás e autofechantes; acesso vindo de praça de máquinas de categoria A por antecâmara de duas portas.",
+   "valores": [
+    {"parametro": "Condições ambientes de dimensionamento", "valor": "água do mar 32 °C; ar 35 °C; umidade relativa 75 %", "item": "6-2-6/3.3.1(a)"},
+    {"parametro": "Precisão da medição de temperatura", "valor": "±0,5 °C (congelados) / ±0,2 °C (frutas)", "item": "6-2-10/5.7.2"},
+    {"parametro": "Antecâmara entre portas (amônia, acesso por praça de categoria A)", "valor": "≥ 1,5 m entre portas", "item": "6-2-11/3.3.1(d)", "cota": "esquemas/navio-cinturao-gelo-porao-frigorifico.svg#antecamara"}
+   ],
+   "figuras": ["esquemas/navio-cinturao-gelo-porao-frigorifico.svg"]
+  }
+ ]
+}

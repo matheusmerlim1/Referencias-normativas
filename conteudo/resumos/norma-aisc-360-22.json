@@ -1,0 +1,106 @@
+{
+ "id": "AISC-360-22",
+ "titulo": "ANSI/AISC 360-22 — Especificação para edifícios de estrutura de aço",
+ "secoes": [
+  {
+   "titulo": "Bases de projeto e classificação de seções",
+   "item": "B3, B4, Tabelas B4.1a e B4.1b",
+   "texto": "Projeto por LRFD (resistência de cálculo φRn) ou ASD (resistência admissível Rn/Ω). Elementos comprimidos classificados pela razão largura/espessura: em compressão axial, não esbeltos ou esbeltos (λr); em flexão, compactos (λp), não compactos ou esbeltos (λr). Os limites são expressos em √(E/Fy), com E = 200 000 MPa (29 000 ksi).",
+   "valores": [
+    {"parametro": "Mesa de perfil I laminado — compressão axial (λr)", "valor": "b/t ≤ 0,56 √(E/Fy)", "item": "Tabela B4.1a, caso 1", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#mesa-bt"},
+    {"parametro": "Cantoneira simples e demais não enrijecidos — compressão (λr)", "valor": "b/t ≤ 0,45 √(E/Fy)", "item": "Tabela B4.1a, caso 3", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#mesa-bt"},
+    {"parametro": "Tubo circular — compressão (λr)", "valor": "D/t ≤ 0,11 E/Fy", "item": "Tabela B4.1a, caso 9", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#mesa-bt"},
+    {"parametro": "Mesa de perfil I laminado — flexão (λp / λr)", "valor": "b/t: 0,38 √(E/Fy) / 1,0 √(E/Fy)", "item": "Tabela B4.1b, caso 10", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#mesa-bt"},
+    {"parametro": "Alma de perfil I duplamente simétrico — flexão (λp / λr)", "valor": "h/tw: 3,76 √(E/Fy) / 5,70 √(E/Fy)", "item": "Tabela B4.1b, caso 15", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#alma-htw"},
+    {"parametro": "Tubo circular — flexão (λp)", "valor": "D/t ≤ 0,07 E/Fy", "item": "Tabela B4.1b, caso 20", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#mesa-bt"}
+   ],
+   "figuras": ["esquemas/aisc-360-ligacoes-esbeltez.svg"]
+  },
+  {
+   "titulo": "Tração",
+   "item": "D1 a D3",
+   "texto": "Resistência à tração = menor entre escoamento na seção bruta (Fy·Ag) e ruptura na seção líquida efetiva (Fu·Ae), com área líquida efetiva pelo fator de shear lag (Tabela D3.1). Não há limite máximo de esbeltez para tração, mas recomenda-se limitar (não vale para barras redondas).",
+   "valores": [
+    {"parametro": "Escoamento na seção bruta", "valor": "φt = 0,90 (LRFD); Ωt = 1,67 (ASD)", "item": "D2(a)"},
+    {"parametro": "Esbeltez recomendada de barra tracionada", "valor": "L/r ≤ 300 (nota do usuário; não se aplica a barras redondas)", "item": "D1", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#esbeltez"}
+   ],
+   "figuras": ["esquemas/aisc-360-ligacoes-esbeltez.svg"]
+  },
+  {
+   "titulo": "Compressão",
+   "item": "E1 a E3",
+   "texto": "Resistência nominal = menor entre flambagem por flexão, torção e flexo-torção; comprimento efetivo Lc = K·L. Flambagem por flexão sem elementos esbeltos: Fcr = 0,658^(Fy/Fe)·Fy quando Lc/r ≤ 4,71 √(E/Fy) (ou Fy/Fe ≤ 2,25), e 0,877 Fe acima disso, com Fe = π²E/(Lc/r)².",
+   "valores": [
+    {"parametro": "Fatores de resistência", "valor": "φc = 0,90 (LRFD); Ωc = 1,67 (ASD)", "item": "E1"},
+    {"parametro": "Esbeltez efetiva recomendada", "valor": "Lc/r ≤ 200 (nota do usuário)", "item": "E2", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#esbeltez"},
+    {"parametro": "Limite entre flambagem inelástica e elástica", "valor": "Lc/r = 4,71 √(E/Fy)", "item": "E3", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#esbeltez"}
+   ],
+   "figuras": ["esquemas/aisc-360-ligacoes-esbeltez.svg"]
+  },
+  {
+   "titulo": "Flexão e cisalhamento",
+   "item": "F1, F2, G2",
+   "texto": "Perfis I compactos fletidos no eixo maior: Mn = Mp = Fy·Zx se Lb ≤ Lp; entre Lp e Lr, interpolação linear até 0,7 Fy·Sx (com Cb); acima de Lr, flambagem lateral elástica. Na nota do usuário, para Fy = 345 MPa quase todos os perfis W, S, M, C e MC da ASTM A6 têm mesas compactas (exceções listadas). Cisalhamento na alma de perfis I laminados com h/tw ≤ 2,24 √(E/Fy): φv = 1,00.",
+   "valores": [
+    {"parametro": "Fatores de flexão", "valor": "φb = 0,90 (LRFD); Ωb = 1,67 (ASD)", "item": "F1"},
+    {"parametro": "Comprimento destravado limite plástico", "valor": "Lp = 1,76 ry √(E/Fy)", "item": "F2, eq. F2-5", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#comprimento-destravado"},
+    {"parametro": "Cisalhamento — alma de perfil I laminado com h/tw ≤ 2,24 √(E/Fy)", "valor": "φv = 1,00; Ωv = 1,50", "item": "G2.1(a)"}
+   ],
+   "figuras": ["esquemas/aisc-360-ligacoes-esbeltez.svg"]
+  },
+  {
+   "titulo": "Soldas de filete",
+   "item": "J2.2, Tabela J2.4",
+   "texto": "Tamanho mínimo pela parte mais fina (ou o necessário para transmitir as forças); com eletrodo que não seja de baixo hidrogênio, filete mínimo em passe único. Tamanho máximo junto a bordas para não fundir a quina, salvo indicação de construção até a garganta plena. Comprimento mínimo ≥ 4 vezes o tamanho (senão o tamanho efetivo fica limitado a 1/4 do comprimento). Em juntas sobrepostas com só filetes transversais, soldar a ponta das duas partes. Terminações não podem criar entalhe sob tração; enrijecedores transversais em almas ≤ 19 mm param a 4–6 tw do filete mesa-alma.",
+   "valores": [
+    {"parametro": "Filete mínimo — parte mais fina até 6 mm / 6–13 / 13–19 / > 19 mm", "valor": "3 / 5 / 6 / 8 mm (1/8, 3/16, 1/4, 5/16 in)", "item": "Tabela J2.4", "cota": "esquemas/solda-estrutural-filete-minimo-espessura.svg#perna"},
+    {"parametro": "Filete máximo junto à borda — material < 6 mm / ≥ 6 mm", "valor": "≤ espessura / ≤ espessura − 2 mm", "item": "J2.2b", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#filete-borda"},
+    {"parametro": "Comprimento mínimo de filete", "valor": "≥ 4 × tamanho nominal", "item": "J2.2b(c)", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#filete-intermitente"},
+    {"parametro": "Trecho de filete intermitente", "valor": "≥ 4 × tamanho, mínimo 38 mm (1½ in)", "item": "J2.2b(e)", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#filete-intermitente"},
+    {"parametro": "Sobreposição mínima em junta sobreposta", "valor": "5 × espessura da parte mais fina, ≥ 25 mm", "item": "J2.2b(f)", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#sobreposicao"},
+    {"parametro": "Retorno de filete em cantoneira dupla de alma de viga", "valor": "≤ 4 × tamanho e ≤ metade da largura da aba", "item": "J2.2b, nota", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#filete-borda"}
+   ],
+   "figuras": ["esquemas/aisc-360-ligacoes-esbeltez.svg", "esquemas/solda-estrutural-filete-minimo-espessura.svg"]
+  },
+  {
+   "titulo": "Soldas de tampão e rasgo; metal de adição",
+   "item": "J2.3, J2.6",
+   "texto": "Furo de tampão: Ø ≥ espessura da parte + 8 mm (arredondado ao mm par seguinte) e ≤ esse mínimo + 3 mm ou 2¼ × espessura da solda; espaçamento mínimo de 4 × Ø; rasgo com comprimento ≤ 10 × espessura da solda. Espessura da solda = espessura do material até 16 mm; acima, ≥ metade do material e ≥ 16 mm. Metal de adição compatível (AWS D1.1); Charpy ≥ 27 J a 4 °C ou menos em juntas CJP em T/canto com cobre-junta deixado e emendas CJP tracionadas de perfis pesados.",
+   "valores": [
+    {"parametro": "Ø mínimo do furo de tampão", "valor": "espessura da parte + 8 mm (5/16 in)", "item": "J2.3a(a)", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#tampao"},
+    {"parametro": "Espessura da solda de tampão/rasgo — material ≤ 16 mm / > 16 mm", "valor": "= espessura / ≥ ½ espessura e ≥ 16 mm", "item": "J2.3a(h)", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#tampao"},
+    {"parametro": "Metal de adição para A36 ≤ 19 mm", "valor": "60 e 70 ksi", "item": "J2.6, nota do usuário", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#espessura"},
+    {"parametro": "Tenacidade do metal de adição em juntas críticas", "valor": "CVN ≥ 27 J (20 ft·lb) a 4 °C (40 °F) ou menos", "item": "J2.6"}
+   ],
+   "figuras": ["esquemas/aisc-360-ligacoes-esbeltez.svg"]
+  },
+  {
+   "titulo": "Parafusos: protensão e furos",
+   "item": "J3.1 a J3.3, Tabelas J3.1M e J3.3M",
+   "texto": "Parafusos de alta resistência (grupos 120, 150, 200 da ASTM F3125/F3148/F3043/F3111) podem ficar só encostados (snug-tight), salvo ligações que exigem protensão ou atrito (slip-critical), que devem estar identificadas no projeto. Protensão mínima = 0,70 × resistência mínima à tração. Furo alargado só em ligações por atrito; oblongo curto em qualquer placa; oblongo longo só em uma das partes por superfície de contato, perpendicular à carga em ligações por apoio. Arruelas conforme RCSC.",
+   "valores": [
+    {"parametro": "Protensão mínima grupo 120 — M16 / M20 / M24 / M30", "valor": "91 / 142 / 205 / 326 kN", "item": "Tabela J3.1M"},
+    {"parametro": "Protensão mínima grupo 150 — M20 / M24 / M30", "valor": "179 / 257 / 408 kN", "item": "Tabela J3.1M", "nota": "Ordem de colunas inferida da leitura do PDF (tabela em linhas)."},
+    {"parametro": "Furo padrão — M16 / M20 / M24 / M30 / ≥ M36", "valor": "18 / 22 / 27 / 33 mm / d + 3", "item": "Tabela J3.3M", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#furo"},
+    {"parametro": "Furo alargado — M16 / M20 / M24 / ≥ M36", "valor": "20 / 24 / 30 mm / d + 8", "item": "Tabela J3.3M", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#furo"},
+    {"parametro": "Oblongo curto / longo — M20", "valor": "22 × 26 / 22 × 50 mm", "item": "Tabela J3.3M", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#oblongo"},
+    {"parametro": "Oblongo — ≥ M36 (curto / longo)", "valor": "(d + 3) × (d + 10) / (d + 3) × 2,5 d", "item": "Tabela J3.3M", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#oblongo"}
+   ],
+   "figuras": ["esquemas/aisc-360-ligacoes-esbeltez.svg"]
+  },
+  {
+   "titulo": "Parafusos: espaçamentos e bordas",
+   "item": "J3.4 a J3.6, Tabela J3.4M",
+   "texto": "Distâncias de furo padrão; para alargados e oblongos acrescentar C2 (Tabela J3.5M). Bordas menores que as da tabela só com verificação de J3.11/J4, e nunca menores que um diâmetro sem aprovação do engenheiro responsável.",
+   "valores": [
+    {"parametro": "Espaçamento mínimo entre centros", "valor": "2⅔ d (preferível 3d); folga livre entre furos ≥ d", "item": "J3.4", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#espacamento"},
+    {"parametro": "Borda mínima — M16 / M20 / M24 / M30 / M36", "valor": "22 / 26 / 30 / 38 / 46 mm", "item": "Tabela J3.4M", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#borda"},
+    {"parametro": "Borda mínima — acima de M36", "valor": "1,25 d", "item": "Tabela J3.4M", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#borda"},
+    {"parametro": "Borda máxima", "valor": "12 × espessura do elemento, ≤ 150 mm", "item": "J3.6", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#borda"},
+    {"parametro": "Espaçamento longitudinal máx. — pintado ou sem corrosão", "valor": "24 × espessura da parte mais fina, ≤ 300 mm", "item": "J3.6(a)", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#espacamento"},
+    {"parametro": "Espaçamento longitudinal máx. — aço patinável exposto", "valor": "14 × espessura da parte mais fina, ≤ 180 mm", "item": "J3.6(b)", "cota": "esquemas/aisc-360-ligacoes-esbeltez.svg#espacamento"}
+   ],
+   "figuras": ["esquemas/aisc-360-ligacoes-esbeltez.svg"]
+  }
+ ]
+}

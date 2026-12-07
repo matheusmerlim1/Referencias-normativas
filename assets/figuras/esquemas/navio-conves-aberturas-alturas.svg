@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Convés de navio — altura de brazolas de escotilha e de ventilador, soleira de porta, suspiro de tanque, balaustrada (altura, vão inferior, espaçamento de balaústres, espessura da chapa), raio de canto de abertura no convés e ensaio de mangueira">
+<!--AB-->
+<title>Convés exposto — brazolas, soleiras, balaustrada e aberturas (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Convés exposto — brazolas, soleiras, balaustrada e aberturas</text>
+<!-- convés em corte -->
+<line class="g" x1="20" y1="300" x2="880" y2="300" style="stroke-width:4"/>
+<text x="25" y="320">convés (Posição 1 / Posição 2)</text>
+<!-- escotilha -->
+<rect class="s" x="60" y="210" width="12" height="90"/><rect class="s" x="208" y="210" width="12" height="90"/>
+<rect class="s" x="52" y="198" width="176" height="12"/><text x="90" y="190">tampa de escotilha</text>
+<g id="cota-brazola-escotilha" class="cota"><line class="d" x1="40" y1="210" x2="40" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="78" y="260">brazola da escotilha</text></g>
+<!-- porta com soleira -->
+<rect class="s" x="270" y="90" width="14" height="210"/><rect class="s" x="356" y="90" width="14" height="210"/>
+<rect class="s" x="284" y="270" width="72" height="30"/><path class="d" d="M284,110 L356,110 L356,270 L284,270 z" style="stroke-dasharray:4 3"/>
+<text x="292" y="190">porta</text>
+<g id="cota-soleira-porta" class="cota"><line class="d" x1="380" y1="270" x2="380" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="386" y="290">soleira</text></g>
+<!-- ventilador -->
+<rect class="s" x="450" y="140" width="34" height="160"/><path class="g" d="M450,140 Q467,100 510,110 L510,140"/>
+<g id="cota-brazola-ventilador" class="cota"><line class="d" x1="438" y1="140" x2="438" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="400" y="132">brazola do ventilador</text></g>
+<!-- suspiro -->
+<rect class="s" x="545" y="200" width="16" height="100"/><path class="g" d="M545,200 Q553,180 575,190"/>
+<g id="cota-suspiro-tanque" class="cota"><line class="d" x1="575" y1="200" x2="575" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="582" y="245">suspiro</text></g>
+<!-- balaustrada -->
+<path class="g" d="M640,300 L640,160 M720,300 L720,160 M800,300 L800,160"/>
+<path class="g" d="M630,160 L860,160 M630,210 L860,210 M630,255 L860,255"/>
+<g id="cota-balaustrada-altura" class="cota"><line class="d" x1="850" y1="160" x2="850" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="760" y="150">altura</text></g>
+<g id="cota-vao-inferior" class="cota"><line class="d" x1="680" y1="255" x2="680" y2="300" marker-start="url(#a)" marker-end="url(#a)"/><text x="610" y="285" style="font-size:12px">vão inferior</text></g>
+<g id="cota-espacamento-balaustres" class="cota"><line class="d" x1="640" y1="345" x2="800" y2="345" marker-start="url(#a)" marker-end="url(#a)"/><text x="660" y="365">espaçamento de balaústres / estais</text></g>
+<g id="cota-chapa-balaustrada" class="cota"><line class="d" x1="740" y1="185" x2="760" y2="185"/><text x="742" y="200" style="font-size:12px">t chapa</text></g>
+<!-- abertura no convés em planta -->
+<rect class="s" x="40" y="400" width="360" height="130"/>
+<path class="g" d="M120,430 L280,430 Q310,430 310,460 L310,480 Q310,505 280,505 L120,505 Q90,505 90,480 L90,460 Q90,430 120,430 z" style="fill:#fff"/>
+<text x="150" y="472">abertura no convés (planta)</text>
+<g id="cota-raio-canto-abertura" class="cota"><line class="d" x1="280" y1="460" x2="301" y2="439" marker-end="url(#a)"/><text x="315" y="430">raio do canto</text></g>
+<g id="cota-largura-abertura" class="cota"><line class="d" x1="90" y1="520" x2="310" y2="520" marker-start="url(#a)" marker-end="url(#a)"/><text x="170" y="545">largura da abertura</text></g>
+<!-- ensaio de mangueira -->
+<path class="s" d="M500,430 L880,430 L880,445 L500,445 z"/><path class="g" d="M680,430 L680,445"/>
+<path class="g" d="M560,520 L620,480 L640,470"/><circle class="s" cx="646" cy="466" r="5"/>
+<path class="d" d="M650,463 L678,447" style="stroke-dasharray:3 3"/>
+<text x="700" y="470">junta soldada</text>
+<g id="cota-mangueira" class="cota"><line class="d" x1="600" y1="430" x2="600" y2="510" marker-start="url(#a)" marker-end="url(#a)"/><text x="510" y="530">bico ↔ junta (ensaio de mangueira)</text></g>
+<text class="mm" x="450" y="555">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

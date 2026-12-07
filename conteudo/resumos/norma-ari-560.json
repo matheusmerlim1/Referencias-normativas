@@ -1,0 +1,60 @@
+{
+ "id": "ARI-560",
+ "titulo": "ANSI/ARI 560-2000 — Pacotes de resfriamento e aquecimento de água por absorção",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1 a 3",
+   "texto": "Define termos, requisitos de ensaio, classificação (rating), dados mínimos publicados, placa e condições de conformidade de pacotes de fábrica que resfriam (e opcionalmente aquecem) água usando água como refrigerante e um absorvente reconcentrado por calor. Simples efeito usa um gerador; duplo efeito usa um segundo gerador de alta temperatura. Acionamento direto (queima de gás natural, GLP ou óleo; energia = poder calorífico superior) ou indireto (vapor ou água quente). Excluídos: resfriamento a ar, bomba de calor, acionamento por gás de exaustão e outros. Aquecimento opcional pelo circuito do evaporador (2 tubos) ou por trocador separado (4 tubos, também para modo simultâneo).",
+   "valores": [
+    {"parametro": "Vapor de baixa pressão", "valor": "≤ 15,0 psig (103 kPa)", "item": "3.11"},
+    {"parametro": "Vapor de alta pressão", "valor": "acima de 15,0 psig (103 kPa) e abaixo de 150 psig (1030 kPa)", "item": "3.8"},
+    {"parametro": "Água quente pelo evaporador (2 tubos)", "valor": "tipicamente até 140 °F (60,0 °C)", "item": "3.9.1"},
+    {"parametro": "Água quente por trocador separado (4 tubos)", "valor": "acima de 140 °F (60 °C) até 175 °F (79,4 °C)", "item": "3.9.2"}
+   ],
+   "figuras": ["esquemas/chiller-absorcao-ciclo.svg"]
+  },
+  {
+   "titulo": "Condições padrão de classificação",
+   "item": "5.1, Tabela 1",
+   "texto": "As classificações publicadas incluem a condição padrão da Tabela 1 para o tipo de máquina (simples efeito, duplo efeito indireto, duplo efeito de queima direta). Fatores de incrustação também padronizados; nos ensaios as superfícies são consideradas limpas e a correção para a incrustação nominal segue o Apêndice C (C7.3).",
+   "valores": [
+    {"parametro": "Água de resfriamento (absorvedor/condensador) — entrada", "valor": "85,0 °F (29,4 °C)", "item": "Tabela 1"},
+    {"parametro": "Vazão de água de resfriamento", "valor": "3,6 gpm/ton (0,065 L/s por kW) simples efeito; 4,0 gpm/ton (0,072 L/s por kW) duplo efeito", "item": "Tabela 1"},
+    {"parametro": "Água gelada — saída", "valor": "44 °F (6,7 °C)", "item": "Tabela 1"},
+    {"parametro": "Vazão de água gelada", "valor": "2,4 gpm/ton (0,043 L/s por kW)", "item": "Tabela 1"},
+    {"parametro": "Fator de incrustação — água de resfriamento", "valor": "0,00025 h·ft²·°F/Btu (0,000044 m²·°C/W)", "item": "Tabela 1"},
+    {"parametro": "Fator de incrustação — água gelada e água quente", "valor": "0,0001 h·ft²·°F/Btu (0,000018 m²·°C/W)", "item": "Tabela 1"},
+    {"parametro": "Faixa de vazão de água gelada (aplicação)", "valor": "1,6 a 3,0 gpm/ton (0,03 a 0,05 L/s por kW)", "item": "5.2"},
+    {"parametro": "Pressão de vapor — simples efeito / duplo efeito", "valor": "0 a 15,0 psig (0 a 103 kPa) / 0 a 125 psig (0 a 861 kPa)", "item": "5.2"},
+    {"parametro": "Água quente para o gerador", "valor": "180 °F a 400 °F (82 °C a 204 °C)", "item": "5.2"}
+   ],
+   "figuras": ["esquemas/chiller-absorcao-ciclo.svg"]
+  },
+  {
+   "titulo": "Carga parcial — IPLV e NPLV",
+   "item": "5.3, Tabela 2, Apêndice D",
+   "texto": "O desempenho em carga parcial é dado por IPLV (condições da Tabela 2), NPLV (condições não padrão) ou pontos isolados. A eficiência (COP ou MBH/ton) é determinada em 100 %, 75 %, 50 % e 25 % da carga; abaixo da capacidade mínima aplica-se um fator de degradação por ciclagem Cd, função do fator de carga LF. Na carga parcial a temperatura de entrada da água de resfriamento cai linearmente do valor a 100 % até 70 °F a 50 % e fica em 70 °F de 50 % a 0 %; as vazões ficam constantes nos valores de plena carga. Os pesos vêm da distribuição de toneladas-hora por faixa de temperatura (Apêndice D).",
+   "valores": [
+    {"parametro": "IPLV/NPLV (base COP)", "valor": "0,01 A + 0,42 B + 0,45 C + 0,12 D (A…D = COP a 100/75/50/25 %)", "item": "5.3.2, eq. (1a)"},
+    {"parametro": "Fator de degradação", "valor": "Cd = (−0,13 × LF) + 1,13", "item": "5.3.2"},
+    {"parametro": "Água de resfriamento a 0–50 % de carga", "valor": "70,0 °F (21,1 °C)", "item": "Tabela 2"}
+   ],
+   "figuras": ["esquemas/chiller-absorcao-ciclo.svg"]
+  },
+  {
+   "titulo": "Tolerâncias e conformidade",
+   "item": "5.5, Figuras 1 e 2",
+   "texto": "A tolerância de ensaio em capacidade, COP, MBH/ton e balanço térmico depende da carga e da diferença de temperatura da água gelada a plena carga (ΔT): tolerância % = 10,5 − 0,07 × %FL + 833,3/(ΔT × %FL) em unidades SI (1500 no lugar de 833,3 com ΔT em °F). A plena carga, capacidade e eficiência não podem ficar abaixo de 100 % do declarado descontada a tolerância; a perda de carga da água no evaporador e no absorvedor/condensador não pode passar de um limite percentual da declarada na vazão especificada. A mesma fórmula vale em carga parcial; IPLV/NPLV têm curva própria (Figura 2). Exemplo da norma: 100 t, ΔT = 10 °F → 5 %; a 75 % → 7,25 %.",
+   "valores": [
+    {"parametro": "Tolerância a plena carga (exemplo ΔT 10 °F = 5,6 °C)", "valor": "5 %", "item": "5.5.2 (exemplo)"},
+    {"parametro": "Perda de carga de água", "valor": "limitada a um percentual da declarada", "item": "5.5.2", "nota": "Na leitura do PDF (cópia escaneada) o percentual está ilegível (\"US/bolthe\"); conferir no original."}
+   ]
+  },
+  {
+   "titulo": "Dados publicados, placa e ensaio",
+   "item": "6, 7, Apêndice C",
+   "texto": "Publicar: modelo, capacidade líquida (ton ou kW), energia de entrada (MBH ou kW; queima direta pelo PCS), eficiência (COP ou MBH/ton), vazões, perdas de carga e temperaturas de cada circuito e fatores de incrustação; para aquecimento, capacidade, perda de carga, temperaturas e vazão. Placa mínima: fabricante e local, modelo, tensão/fases/frequência (tensões nominais da ARI 110), entre outros. Ensaio em laboratório (não em campo) medindo calor retirado da água (vazão × ΔT × calor específico) e energia de entrada, com balanço térmico para validar; instrumentos pela ASHRAE 30."
+  }
+ ]
+}

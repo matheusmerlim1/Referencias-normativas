@@ -1,0 +1,84 @@
+{
+ "id": "ABS-MVR-5D-2022",
+ "titulo": "ABS Marine Vessel Rules 2022 — Parte 5D: embarcações de apoio offshore (serviços especializados)",
+ "secoes": [
+  {
+   "titulo": "Organização e notações",
+   "item": "5D-1 a 5D-16",
+   "texto": "Requisitos adicionais, por notação de serviço, para OSV construídas pelas regras de navio: suprimento offshore (5D-2), manuseio de âncoras e reboque (5D-3), combate a incêndio (5D-4), apoio a mergulho e ROV (5D-5), recolhimento de óleo (5D-6), resgate e prontidão (5D-7), lançamento de dutos (5D-8), içamento pesado (5D-9), intervenção, estimulação e teste de poço (5D-10 a 5D-12), escolta (5D-13), instalação e manutenção de turbinas eólicas (5D-14), lançamento de cabos (5D-15) e serviços submarinos (5D-16). Cada capítulo traz desenhos a submeter, estabilidade, projeto do casco, sistemas e testes.",
+   "figuras": ["esquemas/osv-conves-resgate-combate-incendio.svg"]
+  },
+  {
+   "titulo": "Suprimento offshore — carga perigosa",
+   "item": "5D-2-2, 5D-2-3",
+   "texto": "OSV que levam líquidos inflamáveis ou nocivos a granel têm área de carga definida (tanques, bombas, porões de tanques independentes, cofferdams e faixas do convés em volta de tanques, saídas e tubulações), com brazolas de contenção de derrame e drenos fechados. Acomodações, serviços e estações de controle ficam fora da área de carga; entradas e tomadas de ar não podem dar para a carga, salvo afastadas ou com antepara isolada A-60.",
+   "valores": [
+    {"parametro": "Faixa de convés incluída na área de carga", "valor": "até 3 m de tanque no convés, de saída de tanque, de tubo, flange, válvula ou respiro de carga", "item": "5D-2-3 (área de carga)", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#zona-perigosa"},
+    {"parametro": "Afastamento de entradas e tomadas de ar da área de carga inflamável", "valor": "≥ 7 m, senão não podem estar voltadas para a carga (ou antepara A-60)", "item": "5D-2-3/9.5.2", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#afastamento-acomodacao"},
+    {"parametro": "Brazola de contenção de derrame", "valor": "altura ≥ 150 mm; drenos com fechamento fixo", "item": "5D-2-2 (brazolas)", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#brazola-derrame"}
+   ],
+   "figuras": ["esquemas/osv-conves-resgate-combate-incendio.svg"]
+  },
+  {
+   "titulo": "Manuseio de âncoras e reboque",
+   "item": "5D-3",
+   "texto": "Estabilidade intacta com cargas de cabo (guias em apêndices), convés de trabalho reforçado contra impacto e desgaste, raio de curvatura adequado em trilhos, bordas e rolo de popa onde o cabo apoia. Guincho com estações de controle com visão do convés, freios e desengate de emergência; pinos de reboque, mordentes (shark jaws), cabeços e A-frame dimensionados para a carga do cabo. Ensaio de tração estática (bollard pull) por procedimento do apêndice.",
+   "valores": [
+    {"parametro": "Chapa do convés de trabalho na popa (recomendação)", "valor": "≥ 25 mm", "item": "5D-3-3/3.1", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#chapa-conves"},
+    {"parametro": "Diâmetro externo mínimo do rolo de popa", "valor": "Dsr = 17 dw (dw = diâmetro nominal do cabo de manuseio)", "item": "5D-3-4/7.9", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#rolo-popa"}
+   ],
+   "figuras": ["esquemas/osv-conves-resgate-combate-incendio.svg"]
+  },
+  {
+   "titulo": "Combate a incêndio (FFV 1, 2, 3)",
+   "item": "5D-4-3, Tabela 1",
+   "texto": "Notação FFV com número, vazão e alcance de canhões, bombas, tomadas de mangueira, roupas de bombeiro e autonomia de combustível crescentes da classe 1 à 3. Alcance medido da saída do canhão à área média de impacto; altura medida acima do mar com o impacto a uma distância mínima do navio. Proteção do próprio navio por água nebulizada (capacidade pela Tabela 1 de 5D-4-3/9.1); geradores de espuma de alta expansão e, na FFV 3, dois canhões fixos de espuma de baixa expansão. Holofotes para operação noturna.",
+   "valores": [
+    {"parametro": "FFV 1 — canhões / vazão por canhão / total", "valor": "2 / 1 200 m³/h / 2 400 m³/h", "item": "5D-4-3, Tabela 1", "nota": "Tabela com colunas desalinhadas na leitura do PDF (FFV 1-NS e FFV 2 não reproduzidas)."},
+    {"parametro": "FFV 1 — alcance / altura do jato", "valor": "120 m / 45 m", "item": "5D-4-3, Tabela 1", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#alcance-canhao"},
+    {"parametro": "FFV 3 — canhões / total / alcance / altura", "valor": "4 / 9 600 m³/h / 150 m / 70 m", "item": "5D-4-3, Tabela 1", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#altura-jato"},
+    {"parametro": "Distância do impacto para medir a altura", "valor": "≥ 70 m da parte mais próxima do navio", "item": "5D-4-3, Tabela 1, nota 2", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#distancia-impacto"},
+    {"parametro": "Autonomia de combustível FFV 1 / FFV 2 e 3", "valor": "24 h / 96 h de operação contínua dos canhões", "item": "5D-4-3, Tabela 1, nota 3"},
+    {"parametro": "Canhões de espuma (FFV 3: dois)", "valor": "≥ 5 000 L/min cada, expansão 15:1, lançamento a 50 m acima do mar com os dois operando; espuma para 30 min", "item": "5D-4-3/13", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#altura-jato"},
+    {"parametro": "Holofotes", "valor": "2; iluminação a 250 m, ≥ 50 lux num círculo de 11 m de diâmetro", "item": "5D-4-3/15.3", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#alcance-canhao", "nota": "Cota aproximada (alcance horizontal a partir do navio)."}
+   ],
+   "figuras": ["esquemas/osv-conves-resgate-combate-incendio.svg"]
+  },
+  {
+   "titulo": "Recolhimento de óleo",
+   "item": "5D-6",
+   "texto": "Tanques de óleo recolhido separados de praças de máquinas, serviços e controle, com duplo fundo e tanques laterais acessíveis; respiros com saídas para cima, dimensionados com folga sobre a vazão máxima de carregamento e afastados de aberturas. Zonas 1 e 2 em volta de manifolds e brazolas definem o equipamento elétrico; escapes de motores afastados de áreas perigosas e com corta-chamas.",
+   "valores": [
+    {"parametro": "Altura do duplo fundo", "valor": "≥ B/20, com mínimo 0,76 m; não precisa passar de 2 m", "item": "5D-6-3/3.1", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#afastamento-costado", "nota": "Cota aproximada (separação do casco)."},
+    {"parametro": "Tanque lateral afastado do costado", "valor": "≥ 600 mm, para acesso de inspeção", "item": "5D-6-3/3.1", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#afastamento-costado"},
+    {"parametro": "Aberturas de acesso ao duplo fundo e tanques laterais", "valor": "≥ 380 × 585 mm; circulares Ø ≥ 457 mm", "item": "5D-6-3/3.1", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#afastamento-costado", "nota": "Cota aproximada (abertura de acesso no espaço lateral)."},
+    {"parametro": "Saída de coletor comum de respiros", "valor": "≥ 2 m acima do convés de borda livre; respiros para 125 % da vazão máxima", "item": "5D-6-4/7.3, 7.5", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#suspiro"},
+    {"parametro": "Zona 1 junto ao manifold", "valor": "até 3 m do manifold e da contenção de derrame", "item": "5D-6-4 (áreas perigosas)", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#zona-perigosa"}
+   ],
+   "figuras": ["esquemas/osv-conves-resgate-combate-incendio.svg"]
+  },
+  {
+   "titulo": "Resgate e prontidão (safety standby)",
+   "item": "5D-7-3, 5D-7-5",
+   "texto": "Zona de resgate em cada bordo, longe dos hélices e perto do meio-navio, livre de obstruções e com portões ou correntes removíveis na balaustrada. Borda livre baixa para recolher pessoas, rede de resgate em cada zona, meio mecanizado para retirar feridos, sobreviventes contados a 75 kg cada para a borda livre. Trilhos de carga baixos são removíveis; altos têm aberturas amplas.",
+   "valores": [
+    {"parametro": "Comprimento da zona de resgate", "valor": "≥ 5 m em cada bordo", "item": "5D-7-3/7", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#zona-resgate"},
+    {"parametro": "Borda livre na zona de resgate", "valor": "≤ 1,75 m (maior só em local exposto, se comprovado o recolhimento)", "item": "5D-7-3", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#borda-livre-resgate"},
+    {"parametro": "Dispositivo de recolhimento", "valor": "fica afastado ≥ 0,25 m do costado quando lançado", "item": "5D-7-3", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#afastamento-costado"},
+    {"parametro": "Rede de resgate", "valor": "largura ≥ 5 m; desce ≥ 1 m abaixo da linha d'água no calado leve", "item": "5D-7-5/3", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#rede-abaixo"},
+    {"parametro": "Trilho de carga", "valor": "≤ 1,83 m: abrível ou removível; > 1,83 m: fixo com aberturas amplas", "item": "5D-7-3", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#trilho-carga"}
+   ],
+   "figuras": ["esquemas/osv-conves-resgate-combate-incendio.svg"]
+  },
+  {
+   "titulo": "Serviços de poço (intervenção, estimulação, teste)",
+   "item": "5D-10, 5D-11, 5D-12",
+   "texto": "Plantas de processo no convés com classificação de área, segregação de tanques e bombas das praças de máquinas e acomodações, anteparas A-60 voltadas para as áreas de processo, brazolas sob equipamentos com hidrocarbonetos, escapes de motores e pacotes de força fora de áreas classificadas (ou certificados para zona 2), e sistemas de segurança com parada de emergência.",
+   "valores": [
+    {"parametro": "Tanques de ácido e nitrogênio líquido (estimulação)", "valor": "≥ 760 mm do costado (na linha de carga de verão) e ≥ 760 mm do fundo", "item": "5D-11 (localização de tanques) 3.3", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#afastamento-costado"},
+    {"parametro": "Entradas a menos de 3 m de área classificada", "valor": "fecháveis estanques a gás", "item": "5D-10 (área classificada)", "cota": "esquemas/osv-conves-resgate-combate-incendio.svg#zona-perigosa"}
+   ],
+   "figuras": ["esquemas/osv-conves-resgate-combate-incendio.svg"]
+  }
+ ]
+}

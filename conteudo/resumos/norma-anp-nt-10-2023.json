@@ -1,0 +1,46 @@
+{
+ "id": "ANP-NT-10-2023",
+ "titulo": "ANP — Nota Técnica nº 10/2023/SSO-CSO: melhores práticas da indústria em fatores humanos (guia do SGSO)",
+ "secoes": [
+  {
+   "titulo": "Objetivo e escopo",
+   "item": "1, 2",
+   "texto": "Guia da ANP para interpretar os itens do regulamento do SGSO (Resolução ANP 43/2007) que citam fatores humanos: 4.2.1, 4.2.1.1, 4.2.1.2, 7.3.2, 10.3.b e 12.3.e. Fatores humanos = fatores organizacionais, ambientais, tecnológicos e individuais que influenciam o comportamento no trabalho e podem afetar saúde e segurança (na prática, sinônimo de ergonomia). O que a ANP verifica é se o operador adequa projeto das instalações e tarefas à capacidade física e cognitiva dos trabalhadores, em plataformas de produção e perfuração offshore. Não cobre SGI, RTDT, SGSS e SGIP, mas pode servir de base para eles.",
+   "figuras": ["esquemas/fatores-humanos-confiabilidade-humana.svg"]
+  },
+  {
+   "titulo": "Projeto da instalação — engenharia de fatores humanos (PG 4)",
+   "item": "3.1 a 3.6, Tabela 1",
+   "texto": "Referência principal: relatório IOGP 454 (Human Factors Engineering in Projects), com sete atividades e normas de boa prática para cada uma: análise dos requisitos da tarefa (Kirwan & Ainsworth, notas do HSE e do Energy Institute); criticidade de válvulas (ASTM F1166 cap. 12 e critérios do IOGP 454 — altura da válvula por nível de criticidade vale para acesso e visibilidade); triagem dos pacotes de fornecedores em categorias 1 e 2, com workshops; sala de controle (ISO 11064, NORSOK S-002, CRIOP); IHM (ISO 9241, EEMUA 201, ASM); alarmes (EEMUA 191, IEC 62682, YA-711); layout (ISO 26800, API), com revisões do modelo 3D em etapas do projeto. Escolhida uma norma para um elemento, deve ser cumprida por inteiro; projeto que não as adotou precisa de gap analysis, plano de ação e evidências.",
+   "valores": [
+    {"parametro": "Válvulas — altura de operação por nível de criticidade (1, 2, 3)", "valor": "pela ASTM F1166 cap. 12 / IOGP 454 (a NT não fixa valores)", "item": "Tabela 1, atividade 2", "cota": "esquemas/acessos-valvulas-volantes.svg#alavanca-altura"},
+    {"parametro": "Revisões formais do modelo 3D (layout)", "valor": "30 %, 60 % e 90 % do modelo; especialista em fatores humanos já na de 30 %", "item": "Tabela 1, atividade 7; 4.3"}
+   ],
+   "figuras": ["esquemas/acessos-valvulas-volantes.svg"]
+  },
+  {
+   "titulo": "Efetivo mínimo e análise ergonômica",
+   "item": "3.7 a 3.14",
+   "texto": "O efetivo mínimo (menor número de pessoas para operar com segurança) sai de análise temporal cronometrada de todas as tarefas dos procedimentos críticos e do plano de emergência (guias do Energy Institute e Kirwan & Ainsworth), considerando tempos, pausas, funções e turno — mais preciso que copiar plataforma similar, porque distâncias e tecnologias mudam os tempos. Em projeto, cronometrar com procedimentos escritos; em comissionamento, sem fluido real. Serve para decidir parar ou restringir a operação em pandemia, greve ou troca de operador; brigada de emergência nunca abaixo do mínimo da Marinha. A Análise Ergonômica do Trabalho da NR-17 deve abranger também a planta, não só o casario (ferramentas como RULA e NASA-TLX)."
+  },
+  {
+   "titulo": "Auditorias, projeto e análise de riscos (PG 7, 10 e 12)",
+   "item": "4, 5, 6.1, 6.2",
+   "texto": "Fatores humanos auditados na fase de projeto (modelo 3D, P&IDs, isométricos, listas de válvulas) e verificados periodicamente na operação; no projeto, o escopo do IOGP 454 é verificado pela PG 10.3.b, na operação pela PG 4.2.1.1. Para considerar fatores humanos na análise de riscos (12.3.e), a metodologia mais adequada é a análise de confiabilidade humana (ISO 31010, API 770)."
+  },
+  {
+   "titulo": "Análise de confiabilidade humana",
+   "item": "6.3 a 6.12, Figura 1",
+   "texto": "Técnicas usadas em óleo e gás: HEART, HEART+, Petro-HRA, SPAR-H, THERP, CREAM (guias: HSE RR679, Petro-HRA, Energy Institute, IOGP 434-05). Aplicar só às tarefas críticas dos procedimentos críticos (salvaguarda de cenário severo, histórico de incidente, premissa de análise de risco, teste/manutenção de elemento crítico, contingência de falha). Etapas: definir o problema, análise hierárquica da tarefa crítica, identificar erros e fatores de desempenho, representar (árvore de falhas/eventos, rede bayesiana), quantificar, analisar impacto, reduzir o erro com salvaguardas e recalcular até atingir a meta, garantia da qualidade e documentação.",
+   "valores": [
+    {"parametro": "Probabilidade de erro humano tolerável (exemplo Petro-HRA)", "valor": "< 0,01 — sem ação adicional", "item": "6.11, 6.12"}
+   ],
+   "figuras": ["esquemas/fatores-humanos-confiabilidade-humana.svg"]
+  },
+  {
+   "titulo": "Investigação de incidentes",
+   "item": "7, 8",
+   "texto": "Usar o IOGP 621: ao encontrar um erro humano, a investigação continua até os fatores organizacionais e tecnológicos que induziram o erro. O SGSO não é prescritivo: o operador pode adotar outras práticas; a NT será revista com novos aprendizados."
+  }
+ ]
+}

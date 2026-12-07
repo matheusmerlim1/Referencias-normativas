@@ -1,0 +1,49 @@
+{
+ "id": "ISA-5.1",
+ "titulo": "ANSI/ISA-5.1-2009 — Símbolos e identificação de instrumentação",
+ "secoes": [
+  {
+   "titulo": "Aplicação e classificação",
+   "item": "2.3 a 2.7",
+   "texto": "Padroniza a identificação alfanumérica (tag) e os símbolos gráficos de instrumentos, funções de medição e controle e funções de software, para que qualquer pessoa com conhecimento razoável de processo entenda o propósito da instrumentação num diagrama, sem precisar ser especialista. Vale para todas as classes de instrumentos. A instrumentação é classificada em primária (transmissores, controladores, válvulas de controle…), secundária (visores de nível, manômetros, termômetros, reguladores), auxiliar (dispositivos de cálculo, purga…) e acessória (trechos retos de medidor, retificadores de fluxo…). A identificação é por FUNÇÃO e não por construção: um transmissor de pressão diferencial é FT quando ligado a placa de orifício e LT quando mede nível num vaso. O usuário pode acrescentar número de área, unidade ou equipamento.",
+   "figuras": ["esquemas/isa-5-1-balao-identificacao.svg"]
+  },
+  {
+   "titulo": "Letras de identificação",
+   "item": "4.1, 4.2, Tabela 4.1",
+   "texto": "A primeira letra é a variável medida/iniciadora (A análise, F vazão, L nível, P pressão, T temperatura, V vibração, W peso/força, Z posição…), eventualmente com modificador (D diferencial, F razão, K taxa de variação, Q totalizar, S segurança, Z sistema instrumentado de segurança). As letras seguintes são função passiva (A alarme, G visor/indicador local, I indicar, L lâmpada, R registrar), ativa (C controlar, K estação de controle, S chave, T transmitir, V válvula, Y dispositivo auxiliar, Z atuador) e modificador de função (H alto, L baixo, M intermediário, D desvio). Os significados são obrigatórios; letras de \"escolha do usuário\" (C, D, G, M, N, O) e as lacunas são definidas pelo usuário e documentadas na folha de legenda. S só para dispositivos autoatuados de emergência com F, P ou T (PSV, TSV, PSE disco de ruptura, TSE elo fusível) — nunca para SIS, que usa Z. CV só para válvula autoatuada. Alarmes H/L referem-se ao valor da variável, não do sinal (LAH mesmo com transmissor de ação reversa); níveis múltiplos HH, LL.",
+   "valores": [
+    {"parametro": "Primeiras letras de significado fixo (não podem ser alteradas)", "valor": "A, B, E, F, H, I, J, K, L, P, Q, R, S, T, U, V, W, Y, Z", "item": "4.2, nota (2)"},
+    {"parametro": "Letras de escolha do usuário (variável medida)", "valor": "C, D, G, M, N, O (C, D, M usuais para condutividade, densidade e umidade)", "item": "4.2, notas (3a), (5); Tabela 4.1"},
+    {"parametro": "Válvulas de posição: modificadores", "valor": "H (ou O) = aberta; L (ou C) = fechada; M = em curso", "item": "4.2, nota (27)"}
+   ],
+   "figuras": ["esquemas/isa-5-1-balao-identificacao.svg"]
+  },
+  {
+   "titulo": "Símbolos gráficos e tamanho do balão",
+   "item": "5.1, 5.2, 5.3.1, Tabela 5.1.1",
+   "texto": "Os símbolos das tabelas da seção 5 servem para diagramas de instrumentação (P&ID), diagramas funcionais, diagramas lógicos binários e esquemas elétricos; são desenhados em tamanho real e mantêm as proporções quando ampliados ou reduzidos — considerar a redução do P&ID ao escolher o tamanho. O balão indica a localização e o acesso do operador: no campo (círculo simples), no painel principal frontal (traço contínuo), atrás do painel ou em gabinete (traço tracejado); quadrado envolvendo o círculo = sistema compartilhado (DCS/BPCS); colunas próprias da Tabela 5.1.1 para a escolha alternativa (ou SIS), sistemas de computador e dispositivos discretos. Símbolos novos podem ser criados se detalhados na legenda do desenho.",
+   "valores": [
+    {"parametro": "Círculo do símbolo de dispositivo/função", "valor": "tradicional 7/16 in (11 mm); pode passar a 1/2 in (12 mm)", "item": "5.1.4", "cota": "esquemas/isa-5-1-balao-identificacao.svg#diametro-balao", "nota": "No item 6.1.5 o mesmo círculo de 7/16 in aparece como 10,5 mm (7 m.u. × 1,5 mm); a norma dá 11 mm em 5.1.4."}
+   ],
+   "figuras": ["esquemas/isa-5-1-balao-identificacao.svg"]
+  },
+  {
+   "titulo": "Dimensões dos símbolos (unidade de medida)",
+   "item": "6.1, 6.2, 6.3, Tabelas 6.1 a 6.8",
+   "texto": "As tabelas de dimensões dão as formas geométricas (não cada símbolo) em unidades de medida (m.u.), desenhadas no dobro do tamanho mínimo para clareza. O símbolo em tamanho real = m.u. da forma × dimensão equivalente escolhida, não menor que a mínima. Aumentar a unidade se a redução do desenho deixar o diagrama ilegível; diminuir se faltar espaço. As letras mostradas são o tamanho mínimo para símbolos em tamanho real.",
+   "valores": [
+    {"parametro": "Dimensão equivalente mínima de 1 m.u.", "valor": "1/16 in (0,0625 in) ou 1,50 mm", "item": "6.2.1", "cota": "esquemas/isa-5-1-balao-identificacao.svg#unidade-medida"},
+    {"parametro": "Círculo mínimo tradicional (Tabela 6.1)", "valor": "7/16 in (10,5 mm); opção 1/2 in (12 mm)", "item": "6.1.5, 6.3.1 nota (1)", "cota": "esquemas/isa-5-1-balao-identificacao.svg#diametro-balao"},
+    {"parametro": "Círculo nas tabelas de dimensão", "valor": "7 m.u. (8 m.u. na opção de 1/2 in)", "item": "Tabela 6.2, nota 6.3.2 (1)", "cota": "esquemas/isa-5-1-balao-identificacao.svg#diametro-balao", "nota": "Lido da tabela-figura (\"7[8]\")."}
+   ],
+   "figuras": ["esquemas/isa-5-1-balao-identificacao.svg"]
+  },
+  {
+   "titulo": "Numeração de malhas e sistemas (Anexo A)",
+   "item": "Anexo A, A.13 a A.16",
+   "texto": "Malhas são numeradas pela variável MEDIDA, não pela manipulada; o tag de cada instrumento = letras funcionais + número da malha. O número pode ter qualquer quantidade de dígitos. Os métodos escolhidos ficam na norma de projeto do usuário e na folha de legenda. Sistemas de instrumentação podem ganhar códigos (ACS, BMS, CCS, CEMS, DCS, MMS, PCCS, PLC, SIS, VMS) com sufixos numéricos, M/L (principal/local) ou de unidade. Malhas de SIS: modificador Z após a variável, ou o sufixo (SIS) fora do balão e no texto.",
+   "figuras": ["esquemas/isa-5-1-balao-identificacao.svg"]
+  }
+ ]
+}

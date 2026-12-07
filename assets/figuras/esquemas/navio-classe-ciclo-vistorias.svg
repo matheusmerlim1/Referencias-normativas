@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Classificação de navios — ciclo de vistorias de cinco anos (anuais com janela, intermediária, especial periódica, docagens) e condição de serviço da embarcação (comprimento L e altura significativa de onda)">
+<!--AB-->
+<title>Classe de navios — ciclo de vistorias e condição de serviço (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .j{fill:#8c8c8c;fill-opacity:.18;stroke:#777;stroke-width:1;stroke-dasharray:4 3}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Classificação — ciclo de vistorias e condição de serviço</text>
+<!-- linha do tempo -->
+<line class="g" x1="60" y1="150" x2="840" y2="150" marker-end="url(#a)"/>
+<text x="845" y="155">tempo</text>
+<path class="g" d="M80,140 L80,160 M230,140 L230,160 M380,140 L380,160 M530,140 L530,160 M680,140 L680,160 M830,140 L830,160"/>
+<text class="m" x="80" y="180">entrega / especial anterior</text>
+<text class="m" x="230" y="180">1º aniv.</text><text class="m" x="380" y="180">2º aniv.</text><text class="m" x="530" y="180">3º aniv.</text><text class="m" x="680" y="180">4º aniv.</text><text class="m" x="830" y="180">5º aniv.</text>
+<rect class="j" x="200" y="118" width="60" height="22"/><rect class="j" x="350" y="118" width="60" height="22"/><rect class="j" x="500" y="118" width="60" height="22"/><rect class="j" x="650" y="118" width="60" height="22"/><rect class="j" x="800" y="118" width="60" height="22"/>
+<text x="200" y="110" style="font-size:12px">janela da anual</text>
+<g id="cota-janela-anual" class="cota"><line class="d" x1="200" y1="95" x2="260" y2="95" marker-start="url(#a)" marker-end="url(#a)"/><text x="268" y="92">antes / depois do aniversário</text></g>
+<rect class="s" x="380" y="196" width="150" height="20"/><text x="390" y="211">vistoria intermediária</text>
+<rect class="s" x="760" y="196" width="80" height="20"/><text x="700" y="240">especial periódica (renovação)</text>
+<g id="cota-ciclo-especial" class="cota"><line class="d" x1="80" y1="265" x2="830" y2="265" marker-start="url(#a)" marker-end="url(#a)"/><text x="360" y="285">ciclo da vistoria especial periódica</text></g>
+<!-- docagens -->
+<path class="s" d="M300,300 l12,-18 l12,18 z"/><path class="s" d="M800,300 l12,-18 l12,18 z"/>
+<text x="330" y="300">docagem (fundo externo)</text>
+<g id="cota-intervalo-docagem" class="cota"><line class="d" x1="312" y1="318" x2="812" y2="318" marker-start="url(#a)" marker-end="url(#a)"/><text x="470" y="338">intervalo máximo entre docagens</text></g>
+<!-- condição de serviço: navio e onda -->
+<path class="g" d="M40,470 Q70,450 100,470 T160,470 T220,470 T280,470 T340,470 T400,470 T460,470"/>
+<path class="s" d="M130,420 L400,420 L380,465 L150,465 z"/><rect class="s" x="320" y="390" width="50" height="30"/>
+<g id="cota-comprimento" class="cota"><line class="d" x1="130" y1="505" x2="400" y2="505" marker-start="url(#a)" marker-end="url(#a)"/><text x="240" y="525">comprimento L</text></g>
+<g id="cota-altura-onda" class="cota"><line class="d" x1="480" y1="450" x2="480" y2="490" marker-start="url(#a)" marker-end="url(#a)"/><text x="488" y="475">altura significativa de onda (Hs)</text></g>
+<path class="g" d="M460,470 Q470,450 480,450 Q490,450 500,470 Q510,490 520,490"/>
+<!-- distância ao abrigo -->
+<path class="s" d="M760,480 L860,480 L860,500 L760,500 z"/><text x="760" y="472">porto de abrigo</text>
+<g id="cota-distancia-abrigo" class="cota"><line class="d" x1="560" y1="420" x2="760" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text x="580" y="410">distância ao abrigo</text></g>
+<text class="mm" x="450" y="555">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

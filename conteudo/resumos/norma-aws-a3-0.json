@@ -1,0 +1,59 @@
+{
+ "id": "AWS-A3.0",
+ "titulo": "AWS A3.0:2001 — Termos e definições padronizados de soldagem",
+ "secoes": [
+  {
+   "titulo": "Organização e convenções",
+   "item": "Prefácio, Anexos A e B",
+   "texto": "Glossário de cerca de 1 359 termos de soldagem, brasagem, soldagem branda, corte térmico e aspersão térmica, com 58 figuras agrupadas por assunto (juntas, chanfros, soldas, posições, processos) para mostrar semelhanças e relações. Termos padronizados em negrito; termos não padronizados aparecem remetendo ao termo correto (ex.: 'burn-through' → furo/fusão excessiva na raiz; 'penetration' → profundidade de fusão, penetração da junta ou da raiz). Um defeito é uma descontinuidade que torna a peça inaceitável; descontinuidade não é necessariamente defeito. Anexos: manifesto do subcomitê de definições, guia de uso da norma, mudanças em relação à edição de 1994 e como fazer consultas técnicas.",
+   "figuras": ["esquemas/solda-termos-junta-filete-posicao.svg"]
+  },
+  {
+   "titulo": "Juntas e chanfros",
+   "item": "Definições; Figuras 6 a 9",
+   "texto": "Tipos de junta (topo, canto, T, sobreposta, aresta) e formas de borda (reta, bisel, J, V, U). Ângulo do bisel: entre o bisel de um membro e o plano perpendicular à superfície. Ângulo do chanfro: ângulo total entre as faces do chanfro. Face da raiz: parte da face do chanfro junto à raiz que não é chanfrada; abertura da raiz: afastamento entre os membros na raiz; raio do J/U; profundidade do bisel. Soldas de chanfro reto, bisel, V, J, U, flare-V e flare-bisel, simples ou duplas.",
+   "valores": [
+    {"parametro": "Ângulo do bisel", "valor": "entre o bisel e o plano perpendicular à superfície do membro", "item": "bevel angle; Figura 6", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#angulo-bisel"},
+    {"parametro": "Ângulo do chanfro", "valor": "ângulo total incluído entre as faces do chanfro", "item": "groove angle; Figura 6", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#angulo-chanfro"},
+    {"parametro": "Face e abertura da raiz", "valor": "trecho reto junto à raiz / folga entre membros na raiz", "item": "root face, root opening; Figura 6", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#abertura-raiz"}
+   ],
+   "figuras": ["esquemas/solda-termos-junta-filete-posicao.svg"]
+  },
+  {
+   "titulo": "Solda de filete",
+   "item": "Definições; Figuras 24 e 25",
+   "texto": "Perna: distância da raiz da junta à margem (toe) do filete. Tamanho do filete de pernas iguais: pernas do maior triângulo retângulo isósceles inscrito na seção; de pernas desiguais, as pernas do maior triângulo retângulo inscrito. Garganta teórica (do triângulo inscrito), efetiva (distância mínima da raiz à face menos a convexidade; com chanfro combinado, inclui a penetração) e real. Convexidade e concavidade: maior distância da face convexa/côncava à linha que liga as margens.",
+   "valores": [
+    {"parametro": "Tamanho de filete de pernas iguais", "valor": "perna do maior triângulo retângulo isósceles inscrito", "item": "fillet weld size; Figura 25", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#tamanho-filete"},
+    {"parametro": "Perna do filete", "valor": "da raiz da junta à margem do filete", "item": "fillet weld leg; Figuras 24(E), 25", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#perna"},
+    {"parametro": "Garganta efetiva", "valor": "distância mínima raiz–face, descontada a convexidade", "item": "effective throat; Figura 25", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#garganta"},
+    {"parametro": "Convexidade / concavidade", "valor": "maior distância da face à linha entre as margens", "item": "convexity, concavity; Figura 25(A)(B)", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#convexidade"}
+   ],
+   "figuras": ["esquemas/solda-termos-junta-filete-posicao.svg"]
+  },
+  {
+   "titulo": "Posições de soldagem",
+   "item": "Figuras 16A, 16B, 20",
+   "texto": "A posição é definida pela inclinação do eixo da solda (medida do plano horizontal de referência, sempre abaixo da solda, em direção ao vertical) e pela rotação da face (ângulo da perpendicular à face no seu centro, com 0° na posição de referência). Designações de ensaio: 1G/1F plana, 2G/2F horizontal, 3G/3F vertical, 4G/4F sobrecabeça; em tubo 5G (eixo horizontal, tubo fixo), 6G/6F (eixo inclinado, tubo fixo) e 6GR (com anel de restrição).",
+   "valores": [
+    {"parametro": "Chanfro em chapa — plana", "valor": "eixo 0° a 15°; face 150° a 210°", "item": "Figura 16A", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#inclinacao-eixo"},
+    {"parametro": "Chanfro em chapa — horizontal", "valor": "eixo 0° a 15°; face 80° a 150° ou 210° a 280°", "item": "Figura 16A", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#rotacao-face"},
+    {"parametro": "Chanfro em chapa — sobrecabeça", "valor": "eixo 0° a 80°; face 0° a 80° ou 280° a 360°", "item": "Figura 16A", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#rotacao-face"},
+    {"parametro": "Chanfro em chapa — vertical", "valor": "eixo 15° a 80° com face 80° a 280°, ou eixo 80° a 90° com qualquer face", "item": "Figura 16A", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#inclinacao-eixo"},
+    {"parametro": "Filete — horizontal / sobrecabeça", "valor": "eixo 0° a 15°, face 125°–150° ou 210°–235° / eixo 0° a 80°, face 0°–125° ou 235°–360°", "item": "Figura 16B", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#rotacao-face"},
+    {"parametro": "Filete — vertical", "valor": "eixo 15° a 80° com face 125° a 235°, ou eixo 80° a 90°", "item": "Figura 16B", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#inclinacao-eixo"},
+    {"parametro": "Posição de ensaio 6F/6G (tubo fixo)", "valor": "eixo a ~45° da horizontal", "item": "6F, 6G; Figura 20", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#tubo-45"}
+   ],
+   "figuras": ["esquemas/solda-termos-junta-filete-posicao.svg"]
+  },
+  {
+   "titulo": "Processos, brasagem e aspersão",
+   "item": "Definições; Tabelas 1 a 3",
+   "texto": "Letras padronizadas dos processos (Tabela 1, com referências cruzadas por processo e por letra nas Tabelas 2 e 3), p. ex. SMAW, GMAW, GTAW, FCAW, SAW, PAW, ESW, EGW, B (brasagem), S (soldagem branda), THSP (aspersão térmica). Brasagem e soldagem branda unem sem fundir o metal de base, distinguindo-se pela temperatura liquidus do metal de adição; brasagem por solda (braze welding) não usa capilaridade. Diluição = porcentagem de metal de base (ou solda anterior) no cordão; eficiência de junta = resistência da junta / do metal de base (%); fator de trabalho (duty cycle) = % do tempo em carga num período.",
+   "valores": [
+    {"parametro": "Brasagem × soldagem branda (liquidus do metal de adição)", "valor": "acima de 450 °C (840 °F) / abaixo de 450 °C", "item": "brazing (B), soldering (S)"},
+    {"parametro": "Flash coat (aspersão térmica)", "valor": "revestimento fino, em geral < 0,05 mm (0,002 in)", "item": "flash coat", "cota": "esquemas/solda-termos-junta-filete-posicao.svg#convexidade", "nota": "Cota aproximada (espessura de camada superficial)."}
+   ]
+  }
+ ]
+}

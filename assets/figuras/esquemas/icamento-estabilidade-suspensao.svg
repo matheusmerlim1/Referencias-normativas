@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Estabilidade de içamento — suspensão primária e secundária, centro de gravidade acima dos pontos de içamento, altura metacêntrica, ângulos das lingadas, inclinação e atrito em carga cilíndrica">
+<!--AB-->
+<title>Estabilidade do içamento — suspensões, CG e altura metacêntrica (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Estabilidade do içamento — suspensões e centro de gravidade</text>
+<!-- gancho e primária -->
+<path class="g" d="M250,50 L250,70"/><path class="g" d="M242,70 Q242,88 255,88"/>
+<path class="g" d="M250,85 L150,230 M250,85 L350,230"/>
+<rect class="s" x="130" y="228" width="240" height="14"/><text x="380" y="240">balancim (spreader)</text>
+<path class="g" d="M150,242 L130,330 M350,242 L370,330"/>
+<rect class="s" x="110" y="330" width="280" height="150"/>
+<circle cx="250" cy="370" r="8" fill="#fff" stroke="#555" stroke-width="2"/><path d="M250,362 A8,8 0 0 1 258,370 L250,370 z M250,378 A8,8 0 0 1 242,370 L250,370 z" fill="#555"/>
+<text x="265" y="365">CG acima dos pontos</text>
+<line class="c" x1="250" y1="60" x2="250" y2="490"/>
+<g id="cota-suspensao-primaria" class="cota"><line class="d" x1="60" y1="85" x2="60" y2="230" marker-start="url(#a)" marker-end="url(#a)"/><text x="20" y="160">primária</text></g>
+<g id="cota-angulo-primaria" class="cota"><path class="d" d="M250,135 A50,50 0 0 1 216,134"/><text x="140" y="118">ângulo c/ vertical</text></g>
+<g id="cota-angulo-secundaria" class="cota"><path class="d" d="M350,272 L357,272"/><path class="d" d="M350,242 L350,300"/><text x="380" y="290">secundária: γ (aberta + estável)</text></g>
+<g id="cota-metacentrica" class="cota"><line class="d" x1="460" y1="200" x2="460" y2="370" marker-start="url(#a)" marker-end="url(#a)"/><line class="d" x1="250" y1="200" x2="470" y2="200" style="stroke-dasharray:4 3"/><line class="d" x1="258" y1="370" x2="470" y2="370" style="stroke-dasharray:4 3"/><text x="470" y="290">altura metacêntrica</text><text x="470" y="194" style="font-size:12px">centro de suspensão</text></g>
+<g id="cota-ponto-icamento" class="cota"><circle class="d" cx="130" cy="330" r="7"/><text x="20" y="350">posição do olhal</text></g>
+<line class="g" x1="20" y1="495" x2="420" y2="495"/>
+<g id="cota-altura-vento" class="cota"><line class="d" x1="30" y1="495" x2="30" y2="260" marker-start="url(#a)" marker-end="url(#a)"/><text x="36" y="300" style="font-size:12px">altura z</text><text x="36" y="315" style="font-size:12px">(vento)</text></g>
+<!-- cilindro com lingada -->
+<circle class="s" cx="720" cy="340" r="70"/>
+<path class="g" d="M650,340 A70,70 0 0 0 790,340"/>
+<path class="g" d="M650,340 L700,120 M790,340 L740,120"/><path class="g" d="M700,120 L740,120"/>
+<g id="cota-abraco" class="cota"><path class="d" d="M635,340 A85,85 0 0 0 805,340" marker-end="url(#a)"/><text x="660" y="450">abraço da lingada γ</text></g>
+<g id="cota-inclinacao" class="cota"><line class="d" x1="580" y1="480" x2="860" y2="480"/><line class="d" x1="580" y1="480" x2="860" y2="440"/><path class="d" d="M680,480 A100,100 0 0 0 679,466"/><text x="700" y="500">inclinação / deslizamento</text></g>
+<text x="590" y="80">carga cilíndrica: ponto dependente de atrito</text>
+<text class="mm" x="450" y="515">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

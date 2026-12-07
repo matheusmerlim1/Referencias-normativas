@@ -1,0 +1,46 @@
+{
+ "id": "AWS-A4.2",
+ "titulo": "AWS A4.2M/A4.2:1997 — Calibração de instrumentos magnéticos para medir ferrita delta em metal de solda inoxidável austenítico e duplex",
+ "secoes": [
+  {
+   "titulo": "Definições e métodos de calibração",
+   "item": "2, 3",
+   "texto": "Número de ferrita (FN): valor convencional, padronizado, do teor de ferrita do metal de solda inoxidável austenítico e duplex. Padrões primários: camada não magnética de espessura exata (cobre eletrodepositado com flash de cromo) sobre aço carbono com no máximo 0,25 % C (padrões de espessura de revestimento do NIST); cada espessura recebe um FN que depende da marca e modelo do instrumento (Magne-Gage, Ferritescope ou Inspector Gage). Padrões secundários: peças de metal de solda (ou microestrutura semelhante) com FN certificado de forma rastreável, recomendados para verificações frequentes em processo, pois os primários não são duráveis fora do laboratório. A faixa calibrada vai do menor ao maior FN dos padrões usados.",
+   "valores": [
+    {"parametro": "Base dos padrões primários", "valor": "aço carbono com ≤ 0,25 % C; revestimento não magnético de espessura conhecida", "item": "2.4", "cota": "esquemas/ferritometro-calibracao.svg#espessura-revestimento"}
+   ],
+   "figuras": ["esquemas/ferritometro-calibracao.svg"]
+  },
+  {
+   "titulo": "Magne-Gage (balança de torção)",
+   "item": "4, Tabela 1, Figuras 1 e 2",
+   "texto": "FN de cada padrão primário pela Tabela 1 (interpolando) ou pela fórmula ln(FN) em função de ln(T), com T em mm ou em mils. Sem contrapeso, ≥ 8 padrões bem distribuídos de 0 a 30 FN e determinação do ponto zero (leitura em que o ímã se solta de material não magnético); com contrapeso (preso no furo do braço a cerca de 38 mm do fulcro), ≥ 3 padrões e conferência da inclinação. Plota-se a leitura do mostrador × FN e traça-se a melhor reta (Magne-Gages dão reta até pelo menos 10 FN) ou regressão. Vibração e sujeira no ímã causam desprendimento prematuro (FN baixo): ambiente sem vibração e limpeza do ímã. Acima de 20 FN, várias leituras no mesmo ponto e vale a maior. Nova calibração a cada contrapeso e a cada troca de ímã.",
+   "valores": [
+    {"parametro": "Faixa sem contrapeso", "valor": "0 a ~30 FN", "item": "4.1.3"},
+    {"parametro": "Contrapeso ~7 g / ~15 g / ~18 g", "valor": "~25–55 FN / ~50–80 FN / faixa mais alta", "item": "4.1.3", "nota": "O texto da faixa com 18 g está truncado na leitura do PDF."},
+    {"parametro": "Exemplo da Fig. 1 (padrão NIST 1316)", "valor": "revestimento 0,622 mm (24,5 mils) → 10,0 FN", "item": "Figura 1", "cota": "esquemas/ferritometro-calibracao.svg#espessura-revestimento"}
+   ],
+   "figuras": ["esquemas/ferritometro-calibracao.svg"]
+  },
+  {
+   "titulo": "Ferritescope e Inspector Gage",
+   "item": "5, 6, Tabelas 2 e 3",
+   "texto": "Ferritescope FE8-KF (modelo anterior a 1980, sonda 'normalizada' de duplo contato) calibrado por padrões primários pela Tabela 2 com ≥ 8 padrões; modelos posteriores só por padrões secundários (seção 7). Inspector Gage modelo 111 (escala 6F ou 7F) pela Tabela 3 com ≥ 7 padrões de 0 a 30 FN. Leituras plotadas contra o FN e melhor reta; todos os pontos dentro dos desvios das tabelas.",
+   "valores": [
+    {"parametro": "Ferritescope FE8-KF — revestimento 1,00 / 0,50 / 0,30 / 0,20 mm", "valor": "5,3 / 10,3 / 16,2 / 23,3 FN", "item": "Tabela 2", "cota": "esquemas/ferritometro-calibracao.svg#espessura-revestimento"},
+    {"parametro": "Inspector Gage — revestimento 1,00 / 0,50 / 0,30 mm", "valor": "9,8 / 19,0 / 28,4 FN", "item": "Tabela 3", "cota": "esquemas/ferritometro-calibracao.svg#espessura-revestimento"}
+   ],
+   "figuras": ["esquemas/ferritometro-calibracao.svg"]
+  },
+  {
+   "titulo": "Padrões secundários e outros instrumentos",
+   "item": "3.2, 7, Tabela 4",
+   "texto": "Com padrões secundários, a média das leituras em cada padrão deve ficar dentro do desvio máximo da Tabela 4; se exceder, o instrumento não está calibrado (recalibrar com primários ou consertar). Instrumentos sem procedimento por padrões primários na norma só se calibram por padrões secundários; o usuário é responsável por garantir a calibração.",
+   "valores": [
+    {"parametro": "Desvio máximo — 0 a 5 / 5 a 10 / 10 a 15 / 15 a 25 FN", "valor": "± 0,30 / ± 0,30 / ± 0,40 / ± 0,50 FN", "item": "Tabela 4"},
+    {"parametro": "Desvio máximo — 25 a 50 / 50 a 90 FN", "valor": "± 5 % / ± 8 % do FN atribuído", "item": "Tabela 4"},
+    {"parametro": "Nº de padrões secundários", "valor": "≥ 4 para 0–15 FN; ≥ 8 para ~30 FN acima de 15 FN", "item": "7.2.2"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="Válvula de controle — característica inerente de vazão (coeficiente relativo × curso relativo, faixa de tolerância) e ponto de medição do ruído aerodinâmico a jusante">
+<!--AB-->
+<title>Válvula de controle — característica de vazão e previsão de ruído aerodinâmico (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#555;stroke-width:2}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .b{fill:#8c8c8c;fill-opacity:.15;stroke:none}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .w{fill:none;stroke:#888;stroke-width:1.2;stroke-dasharray:4 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Válvula de controle — característica e ruído</text>
+<text x="40" y="60">característica inerente (Δp constante)</text>
+<line class="d" x1="60" y1="380" x2="400" y2="380" marker-end="url(#a)"/><line class="d" x1="60" y1="380" x2="60" y2="80" marker-end="url(#a)"/>
+<text x="250" y="405">h — curso relativo</text><text x="20" y="75">φ = Cv/Cv nominal</text>
+<path class="b" d="M60,372 C150,360 260,300 380,85 L380,115 C260,320 150,372 60,378 z"/>
+<path class="g" d="M60,375 C150,366 260,310 380,100"/><text x="250" y="250">igual porcentagem</text>
+<path class="g" style="stroke-dasharray:8 4" d="M60,380 L380,100"/><text x="120" y="270">linear</text>
+<path class="g" style="stroke-dasharray:2 4" d="M60,380 C70,200 150,110 380,100"/><text x="110" y="150">abertura rápida</text>
+<g id="cota-tolerancia" class="cota"><line class="d" x1="395" y1="85" x2="395" y2="115" marker-start="url(#a)" marker-end="url(#a)"/><text x="300" y="70">faixa de tolerância ± %</text></g>
+<g id="cota-curso" class="cota"><line class="d" x1="60" y1="425" x2="380" y2="425" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="220" y="445">curso nominal</text></g>
+<text x="470" y="60">ruído aerodinâmico a jusante</text>
+<rect class="s" x="470" y="175" width="390" height="14"/><rect class="s" x="470" y="251" width="390" height="14"/>
+<line class="c" x1="460" y1="220" x2="880" y2="220"/>
+<path class="s" d="M500,160 L560,160 L560,280 L500,280 z"/><path class="g" d="M530,160 L530,110 M505,110 L555,110"/>
+<text x="490" y="100">válvula</text>
+<path class="w" d="M600,195 q20,25 0,50 M630,195 q20,25 0,50 M660,195 q20,25 0,50"/>
+<circle class="s" cx="720" cy="360" r="10"/><text x="738" y="365">microfone</text>
+<g id="cota-distancia-jusante" class="cota"><line class="d" x1="560" y1="330" x2="720" y2="330" marker-start="url(#a)" marker-end="url(#a)"/><text x="575" y="322">a jusante da válvula</text></g>
+<g id="cota-distancia-tubo" class="cota"><line class="d" x1="760" y1="265" x2="760" y2="360" marker-start="url(#a)" marker-end="url(#a)"/><text x="770" y="320">da parede do tubo</text></g>
+<g id="cota-Di" class="cota"><line class="d" x1="840" y1="189" x2="840" y2="251" marker-start="url(#a)" marker-end="url(#a)"/><text x="800" y="160">Di</text></g>
+<g id="cota-tp" class="cota"><line class="d" x1="870" y1="140" x2="865" y2="176" marker-end="url(#a)"/><text x="855" y="135">tp</text></g>
+<text class="mm" x="450" y="462">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

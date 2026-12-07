@@ -1,0 +1,83 @@
+{
+ "id": "WSTDA-RS-1",
+ "titulo": "WSTDA-RS-1 (2010) — Especificação de cintas tubulares (roundslings) de poliéster",
+ "secoes": [
+  {
+   "titulo": "Definições e tipos",
+   "item": "1.2 a 1.4",
+   "texto": "Cinta tubular: núcleo(s) portante(s) de fio sintético contínuo, não tecido, totalmente envolvido por capa protetora, com ou sem ferragens. Tipos: sem fim (endless), olhal-olhal e multipernas (bridle). Laços: vertical, enforcado (choker), cesto (basket) e ajustável. Comprimento útil = distância entre os pontos de apoio extremos, incluindo ferragens. Serviço normal, severo e especial conforme a taxa de degradação esperada.",
+   "valores": [
+    {"parametro": "Comprimento útil (reach)", "valor": "entre os pontos de apoio extremos, com ferragens", "item": "1.4, Figura 1-6", "cota": "esquemas/cinta-tubular-roundsling.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/cinta-tubular-roundsling.svg"]
+  },
+  {
+   "titulo": "Construção, fator de projeto e capacidade",
+   "item": "2, Tabela 2-1",
+   "texto": "Núcleo de fio contínuo de poliéster enrolado em muitas voltas, distribuído por igual; capa normalmente da mesma fibra; linha de costura da mesma fibra (ou poliéster). Etiqueta durável do fabricante com capacidade por tipo de laço (e para pernas a 60°, 45° e 30° da horizontal nas multipernas), cor/tamanho etc.; troca de etiqueta é reparo, sem ensaio de prova. Nunca carregar acima da capacidade da etiqueta. A tabela padroniza 13 tamanhos com código de cor (roxo, verde, amarelo, marrom-claro, vermelho, branco, azul e laranja do 8 ao 13).",
+   "valores": [
+    {"parametro": "Fator de projeto (cinta nova)", "valor": "≥ 5", "item": "2.8.1", "nota": "Com ferragens, ensaiada como conjunto, pode ser menor que 5."},
+    {"parametro": "Ensaio de prova de ferragens", "valor": "≥ 2 × capacidade", "item": "2.6"},
+    {"parametro": "Capacidade no laço enforcado", "valor": "≤ 80 % da vertical", "item": "2.10.3"},
+    {"parametro": "Capacidade no cesto vertical", "valor": "≤ 2 × a vertical", "item": "2.10.4"},
+    {"parametro": "Tamanho 1 (roxo) — vertical / enforcado / cesto vertical / cesto 45°", "valor": "2 600 / 2 100 / 5 200 / 3 700 lb (1 200 / 1 000 / 2 400 / 1 700 kg)", "item": "Tabela 2-1"},
+    {"parametro": "Tamanho 5 (vermelho) — vertical / enforcado / cesto vertical / cesto 45°", "valor": "13 200 / 10 600 / 26 400 / 18 700 lb (6 000 / 4 800 / 12 000 / 8 500 kg)", "item": "Tabela 2-1"},
+    {"parametro": "Tamanho 7 (azul) — vertical / enforcado / cesto vertical / cesto 45°", "valor": "21 200 / 17 000 / 42 400 / 30 000 lb (9 600 / 7 600 / 19 200 / 13 600 kg)", "item": "Tabela 2-1"},
+    {"parametro": "Tamanho 13 (laranja) — vertical / enforcado / cesto vertical / cesto 45°", "valor": "90 000 / 72 000 / 180 000 / 127 300 lb (40 900 / 32 700 / 81 800 / 57 800 kg)", "item": "Tabela 2-1", "nota": "Quarta coluna identificada pela relação com o cesto vertical (× 0,707); cabeçalho não legível na leitura do PDF."}
+   ],
+   "figuras": ["esquemas/cinta-tubular-roundsling.svg"]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "3, Tabelas 3-1 e 3-2",
+   "texto": "Ensaio destrutivo em laço vertical até a ruptura do núcleo, com amostra feita como a produção e ferragens montadas; prova não destrutiva (normalmente 2 × capacidade) só obrigatória quando há ferragem reaproveitada ou se o comprador pedir. Pinos de ensaio que não deformem, permitindo que as fibras se espalhem. Máquina calibrada anualmente pela ASTM E4. Amostragem: se um resultado ficar abaixo, ensaiam-se mais duas; falhando, o processo é rejeitado e corrigido.",
+   "valores": [
+    {"parametro": "Comprimento mínimo da amostra (pino a pino)", "valor": "3 ft (900 mm), sem ferragens", "item": "3.3.2", "cota": "esquemas/cinta-tubular-roundsling.svg#comprimento"},
+    {"parametro": "Ângulo de estrangulamento no ensaio enforcado", "valor": "≥ 120°", "item": "3.3.4 B", "cota": "esquemas/cinta-tubular-roundsling.svg#angulo-estrangulamento"},
+    {"parametro": "Prova de elo mestre — 2 / 3 / 4 pernas", "valor": "≥ 4 / 6 / 8 × capacidade de uma perna vertical", "item": "3.4.2 c–e"},
+    {"parametro": "Pinos de ensaio — até 6 000 lb (tam. 1–2)", "valor": "2,19 in (56 mm) e 1,12 in (28 mm)", "item": "Tabela 3-1", "cota": "esquemas/cinta-tubular-roundsling.svg#pino", "nota": "A tabela dá dois diâmetros por faixa (pino maior e menor do arranjo, Fig. 3-3)."},
+    {"parametro": "Pinos de ensaio — 6 001 a 15 000 lb (tam. 3–5)", "valor": "2,75 in (70 mm) e 1,50 in (38 mm)", "item": "Tabela 3-1", "cota": "esquemas/cinta-tubular-roundsling.svg#pino"},
+    {"parametro": "Pinos de ensaio — 15 001 a 30 000 lb (tam. 6–8)", "valor": "3,25 in (82 mm) e 2,00 in (50 mm)", "item": "Tabela 3-1", "cota": "esquemas/cinta-tubular-roundsling.svg#pino"},
+    {"parametro": "Pinos de ensaio — 30 001 a 60 000 lb (tam. 9–11)", "valor": "6,00 in (150 mm) e 3,25 in (82 mm)", "item": "Tabela 3-1", "cota": "esquemas/cinta-tubular-roundsling.svg#pino"},
+    {"parametro": "Pinos de ensaio — 60 001 a 100 000 lb (tam. 12–13)", "valor": "7,00 in (175 mm) e 4,00 in (100 mm)", "item": "Tabela 3-1", "cota": "esquemas/cinta-tubular-roundsling.svg#pino"},
+    {"parametro": "Velocidade do ensaio de tração", "valor": "4 a 10 in/min (100–250 mm/min) ou ≤ 3 000 lb/s (1 365 kg/s)", "item": "3.5.3"}
+   ],
+   "figuras": ["esquemas/cinta-tubular-roundsling.svg"]
+  },
+  {
+   "titulo": "Seleção, inspeção e ângulo",
+   "item": "4.3 a 4.5, Tabelas 4-1, 4-3, 4-4",
+   "texto": "Alongamento na capacidade nominal ≈ 3 % (menor que cintas planas de náilon e poliéster). Inspeção inicial; frequente (visual, a cada dia ou turno; antes de cada uso em serviço severo; sem registro); periódica por outra pessoa, com registro. Tração na perna cresce com o ângulo: método recomendado = fator de tração (1/sen do ângulo com a horizontal); alternativo = fator de perda (sen) sobre a capacidade. No enforcado com ângulo de estrangulamento < 120° reduz-se a capacidade. No laço ajustável, não passar da capacidade vertical.",
+   "valores": [
+    {"parametro": "Inspeção periódica — serviço normal / severo", "valor": "anual / mensal a trimestral", "item": "4.4.3 a"},
+    {"parametro": "Fator de tração — 60° / 45° / 30° da horizontal", "valor": "1,155 / 1,414 / 2,000", "item": "Tabela 4-1", "cota": "esquemas/cinta-tubular-roundsling.svg#angulo-perna"},
+    {"parametro": "Fator de perda de capacidade — 60° / 45° / 30°", "valor": "0,866 / 0,707 / 0,500", "item": "Tabela 4-3", "cota": "esquemas/cinta-tubular-roundsling.svg#angulo-perna"},
+    {"parametro": "Redução no enforcado — ângulo 120–180° / 105–120° / 90–105° / 60–90° / 0–60°", "valor": "1,00 / 0,82 / 0,71 / 0,58 / 0,50", "item": "Tabela 4-4", "cota": "esquemas/cinta-tubular-roundsling.svg#angulo-estrangulamento"}
+   ],
+   "figuras": ["esquemas/cinta-tubular-roundsling.svg"]
+  },
+  {
+   "titulo": "Arestas e ferragens",
+   "item": "4.6, 4.7, Tabelas 4-5 a 4-7",
+   "texto": "Contato direto só com arestas lisas e bem arredondadas com raio suficiente; arestas chanfradas (ex. 45°) cortam a cinta. O raio exigido cresce com o tamanho; vale para a cinta tracionada na capacidade (raio menor para carga menor, Apêndice 1). Ferragem: pela Tabela 4-6/4-7 ou dimensionada para que a pressão de contato (carga ÷ (Ø ou espessura × largura de contato efetiva)) não passe do limite. Largura efetiva = 100 % ou 75 % da largura interna conforme a forma da superfície de apoio (75 % na arredondada, como o arco da manilha). Ferragem menor que a tabela pode exigir redução de ~20 % para manter fator 5.",
+   "valores": [
+    {"parametro": "Raio mínimo de aresta — tam. 1 / 5 / 9 / 13", "valor": "3/16 / 3/8 / 1/2 / 7/8 in (0,14 / 0,33 / 0,50 / 0,87 in)", "item": "Tabela 4-5", "cota": "esquemas/cinta-tubular-roundsling.svg#raio-aresta"},
+    {"parametro": "Largura da cinta sob carga — tam. 1 / 5 / 9 / 13", "valor": "0,97 / 2,00 / 3,15 / 5,22 in", "item": "Tabela 4-5", "cota": "esquemas/cinta-tubular-roundsling.svg#largura-contato"},
+    {"parametro": "Pressão de contato máxima na ferragem", "valor": "7 000 lb/in²", "item": "4.7.1"},
+    {"parametro": "Ferragem (vertical/enforcado) — Ø ou espessura mín., tam. 1 / 5 / 9 / 13", "valor": "7/16 / 1 / 1 1/2 / 2 1/2 in (0,39 / 0,95 / 1,41 / 2,46 in)", "item": "Tabela 4-6", "cota": "esquemas/cinta-tubular-roundsling.svg#ferragem"},
+    {"parametro": "Ferragem (vertical/enforcado) — largura de contato mín., tam. 1 / 5 / 9 / 13", "valor": "1 / 2 / 3 1/4 / 5 1/4 in", "item": "Tabela 4-6", "cota": "esquemas/cinta-tubular-roundsling.svg#largura-contato"},
+    {"parametro": "Largura de contato efetiva em ferragem arredondada", "valor": "75 % da largura interna", "item": "4.7.1.2 (exemplo)", "cota": "esquemas/cinta-tubular-roundsling.svg#largura-contato"}
+   ],
+   "figuras": ["esquemas/cinta-tubular-roundsling.svg"]
+  },
+  {
+   "titulo": "Uso, ambiente e reparo",
+   "item": "4.8 a 4.10",
+   "texto": "Proteger sempre contra arestas, cantos e saliências; no enforcado, o estrangulamento deve ficar na cinta, nunca na ferragem ou etiqueta; carga centrada no gancho; ninguém sob a carga nem entre cinta e carga; no cesto, as pernas seguram a carga pelos lados acima do centro de gravidade; não amontoar a cinta entre as orelhas da manilha (usar no corpo/arco); calços antes de baixar; multipernas com carga assimétrica analisadas por pessoa qualificada. Armazenar em local fresco, seco e escuro (UV); ambientes químicos só com consulta ao fabricante; ferragens de alumínio longe de ácidos e álcalis. Núcleo portante não se repara; cinta reparada passa por prova de 2 × capacidade.",
+   "valores": [
+    {"parametro": "Temperatura de uso (núcleo de poliéster)", "valor": "−40 °C a 90 °C (−40 °F a 194 °F)", "item": "4.9.5"},
+    {"parametro": "Prova após reparo", "valor": "≥ 2 × capacidade", "item": "4.10.4"}
+   ]
+  }
+ ]
+}

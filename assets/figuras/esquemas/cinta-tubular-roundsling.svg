@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Cinta tubular de poliéster (roundsling) — comprimento útil, ângulo da perna com a horizontal, ângulo de estrangulamento, raio da aresta, largura de contato, diâmetro da ferragem e pino de ensaio">
+<!--AB-->
+<title>Cinta tubular (roundsling) — cotas de uso e ensaio (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.3;stroke:#555;stroke-width:2}
+  .r{fill:none;stroke:#555;stroke-width:9;stroke-linecap:round;stroke-opacity:.55}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">Cinta tubular de poliéster (roundsling)</text>
+<!-- sem fim, vertical, com pinos de ensaio -->
+<circle class="s" cx="90" cy="80" r="18"/><circle class="s" cx="90" cy="300" r="18"/>
+<path class="r" d="M72,80 L72,300 M108,80 L108,300 M72,80 A18,18 0 0 1 108,80 M72,300 A18,18 0 0 0 108,300"/>
+<text x="20" y="340">vertical (ensaio)</text>
+<g id="cota-comprimento" class="cota"><line class="d" x1="140" y1="62" x2="140" y2="318" marker-start="url(#a)" marker-end="url(#a)"/><text x="148" y="195">comprimento útil</text></g>
+<g id="cota-pino" class="cota"><line class="d" x1="40" y1="300" x2="72" y2="300" marker-end="url(#a)"/><text x="20" y="370">Ø pino de ensaio</text></g>
+<!-- cesto com ângulo -->
+<path class="g" d="M420,60 L420,90"/><path class="g" d="M412,90 Q412,110 425,110"/>
+<path class="r" d="M420,105 L330,250 M420,105 L510,250"/>
+<rect class="s" x="300" y="250" width="240" height="70"/>
+<g id="cota-angulo-perna" class="cota"><path class="d" d="M375,250 A45,45 0 0 0 357,212"/><line class="d" x1="330" y1="250" x2="400" y2="250"/><text x="250" y="230">ângulo c/ horizontal</text></g>
+<g id="cota-raio-aresta" class="cota"><path class="d" d="M540,250 L570,225"/><text x="560" y="218">raio da aresta</text></g>
+<text x="340" y="345">cesto (basket) com 2 pernas</text>
+<!-- estrangulamento -->
+<ellipse class="s" cx="740" cy="250" rx="70" ry="45"/>
+<path class="r" d="M740,205 L740,80 M700,215 Q740,195 780,215 Q800,250 780,285 Q740,305 700,285 Q680,250 700,215"/>
+<g id="cota-angulo-estrangulamento" class="cota"><path class="d" d="M740,175 A30,30 0 0 1 768,190"/><path class="d" d="M740,205 L790,180"/><text x="775" y="160">ângulo de estrangulamento</text></g>
+<text x="680" y="330">enforcado (choker)</text>
+<!-- ferragem: manilha -->
+<path class="g" d="M120,440 Q120,400 170,400 Q220,400 220,440 L220,480 M120,440 L120,480"/>
+<rect class="s" x="108" y="480" width="124" height="12"/>
+<path class="r" d="M135,420 Q170,410 205,420"/>
+<g id="cota-ferragem" class="cota"><line class="d" x1="235" y1="430" x2="270" y2="430"/><line class="d" x1="235" y1="410" x2="270" y2="410"/><line class="d" x1="262" y1="390" x2="262" y2="410" marker-end="url(#a)"/><line class="d" x1="262" y1="450" x2="262" y2="430" marker-end="url(#a)"/><text x="280" y="425">Ø / espessura da ferragem</text></g>
+<g id="cota-largura-contato" class="cota"><line class="d" x1="132" y1="380" x2="208" y2="380" marker-start="url(#a)" marker-end="url(#a)"/><text x="100" y="372">largura de contato</text></g>
+<text x="560" y="440">etiqueta: cor/tamanho, capacidade por tipo de laço,</text>
+<text x="560" y="460">fabricante, material, comprimento</text>
+<text class="mm" x="450" y="512">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

@@ -1,0 +1,38 @@
+{
+ "id": "ISA-75.17",
+ "titulo": "ISA-75.17-1989 — Previsão do ruído aerodinâmico de válvulas de controle",
+ "secoes": [
+  {
+   "titulo": "Escopo e limitações",
+   "item": "1, 2",
+   "texto": "Método para prever o ruído gerado numa válvula de controle de projeto padrão por fluido compressível e o ruído resultante fora do tubo, a jusante. A perda de transmissão pela parede usa expressão simplificada, justificada pela variação de espessura dos tubos comerciais. Usa os fatores de dimensionamento da ISA-75.01/75.02. Só gases e vapores secos monofásicos (gás perfeito) e tubo reto metálico ideal a jusante; vale para globo, borboleta, gaiola (sem trim de baixo ruído) e esfera modificada — excluídas válvulas multiestágio de baixo ruído e esferas de passagem plena. Só ruído aerodinâmico (não vibração mecânica nem escoamento instável). A maior parte dos dados de validação é de ar a pressões e temperaturas moderadas.",
+   "valores": [
+    {"parametro": "Velocidade máxima a jusante para a previsão", "valor": "Mach 0,3", "item": "2"},
+    {"parametro": "Ponto de medição do ruído — a jusante do corpo da válvula", "valor": "tipicamente 1 m (3 ft)", "item": "2", "cota": "esquemas/valvula-controle-caracteristica-ruido.svg#distancia-jusante"},
+    {"parametro": "Ponto de medição do ruído — afastamento da superfície do tubo", "valor": "tipicamente 1 m (3 ft)", "item": "2", "cota": "esquemas/valvula-controle-caracteristica-ruido.svg#distancia-tubo"},
+    {"parametro": "Distância r (eixo do tubo ao observador)", "valor": "1 m (3 ft) + raio externo do tubo", "item": "3, nota 6", "cota": "esquemas/valvula-controle-caracteristica-ruido.svg#distancia-tubo"}
+   ],
+   "figuras": ["esquemas/valvula-controle-caracteristica-ruido.svg"]
+  },
+  {
+   "titulo": "Nomenclatura e constantes",
+   "item": "3, Tabela 1",
+   "texto": "Grandezas em unidades americanas e SI: Cv, fatores FL, FLP, Fp e Fd, diâmetro interno Di (pode-se usar o nominal com pouca perda de exatidão), espessura da parede tp, pressões a montante, a jusante, na vena contracta e nos pontos de quebra, frequências de pico e de coincidência, eficiência acústica, potência sonora, perda de transmissão TL e nível sonoro ponderado A. Constantes numéricas N na Tabela 1. Kv (m³/h) não é SI: Cv = 1,157 Kv.",
+   "valores": [
+    {"parametro": "Conversão de coeficiente", "valor": "Cv = 1,157 Kv; Av = 2,40 × 10⁻⁵ Cv (SI)", "item": "3, nota 1"},
+    {"parametro": "Diâmetro interno Di e parede tp", "valor": "Di nominal aceitável; tp do tubo a jusante entra na perda de transmissão", "item": "3, nota 2", "cota": "esquemas/valvula-controle-caracteristica-ruido.svg#Di"}
+   ]
+  },
+  {
+   "titulo": "Pressões e regimes de ruído",
+   "item": "4, 5",
+   "texto": "A pressão na vena contracta sai de FL. Calculam-se as pressões a jusante de escoamento crítico, de quebra (entre regimes III e IV) e de início da eficiência acústica constante. Regimes: I subsônico, com recuperação parcial de pressão; II sônico, com interação entre células de choque e mistura turbulenta; III sem recuperação isentrópica; IV com formação do disco de Mach e redução das células de choque; V eficiência acústica constante (baixar mais P2 não aumenta o ruído). O regime é escolhido comparando P2 com essas pressões."
+  },
+  {
+   "titulo": "Cálculo do nível sonoro",
+   "item": "6 a 9, Apêndice B",
+   "texto": "Para o regime aplicável: velocidade e temperatura na vena contracta, potência do jato, eficiência acústica, potência sonora gerada, nível de pressão sonora interno Lpi e frequência de pico; depois a frequência de coincidência da parede, a perda de transmissão TL (com correção pela relação entre frequência de pico e de coincidência) e a correção pelo Mach do tubo, chegando ao nível ponderado A no ponto de medição. O Apêndice B traz um exemplo resolvido (não normativo).",
+   "figuras": ["esquemas/valvula-controle-caracteristica-ruido.svg"]
+  }
+ ]
+}

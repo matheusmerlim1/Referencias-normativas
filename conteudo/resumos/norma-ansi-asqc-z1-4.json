@@ -1,0 +1,57 @@
+{
+ "id": "ANSI-ASQC-Z1.4",
+ "titulo": "ANSI/ASQC Z1.4-1993 — Procedimentos e tabelas de amostragem para inspeção por atributos",
+ "secoes": [
+  {
+   "titulo": "Escopo e conceitos",
+   "item": "1 a 3",
+   "texto": "Planos e procedimentos de amostragem por atributos (unidade conforme/não conforme, ou contagem de não conformidades), a citar em especificação ou contrato, com uma 'autoridade responsável' designada. Aplica-se a itens finais, componentes e matérias-primas, operações, material em processo, estoques, manutenção, dados e procedimentos administrativos; feita para séries contínuas de lotes — para lote isolado, escolher o plano pela curva característica de operação (11.6). Distingue plano individual, esquema (planos + regras de comutação + interrupção) e sistema (conjunto de esquemas indexado por tamanho de lote, nível de inspeção e NQA). Defeito = afeta o uso previsto; não conformidade = não atende à especificação.",
+   "valores": [
+    {"parametro": "Porcentagem de não conformes", "valor": "100 × nº de unidades não conformes ÷ nº inspecionado", "item": "3.2"},
+    {"parametro": "Não conformidades por cem unidades", "valor": "100 × nº de não conformidades ÷ nº inspecionado", "item": "3.3"}
+   ],
+   "figuras": ["esquemas/amostragem-atributos-comutacao.svg"]
+  },
+  {
+   "titulo": "NQA (AQL)",
+   "item": "4",
+   "texto": "NQA = maior porcentagem de não conformes (ou não conformidades por cem unidades) aceitável como média do processo para fins de amostragem; junto com a letra-código indexa os planos. O consumidor aceitará a grande maioria dos lotes se a média do processo não passar do NQA; a probabilidade de aceitação no NQA cresce com o tamanho da amostra. NQA não é média do processo e não dá ao fornecedor o direito de entregar unidades não conformes conscientemente. Pode haver NQAs diferentes por grupo de não conformidades (grupo A mais crítico = NQA menor). Só valem os NQAs preferenciais das tabelas.",
+   "valores": [
+    {"parametro": "Expressão do NQA", "valor": "≤ 10,0: em % de não conformes ou por cem unidades; > 10,0: só por cem unidades", "item": "4.5"}
+   ],
+   "figuras": ["esquemas/amostragem-atributos-comutacao.svg"]
+  },
+  {
+   "titulo": "Lotes, aceitação e amostras",
+   "item": "5 a 7",
+   "texto": "Lote de um mesmo tipo, classe, tamanho e composição, fabricado nas mesmas condições e época; formação e apresentação aprovadas pela autoridade, com espaço, identificação e pessoal do fornecedor para retirar amostras. Recomenda-se 'não aceito' em vez de 'rejeitado' (o lote pode ser sucateado, triado, retrabalhado, reavaliado). Qualquer unidade não conforme pode ser recusada mesmo em lote aceito. Lote não aceito só é reapresentado após reinspeção completa e remoção das não conformes. Amostra aleatória, proporcional a sublotes quando houver; pode ser retirada durante ou após a produção; em dupla/múltipla, cada amostra cobre o lote inteiro."
+  },
+  {
+   "titulo": "Regras de comutação",
+   "item": "8, Figura 1",
+   "texto": "Começa-se em inspeção normal. Severa e atenuada só pelas regras abaixo, por classe de não conformidade. A comutação pode ser omitida na passagem para a atenuada (condição b de 8.3.3) a critério da autoridade, com pouco efeito no esquema.",
+   "valores": [
+    {"parametro": "Normal → severa", "valor": "2 de 5 lotes consecutivos não aceitos na inspeção original", "item": "8.3.1"},
+    {"parametro": "Severa → normal", "valor": "5 lotes consecutivos aceitos na inspeção original", "item": "8.3.2"},
+    {"parametro": "Normal → atenuada", "valor": "10 lotes anteriores aceitos em inspeção normal, total de não conformes ≤ número-limite da Tabela VIII, produção estável e autoridade de acordo", "item": "8.3.3"},
+    {"parametro": "Atenuada → normal", "valor": "1 lote não aceito, lote aceito pelo procedimento especial (10.1.4), produção irregular ou outra condição", "item": "8.3.4"},
+    {"parametro": "Interrupção da inspeção", "valor": "10 lotes consecutivos em inspeção severa", "item": "8.4"}
+   ],
+   "figuras": ["esquemas/amostragem-atributos-comutacao.svg"]
+  },
+  {
+   "titulo": "Planos, níveis e letras-código",
+   "item": "9, 10, Tabelas I a IV",
+   "texto": "O nível de inspeção (gerais I, II, III — II é o usual salvo especificação; especiais S-1 a S-4 para amostras pequenas e riscos maiores admissíveis) relaciona tamanho do lote e da amostra; Tabela I dá a letra-código; com a letra e o NQA, as Tabelas II (simples), III (dupla) e IV (múltipla) dão o plano; quando não há plano para a combinação, a tabela remete a outra letra (vale o tamanho da nova letra). Simples: aceita se nº de não conformes ≤ número de aceitação, recusa se ≥ número de rejeição. Dupla e múltipla: segunda (ou demais) amostras quando o resultado cai entre os números; tamanho médio da amostra menor que na simples. Atenuada: se o procedimento terminar sem decisão, o lote é aceito mas volta-se à normal.",
+   "valores": [
+    {"parametro": "Níveis de inspeção", "valor": "gerais I, II, III; especiais S-1, S-2, S-3, S-4", "item": "9.2", "nota": "As tabelas I a IV estão em página girada com leitura ilegível no PDF; consultar o original para tamanhos de amostra."}
+   ],
+   "figuras": ["esquemas/amostragem-atributos-comutacao.svg"]
+  },
+  {
+   "titulo": "Desempenho dos planos e esquemas",
+   "item": "11, Tabelas V a XV",
+   "texto": "Curvas características de operação dos planos (binomial para NQA ≤ 10 e amostras ≤ 80; Poisson nos demais casos) e do esquema com comutação; qualidade média de saída (AOQ) e seu limite (AOQL, Tabela V; um pouco maior em dupla/múltipla), qualidade limite para Pa = 10 % e 5 %, tamanho médio de amostra e riscos de produtor e consumidor."
+  }
+ ]
+}

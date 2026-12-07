@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Símbolo de instrumento (balão) da ISA-5.1 — letras de identificação, número da malha, localização (campo, painel, sistema compartilhado), linhas de sinal e válvula com atuador">
+<!--AB-->
+<title>ISA-5.1 — balão de identificação de instrumento e convenções (esquema ilustrativo)</title>
+<style>
+  .s{fill:#fff;stroke:#555;stroke-width:2}
+  .g{fill:none;stroke:#555;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .p{fill:none;stroke:#555;stroke-width:3}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .m{text-anchor:middle}
+  .b{font-size:16px;font-weight:bold}
+  .cota text{font-weight:bold}
+  .mm{font-size:12px;text-anchor:middle}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+<text class="t" x="20" y="28">ISA-5.1 — balão de identificação do instrumento</text>
+<circle class="s" cx="160" cy="150" r="60"/>
+<line class="g" x1="100" y1="150" x2="220" y2="150"/>
+<text class="m b" x="160" y="138">P I C</text>
+<text class="m b" x="160" y="176">número</text>
+<text x="235" y="120">1ª letra = variável medida</text>
+<text x="235" y="140">seguintes = função (indicar, controlar…)</text>
+<text x="235" y="180">número da malha (loop)</text>
+<g id="cota-diametro-balao" class="cota"><line class="d" x1="100" y1="235" x2="220" y2="235" marker-start="url(#a)" marker-end="url(#a)"/><line class="d" x1="100" y1="150" x2="100" y2="242"/><line class="d" x1="220" y1="150" x2="220" y2="242"/><text class="m" x="160" y="258">Ø do círculo</text></g>
+<g id="cota-unidade-medida" class="cota"><line class="d" x1="560" y1="235" x2="590" y2="235" marker-start="url(#a)" marker-end="url(#a)"/><text x="600" y="240">unidade de medida (m.u.)</text></g>
+<text x="460" y="70">localização / acesso</text>
+<circle class="s" cx="490" cy="130" r="30"/><text class="m" x="490" y="180">campo</text>
+<circle class="s" cx="590" cy="130" r="30"/><line class="g" x1="560" y1="130" x2="620" y2="130"/><text class="m" x="590" y="180">painel frontal</text>
+<rect class="s" x="660" y="100" width="60" height="60"/><circle class="s" cx="690" cy="130" r="30"/><line class="g" x1="660" y1="130" x2="720" y2="130"/><text class="m" x="690" y="180">sistema compartilhado</text>
+<circle class="s" cx="800" cy="130" r="30"/><line class="g" x1="770" y1="130" x2="830" y2="130" style="stroke-dasharray:5 4"/><text class="m" x="800" y="180">painel traseiro</text>
+<text x="40" y="310">linhas</text>
+<line class="p" x1="40" y1="335" x2="250" y2="335"/><text x="265" y="340">processo</text>
+<line class="g" x1="40" y1="365" x2="250" y2="365" style="stroke-dasharray:10 6"/><text x="265" y="370">sinal elétrico</text>
+<path class="g" d="M40,395 L250,395 M90,388 L100,402 M100,388 L110,402 M190,388 L200,402 M200,388 L210,402"/><text x="265" y="400">sinal pneumático</text>
+<path class="g" d="M40,425 L250,425"/><circle cx="100" cy="425" r="4" fill="#555"/><circle cx="190" cy="425" r="4" fill="#555"/><text x="265" y="430">ligação por software / dados</text>
+<line class="p" x1="500" y1="400" x2="820" y2="400"/>
+<path class="s" d="M620,380 L620,420 L700,380 L700,420 z"/>
+<line class="g" x1="660" y1="400" x2="660" y2="345"/>
+<path class="s" d="M625,345 A35,35 0 0 1 695,345 z"/>
+<text x="710" y="340">atuador a diafragma</text>
+<text x="710" y="440">FO / FC = posição de falha</text>
+<text x="510" y="440">válvula de controle</text>
+<text class="mm" x="450" y="490">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

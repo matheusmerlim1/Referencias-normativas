@@ -1,0 +1,79 @@
+{
+ "id": "IEEE-C2",
+ "titulo": "ANSI/IEEE C2-2002 — National Electrical Safety Code (NESC)",
+ "secoes": [
+  {
+   "titulo": "Escopo e organização",
+   "item": "Resumo; Partes 1 a 4",
+   "texto": "Regras básicas para proteger pessoas durante instalação, operação e manutenção de (1) condutores e equipamentos em subestações e (2) linhas aéreas e subterrâneas de energia e de comunicação, mais regras de trabalho. Aplica-se a sistemas de concessionárias e similares de complexos industriais sob controle de pessoal qualificado. Estrutura: definições e aterramento (seção 9), Parte 1 subestações, Parte 2 linhas aéreas, Parte 3 linhas subterrâneas, Parte 4 regras de operação. Tensões das tabelas são fase-terra para sistemas efetivamente aterrados.",
+   "figuras": ["esquemas/linha-aerea-afastamentos-nesc.svg"]
+  },
+  {
+   "titulo": "Aterramento",
+   "item": "94, 96",
+   "texto": "Eletrodos construídos (made electrodes) com superfície condutora, sem pintura isolante. Hastes podem ser seccionadas; hastes mais longas ou múltiplas reduzem a resistência. Fitas, chapas e placas enterradas também são aceitas com espessuras mínimas. Neutro multiaterrado ligado a eletrodo em cada transformador e em pontos adicionais.",
+   "valores": [
+    {"parametro": "Haste cravada — comprimento total e profundidade", "valor": "≥ 2,45 m (8 ft); topo no nível do solo ou abaixo (menos em rocha)", "item": "94B2", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#haste"},
+    {"parametro": "Haste — dimensão transversal ferro/aço / revestida de cobre ou inox", "valor": "≥ 15 mm (5/8 in) / ≥ 12 mm (1/2 in)", "item": "94B2", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#haste-diametro"},
+    {"parametro": "Eletrodo enterrado (fita/fio) — profundidade", "valor": "≥ 450 mm (18 in)", "item": "94B", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#haste"},
+    {"parametro": "Placa enterrada — profundidade", "valor": "≥ 1,5 m (5 ft)", "item": "94B", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#haste"},
+    {"parametro": "Espessura de eletrodo ferroso / não ferroso", "valor": "≥ 6 mm (0,25 in) / ≥ 1,5 mm (0,06 in)", "item": "94B", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#haste-diametro"},
+    {"parametro": "Resistência de eletrodo individual", "valor": "≤ 25 Ω onde praticável (senão, eletrodos adicionais)", "item": "96B"},
+    {"parametro": "Neutro multiaterrado — nº de aterramentos", "valor": "≥ 4 em cada 1,6 km (1 mi) de linha, fora os de serviços individuais", "item": "96C", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#haste"}
+   ],
+   "figuras": ["esquemas/linha-aerea-afastamentos-nesc.svg"]
+  },
+  {
+   "titulo": "Subestações — cerca e espaço de trabalho",
+   "item": "110A, 124, 125, Tabelas 124-1 e 125-1",
+   "texto": "Salas e áreas com equipamentos energizados fechadas por cercas, telas ou paredes com placas de segurança em cada entrada (cercas: em cada lado); cercas metálicas aterradas pela seção 9; zona de segurança entre a cerca e as partes vivas (Fig./Tabela 110-1). Salas preferencialmente incombustíveis, sem uso para fabricação ou depósito. Partes vivas acima de 150 V sem isolação adequada exigem proteção, que pode ser o próprio afastamento da Tabela 124-1. Espaço de trabalho livre de depósito diante do equipamento; acima de 600 V, pelas distâncias da Tabela 124-1.",
+   "valores": [
+    {"parametro": "Altura total da cerca metálica", "valor": "≥ 2,13 m (7 ft)", "item": "110A1", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#cerca-total"},
+    {"parametro": "Alternativa: tela + arame farpado", "valor": "tela ≥ 1,80 m (6 ft) + ≥ 3 fios de farpado, total ≥ 2,13 m", "item": "110A1b", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#cerca-tela"},
+    {"parametro": "Espaço de trabalho 0–150 V (condições 1 / 2 / 3)", "valor": "900 / 900 / 900 mm (3 ft)", "item": "Tabela 125-1", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#espaco-trabalho"},
+    {"parametro": "Espaço de trabalho 151–600 V (condições 1 / 2 / 3)", "valor": "900 / 1070 / 1200 mm (3 / 3½ / 4 ft)", "item": "Tabela 125-1", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#espaco-trabalho", "nota": "Condição 1: partes vivas de um lado e nada energizado/aterrado do outro; 2 e 3 com partes aterradas ou vivas do outro lado (ver Tabela 125-1)."},
+    {"parametro": "Proteção por invólucro fora da zona de guarda", "valor": "proteções a menos de 100 mm (4 in) fora da zona devem fechar completamente", "item": "124C", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#espaco-trabalho"}
+   ],
+   "figuras": ["esquemas/linha-aerea-afastamentos-nesc.svg"]
+  },
+  {
+   "titulo": "Linhas aéreas — altura sobre o solo",
+   "item": "232, Tabela 232-1",
+   "texto": "Altura vertical mínima de fios, condutores e cabos sobre solo, vias, trilhos e água, por tipo de superfície e de condutor. Colunas: (1) comunicação isolada, mensageiros, estais aterrados, neutros; (2) comunicação não isolada e cabos de 0–750 V; (3) cabos > 750 V e condutores nus 0–750 V; (4) condutores nus > 750 V a 22 kV. Acima de 22 kV acrescem-se distâncias (232C). ",
+   "valores": [
+    {"parametro": "Ferrovias (exceto eletrificadas) — colunas 1 a 4", "valor": "7,2 / 7,3 / 7,5 / 8,1 m", "item": "Tabela 232-1, linha 1", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#altura-via"},
+    {"parametro": "Vias com tráfego de caminhões, entradas e estacionamentos — colunas 1 a 4", "valor": "4,7 / 4,9 / 5,0 / 5,6 m", "item": "Tabela 232-1, linhas 2 e 3", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#altura-via"},
+    {"parametro": "Áreas só de pedestres ou tráfego restrito — colunas 1 a 4", "valor": "2,9 / 3,6 / 3,8 / 4,4 m", "item": "Tabela 232-1, linha 5", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#altura-pedestre"},
+    {"parametro": "Água sem vela — colunas 1 a 4", "valor": "4,0 / 4,4 / 4,6 / 5,2 m", "item": "Tabela 232-1, linha 6", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#altura-via"},
+    {"parametro": "Água com vela, superfície > 8 km² — colunas 1 a 4", "valor": "11,4 / 11,6 / 11,7 / 12,3 m", "item": "Tabela 232-1, linha 7d", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#altura-via"},
+    {"parametro": "Rampas de barcos e áreas de montagem de veleiros", "valor": "+ 1,5 m sobre o valor da água servida", "item": "Tabela 232-1, linha 8", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#altura-via"},
+    {"parametro": "Ao longo de vias rurais sem cruzamento provável — col. 1 a 4", "valor": "4,1 / 4,3 / 4,4 / 5,0 m", "item": "Tabela 232-1, linha 10", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#altura-via"}
+   ],
+   "figuras": ["esquemas/linha-aerea-afastamentos-nesc.svg"]
+  },
+  {
+   "titulo": "Linhas aéreas — afastamento de edificações e instalações",
+   "item": "234, Tabela 234-1",
+   "texto": "Afastamentos de condutores e partes vivas rígidas não protegidas próximos (não fixados) a edificações, placas, chaminés, antenas, tanques e outras instalações, sem deslocamento por vento salvo notas. Seis colunas, de comunicação isolada até condutores nus > 750 V a 22 kV.",
+   "valores": [
+    {"parametro": "Edificação — horizontal a paredes, janelas e sacadas (col. 1 a 6)", "valor": "1,40 / 1,50 / 1,50 / 1,70 / 2,00 / 2,30 m", "item": "Tabela 234-1, 1a", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#horizontal-edificacao"},
+    {"parametro": "Vertical sobre telhados não acessíveis a pedestres (col. 1 a 6)", "valor": "0,90 / 1,07 / 3,0 / 3,2 / 3,6 / 3,8 m", "item": "Tabela 234-1, 1b(1)", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#vertical-telhado"},
+    {"parametro": "Vertical sobre sacadas e telhados acessíveis a pedestres (col. 1 a 6)", "valor": "3,2 / 3,4 / 3,4 / 3,5 / 4,0 / 4,1 m", "item": "Tabela 234-1, 1b(2)", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#vertical-telhado"},
+    {"parametro": "Vertical sobre telhados com tráfego de caminhões (col. 1 a 6)", "valor": "4,7 / 4,9 / 4,9 / 5,0 / 5,5 / 5,6 m", "item": "Tabela 234-1, 1b(4)", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#vertical-telhado"}
+   ],
+   "figuras": ["esquemas/linha-aerea-afastamentos-nesc.svg"]
+  },
+  {
+   "titulo": "Regras de operação — distâncias de aproximação",
+   "item": "431, 441, Tabela 431-1",
+   "texto": "Trabalhadores não podem aproximar-se, nem aproximar objeto condutor, de partes energizadas expostas a menos das distâncias tabeladas, salvo isolados ou com a parte isolada. Para trabalhadores de comunicação, Tabela 431-1 (tensão fase-fase; em monofásica derivada de trifásica usar a fase-fase do sistema). Para eletricistas da concessionária, Tabelas 441-2 a 441-4 calculadas com o fator de sobretensão (Tabela 441-1).",
+   "valores": [
+    {"parametro": "Comunicação — 301 a 750 V / 751 V a 15 kV", "valor": "0,31 m (1 ft) / 0,65 m (2 ft 2 in)", "item": "Tabela 431-1", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#aproximacao"},
+    {"parametro": "Comunicação — 15,1–36 kV / 36,1–46 kV", "valor": "0,91 m / 1,06 m", "item": "Tabela 431-1", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#aproximacao"},
+    {"parametro": "Comunicação — 46,1–121 kV / 121–140 kV", "valor": "1,21 m / 1,38 m", "item": "Tabela 431-1", "cota": "esquemas/linha-aerea-afastamentos-nesc.svg#aproximacao"},
+    {"parametro": "51 a 300 V", "valor": "evitar contato", "item": "Tabela 431-1"}
+   ],
+   "figuras": ["esquemas/linha-aerea-afastamentos-nesc.svg"]
+  }
+ ]
+}

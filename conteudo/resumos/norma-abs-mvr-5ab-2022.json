@@ -1,0 +1,75 @@
+{
+ "id": "ABS-MVR-5AB-2022",
+ "titulo": "ABS Marine Vessel Rules 2022 — Partes 5A e 5B: Regras Estruturais Comuns (CSR) para graneleiros e petroleiros",
+ "secoes": [
+  {
+   "titulo": "Aplicação e premissas",
+   "item": "5A-1-1/1.2, 1.3; 5A-1-2/3",
+   "texto": "Reprodução das Regras Estruturais Comuns da IACS (Parte 5A = requisitos gerais; Parte 5B = requisitos específicos de graneleiros e de petroleiros). Navios de forma convencional (L < 500 m, CB > 0,6, L/B > 5, B/D < 2,5); acima de 350 m, cargas de onda com consideração especial. Projeto para vida de 25 anos em ambiente de ondas do Atlântico Norte. Estrutura dos capítulos: princípios, arranjo, princípios estruturais (materiais, corrosão), cargas, resistência da viga-navio, escantilhões locais, análise direta (elementos finitos), flambagem, fadiga, outras estruturas, superestruturas, construção e critérios de renovação em serviço.",
+   "valores": [
+    {"parametro": "Graneleiros cobertos (casco simples ou duplo)", "valor": "L ≥ 90 m", "item": "5A-1-1/1.2.1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#comprimento"},
+    {"parametro": "Petroleiros de casco duplo cobertos", "valor": "L ≥ 150 m (navios sujeitos ao Anexo I da MARPOL)", "item": "5A-1-1/1.3.1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#comprimento"},
+    {"parametro": "Vida de projeto", "valor": "25 anos no Atlântico Norte", "item": "5A-1-2/3.3.1, 3.4.1"}
+   ],
+   "figuras": ["esquemas/csr-casco-espessura-corrosao.svg"]
+  },
+  {
+   "titulo": "Espessura líquida e acréscimo de corrosão",
+   "item": "5A-3-2, 5A-3-3",
+   "texto": "Abordagem de espessura líquida: os escantilhões são verificados com a espessura líquida, e a corrosão é somada à parte. Espessura bruta exigida = líquida exigida + tc; espessura líquida oferecida = bruta oferecida − tc (descontando acréscimo voluntário). O acréscimo total tc soma os valores de cada face (tabela por tipo de compartimento e de elemento), arredondado para cima ao meio milímetro, mais a reserva tres. Em inox e alumínio, tc = tres. Em aço cladeado, a face inoxidável não leva corrosão.",
+   "valores": [
+    {"parametro": "Acréscimo total de corrosão", "valor": "tc = Roundup0,5(tc1 + tc2) + tres; elemento interno: Roundup0,5(2 tc1) + tres", "item": "5A-3-3/1.2.1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#t-bruta"},
+    {"parametro": "Reserva de espessura tres", "valor": "0,5 mm", "item": "5A-3-3 (símbolos)", "cota": "esquemas/csr-casco-espessura-corrosao.svg#t-reserva"},
+    {"parametro": "Tanque de lastro — chapa de face de reforçadores primários", "valor": "2,0 mm até 3 m abaixo do teto do tanque; 1,5 mm no resto (por face)", "item": "5A-3-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#faixa-topo-tanque"},
+    {"parametro": "Tanque de lastro — demais elementos", "valor": "1,7 mm até 3 m abaixo do teto; 1,2 mm no resto (por face)", "item": "5A-3-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#tc1"},
+    {"parametro": "Tanque de carga de óleo — teto do duplo fundo/fundo do tanque", "valor": "2,1 mm (por face)", "item": "5A-3-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#fundo-duplo"},
+    {"parametro": "Porão de granel seco — chapa inclinada do hopper e teto do duplo fundo", "valor": "3,7 mm (BC-A/BC-B com L ≥ 150 m) / 2,4 mm (demais graneleiros)", "item": "5A-3-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#fundo-duplo", "nota": "Leitura da tabela com colunas por tipo de navio; conferir a coluna."},
+    {"parametro": "Exposto à atmosfera — chapa do convés de tempo / outros", "valor": "1,7 mm / 1,0 mm", "item": "5A-3-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#conves"},
+    {"parametro": "Exposto à água do mar — costado entre LA de lastro mínimo e LA de projeto / resto", "valor": "1,5 mm / 1,0 mm", "item": "5A-3-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#faixa-costado"},
+    {"parametro": "Óleo combustível/lubrificante, água doce, espaços vazios / espaço seco", "valor": "0,7 mm / 0,5 mm", "item": "5A-3-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#tc2"},
+    {"parametro": "Paiol de amarras — acréscimo extra", "valor": "+1,0 mm até 3 m acima do fundo do paiol", "item": "5A-3-3, Tabela 1, nota 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#tc1"}
+   ],
+   "figuras": ["esquemas/csr-casco-espessura-corrosao.svg"]
+  },
+  {
+   "titulo": "Espessuras líquidas mínimas",
+   "item": "5A-6-3",
+   "texto": "Chapas, reforçadores e elementos primários têm espessura líquida mínima em função do comprimento L2 (= L, limitado a 300 m). A alma de reforçadores tem ainda de ser ≥ 40 % da espessura líquida exigida da chapa associada e menor que o dobro da oferecida.",
+   "valores": [
+    {"parametro": "Quilha", "valor": "7,5 + 0,03 L2 mm (líquida)", "item": "5A-6-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#quilha"},
+    {"parametro": "Fundo, costado, bojo — proa / praça de máquinas e popa / demais", "valor": "6,5 + 0,03 L2 / 7,0 + 0,03 L2 / 5,5 + 0,03 L2 mm", "item": "5A-6-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#costado", "nota": "Leitura da tabela com células mescladas (regiões proa/máquinas/popa)."},
+    {"parametro": "Convés de tempo, resistente e limites internos de tanque", "valor": "4,5 + 0,02 L2 mm", "item": "5A-6-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#conves"},
+    {"parametro": "Teto do duplo fundo — praça de máquinas / demais", "valor": "6,6 + 0,024 L2 / 5,5 + 0,03 L2 mm", "item": "5A-6-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#fundo-duplo"},
+    {"parametro": "Anteparas estanques / não estanques e de balanço", "valor": "4,5 + 0,02 L2 / 4,5 + 0,01 L2 mm", "item": "5A-6-3, Tabela 1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#t-liquida"},
+    {"parametro": "Alma de reforçadores e borboletas", "valor": "≥ 40 % da líquida exigida da chapa associada e < 2 × a líquida oferecida", "item": "5A-6-3/2.1.1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#t-liquida"}
+   ],
+   "figuras": ["esquemas/csr-casco-espessura-corrosao.svg"]
+  },
+  {
+   "titulo": "Arranjo e carregamento",
+   "item": "5A-1-5/4, 5A-2-2",
+   "texto": "Anteparas estanques transversais em número mínimo (colisão, extremidades da praça de máquinas, popa) e conforme compartimentação e estabilidade avariada; graneleiros menores sem exigência de compartimentação têm número mínimo tabelado. Graneleiros grandes recebem sequências típicas de carga/descarga e massas máxima e mínima por porão em função do calado.",
+   "valores": [
+    {"parametro": "Sequências de carga/descarga e massa por porão (graneleiros)", "valor": "L ≥ 150 m", "item": "5A-1-5/4.1.1; Apêndice de massas por porão 1.1.1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#comprimento"},
+    {"parametro": "Nº mínimo tabelado de anteparas (graneleiros sem compartimentação)", "valor": "L < 150 m", "item": "5A-2-2/1.1.4", "cota": "esquemas/csr-casco-espessura-corrosao.svg#comprimento"}
+   ],
+   "figuras": ["esquemas/csr-casco-espessura-corrosao.svg"]
+  },
+  {
+   "titulo": "Renovação em serviço",
+   "item": "5A-13-2",
+   "texto": "Para elementos locais, há renovação de aço se a espessura medida for menor que a de renovação; as áreas renovadas recebem chapa inserida. Para a viga-navio de navios com mais de 10 anos, o módulo de seção (ou as áreas das zonas de convés e fundo) com as espessuras medidas não pode cair abaixo de uma fração do valor com a espessura bruta oferecida.",
+   "valores": [
+    {"parametro": "Espessura de renovação de elementos locais", "valor": "tren = tas-built − tc − tvol_add", "item": "5A-13-2/2.1.1", "cota": "esquemas/csr-casco-espessura-corrosao.svg#t-renovacao"},
+    {"parametro": "Viga-navio — zonas de convés e fundo", "valor": "módulo de seção atual ≥ 90 % do calculado com a espessura bruta oferecida (ou áreas das zonas ≥ 90 %)", "item": "5A-13-2/2.2.2", "cota": "esquemas/csr-casco-espessura-corrosao.svg#conves", "nota": "Cota aproximada (zona do convés na seção mestra)."}
+   ],
+   "figuras": ["esquemas/csr-casco-espessura-corrosao.svg"]
+  },
+  {
+   "titulo": "Análise direta, flambagem e fadiga",
+   "item": "5A-7, 5A-8, 5A-9",
+   "texto": "Avaliação de resistência por elementos finitos do trecho de carga e de pontos de alta tensão (malha fina); verificação de flambagem de painéis e reforçadores; avaliação de fadiga de detalhes soldados (ligações de longitudinais, cantos de hopper e aberturas) para a vida de projeto. Os procedimentos detalhados estão nos capítulos 7 a 9.",
+   "figuras": ["esquemas/csr-casco-espessura-corrosao.svg"]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "CNEN-NE-1.02",
+ "titulo": "CNEN-NE-1.02 (1979) — Critérios gerais de projeto para usinas de reprocessamento de combustíveis nucleares",
+ "secoes": [
+  {
+   "titulo": "Objetivo e aplicação",
+   "item": "1, 2",
+   "texto": "Fixa os Critérios Gerais de Projeto (CGP) que toda usina de reprocessamento de combustível nuclear irradiado precisa atender para ser licenciada. Vale para os sistemas, componentes e estruturas importantes à segurança. Os CGP são o mínimo: o projetista ainda deve prever redundância e diversidade contra falha única, evitar falhas simultâneas não aleatórias em sistemas de proteção, adotar acidentes máximos postulados e fenômenos naturais máximos prováveis como base de projeto e proteger os empregados. Norma específica da CNEN prevalece sobre esta em caso de divergência; a CNEN pode exigir critérios adicionais ou dispensar algum, caso a caso.",
+   "valores": [
+    {"parametro": "Número de critérios gerais de projeto", "valor": "27, em 7 áreas (âmbito global; confinamento múltiplo; dispositivos de segurança do processo; criticalidade; proteção radiológica; estocagem e manuseio de combustível e rejeitos; descomissionamento)", "item": "4.1.1"}
+   ],
+   "figuras": ["esquemas/nuclear-reprocessamento-confinamento.svg"]
+  },
+  {
+   "titulo": "Critérios de âmbito global (1 a 7)",
+   "item": "4.2",
+   "texto": "Garantia da qualidade conforme o código de prática da AIEA adotado pela CNEN; proteção contra condições ambientais, sismos, raios, ventos, inundações, projéteis e jatos de fluido, tomando como base o fenômeno mais severo registrado no local com margem pela pouca quantidade de dados históricos; proteção contra incêndio e explosão (materiais incombustíveis sempre que possível); sem compartilhamento de sistemas de segurança com outras instalações, salvo demonstração; efeito cumulativo das descargas quando há outra instalação nuclear perto; projeto que permita inspeção, manutenção e ensaio; e recursos de emergência para desligamento seguro e evacuação."
+  },
+  {
+   "titulo": "Confinamento múltiplo e ventilação (8 e 9)",
+   "item": "4.3",
+   "texto": "O confinamento é feito por barreiras sucessivas, cada uma com sua ventilação, que controlam a saída de radioatividade para o ambiente e resistem a acidentes e fenômenos externos. A ventilação mantém o sentido do fluxo de ar da área menos contaminada para a mais contaminada em qualquer condição, suporta variações de pressão e temperatura, tem equipamentos redundantes e controles com modo seguro de falha, pode ser ensaiada em operação e permite ocupar e evacuar as áreas necessárias. A descarga gasosa do dissolvedor deve manter a radioatividade tão baixa quanto razoavelmente exequível.",
+   "figuras": ["esquemas/nuclear-reprocessamento-confinamento.svg"]
+  },
+  {
+   "titulo": "Dispositivos de segurança do processo (10 a 15)",
+   "item": "4.4",
+   "texto": "Sistemas de proteção redundantes e independentes, sem perda de função por falha única nem por retirada de um componente para manutenção, ensaiáveis em operação e indo para modo seguro de falha na perda de energia. Instrumentação que monitore as variáveis de segurança em todas as condições; dispositivos de segurança separados dos sistemas de controle. Sala de controle habitável em acidente e com redundância (outro local de controle se a sala sair de serviço). Os equipamentos do processo são a primeira barreira de confinamento. Utilidades de segurança redundantes, com energia elétrica de emergência independente e ensaiável."
+  },
+  {
+   "titulo": "Segurança contra criticalidade (16 a 19)",
+   "item": "4.5",
+   "texto": "Margens de segurança nos parâmetros de criticalidade compatíveis com as incertezas. Ordem de preferência dos métodos de controle: geometria favorável (fuga de nêutrons), venenos sólidos fixos, controles administrativos ou venenos solúveis. Absorvedores sólidos precisam de verificação contínua da eficácia; absorvedor solúvel como controle primário exige dois métodos independentes de confirmação da concentração e o equipamento atrás de blindagem. Evitar segregação e transferência de material físsil para sistemas não seguros e controlar o espaçamento entre acumulações de material físsil.",
+   "valores": [
+    {"parametro": "Condição para um acidente de criticalidade", "valor": "no mínimo duas alterações independentes e improváveis, sequenciais ou simultâneas, nas condições de segurança", "item": "4.5, Critério 16 b)"},
+    {"parametro": "Espaçamento entre acumulações discretas de material físsil", "valor": "controlado para manter o estado subcrítico (sem valor numérico na norma)", "item": "4.5, Critério 19 IV", "cota": "esquemas/nuclear-reprocessamento-confinamento.svg#espacamento"}
+   ],
+   "figuras": ["esquemas/nuclear-reprocessamento-confinamento.svg"]
+  },
+  {
+   "titulo": "Proteção radiológica (20 a 24)",
+   "item": "4.6",
+   "texto": "Controle de acesso às áreas de contaminação potencial ou alta radiação; blindagem que mantenha as taxas de dose em áreas acessíveis dentro das normas da CNEN; alarmes de radiação redundantes e ensaiáveis; medição e registro de radionuclídeos em todo efluente; meios de controlar e reter efluentes gasosos, líquidos e sólidos em qualquer condição.",
+   "valores": [
+    {"parametro": "Blindagem contra radiação", "valor": "espessura definida pela taxa de dose admissível nas áreas acessíveis (normas da CNEN)", "item": "4.6, Critério 21", "cota": "esquemas/nuclear-reprocessamento-confinamento.svg#blindagem"}
+   ]
+  },
+  {
+   "titulo": "Combustível, rejeitos e descomissionamento (25 a 27)",
+   "item": "4.7, 4.8",
+   "texto": "Estocagem de combustível e rejeitos com ensaio de componentes, blindagem, confinamento e remoção de calor confiável. Rejeitos gasosos absorvidos e/ou estocados em recipientes estanques até decaírem; rejeitos líquidos convertidos em sólido seco estável em tambores selados para o Repositório Federal da CNEN. O projeto deve facilitar descontaminação e remoção dos rejeitos no descomissionamento.",
+   "valores": [
+    {"parametro": "Inventário de rejeitos líquidos de alto nível na usina", "valor": "limitado ao produzido nos 5 anos anteriores", "item": "4.7, Critério 26 b)"},
+    {"parametro": "Transferência dos rejeitos de alto nível ao Repositório Federal", "valor": "no máximo 10 anos após a separação dos produtos de fissão", "item": "4.7, Critério 26 e)"}
+   ]
+  }
+ ]
+}

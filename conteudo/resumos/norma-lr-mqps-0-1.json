@@ -1,0 +1,63 @@
+{
+ "id": "LR-MQPS-0-1",
+ "titulo": "Lloyd's Register MQPS 0-1 (Rev. 1, 2002) — Diretrizes para qualificação de procedimentos de soldagem (navios)",
+ "secoes": [
+  {
+   "titulo": "Escopo, definições e variáveis",
+   "item": "1 a 3",
+   "texto": "Orienta estaleiros na qualificação de procedimentos de soldagem de estruturas de casco, em aço (alumínio no Apêndice E), com base nas ISO de vocabulário (857), níveis de imperfeição (5817) e qualificação de procedimentos (série 9956, grafada \"9556\" no texto) e nas Regras do LR; soldadores qualificados pelas Regras (Pt 3, Ch 10). O vistoriador inspeciona o estaleiro: equipamentos, calibração de fontes e controles, armazenamento de consumíveis e estufas. pWPS (especificação preliminar para o teste), WPS (instrução de produção, sempre referenciando o PQR) e PQR (registro do teste). Variáveis mínimas: processo, metal de base e espessura, consumíveis, junta e chanfro, cobre-junta, condição superficial (primer), posição, sequência de passes, parâmetros, pré e pós-aquecimento, aporte de calor e temperatura entre passes.",
+   "figuras": ["esquemas/solda-qualificacao-procedimento-cp.svg"]
+  },
+  {
+   "titulo": "Corpo de prova soldado",
+   "item": "4, 5, Figs. 0-1.5.1 a 0-1.5.3",
+   "texto": "pWPS e plano de teste submetidos antes do teste; ponteamentos que ficam na junta entram no corpo de prova. Tamanho suficiente para distribuição de calor, retirada de todos os corpos de prova (inclusive reteste) e descarte das pontas. Com Charpy na ZTA: laminação perpendicular à solda se o metal de base exige Charpy longitudinal, paralela se transversal. Formas padrão: topo em chapa, topo em tubo (L = 150 mm mínimo na Fig. 0-1.5.2), metal depositado e filete. Consumível fora da lista aprovada do LR exige um corpo de metal depositado por lote.",
+   "valores": [
+    {"parametro": "Espessura e Ø do corpo de prova", "valor": "escolhidos para dar a faixa desejada (seção 7.6)", "item": "5.1.2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"}
+   ],
+   "figuras": ["esquemas/solda-qualificacao-procedimento-cp.svg"]
+  },
+  {
+   "titulo": "Ensaios e critérios",
+   "item": "6, Tabela 0-1.6.1",
+   "texto": "Soldagem e ensaios testemunhados pelo vistoriador. END após o TTPS e antes de cortar os corpos de prova (com espera para trinca por hidrogênio, exceto inox austenítico); imperfeições pela ISO 5817 classe B. Topo: visual, trincas superficiais (LP/PM) e RX ou US em 100 %, 2 tração transversal, 2 dobramentos de raiz + 2 de face (> 25 mm: 4 laterais), Charpy, dureza e 1 macro. Filete: visual e trincas 100 %, 3 macros (uma no reinício), 2 fraturas e dureza. Tração: espessura plena só sem reforço; resistência ≥ mínimo do metal de base (do grau menor se diferentes). Dureza (ISO 6507-1) só em aços carbono e baixa liga que não sejam de resistência normal, nas regiões sem reaquecimento; a ZTA de grão grosseiro é examinada numa faixa de cerca de 0,5 mm junto à linha de fusão.",
+   "valores": [
+    {"parametro": "Mandril do dobramento", "valor": "4 × espessura do corpo de prova (ou a razão do Ch 11, a menos severa)", "item": "6.3.3.2", "cota": "esquemas/asme-ii-dobramento-cp.svg#mandril"},
+    {"parametro": "Ângulo mínimo de dobramento", "valor": "120°", "item": "6.3.3.3", "cota": "esquemas/asme-ii-dobramento-cp.svg#angulo"},
+    {"parametro": "Tempo recomendado para dobrar", "valor": "≈ 15 s (efeito do hidrogênio)", "item": "6.3.3.4"},
+    {"parametro": "Defeito aberto admitido após dobramento", "valor": "nenhuma dimensão > 3 mm (cantos ignorados, salvo falta de fusão lateral)", "item": "6.3.3.5", "cota": "esquemas/asme-ii-dobramento-cp.svg#defeito"},
+    {"parametro": "Fratura de filete — comprimento de cada trecho", "valor": "≥ 100 mm", "item": "6.3.6.1", "cota": "esquemas/solda-estrutural-filete-sobreposta-intermitente.svg#comprimento"},
+    {"parametro": "Charpy no metal de solda — corpo > 50 mm", "valor": "conjunto adicional de 3 na região da raiz", "item": "6.3.7.1.2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#charpy-superficie"},
+    {"parametro": "Charpy na ZTA — posição do entalhe", "valor": "2 conjuntos de 3; um a 2 mm da linha de fusão", "item": "6.3.7.2.1", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#charpy-superficie"},
+    {"parametro": "Charpy na ZTA dispensado", "valor": "aço de resistência normal com aporte < 5 kJ/mm", "item": "6.3.7.2.2 a)"},
+    {"parametro": "Charpy reduzido 10 × 7,5 mm / 10 × 5 mm", "valor": "5/6 / 2/3 da energia mínima normal (padrão 10 × 10 mm); abaixo de 5 mm dispensado", "item": "6.3.7.5, 6.3.7.6", "cota": "esquemas/ensaio-charpy-izod.svg#secao"},
+    {"parametro": "Dureza que exige consumível de baixo hidrogênio", "valor": "> 350 HV na ZTA ou > 260 HV no metal de solda", "item": "6.3.8.2"},
+    {"parametro": "Reteste Charpy", "valor": "se a média falhar, mais de um abaixo da média ou um abaixo de 70 % da média", "item": "6.4.4"}
+   ],
+   "figuras": ["esquemas/asme-ii-dobramento-cp.svg", "esquemas/ensaio-charpy-izod.svg"]
+  },
+  {
+   "titulo": "Faixa de aprovação",
+   "item": "7",
+   "texto": "A aprovação vale para a oficina testada e é limitada por processo, junta, metal de base (normal, alta resistência, inox, dissimilares), consumível, espessura e diâmetro, posição, técnica, tipo de corrente, temperaturas de pré e entre passes, aporte e TTPS. Espessura de referência: a mais fina em topo e a mais grossa em filete. Com dureza > 350 HV no teste, a espessura máxima aprovada fica limitada à do corpo de prova.",
+   "valores": [
+    {"parametro": "Topo em um ou dois passes — faixa de espessura", "valor": "0,5 t a 1,1 t", "item": "7.6.2", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Multipasse e filete — t ≤ 3 mm", "valor": "t a 2t", "item": "7.6.3", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Multipasse e filete — 3 < t ≤ 12 mm", "valor": "3 mm a 2t", "item": "7.6.3", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Multipasse e filete — 12 < t ≤ 100 mm", "valor": "0,5 t a 2t (≤ 150 mm)", "item": "7.6.3", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Multipasse e filete — t > 100 mm", "valor": "0,5 t a 1,5 t", "item": "7.6.3", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Diâmetro externo D < 168,3 mm / ≥ 168,3 mm", "valor": "0,5 D a 2D / ≥ 0,5 D e chapas", "item": "7.6.5", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Aprovação em chapa cobre tubos com Ø", "valor": "> 500 mm", "item": "7.6.5", "cota": "esquemas/solda-qualificacao-procedimento-cp.svg#t"},
+    {"parametro": "Garganta do filete a < 10 mm / a ≥ 10 mm", "valor": "0,75 a a 1,5 a / 10 mm para cima", "item": "7.6.6", "cota": "esquemas/solda-estrutural-filete-minimo-espessura.svg#garganta"},
+    {"parametro": "Aporte de calor", "valor": "± 25 % do usado no teste", "item": "7.12"},
+    {"parametro": "TTPS — temperatura de patamar", "valor": "a do teste ± 20 °C; não se pode incluir nem retirar o TTPS", "item": "7.13"}
+   ],
+   "figuras": ["esquemas/solda-qualificacao-procedimento-cp.svg", "esquemas/solda-estrutural-filete-minimo-espessura.svg"]
+  },
+  {
+   "titulo": "Requalificação e registros",
+   "item": "8, 9",
+   "texto": "Declaração escrita (PQR) para cada teste com todas as variáveis da WPS; se coerente e aprovado, o vistoriador assina o PQR (modelo no Apêndice D). A aprovação da WPS pelo LR indica a aplicação: faixa de graus de aço, espessuras e posições. Apêndices com exemplos de levantamento de dureza e regras para alumínio."
+  }
+ ]
+}

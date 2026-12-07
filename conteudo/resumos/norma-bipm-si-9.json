@@ -1,0 +1,65 @@
+{
+ "id": "BIPM-SI-9",
+ "titulo": "O Sistema Internacional de Unidades (SI) — 9ª edição da brochura do BIPM (tradução Inmetro/IPQ, 2025)",
+ "secoes": [
+  {
+   "titulo": "O SI e as constantes definidoras",
+   "item": "1, 2.2, Tabela 1",
+   "texto": "Desde 2019 o SI é definido fixando o valor numérico exato de sete constantes da natureza; todas as unidades derivam delas, sem artefato material (o protótipo do quilograma deixou de ser referência). As constantes definidoras não têm incerteza.",
+   "valores": [
+    {"parametro": "Frequência da transição hiperfina do césio 133 (ΔνCs)", "valor": "9 192 631 770 Hz", "item": "2.2"},
+    {"parametro": "Velocidade da luz no vácuo (c)", "valor": "299 792 458 m/s", "item": "2.2"},
+    {"parametro": "Constante de Planck (h)", "valor": "6,626 070 15 × 10⁻³⁴ J s", "item": "2.2"},
+    {"parametro": "Carga elementar (e)", "valor": "1,602 176 634 × 10⁻¹⁹ C", "item": "2.2"},
+    {"parametro": "Constante de Boltzmann (k)", "valor": "1,380 649 × 10⁻²³ J/K", "item": "2.2"},
+    {"parametro": "Constante de Avogadro (NA)", "valor": "6,022 140 76 × 10²³ mol⁻¹", "item": "2.2"},
+    {"parametro": "Eficácia luminosa da radiação de 540 × 10¹² Hz (Kcd)", "valor": "683 lm/W", "item": "2.2"}
+   ],
+   "figuras": ["esquemas/si-unidades-base-constantes.svg"]
+  },
+  {
+   "titulo": "Unidades de base",
+   "item": "2.3.1, Tabela 2",
+   "texto": "Sete unidades de base, cada uma ligada a uma ou mais constantes: segundo (s, pelo ΔνCs), metro (m, por c e o segundo), quilograma (kg, por h, metro e segundo), ampere (A, por e), kelvin (K, por k), mol (mol, por NA — número exato de entidades elementares) e candela (cd, por Kcd). Realização prática pelas mises en pratique do CIPM (Apêndice 2). Dimensões das grandezas de base: T, L, M, I, Θ, N, J (Tabela 3).",
+   "figuras": ["esquemas/si-unidades-base-constantes.svg"]
+  },
+  {
+   "titulo": "Unidades derivadas",
+   "item": "2.3.4, Tabelas 4 a 6",
+   "texto": "Unidades derivadas coerentes são produtos de potências das de base sem fator numérico. 22 têm nome especial (radiano, esterradiano, hertz, newton, pascal, joule, watt, coulomb, volt, farad, ohm, siemens, weber, tesla, henry, grau Celsius, lúmen, lux, becquerel, gray, sievert, katal). Radiano e esterradiano são a unidade um para ângulo plano e sólido, com nome especial para deixar clara a grandeza. Unidades para efeitos biológicos e fisiológicos têm regras próprias (2.3.5).",
+   "valores": [
+    {"parametro": "Radiano", "valor": "1 rad = 1 m/m (comprimento do arco igual ao raio)", "item": "2.3.4, Tabela 4", "cota": "esquemas/si-unidades-base-constantes.svg#angulo"},
+    {"parametro": "Número de unidades derivadas com nome especial", "valor": "22", "item": "2.3.4, Tabela 4"}
+   ]
+  },
+  {
+   "titulo": "Prefixos",
+   "item": "3, Tabela 7",
+   "texto": "Prefixos de 10³⁰ (quetta, Q) a 10⁻³⁰ (quecto, q); ronna, quetta, ronto e quecto entraram nas versões 2022/2024 da brochura. O símbolo do prefixo junto ao da unidade forma um símbolo novo e inseparável, que pode ser elevado a potência (cm³ = (cm)³). Não se usam prefixos compostos nem prefixo sozinho; para massa o prefixo vai no grama. Para potências de 2 em informática usam-se os prefixos binários (kibi, mebi…), não os do SI.",
+   "valores": [
+    {"parametro": "Faixa dos prefixos do SI", "valor": "10⁻³⁰ (quecto) a 10³⁰ (quetta)", "item": "3, Tabela 7"}
+   ]
+  },
+  {
+   "titulo": "Unidades fora do SI aceitas",
+   "item": "4, Tabela 8",
+   "texto": "Aceitas com o SI: minuto, hora e dia; unidade astronômica; grau, minuto e segundo de ângulo; hectare; litro; tonelada; dalton; elétron-volt; neper, bel e decibel. Ao usá-las deve ficar claro o seu valor em unidades do SI.",
+   "valores": [
+    {"parametro": "Grau (ângulo plano)", "valor": "1° = (π/180) rad", "item": "4, Tabela 8", "cota": "esquemas/si-unidades-base-constantes.svg#angulo"},
+    {"parametro": "Hectare", "valor": "1 ha = 1 hm² = 10⁴ m²", "item": "4, Tabela 8"},
+    {"parametro": "Litro", "valor": "1 L = 1 dm³ = 10⁻³ m³ (símbolo l ou L)", "item": "4, Tabela 8"},
+    {"parametro": "Tonelada", "valor": "1 t = 10³ kg", "item": "4, Tabela 8"},
+    {"parametro": "Elétron-volt", "valor": "1 eV = 1,602 176 634 × 10⁻¹⁹ J", "item": "4, Tabela 8"}
+   ]
+  },
+  {
+   "titulo": "Regras de escrita",
+   "item": "5",
+   "texto": "Símbolos de unidade em tipo romano, minúsculos salvo quando vêm de nome próprio (A, Pa), sem ponto e sem plural. O número vem antes da unidade, sempre com um espaço — inclusive para °C; exceção só para grau, minuto e segundo de ângulo, colados ao número. Uma única unidade por valor (10,234 m, não 10 m 23,4 cm); para ângulo prefere-se o grau decimal. Em português o separador decimal é a vírgula, com zero antes se o número está entre −1 e +1 (−0,234); algarismos podem ser agrupados de três em três com espaço, nunca com ponto ou vírgula. Incerteza pelo GUM (JCGM 100:2008).",
+   "valores": [
+    {"parametro": "Espaço entre número e unidade", "valor": "sempre (t = 30,2 °C); sem espaço só em °, ′ e ″ de ângulo (φ = 30° 22′ 8″)", "item": "5.4.3", "cota": "esquemas/si-unidades-base-constantes.svg#angulo"},
+    {"parametro": "Separador decimal (português)", "valor": "vírgula; grupos de 3 algarismos separados por espaço (43 279,168 29)", "item": "5.4.4"}
+   ]
+  }
+ ]
+}

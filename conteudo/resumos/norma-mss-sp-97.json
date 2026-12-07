@@ -1,0 +1,52 @@
+{
+ "id": "MSS-SP-97",
+ "titulo": "MSS SP-97-2001 — Derivações forjadas integralmente reforçadas (olets): pontas de encaixe, roscadas e de topo",
+ "secoes": [
+  {
+   "titulo": "Escopo e classes",
+   "item": "1, 2, Tabela 1",
+   "texto": "Dimensões essenciais, acabamento, tolerâncias, ensaios, marcação, material e resistência mínima de derivações forjadas a 90° integralmente reforçadas, soldadas com penetração total numa abertura do tubo principal, formando ligação totalmente reforçada pelo código de tubulação. Pressão admissível = a do tubo reto sem costura de material equivalente com a parede da Tabela 1; sobre-espessura de corrosão e variação de tensão com a temperatura valem igualmente para tubo e conexão. Usar tubo mais fino ou mais grosso que a Tabela 1 é desvio da norma (por acordo).",
+   "valores": [
+    {"parametro": "Classe Standard (topo) — derivação / parede de cálculo", "valor": "NPS 1/8 a 24 / Standard", "item": "Tabela 1", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Classe Extra Strong (topo)", "valor": "NPS 1/8 a 24 / Extra Strong", "item": "Tabela 1", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Classe Schedule 160 (topo)", "valor": "NPS 1/2 a 6 / Schedule 160", "item": "Tabela 1", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Classe 3000 (roscada e encaixe)", "valor": "NPS 1/8 a 4 / Extra Strong", "item": "Tabela 1", "cota": "esquemas/derivacao-integral-olet.svg#A-roscada"},
+    {"parametro": "Classe 6000 (roscada e encaixe)", "valor": "NPS 1/2 a 2 / Schedule 160", "item": "Tabela 1", "cota": "esquemas/derivacao-integral-olet.svg#A-roscada"}
+   ],
+   "figuras": ["esquemas/derivacao-integral-olet.svg"]
+  },
+  {
+   "titulo": "Tamanho, consolidação e marcação",
+   "item": "3, 4, 5, Figura 1",
+   "texto": "Derivação do mesmo tamanho do tubo principal (size on size) só a partir de NPS 1/2. O fabricante pode fazer um mesmo olet servir a uma faixa de diâmetros de tubo principal (consolidação), desde que a folga entre o raio do tubo e o raio de contorno da conexão, na virilha ou na saia, fique no limite. Marcação permanente (alto-relevo, punção, eletrogravação ou vibro): fabricante, material com corrida, classe (STD, XS, SCH 160, 3000/6000 ou 3M/6M), tamanho (tubo principal ou faixa × derivação) e SP 97; sem espaço, omitir na ordem inversa. Material: forjado, barra ou tubo sem costura com os requisitos da forma forjada da Tabela 1 da B16.34.",
+   "valores": [
+    {"parametro": "Folga de consolidação (contorno × raio do tubo)", "valor": "≤ 1/16 in (1,6 mm)", "item": "3.3, Figura 1", "cota": "esquemas/derivacao-integral-olet.svg#folga-consolidacao"},
+    {"parametro": "Derivação do mesmo tamanho do tubo principal", "valor": "só NPS 1/2 e maiores", "item": "3.1", "cota": "esquemas/derivacao-integral-olet.svg#A"}
+   ]
+  },
+  {
+   "titulo": "Projeto e dimensões",
+   "item": "6, Tabelas 2 a 4 e A2 a A4",
+   "texto": "A conexão mais o metal da solda contêm todo o reforço exigido pelo código, sem sela ou chapa de reforço; adequação por cálculo de código ou ensaio de prova (Anexo B). Contorno ajustado à abertura; diâmetro da abertura no tubo pela especificação do fabricante. Ponta de topo pela B16.25; rosca NPT pela B1.20.1, com parede na raiz da rosca (no plano de aperto manual) ≥ parede nominal do schedule da classe; encaixe com profundidade, parede e diâmetro da B16.11. Altura A (face à virilha) e profundidade mínima B do encaixe nas tabelas (leitura do PDF ruim — conferir as tabelas na norma).",
+   "valores": [
+    {"parametro": "Ângulo do chanfro de solda no contorno (seção longitudinal)", "valor": "≥ 35°", "item": "6.5", "cota": "esquemas/derivacao-integral-olet.svg#chanfro"},
+    {"parametro": "Parede na raiz da rosca (plano de aperto manual)", "valor": "≥ parede nominal do schedule da classe (Tabela 1)", "item": "6.3.1", "cota": "esquemas/derivacao-integral-olet.svg#parede-rosca"},
+    {"parametro": "Tolerância da altura A — derivação NPS 1/8 a 3/4", "valor": "± 0.03 in (± 0,8 mm)", "item": "Tabelas 2, 3, A2, A3", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Tolerância da altura A — NPS 1 a 4", "valor": "± 0.06 in (± 1,6 mm)", "item": "Tabelas 2, 3, A2, A3", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Tolerância da altura A — NPS 5 a 12 (topo)", "valor": "± 0.12 in (± 3,2 mm)", "item": "Tabelas 2 e A2", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Tolerância da altura A — NPS 14 a 24 (topo)", "valor": "± 0.19 in (± 4,8 mm)", "item": "Tabelas 2 e A2", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Profundidade mínima do encaixe B", "valor": "conforme ASME B16.11", "item": "Tabelas 4 e A4, nota (a)", "cota": "esquemas/derivacao-integral-olet.svg#B"}
+   ]
+  },
+  {
+   "titulo": "Ensaios",
+   "item": "7, Anexo B",
+   "texto": "Ensaio hidrostático de produção não é exigido, mas a conexão deve resistir à pressão de ensaio do tubo equivalente da Tabela 1. Ensaio de prova (opcional): conexão representativa soldada ao tubo principal, com abertura ≥ diâmetro interno do ramal e tubos de material e parede da Tabela 1; pressão hidrostática até pelo menos a pressão de prova calculada (com S = resistência real do tubo principal, t = parede nominal e D = Ø externo) — ou 105 % dela sem ruptura. Um protótipo qualifica conexões de 1/2 a 2 vezes o tamanho; as reduções qualificam tubos principais maiores e ramais de 1/2 a 2 vezes com razão tubo/ramal ≥ a do ensaio; t/D do ramal de 1/2 a 3 vezes. Ensaios anteriores equivalentes e documentados valem.",
+   "valores": [
+    {"parametro": "Comprimento do tubo principal de cada lado da derivação (ensaio de prova)", "valor": "≥ 2 × Ø externo do tubo (ou o suficiente para a solda não influir)", "item": "B2.3", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Extensão do ramal no ensaio de prova", "valor": "≥ 2 × seu diâmetro", "item": "B2.3", "cota": "esquemas/derivacao-integral-olet.svg#A"},
+    {"parametro": "Pressão de prova alternativa", "valor": "105 % da pressão calculada, sem ruptura", "item": "B2.4"}
+   ]
+  }
+ ]
+}
