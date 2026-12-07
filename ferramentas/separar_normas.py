@@ -15,6 +15,8 @@ import json
 import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import registro  # noqa: E402  normas.json + normas_local.json
 
 DOCS = "conteudo/docs"
 FICHAS = "conteudo/fichas"
@@ -43,7 +45,7 @@ def ler(p):
 
 
 def main(gravar):
-    normas = ler("conteudo/normas.json")
+    normas = registro.carregar_normas()
     info = ler("conteudo/normas_info.json") if os.path.exists("conteudo/normas_info.json") else {}
     # escopo transcrito à mão (ferramentas não acham: NR sem item "Objetivo"…) — só vale onde normas_info não tem escopo
     for arq in ("conteudo/escopo_manual.json", "conteudo/escopo_manual_agente.json"):

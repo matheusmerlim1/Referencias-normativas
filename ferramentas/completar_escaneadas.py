@@ -12,6 +12,8 @@ import json
 import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import registro  # noqa: E402  normas.json + normas_local.json
 
 import pymupdf
 from PIL import Image
@@ -44,7 +46,7 @@ if sys.argv[1] == "--limpar":  # tira das fichas-fonte as páginas inteiras acre
     print(f"{n} páginas inteiras excluídas" + ("" if gravar else " (simulação)"))
     sys.exit()
 lista = json.load(open(sys.argv[1], encoding="utf-8"))["faltando"]
-normas = {n["id"]: n for n in json.load(open("conteudo/normas.json", encoding="utf-8"))}
+normas = {n["id"]: n for n in registro.carregar_normas()}
 TEM = "conteudo/docs/recortes-normas-tematicas.json"  # norma sem ficha-fonte (ex. ASME II-D, só transcrita nas temáticas)
 
 

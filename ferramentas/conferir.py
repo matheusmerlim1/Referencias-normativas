@@ -3,7 +3,8 @@ Uso: python -P ferramentas/conferir.py <id-da-ficha> <id-da-norma>
 Itens listados = conferir à mão (em geral valores de figura/fórmula, que não estão no texto do PDF)."""
 import json,re,sys,pymupdf
 ficha,normaid=sys.argv[1],sys.argv[2]
-N={n['id']:n for n in json.load(open('conteudo/normas.json',encoding='utf-8'))}
+import os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import registro
+N={n['id']:n for n in registro.carregar_normas()}
 d=json.load(open(f'conteudo/fichas/{ficha}.json',encoding='utf-8'))
 pdf=pymupdf.open(stream=open(N[normaid]['arquivo'],'rb').read(),filetype='pdf')
 txt=lambda p: pdf[p-1].get_text() if 1<=p<=len(pdf) else ''

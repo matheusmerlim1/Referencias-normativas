@@ -27,6 +27,8 @@ import pymupdf
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from recursos import procs  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import registro  # noqa: E402  normas.json + normas_local.json
 
 pymupdf.TOOLS.mupdf_display_errors(False)
 
@@ -629,7 +631,7 @@ def orgao(n):
 
 
 def main():
-    normas = json.load(open(os.path.join(RAIZ, "conteudo", "normas.json"), encoding="utf-8"))
+    normas = registro.carregar_normas()
     origem = json.load(open(os.path.join(RAIZ, "referencias", "ocr", "_origem.json"), encoding="utf-8"))
     ocr_de = {a.replace("\\", "/"): o for o, a in origem.items()}
     so = sys.argv[1:]

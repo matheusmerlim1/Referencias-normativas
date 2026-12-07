@@ -88,8 +88,16 @@ FICHAS = [
 
 # fichas de outros órgãos em arquivos de configuração próprios (ferramentas/docs_*.py, mesmo formato de FICHAS)
 import importlib
+import importlib.util
 for _cfg in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "docs_*.py"))):
     FICHAS += importlib.import_module(os.path.splitext(os.path.basename(_cfg))[0]).FICHAS
+# fichas LOCAIS (specs de cliente; ferramentas/local/ fora do git): normas vão para conteudo/normas_local.json, nunca normas.json
+import registro
+for _cfg in sorted(glob.glob(os.path.join(registro.PASTA_DOCS_LOCAL, "docs_*.py"))):
+    _spec = importlib.util.spec_from_file_location("local_" + os.path.splitext(os.path.basename(_cfg))[0], _cfg)
+    _mod = importlib.util.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    FICHAS += [dict(_f, local=True) for _f in _mod.FICHAS]
 
 
 def docs_secao_v():
@@ -257,15 +265,7 @@ def gravar_ficha(f, reqs, figs, normas):
          "relacionadas": ant.get("relacionadas", []), "figuras": figs, "requisitos": reqs,
          "notas": ant.get("notas") or [{"tipo": "info", "texto": "Tabelas e figuras recortadas da norma em IMAGEM (sem transcrição), com item e página. O texto anexado serve só para a busca."}]}
     open(arq, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
-    p = "conteudo/normas.json"
-    nn = json.load(open(p, encoding="utf-8"))
-    ids = {x["id"]: x for x in nn}
-    for x in normas:
-        if x["id"] in ids:
-            ids[x["id"]].update({k: v for k, v in x.items() if k != "id" and not ids[x["id"]].get(k)})
-        else:
-            nn.append(x)
-    json.dump(nn, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    registro.gravar_normas(normas, local=bool(f.get("local")))
     print("gravado", arq, len(reqs), "req.,", len(figs), "figuras")
 
 

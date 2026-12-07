@@ -57,6 +57,7 @@ conteudo/completar/*.json  listas de auditoria aplicadas por completar_escaneada
 dados/textos/, dados/busca/  texto completo por norma e índice de busca (LOCAL; extrair_textos.py / indexar_textos.py)
 HISTORICO.md               diário detalhado de tudo que foi feito (08–30/out/2026)
 conteudo/normas.json       registro das normas usadas nas fichas (id, título, edição, órgão, escopo, caminho do PDF)
+conteudo/normas_local.json  registro LOCAL (.gitignore) das specs de cliente — ferramentas/registro.py junta os dois
 conteudo/fichas/*.json     fichas TEMÁTICAS (uma por tema, curadas à mão) + fichas de NORMA norma-<id>.json ("tipo": "norma", GERADAS — não editar à mão)
 conteudo/docs/*.json       fonte das fichas de norma: recortes por documento (gerar_docs.py / gerar_asme_ii.py) — o build NÃO lê
 conteudo/normas_info.json  GERADO por ferramentas/info_normas.py — escopo, páginas, definições, referências normativas de cada norma
@@ -354,8 +355,12 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    completar/acervo_b_escaneadas.json (105 págs.; tabelas da Z1.4 de lado, sem girar). referencias/ocr/MSS-SP-71.pdf é na verdade
    projeto ABNT de válvula de retenção (não importado). FALTA: resumos do bloco B.
    BLOCO C = SPECS DE CLIENTE (Petrobras I-ET/ET/diretrizes, SBM, Gran andaimes, MODEC, Equinor; ~398 arquivos): usuário autorizou (07/dez)
-   SÓ CAMADA LOCAL — nada no repo público (nem título em normas.json, nem resumo/SVG) → precisa registro local gitignored que o build
-   só põe em dados_local.js + verificar_autossuficiente --publico bloqueando vazamento. Livros/catálogos de fabricante: sem decisão.
+   SÓ CAMADA LOCAL — nada no repo público (nem título em normas.json, nem resumo). MECANISMO PRONTO (07/dez): fichas-fonte em
+   ferramentas/local/docs_*.py (gerar_docs as acha e grava as normas em conteudo/normas_local.json), resumos em conteudo/resumos_local/
+   (só podem usar SVG genérico nosso; nada de nome/código de cliente em esquemas/), tudo no .gitignore; ferramentas/registro.py
+   (carregar_normas = público + local) usado por build/separar_normas/info_normas/extrair_textos/completar_escaneadas/conferir;
+   build tira normas/resumos/catálogo locais do dados.js; verificar --publico acusa id/PDF local em arquivo versionável.
+   ATENÇÃO: conteudo/catalogo.json (público, já versionado) ainda lista título/caminho das specs de cliente. Livros/catálogos: sem decisão.
    (antigo) >>> RETOMAR: triagem do RESTO do acervo T: (catálogo ainda lista 1370 não importados, mas muitos são cópias/edições
    superadas/equivalentes já cobertas: Petrobras 230, ASTM 200 = SA/cópias, SSPC 65, ASME 58 = EXCLUIDOS). Novos de fato:
    ABNT ~171 (conferir contra bloco A), specs de cliente SBM 66/Gran 65/MODEC 59/Equinor 32, CNEM 23, OHSAS 14, AISC 10,

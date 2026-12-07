@@ -30,12 +30,16 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import registro  # noqa: E402  normas.json (público) + normas_local.json (local, specs de cliente)
+
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CONTEUDO = RAIZ / "conteudo"
 FIGURAS = RAIZ / "assets" / "figuras"
 SAIDA = RAIZ / "dados" / "dados.js"              # camada pública (versionada)
 SAIDA_LOCAL = RAIZ / "dados" / "dados_local.js"  # build completo (camada local, .gitignore)
 RESUMOS = CONTEUDO / "resumos"
+RESUMOS_LOCAL = CONTEUDO / "resumos_local"  # resumos de normas LOCAIS (specs de cliente; .gitignore)
 PREFIXO_PROPRIO = "esquemas/"  # desenhos próprios: as únicas imagens da camada pública
 RX_COTA = re.compile(r"^(esquemas/[^#]+\.svg)#([A-Za-z0-9_.\-]+)$")
 
@@ -355,7 +359,8 @@ def gravar(caminho, dados):
 
 
 def main():
-    normas = ler(CONTEUDO / "normas.json")
+    normas = registro.carregar_normas()
+    ids_locais = {n["id"] for n in normas if n.get("local")}
     sinonimos = ler(CONTEUDO / "sinonimos.json")
     arquivos = sorted((CONTEUDO / "fichas").glob("*.json"))
     fichas = []
@@ -366,14 +371,29 @@ def main():
             print(f"ERRO: JSON inválido em {a.name}: {e}")
             sys.exit(1)
     resumos = []
-    if RESUMOS.is_dir():
-        for a in sorted(RESUMOS.glob("*.json")):
+    resumos_locais = set()  # nomes de arquivo vindos de conteudo/resumos_local/
+    for pasta in (RESUMOS, RESUMOS_LOCAL):
+        if not pasta.is_dir():
+            continue
+        for a in sorted(pasta.glob("*.json")):
             try:
                 resumos.append((a.name, ler(a)))
             except json.JSONDecodeError as e:
-                print(f"ERRO: JSON inválido em resumos/{a.name}: {e}")
+                print(f"ERRO: JSON inválido em {pasta.name}/{a.name}: {e}")
                 sys.exit(1)
+            if pasta == RESUMOS_LOCAL:
+                resumos_locais.add(a.name)
     erros = validar(normas, fichas) + validar_resumos(normas, resumos)
+    # camada local não pode vazar: resumo público / ficha temática não cita norma local; resumo local só em resumos_local/
+    for nome, r in resumos:
+        if (r.get("id") in ids_locais) != (nome in resumos_locais):
+            erros.append(f"resumo {nome}: norma {'LOCAL' if r.get('id') in ids_locais else 'pública'} tem de ficar em "
+                         f"conteudo/{'resumos_local' if r.get('id') in ids_locais else 'resumos'}/")
+    for f in fichas:
+        if f.get("tipo") != "norma":
+            cit = {r.get("norma") for r in f.get("requisitos", [])} | {x.get("norma") for x in f.get("figuras", [])}                 | {t.get("norma") for t in f.get("tabelas", [])}
+            for nid in sorted(cit & ids_locais):
+                erros.append(f"{f['id']}: ficha temática (pública) cita norma LOCAL {nid} (spec de cliente)")
     erros_tab, avisos_tab, refs_tab = cotas_de_tabelas(fichas)
     erros_cota, svgs = svgs_das_cotas(cotas_citadas(fichas, resumos) + refs_tab)
     erros += erros_tab + erros_cota + svgs_invalidos()
@@ -389,6 +409,8 @@ def main():
             print("  -", e)
         sys.exit(1)
     lista_resumos = [r for _, r in resumos]
+    resumos_pub = [r for nome, r in resumos if nome not in resumos_locais]
+    arq_locais = {n.get("arquivo", "").replace("\\", "/").lower() for n in normas if n.get("local")}
     docs = documentos()
 
     # ---- camada LOCAL (tudo, como antes): dados/dados_local.js
@@ -404,14 +426,19 @@ def main():
     tematicas = [ficha_publica(f, omitidas) for f in fichas if f.get("tipo") != "norma"]
     publico = {
         "publico": True,
-        "normas": [{k: n[k] for k in ("id", "titulo", "edicao", "orgao", "escopo") if n.get(k)} for n in normas],
+        "normas": [{k: n[k] for k in ("id", "titulo", "edicao", "orgao", "escopo") if n.get(k)} for n in normas if not n.get("local")],
         "fichas": tematicas, "sinonimos": sinonimos,
-        "documentos": [d for d in docs if d["origem"] != "referencias"],  # só o catálogo do acervo
-        "resumos": lista_resumos, "svgs": svgs, "ocr_origem": {},
+        # só o catálogo do acervo, sem os documentos importados como norma LOCAL (specs de cliente)
+        "documentos": [d for d in docs if d["origem"] != "referencias" and d["arquivo"].replace("\\", "/").lower() not in arq_locais],
+        "resumos": resumos_pub, "svgs": svgs, "ocr_origem": {},
     }
     gravar(SAIDA, publico)
     texto_pub = SAIDA.read_text(encoding="utf-8")
     vaza = sorted(set(re.findall(r'"((?:docs|tem|asme-ii)/[^"]+\.(?:png|jpe?g|gif|webp)|[^"/]+\.png)"', texto_pub)))
+    vaza_local = sorted(i for i in ids_locais if f'"{i}"' in texto_pub)
+    if vaza_local:
+        print(f"ERRO: dados.js público cita {len(vaza_local)} norma(s) LOCAL(is) (spec de cliente), ex.: {vaza_local[:5]}")
+        sys.exit(1)
     if vaza:
         print(f"ERRO: dados.js público ainda cita {len(vaza)} imagem(ns) da camada local, ex.: {vaza[:5]}")
         sys.exit(1)
@@ -419,10 +446,10 @@ def main():
     n_req = sum(len(f["requisitos"]) for f in fichas)
     n_norma = sum(f.get("tipo") == "norma" for f in fichas)
     tam = lambda p: f"{p.stat().st_size / 1e6:.1f} MB"
-    print(f"OK: {len(fichas)} fichas ({len(fichas) - n_norma} temáticas, {n_norma} de norma), {n_req} requisitos, {len(normas)} normas, "
+    print(f"OK: {len(fichas)} fichas ({len(fichas) - n_norma} temáticas, {n_norma} de norma), {n_req} requisitos, {len(normas)} normas ({len(ids_locais)} locais), "
           f"{len(docs)} documentos, {len(lista_resumos)} resumos, {len(svgs)} SVG de cota -> "
           f"{SAIDA_LOCAL.relative_to(RAIZ)} ({tam(SAIDA_LOCAL)})")
-    print(f"OK: camada pública: {len(tematicas)} fichas temáticas, {len(lista_resumos)} resumos, "
+    print(f"OK: camada pública: {len(tematicas)} fichas temáticas, {len(resumos_pub)} resumos, "
           f"{len(publico['documentos'])} documentos -> {SAIDA.relative_to(RAIZ)} ({tam(SAIDA)})")
     if omitidas:
         print(f"  AVISO: {sum(omitidas.values())} figura(s) de norma OMITIDAS na versão pública, em {len(omitidas)} ficha(s) temática(s) "

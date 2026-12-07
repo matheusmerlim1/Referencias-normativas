@@ -12,7 +12,9 @@ Modo --publico (antes de cada commit no repositório público; ver "REPOSITÓRIO
   - imagem/PDF fora de assets/figuras/esquemas/ (exceto as próprias em PROPRIAS) e SVG com imagem embutida (<image>);
   - JSON com texto copiado: "Texto (para busca…"/"Texto extraído…", ou trecho > 400 caracteres em inglês (heurística —
     conferir à mão se é texto nosso);
-  e confere que dados/dados.js (público) não cita imagens da camada local nem traz fichas de norma.
+  e confere que dados/dados.js (público) não cita imagens da camada local nem traz fichas de norma;
+  - camada LOCAL de specs de cliente (conteudo/normas_local.json, ferramentas/local/, conteudo/resumos_local/): essas
+    pastas/arquivos estão no .gitignore e nenhum arquivo versionável cita id ou caminho de PDF de norma local.
   Sai com código 1 se achar algo.
 """
 import fnmatch
@@ -91,7 +93,14 @@ def verificar_publico():
     if not regras:
         print("ERRO: .gitignore não existe — tudo seria versionado.")
         return 1
-    imagens, svg_raster, copias, longos, ilegiveis = [], [], [], [], []
+    imagens, svg_raster, copias, longos, ilegiveis, vaza_local = [], [], [], [], [], []
+    # camada LOCAL (specs de cliente): registro, módulos e resumos fora do git; ids e PDFs não podem aparecer no que é versionado
+    for rel, eh_dir in (("conteudo/normas_local.json", False), ("ferramentas/local", True), ("conteudo/resumos_local", True)):
+        if not ignorado(rel, eh_dir, regras):
+            vaza_local.append(f"{rel} não está no .gitignore")
+    locais = json.load(open("conteudo/normas_local.json", encoding="utf-8")) if os.path.exists("conteudo/normas_local.json") else []
+    termos = {n["id"] for n in locais} | {n["arquivo"].replace("\\", "/").rsplit("/", 1)[-1] for n in locais if n.get("arquivo")}
+    rx_local = re.compile("|".join(r"(?<![\w.-])" + re.escape(t) + r"(?![\w-])" for t in sorted(termos, key=len, reverse=True))) if termos else None
     n_arq = 0
     for raiz, dirs, arqs in os.walk("."):
         rel_raiz = os.path.relpath(raiz, ".").replace("\\", "/")
@@ -103,6 +112,10 @@ def verificar_publico():
                 continue
             n_arq += 1
             ext = os.path.splitext(a)[1].lower()
+            if rx_local and ext in (".json", ".js", ".py", ".md", ".svg", ".html", ".css", ".txt"):
+                m = rx_local.search(open(rel, encoding="utf-8", errors="replace").read())
+                if m:
+                    vaza_local.append(f"{rel} cita norma LOCAL (spec de cliente): {m.group(0)}")
             if ext in EXT_IMG and rel not in PROPRIAS and not rel.startswith("assets/figuras/esquemas/"):
                 imagens.append(rel)
             elif ext == ".svg":
@@ -155,7 +168,8 @@ def verificar_publico():
     bloco("Trechos > 400 caracteres em inglês (conferir se é texto nosso)", longos)
     bloco("JSON ilegível", ilegiveis)
     bloco("dados/dados.js (público)", pub)
-    total = len(imagens) + len(svg_raster) + len(copias) + len(longos) + len(ilegiveis) + len(pub)
+    bloco("Camada LOCAL (specs de cliente) vazando para o que é versionado", vaza_local)
+    total = len(imagens) + len(svg_raster) + len(copias) + len(longos) + len(ilegiveis) + len(pub) + len(vaza_local)
     print(f"\n{total} pendência(s) —", "OK para versionar" if not total else "NÃO publicar ainda (corrigir ou mover para a camada local)")
     return 1 if total else 0
 

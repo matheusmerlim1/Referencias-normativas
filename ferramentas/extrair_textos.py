@@ -25,6 +25,8 @@ import json
 import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import registro  # noqa: E402  normas.json + normas_local.json
 
 import pymupdf
 
@@ -230,7 +232,7 @@ def limpa(pags):
 
 
 def main(sel):
-    normas = json.load(open("conteudo/normas.json", encoding="utf-8"))
+    normas = registro.carregar_normas()
     origem = json.load(open("referencias/ocr/_origem.json", encoding="utf-8")) if os.path.exists("referencias/ocr/_origem.json") else {}
     ft = "conteudo/completar/texto_fonte.json"  # {id: PDF} fonte do texto que vence a de normas.json (OCR melhor, cópia nativa em T:)
     fonte_txt = json.load(open(ft, encoding="utf-8")) if os.path.exists(ft) else {}
