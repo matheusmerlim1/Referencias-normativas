@@ -247,7 +247,12 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    t, largura, abaulamento, planicidade), asme-ii-chapa-cladeada (3), asme-ii-forjado (28; secao, t), asme-ii-estrutural-produtos
    (SA-6/572/283, AISI S100 #t-frio, AWS D1.1), asme-ii-tracao-espessura-z (SA-770), vaso-conformacao-frio (UCS-79); UT de chapa →
    asme-ii-chapa-ultrassom (+cota-t), SA-388/745 → end-ultrassom, SA-275 → end-superficie-pt-mt-acfm.
-   Próximo: seguir trocando genéricos (tubo-diametros-parede 93, asme-ii-arame-diametro 68, asme-ii-fundido 32 — por tipo de produto/ensaio).
+   LOTE 10 (07/dez): tubulacao-processo-tubo-diametros-parede (140 resumos, 227 cotas) → 8 específicos: tubo-pipe-nps-schedule (64),
+   tubo-caldeira-trocador (37), tubo-nao-ferroso (15), tubo-grande-diametro-soldado (8), tubo-mecanico, tubo-cerca-poste,
+   tubo-pequeno-diametro-sanitario, tubo-centrifugado (cotas t-min, t-media, ovalizacao, retilineidade, bisel, sobremetal…).
+   O genérico fica só na temática tubulacao-processo. Bloco B do acervo (ABS MVR, CNEN, MSS, ISA, OHSAS, AWS, IMCA…) e bloco C
+   (specs de cliente, só local) estão com OUTRA sessão (projeto-uva-ef, 07/dez) — não mexer em docs_acervo_b.py/conteudo/docs/acervo-b-*.
+   Próximo: seguir trocando genéricos (asme-ii-arame-diametro 97, ensaio-tracao-corpo-prova 95, asme-ii-chapa-folha-tira 72, asme-ii-fundido 60).
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
