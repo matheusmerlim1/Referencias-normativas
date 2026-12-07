@@ -348,7 +348,15 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    T8a FEITO (40, 670 valores, 240 com cota, +7 SVG).
    T8b FEITO (40, 651 valores, 412 com cota, +26 SVG).
    T8c FEITO (40, 474 valores, 204 com cota, +22 SVG) → ASTM COMPLETA 657/657 (04–05/dez). 2147 resumos, 833 SVG.
-   >>> RETOMAR: triagem do RESTO do acervo T: (catálogo ainda lista 1370 não importados, mas muitos são cópias/edições
+   ACERVO T: BLOCO B IMPORTADO (07/dez): 41 normas em ferramentas/docs_acervo_b.py (7 fichas-fonte: ABS MVR 2022 partes 1/3/5AB/5C1/5C2/5D/6/7,
+   AISC 360-22, IMCA LR 006, HLEF, WSTDA RS-1, AWS A3.0/A4.2, ABENDI NA-001, LR MQPS, ASQ Z1.4, MSS SP-55/95/97, JIS B2220, BS 1873,
+   ISA 5.1/75.11/75.17, ARI 560, NFPA 15, OHSAS 18001/18002, SA 8000, ANP NT 10/2023, IEEE C2, SI 9ª ed., CNEN 8); 12 com OCR;
+   completar/acervo_b_escaneadas.json (105 págs.; tabelas da Z1.4 de lado, sem girar). referencias/ocr/MSS-SP-71.pdf é na verdade
+   projeto ABNT de válvula de retenção (não importado). FALTA: resumos do bloco B.
+   BLOCO C = SPECS DE CLIENTE (Petrobras I-ET/ET/diretrizes, SBM, Gran andaimes, MODEC, Equinor; ~398 arquivos): usuário autorizou (07/dez)
+   SÓ CAMADA LOCAL — nada no repo público (nem título em normas.json, nem resumo/SVG) → precisa registro local gitignored que o build
+   só põe em dados_local.js + verificar_autossuficiente --publico bloqueando vazamento. Livros/catálogos de fabricante: sem decisão.
+   (antigo) >>> RETOMAR: triagem do RESTO do acervo T: (catálogo ainda lista 1370 não importados, mas muitos são cópias/edições
    superadas/equivalentes já cobertas: Petrobras 230, ASTM 200 = SA/cópias, SSPC 65, ASME 58 = EXCLUIDOS). Novos de fato:
    ABNT ~171 (conferir contra bloco A), specs de cliente SBM 66/Gran 65/MODEC 59/Equinor 32, CNEM 23, OHSAS 14, AISC 10,
    ISO 12, ABS 11, API 10, livros 58, catálogos de fabricante. Mesmo pipeline

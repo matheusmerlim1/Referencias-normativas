@@ -1,0 +1,187 @@
+"""Fichas-fonte do bloco "acervo B" do acervo T:\ENG\Literature (somente leitura): ABS Marine Vessel Rules 2022 (demais partes),
+AISC 360-22, AWS, ABENDI, CNEN, ISA, MSS, JIS, BS, NFPA, IEEE, IMCA, OHSAS, SA 8000, WSTDA e outros que ainda não estavam em
+conteudo/normas.json — lido por ferramentas/gerar_docs.py. Mesmo formato de FICHAS em gerar_docs.py.
+
+Uma entrada por código, na edição mais nova do acervo. Títulos/edições lidos na 1ª/2ª página (não do catálogo).
+Escaneados (sem texto ou só marca d'água IHS/licença) usam a cópia OCR em referencias/ocr/<ID>.pdf (Tesseract, mesmas páginas;
+mapa em referencias/ocr/_origem.json). ARI 560 só existe como .TIF multipágina: convertido para PDF e passado no OCR.
+Descartes em EXCLUIDOS.
+"""
+import unicodedata
+
+OCR = "referencias/ocr"
+ABS = "T:/ENG/Literature/03 - Standards/MARINE VESSELS RULES ABS-jan-2022-full-set"
+N = "T:/ENG/Literature/00 - Miscellaneous/1 - NORMAS"
+
+
+def doc(id_, arq, titulo, edicao, escopo="", orgao="ABS"):
+    return {"id": id_, "arq": arq, "titulo": titulo, "edicao": edicao, "escopo": escopo, "orgao": orgao}
+
+
+EXCLUIDOS = {
+    "ABENDI DC 001": "1 página: só avisa que foi substituído pela NA-001",
+    "ABENDI DC 007": "documento complementar administrativo (pontuação para recertificação nível 3), sem conteúdo técnico",
+    "ABENDI DC 013": "documento complementar administrativo (pontuação para renovação nível 2), sem conteúdo técnico",
+    "ABENDI DC 016": "2 págs. administrativas (requisitos de treinamento), sem conteúdo técnico",
+    "ABENDI PR 22": "procedimento administrativo + formulário (reconhecimento de outros sistemas)",
+    "ABENDI NA-001 rev 9 (2008)": "edição superada (rev. 14, out/2013, incluída)",
+    "ABENDI NA-001 rev 11 (2011)": "edição superada (rev. 14, out/2013, incluída)",
+    "ABENDI NA-001 rev 13 (2012)": "edição superada (rev. 14, out/2013, incluída)",
+    "ABNT NBR 13133-94": "já temos NBR-13133 (1994)",
+    "ABNT NBR ISO 14004-96": "já temos NBR-ISO-14004 (1996)",
+    "ABS MVR Part 2 (jan/2022)": "Rules for Materials and Welding: já temos ABS-MW-2-2023 (jul/2023, mais nova)",
+    "ABS MVR Part 4 (jan/2022)": "já temos ABS-MVR-4-2022 (jul/2022, mais nova)",
+    "ABS MVR Notices and General Information": "só avisos, lista de edições e resumo de mudanças (sem requisito técnico)",
+    "ANSI/ARI Std 560 (pasta Ansi-Asme)": "cópia do mesmo TIF (versão girada)",
+    "AISC 360-16": "edição superada (360-22 incluída); 2 cópias no acervo",
+    "ANSI/AISC 360-10": "edição superada (360-22 incluída)",
+    "AWS A5.1": "ANSI/AWS A5.1-91: já temos ASME-SFA-5.1 (BPVC II-C 2007, mesma especificação, mais nova)",
+    "AWS A5.5": "ANSI/AWS A5.5-96: já temos ASME-SFA-5.5 (BPVC II-C 2007, mesma especificação, mais nova)",
+    "AWS A5.17": "ANSI/AWS A5.17/A5.17M-97: já temos ASME-SFA-5.17 (BPVC II-C 2007, mesma especificação, mais nova)",
+    "DIN 125": "o arquivo é a DIN EN ISO 7090:2000 (substitui a DIN 125-1/-2): já temos ISO-7090 (2000)",
+    "DIN 3015": "catálogo de fabricante (STAUFF), não é a norma",
+    "DIN 7168": "transcrição de 2 págs. de site (iron-foundry.com), não é a norma",
+    "DIN 25201": "página de site de fornecedor (arruelas), não é a norma; já temos DIN-25201-2",
+    "DNVGL-RP-N (série)": "é a DNVGL-RP-N103 jul/2017, que já temos (DNV-RP-N103)",
+    "IMCA guidance register january2025": "lista de publicações IMCA, não é norma",
+    "IMCA safe lifting operations (SEL 019/M 187, 2007)": "edição superada pela IMCA LR 006 Rev. 2.1 (jun/2023), incluída",
+    "IMCA Lifting rigging on 'Frog' personnel transfer capsule": "Safety Flash de 2 págs. (relato de incidente)",
+    "ISA 75.23": "é a ISA-RP75.23-1995, que já temos (ISA-RP75.23)",
+    "Glossário JIS": "glossário de 9 págs., não é norma",
+    "MSS SP-70": "arquivo .doc (sem PDF)",
+    "MSS SP-72": "arquivo .doc (sem PDF)",
+    "MSS SP-82": "arquivo .doc (sem PDF)",
+    "MSS SP-85": "arquivo .doc (sem PDF)",
+    "OHSAS 18001-1999": "edição superada (OHSAS 18001:2007 traduzida, em PDF, incluída)",
+    "OHSAS 18001 (curso básico/apostila 2007)": "material de curso, não é a norma",
+    "OHSAS 18001-2007 (.doc em português)": "arquivo .doc; usada a cópia PDF traduzida (50 págs.)",
+    "SA 8000-97": "edição superada (SA8000:2014 incluída)",
+    "SA 8000-2001 (.TIF)": "edição superada (SA8000:2014 incluída)",
+    "SA 8000-2008": "edição superada (SA8000:2014 incluída)",
+    "SA 8000 (.docx, 2 cópias)": "arquivo .docx (sem PDF)",
+    "Guia SA 8000 (.doc) / Documento Guia 2004 (PDF EN e PT, .doc)": "documento-guia da edição 2001/2004, não é a norma",
+}
+
+
+FICHAS = [
+    {"id": "acervo-b-abs-mvr-classificacao-casco", "titulo": "ABS Marine Vessel Rules 2022 — classificação, casco, CSR e vistorias (Partes 1, 3, 5A/5B e 7)",
+     "categoria": "Outros", "agrupar": "documento",
+     "resumo": "Tabelas e figuras das ABS Rules for Building and Classing Marine Vessels (jan/2022): Parte 1 (condições de classificação), "
+               "Parte 3 (construção do casco e equipamentos), Partes 5A/5B (Common Structural Rules de graneleiros e petroleiros) e "
+               "Parte 7 (vistorias após a construção).",
+     "docs": [
+         doc("ABS-MVR-1-2022", f"{ABS}/Part_1_Ships_Jan22.pdf",
+             "ABS Rules for Conditions of Classification — Part 1 (Marine Vessel Rules)", "jan/2022"),
+         doc("ABS-MVR-3-2022", f"{ABS}/MVR_Part_3_Jan22.pdf",
+             "ABS Rules for Building and Classing Marine Vessels — Part 3: Hull Construction and Equipment", "jan/2022"),
+         doc("ABS-MVR-5AB-2022", f"{ABS}/MVR_Part_5A&5B_Jan22.pdf",
+             "ABS Rules for Building and Classing Marine Vessels — Parts 5A and 5B: Specific Vessel Types — Common Structural Rules for Bulk Carriers and Oil Tankers", "jan/2022"),
+         doc("ABS-MVR-7-2022", f"{ABS}/Part_7_Jan22.pdf",
+             "ABS Rules for Survey After Construction — Part 7 (Marine Vessel Rules)", "jan/2022"),
+     ]},
+    {"id": "acervo-b-abs-mvr-tipos-sistemas", "titulo": "ABS Marine Vessel Rules 2022 — tipos específicos de navio, OSV e sistemas especiais (Partes 5C, 5D e 6)",
+     "categoria": "Outros", "agrupar": "documento",
+     "resumo": "Tabelas e figuras das ABS Rules for Building and Classing Marine Vessels (jan/2022): Parte 5C (tipos específicos de navio, "
+               "capítulos 1–6 e 7–18), Parte 5D (embarcações de apoio offshore para serviços especializados) e Parte 6 (itens e sistemas especiais).",
+     "docs": [
+         doc("ABS-MVR-5C1-2022", f"{ABS}/MVR_Part_5C1_Jan22.pdf",
+             "ABS Rules for Building and Classing Marine Vessels — Part 5C: Specific Vessel Types (Chapters 1–6)", "jan/2022"),
+         doc("ABS-MVR-5C2-2022", f"{ABS}/MVR_Part_5C2_Jan22.pdf",
+             "ABS Rules for Building and Classing Marine Vessels — Part 5C: Specific Vessel Types (Chapters 7–18)", "jan/2022"),
+         doc("ABS-MVR-5D-2022", f"{ABS}/MVR_Part_5D_Jan22.pdf",
+             "ABS Rules for Building and Classing Marine Vessels — Part 5D: Offshore Support Vessels for Specialized Services", "jan/2022"),
+         doc("ABS-MVR-6-2022", f"{ABS}/MVR_Part_6_Jan22.pdf",
+             "ABS Rules for Building and Classing Marine Vessels — Part 6: Specialized Items and Systems", "jan/2022"),
+     ]},
+    {"id": "acervo-b-estruturas-icamento", "titulo": "AISC 360-22, IMCA, HLEF e WSTDA — estruturas de aço e operações de içamento",
+     "categoria": "Içamento e movimentação de carga", "agrupar": "documento",
+     "resumo": "Tabelas e figuras recortadas das normas (4): AISC 360-22, IMCA LR 006, HLEF Guidance on Stability of Lifts, WSTDA-RS-1.",
+     "docs": [
+         doc("AISC-360-22", "T:/ENG/Literature/01 - Books/AISC 360 - Specification for  Structural Steel Buildings 22 16th_Edition.pdf",
+             "ANSI/AISC 360-22 — Specification for Structural Steel Buildings", "1º/ago/2022 (16ª ed. do Manual; substitui a 360-16)", orgao="AISC"),
+         doc("IMCA-LR-006", f"{N}/IMCA/IMCA LR 006, HSSE 019, D 060, M 187.pdf",
+             "IMCA LR 006 (HSSE 019, D 060, M 187) — Guidelines for Lifting Operations", "Rev. 2.1, jun/2023", orgao="IMCA"),
+         doc("HLEF-STABILITY-LIFTS", f"{N}/IMCA/Guidance-of-Stability.pdf",
+             "Heavy Lift Exchange Forum — Guidance on Stability of Lifts", "nov/2024", orgao="Heavy Lift Exchange Forum"),
+         doc("WSTDA-RS-1", f"{N}/WSTDA/WSTDA-RS-1-2010-pdf.pdf",
+             "WSTDA-RS-1 — Recommended Standard Specification for Synthetic Polyester Roundslings", "1994, 2001, revisada 2010", orgao="WSTDA"),
+     ]},
+    {"id": "acervo-b-solda-end-qualidade", "titulo": "AWS, ABENDI, Lloyd's Register, ASQ e MSS — soldagem, END, amostragem e qualidade de fundidos",
+     "categoria": "Soldagem", "agrupar": "documento",
+     "resumo": "Tabelas e figuras recortadas das normas (6): AWS A3.0, AWS A4.2, ABENDI NA-001, LR MQPS 0-1, ANSI/ASQC Z1.4, MSS SP-55.",
+     "docs": [
+         doc("AWS-A3.0", f"{OCR}/AWS-A3.0.pdf",
+             "AWS A3.0:2001 — Standard Welding Terms and Definitions, Including Terms for Adhesive Bonding, Brazing, Soldering, Thermal Cutting, and Thermal Spraying", "2001", orgao="AWS"),
+         doc("AWS-A4.2", f"{OCR}/AWS-A4.2.pdf",
+             "ANSI/AWS A4.2M/A4.2:1997 — Standard Procedures for Calibrating Magnetic Instruments to Measure the Delta Ferrite Content of Austenitic and Duplex Ferritic-Austenitic Stainless Steel Weld Metal", "1997", orgao="AWS"),
+         doc("ABENDI-NA-001", f"{N}/API/Abende/NA-001 - 2013.pdf",
+             "ABENDI NA-001 — Qualificação e certificação de pessoas em ensaios não destrutivos (SNQC/END)", "Revisão 14, out/2013", orgao="ABENDI"),
+         doc("LR-MQPS-0-1", f"{N}/Naval Lloyds/mqps0-1-PQR.pdf",
+             "Lloyd's Register — Materials and Qualification Procedures for Ships, Book A, Procedure 0-1: Guidelines for Welding Procedure Qualification", "Rev. 1, 2002", orgao="Lloyd's Register"),
+         doc("ANSI-ASQC-Z1.4", f"{OCR}/ANSI-ASQC-Z1.4.pdf",
+             "ANSI/ASQC Z1.4-1993 — Sampling Procedures and Tables for Inspection by Attributes", "1993", orgao="ASQ"),
+         doc("MSS-SP-55", f"{OCR}/MSS-SP-55.pdf",
+             "MSS SP-55-2006 — Quality Standard for Steel Castings for Valves, Flanges, Fittings, and Other Piping Components — Visual Method for Evaluation of Surface Irregularities", "2006", orgao="MSS"),
+     ]},
+    {"id": "acervo-b-tubulacao-valvulas-instrumentacao", "titulo": "JIS, MSS, BS, ISA, ARI e NFPA — flanges, conexões, válvulas, instrumentação, chillers e água nebulizada",
+     "categoria": "Tubulação e flanges", "agrupar": "documento",
+     "resumo": "Tabelas e figuras recortadas das normas (9): JIS B 2220, MSS SP-95, MSS SP-97, BS 1873, ISA-5.1, ISA-75.11, ISA-75.17, ANSI/ARI 560, NFPA 15.",
+     "docs": [
+         doc("JIS-B2220", f"{OCR}/JIS-B2220.pdf",
+             "JIS B 2220:2004 — Steel pipe flanges (tradução inglesa da JSA)", "2004-01-20 (1ª ed. inglesa mai/2004)", orgao="JIS"),
+         doc("MSS-SP-95", f"{N}/MSS SP/MSS SP 95-2000.pdf",
+             "MSS SP-95-2000 — Swage(d) Nipples and Bull Plugs", "2000", orgao="MSS"),
+         doc("MSS-SP-97", f"{N}/MSS SP/MSS SP 97-2001.pdf",
+             "MSS SP-97-2001 — Integrally Reinforced Forged Branch Outlet Fittings — Socket Welding, Threaded, and Buttwelding Ends", "2001", orgao="MSS"),
+         doc("BS-1873", f"{OCR}/BS-1873.pdf",
+             "BS 1873:1975 — Specification for steel globe and globe stop and check valves (flanged and butt-welding ends) for the petroleum, petrochemical and allied industries", "1975", orgao="BSI"),
+         doc("ISA-5.1", unicodedata.normalize("NFD", "T:/ENG/Literature/00 - Miscellaneous/Standards/ISA CODIFICAÇÃO 2009 (1).pdf"),  # nome do arquivo em NFD
+             "ANSI/ISA-5.1-2009 — Instrumentation Symbols and Identification", "2009 (aprovada 18/set/2009)", orgao="ISA"),
+         doc("ISA-75.11", f"{OCR}/ISA-75.11.pdf",
+             "ANSI/ISA-75.11-1985 (R1997) — Inherent Flow Characteristic and Rangeability of Control Valves", "1985, reafirmada 1997 (aprovada 15/jun/2000)", orgao="ISA"),
+         doc("ISA-75.17", f"{OCR}/ISA-75.17.pdf",
+             "ISA-75.17-1989 — Control Valve Aerodynamic Noise Prediction", "1989 (aprovada 19/jun/1991)", orgao="ISA"),
+         doc("ARI-560", f"{OCR}/ARI-560.pdf",
+             "ANSI/ARI Standard 560 — Absorption Water Chilling and Water Heating Packages", "2000", orgao="ARI (AHRI)"),
+         doc("NFPA-15", f"{OCR}/NFPA-15.pdf",
+             "NFPA 15 — Standard for Water Spray Fixed Systems for Fire Protection", "2007", orgao="NFPA"),
+     ]},
+    {"id": "acervo-b-seguranca-gestao-eletrica", "titulo": "OHSAS, SA 8000, ANP, NESC e SI — gestão de SST, responsabilidade social, fatores humanos, segurança elétrica e unidades",
+     "categoria": "Segurança do trabalho", "agrupar": "documento",
+     "resumo": "Tabelas e figuras recortadas das normas (6): OHSAS 18001, OHSAS 18002, SA8000, Nota Técnica ANP 10/2023, ANSI/IEEE C2 (NESC), SI (9ª ed.).",
+     "docs": [
+         doc("OHSAS-18001", f"{OCR}/OHSAS-18001.pdf",
+             "OHSAS 18001:2007 — Sistemas de gestão da segurança e saúde no trabalho — Requisitos (tradução, Coleção Risk Tecnologia)", "2007", orgao="OHSAS (BSI)"),
+         doc("OHSAS-18002", f"{OCR}/OHSAS-18002.pdf",
+             "OHSAS 18002:2008 — Sistemas de gestão da segurança e saúde no trabalho — Diretrizes para a implementação da OHSAS 18001:2007", "2008", orgao="OHSAS (BSI)"),
+         doc("SA-8000", f"{N}/Sa/Norma SA8000 2014 Port.pdf",
+             "SA8000:2014 — Norma Internacional de Responsabilidade Social (versão em português)", "jun/2014 (4ª ed.; substitui 2001, 2004 e 2008)", orgao="SAI"),
+         doc("ANP-NT-10-2023", "T:/ENG/Literature/00 - Miscellaneous/NOTA TÉCNICA Nº 10 2023 ANP-RJ - Disseminação de melhores práticas da indústria em Fatores Humanos.pdf",
+             "Nota Técnica nº 10/2023/SSO-CSO/SSO/ANP-RJ — Disseminação de melhores práticas da indústria em fatores humanos (guia de interpretação do SGSO)", "dez/2023", orgao="ANP"),
+         doc("IEEE-C2", f"{N}/Ansi/ANSI IEEE C2.pdf",
+             "ANSI/IEEE C2-2002 — National Electrical Safety Code (NESC)", "2002", orgao="IEEE"),
+         doc("BIPM-SI-9", "T:/ENG/Literature/00 - Miscellaneous/SISTEMA INTERNACIONAL DE UNIDADE SI - 9ED - 2025 - INMETRO.pdf",
+             "O Sistema Internacional de Unidades (SI) — tradução luso-brasileira (Inmetro/IPQ) da brochura do BIPM", "9ª ed. 2019 (V3.01); 2ª ed. da tradução, Inmetro 2025", orgao="BIPM / Inmetro"),
+     ]},
+    {"id": "acervo-b-cnen-nuclear", "titulo": "CNEN — normas de instalações nucleares",
+     "categoria": "Outros", "agrupar": "documento",
+     "resumo": "Tabelas e figuras recortadas das normas (8): CNEN-NE-1.02, CNEN-NE-1.04, CNEN-NN-1.16, CNEN-NN-1.17, CNEN-NE-1.25, CNEN-NE-1.26, CNEN-NE-1.27, CNEN-NE-1.28.",
+     "docs": [
+         doc("CNEN-NE-1.02", f"{N}/Normas energia nuclear/Nrm102.pdf",
+             "CNEN-NE-1.02 — Critérios gerais de projeto para usinas de reprocessamento de combustíveis nucleares", "jun/1979 (Resolução CNEN 3A/79)", orgao="CNEN"),
+         doc("CNEN-NE-1.04", f"{N}/Normas energia nuclear/Nrm104.pdf",
+             "CNEN-NE-1.04 — Licenciamento de instalações nucleares", "dez/2002 (Resoluções CNEN 11/84 e 15/02)", orgao="CNEN"),
+         doc("CNEN-NN-1.16", f"{N}/Normas energia nuclear/Nrm116.pdf",
+             "CNEN-NN-1.16 — Garantia da qualidade para a segurança de usinas nucleoelétricas e outras instalações", "abr/2000 (Resolução CNEN 15/99; Portaria CNEN 17/00)", orgao="CNEN"),
+         doc("CNEN-NN-1.17", f"{N}/Normas energia nuclear/Nrm117.pdf",
+             "CNEN-NN-1.17 — Qualificação de pessoal e certificação para ensaios não destrutivos em itens de instalações nucleares", "set/2011 (Resoluções CNEN 02/96, 15/99 e 118/2011)", orgao="CNEN"),
+         doc("CNEN-NE-1.25", f"{N}/Normas energia nuclear/Nrm125.pdf",
+             "CNEN-NE-1.25 — Inspeção em serviço em usinas nucleoelétricas", "set/1996 (Resolução CNEN 13/96)", orgao="CNEN"),
+         doc("CNEN-NE-1.26", f"{N}/Normas energia nuclear/Nrm126.pdf",
+             "CNEN-NE-1.26 — Segurança na operação de usinas nucleoelétricas", "out/1997", orgao="CNEN"),
+         doc("CNEN-NE-1.27", f"{N}/Normas energia nuclear/Nrm127.pdf",
+             "CNEN-NE-1.27 — Garantia da qualidade na aquisição, projeto e fabricação de elementos combustíveis", "set/1999 (Resoluções 02/95 e 15/99)", orgao="CNEN"),
+         doc("CNEN-NE-1.28", f"{N}/Normas energia nuclear/Nrm128.pdf",
+             "CNEN-NE-1.28 — Qualificação e atuação de órgãos de supervisão técnica independente em usinas nucleoelétricas e outras instalações", "set/1999 (Resolução 15/99)", orgao="CNEN"),
+     ]},
+]
