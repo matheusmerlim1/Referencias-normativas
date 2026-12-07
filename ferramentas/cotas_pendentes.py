@@ -27,10 +27,16 @@ def carregar(p):
 
 
 DISPENSADAS = os.path.join(RAIZ, "conteudo", "cotas_dispensadas.json")
+# specs de cliente (camada LOCAL, .gitignore): resumos em conteudo/resumos_local/, dispensas em cotas_dispensadas_local.json
+DISPENSADAS_LOCAL = os.path.join(RAIZ, "conteudo", "cotas_dispensadas_local.json")
 
 
 def dispensadas():
-    return carregar(DISPENSADAS) if os.path.exists(DISPENSADAS) else {}
+    d = {}
+    for p in (DISPENSADAS, DISPENSADAS_LOCAL):
+        if os.path.exists(p):
+            d.update(carregar(p))
+    return d
 
 
 def pendentes(d, disp=None):
@@ -51,10 +57,12 @@ def uso_tematicas():
 
 
 def main(args):
-    resumos = {os.path.basename(p)[:-5]: p for p in glob.glob(os.path.join(RAIZ, "conteudo", "resumos", "*.json"))}
+    resumos = {os.path.basename(p)[:-5]: p for pasta in ("resumos", "resumos_local")
+               for p in glob.glob(os.path.join(RAIZ, "conteudo", pasta, "*.json"))}
     if args and args[0] == "--svg":
         citados = set()
-        for p in list(resumos.values()) + glob.glob(os.path.join(RAIZ, "conteudo", "fichas", "*.json")):
+        fichas = [p for pasta in ("fichas", "fichas_local") for p in glob.glob(os.path.join(RAIZ, "conteudo", pasta, "*.json"))]
+        for p in list(resumos.values()) + fichas:
             citados.update(re.findall(r"esquemas/([\w.\-]+\.svg)", open(p, encoding="utf-8").read()))
         for p in sorted(glob.glob(os.path.join(RAIZ, "assets", "figuras", "esquemas", "*.svg"))):
             if os.path.basename(p) not in citados:
