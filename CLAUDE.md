@@ -270,7 +270,11 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    96 resumos → tubo-ensaio-achatamento (19), tubo-ensaio-alargamento-flangeamento (11), tubo-ensaio-dobramento-reverso (6),
    tubo-curvamento-mandril (5), dobramento-guiado-solda (12), dobramento-chapa-tira-raio (16), dobramento-barra-arame-pino (13),
    tubo-retangular-estrutural-tolerancias (11), tubo-costura-cordao-rebarba (7), tubo-ponta-inspecao (14) + famílias de tubo dos lotes 10.
-   Próximo (opcional): arame-mola-ensaios (42), sspc-tinta-ensaios-liquida (40), sspc-tinta-ensaios-pelicula (37), asme-ii-tubo-ensaios? (local).
+   LOTE 16 (08/dez): arame-mola-ensaios, sspc-tinta-ensaios-liquida/-pelicula ficam só como figura de seções gerais (sem valor);
+   421 cotas em 84 resumos → arame-mola-enrolamento-mandril (22), arame-mola-secao-superficie (17), descarbonetacao-corte-metalografico (16),
+   arame-protensao-relaxacao-torcao (5), tinta-finura-moagem-hegman (23), tinta-escorrimento-aplicador-entalhes (20), tinta-flexibilidade-mandril (15),
+   tinta-nevoa-salina-risco (14), tinta-imersao-tubo-painel (6), tinta-impacto-abrasao-dureza (9) + tracao-barra-arame-inteira#D, tinta-painel-ensaio.
+   Próximo (opcional): sspc-tinta-pelicula-umida-seca (51), sspc-zonas-ambientais (48), galvanizacao-imersao-ensaios (23)… (contar por SVG).
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`

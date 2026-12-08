@@ -7,9 +7,9 @@
    "item": "1, 3, 4, 8",
    "texto": "Fio de aço sem revestimento, alta resistência, trefilado a frio, enrolado continuamente sob tração em torno de tanques de concreto protendido e estruturas semelhantes. Vale só para o fio como entregue. Tipo A: tracionado passando por fieira (ou por sistema mecânico sem retrefilar) — exige fio sem ferrugem e boa prática de trefilação na obra (lubrificação, resfriamento, fieira). Tipo B: já trefilado na bitola final, para sistema mecânico. Sem soldas ou emendas no fio acabado; cada rolo é um comprimento contínuo; superfície lisa, sem óleo, sem pites visíveis (oxidação leve aceita), sem dobras, ondulação ou defeitos de trefilação. Pré-lubrificação só se pedida.",
    "valores": [
-    {"parametro": "Faixa de diâmetros", "valor": "4,1 a 6,0 mm (0,162 a 0,235 in)", "item": "7.1", "cota": "esquemas/arame-mola-ensaios.svg#D", "nota": "A norma escreve '(0.162 to 0.235 mm)' — a unidade correta é polegada (erro da norma)."}
+    {"parametro": "Faixa de diâmetros", "valor": "4,1 a 6,0 mm (0,162 a 0,235 in)", "item": "7.1", "cota": "esquemas/arame-mola-secao-superficie.svg#D", "nota": "A norma escreve '(0.162 to 0.235 mm)' — a unidade correta é polegada (erro da norma)."}
    ],
-   "figuras": ["esquemas/arame-mola-ensaios.svg"]
+   "figuras": ["esquemas/arame-mola-secao-superficie.svg"]
   },
   {
    "titulo": "Composição e tração",
@@ -18,11 +18,11 @@
    "valores": [
     {"parametro": "C / Mn / Si", "valor": "0,50–0,85 / 0,60–1,10 / 0,10–0,35 %", "item": "Tabela 1"},
     {"parametro": "P / S máx.", "valor": "0,040 / 0,050 %", "item": "Tabela 1"},
-    {"parametro": "Tipo A, Ø 4,1 mm — Rm", "valor": "1 500–1 780 MPa", "item": "Tabela 2", "cota": "esquemas/arame-mola-ensaios.svg#D"},
-    {"parametro": "Tipo A, Ø 4,9 mm — Rm", "valor": "1 450–1 720 MPa", "item": "Tabela 2", "cota": "esquemas/arame-mola-ensaios.svg#D"},
-    {"parametro": "Tipo A, Ø 6,0 mm — Rm", "valor": "1 390–1 670 MPa", "item": "Tabela 2", "cota": "esquemas/arame-mola-ensaios.svg#D"},
-    {"parametro": "Tipo B, Ø 4,1 / 4,9 mm — Rm", "valor": "1 590–1 810 / 1 530–1 740 MPa", "item": "Tabela 3", "cota": "esquemas/arame-mola-ensaios.svg#D"},
-    {"parametro": "Tipo B, Ø 6,4 mm — Rm", "valor": "≥ 1 450 MPa (211 ksi)", "item": "Tabela 3", "cota": "esquemas/arame-mola-ensaios.svg#D", "nota": "A tabela dá 1 450 MPa também como máximo, mas 241 ksi ≈ 1 660 MPa — erro da norma; e 6,4 mm fica fora da faixa de 7.1."}
+    {"parametro": "Tipo A, Ø 4,1 mm — Rm", "valor": "1 500–1 780 MPa", "item": "Tabela 2", "cota": "esquemas/tracao-barra-arame-inteira.svg#D"},
+    {"parametro": "Tipo A, Ø 4,9 mm — Rm", "valor": "1 450–1 720 MPa", "item": "Tabela 2", "cota": "esquemas/tracao-barra-arame-inteira.svg#D"},
+    {"parametro": "Tipo A, Ø 6,0 mm — Rm", "valor": "1 390–1 670 MPa", "item": "Tabela 2", "cota": "esquemas/tracao-barra-arame-inteira.svg#D"},
+    {"parametro": "Tipo B, Ø 4,1 / 4,9 mm — Rm", "valor": "1 590–1 810 / 1 530–1 740 MPa", "item": "Tabela 3", "cota": "esquemas/tracao-barra-arame-inteira.svg#D"},
+    {"parametro": "Tipo B, Ø 6,4 mm — Rm", "valor": "≥ 1 450 MPa (211 ksi)", "item": "Tabela 3", "cota": "esquemas/tracao-barra-arame-inteira.svg#D", "nota": "A tabela dá 1 450 MPa também como máximo, mas 241 ksi ≈ 1 660 MPa — erro da norma; e 6,4 mm fica fora da faixa de 7.1."}
    ]
   },
   {
@@ -30,12 +30,12 @@
    "item": "6.2, 6.4, 7.2, Tabelas 4–6",
    "texto": "Ensaios pela A370. Enrolamento em mandril sem romper; torção com número mínimo de voltas numa base fixa, decrescente com o diâmetro. Limites de diâmetro absolutos (E29).",
    "valores": [
-    {"parametro": "Mandril do ensaio de enrolamento", "valor": "2 × Ø do fio", "item": "Tabela 4", "cota": "esquemas/arame-mola-ensaios.svg#mandril"},
+    {"parametro": "Mandril do ensaio de enrolamento", "valor": "2 × Ø do fio", "item": "Tabela 4", "cota": "esquemas/arame-mola-enrolamento-mandril.svg#mandril"},
     {"parametro": "Torção — base de ensaio", "valor": "203 mm (8 in)", "item": "Tabela 5", "cota": "esquemas/cabo-arame-ensaio-torcao.svg#entre-garras"},
     {"parametro": "Voltas mín. — Ø 4,1 / 4,9 / 6,0 / 6,4 mm", "valor": "9 / 7 / 5 / 4", "item": "Tabela 5"},
-    {"parametro": "Tolerância de diâmetro / ovalização máx.", "valor": "±0,05 mm (0,002 in) / 0,05 mm", "item": "Tabela 6", "cota": "esquemas/arame-mola-ensaios.svg#ovalizacao"}
+    {"parametro": "Tolerância de diâmetro / ovalização máx.", "valor": "±0,05 mm (0,002 in) / 0,05 mm", "item": "Tabela 6", "cota": "esquemas/arame-mola-secao-superficie.svg#ovalizacao"}
    ],
-   "figuras": ["esquemas/arame-mola-ensaios.svg", "esquemas/cabo-arame-ensaio-torcao.svg"]
+   "figuras": ["esquemas/arame-mola-enrolamento-mandril.svg", "esquemas/arame-mola-secao-superficie.svg", "esquemas/cabo-arame-ensaio-torcao.svg"]
   },
   {
    "titulo": "Amostragem e marcação",
