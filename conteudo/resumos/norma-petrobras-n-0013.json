@@ -43,17 +43,17 @@
    "texto": "Esquema todo de um mesmo fabricante, inclusive entre fábrica e campo. Shop primer é removido antes do esquema, salvo garantia do fabricante. Junto a bordas que serão soldadas fica uma faixa sem pintura, tratada depois da solda e dos testes. Frestas são vedadas (solda, massa epóxi). Antes de cada demão a superfície é limpa de poeira. Demão de reforço (stripe coat) a trincha em soldas, cantos vivos, cavidades, flanges e bordas — uma a menos que o total de demãos (ou uma, em sistema de demão única); não se faz reforço com tinta inorgânica rica em zinco. Regiões soldadas na montagem recebem jato Sa 2½ (ou WAB-2 / hidrojato com abrasivo; na impossibilidade, SSPC-SP 11) e a mesma tinta de fundo. Epóxi com intervalo de repintura vencido tem a demão anterior lixada/jateada para quebrar o brilho. Em manutenção só se remove pintura sem aderência, chanfrando as bordas da pintura antiga.",
    "valores": [
     {"parametro": "Faixa sem pintura de cada lado da borda a soldar", "valor": "5 cm", "item": "4.9.4", "cota": "esquemas/pintura-execucao-campo.svg#faixa-solda"},
-    {"parametro": "Temperatura ambiente mínima para aplicar tinta", "valor": "5 °C (tintas que secam só por evaporação de solvente: 2 °C)", "item": "4.9.8", "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-amb-min"},
+    {"parametro": "Temperatura ambiente mínima para aplicar tinta", "valor": "5 °C (tintas que secam só por evaporação de solvente: 2 °C)", "item": "4.9.8", "cota": "esquemas/tinta-faixa-aplicacao-por-tipo.svg#temp-ar-min"},
     {"parametro": "Temperatura ambiente que não pode ser atingida antes da secagem à pressão", "valor": "0 °C", "item": "4.9.8.1"},
-    {"parametro": "Temperatura mínima da superfície", "valor": "ponto de orvalho + 3 °C", "item": "4.9.8.2", "cota": "esquemas/pintura-condicoes-aplicacao.svg#margem-orvalho"},
-    {"parametro": "Temperatura máxima da superfície", "valor": "52 °C (etil silicato de zinco: 40 °C)", "item": "4.9.8.2", "cota": "esquemas/pintura-condicoes-aplicacao.svg#temp-sup-max"},
-    {"parametro": "Umidade relativa máxima", "valor": "85 %", "item": "4.9.8.3", "cota": "esquemas/pintura-condicoes-aplicacao.svg#ur-max"},
-    {"parametro": "UR para etil silicato de zinco (cura)", "valor": "entre 60 % e 85 %", "item": "4.9.8.3 Nota 1", "cota": "esquemas/pintura-condicoes-aplicacao.svg#ur-faixa-zinco"},
+    {"parametro": "Temperatura mínima da superfície", "valor": "ponto de orvalho + 3 °C", "item": "4.9.8.2", "cota": "esquemas/pintura-ponto-orvalho-medicao.svg#margem-orvalho"},
+    {"parametro": "Temperatura máxima da superfície", "valor": "52 °C (etil silicato de zinco: 40 °C)", "item": "4.9.8.2", "cota": "esquemas/tinta-faixa-aplicacao-por-tipo.svg#temp-sup-max"},
+    {"parametro": "Umidade relativa máxima", "valor": "85 %", "item": "4.9.8.3", "cota": "esquemas/pintura-ponto-orvalho-medicao.svg#ur-max"},
+    {"parametro": "UR para etil silicato de zinco (cura)", "valor": "entre 60 % e 85 %", "item": "4.9.8.3 Nota 1", "cota": "esquemas/pintura-ponto-orvalho-medicao.svg#ur-faixa-zinco"},
     {"parametro": "Revestimento de demão única em que o reforço é um dos passes", "valor": "espessura ≥ 2 000 µm (poliureias, PU elastomérico)", "item": "4.9.9.3", "cota": "esquemas/pintura-esquema-camadas.svg#eps"},
     {"parametro": "Lavagem de tinta rica em zinco (N-1661) com repintura vencida", "valor": "água doce a 1 500–3 000 psi", "item": "4.9.17 Nota"},
     {"parametro": "Teste da pintura antiga mantida — ângulo máximo da espátula", "valor": "45°", "item": "4.9.22 Nota", "nota": "ângulo de ensaio manual de aderência, não cota de peça"}
    ],
-   "figuras": ["esquemas/pintura-condicoes-aplicacao.svg", "esquemas/pintura-execucao-campo.svg"]
+   "figuras": ["esquemas/tinta-faixa-aplicacao-por-tipo.svg", "esquemas/pintura-ponto-orvalho-medicao.svg", "esquemas/pintura-execucao-campo.svg"]
   },
   {
    "titulo": "Tintas ricas em zinco e epóxi sem solvente",

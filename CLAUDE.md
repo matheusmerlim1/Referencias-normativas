@@ -262,7 +262,11 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    forjado-secao-tratamento-termico (17), fundido-reparo-solda-cavidade (14), fundido-forjado-tolerancia-marcacao (11),
    forjado-vaso-temperado-cp (10), fundido-molde-areia-coquilha (9), barra-forjada-tarugo-amostras, fundido-microfusao-cacho
    (+ reaproveitados flange-forjado-ensaios, fundido-bloco-y-quilha, tubo-centrifugado…).
-   Próximo (opcional): genéricos SSPC/pintura (sspc-jato-graus-limpeza 65, sspc-ps-sistema-demaos 58, pintura-condicoes-aplicacao 57).
+   LOTE 14 (08/dez): pintura — sspc-ps-sistema-demaos APAGADO; pintura-condicoes-aplicacao sai dos públicos (fica só em resumos_local);
+   326 cotas em 120 resumos → jato-perfil-ancoragem-medicao (23), pintura-sistema-3-4-demaos (32), pintura-sistema-vinilico-wash-primer (11),
+   pintura-sistema-pelicula-espessa (8), pintura-primer-zinco-uma-demao (13), pintura-ponto-orvalho-medicao (50), tinta-faixa-aplicacao-por-tipo (40).
+   sspc-jato-graus-limpeza fica (já é o específico dos graus SSPC/NACE).
+   Próximo (opcional): outros genéricos por família com muitos usos (`grep -c` por SVG nos resumos).
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
