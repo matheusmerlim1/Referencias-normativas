@@ -35,7 +35,7 @@
    "item": "10, 11, 12, 13",
    "texto": "Achatamento em CP de seção inteira com a solda a 90° e a 0°, nas duas pontas da bobina (e junto a paradas de solda) ou de cada tubo. Hidrostático em todo tubo ≥ 5 s; P = 2000·S·t·C/D (kPa) com C de 0,60 a 0,90 conforme o NPS; abaixo de NPS 2, pressões da Tabela 3. END contínuo da costura (US ou eletromagnético) a partir de NPS 2, padrão verificado a cada 8 h.",
    "valores": [
-    {"parametro": "Achatamento — CP / trinca admitida", "valor": "≥ 50 mm; nenhuma > 3 mm até H = 3,05t / (0,05 + 3t/D)", "item": "10.1", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H", "nota": "Trincas de borda: o texto diz \"< 0.025 in. [6.4 mm]\"; 6,4 mm = 0,25 in — uma das unidades está errada."},
+    {"parametro": "Achatamento — CP / trinca admitida", "valor": "≥ 50 mm; nenhuma > 3 mm até H = 3,05t / (0,05 + 3t/D)", "item": "10.1", "cota": "esquemas/tubo-ensaio-achatamento.svg#H", "nota": "Trincas de borda: o texto diz \"< 0.025 in. [6.4 mm]\"; 6,4 mm = 0,25 in — uma das unidades está errada."},
     {"parametro": "Hidrostático — fator C: NPS 2–5 / ≤ 8 / ≤ 18 / > 18", "valor": "0,60 / 0,75 / 0,85 / 0,90", "item": "11.2"},
     {"parametro": "Hidrostático — teto obrigatório", "valor": "20 700 kPa (3000 psi); arredondar a 100 kPa", "item": "11.4, 11.5"},
     {"parametro": "NPS 1 1/2 (parede 3,68 mm) — teste", "valor": "9000 kPa", "item": "Tabela 3", "cota": "esquemas/tubo-pipe-nps-schedule.svg#t"},
@@ -43,7 +43,7 @@
     {"parametro": "Padrão de END — entalhes N10/V10", "valor": "sinal limite 100 %", "item": "Tabela 4", "cota": "esquemas/end-tubo-inspecao-automatizada.svg#entalhe"},
     {"parametro": "Imperfeição sobre o limite aceita se", "valor": "parede efetiva ≥ 92 % da especificada", "item": "12.4", "cota": "esquemas/tubo-pipe-nps-schedule.svg#t-min"}
    ],
-   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg", "esquemas/end-tubo-inspecao-automatizada.svg"]
+   "figuras": ["esquemas/tubo-ensaio-achatamento.svg", "esquemas/end-tubo-inspecao-automatizada.svg"]
   },
   {
    "titulo": "Tolerâncias e acabamento",
@@ -52,14 +52,14 @@
    "valores": [
     {"parametro": "Massa — tubo / item do pedido", "valor": "+10 % −3,5 % / ≥ −1,75 %", "item": "15.1"},
     {"parametro": "Parede mín.", "valor": "especificada − 8 %", "item": "15.2", "cota": "esquemas/tubo-pipe-nps-schedule.svg#t-min"},
-    {"parametro": "Comprimento nominal 40 ft (12 m) — mín. / média mín. / máx.", "valor": "4,27 / 10,67 / 13,72 m", "item": "Tabela 5", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Comprimento nominal 40 ft (12 m) — mín. / média mín. / máx.", "valor": "4,27 / 10,67 / 13,72 m", "item": "Tabela 5", "cota": "esquemas/tubo-pipe-nps-schedule.svg#L"},
     {"parametro": "Chanfro / face de raiz", "valor": "30° +5° −0° / 1,6 ± 0,8 mm", "item": "16.1", "cota": "esquemas/tubo-costura-extremidade-ensaios.svg#angulo-bisel"},
-    {"parametro": "Canal da rebarba interna — t ≤ 3,8 / 3,8–7,6 / ≥ 7,6 mm", "valor": "0,10t / 0,4 mm / 0,05t", "item": "Tabela 6", "cota": "esquemas/tubo-costura-dimensoes.svg#rebarba"},
-    {"parametro": "Rebarba externa máx.", "valor": "0,25 mm (0,010 in)", "item": "17.2", "cota": "esquemas/tubo-costura-dimensoes.svg#rebarba"},
-    {"parametro": "Retilinidade (NPS ≥ 4, por amostragem)", "valor": "≤ 0,2 % do comprimento", "item": "17.6", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
-    {"parametro": "Mossa máx.", "valor": "10 % do Ø ou 6,4 mm, o menor", "item": "17.7", "cota": "esquemas/tubo-costura-dimensoes.svg#amassamento"}
+    {"parametro": "Canal da rebarba interna — t ≤ 3,8 / 3,8–7,6 / ≥ 7,6 mm", "valor": "0,10t / 0,4 mm / 0,05t", "item": "Tabela 6", "cota": "esquemas/tubo-costura-cordao-rebarba.svg#rebarba-canal"},
+    {"parametro": "Rebarba externa máx.", "valor": "0,25 mm (0,010 in)", "item": "17.2", "cota": "esquemas/tubo-costura-cordao-rebarba.svg#rebarba-ext"},
+    {"parametro": "Retilinidade (NPS ≥ 4, por amostragem)", "valor": "≤ 0,2 % do comprimento", "item": "17.6", "cota": "esquemas/tubo-ponta-inspecao.svg#retilineidade"},
+    {"parametro": "Mossa máx.", "valor": "10 % do Ø ou 6,4 mm, o menor", "item": "17.7", "cota": "esquemas/tubo-ponta-inspecao.svg#amassamento"}
    ],
-   "figuras": ["esquemas/tubo-costura-dimensoes.svg", "esquemas/tubo-costura-extremidade-ensaios.svg"]
+   "figuras": ["esquemas/tubo-pipe-nps-schedule.svg", "esquemas/tubo-costura-cordao-rebarba.svg", "esquemas/tubo-ponta-inspecao.svg", "esquemas/tubo-costura-extremidade-ensaios.svg"]
   }
  ]
 }

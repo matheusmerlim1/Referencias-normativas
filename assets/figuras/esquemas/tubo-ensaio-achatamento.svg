@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 520" width="1500" height="520" role="img" aria-label="Tubo — ensaio de achatamento: amostra, etapas e distância H entre placas">
+<title>Tubo — ensaio de achatamento: amostra, etapas e distância H entre placas (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#666;stroke-width:2.2}
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.18;stroke:#666;stroke-width:1.6}
+  .r{fill:#c0392b;fill-opacity:.8;stroke:#b03a2e;stroke-width:1.5}
+  .ro{fill:#fff;stroke:#b03a2e;stroke-width:1.5;stroke-dasharray:3 2}
+  .p{fill:#555;fill-opacity:.55;stroke:#444;stroke-width:1.6}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .w{fill:#fff;stroke:#666;stroke-width:2}
+  .ln{fill:none;stroke:#666;stroke-width:2.4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Tubo — ensaio de achatamento: amostra, etapas e distância H entre placas</text>
+
+<!-- (a) amostra -->
+<text class="b m" x="165" y="70">(a) amostra (anel da ponta)</text>
+<path class="s" d="M90,190 L240,190 A24,70 0 0,1 240,330 L90,330"/>
+<ellipse class="s" cx="90" cy="260" rx="24" ry="70"/>
+<ellipse class="w" cx="90" cy="260" rx="18" ry="57"/>
+<g id="cota-cp-comprimento" class="cota"><line class="e" x1="90" y1="186" x2="90" y2="158"/><line class="e" x1="240" y1="186" x2="240" y2="158"/><line class="d" x1="90" y1="166" x2="240" y2="166" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="165" y="156">comprimento</text></g>
+<line class="e" x1="88" y1="190" x2="50" y2="190"/><line class="e" x1="88" y1="330" x2="50" y2="330"/><line class="d" x1="56" y1="190" x2="56" y2="330" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="51" y="265">D</text>
+<text class="n m" x="165" y="400">anel cortado da ponta do tubo,</text>
+<text class="n m" x="165" y="417">pontas em esquadro e sem rebarba</text>
+
+<!-- (b) 1a etapa -->
+<text class="b m" x="440" y="70">(b) 1ª etapa — solda</text>
+<rect class="p" x="330" y="188" width="220" height="12"/><rect class="p" x="330" y="320" width="220" height="12"/>
+<ellipse class="s" cx="440" cy="260" rx="100" ry="60"/><ellipse class="w" cx="440" cy="260" rx="88" ry="48"/>
+<line class="d" x1="440" y1="140" x2="440" y2="184" marker-end="url(#a)"/><text class="b" x="448" y="160">F</text>
+<line class="d" x1="440" y1="378" x2="440" y2="336" marker-end="url(#a)"/>
+<g id="cota-H-solda" class="cota"><line class="e" x1="552" y1="200" x2="574" y2="200"/><line class="e" x1="552" y1="320" x2="574" y2="320"/><line class="d" x1="566" y1="200" x2="566" y2="320" marker-start="url(#a)" marker-end="url(#a)"/><text x="571" y="265">H₁</text></g>
+<g id="cota-solda-posicao" class="cota"><circle class="ro" cx="440" cy="206" r="5"/><circle class="r" cx="534" cy="260" r="6"/><path class="d" d="M440,230 A30,30 0 0,1 470,260" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="534" y1="266" x2="500" y2="352"/><text class="m" x="440" y="370">solda a 90° (ou 0°) da carga</text></g>
+<text class="n m" x="440" y="400">ductilidade da solda:</text>
+<text class="n m" x="440" y="417">sem trinca na solda até H₁</text>
+
+<!-- (c) 2a etapa -->
+<text class="b m" x="730" y="70">(c) 2ª etapa — metal-base</text>
+<rect class="p" x="615" y="210" width="230" height="12"/><rect class="p" x="615" y="298" width="230" height="12"/>
+<ellipse class="s" cx="730" cy="260" rx="115" ry="38"/><ellipse class="w" cx="730" cy="260" rx="103" ry="26"/>
+<circle class="r" cx="839" cy="260" r="5"/>
+<line class="d" x1="730" y1="160" x2="730" y2="206" marker-end="url(#a)"/><text class="b" x="738" y="180">F</text>
+<line class="d" x1="730" y1="358" x2="730" y2="314" marker-end="url(#a)"/>
+<g id="cota-H-integridade" class="cota"><line class="e" x1="847" y1="222" x2="868" y2="222"/><line class="e" x1="847" y1="298" x2="868" y2="298"/><line class="d" x1="860" y1="222" x2="860" y2="298" marker-start="url(#a)" marker-end="url(#a)"/><text x="864" y="265">H₂</text></g>
+<text class="n m" x="730" y="400">ductilidade fora da solda:</text>
+<text class="n m" x="730" y="417">sem trinca até H₂ (fração do D, ≥ n·t)</text>
+
+<!-- (d) 3a etapa -->
+<text class="b m" x="1030" y="70">(d) 3ª etapa — integridade</text>
+<rect class="p" x="905" y="230" width="250" height="12"/><rect class="p" x="905" y="278" width="250" height="12"/>
+<ellipse class="s" cx="1030" cy="260" rx="122" ry="18"/>
+<line class="ln" x1="918" y1="260" x2="1142" y2="260"/>
+<line class="d" x1="1030" y1="180" x2="1030" y2="226" marker-end="url(#a)"/><text class="b" x="1038" y="200">F</text>
+<line class="d" x1="1030" y1="340" x2="1030" y2="294" marker-end="url(#a)"/>
+<g id="cota-contato" class="cota"><line class="e" x1="1080" y1="262" x2="1100" y2="345"/><circle class="r" cx="1080" cy="260" r="3"/><text class="m" x="1100" y="362">paredes internas em contato</text></g>
+<text class="n m" x="1030" y="400">continua até as paredes se tocarem</text>
+<text class="n m" x="1030" y="417">(ou até romper): laminação, falta de fusão</text>
+
+<!-- (e) sem costura -->
+<text class="b m" x="1320" y="70">(e) sem costura — H</text>
+<rect class="p" x="1210" y="216" width="220" height="12"/><rect class="p" x="1210" y="292" width="220" height="12"/>
+<ellipse class="s" cx="1320" cy="260" rx="104" ry="32"/><ellipse class="w" cx="1320" cy="260" rx="92" ry="20"/>
+<line class="d" x1="1320" y1="166" x2="1320" y2="212" marker-end="url(#a)"/><text class="b" x="1328" y="186">F</text>
+<line class="d" x1="1320" y1="352" x2="1320" y2="308" marker-end="url(#a)"/>
+<g id="cota-H" class="cota"><line class="e" x1="1432" y1="228" x2="1454" y2="228"/><line class="e" x1="1432" y1="292" x2="1454" y2="292"/><line class="d" x1="1446" y1="228" x2="1446" y2="292" marker-start="url(#a)" marker-end="url(#a)"/><text x="1452" y="265">H</text></g>
+<text class="n m" x="1320" y="400">H = distância entre placas,</text>
+<text class="n m" x="1320" y="417">pela fórmula da norma (t, D, constante)</text>
+
+<text class="n" x="20" y="462">Placas paralelas; carga aplicada devagar. Cada etapa é avaliada na distância H indicada pela norma — trincas, laminação e descolamento da solda.</text>
+<text class="n" x="20" y="500">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

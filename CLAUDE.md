@@ -266,7 +266,11 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    326 cotas em 120 resumos → jato-perfil-ancoragem-medicao (23), pintura-sistema-3-4-demaos (32), pintura-sistema-vinilico-wash-primer (11),
    pintura-sistema-pelicula-espessa (8), pintura-primer-zinco-uma-demao (13), pintura-ponto-orvalho-medicao (50), tinta-faixa-aplicacao-por-tipo (40).
    sspc-jato-graus-limpeza fica (já é o específico dos graus SSPC/NACE).
-   Próximo (opcional): outros genéricos por família com muitos usos (`grep -c` por SVG nos resumos).
+   LOTE 15 (08/dez): tubo-costura-dimensoes e asme-ii-dobramento-cp APAGADOS; asme-ii-tubo-ensaios só em resumos_local. 349 cotas em
+   96 resumos → tubo-ensaio-achatamento (19), tubo-ensaio-alargamento-flangeamento (11), tubo-ensaio-dobramento-reverso (6),
+   tubo-curvamento-mandril (5), dobramento-guiado-solda (12), dobramento-chapa-tira-raio (16), dobramento-barra-arame-pino (13),
+   tubo-retangular-estrutural-tolerancias (11), tubo-costura-cordao-rebarba (7), tubo-ponta-inspecao (14) + famílias de tubo dos lotes 10.
+   Próximo (opcional): arame-mola-ensaios (42), sspc-tinta-ensaios-liquida (40), sspc-tinta-ensaios-pelicula (37), asme-ii-tubo-ensaios? (local).
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`

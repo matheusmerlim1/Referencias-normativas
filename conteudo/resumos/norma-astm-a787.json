@@ -7,12 +7,12 @@
    "item": "1, 3, 5, 6, 7",
    "texto": "Tubos mecânicos ERW redondos, quadrados, retangulares ou especiais, feitos de chapa já revestida de alumínio (tipo 1, AWAC, chapa A463 T125) ou de zinco (tipo 2, AWG, chapa A526 G-60), ou galvanizados a quente depois de soldados (tipo 3, AWPG). Eletrodutos (EMT, IMC) ficam fora. Rebarba externa sempre removida; a interna pode ficar (flash-in) ou ser controlada. A zona afetada pela solda pode ser revestida de novo, a critério do fabricante. No tipo 3 a tolerância de parede é combinada.",
    "valores": [
-    {"parametro": "Ø externo / maior dimensão", "valor": "1/2 a 8 in (12,7 a 203,2 mm)", "item": "1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
-    {"parametro": "Parede", "valor": "0,028 a 0,134 in (0,71 a 3,40 mm)", "item": "1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
-    {"parametro": "Rebarba interna — flash-in", "valor": "≤ parede ou 3/32 in (2,4 mm), o menor", "item": "7.1.1", "cota": "esquemas/tubo-costura-dimensoes.svg#rebarba"},
-    {"parametro": "Rebarba controlada — 0,010 / 0,005 in", "valor": "0,254 / 0,127 mm, para Ø acima de 0,750 in (19,05 mm)", "item": "7.1.2, 7.1.3", "cota": "esquemas/tubo-costura-dimensoes.svg#rebarba"}
+    {"parametro": "Ø externo / maior dimensão", "valor": "1/2 a 8 in (12,7 a 203,2 mm)", "item": "1.2", "cota": "esquemas/tubo-mecanico.svg#OD"},
+    {"parametro": "Parede", "valor": "0,028 a 0,134 in (0,71 a 3,40 mm)", "item": "1.2", "cota": "esquemas/tubo-mecanico.svg#t"},
+    {"parametro": "Rebarba interna — flash-in", "valor": "≤ parede ou 3/32 in (2,4 mm), o menor", "item": "7.1.1", "cota": "esquemas/tubo-costura-cordao-rebarba.svg#rebarba-int"},
+    {"parametro": "Rebarba controlada — 0,010 / 0,005 in", "valor": "0,254 / 0,127 mm, para Ø acima de 0,750 in (19,05 mm)", "item": "7.1.2, 7.1.3", "cota": "esquemas/tubo-costura-cordao-rebarba.svg#rebarba-int"}
    ],
-   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+   "figuras": ["esquemas/tubo-mecanico.svg", "esquemas/tubo-costura-cordao-rebarba.svg"]
   },
   {
    "titulo": "Composição",
@@ -22,7 +22,7 @@
     {"parametro": "MT1010 — C / Mn", "valor": "0,05–0,15 / 0,30–0,60 %", "item": "Tabela 1"},
     {"parametro": "MTX1020 — C / Mn", "valor": "0,15–0,25 / 0,70–1,00 %", "item": "Tabela 1"},
     {"parametro": "P e S máx.", "valor": "0,035 %", "item": "Tabelas 1 e 2"},
-    {"parametro": "Análise de produto (corrida não rastreada) — Ø > 3 in / ≤ 3 in", "valor": "1 a cada 610 m / 1 a cada 1524 m", "item": "11.1.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"}
+    {"parametro": "Análise de produto (corrida não rastreada) — Ø > 3 in / ≤ 3 in", "valor": "1 a cada 610 m / 1 a cada 1524 m", "item": "11.1.2", "cota": "esquemas/tubo-mecanico.svg#OD"}
    ]
   },
   {
@@ -30,33 +30,33 @@
    "item": "12, Tabelas 3, 4, 6, 7 e 8",
    "texto": "Tolerância de parede inclui aço-base e revestimento (dentro e fora) e é assimétrica (mais folga para menos). Ø pela Tabela 4; se a parede for < 3 % do Ø, a ovalização pode ser 50 % maior, com a média dentro da tolerância. Esquadro do corte (se pedido) com esquadro L e calibre de folga.",
    "valores": [
-    {"parametro": "Parede 0,065 in, Ø 1/2–1 in", "valor": "+0,005 / −0,007 in", "item": "Tabela 3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
-    {"parametro": "Parede 0,134 in, Ø 6–8 in", "valor": "+0,007 / −0,013 in", "item": "Tabela 3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
-    {"parametro": "Ø externo — 1/2 a 1 1/8 / 4 a 6 / 6 a 8 in", "valor": "±0,0035 / ±0,020 / ±0,025 in", "item": "Tabela 4", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
-    {"parametro": "Ovalização (parede < 3 % do Ø)", "valor": "até 1,5 × a tolerância de Ø", "item": "12.5", "cota": "esquemas/tubo-costura-dimensoes.svg#ovalizacao"},
-    {"parametro": "Comprimento de usina — 5 a < 24 ft / ≥ 24 ft", "valor": "+1,0 / +4,0 in, −0", "item": "Tabela 6", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
-    {"parametro": "Comprimento definido — Ø ≤ 3 in: < 12 in / 10–24 ft", "valor": "±1/64 / ±1/8 in", "item": "Tabela 7", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
-    {"parametro": "Esquadro do corte — Ø < 1 in / > 4 in (tubo < 1 ft)", "valor": "0,006 / 0,020 in", "item": "Tabela 8", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro-corte"},
-    {"parametro": "Retilinidade", "valor": "0,030 in (0,762 mm) em 3 ft", "item": "12.4", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade", "nota": "Os subitens 12.4.1/12.4.2 trocam os rótulos: o de 'pós-revestido' dá 0,030 in e o de 'pré-revestido' diz que a retilinidade do pós-revestido é por acordo — a norma é contraditória; conferir com o fabricante."}
+    {"parametro": "Parede 0,065 in, Ø 1/2–1 in", "valor": "+0,005 / −0,007 in", "item": "Tabela 3", "cota": "esquemas/tubo-mecanico.svg#t"},
+    {"parametro": "Parede 0,134 in, Ø 6–8 in", "valor": "+0,007 / −0,013 in", "item": "Tabela 3", "cota": "esquemas/tubo-mecanico.svg#t"},
+    {"parametro": "Ø externo — 1/2 a 1 1/8 / 4 a 6 / 6 a 8 in", "valor": "±0,0035 / ±0,020 / ±0,025 in", "item": "Tabela 4", "cota": "esquemas/tubo-mecanico.svg#OD"},
+    {"parametro": "Ovalização (parede < 3 % do Ø)", "valor": "até 1,5 × a tolerância de Ø", "item": "12.5", "cota": "esquemas/tubo-ponta-inspecao.svg#ovalizacao"},
+    {"parametro": "Comprimento de usina — 5 a < 24 ft / ≥ 24 ft", "valor": "+1,0 / +4,0 in, −0", "item": "Tabela 6", "cota": "esquemas/tubo-ponta-inspecao.svg#L"},
+    {"parametro": "Comprimento definido — Ø ≤ 3 in: < 12 in / 10–24 ft", "valor": "±1/64 / ±1/8 in", "item": "Tabela 7", "cota": "esquemas/tubo-ponta-inspecao.svg#L"},
+    {"parametro": "Esquadro do corte — Ø < 1 in / > 4 in (tubo < 1 ft)", "valor": "0,006 / 0,020 in", "item": "Tabela 8", "cota": "esquemas/tubo-ponta-inspecao.svg#esquadro-corte"},
+    {"parametro": "Retilinidade", "valor": "0,030 in (0,762 mm) em 3 ft", "item": "12.4", "cota": "esquemas/tubo-mecanico.svg#retilineidade", "nota": "Os subitens 12.4.1/12.4.2 trocam os rótulos: o de 'pós-revestido' dá 0,030 in e o de 'pré-revestido' diz que a retilinidade do pós-revestido é por acordo — a norma é contraditória; conferir com o fabricante."}
    ],
-   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+   "figuras": ["esquemas/tubo-mecanico.svg", "esquemas/tubo-ponta-inspecao.svg"]
   },
   {
    "titulo": "Tolerâncias — quadrado e retangular",
    "item": "13, Tabelas 9 a 12",
    "texto": "Lados medidos nos cantos a ≥ 2 in da ponta; convexidade/concavidade no meio das faces. Parede ±10 %, medida no meio das faces sem solda. Cantos levemente arredondados conforme a parede (Tabela 10). Esquadro dos lados: b = c × 0,006 in, c = maior dimensão. Torção medida com uma ponta no desempeno.",
    "valores": [
-    {"parametro": "Lado nos cantos — até 5/8 / 2–3 / 6–8 in", "valor": "±0,004 / ±0,010 / ±0,025 in", "item": "Tabela 9", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
-    {"parametro": "Convexidade/concavidade — ≤ 2 1/2 / ≤ 4 / ≤ 8 in", "valor": "±0,010 / ±0,015 / ±0,025 in", "item": "Tabela 9", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
-    {"parametro": "Parede", "valor": "±10 %", "item": "13.1", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
-    {"parametro": "Raio do canto — parede 0,065 in / 0,134 in (Ø 6–8)", "valor": "1/16–7/64 in / 3/8–5/8 in", "item": "Tabela 10", "cota": "esquemas/tubo-costura-dimensoes.svg#raio-canto"},
-    {"parametro": "Esquadro dos lados", "valor": "b = c × 0,006 in", "item": "13.3", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro"},
-    {"parametro": "Comprimento definido — 1–3 ft / 30–40 ft", "valor": "±1/16 / ±1/4 in", "item": "Tabela 11", "cota": "esquemas/tubo-costura-dimensoes.svg#L", "nota": "13.4 manda o comprimento de usina para a 'Tabela 4' (que é de diâmetros); a tabela correta é a 6."},
-    {"parametro": "Torção em 3 ft — < 1/2 / 2 1/2–4 / 6–8 in", "valor": "0,032 / 0,075 / 0,100 in", "item": "Tabela 12", "cota": "esquemas/tubo-costura-dimensoes.svg#torcao"},
-    {"parametro": "Retilinidade", "valor": "1/16 in em 3 ft (1,7 mm/m)", "item": "13.6", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
-    {"parametro": "Esquadro do corte (se pedido)", "valor": "≤ 0,050 in (1,27 mm)", "item": "13.7", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro-corte"}
+    {"parametro": "Lado nos cantos — até 5/8 / 2–3 / 6–8 in", "valor": "±0,004 / ±0,010 / ±0,025 in", "item": "Tabela 9", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#lado"},
+    {"parametro": "Convexidade/concavidade — ≤ 2 1/2 / ≤ 4 / ≤ 8 in", "valor": "±0,010 / ±0,015 / ±0,025 in", "item": "Tabela 9", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#concavidade"},
+    {"parametro": "Parede", "valor": "±10 %", "item": "13.1", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#t"},
+    {"parametro": "Raio do canto — parede 0,065 in / 0,134 in (Ø 6–8)", "valor": "1/16–7/64 in / 3/8–5/8 in", "item": "Tabela 10", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#raio-canto"},
+    {"parametro": "Esquadro dos lados", "valor": "b = c × 0,006 in", "item": "13.3", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#esquadro"},
+    {"parametro": "Comprimento definido — 1–3 ft / 30–40 ft", "valor": "±1/16 / ±1/4 in", "item": "Tabela 11", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#L", "nota": "13.4 manda o comprimento de usina para a 'Tabela 4' (que é de diâmetros); a tabela correta é a 6."},
+    {"parametro": "Torção em 3 ft — < 1/2 / 2 1/2–4 / 6–8 in", "valor": "0,032 / 0,075 / 0,100 in", "item": "Tabela 12", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#torcao"},
+    {"parametro": "Retilinidade", "valor": "1/16 in em 3 ft (1,7 mm/m)", "item": "13.6", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#retilineidade"},
+    {"parametro": "Esquadro do corte (se pedido)", "valor": "≤ 0,050 in (1,27 mm)", "item": "13.7", "cota": "esquemas/tubo-ponta-inspecao.svg#esquadro-corte"}
    ],
-   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+   "figuras": ["esquemas/tubo-retangular-estrutural-tolerancias.svg", "esquemas/tubo-ponta-inspecao.svg"]
   }
  ]
 }

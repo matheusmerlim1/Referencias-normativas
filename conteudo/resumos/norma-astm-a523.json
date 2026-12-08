@@ -22,11 +22,11 @@
    "item": "9, 18",
    "texto": "Sem costura: 2 etapas, a primeira até H = (1 + e)t / (e + t/D), e = 0,09 (A) ou 0,07 (B). ERW: 3 etapas com solda a 0° ou 90°; em tubo de comprimento único, nas duas pontas cortadas, alternando 0° e 90°; em bobina contínua, frente e fundo a 90° e dois anéis intermediários a 0°. Falhando, cortam-se novos anéis da mesma ponta, sem deixar o tubo com menos de 80 % do comprimento. Com D/t < 10, trincas internas às 6 e 12 h não reprovam.",
    "valores": [
-    {"parametro": "CP sem costura / ERW — comprimento", "valor": "≥ 2 1/2 in (63,5 mm) / ≥ 4 in (101,6 mm)", "item": "9.1, 9.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-comprimento"},
-    {"parametro": "ERW 1ª etapa (solda) — sem trinca até", "valor": "2/3 do Ø externo", "item": "9.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
-    {"parametro": "ERW 2ª etapa — sem trinca até", "valor": "1/3 do Ø, mas não menos que 5t", "item": "9.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"}
+    {"parametro": "CP sem costura / ERW — comprimento", "valor": "≥ 2 1/2 in (63,5 mm) / ≥ 4 in (101,6 mm)", "item": "9.1, 9.2", "cota": "esquemas/tubo-ensaio-achatamento.svg#cp-comprimento"},
+    {"parametro": "ERW 1ª etapa (solda) — sem trinca até", "valor": "2/3 do Ø externo", "item": "9.2", "cota": "esquemas/tubo-ensaio-achatamento.svg#H-solda"},
+    {"parametro": "ERW 2ª etapa — sem trinca até", "valor": "1/3 do Ø, mas não menos que 5t", "item": "9.2", "cota": "esquemas/tubo-ensaio-achatamento.svg#H-integridade"}
    ],
-   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+   "figuras": ["esquemas/tubo-ensaio-achatamento.svg"]
   },
   {
    "titulo": "Dimensões, comprimentos e hidrostático",
@@ -34,15 +34,15 @@
    "texto": "Tabela 3 traz parede, peso e pressão de teste por grau para NPS 4, 5, 6, 8, 10 e 12. A ponta precisa passar num anel calibrador num trecho de 4 in. Emendas (jointers) proibidas. Hidrostático em todo tubo com patamar de 5 s.",
    "valores": [
     {"parametro": "Peso (extra-forte e mais leves)", "valor": "±5 %", "item": "12.1"},
-    {"parametro": "Ø externo", "valor": "±1 %", "item": "12.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
-    {"parametro": "Ø nos 4 in da ponta — NPS ≤ 10 / NPS 12", "valor": "até −1/64 in (0,4 mm) / −1/32 in (0,8 mm)", "item": "12.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
-    {"parametro": "Anel calibrador na ponta — NPS ≤ 10 / 12", "valor": "furo 1/16 in / 3/32 in (2,4 mm) maior que o Ø tabelado", "item": "12.2", "cota": "esquemas/tubo-costura-dimensoes.svg#D"},
-    {"parametro": "Parede", "valor": "−12,5 % / +15,0 % da nominal", "item": "12.3", "cota": "esquemas/tubo-costura-dimensoes.svg#e"},
-    {"parametro": "Comprimento", "valor": "35 ft (10,7 m) a 50 ft (15,2 m)", "item": "13.1", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
+    {"parametro": "Ø externo", "valor": "±1 %", "item": "12.2", "cota": "esquemas/tubo-pipe-nps-schedule.svg#OD"},
+    {"parametro": "Ø nos 4 in da ponta — NPS ≤ 10 / NPS 12", "valor": "até −1/64 in (0,4 mm) / −1/32 in (0,8 mm)", "item": "12.2", "cota": "esquemas/tubo-ponta-inspecao.svg#D-ponta"},
+    {"parametro": "Anel calibrador na ponta — NPS ≤ 10 / 12", "valor": "furo 1/16 in / 3/32 in (2,4 mm) maior que o Ø tabelado", "item": "12.2", "cota": "esquemas/tubo-ponta-inspecao.svg#anel"},
+    {"parametro": "Parede", "valor": "−12,5 % / +15,0 % da nominal", "item": "12.3", "cota": "esquemas/tubo-pipe-nps-schedule.svg#t-min"},
+    {"parametro": "Comprimento", "valor": "35 ft (10,7 m) a 50 ft (15,2 m)", "item": "13.1", "cota": "esquemas/tubo-pipe-nps-schedule.svg#L"},
     {"parametro": "NPS 8 × 0,322 in — peso / teste A / teste B", "valor": "28,55 lb/ft / 8,96 MPa / 11,03 MPa", "item": "Tabela 3"},
     {"parametro": "NPS 4 × 0,237 in — teste A / B", "valor": "13,10 / 15,17 MPa", "item": "Tabela 3", "nota": "Na linha NPS 10 × 0,500 in a tabela traz 8.15 kg/m — o certo é 81,5 kg/m (erro da própria norma)."}
    ],
-   "figuras": ["esquemas/tubo-costura-dimensoes.svg"]
+   "figuras": ["esquemas/tubo-pipe-nps-schedule.svg", "esquemas/tubo-ponta-inspecao.svg"]
   },
   {
    "titulo": "Acabamento interno, pontas e reparos",

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 520" width="1260" height="520" role="img" aria-label="Tubo quadrado e retangular — tolerâncias: lado, parede, raio de canto, esquadro, concavidade, torção e retilineidade">
+<title>Tubo quadrado e retangular — tolerâncias: lado, parede, raio de canto, esquadro, concavidade, torção e retilineidade (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.18;stroke:#666;stroke-width:1.6}
+  .w{fill:#fff;stroke:#666;stroke-width:2}
+  .p{fill:#555;fill-opacity:.5;stroke:#444;stroke-width:1.6}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .h{fill:none;stroke:#666;stroke-width:1.2;stroke-dasharray:6 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Tubo quadrado e retangular (perfil tubular) — tolerâncias de forma</text>
+
+<!-- (a) secao -->
+<text class="b m" x="220" y="70">(a) seção transversal</text>
+<path class="s" d="M144,160 L296,160 Q320,160 320,184 L320,296 Q320,320 296,320 Q220,292 144,320 Q120,320 120,296 L120,184 Q120,160 144,160 Z"/>
+<path class="w" d="M146,176 L294,176 Q304,176 304,186 L304,290 Q304,301 293,302 Q220,278 147,302 Q136,301 136,290 L136,186 Q136,176 146,176 Z"/>
+<line class="h" x1="104" y1="320" x2="336" y2="320"/>
+<g id="cota-lado" class="cota"><line class="e" x1="120" y1="156" x2="120" y2="122"/><line class="e" x1="320" y1="156" x2="320" y2="122"/><line class="d" x1="120" y1="130" x2="320" y2="130" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="220" y="122">lado B</text><line class="e" x1="116" y1="160" x2="84" y2="160"/><line class="e" x1="116" y1="320" x2="84" y2="320"/><line class="d" x1="92" y1="160" x2="92" y2="320" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="86" y="245">H</text></g>
+<g id="cota-t" class="cota"><line class="d" x1="352" y1="236" x2="322" y2="236" marker-end="url(#a)"/><line class="d" x1="282" y1="236" x2="302" y2="236" marker-end="url(#a)"/><text x="356" y="241">t</text></g>
+<g id="cota-raio-canto" class="cota"><line class="e" x1="314" y1="166" x2="340" y2="146"/><text x="342" y="150">raio externo</text><text x="342" y="167">do canto</text></g>
+<g id="cota-esquadro" class="cota"><path class="d" d="M126,212 A48,48 0 0,1 172,166" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="150" y1="188" x2="176" y2="204"/><text x="180" y="212">esquadro</text></g>
+<g id="cota-concavidade" class="cota"><line class="d" x1="220" y1="350" x2="220" y2="322" marker-end="url(#a)"/><line class="d" x1="220" y1="282" x2="220" y2="304" marker-end="url(#a)"/><text class="m" x="220" y="370">concavidade / convexidade</text></g>
+<text class="n m" x="220" y="398">medidas do lado nos cantos; flecha da face</text>
+<text class="n m" x="220" y="415">medida contra a reta entre cantos</text>
+
+<!-- (b) torcao -->
+<text class="b m" x="660" y="70">(b) torção</text>
+<rect class="p" x="470" y="330" width="370" height="14"/><text class="n m" x="655" y="362">desempeno (superfície plana)</text>
+<polygon class="sl" points="500,270 560,270 780,250 720,270"/>
+<polygon class="sl" points="500,270 500,330 740,330 720,270"/>
+<rect class="s" x="500" y="270" width="60" height="60"/>
+<polygon class="s" points="720,270 780,250 800,310 740,330"/>
+<line class="d" x1="560" y1="330" x2="800" y2="310"/>
+<line class="h" x1="740" y1="330" x2="800" y2="330"/>
+<g id="cota-torcao" class="cota"><line class="e" x1="802" y1="310" x2="834" y2="310"/><line class="d" x1="826" y1="284" x2="826" y2="310" marker-end="url(#a)"/><line class="d" x1="826" y1="356" x2="826" y2="330" marker-end="url(#a)"/><text x="836" y="292">torção</text><text class="n" x="836" y="308">(canto erguido)</text></g>
+<text class="n m" x="660" y="398">uma ponta apoiada no desempeno; mede-se a altura</text>
+<text class="n m" x="660" y="415">do canto da outra ponta (limite por comprimento)</text>
+
+<!-- (c) retilineidade -->
+<text class="b m" x="1085" y="70">(c) retilineidade</text>
+<path class="s" d="M940,250 Q1085,210 1230,250 L1230,290 Q1085,250 940,290 Z"/>
+<line class="h" x1="930" y1="290" x2="1240" y2="290"/>
+<g id="cota-L" class="cota"><line class="e" x1="940" y1="246" x2="940" y2="182"/><line class="e" x1="1230" y1="246" x2="1230" y2="182"/><line class="d" x1="940" y1="190" x2="1230" y2="190" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="1085" y="182">comprimento L</text></g>
+<g id="cota-retilineidade" class="cota"><line class="d" x1="1085" y1="320" x2="1085" y2="292" marker-end="url(#a)"/><line class="d" x1="1085" y1="248" x2="1085" y2="268" marker-end="url(#a)"/><text class="m" x="1085" y="340">flecha</text></g>
+<text class="n m" x="1085" y="398">folga máxima entre o tubo e a régua</text>
+<text class="n m" x="1085" y="415">(limite proporcional ao comprimento)</text>
+
+<text class="n" x="20" y="460">Valem para tubos estruturais, mecânicos e perfis tubulares formados a frio ou a quente, com ou sem costura.</text>
+<text class="n" x="20" y="505">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

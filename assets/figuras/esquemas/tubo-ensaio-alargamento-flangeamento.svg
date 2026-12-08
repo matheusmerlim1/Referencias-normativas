@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 540" width="1080" height="540" role="img" aria-label="Tubo — ensaios de alargamento (mandril cônico) e de flangeamento">
+<title>Tubo — ensaios de alargamento (mandril cônico) e de flangeamento (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.15;stroke:#666;stroke-width:1.6}
+  .p{fill:#555;fill-opacity:.55;stroke:#444;stroke-width:1.6}
+  .k{fill:none;stroke:#b03a2e;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Tubo — ensaios de alargamento (mandril cônico) e de flangeamento</text>
+
+<!-- (a) alargamento -->
+<text class="b m" x="330" y="62">(a) alargamento (flare)</text>
+<polygon class="sl" points="330,334 224,150 436,150"/>
+<rect class="p" x="300" y="122" width="60" height="28"/>
+<line class="c" x1="330" y1="112" x2="330" y2="420"/>
+<path class="s" d="M270,400 L282,400 L282,250 L236,170 L224,170 L270,250 Z"/>
+<path class="s" d="M390,400 L378,400 L378,250 L424,170 L436,170 L390,250 Z"/>
+<g id="cota-expansao" class="cota"><line class="e" x1="236" y1="166" x2="236" y2="96"/><line class="e" x1="424" y1="166" x2="424" y2="96"/><line class="d" x1="236" y1="104" x2="424" y2="104" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="330" y="96">DI expandido</text><line class="d" x1="282" y1="382" x2="378" y2="382" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="330" y="374">DI original</text></g>
+<g id="cota-angulo" class="cota"><path class="d" d="M305,290.7 A50,50 0 0,1 355,290.7" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="352" y1="298" x2="404" y2="330"/><text x="406" y="336">ângulo do cone</text></g>
+<g id="cota-cp-comprimento" class="cota"><line class="e" x1="222" y1="170" x2="178" y2="170"/><line class="e" x1="268" y1="400" x2="178" y2="400"/><line class="d" x1="186" y1="170" x2="186" y2="400" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="180" y="280">comprimento</text><text class="en" x="180" y="297">da amostra</text></g>
+<g id="cota-separacao" class="cota"><path class="k" d="M436,170 L431,177 L436,183 L431,190"/><line class="e" x1="438" y1="182" x2="462" y2="206"/><text x="464" y="212">trinca / separação</text><text class="n" x="464" y="228">admitida na borda</text></g>
+<text class="n m" x="330" y="190">mandril cônico</text>
+<text class="n m" x="330" y="440">mandril cônico forçado na ponta até a expansão exigida</text>
+<text class="n m" x="330" y="457">(% do DI ou do DE); sem trinca nem ruptura na solda</text>
+
+<!-- (b) flangeamento -->
+<text class="b m" x="820" y="62">(b) flangeamento</text>
+<rect class="p" x="660" y="148" width="320" height="22"/>
+<rect class="p" x="776" y="170" width="88" height="56"/>
+<line class="c" x1="820" y1="112" x2="820" y2="420"/>
+<path class="s" d="M760,400 L760,196 Q760,182 746,182 L670,182 L670,170 L746,170 Q772,170 772,196 L772,400 Z"/>
+<path class="s" d="M880,400 L880,196 Q880,182 894,182 L970,182 L970,170 L894,170 Q868,170 868,196 L868,400 Z"/>
+<line class="d" x1="820" y1="96" x2="820" y2="144" marker-end="url(#a)"/><text class="b" x="828" y="116">F</text>
+<g id="cota-flange-largura" class="cota"><line class="e" x1="970" y1="186" x2="970" y2="236"/><line class="e" x1="880" y1="210" x2="880" y2="236"/><line class="d" x1="880" y1="228" x2="970" y2="228" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="925" y="252">largura do</text><text class="m" x="925" y="269">flange</text></g>
+<text class="n" x="984" y="164">ferramenta</text>
+<text class="n m" x="820" y="440">borda virada a 90° contra a face plana, sem trinca;</text>
+<text class="n m" x="820" y="457">largura medida da face externa do tubo (% do DE)</text>
+
+<text class="n" x="20" y="500">Os dois ensaios usam um pedaço da ponta do tubo; a expansão e a largura exigidas dependem do material e da relação DI/DE.</text>
+<text class="n" x="20" y="528">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

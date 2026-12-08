@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 520" width="1260" height="520" role="img" aria-label="Barra, arame e rebite — dobramento sobre pino, corpo de prova usinado, enrolamento em mandril e dobra sobre si">
+<title>Barra, arame e rebite — dobramento sobre pino, corpo de prova usinado, enrolamento em mandril e dobra sobre si (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .p{fill:#555;fill-opacity:.5;stroke:#444;stroke-width:1.6}
+  .wb{fill:none;stroke:#555;stroke-width:10;stroke-linecap:round}
+  .wf{fill:none;stroke:#c9c9c9;stroke-width:6;stroke-linecap:round}
+  .wh{fill:none;stroke:#999;stroke-width:2;stroke-dasharray:4 3}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .h{fill:none;stroke:#666;stroke-width:1.2;stroke-dasharray:6 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Barra, arame e rebite — dobramento a frio sobre pino (Ø do pino em função de d)</text>
+
+<!-- (a) barra sobre pino -->
+<text class="b m" x="220" y="70">(a) barra dobrada sobre pino</text>
+<path class="s" d="M340,178 L200,178 A62,62 0 0,0 200,302 L340,302 L340,274 L200,274 A34,34 0 0,1 200,206 L340,206 Z"/>
+<circle class="p" cx="200" cy="240" r="34"/>
+<g id="cota-pino" class="cota"><line class="d" x1="166" y1="240" x2="234" y2="240" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="220" y1="244" x2="262" y2="330"/><text class="m" x="270" y="348">Ø do pino = n · d</text></g>
+<g id="cota-secao" class="cota"><line class="e" x1="342" y1="178" x2="368" y2="178"/><line class="e" x1="342" y1="206" x2="368" y2="206"/><line class="d" x1="360" y1="150" x2="360" y2="178" marker-end="url(#a)"/><line class="d" x1="360" y1="234" x2="360" y2="206" marker-end="url(#a)"/><text x="368" y="198">d</text></g>
+<g id="cota-angulo" class="cota"><path class="d" d="M200,150 A90,90 0 0,0 200,330" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="104" y="246">ângulo</text></g>
+<text class="n m" x="220" y="392">d = Ø da barra / do arame ou espessura</text>
+<text class="n m" x="220" y="409">do corpo de prova; dobra sem trinca</text>
+
+<!-- (b) CP usinado -->
+<text class="b m" x="590" y="70">(b) CP usinado de barra grossa</text>
+<circle class="h" cx="500" cy="230" r="70" fill="none"/>
+<rect class="s" x="466" y="212" width="68" height="36" rx="4"/>
+<text class="n m" x="500" y="324">seção da barra</text>
+<line class="e" x1="536" y1="230" x2="612" y2="220"/>
+<rect class="s" x="620" y="180" width="110" height="64" rx="12"/>
+<g id="cota-aresta" class="cota"><line class="e" x1="726" y1="184" x2="756" y2="154"/><text x="740" y="146">raio da aresta</text></g>
+<line class="e" x1="620" y1="248" x2="620" y2="282"/><line class="e" x1="730" y1="248" x2="730" y2="282"/>
+<g id="cota-secao-usinada" class="cota"><line class="d" x1="620" y1="274" x2="730" y2="274" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="675" y="296">largura × espessura</text></g>
+<text class="n m" x="590" y="392">material grosso: CP usinado com seção</text>
+<text class="n m" x="590" y="409">reduzida e arestas arredondadas</text>
+
+<!-- (c) arame em mandril -->
+<text class="b m" x="880" y="70">(c) arame enrolado</text>
+<rect class="p" x="860" y="126" width="40" height="220"/>
+<path class="wh" d="M908,158 Q880,166 852,182"/><path class="wh" d="M908,190 Q880,198 852,214"/><path class="wh" d="M908,222 Q880,230 852,246"/><path class="wh" d="M908,254 Q880,262 852,278"/><path class="wh" d="M908,286 Q880,294 852,310"/>
+<path class="wb" d="M852,150 Q880,166 908,158"/><path class="wf" d="M852,150 Q880,166 908,158"/><path class="wb" d="M852,182 Q880,198 908,190"/><path class="wf" d="M852,182 Q880,198 908,190"/><path class="wb" d="M852,214 Q880,230 908,222"/><path class="wf" d="M852,214 Q880,230 908,222"/><path class="wb" d="M852,246 Q880,262 908,254"/><path class="wf" d="M852,246 Q880,262 908,254"/><path class="wb" d="M852,278 Q880,294 908,286"/><path class="wf" d="M852,278 Q880,294 908,286"/><path class="wb" d="M852,310 Q880,326 908,318"/><path class="wf" d="M852,310 Q880,326 908,318"/>
+<g id="cota-arame-mandril" class="cota"><line class="e" x1="860" y1="122" x2="860" y2="96"/><line class="e" x1="900" y1="122" x2="900" y2="96"/><line class="d" x1="860" y1="104" x2="900" y2="104" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="880" y="92">Ø do mandril</text></g>
+<line class="e" x1="910" y1="256" x2="950" y2="272"/><text class="n" x="952" y="278">arame</text>
+<text class="n m" x="880" y="392">volta(s) completa(s) em mandril</text>
+<text class="n m" x="880" y="409">= múltiplo do Ø do arame</text>
+
+<!-- (d) sobre si -->
+<text class="b m" x="1140" y="70">(d) dobrada sobre si</text>
+<path class="s" d="M1230,212 L1090,212 A28,28 0 0,0 1090,268 L1230,268 L1230,240 Z"/>
+<line class="d" x1="1090" y1="240" x2="1230" y2="240"/>
+<line class="d" x1="1160" y1="150" x2="1160" y2="206" marker-end="url(#a)"/><line class="d" x1="1160" y1="330" x2="1160" y2="274" marker-end="url(#a)"/>
+<g id="cota-sobre-si" class="cota"><line class="e" x1="1066" y1="244" x2="1050" y2="310"/><text class="m" x="1080" y="328">plana, encostada</text></g>
+<text class="n m" x="1140" y="392">sem pino: as abas encostam</text>
+<text class="n m" x="1140" y="409">(barra fina, haste de rebite)</text>
+
+<text class="n" x="20" y="460">Ensaio de dutilidade: o lado de fora da dobra não pode trincar. O Ø do pino ou mandril cresce com o grau e a espessura do material.</text>
+<text class="n" x="20" y="505">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

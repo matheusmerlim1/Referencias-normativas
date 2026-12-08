@@ -32,12 +32,12 @@
    "item": "10, 13",
    "texto": "Só em tubo redondo, um por lote (mesmo tamanho, parede e corrida). Com costura: solda a 90° da força, 3 etapas — ductilidade da solda, ductilidade fora da solda, sanidade (até romper ou encostar as paredes). Sem costura ≥ 2 3/8 in: 2 etapas, a primeira até a distância H = (1 + e)t / (e + t/D), com e = 0,09 (A), 0,07 (B), 0,06 (C). Com D/t < 10, trincas internas às 6 e 12 horas não reprovam. Laminação ou falta de fusão reprova.",
    "valores": [
-    {"parametro": "CP com costura — comprimento", "valor": "≥ 4 in (102 mm)", "item": "10.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-comprimento"},
-    {"parametro": "1ª etapa (solda) — sem trinca até", "valor": "2/3 do Ø externo", "item": "10.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
-    {"parametro": "2ª etapa — sem trinca até", "valor": "1/2 do Ø externo, mas não menos que 5t", "item": "10.2", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-H"},
-    {"parametro": "CP sem costura (Ø ≥ 2 3/8 in) — comprimento", "valor": "≥ 2 1/2 in (63,5 mm)", "item": "10.3", "cota": "esquemas/asme-ii-tubo-ensaios.svg#achat-comprimento"}
+    {"parametro": "CP com costura — comprimento", "valor": "≥ 4 in (102 mm)", "item": "10.2", "cota": "esquemas/tubo-ensaio-achatamento.svg#cp-comprimento"},
+    {"parametro": "1ª etapa (solda) — sem trinca até", "valor": "2/3 do Ø externo", "item": "10.2", "cota": "esquemas/tubo-ensaio-achatamento.svg#H-solda"},
+    {"parametro": "2ª etapa — sem trinca até", "valor": "1/2 do Ø externo, mas não menos que 5t", "item": "10.2", "cota": "esquemas/tubo-ensaio-achatamento.svg#H-integridade"},
+    {"parametro": "CP sem costura (Ø ≥ 2 3/8 in) — comprimento", "valor": "≥ 2 1/2 in (63,5 mm)", "item": "10.3", "cota": "esquemas/tubo-ensaio-achatamento.svg#cp-comprimento"}
    ],
-   "figuras": ["esquemas/asme-ii-tubo-ensaios.svg"]
+   "figuras": ["esquemas/tubo-ensaio-achatamento.svg"]
   },
   {
    "titulo": "Tolerâncias dimensionais",
@@ -48,14 +48,14 @@
     {"parametro": "Lado externo — até 2 1/2 in / 2 1/2–3 1/2 / 3 1/2–5 1/2 in", "valor": "±0,020 / ±0,025 / ±0,030 in", "item": "Tabela 3", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#H"},
     {"parametro": "Lado externo — acima de 5 1/2 in", "valor": "±1 % do lado maior (inclui convexidade/concavidade)", "item": "Tabela 3", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#H"},
     {"parametro": "Parede", "valor": "−10 % / +10 % da nominal (fora o cordão)", "item": "11.2", "cota": "esquemas/perfis-laminados-tubo-retangular.svg#t"},
-    {"parametro": "Comprimento específico — até 22 ft (6,7 m)", "valor": "+1/2 / −1/4 in (+12,7 / −6,4 mm)", "item": "Tabela 4", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
-    {"parametro": "Comprimento específico — 22 a 44 ft", "valor": "+3/4 / −1/4 in (+19,0 / −6,4 mm)", "item": "Tabela 4", "cota": "esquemas/tubo-costura-dimensoes.svg#L"},
-    {"parametro": "Retilinidade", "valor": "1/8 in × comprimento (ft) / 5 — 10,4 mm × comprimento (m) / 5", "item": "11.4", "cota": "esquemas/tubo-costura-dimensoes.svg#retilinidade"},
-    {"parametro": "Esquadro dos lados", "valor": "90° ± 2°", "item": "11.5", "cota": "esquemas/tubo-costura-dimensoes.svg#esquadro"},
-    {"parametro": "Raio externo do canto", "valor": "≤ 3 × parede nominal", "item": "11.6", "cota": "esquemas/tubo-costura-dimensoes.svg#raio-canto"},
-    {"parametro": "Torção — medição", "valor": "diferença de altura dos cantos; não a menos de 2 in das pontas", "item": "11.7", "cota": "esquemas/tubo-costura-dimensoes.svg#torcao"}
+    {"parametro": "Comprimento específico — até 22 ft (6,7 m)", "valor": "+1/2 / −1/4 in (+12,7 / −6,4 mm)", "item": "Tabela 4", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#L"},
+    {"parametro": "Comprimento específico — 22 a 44 ft", "valor": "+3/4 / −1/4 in (+19,0 / −6,4 mm)", "item": "Tabela 4", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#L"},
+    {"parametro": "Retilinidade", "valor": "1/8 in × comprimento (ft) / 5 — 10,4 mm × comprimento (m) / 5", "item": "11.4", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#retilineidade"},
+    {"parametro": "Esquadro dos lados", "valor": "90° ± 2°", "item": "11.5", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#esquadro"},
+    {"parametro": "Raio externo do canto", "valor": "≤ 3 × parede nominal", "item": "11.6", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#raio-canto"},
+    {"parametro": "Torção — medição", "valor": "diferença de altura dos cantos; não a menos de 2 in das pontas", "item": "11.7", "cota": "esquemas/tubo-retangular-estrutural-tolerancias.svg#torcao"}
    ],
-   "figuras": ["esquemas/perfis-laminados-tubo-retangular.svg", "esquemas/tubo-costura-dimensoes.svg"]
+   "figuras": ["esquemas/perfis-laminados-tubo-retangular.svg", "esquemas/tubo-retangular-estrutural-tolerancias.svg"]
   },
   {
    "titulo": "Defeitos, reparo e reteste",
