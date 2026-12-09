@@ -288,7 +288,11 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    (NBR 10443, Tooke). 269 cotas em 83 resumos → tinta-rendimento-teorico-camada (29), tinta-demao-umida-seca-pente (41),
    tinta-demao-espessa-limites-defeitos (12), tinta-secagem-estagios-pelicula, tinta-celula-potencial-falha, tinta-paineis-substratos (30),
    tinta-pelicula-ensaio-aplicacao-cura (26), tinta-cobertura-brilho-cor, tinta-pelicula-seca-produto-camadas (8).
-   Próximo (opcional): cordoalha-zincada-ensaios (15 resumos, 130 cotas), tela-cerca-tipos (12, 116), fixadores-camadas-superficiais (12)…
+   LOTE 20 (09/dez): cordoalha-zincada-ensaios, tela-cerca-tipos e fixadores-camadas-superficiais APAGADOS; 276 cotas em 46 resumos →
+   cordoalha-construcao-passo-fios (14), cordoalha-emendas-carretel (9), cordoalha-ensaio-tracao-alongamento (11), tela-alambrado-losango-ourela (6),
+   tela-campestre-fios-graduados, tela-hexagonal-dupla-torcao, gabiao-colchao-hexagonal-caixa, arame-revestido-pvc-ensaios (4),
+   fixador-rosca-revestida-folga (11), fixador-revestimento-sistemas-camadas (12) + arame-zincado-aderencia-mandril, arame-revestido-metalico.
+   Próximo (opcional): rever o ranking por uso (git ls-files conteudo/resumos | contagem de "cota": "esquemas/…").
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`

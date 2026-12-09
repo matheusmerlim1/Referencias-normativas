@@ -7,10 +7,10 @@
    "item": "1, 3, 5, 8",
    "texto": "Cordoalha de 7 fios (um fio central envolvido por seis em hélice) para concreto pré-tracionado e pós-tracionado. Tipos: baixa relaxação (padrão) e aliviada de tensões (relaxação normal, só se pedida). Graus 1725 [250] e 1860 [270] = resistência mínima sobre a área nominal. Aço carbono trefilado a seco; após o encordoamento, tratamento termomecânico contínuo (baixa relaxação) ou só térmico (relaxação normal); cores de revenido são normais. Produto definido só por propriedades mecânicas (química e corrida não rastreadas; rastreio pelo rolo). Encordoamento à direita ou à esquerda, mas não emendar sentidos diferentes. Sem emendas na cordoalha pronta, salvo permissão; cortada sem amarração, os fios não podem saltar (se voltam à mão, aceita-se). Não pode ser oleada; ferrugem leve sem pites visíveis é aceita.",
    "valores": [
-    {"parametro": "Passo da hélice", "valor": "12 a 16 × Ø nominal da cordoalha", "item": "3.1.1", "cota": "esquemas/cordoalha-zincada-ensaios.svg#passo"},
-    {"parametro": "Emenda de topo soldada em fio individual", "valor": "no máx. 1 em cada 45 m (150 ft) de cordoalha; nenhuma se pedida \"sem solda\"", "item": "8.1.3, 8.1.4", "cota": "esquemas/cordoalha-zincada-ensaios.svg#distancia-emendas"}
+    {"parametro": "Passo da hélice", "valor": "12 a 16 × Ø nominal da cordoalha", "item": "3.1.1", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#passo"},
+    {"parametro": "Emenda de topo soldada em fio individual", "valor": "no máx. 1 em cada 45 m (150 ft) de cordoalha; nenhuma se pedida \"sem solda\"", "item": "8.1.3, 8.1.4", "cota": "esquemas/cordoalha-emendas-carretel.svg#distancia-emendas"}
    ],
-   "figuras": ["esquemas/cordoalha-zincada-ensaios.svg"]
+   "figuras": ["esquemas/cordoalha-construcao-passo-fios.svg", "esquemas/cordoalha-emendas-carretel.svg"]
   },
   {
    "titulo": "Propriedades mecânicas",
@@ -18,30 +18,30 @@
    "texto": "Ensaios pela A370 Anexo A7 (e E328 para relaxação). Escoamento = carga a 1 % de alongamento sob carga, com extensômetro de resolução ≤ 0,0001 mm/mm. Alongamento total = 1 % + movimento entre garras após o escoamento, sobre a nova distância entre garras. Relaxação em 1000 h (ou ≥ 200 h extrapolado com histórico), sem pré-carga, carga aplicada em 3 a 5 min e leitura 1 min depois, sem sobrecarga. Uma amostra por lote de 18 t (20 tons), tirada da ponta do rolo, sem emenda de fio.",
    "valores": [
     {"parametro": "Escoamento mín. (carga a 1 %)", "valor": "90 % (baixa relaxação) / 85 % (relaxação normal) da ruptura mínima", "item": "6.3"},
-    {"parametro": "Alongamento total mín. / base de medida", "valor": "3,5 % / ≥ 600 mm (24 in)", "item": "6.4", "cota": "esquemas/cordoalha-zincada-ensaios.svg#entre-garras"},
+    {"parametro": "Alongamento total mín. / base de medida", "valor": "3,5 % / ≥ 600 mm (24 in)", "item": "6.4", "cota": "esquemas/cordoalha-ensaio-tracao-alongamento.svg#base-alongamento"},
     {"parametro": "Relaxação máx. em 1000 h (baixa relaxação)", "valor": "2,5 % com 70 % da ruptura; 3,5 % com 80 %", "item": "6.5"},
     {"parametro": "Temperatura do ensaio de relaxação", "valor": "20 ± 2 °C", "item": "6.5.2"},
-    {"parametro": "Base de medida na relaxação", "valor": "≥ 60 × Ø nominal (ou 40 × Ø se exceder a máquina)", "item": "6.5.7", "cota": "esquemas/cordoalha-zincada-ensaios.svg#entre-garras"},
-    {"parametro": "Grau 1860 — 12,70 mm: ruptura / área / massa", "valor": "183,7 kN / 98,7 mm² / 775 kg/km", "item": "Tabela 1", "cota": "esquemas/cordoalha-zincada-ensaios.svg#diametro-nominal"},
-    {"parametro": "Grau 1860 — 15,24 mm: ruptura / área / massa", "valor": "260,7 kN / 140,0 mm² / 1102 kg/km", "item": "Tabela 1", "cota": "esquemas/cordoalha-zincada-ensaios.svg#diametro-nominal"},
-    {"parametro": "Grau 1860 — 9,53 / 11,11 mm: ruptura", "valor": "102,3 / 137,9 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-zincada-ensaios.svg#diametro-nominal"},
-    {"parametro": "Grau 1725 — 6,4 / 9,5 / 12,7 / 15,2 mm: ruptura", "valor": "40,0 / 89,0 / 160,1 / 240,2 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-zincada-ensaios.svg#diametro-nominal"},
+    {"parametro": "Base de medida na relaxação", "valor": "≥ 60 × Ø nominal (ou 40 × Ø se exceder a máquina)", "item": "6.5.7", "cota": "esquemas/cordoalha-ensaio-tracao-alongamento.svg#base-relaxacao"},
+    {"parametro": "Grau 1860 — 12,70 mm: ruptura / área / massa", "valor": "183,7 kN / 98,7 mm² / 775 kg/km", "item": "Tabela 1", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#diametro-nominal"},
+    {"parametro": "Grau 1860 — 15,24 mm: ruptura / área / massa", "valor": "260,7 kN / 140,0 mm² / 1102 kg/km", "item": "Tabela 1", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#diametro-nominal"},
+    {"parametro": "Grau 1860 — 9,53 / 11,11 mm: ruptura", "valor": "102,3 / 137,9 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#diametro-nominal"},
+    {"parametro": "Grau 1725 — 6,4 / 9,5 / 12,7 / 15,2 mm: ruptura", "valor": "40,0 / 89,0 / 160,1 / 240,2 kN", "item": "Tabela 1", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#diametro-nominal"},
     {"parametro": "Grau 1860 — 12,70 mm: carga inicial / mín. a 1 % (baixa / normal)", "valor": "18,4 kN / 165,3 / 156,1 kN", "item": "Tabela 2"}
    ],
-   "figuras": ["esquemas/cordoalha-zincada-ensaios.svg"]
+   "figuras": ["esquemas/cordoalha-ensaio-tracao-alongamento.svg", "esquemas/cordoalha-construcao-passo-fios.svg"]
   },
   {
    "titulo": "Diâmetro e tolerâncias",
    "item": "7, Tabela 3",
    "texto": "Tamanho = Ø nominal da cordoalha medido sobre as cristas dos fios. O fio central é sempre mais grosso que qualquer fio externo. Variação de área não reprova se os diâmetros estiverem nas tolerâncias. Cordoalhas especiais até 19 mm podem ser usadas com ruptura definida e o mesmo critério de escoamento.",
    "valores": [
-    {"parametro": "Tolerância de Ø — grau 1725", "valor": "±0,40 mm (±0,016 in)", "item": "7.3.1", "cota": "esquemas/cordoalha-zincada-ensaios.svg#diametro-nominal"},
-    {"parametro": "Tolerância de Ø — grau 1860", "valor": "+0,65 / −0,15 mm (+0,026 / −0,006 in)", "item": "7.3.2", "cota": "esquemas/cordoalha-zincada-ensaios.svg#diametro-nominal"},
-    {"parametro": "Fio central maior que o externo, mín. — 9,5 / 12,7 / 15,2 mm", "valor": "0,051 / 0,076 / 0,102 mm", "item": "Tabela 3", "cota": "esquemas/cordoalha-zincada-ensaios.svg#fio"},
-    {"parametro": "Ø nominal máx. de cordoalha especial", "valor": "19 mm (0,750 in)", "item": "7.4", "cota": "esquemas/cordoalha-zincada-ensaios.svg#diametro-nominal"},
-    {"parametro": "Ø mínimo do núcleo do carretel ou rolo", "valor": "610 mm (24 in)", "item": "14.1", "cota": "esquemas/cordoalha-zincada-ensaios.svg#mandril", "nota": "Raio de enrolamento na embalagem; o esquema mostra o enrolamento em mandril."}
+    {"parametro": "Tolerância de Ø — grau 1725", "valor": "±0,40 mm (±0,016 in)", "item": "7.3.1", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#diametro-nominal"},
+    {"parametro": "Tolerância de Ø — grau 1860", "valor": "+0,65 / −0,15 mm (+0,026 / −0,006 in)", "item": "7.3.2", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#diametro-nominal"},
+    {"parametro": "Fio central maior que o externo, mín. — 9,5 / 12,7 / 15,2 mm", "valor": "0,051 / 0,076 / 0,102 mm", "item": "Tabela 3", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#fio-central"},
+    {"parametro": "Ø nominal máx. de cordoalha especial", "valor": "19 mm (0,750 in)", "item": "7.4", "cota": "esquemas/cordoalha-construcao-passo-fios.svg#diametro-nominal"},
+    {"parametro": "Ø mínimo do núcleo do carretel ou rolo", "valor": "610 mm (24 in)", "item": "14.1", "cota": "esquemas/cordoalha-emendas-carretel.svg#nucleo-carretel", "nota": "Raio de enrolamento na embalagem; o esquema mostra o enrolamento em mandril."}
    ],
-   "figuras": ["esquemas/cordoalha-zincada-ensaios.svg"]
+   "figuras": ["esquemas/cordoalha-construcao-passo-fios.svg", "esquemas/cordoalha-emendas-carretel.svg"]
   },
   {
    "titulo": "Aderência para tirantes protendidos no solo (S1)",

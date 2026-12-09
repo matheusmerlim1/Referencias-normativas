@@ -7,27 +7,27 @@
    "item": "3, 5, 6, 10, Tabela 1",
    "texto": "Tela de arame aluminizado antes de tecer (arame pela A817, revestimento Tipo I), enrolado em hélice e entrelaçado formando losangos aproximadamente quadrados, sem nós. Ourela (borda) de dois tipos: dobrada (knuckled — pontas de pares de fios entrelaçadas e voltadas em laço fechado) ou torcida (pares torcidos em hélice fechada de 1 1/2 volta de máquina = 3 torções, com pontas cortadas em bisel). \"Contagem de losangos\" = nº de aberturas de uma borda à outra (típica na Tabela 1, ex.: malha 2 in em 60 in de altura → 17 1/2), podendo variar desde que constante no lote. Padrão: malha 2 ou 2 1/8 in até 60 in de altura → as duas ourelas dobradas; 72 in ou mais → uma dobrada e uma torcida; malha < 2 in → sempre dobrada. Ourela torcida abaixo de 72 in não é recomendada (segurança do usuário).",
    "valores": [
-    {"parametro": "Laço da ourela dobrada — abertura", "valor": "fechado ou com abertura menor que o Ø do fio", "item": "3.1.3", "cota": "esquemas/tela-cerca-tipos.svg#fio-topo"},
-    {"parametro": "Ponta livre após a torção da ourela", "valor": "≥ 1/4 in (6,4 mm)", "item": "3.1.4", "cota": "esquemas/tela-cerca-tipos.svg#torcao"},
-    {"parametro": "Malha mínima para ourela torcida", "valor": "2 in (50,8 mm)", "item": "3.1.4", "cota": "esquemas/tela-cerca-tipos.svg#malha"},
-    {"parametro": "Altura a partir da qual uma ourela é torcida (padrão)", "valor": "72 in (1830 mm)", "item": "10.1", "cota": "esquemas/tela-cerca-tipos.svg#altura-tela"}
+    {"parametro": "Laço da ourela dobrada — abertura", "valor": "fechado ou com abertura menor que o Ø do fio", "item": "3.1.3", "cota": "esquemas/tela-alambrado-losango-ourela.svg#ourela-dobrada"},
+    {"parametro": "Ponta livre após a torção da ourela", "valor": "≥ 1/4 in (6,4 mm)", "item": "3.1.4", "cota": "esquemas/tela-alambrado-losango-ourela.svg#ourela-torcida"},
+    {"parametro": "Malha mínima para ourela torcida", "valor": "2 in (50,8 mm)", "item": "3.1.4", "cota": "esquemas/tela-alambrado-losango-ourela.svg#ourela-torcida"},
+    {"parametro": "Altura a partir da qual uma ourela é torcida (padrão)", "valor": "72 in (1830 mm)", "item": "10.1", "cota": "esquemas/tela-alambrado-losango-ourela.svg#ourela-torcida"}
    ],
-   "figuras": ["esquemas/tela-cerca-tipos.svg"]
+   "figuras": ["esquemas/tela-alambrado-losango-ourela.svg"]
   },
   {
    "titulo": "Malha, arame e altura",
    "item": "7–9, Tabela 2, Fig. 1, X1",
    "texto": "Malha = menor distância livre entre fios paralelos, média de duas leituras a 90°. Combinações padrão de Ø × malha × altura na Tabela 2 (alturas de 36 a 144 in); malhas de 3/8, 1/2 e 5/8 in são de segurança (anti-escalada). Altura = medida total entre pontas das torções ou laços.",
    "valores": [
-    {"parametro": "Ø do arame revestido (gage)", "valor": "0,192 (6) / 0,148 (9) / 0,128 (10 1/2) / 0,120 (11) / 0,113 in (11 1/2) = 4,88 / 3,76 / 3,25 / 3,05 / 2,87 mm", "item": "Tabela 2, X1", "cota": "esquemas/tela-cerca-tipos.svg#fio"},
-    {"parametro": "Tolerância do Ø revestido", "valor": "± 0,005 in (0,13 mm)", "item": "8.1", "cota": "esquemas/tela-cerca-tipos.svg#fio"},
-    {"parametro": "Malhas padrão", "valor": "2 1/8, 2, 1 3/4, 1, 5/8, 1/2, 3/8 in (54 a 9,5 mm)", "item": "Tabela 2", "cota": "esquemas/tela-cerca-tipos.svg#malha"},
-    {"parametro": "Tolerância da malha — > 1 in / ≤ 1 in", "valor": "± 1/8 in (3,2 mm) / ± 1/16 in (1,6 mm)", "item": "7.2", "cota": "esquemas/tela-cerca-tipos.svg#malha"},
-    {"parametro": "Altura e largura do losango — malha 3/8 / 1/2 / 5/8 in", "valor": "3/4 / 15/16 / 1 1/8 in", "item": "Fig. 1", "cota": "esquemas/tela-cerca-tipos.svg#malha", "nota": "Lido da tabela da figura."},
-    {"parametro": "Alturas padrão", "valor": "36 a 144 in (910 a 3660 mm); sob encomenda até 20 ft", "item": "9.1, Tabela 2", "cota": "esquemas/tela-cerca-tipos.svg#altura-tela", "nota": "A norma converte 20 ft em 6,56 m — erro da própria norma (20 ft = 6,10 m)."},
-    {"parametro": "Tolerância da altura — malha ≥ 1 in / < 1 in", "valor": "± 1 in (25 mm) / ± 1/2 in (13 mm)", "item": "9.1", "cota": "esquemas/tela-cerca-tipos.svg#altura-tela"}
+    {"parametro": "Ø do arame revestido (gage)", "valor": "0,192 (6) / 0,148 (9) / 0,128 (10 1/2) / 0,120 (11) / 0,113 in (11 1/2) = 4,88 / 3,76 / 3,25 / 3,05 / 2,87 mm", "item": "Tabela 2, X1", "cota": "esquemas/tela-alambrado-losango-ourela.svg#fio"},
+    {"parametro": "Tolerância do Ø revestido", "valor": "± 0,005 in (0,13 mm)", "item": "8.1", "cota": "esquemas/tela-alambrado-losango-ourela.svg#fio"},
+    {"parametro": "Malhas padrão", "valor": "2 1/8, 2, 1 3/4, 1, 5/8, 1/2, 3/8 in (54 a 9,5 mm)", "item": "Tabela 2", "cota": "esquemas/tela-alambrado-losango-ourela.svg#malha"},
+    {"parametro": "Tolerância da malha — > 1 in / ≤ 1 in", "valor": "± 1/8 in (3,2 mm) / ± 1/16 in (1,6 mm)", "item": "7.2", "cota": "esquemas/tela-alambrado-losango-ourela.svg#malha"},
+    {"parametro": "Altura e largura do losango — malha 3/8 / 1/2 / 5/8 in", "valor": "3/4 / 15/16 / 1 1/8 in", "item": "Fig. 1", "cota": "esquemas/tela-alambrado-losango-ourela.svg#losango", "nota": "Lido da tabela da figura."},
+    {"parametro": "Alturas padrão", "valor": "36 a 144 in (910 a 3660 mm); sob encomenda até 20 ft", "item": "9.1, Tabela 2", "cota": "esquemas/tela-alambrado-losango-ourela.svg#altura-tela", "nota": "A norma converte 20 ft em 6,56 m — erro da própria norma (20 ft = 6,10 m)."},
+    {"parametro": "Tolerância da altura — malha ≥ 1 in / < 1 in", "valor": "± 1 in (25 mm) / ± 1/2 in (13 mm)", "item": "9.1", "cota": "esquemas/tela-alambrado-losango-ourela.svg#altura-tela"}
    ],
-   "figuras": ["esquemas/tela-cerca-tipos.svg"]
+   "figuras": ["esquemas/tela-alambrado-losango-ourela.svg"]
   },
   {
    "titulo": "Revestimento, ruptura, rolos e amostragem",
@@ -37,10 +37,10 @@
     {"parametro": "Massa mín. de Al — Ø 4,88 / 3,76 / 3,43 mm", "valor": "122 g/m² (0,40 oz/ft²)", "item": "Tabela 3"},
     {"parametro": "Massa mín. de Al — Ø 3,05 / 2,87 mm", "valor": "107 / 92 g/m²", "item": "Tabela 3"},
     {"parametro": "Carga de ruptura mín. — Ø 4,88 / 3,76 e 3,43 / 3,05 / 2,87 mm", "valor": "9650 / 5740 / 3780 / 3340 N", "item": "Tabela 4"},
-    {"parametro": "Comprimento padrão do rolo", "valor": "50 ft (15,24 m) ± 1 %", "item": "14.1", "cota": "esquemas/tela-cerca-tipos.svg#espaco-estacas"},
-    {"parametro": "Redução máx. da altura sob a tração de medição", "valor": "1/16 in por ft de altura (5,3 mm/m) ou 1/2 in (12,7 mm), o menor", "item": "14.2", "cota": "esquemas/tela-cerca-tipos.svg#altura-tela"}
+    {"parametro": "Comprimento padrão do rolo", "valor": "50 ft (15,24 m) ± 1 %", "item": "14.1", "cota": "esquemas/tela-alambrado-losango-ourela.svg#comprimento-rolo"},
+    {"parametro": "Redução máx. da altura sob a tração de medição", "valor": "1/16 in por ft de altura (5,3 mm/m) ou 1/2 in (12,7 mm), o menor", "item": "14.2", "cota": "esquemas/tela-alambrado-losango-ourela.svg#reducao-altura"}
    ],
-   "figuras": ["esquemas/tela-cerca-tipos.svg"]
+   "figuras": ["esquemas/tela-alambrado-losango-ourela.svg"]
   }
  ]
 }
