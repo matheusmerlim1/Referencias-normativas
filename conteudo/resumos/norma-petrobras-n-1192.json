@@ -17,12 +17,12 @@
     {"parametro": "Sais solúveis na superfície (antes e depois do preparo)", "valor": "≤ 30 mg/m² (3 µg/cm²)", "item": "Tab. 1"},
     {"parametro": "Passes de esmeril nas quinas (grau P2)", "valor": "3", "item": "Tab. 1"},
     {"parametro": "Área danificada tratável com ferramenta rotativa após edificação", "valor": "até 2 % (acima: jato Sa 2½)", "item": "Tab. 1"},
-    {"parametro": "Perfil mínimo com ferramenta rotativa (SP11)", "valor": "50 µm", "item": "Tab. 1, 5.1.3.3", "cota": "esquemas/pintura-preparo-superficie.svg#perfil"},
-    {"parametro": "Perfil de rugosidade requerido", "valor": "50 µm a 80 µm", "item": "Tab. 1", "cota": "esquemas/pintura-preparo-superficie.svg#perfil"},
+    {"parametro": "Perfil mínimo com ferramenta rotativa (SP11)", "valor": "50 µm", "item": "Tab. 1, 5.1.3.3", "cota": "esquemas/pintura-preparo-manual-mecanico-retoque.svg#perfil-minimo"},
+    {"parametro": "Perfil de rugosidade requerido", "valor": "50 µm a 80 µm", "item": "Tab. 1", "cota": "esquemas/jato-perfil-ancoragem-medicao.svg#perfil"},
     {"parametro": "Poeira após preparo", "valor": "rating 1 (ISO 8502-3)", "item": "Tab. 1"},
     {"parametro": "Espessura seca — tolerância da tinta N-2680", "valor": "-10 % a +20 % da especificada", "item": "Tab. 1 Nota a)", "nota": "demais tintas: critério 90/10"}
    ],
-   "figuras": ["esquemas/pintura-preparo-superficie.svg"]
+   "figuras": ["esquemas/pintura-preparo-manual-mecanico-retoque.svg", "esquemas/jato-perfil-ancoragem-medicao.svg"]
   },
   {
    "titulo": "Construção de blocos — faixas sem pintura",
@@ -54,28 +54,28 @@
     {"parametro": "Petroleiro — área pintada abaixo do convés principal", "valor": "3,0 m", "item": "5.4.1 b), Fig. 2", "cota": "esquemas/embarcacao-pintura-casco-tanques.svg#conves-tanque", "nota": "medido nas anteparas longitudinais laterais"},
     {"parametro": "Rodapé em volta do pé da transversal de convés", "valor": "cerca de 200 mm", "item": "Fig. 2 Nota, Fig. 3", "cota": "esquemas/embarcacao-pintura-casco-tanques.svg#rodape"},
     {"parametro": "Travessas — faixa superior pintada", "valor": "até 300 mm de altura", "item": "Tab. A.3 Nota 2", "cota": "esquemas/embarcacao-pintura-casco-tanques.svg#travessa"},
-    {"parametro": "Produtos claros sem álcool/nafta — N-2680", "valor": "2 demãos de ≥ 160 µm", "item": "5.4.2.2", "cota": "esquemas/pintura-esquema-camadas.svg#eps-demao"},
-    {"parametro": "Produtos claros com álcool ou nafta — novolac N-2912 tipo II", "valor": "1 demão de 450 µm", "item": "5.4.2.3", "cota": "esquemas/pintura-esquema-camadas.svg#eps-demao"}
+    {"parametro": "Produtos claros sem álcool/nafta — N-2680", "valor": "2 demãos de ≥ 160 µm", "item": "5.4.2.2", "cota": "esquemas/pintura-esquema-por-condicao.svg#interno"},
+    {"parametro": "Produtos claros com álcool ou nafta — novolac N-2912 tipo II", "valor": "1 demão de 450 µm", "item": "5.4.2.3", "cota": "esquemas/pintura-esquema-por-condicao.svg#interno"}
    ],
-   "figuras": ["esquemas/embarcacao-pintura-casco-tanques.svg", "esquemas/pintura-esquema-camadas.svg"]
+   "figuras": ["esquemas/embarcacao-pintura-casco-tanques.svg", "esquemas/pintura-esquema-por-condicao.svg"]
   },
   {
    "titulo": "Esquemas do Anexo A",
    "item": "Tab. A.1 a A.3",
    "texto": "Áreas externas (A.1): construção com jato Sa 2½, shop primer de zinco, hidrojato WJ-2 e epóxi N-2680; no fundo e boottop, selante epóxi (tie coat) e anti-incrustante autopolível sem estanho; no costado, conveses e superestrutura, acabamento PU acrílico N-2677. Manutenção 1 (hidrojato) ou 2 (Sa 2 + holding primer epóxi + lavagem). Mastros e guindastes podem receber aspersão térmica de zinco + selante + PU (alumínio aspergido não é mais aceito no externo). Linhas de vapor e condensado: novolac tipo II. Áreas internas (A.2, A.3): N-2680 + N-2677 ou só N-2680 sob isolamento; pisos com antiderrapante; tanques de lastro, carga e coferdames com 1ª demão com aditivo para inspeção UV e última demão branca. Todas as espessuras são de película seca.",
    "valores": [
-    {"parametro": "Shop primer de zinco (ZSP)", "valor": "15 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-camadas.svg#fundo"},
-    {"parametro": "Casco (fundo/boottop) — N-2680, 1ª e 2ª demãos", "valor": "160 µm cada", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-camadas.svg#eps-demao"},
-    {"parametro": "Casco — selante epóxi (tie coat)", "valor": "80 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-camadas.svg#intermediaria"},
-    {"parametro": "Casco — anti-incrustante sem estanho (AFTF)", "valor": "125 µm por demão", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-camadas.svg#acabamento"},
+    {"parametro": "Shop primer de zinco (ZSP)", "valor": "15 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-por-condicao.svg#fundo"},
+    {"parametro": "Casco (fundo/boottop) — N-2680, 1ª e 2ª demãos", "valor": "160 µm cada", "item": "Tab. A.1", "cota": "esquemas/sspc-casco-navio-regioes-pintura.svg#anticorrosivo"},
+    {"parametro": "Casco — selante epóxi (tie coat)", "valor": "80 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-por-condicao.svg#intermediaria"},
+    {"parametro": "Casco — anti-incrustante sem estanho (AFTF)", "valor": "125 µm por demão", "item": "Tab. A.1", "cota": "esquemas/sspc-casco-navio-regioes-pintura.svg#final"},
     {"parametro": "Número de demãos AFTF — docagem a cada 60 meses / até 36 meses", "valor": "2 / 1", "item": "Tab. A.1 Nota 3"},
-    {"parametro": "Costado/conveses — acabamento N-2677 (construção / manutenção)", "valor": "2 × 60 µm / 1 × 70 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-camadas.svg#acabamento"},
-    {"parametro": "Holding primer epóxi (manutenção 2)", "valor": "40 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-camadas.svg#fundo"},
-    {"parametro": "Linhas de vapor e condensado — novolac N-2912 tipo II", "valor": "2 × 225 µm ou 1 × 450 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-camadas.svg#eps"},
-    {"parametro": "Praça de máquinas — N-2680", "valor": "150 µm por demão", "item": "Tab. A.3", "cota": "esquemas/pintura-esquema-camadas.svg#eps-demao"},
-    {"parametro": "Tanque de produtos claros — novolac tipo II", "valor": "450 µm", "item": "Tab. A.3", "cota": "esquemas/pintura-esquema-camadas.svg#eps"}
+    {"parametro": "Costado/conveses — acabamento N-2677 (construção / manutenção)", "valor": "2 × 60 µm / 1 × 70 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-por-condicao.svg#acabamento"},
+    {"parametro": "Holding primer epóxi (manutenção 2)", "valor": "40 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-por-condicao.svg#fundo"},
+    {"parametro": "Linhas de vapor e condensado — novolac N-2912 tipo II", "valor": "2 × 225 µm ou 1 × 450 µm", "item": "Tab. A.1", "cota": "esquemas/pintura-esquema-por-condicao.svg#eps-unica"},
+    {"parametro": "Praça de máquinas — N-2680", "valor": "150 µm por demão", "item": "Tab. A.3", "cota": "esquemas/pintura-esquema-por-condicao.svg#eps-demao"},
+    {"parametro": "Tanque de produtos claros — novolac tipo II", "valor": "450 µm", "item": "Tab. A.3", "cota": "esquemas/pintura-esquema-por-condicao.svg#interno"}
    ],
-   "figuras": ["esquemas/pintura-esquema-camadas.svg"]
+   "figuras": ["esquemas/pintura-esquema-por-condicao.svg", "esquemas/sspc-casco-navio-regioes-pintura.svg"]
   },
   {
    "titulo": "Aderência e qualificação (tanques de carga e lastro)",

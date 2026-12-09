@@ -274,7 +274,11 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    421 cotas em 84 resumos → arame-mola-enrolamento-mandril (22), arame-mola-secao-superficie (17), descarbonetacao-corte-metalografico (16),
    arame-protensao-relaxacao-torcao (5), tinta-finura-moagem-hegman (23), tinta-escorrimento-aplicador-entalhes (20), tinta-flexibilidade-mandril (15),
    tinta-nevoa-salina-risco (14), tinta-imersao-tubo-painel (6), tinta-impacto-abrasao-dureza (9) + tracao-barra-arame-inteira#D, tinta-painel-ensaio.
-   Próximo (opcional): sspc-tinta-pelicula-umida-seca (51), sspc-zonas-ambientais (48), galvanizacao-imersao-ensaios (23)… (contar por SVG).
+   LOTE 17 (09/dez): revestimento-massa-corpo-prova APAGADO; pintura-esquema-camadas, pintura-preparo-superficie e galvanizacao-imersao-ensaios
+   só em resumos_local. 350 cotas em 72 resumos → pintura-esquema-por-condicao (21), chapa-revestida-amostragem-dobramento (15),
+   revestimento-massa-remocao-quimica (6), galvanizacao-fogo-peca-camada (8), arame-zincado-aderencia-mandril (7), pintura-inspecao-frequencia-pontos (3),
+   pintura-galvanizado-nao-ferroso (2), pintura-preparo-manual-mecanico-retoque (11), galvanizacao-aderencia-martelo-incisao (2), galvanizacao-ensaio-preece (3).
+   Próximo (opcional): barra-laminada-secoes-tolerancias (23), ferro-fundido-barra-ensaio (16), tubo-aco-corrugado, ferroliga-granulometria, chapa-tira-tolerancias (14)…
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`

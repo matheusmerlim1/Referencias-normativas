@@ -8,9 +8,9 @@
    "texto": "Chapa em rolo ou cortada revestida com terne (liga de chumbo com pouco estanho, normalmente ≥ 8 % Sn) por imersão a quente, sobre aço nu ou com pré-niquelação eletrolítica (que deixa o revestimento mais uniforme e resistente). Usada onde se quer facilidade de solda branda, alguma resistência à corrosão e à gasolina (tanques de combustível); o revestimento lubrifica a estampagem. Designações: CS tipos A, B e C (sem indicação, vai o B), DDS (estampagem profunda), EDDS (extraprofunda, estabilizado, não envelhece) e SS (estrutural, por grau). Espessura pedida em milésimos de polegada e inclui o revestimento; o comprador escolhe a tabela de tolerância da A924 (medição a 3/8 in ou a 1 in da borda). Demais requisitos e tolerâncias pela A924/A924M.",
    "valores": [
     {"parametro": "Teor mínimo usual de estanho no terne", "valor": "8 %", "item": "3.2.3.1"},
-    {"parametro": "Distância da borda para medir a espessura (tabelas da A924)", "valor": "3/8 in [10 mm] ou 1 in [25 mm]", "item": "5.2.7", "cota": "esquemas/revestimento-massa-corpo-prova.svg#borda"}
+    {"parametro": "Distância da borda para medir a espessura (tabelas da A924)", "valor": "3/8 in [10 mm] ou 1 in [25 mm]", "item": "5.2.7", "cota": "esquemas/chapa-revestida-amostragem-dobramento.svg#borda"}
    ],
-   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+   "figuras": ["esquemas/chapa-revestida-amostragem-dobramento.svg"]
   },
   {
    "titulo": "Massa de revestimento",
@@ -18,13 +18,13 @@
    "texto": "Massa sempre total nas duas faces. Ensaio de três pontos (média) e de ponto único (mínimo individual); método de arbitragem A309. A distribuição entre faces e ao longo da largura não é uniforme, mas cada face tem normalmente ≥ 40 % do limite de ponto único. Equivalência para estimar espessura: LT25 (0,25 oz/ft²) ≈ 0,00027 in no total — não usar para calcular a resistência do metal base.",
    "valores": [
     {"parametro": "LT01", "valor": "sem mínimo", "item": "Tabela 1"},
-    {"parametro": "LT25 — três pontos / ponto único", "valor": "0,25 oz/ft² (76 g/m²) / 0,20 oz/ft² (61 g/m²)", "item": "Tabela 1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#lado"},
+    {"parametro": "LT25 — três pontos / ponto único", "valor": "0,25 oz/ft² (76 g/m²) / 0,20 oz/ft² (61 g/m²)", "item": "Tabela 1", "cota": "esquemas/chapa-revestida-amostragem-dobramento.svg#faixa-amostrada"},
     {"parametro": "LT40 — três pontos / ponto único", "valor": "0,40 (122) / 0,30 (92) oz/ft² (g/m²)", "item": "Tabela 1"},
     {"parametro": "LT85 — três pontos / ponto único", "valor": "0,85 (259) / 0,70 (214) oz/ft² (g/m²)", "item": "Tabela 1"},
     {"parametro": "LT110 — três pontos / ponto único", "valor": "1,10 (336) / 0,90 (275) oz/ft² (g/m²)", "item": "Tabela 1"},
-    {"parametro": "Espessura equivalente ao LT25 (total das duas faces)", "valor": "0,00027 in (0,27 mil)", "item": "Tabela 1, nota 1", "cota": "esquemas/revestimento-massa-corpo-prova.svg#camada"}
+    {"parametro": "Espessura equivalente ao LT25 (total das duas faces)", "valor": "0,00027 in (0,27 mil)", "item": "Tabela 1, nota 1", "cota": "esquemas/chapa-revestida-amostragem-dobramento.svg#camada-total"}
    ],
-   "figuras": ["esquemas/revestimento-massa-corpo-prova.svg"]
+   "figuras": ["esquemas/chapa-revestida-amostragem-dobramento.svg"]
   },
   {
    "titulo": "Composição do aço base",
@@ -46,10 +46,10 @@
     {"parametro": "SS 25 / 30 / 33 / 40 — alongamento mín. em 2 in", "valor": "26 / 24 / 22 / 20 %", "item": "Tabela 3", "cota": "esquemas/tracao-cp-retangular-chapa.svg#Lo"},
     {"parametro": "SS 80 (duro)", "valor": "escoamento 80 / tração 82 ksi; escoamento a 0,5 % sob carga; dispensa tração se ≥ 85 HRB", "item": "Tabela 3, nota B"},
     {"parametro": "Típicos DDS / EDDS — escoamento / alongamento / r̄ / n", "valor": "22–35 ksi / ≥ 36 % / 1,3–1,7 / 0,17–0,22 · 15–25 ksi / ≥ 40 % / 1,7–2,1 / 0,23–0,27", "item": "Tabela 4"},
-    {"parametro": "Dobramento do revestimento — faixa ignorada junto à borda", "valor": "1/4 in (6 mm)", "item": "8.3.1", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#faixa-ignorada"},
-    {"parametro": "Diâmetro interno de dobramento (SS) — A / B / C / D / E", "valor": "1/2 t / 1 t / 1 1/2 t / 2 t / não se aplica", "item": "Tabela 5", "cota": "esquemas/galvanizacao-imersao-ensaios.svg#mandril", "nota": "A Tabela 5 identifica os graus SS por letras A–E, enquanto as Tabelas 2 e 3 usam 25, 30, 33, 40 e 80 — inconsistência da própria norma (A=25 … E=80 por ordem)."}
+    {"parametro": "Dobramento do revestimento — faixa ignorada junto à borda", "valor": "1/4 in (6 mm)", "item": "8.3.1", "cota": "esquemas/chapa-revestida-amostragem-dobramento.svg#faixa-ignorada"},
+    {"parametro": "Diâmetro interno de dobramento (SS) — A / B / C / D / E", "valor": "1/2 t / 1 t / 1 1/2 t / 2 t / não se aplica", "item": "Tabela 5", "cota": "esquemas/chapa-revestida-amostragem-dobramento.svg#mandril", "nota": "A Tabela 5 identifica os graus SS por letras A–E, enquanto as Tabelas 2 e 3 usam 25, 30, 33, 40 e 80 — inconsistência da própria norma (A=25 … E=80 por ordem)."}
    ],
-   "figuras": ["esquemas/galvanizacao-imersao-ensaios.svg", "esquemas/tracao-cp-retangular-chapa.svg"]
+   "figuras": ["esquemas/chapa-revestida-amostragem-dobramento.svg", "esquemas/tracao-cp-retangular-chapa.svg"]
   }
  ]
 }
