@@ -284,7 +284,11 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    tubo-corrugado-onda-costuras-juntas (7), tubo-aco-nervurado-espiral (3), tubo-corrugado-revestimento-pavimento-forro (9),
    ferroliga-peneiras-pedaco (14), chapa-tira-espessura-coroa-bordas (12) + chapa-fina-defeitos-forma, chapa-ondulada-estrutural-a761,
    tubo-ferro-fundido-ponta-bolsa (+cota-revestimento-externo).
-   Próximo (opcional): rever o ranking por uso — sspc-tinta-pelicula-umida-seca (50), tinta-painel-ensaio (42), cordoalha-zincada-ensaios (15)…
+   LOTE 19 (09/dez): sspc-tinta-pelicula-umida-seca APAGADO; tinta-painel-ensaio só em resumos_local; tinta-espessura-pelicula-seca fica
+   (NBR 10443, Tooke). 269 cotas em 83 resumos → tinta-rendimento-teorico-camada (29), tinta-demao-umida-seca-pente (41),
+   tinta-demao-espessa-limites-defeitos (12), tinta-secagem-estagios-pelicula, tinta-celula-potencial-falha, tinta-paineis-substratos (30),
+   tinta-pelicula-ensaio-aplicacao-cura (26), tinta-cobertura-brilho-cor, tinta-pelicula-seca-produto-camadas (8).
+   Próximo (opcional): cordoalha-zincada-ensaios (15 resumos, 130 cotas), tela-cerca-tipos (12, 116), fixadores-camadas-superficiais (12)…
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`

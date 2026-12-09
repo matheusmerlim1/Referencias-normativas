@@ -7,7 +7,7 @@
    "item": "1, 2.3, 12.1",
    "texto": "Primer alquídico (ou alquídico modificado) monocomponente, pronto para uso, secagem ao ar, diluível em água, para aço jateado — primeira demão de um sistema base água de uma ou duas demãos deste primer e uma ou duas de acabamento base água. Zonas 1A, 1B, 2A e 2B (molhado com frequência por água doce ou salgada, sem imersão). Trincha, pistola ou rolo sobre aço SSPC-SP 6; primer de oficina, campo, manutenção ou intermediária (SSPC-PA 1); se ficar ao tempo, recobrir logo. Não abrange primers de látex (ver SSPC-PS 24.00). Classificado por nível de desempenho (1 = laboratório, seção 5; 2 = laboratório + cerca de exposição, seção 6 — padrão) e por classe de VOC (padrão: classe 5).",
    "figuras": [
-    "esquemas/sspc-tinta-pelicula-umida-seca.svg"
+    "esquemas/tinta-demao-umida-seca-pente.svg"
    ]
   },
   {
@@ -15,7 +15,7 @@
    "item": "2.1–2.2, 4, 12.2–12.3",
    "texto": "Veículo monocomponente de secagem ambiente, tornado diluível em água pela solubilidade iônica da resina, com pigmentos adequados. Polímeros: alquídicos e copolímeros alquídicos; látex excluído (ésteres de epóxi diluíveis em água também podem atender — nota 12.2). O principal volátil, em massa, é a água, mas pode haver compostos orgânicos voláteis. O fabricante escolhe materiais e processo (boa prática comercial). VOC por EPA Método 24 (padrão), ASTM D3960 ou outro aprovado; informar como fornecido e como aplicado. Informar também sólidos por volume e rendimento teórico (nota 12.7).",
    "figuras": [
-    "esquemas/sspc-tinta-pelicula-umida-seca.svg"
+    "esquemas/tinta-rendimento-teorico-camada.svg"
    ],
    "valores": [
     {
@@ -66,7 +66,7 @@
      "parametro": "Aplicação sem escorrer em parede vertical",
      "valor": "≥ 4 mils (100 µm) úmidos (ASTM D1212); uma demão com ≥ 1,5 mil (38 µm) seca",
      "item": "5.3",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
+     "cota": "esquemas/tinta-demao-espessa-limites-defeitos.svg#escorrimento"
     },
     {
      "parametro": "Gelo-degelo (ASTM D2243)",
@@ -87,20 +87,21 @@
      "parametro": "Painel do ensaio de mancha d'água",
      "valor": "4 in × 8 in (100 × 200 mm), laminado a frio (ASTM D609 tipo 2), uma demão por extensor",
      "item": "5.8",
-     "cota": "esquemas/tinta-painel-ensaio.svg#largura"
+     "cota": "esquemas/tinta-paineis-substratos.svg#fina-dimensoes"
     },
     {
      "parametro": "Película do ensaio de mancha d'água",
      "valor": "2,0 ± 0,5 mils (50 ± 13 µm) seca; 24 h a 21–25 °C e UR 50 ± 5 %; 4 h de mancha d'água",
      "item": "5.8",
-     "cota": "esquemas/tinta-painel-ensaio.svg#pelicula"
+     "cota": "esquemas/tinta-pelicula-ensaio-aplicacao-cura.svg#pelicula"
     }
    ],
    "figuras": [
     "esquemas/tinta-finura-moagem-hegman.svg",
     "esquemas/tinta-escorrimento-aplicador-entalhes.svg",
-    "esquemas/sspc-tinta-pelicula-umida-seca.svg",
-    "esquemas/tinta-painel-ensaio.svg"
+    "esquemas/tinta-demao-espessa-limites-defeitos.svg",
+    "esquemas/tinta-paineis-substratos.svg",
+    "esquemas/tinta-pelicula-ensaio-aplicacao-cura.svg"
    ]
   },
   {
@@ -112,7 +113,7 @@
      "parametro": "Painéis",
      "valor": "4 in × 8 in × 1/8 in (100 × 200 × 3,2 mm), aço laminado a quente ASTM A569",
      "item": "5.9.1",
-     "cota": "esquemas/tinta-painel-ensaio.svg#largura"
+     "cota": "esquemas/tinta-paineis-substratos.svg#largura"
     },
     {
      "parametro": "Perfil dos painéis",
@@ -124,7 +125,7 @@
      "parametro": "Uma demão / duas demãos",
      "valor": "2,0 ± 0,5 mils (50 ± 13 µm) / 3,5 ± 0,5 mils (90 ± 13 µm) secos; 48 h entre demãos + 14 dias",
      "item": "5.9.1",
-     "cota": "esquemas/tinta-painel-ensaio.svg#pelicula"
+     "cota": "esquemas/tinta-pelicula-ensaio-aplicacao-cura.svg#demao"
     },
     {
      "parametro": "Risco vertical",
@@ -157,13 +158,13 @@
      "parametro": "Painéis do ensaio de ferrugem precoce",
      "valor": "4 in × 8 in × 1/8 in (100 × 200 × 3,2 mm), jateados SP 5",
      "item": "5.11.1",
-     "cota": "esquemas/tinta-painel-ensaio.svg#largura"
+     "cota": "esquemas/tinta-paineis-substratos.svg#largura"
     },
     {
      "parametro": "Película do ensaio de ferrugem precoce",
      "valor": "1,5 ± 0,5 mil (38 ± 13 µm) seca, a trincha",
      "item": "5.11.1",
-     "cota": "esquemas/tinta-painel-ensaio.svg#pelicula"
+     "cota": "esquemas/tinta-pelicula-ensaio-aplicacao-cura.svg#pelicula"
     },
     {
      "parametro": "Montagem sobre a calha",
@@ -198,7 +199,8 @@
     }
    ],
    "figuras": [
-    "esquemas/tinta-painel-ensaio.svg",
+    "esquemas/tinta-paineis-substratos.svg",
+    "esquemas/tinta-pelicula-ensaio-aplicacao-cura.svg",
     "esquemas/tinta-nevoa-salina-risco.svg",
     "esquemas/tinta-imersao-tubo-painel.svg",
     "esquemas/tinta-flexibilidade-mandril.svg",
@@ -220,13 +222,13 @@
      "parametro": "Espessura seca mínima (se não especificada)",
      "valor": "38 µm (1,5 mil)",
      "item": "12.8.4",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-seca"
+     "cota": "esquemas/tinta-demao-umida-seca-pente.svg#espessura-seca"
     },
     {
      "parametro": "Espessura úmida correspondente (aprox.)",
      "valor": "≈ 150 µm (6 mils)",
      "item": "12.8.4",
-     "cota": "esquemas/sspc-tinta-pelicula-umida-seca.svg#espessura-umida"
+     "cota": "esquemas/tinta-demao-umida-seca-pente.svg#espessura-umida"
     },
     {
      "parametro": "Temperatura de aplicação",
@@ -246,7 +248,7 @@
     }
    ],
    "figuras": [
-    "esquemas/sspc-tinta-pelicula-umida-seca.svg",
+    "esquemas/tinta-demao-umida-seca-pente.svg",
     "esquemas/tinta-faixa-aplicacao-por-tipo.svg"
    ]
   },

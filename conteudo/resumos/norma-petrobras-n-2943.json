@@ -16,12 +16,12 @@
    "texto": "Ensaios em laboratório acreditado ISO/IEC 17025, com certificado de produto de terceira parte. Tintas aplicadas respeitando indução e pot life, de preferência a pistola com o painel na vertical, sobre aço AISI 1020 jateado Sa 2½ com perfil angular; ensaios em até 7 dias (o tempo de cura usado vira o tempo mínimo para o equipamento voltar a operar). Bordas protegidas; névoa salina com um entalhe central; pull-off só com equipamento pneumático ou hidráulico automático.",
    "valores": [
     {"parametro": "Perfil do painel", "valor": "50 μm a 100 μm", "item": "4.1.3.2", "cota": "esquemas/jato-perfil-ancoragem-medicao.svg#perfil"},
-    {"parametro": "Painel — dimensões", "valor": "150 mm × 100 mm", "item": "4.1.3.2", "cota": "esquemas/tinta-painel-ensaio.svg#comprimento"},
-    {"parametro": "Painel — espessura da chapa", "valor": "4 mm a 6,5 mm", "item": "4.1.3.2", "cota": "esquemas/tinta-painel-ensaio.svg#espessura"},
+    {"parametro": "Painel — dimensões", "valor": "150 mm × 100 mm", "item": "4.1.3.2", "cota": "esquemas/tinta-paineis-substratos.svg#comprimento"},
+    {"parametro": "Painel — espessura da chapa", "valor": "4 mm a 6,5 mm", "item": "4.1.3.2", "cota": "esquemas/tinta-paineis-substratos.svg#t-grossa"},
     {"parametro": "Condicionamento até o ensaio", "valor": "≤ 7 dias a 25 ± 2 °C e UR 60 ± 5 %", "item": "4.1.3.3"},
-    {"parametro": "Entalhe da névoa salina — distância das bordas superior e inferior", "valor": "30 mm", "item": "4.1.3.5", "cota": "esquemas/tinta-painel-ensaio.svg#entalhe-distancia"}
+    {"parametro": "Entalhe da névoa salina — distância das bordas superior e inferior", "valor": "30 mm", "item": "4.1.3.5", "cota": "esquemas/tinta-ensaio-entalhe-aderencia.svg#entalhe-borda"}
    ],
-   "figuras": ["esquemas/tinta-painel-ensaio.svg"]
+   "figuras": ["esquemas/tinta-paineis-substratos.svg", "esquemas/tinta-ensaio-entalhe-aderencia.svg"]
   },
   {
    "titulo": "Anexo A — esquemas DTM (direto no metal)",
@@ -47,24 +47,24 @@
     {"parametro": "Fundo de referência para ensaiar acabamento (N-2680)", "valor": "150 µm", "item": "B.2.1", "cota": "esquemas/pintura-esquema-por-condicao.svg#fundo"},
     {"parametro": "Poliaspártico — película seca por demão", "valor": "200 µm a 300 µm", "item": "G.1.1", "cota": "esquemas/pintura-esquema-por-condicao.svg#eps-demao"},
     {"parametro": "Poliaspártico — sólidos / pot life / secagem ao toque / livre de pegajosidade", "valor": "≥ 70 % / ≥ 1 h / ≤ 60 min / ≤ 3 h", "item": "Tab. G.1"},
-    {"parametro": "Poliaspártico — escorrimento / aderência / avanço no entalhe (10 ciclos)", "valor": "240 µm / ≥ 8 MPa / ≤ 10 mm", "item": "Tab. G.1", "cota": "esquemas/tinta-painel-ensaio.svg#entalhe-largura"}
+    {"parametro": "Poliaspártico — escorrimento / aderência / avanço no entalhe (10 ciclos)", "valor": "240 µm / ≥ 8 MPa / ≤ 10 mm", "item": "Tab. G.1", "cota": "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg#avanco-corrosao"}
    ],
-   "figuras": ["esquemas/pintura-esquema-por-condicao.svg", "esquemas/tinta-painel-ensaio.svg"]
+   "figuras": ["esquemas/pintura-esquema-por-condicao.svg", "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg"]
   },
   {
    "titulo": "Anexos C e D — áreas críticas e condensação permanente",
    "item": "Anexo C, Anexo D",
    "texto": "Áreas críticas: flanges, válvulas, suportes, porcas, parafusos, frestas, drenos, vents e pontos de estagnação, protegidos com fitas de petrolato/cera, viscoelásticas ou elastoméricas, elastômeros, silicones ou massas — sem solvente, de fácil remoção e compatíveis com a pintura. Qualificação em painéis com intemperismo grau C limpos a St 3 (sem entalhe), 25 ciclos semanais de UV + névoa salina, reprovando qualquer trinca, bolha ou corrosão até o metal. Condensação permanente: painéis aplicados e mantidos frios com condensação por 14 dias; ensaio cíclico CX (ou IMO MSC.215), descolamento catódico, aderência e imersões a 40 °C.",
    "valores": [
-    {"parametro": "Áreas críticas — painel de ensaio", "valor": "100 mm × 150 mm × 4 mm", "item": "C.2.1", "cota": "esquemas/tinta-painel-ensaio.svg#comprimento"},
+    {"parametro": "Áreas críticas — painel de ensaio", "valor": "100 mm × 150 mm × 4 mm", "item": "C.2.1", "cota": "esquemas/tinta-paineis-substratos.svg#comprimento"},
     {"parametro": "Áreas críticas — ensaio cíclico", "valor": "25 ciclos de 24 h UV + 144 h névoa salina", "item": "C.2.3"},
-    {"parametro": "Condensação permanente — espessura dos painéis", "valor": "300 µm a 450 µm", "item": "Tab. D.1", "cota": "esquemas/tinta-painel-ensaio.svg#pelicula"},
+    {"parametro": "Condensação permanente — espessura dos painéis", "valor": "300 µm a 450 µm", "item": "Tab. D.1", "cota": "esquemas/tinta-pelicula-ensaio-aplicacao-cura.svg#pelicula"},
     {"parametro": "Condensação permanente — cura dos painéis", "valor": "10 ± 3 °C com condensação por 14 dias", "item": "D.1.2"},
-    {"parametro": "Condensação permanente — avanço máx. no ensaio cíclico / descolamento catódico máx.", "valor": "10 mm / 10 mm", "item": "Tab. D.1", "cota": "esquemas/tinta-painel-ensaio.svg#entalhe-largura"},
+    {"parametro": "Condensação permanente — avanço máx. no ensaio cíclico / descolamento catódico máx.", "valor": "10 mm / 10 mm", "item": "Tab. D.1", "cota": "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg#avanco-corrosao"},
     {"parametro": "Condensação permanente — aderência inicial / final", "valor": "8 a 10 MPa (falhas B, B/C, -/Y, Y, Y/Z), ≥ 10 qualquer / final ≥ 7 MPa", "item": "Tab. D.1 Nota 2"},
     {"parametro": "Imersão em água destilada e em água do mar sintética a 40 °C", "valor": "2 000 h cada", "item": "Tab. D.1"}
    ],
-   "figuras": ["esquemas/tinta-painel-ensaio.svg"]
+   "figuras": ["esquemas/tinta-paineis-substratos.svg", "esquemas/tinta-pelicula-ensaio-aplicacao-cura.svg", "esquemas/tinta-ensaio-ciclico-descolamento-catodico.svg"]
   },
   {
    "titulo": "Anexos E e F — alta temperatura/CUI e antiderrapante",
