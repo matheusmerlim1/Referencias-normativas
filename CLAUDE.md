@@ -292,7 +292,12 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    cordoalha-construcao-passo-fios (14), cordoalha-emendas-carretel (9), cordoalha-ensaio-tracao-alongamento (11), tela-alambrado-losango-ourela (6),
    tela-campestre-fios-graduados, tela-hexagonal-dupla-torcao, gabiao-colchao-hexagonal-caixa, arame-revestido-pvc-ensaios (4),
    fixador-rosca-revestida-folga (11), fixador-revestimento-sistemas-camadas (12) + arame-zincado-aderencia-mandril, arame-revestido-metalico.
-   Próximo (opcional): rever o ranking por uso (git ls-files conteudo/resumos | contagem de "cota": "esquemas/…").
+   LOTE 21 (09/dez): tubo-costura-extremidade-ensaios, chapa-fita-dimensoes e asme-ii-charpy-expansao-lateral APAGADOS; valvula-dimensoes
+   só em resumos_local/fichas. 71 cotas em 47 resumos → tubo-ponta-chanfro-solda-topo (9), charpy-cp-posicao-reduzido-expansao (11),
+   valvula-bordo-globo-bronze, valvula-bordo-redutora-efv, valvula-controle-globo-face-a-face, galvanizacao-ferragens-classes,
+   fita-aco-armacao-cabo-arame-chato, isolamento-chapas-telhas-revestimento (+ cotas novas em spda-captacao-descidas, pintura-galvanizado-nao-ferroso).
+   Com isso a troca de genéricos por família está ESGOTADA: os SVG mais citados que restam são os das fichas temáticas (parafusos-*, escada-*,
+   guarda-corpo-*), já específicos. Próximo (opcional): desenhos dedicados para normas cujo resumo só usa SVG de outra norma.
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
