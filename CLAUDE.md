@@ -416,7 +416,9 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    de tubulação sem legenda "Table" ficaram com 0–1 recorte (conteúdo no texto completo). Resumos LOCAIS (conteudo/resumos_local/,
    dispensas em cotas_dispensadas_local.json): C1 Petrobras FEITO (07/dez, 64 resumos, 1 504 valores, 619 com cota, +12 SVG genéricos
    <!--C1-->; "conferir" nas notas — cópias ruins/OCR, tabelas em imagem); C2 SBM+MODEC FEITO (07/dez, 60 resumos, 1 470 valores, 930 com cota,
-   +5 SVG <!--C2-->; specs de tubulação do mesmo cliente divergem entre si — anotado nas notas); C3 Equinor+Gran (44) em andamento.
+   +5 SVG <!--C2-->; specs de tubulação do mesmo cliente divergem entre si — anotado nas notas); C3 Equinor+Gran FEITO (09/dez, 44 resumos; as 20 Equinor finais: 561 valores, 349 com cota; +11 SVG <!--C3--> genéricos;
+   34 dispensas locais; "conferir": divergências entre as 2 specs de estrutura offshore (Charpy, grating, anodos), erros de conversão
+   da própria spec em isolamento/material de tubulação, valores de OCR nas notas gerais) → BLOCO C COMPLETO 170/170 (só local).
    (antigo) >>> RETOMAR: triagem do RESTO do acervo T: (catálogo ainda lista 1370 não importados, mas muitos são cópias/edições
    superadas/equivalentes já cobertas: Petrobras 230, ASTM 200 = SA/cópias, SSPC 65, ASME 58 = EXCLUIDOS). Novos de fato:
    ABNT ~171 (conferir contra bloco A), specs de cliente SBM 66/Gran 65/MODEC 59/Equinor 32, CNEM 23, OHSAS 14, AISC 10,
