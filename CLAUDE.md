@@ -278,7 +278,13 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    só em resumos_local. 350 cotas em 72 resumos → pintura-esquema-por-condicao (21), chapa-revestida-amostragem-dobramento (15),
    revestimento-massa-remocao-quimica (6), galvanizacao-fogo-peca-camada (8), arame-zincado-aderencia-mandril (7), pintura-inspecao-frequencia-pontos (3),
    pintura-galvanizado-nao-ferroso (2), pintura-preparo-manual-mecanico-retoque (11), galvanizacao-aderencia-martelo-incisao (2), galvanizacao-ensaio-preece (3).
-   Próximo (opcional): barra-laminada-secoes-tolerancias (23), ferro-fundido-barra-ensaio (16), tubo-aco-corrugado, ferroliga-granulometria, chapa-tira-tolerancias (14)…
+   LOTE 18 (09/dez): barra-laminada-secoes-tolerancias, ferro-fundido-barra-ensaio, tubo-aco-corrugado, ferroliga-granulometria e
+   chapa-tira-tolerancias APAGADOS; 360 cotas em 85 resumos → barra-secao-forma-tolerancias (21), barra-retilineidade-comprimento (8),
+   barra-amostragem-meio-raio-tarugo (9), ferro-fundido-barra-separada-molde (11), ferro-fundido-ensaio-transversal-impacto (8),
+   tubo-corrugado-onda-costuras-juntas (7), tubo-aco-nervurado-espiral (3), tubo-corrugado-revestimento-pavimento-forro (9),
+   ferroliga-peneiras-pedaco (14), chapa-tira-espessura-coroa-bordas (12) + chapa-fina-defeitos-forma, chapa-ondulada-estrutural-a761,
+   tubo-ferro-fundido-ponta-bolsa (+cota-revestimento-externo).
+   Próximo (opcional): rever o ranking por uso — sspc-tinta-pelicula-umida-seca (50), tinta-painel-ensaio (42), cordoalha-zincada-ensaios (15)…
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
