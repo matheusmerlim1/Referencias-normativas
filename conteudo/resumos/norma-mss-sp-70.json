@@ -1,0 +1,92 @@
+{
+ "id": "MSS-SP-70",
+ "titulo": "MSS SP-70 (tradução ABNT) — Válvulas gaveta de ferro fundido com extremidades roscadas e flangeadas",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "0, 1.1–1.5",
+   "texto": "Válvulas gaveta de ferro fundido para uso geral, com extremidades flangeadas ou roscadas. Três obturadores: tipo I cunha sólida, tipo II cunha bipartida, tipo III disco duplo com sedes paralelas. Quatro construções: NR e NF (haste não ascendente, roscada/flangeada) e ER e EF (haste externa com castelo, roscada/flangeada). Internos: todo bronze, todo ferro, bronze com haste ferrosa ou sede não metálica. Texto em português preparado na ABNT (CE 04:009.17, mai/2002) como tradução da MSS; o documento ainda traz comentários de redação do projeto. A MSS já publicou edições mais novas.",
+   "valores": [
+    {"parametro": "Diâmetro nominal — extremidade flangeada", "valor": "DN 50 a 1200", "item": "1.5 a)", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#dn"},
+    {"parametro": "Diâmetro nominal — extremidade roscada", "valor": "DN 50 a 150", "item": "1.5 b)", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#dn"},
+    {"parametro": "Pressões nominais", "valor": "PN 20 e PN 50 (equivalem às classes 125 e 250 da MSS)", "item": "1.4"}
+   ],
+   "figuras": ["esquemas/valvula-gaveta-ferro-fundido.svg"]
+  },
+  {
+   "titulo": "Pressão-temperatura",
+   "item": "3, Tabela 1, Tabela B1",
+   "texto": "Os limites valem para sede metal-metal, sem choque, e a temperatura é a do metal que retém a pressão (admitida igual à do fluido). Com sede não metálica o limite pode ser menor, nunca maior. A Tabela B1 traz os mesmos limites em temperaturas redondas.",
+   "valores": [
+    {"parametro": "PN 20, DN 50 a 300", "valor": "13,8 bar de −29 a 65 °C → 11,4 bar a 149 °C → 8,6 bar a 232 °C", "item": "Tabela 1"},
+    {"parametro": "PN 50, DN 50 a 300", "valor": "34,5 bar de −29 a 65 °C → 25,9 bar a 149 °C → 17,3 bar a 232 °C", "item": "Tabela 1"},
+    {"parametro": "PN 20, DN 350 a 600", "valor": "10,4 bar de −29 a 65 °C → 7,6 bar a 149 °C → 6,9 bar a 177 °C (último valor)", "item": "Tabela 1", "nota": "conferir: a Tabela 1 dá 10,4 bar a −29…65 °C para DN 350 a 1200 do PN 20, mas a Tabela 2 e a Tabela B1 usam 10,3 bar."},
+    {"parametro": "PN 20, DN 750 a 1200", "valor": "10,4 bar de −29 a 65 °C → 5,9 bar a 121 °C → 3,5 bar a 149 °C (último valor)", "item": "Tabela 1", "nota": "conferir: a Tabela 1 dá 10,4 bar a −29…65 °C para DN 350 a 1200 do PN 20, mas a Tabela 2 e a Tabela B1 usam 10,3 bar."},
+    {"parametro": "PN 50, DN 350 a 600", "valor": "20,7 bar de −29 a 65 °C → 16,6 bar a 149 °C → 13,8 bar a 204 °C (último valor)", "item": "Tabela 1"},
+    {"parametro": "Valores intermediários em °C redondos", "valor": "100 °C: 12,8 bar (PN 20, DN ≤ 300) e 30,9 bar (PN 50, DN ≤ 300); 150 °C: 11,2 e 25,7 bar; 200 °C: 9,6 e 20,5 bar", "item": "Tabela B1"}
+   ]
+  },
+  {
+   "titulo": "Materiais",
+   "item": "4",
+   "texto": "Os materiais citados são o mínimo; material de propriedades melhores pode substituir. O usuário deve verificar se o fluido ataca algum material e, na dúvida, consultar o fabricante. Corpo e tampa em ferro cinzento ou dúctil; sede de latão/bronze (internos de bronze) ou ferro fundido/ferroso (internos de ferro); haste de latão/bronze ou aço forjado; volante de ferro cinzento, dúctil, maleável ou aço; preme-gaxeta de latão, bronze, ferro cinzento ou outro ferroso.",
+   "valores": [
+    {"parametro": "Corpo e tampa", "valor": "ferro cinzento ASTM A126 classe B, ou ferro dúctil ASTM A536 ou A395", "item": "4.1.1"},
+    {"parametro": "Parafusos e prisioneiros de partes sob pressão", "valor": "resistência ≥ a da ASTM A307", "item": "4.1.5"}
+   ]
+  },
+  {
+   "titulo": "Projeto — extremidades e parafusos",
+   "item": "5.1–5.4",
+   "texto": "Sob a pressão de ensaio, corpo, tampa e sedes não podem deformar permanentemente; a haste também não, operando na pressão plena. Os flanges são integrais ao corpo, com dimensões e furação da ASME B16.1 e face usinada conforme MSS SP-6. A extremidade roscada tem perfil sextavado, octogonal ou redondo com aletas junto à rosca para receber chave; o comprador escolhe rosca cônica ASME B1.20.1 ou rosca paralela vedante NBR NM ISO 7-1.",
+   "valores": [
+    {"parametro": "Face a face — PN 20, cunha sólida ou bipartida", "valor": "DN 50 a 600 conforme ASME B16.10; DN 750 a 1200 a critério do fabricante", "item": "5.2.2.1 a)", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#face-a-face"},
+    {"parametro": "Face a face — PN 20, disco duplo (sedes paralelas)", "valor": "DN 50 a 300 conforme ASME B16.10; DN 350 a 450 a critério do fabricante", "item": "5.2.2.1 b)", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#face-a-face"},
+    {"parametro": "Face a face — PN 50, todos os obturadores", "valor": "DN 50 a 600 conforme ASME B16.10", "item": "5.2.2.2", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#face-a-face"},
+    {"parametro": "Parafusos e porcas da tampa", "valor": "dimensões ASME B18.2.1 / B18.2.2; rosca grossa ASME B1.1, classe 2A (parafuso) e 2B (porca)", "item": "5.4"}
+   ],
+   "figuras": ["esquemas/valvula-gaveta-ferro-fundido.svg"]
+  },
+  {
+   "titulo": "Projeto — obturador, guias, gaxeta e haste",
+   "item": "5.5–5.13",
+   "texto": "O castelo pode ser integral ou aparafusado. A cunha é guiada para só tocar a sede do corpo perto do fechamento; o disco duplo tem guias, articulação ou expansor que impedem os discos de raspar no corpo. Sede do disco integral ou em anel fixado; sede do corpo em anel aplicado (integral só com internos de ferro). Preme-gaxeta roscado ou aparafusado (parafuso com fenda só se for articulado), fixado de modo a permitir reaperto progressivo; vedação de haste sem preme-gaxeta é aceita. Sede de contravedação é obrigatória, mas trocar gaxeta com a linha pressurizada é desaconselhado. Volante só de raios, com a seta do sentido de abertura. Derivação e dreno conforme MSS SP-45.",
+   "valores": [
+    {"parametro": "Guias do corpo", "valor": "integrais ao corpo; aplicadas (bronze ou outro material, bem fixadas) só a partir de DN 400", "item": "5.6.3", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#guia"},
+    {"parametro": "Comprimento da haste (haste externa e castelo)", "valor": "no mínimo rente ao topo da porca do castelo com a cunha/disco gasto na posição mais baixa", "item": "5.11.2", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#haste-topo"},
+    {"parametro": "Rosca de acionamento da haste", "valor": "ACME (simples ou múltipla) ou V truncada de cerca de 60°", "item": "5.11.1", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#rosca-haste"},
+    {"parametro": "Sede de contravedação", "valor": "obrigatória", "item": "5.10.1", "cota": "esquemas/valvula-gaveta-ferro-fundido.svg#contravedacao"}
+   ],
+   "figuras": ["esquemas/valvula-gaveta-ferro-fundido.svg"]
+  },
+  {
+   "titulo": "Fabricação",
+   "item": "6",
+   "texto": "Peças do mesmo tamanho, classe, tipo e projeto de um fabricante são intercambiáveis, exceto o ajuste individual da cunha ao corpo. Fundidos limpos e sem defeito que prejudique o serviço; defeito não pode ser tapado, emassado, impregnado nem soldado.",
+   "valores": [
+    {"parametro": "Reparo de defeito de fundição", "valor": "não permitido (nem solda, nem massa, nem impregnação)", "item": "6.2"}
+   ]
+  },
+  {
+   "titulo": "Ensaios de pressão",
+   "item": "7, Tabelas 2 e 3",
+   "texto": "Toda válvula é ensaiada antes do embarque no corpo e na sede. Corpo: válvula entreaberta, pontas fechadas, água ou gás. Sede: gaveta fechada, pressão de um lado de cada vez, observando o outro; no disco duplo pode-se pressurizar a cavidade da tampa e observar os dois lados. Os tempos são contados com a pressão estabilizada.",
+   "valores": [
+    {"parametro": "Pressão de ensaio do corpo × pressão máxima de serviço a 65 °C", "valor": "10,3 → 18,3 bar; 13,8 → 24,1 bar; 20,7 → 36,2 bar; 34,5 → 60,3 bar (mínimos)", "item": "7.2, Tabela 2", "nota": "A relação é de cerca de 1,75 vez a pressão de serviço."},
+    {"parametro": "Critério do ensaio do corpo", "valor": "nenhum vazamento visível pelas paredes nem pela junta corpo-tampa; vazamento pela gaxeta não reprova", "item": "7.2"},
+    {"parametro": "Ensaio hidrostático da sede — pressão", "valor": "≥ pressão máxima de trabalho da válvula; cada lado da gaveta fechada, um de cada vez", "item": "7.3"},
+    {"parametro": "Vazamento admissível na sede — água", "valor": "0,4 ml/h por mm de DN, em cada sede", "item": "7.3", "nota": "Exemplo: DN 100 → 40 ml/h."},
+    {"parametro": "Ensaio da sede com gás (alternativa do fabricante)", "valor": "≥ 5,5 bar; vazamento ≤ 2,0 ml de ar padrão por minuto por mm de DN, em cada sede", "item": "7.4", "nota": "Ensaio com gás exige medidas de segurança."},
+    {"parametro": "Duração mínima — DN 50 a 200", "valor": "corpo 30 s; sede 30 s", "item": "Tabela 3"},
+    {"parametro": "Duração mínima — DN 250 a 450", "valor": "corpo 60 s; sede 60 s", "item": "Tabela 3"},
+    {"parametro": "Duração mínima — DN 500 e maiores", "valor": "corpo 180 s; sede 120 s", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/valvula-ensaio-pressao-casco-sede.svg"]
+  },
+  {
+   "titulo": "Marcação e pintura",
+   "item": "8, 9",
+   "texto": "Marcação conforme MSS SP-25, incluindo DN e PN. Pintura a critério do fabricante, salvo especificação do pedido."
+  }
+ ]
+}

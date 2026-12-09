@@ -1,0 +1,75 @@
+{
+ "id": "MSS-SP-85",
+ "titulo": "MSS SP-85 (tradução ABNT) — Válvulas globo e angular de ferro fundido com extremidades roscadas e flangeadas",
+ "secoes": [
+  {
+   "titulo": "Escopo e classificação",
+   "item": "0, 1.1–1.5",
+   "texto": "Válvulas globo e angulares de ferro fundido, flangeadas ou roscadas, para uso geral. Tipo I globo e tipo II angular com sede metal-metal; tipos III (globo) e IV (angular) com disco de material composto/resiliente contra metal. Construções GR/GF (globo roscada/flangeada) e AT/AF (angular roscada/flangeada). Internos de bronze, todo ferro, bronze com haste de ferro ou disco composto. Texto em português preparado na ABNT (CE 04:009.17, mai/2002) como tradução da MSS; o documento ainda traz comentários de redação do projeto. A MSS já publicou edições mais novas.",
+   "valores": [
+    {"parametro": "Diâmetro nominal — flangeada", "valor": "DN 50 a 300", "item": "1.5 a)", "cota": "esquemas/valvula-globo-angular-ferro-fundido.svg#dn"},
+    {"parametro": "Diâmetro nominal — roscada", "valor": "DN 50 a 150", "item": "1.5 b)", "cota": "esquemas/valvula-globo-angular-ferro-fundido.svg#dn"},
+    {"parametro": "Pressões nominais", "valor": "PN 20 e PN 50 (classes 125 e 250 da MSS)", "item": "1.4"}
+   ],
+   "figuras": ["esquemas/valvula-globo-angular-ferro-fundido.svg"]
+  },
+  {
+   "titulo": "Pressão-temperatura",
+   "item": "3, Tabela 1, Tabela B1",
+   "texto": "Uma coluna por PN (não há divisão por diâmetro, pois o escopo vai só até DN 300). Limites sem choque, para sede metal-metal, com a temperatura do metal; sede não metálica pode reduzir o limite.",
+   "valores": [
+    {"parametro": "PN 20, DN 50 a 300", "valor": "13,8 bar de −29 a 65 °C → 11,4 bar a 149 °C → 8,6 bar a 232 °C", "item": "Tabela 1"},
+    {"parametro": "PN 50, DN 50 a 300", "valor": "34,5 bar de −29 a 65 °C → 25,9 bar a 149 °C → 17,3 bar a 232 °C", "item": "Tabela 1"},
+    {"parametro": "Valores intermediários em °C redondos", "valor": "100 °C: 12,8 bar (PN 20, DN ≤ 300) e 30,9 bar (PN 50, DN ≤ 300); 150 °C: 11,2 e 25,7 bar; 200 °C: 9,6 e 20,5 bar", "item": "Tabela B1"}
+   ]
+  },
+  {
+   "titulo": "Materiais",
+   "item": "4",
+   "texto": "Os materiais citados são o mínimo; material de propriedades melhores pode substituir. O usuário deve verificar se o fluido ataca algum material e, na dúvida, consultar o fabricante. Sede de latão/bronze ou ferrosa conforme os internos, ou de borracha, couro ou polímero (composta). Haste de latão/bronze fundido ou extrudado (internos de bronze e disco composto) ou aço extrudado (todo ferro). Volante de ferro cinzento, dúctil, maleável ou aço. Fundidos sem reparo de defeitos.",
+   "valores": [
+    {"parametro": "Corpo e tampa", "valor": "ferro cinzento ASTM A126 classe B", "item": "4.2"},
+    {"parametro": "Parafusos e prisioneiros de partes sob pressão", "valor": "resistência ≥ a da ASTM A307", "item": "4.7"}
+   ]
+  },
+  {
+   "titulo": "Projeto",
+   "item": "5",
+   "texto": "Corpo, tampa e sedes sem deformação permanente na pressão de ensaio; haste sem deformação permanente na pressão plena. Flanges integrais pela ASME B16.1 com face MSS SP-6; roscas ASME B1.20.1 ou NBR NM ISO 7-1. O disco é preso à ponta da haste de forma que possa girar em relação a ela. Sede do corpo em anel aplicado (integral só com internos de ferro). Preme-gaxeta roscado ou aparafusado; sede de contravedação obrigatória (trocar gaxeta sob pressão é desaconselhado). Volante só de raios, com sentido de abertura marcado; em válvulas grandes na pressão máxima, consultar o fabricante sobre meios auxiliares de abertura. Derivação e dreno pela MSS SP-45.",
+   "valores": [
+    {"parametro": "Face a face (globo) / centro a face (angular)", "valor": "conforme ASME B16.10", "item": "5.2.2", "cota": "esquemas/valvula-globo-angular-ferro-fundido.svg#face-a-face"},
+    {"parametro": "Dimensão de extremo da válvula angular", "valor": "conforme ASME B16.10 (centro a face de entrada e de saída)", "item": "5.2.2", "cota": "esquemas/valvula-globo-angular-ferro-fundido.svg#centro-face", "nota": "A norma remete à B16.10 sem distinguir globo e angular; na angular a B16.10 dá a medida do centro à face."},
+    {"parametro": "Guia do disco / porta-disco", "valor": "obrigatória a partir de DN 100, para alinhar disco e sede no fechamento", "item": "5.5", "cota": "esquemas/valvula-globo-angular-ferro-fundido.svg#guia-disco"},
+    {"parametro": "Rosca de acionamento da haste", "valor": "ACME (simples ou múltipla) ou V truncada de cerca de 60°", "item": "5.11", "cota": "esquemas/valvula-globo-angular-ferro-fundido.svg#rosca-haste"},
+    {"parametro": "Sede de contravedação", "valor": "obrigatória", "item": "5.9", "cota": "esquemas/valvula-globo-angular-ferro-fundido.svg#contravedacao"},
+    {"parametro": "Parafusos e porcas da tampa", "valor": "dimensões ASME B18.2.1 / B18.2.2; rosca grossa ASME B1.1 classe 2A / 2B", "item": "5.4"}
+   ],
+   "figuras": ["esquemas/valvula-globo-angular-ferro-fundido.svg"]
+  },
+  {
+   "titulo": "Fabricação",
+   "item": "6",
+   "texto": "Peças intercambiáveis entre unidades iguais do mesmo fabricante, exceto o ajuste individual entre disco e anel da sede nas válvulas tipo I e II (metal-metal)."
+  },
+  {
+   "titulo": "Ensaios de pressão",
+   "item": "7, Tabelas 2 e 3",
+   "texto": "Toda válvula é ensaiada no corpo e na sede antes do embarque. Corpo: entreaberta, pontas fechadas, água ou gás; sem vazamento visível pelas paredes nem pela junta corpo-tampa; gaxeta não reprova. Sede: pressão aplicada por baixo do disco fechado, observando o outro lado.",
+   "valores": [
+    {"parametro": "Pressão de ensaio do corpo", "valor": "PN 20: serviço 13,8 bar → ensaio 24,1 bar; PN 50: serviço 34,5 bar → ensaio 60,3 bar", "item": "7.2, Tabela 2"},
+    {"parametro": "Critério do ensaio do corpo", "valor": "nenhum vazamento visível pelas paredes nem pela junta corpo-tampa; vazamento pela gaxeta não reprova", "item": "7.2"},
+    {"parametro": "Ensaio hidrostático da sede — pressão", "valor": "≥ pressão máxima de trabalho, aplicada sob o disco fechado", "item": "7.3"},
+    {"parametro": "Vazamento admissível na sede — água", "valor": "0,4 ml/h por mm de DN", "item": "7.3", "nota": "Exemplo: DN 100 → 40 ml/h."},
+    {"parametro": "Ensaio da sede com gás (alternativa do fabricante)", "valor": "≥ 5,5 bar; vazamento ≤ 2,0 ml de ar padrão por minuto por mm de DN", "item": "7.4", "nota": "Ensaio com gás exige medidas de segurança."},
+    {"parametro": "Duração mínima — DN 50 a 200", "valor": "corpo 30 s; sede 30 s", "item": "Tabela 3"},
+    {"parametro": "Duração mínima — DN 250 a 300", "valor": "corpo 60 s; sede 60 s", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/valvula-ensaio-pressao-casco-sede.svg"]
+  },
+  {
+   "titulo": "Marcação e pintura",
+   "item": "8, 9",
+   "texto": "Marcação pela MSS SP-25 com DN e PN; pintura a critério do fabricante salvo especificação."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "MSS-SP-72",
+ "titulo": "MSS SP-72-1999 (tradução) — Válvulas de esfera com extremidades flangeadas ou para solda de topo, para serviços gerais",
+ "secoes": [
+  {
+   "titulo": "Escopo",
+   "item": "1",
+   "texto": "Válvulas de esfera flangeadas ou com pontas para solda de topo, para líquidos e gases em serviço geral, com furo em geral redondo de passagem plena, regular ou reduzida. Materiais cobertos: aço carbono, aço fundido, inox, ferro nodular, ferro cinzento e liga de cobre. Os nomes de tipos de corpo (peça única, bipartido, entrada pelo topo, três peças) e de peças vêm das Figuras 1 e 2; acordo entre comprador e fabricante pode alterar o que a prática estabelece.",
+   "valores": [
+    {"parametro": "Faixa de tamanhos", "valor": "NPS ½ a 36 (DN 15 a 900)", "item": "1.3", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#nps"}
+   ],
+   "figuras": ["esquemas/valvula-esfera-passagem-extremidades.svg"]
+  },
+  {
+   "titulo": "Pressão-temperatura",
+   "item": "2",
+   "texto": "O limite pressão-temperatura do corpo segue a norma de flange/válvula do material, salvo quando sedes e vedações não metálicas limitarem mais. A pressão de trabalho a frio (CWP) é a nominal na temperatura de referência; em nenhuma outra temperatura a pressão de operação pode passar dela.",
+   "valores": [
+    {"parametro": "Aço carbono, aço fundido e inox", "valor": "ASME B16.5 e B16.34", "item": "2.1.1–2.1.3"},
+    {"parametro": "Ferro nodular / ferro cinzento / liga de cobre", "valor": "ASME B16.42 / B16.1 / B16.24", "item": "2.1.4–2.1.6"},
+    {"parametro": "Temperatura de referência da CWP", "valor": "38 °C (100 °F) para aços e ferro nodular; 66 °C (150 °F) para liga de cobre", "item": "2.2"}
+   ]
+  },
+  {
+   "titulo": "Diâmetro de passagem",
+   "item": "3, Tabela 1",
+   "texto": "Passagem plena: furo mínimo do Anexo A da ASME B16.34 até NPS 30; acima disso, acordo entre as partes. Passagem regular e reduzida têm furo menor, dado na Tabela 1.",
+   "valores": [
+    {"parametro": "Passagem plena — furo mínimo", "valor": "conforme ASME B16.34, Anexo A, até NPS 30 (DN 750); acima, a combinar", "item": "3.1.1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#passagem"},
+    {"parametro": "Tolerância no furo — NPS 12 (DN 300) e menores", "valor": "−1,52 mm (−0,06 in)", "item": "3.1.1, Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#passagem"},
+    {"parametro": "Tolerância no furo — NPS 14 (DN 350) e maiores", "valor": "−3,05 mm (−0,12 in); tamanhos muito grandes sem tolerância especificada", "item": "3.1.1, Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#passagem"},
+    {"parametro": "Ø mínimo do furo — NPS ½ (DN 15)", "valor": "regular 7,9 mm; reduzida 7,9 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min", "nota": "O título da Tabela 1 na tradução fala em passagem plena, mas as colunas são de passagem regular (A) e reduzida (B); a passagem plena segue a ASME B16.34 (3.1.1). Valores em polegada na norma; aqui em mm, como na própria tabela."},
+    {"parametro": "Ø mínimo do furo — NPS ¾ (DN 20)", "valor": "regular 12,4 mm; reduzida 12,4 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 1 (DN 25)", "valor": "regular 19,0 mm; reduzida 15,7 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 1¼ (DN 32)", "valor": "regular 23,6 mm; reduzida 20,3 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 1½ (DN 40)", "valor": "regular 28,4 mm; reduzida 24,6 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 2 (DN 50)", "valor": "regular 38,1 mm; reduzida 30,0 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 3 (DN 80)", "valor": "regular 57,1 mm; reduzida 45,7 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 4 (DN 100)", "valor": "regular 76,2 mm; reduzida 63,5 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 6 (DN 150)", "valor": "regular 101,6 mm; reduzida 76,2 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 8 (DN 200)", "valor": "regular 152,4 mm; reduzida 101,6 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 10 (DN 250)", "valor": "regular 187,2 mm; reduzida 152,4 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 12 (DN 300)", "valor": "regular 228,6 mm; reduzida 203,2 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 14 (DN 350)", "valor": "regular 266,7 mm; reduzida 218,9 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 16 (DN 400)", "valor": "regular 304,8 mm; reduzida 254,0 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 18 (DN 450)", "valor": "regular 336,6 mm; reduzida 285,7 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 20 (DN 500)", "valor": "regular 387,3 mm; reduzida 317,5 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 22 (DN 550)", "valor": "regular 438,1 mm; reduzida 355,6 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø mínimo do furo — NPS 24 (DN 600)", "valor": "regular 488,9 mm; reduzida 387,3 mm", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"},
+    {"parametro": "Ø do furo — NPS 26 a 36 (passagem regular/reduzida)", "valor": "a combinar entre comprador e fabricante", "item": "Tabela 1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-min"}
+   ],
+   "figuras": ["esquemas/valvula-esfera-passagem-extremidades.svg"]
+  },
+  {
+   "titulo": "Materiais",
+   "item": "4",
+   "texto": "Partes da carcaça (as que contêm a pressão, sem contar esfera, sedes e vedações) e parafusos de retenção de pressão seguem as especificações das normas do item 2; material alternativo exige certificação do fabricante de que é ao menos equivalente. Haste, sobreposta, esfera, volante, engrenagem e sedes devem servir ao fluido; sede não metálica é escolhida pelo fabricante para a temperatura, pressão e fluido previstos. Parafusos dos flanges de extremidade estão fora."
+  },
+  {
+   "titulo": "Projeto — extremidades e comprimento",
+   "item": "5.1–5.3",
+   "texto": "A válvula não pode sofrer distorção danosa no ensaio, na montagem, no fechamento, por esforço da tubulação nem com a pressão nominal aplicada fechada. Flanges pelas normas do item 2 ou MSS SP-44.",
+   "valores": [
+    {"parametro": "Pontas para solda — aço carbono NPS 6 e menores, classes 150 a 900", "valor": "ASME B16.34; furo da ponta casado com tubo Sch 40 (classes 150 e 300) ou Sch 80 (classes 400 a 900)", "item": "5.2.2.1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-extremidade"},
+    {"parametro": "Pontas para solda — inox NPS 2 e menores, classes 150 e 300", "valor": "furo da ponta casado com tubo Sch 10S", "item": "5.2.2.2", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-extremidade"},
+    {"parametro": "Pontas para solda — demais casos", "valor": "comprador define o furo; o preparo do bisel fica a critério do fabricante", "item": "5.2.2.3", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#furo-extremidade"},
+    {"parametro": "Face a face (flangeada)", "valor": "conforme ASME B16.10; passagem plena e entrada pelo topo podem ter medida combinada (não existem na B16.10 nos comprimentos curtos)", "item": "5.3.1", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#face-a-face"},
+    {"parametro": "Extremo a extremo (solda de topo)", "valor": "conforme ASME B16.10 ou medida combinada", "item": "5.3.2", "cota": "esquemas/valvula-esfera-passagem-extremidades.svg#extremo-a-extremo"}
+   ],
+   "figuras": ["esquemas/valvula-esfera-passagem-extremidades.svg"]
+  },
+  {
+   "titulo": "Projeto — acessórios, operação e marcação",
+   "item": "5.4–6",
+   "texto": "Conexões auxiliares, quando houver, seguem a ASME B16.34 (quantidade e posição a critério do fabricante ou por acordo). A válvula vem com alavanca ou atuador dimensionado para operar com esforço razoável na pressão nominal, e haste, extensões, adaptadores e atuadores precisam indicar de forma positiva a posição do furo. Marcação pela MSS SP-25."
+  },
+  {
+   "titulo": "Ensaio da carcaça",
+   "item": "7.1",
+   "texto": "Ensaio hidrostático com a esfera entreaberta (ou outro meio que equalize a pressão em toda a carcaça). Vazamento visível pelas paredes reprova; pela gaxeta não, mas a vedação da haste deve segurar pelo menos a CWP sem vazamento visível.",
+   "valores": [
+    {"parametro": "Pressão de ensaio da carcaça", "valor": "1,5 × CWP", "item": "7.1.1"},
+    {"parametro": "Duração — NPS 2 (DN 50) e menores", "valor": "15 s", "item": "7.1.3"},
+    {"parametro": "Duração — NPS 2½ a 8 (DN 65 a 200)", "valor": "60 s", "item": "7.1.3"},
+    {"parametro": "Duração — NPS 10 (DN 250) e maiores", "valor": "120 s", "item": "7.1.3"},
+    {"parametro": "Alternativa com gás — classes 150 e 300, NPS 3 e menores", "valor": "≥ 6 bar (80 psig) por ≥ 15 s", "item": "7.1.4", "nota": "Só vale se uma amostra de produção do mesmo tamanho tiver suportado hidrostático de F × CWP sem distorção, com F = 2 × (escoamento real / escoamento mínimo especificado), o maior entre corpo, castelo e parafusos do castelo. conferir: a tradução troca 'corpo' por 'castelo' na definição de MYS1."}
+   ]
+  },
+  {
+   "titulo": "Ensaio das sedes",
+   "item": "7.2",
+   "texto": "Cada sede é ensaiada no sentido de fluxo marcado, ou nos dois sentidos se não houver marca, de forma que o enchimento gradual da cavidade entre sedes não esconda vazamento e com o diferencial no mesmo sentido do serviço. Dispositivos de perda volumétrica precisam ter sensibilidade ao menos equivalente à observação visual. Ensaio de sistema com a válvula fechada acima da CWP é responsabilidade do usuário.",
+   "valores": [
+    {"parametro": "Pressão do ensaio hidrostático de sede", "valor": "CWP", "item": "7.2.2"},
+    {"parametro": "Alternativa com gás — NPS 12 (DN 300) e menores", "valor": "6 bar (80 psig); pode-se pressurizar a cavidade com a esfera fechada e as duas pontas abertas", "item": "7.2.2", "nota": "Exige amostra de produção ensaiada hidrostaticamente a F × CWP sem distorção de esfera, haste ou pino (F = 2 × escoamento real / mínimo, o maior)."},
+    {"parametro": "Duração — NPS 2 e menores / 2½ a 8", "valor": "15 s / 30 s", "item": "7.2.3"},
+    {"parametro": "Duração — NPS 10 a 18 / 20 a 36", "valor": "60 s / 120 s", "item": "7.2.3"},
+    {"parametro": "Sede resiliente (polímero ou elastômero)", "valor": "nenhum vazamento visível, como definido na MSS SP-82", "item": "7.2.4"},
+    {"parametro": "Sede não resiliente não metálica — vazamento máx.", "valor": "6 L/h de gás (0,2 ft³ padrão/h) ou 20 ml/h de líquido, por polegada de NPS", "item": "7.2.5"},
+    {"parametro": "Sede metálica — vazamento máx.", "valor": "12 L/h de gás (0,4 ft³ padrão/h) ou 40 ml/h de líquido, por polegada de NPS", "item": "7.2.6", "nota": "Exemplo: NPS 4 com sede metálica → até 160 ml/h de água."}
+   ],
+   "figuras": ["esquemas/valvula-ensaio-pressao-casco-sede.svg"]
+  }
+ ]
+}

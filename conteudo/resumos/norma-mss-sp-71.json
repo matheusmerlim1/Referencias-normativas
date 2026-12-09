@@ -1,0 +1,80 @@
+{
+ "id": "MSS-SP-71",
+ "titulo": "MSS SP-71 (tradução ABNT) — Válvulas de retenção de portinhola de ferro fundido cinzento com extremidades roscadas e flangeadas",
+ "secoes": [
+  {
+   "titulo": "Escopo e tipos",
+   "item": "0, 1.1–1.4",
+   "texto": "Retenções de portinhola de ferro cinzento, flangeadas ou roscadas, para uso geral em linhas praticamente horizontais; em linha muito inclinada ou vertical o uso precisa de estudo específico. Tipo I passagem plena com sede metal-metal; II passagem plena com sede de material composto/resiliente contra metal; III passagem livre metal-metal; IV passagem livre composto-metal. Internos de bronze, todo ferro, inox ou material composto/resiliente. Texto em português preparado na ABNT (CE 04:009.17, mai/2002) como tradução da MSS; o documento ainda traz comentários de redação do projeto. A MSS já publicou edições mais novas.",
+   "valores": [
+    {"parametro": "Passagem plena (tipos I e II)", "valor": "aberta, a área de passagem não pode ser menor que a do círculo de diâmetro igual ao diâmetro nominal do tubo", "item": "1.1", "cota": "esquemas/valvula-retencao-portinhola.svg#passagem"},
+    {"parametro": "Passagem livre (tipos III e IV)", "valor": "aberto, o conjunto do disco gira para fora (acima) do diâmetro de passagem", "item": "1.1", "cota": "esquemas/valvula-retencao-portinhola.svg#giro-disco"},
+    {"parametro": "Diâmetro nominal — flangeada", "valor": "DN 50 a 600", "item": "1.4 a)", "cota": "esquemas/valvula-retencao-portinhola.svg#dn"},
+    {"parametro": "Diâmetro nominal — roscada", "valor": "DN 50 a 150", "item": "1.4 b)", "cota": "esquemas/valvula-retencao-portinhola.svg#dn"},
+    {"parametro": "Pressões nominais", "valor": "PN 20 e PN 50 (classes 125 e 250 da MSS)", "item": "1.3"}
+   ],
+   "figuras": ["esquemas/valvula-retencao-portinhola.svg"]
+  },
+  {
+   "titulo": "Pressão-temperatura",
+   "item": "3, Tabela 1, Tabela B1",
+   "texto": "Mesmos critérios das outras válvulas de ferro fundido da série: limite sem choque, para sede metal-metal, com a temperatura do metal; sede não metálica pode reduzir o limite. A tabela repete a coluna de DN 750 a 1200, embora o escopo desta norma vá só até DN 600.",
+   "valores": [
+    {"parametro": "PN 20, DN 50 a 300", "valor": "13,8 bar de −29 a 65 °C → 11,4 bar a 149 °C → 8,6 bar a 232 °C", "item": "Tabela 1"},
+    {"parametro": "PN 50, DN 50 a 300", "valor": "34,5 bar de −29 a 65 °C → 25,9 bar a 149 °C → 17,3 bar a 232 °C", "item": "Tabela 1"},
+    {"parametro": "PN 20, DN 350 a 600", "valor": "10,4 bar de −29 a 65 °C → 7,6 bar a 149 °C → 6,9 bar a 177 °C (último valor)", "item": "Tabela 1", "nota": "conferir: a Tabela 1 dá 10,4 bar a −29…65 °C para DN 350 a 1200 do PN 20, mas a Tabela 2 e a Tabela B1 usam 10,3 bar."},
+    {"parametro": "PN 20, DN 750 a 1200", "valor": "10,4 bar de −29 a 65 °C → 5,9 bar a 121 °C → 3,5 bar a 149 °C (último valor)", "item": "Tabela 1", "nota": "conferir: a Tabela 1 dá 10,4 bar a −29…65 °C para DN 350 a 1200 do PN 20, mas a Tabela 2 e a Tabela B1 usam 10,3 bar."},
+    {"parametro": "PN 50, DN 350 a 600", "valor": "20,7 bar de −29 a 65 °C → 16,6 bar a 149 °C → 13,8 bar a 204 °C (último valor)", "item": "Tabela 1"},
+    {"parametro": "Valores intermediários em °C redondos", "valor": "100 °C: 12,8 bar (PN 20, DN ≤ 300) e 30,9 bar (PN 50, DN ≤ 300); 150 °C: 11,2 e 25,7 bar; 200 °C: 9,6 e 20,5 bar", "item": "Tabela B1"}
+   ]
+  },
+  {
+   "titulo": "Materiais",
+   "item": "4",
+   "texto": "Os materiais citados são o mínimo; material de propriedades melhores pode substituir. O usuário deve verificar se o fluido ataca algum material e, na dúvida, consultar o fabricante. Sede metal-metal de latão/bronze ou ferroso conforme os internos; sede composta de borracha (natural ou sintética), couro ou polímero adequado. Eixo da alavanca de latão extrudado ou inox (internos de bronze) ou aço extrudado ou inox (internos de ferro). Bujões externos ferrosos; se apoiam o eixo em válvula de internos de bronze, de latão/bronze.",
+   "valores": [
+    {"parametro": "Corpo e tampa", "valor": "ferro cinzento ASTM A126 classe B", "item": "4.1.1"},
+    {"parametro": "Alavanca em válvula com internos de ferro", "valor": "não pode ser de material não ferroso", "item": "4.1.4"},
+    {"parametro": "Parafusos e prisioneiros de partes sob pressão", "valor": "resistência ≥ a da ASTM A307", "item": "4.1.6"}
+   ]
+  },
+  {
+   "titulo": "Projeto",
+   "item": "5",
+   "texto": "Corpo, tampa e sedes sem deformação permanente na pressão de ensaio. O disco deve fechar sozinho, por gravidade, com a linha horizontal parada; em linhas inclinadas ou verticais podem ser necessários alavanca com mola ou contrapeso. Flanges integrais, ASME B16.1, face MSS SP-6; extremidade roscada com perfil para chave e rosca cônica ASME B1.20.1 ou paralela NBR NM ISO 7-1. Sede do disco integral ou anel fixado; sede do corpo em anel aplicado (integral só com internos de ferro). Derivação e dreno pela MSS SP-45.",
+   "valores": [
+    {"parametro": "Face a face — PN 20, passagem plena", "valor": "DN 50 a 300 conforme ASME B16.10; DN 350 a 600 a critério do fabricante", "item": "5.2.2 a)", "cota": "esquemas/valvula-retencao-portinhola.svg#face-a-face"},
+    {"parametro": "Face a face — PN 20, passagem livre", "valor": "DN 50 a 600 a critério do fabricante", "item": "5.2.2 b)", "cota": "esquemas/valvula-retencao-portinhola.svg#face-a-face"},
+    {"parametro": "Face a face — PN 50, passagem plena", "valor": "DN 50 a 300 conforme ASME B16.10; DN 350 a 450 a critério do fabricante", "item": "5.2.2 c)", "cota": "esquemas/valvula-retencao-portinhola.svg#face-a-face"},
+    {"parametro": "Parafusos e porcas da tampa", "valor": "dimensões ASME B18.2.1 / B18.2.2; rosca grossa ASME B1.1 classe 2A / 2B", "item": "5.4"}
+   ],
+   "figuras": ["esquemas/valvula-retencao-portinhola.svg"]
+  },
+  {
+   "titulo": "Fabricação",
+   "item": "6",
+   "texto": "Peças intercambiáveis entre unidades iguais do mesmo fabricante. Fundidos limpos; defeitos não podem ser tapados, emassados, impregnados nem soldados."
+  },
+  {
+   "titulo": "Ensaios de pressão",
+   "item": "7, Tabelas 2 e 3",
+   "texto": "Toda válvula é ensaiada antes do embarque. Corpo: entreaberta (disco afastado), pontas fechadas, água ou gás; sem vazamento visível pelas paredes nem pela junta corpo-tampa. Sede: pressão aplicada pelo lado de saída, com o disco fechado, observando a entrada. O vazamento admissível é quatro vezes o das válvulas gaveta e globo da mesma série.",
+   "valores": [
+    {"parametro": "Pressão de ensaio do corpo × pressão máxima de serviço a 65 °C", "valor": "10,3 → 18,3 bar; 13,8 → 24,1 bar; 20,7 → 36,2 bar; 34,5 → 60,3 bar (mínimos)", "item": "7.2, Tabela 2", "nota": "A relação é de cerca de 1,75 vez a pressão de serviço."},
+    {"parametro": "Critério do ensaio do corpo", "valor": "nenhum vazamento visível pelas paredes nem pela junta corpo-tampa; vazamento pela gaxeta não reprova", "item": "7.2"},
+    {"parametro": "Ensaio hidrostático da sede — pressão", "valor": "≥ pressão máxima de trabalho da válvula; aplicada pelo lado de saída", "item": "7.3"},
+    {"parametro": "Vazamento admissível na sede — água", "valor": "1,6 ml/h por mm de DN", "item": "7.3", "nota": "Exemplo: DN 100 → 160 ml/h."},
+    {"parametro": "Ensaio da sede com gás (alternativa do fabricante)", "valor": "≥ 5,5 bar; vazamento ≤ 8 ml de ar padrão por minuto por mm de DN", "item": "7.4", "nota": "Ensaio com gás exige medidas de segurança."},
+    {"parametro": "Duração mínima — DN 50 a 200", "valor": "corpo 30 s; sede 30 s", "item": "Tabela 3"},
+    {"parametro": "Duração mínima — DN 250 a 450", "valor": "corpo 60 s; sede 60 s", "item": "Tabela 3"},
+    {"parametro": "Duração mínima — DN 500 e maiores", "valor": "corpo 180 s; sede 120 s", "item": "Tabela 3"}
+   ],
+   "figuras": ["esquemas/valvula-ensaio-pressao-casco-sede.svg"]
+  },
+  {
+   "titulo": "Marcação e pintura",
+   "item": "8, 9",
+   "texto": "Marcação pela MSS SP-25 com DN e PN; pintura a critério do fabricante salvo especificação."
+  }
+ ]
+}

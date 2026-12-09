@@ -1,0 +1,64 @@
+{
+ "id": "MSS-SP-82",
+ "titulo": "MSS SP-82-1992 (tradução) — Métodos de ensaio de pressão de válvulas",
+ "secoes": [
+  {
+   "titulo": "Escopo e definições",
+   "item": "1, 2.1",
+   "texto": "Guia que define e dá nome aos ensaios de pressão de produção de válvulas, para quando a norma da válvula não os define. Não substitui ensaios de outras normas (ANSI, API, UL, FM, AWWA, militares). Dois ensaios: o do casco (envoltório que contém a pressão; na tradução, 'camisa') e o do fechamento (obturador e sedes; na tradução, 'alojamento').",
+   "valores": [
+    {"parametro": "Ensaio do casco", "valor": "pressão interna no envoltório para provar a contenção da pressão", "item": "2.1.1"},
+    {"parametro": "Ensaio do fechamento (sede)", "valor": "pressão contra o obturador fechado para provar a estanqueidade dentro do vazamento admitido", "item": "2.1.2"}
+   ],
+   "figuras": ["esquemas/valvula-ensaio-pressao-casco-sede.svg"]
+  },
+  {
+   "titulo": "O que é 'nenhum vazamento visível'",
+   "item": "2.2, nota (1)",
+   "texto": "Com líquido: nada escorre nem forma gota durante o ensaio. Com gás: nenhuma bolha aparece, seja com a peça imersa em água, seja com líquido detector aplicado. Para detecção automática a norma dá uma taxa equivalente, obtida de uma referência de bolhas: nitrogênio saindo de um tubinho mergulhado em água.",
+   "valores": [
+    {"parametro": "Taxa equivalente para detector automático", "valor": "≤ 6,7 × 10⁻⁴ ml/s (4,1 × 10⁻⁵ in³/s), com diferencial de 5,5 a 6,9 bar (80 a 100 psi), válvulas NPS 8 e menores", "item": "2.2.3", "cota": "esquemas/valvula-ensaio-pressao-casco-sede.svg#dn", "nota": "conferir: a nota (1) escreve 4,1 × 10⁻³ in³/s; a conversão de 6,7 × 10⁻⁴ ml/s dá 4,1 × 10⁻⁵, como no item 2.2.3."},
+    {"parametro": "Tubo da referência de bolhas — Ø externo", "valor": "0,167 in (≈ 4,2 mm)", "item": "nota (1)", "cota": "esquemas/valvula-ensaio-pressao-casco-sede.svg#tubo-de", "nota": "Conversão em mm feita por nós."},
+    {"parametro": "Tubo da referência de bolhas — Ø interno", "valor": "0,091 in (≈ 2,3 mm)", "item": "nota (1)", "cota": "esquemas/valvula-ensaio-pressao-casco-sede.svg#tubo-di", "nota": "Conversão em mm feita por nós."},
+    {"parametro": "Profundidade de imersão da ponta do tubo", "valor": "1 in (≈ 25 mm); ponta cortada reta, lisa, sem chanfro nem rebaixo", "item": "nota (1)", "cota": "esquemas/valvula-ensaio-pressao-casco-sede.svg#profundidade", "nota": "conferir: a tradução diz que o eixo do tubo ficava paralelo à superfície da água; o esquema mostra o tubo vertical. Conversão em mm feita por nós."},
+    {"parametro": "Calibração da referência", "valor": "40 bolhas em 10 min a 90 psi = 1,6 ml → 1 bolha ≈ 0,04 cm³; 1 bolha por minuto define a taxa", "item": "nota (1)"}
+   ],
+   "figuras": ["esquemas/valvula-ensaio-pressao-casco-sede.svg"]
+  },
+  {
+   "titulo": "Procedimento geral",
+   "item": "3",
+   "texto": "No ensaio do casco, todas as superfícies internas sob pressão precisam ficar expostas; gaxetas ou vedações provisórias de ensaio dispensam ensaiar depois a gaxeta definitiva. No fechamento, cada sede principal é ensaiada no sentido de vedação previsto, ou nos dois quando a válvula não indica sentido; na gaveta de disco duplo as duas sedes podem ser ensaiadas juntas pressurizando a cavidade da tampa. O método não pode deixar o vazamento escondido pelo enchimento gradual da cavidade entre duas sedes.",
+   "valores": [
+    {"parametro": "Válvula 'esférica' (provável globo na tradução)", "valor": "sede pode ser ensaiada com pressão sob o disco fechado, salvo outra especificação", "item": "3.2.2", "nota": "conferir: a tradução diz 'válvulas esféricas' com 'disco', o que corresponde à válvula globo."}
+   ]
+  },
+  {
+   "titulo": "Designação dos ensaios",
+   "item": "4.1, Figura 1",
+   "texto": "A válvula pode ser identificada por duas ou mais letras: a primeira para o casco e a seguinte para o fechamento (ex.: BW). A marca pode ir na plaqueta, no corpo, num documento na embalagem ou nos documentos do fabricante. Máquinas de perda volumétrica podem ser usadas se calibradas para não admitir mais vazamento que a observação visual, com pressão no mínimo igual e fluido de viscosidade no máximo igual à da designação."
+  },
+  {
+   "titulo": "Ensaios do casco (letras B, C, D, F, G)",
+   "item": "4.2",
+   "texto": "Em todos, vazamento visível no envoltório reprova, exceto pela vedação da haste e pelas conexões de ensaio. A duração é a necessária para confirmar a integridade (5.1).",
+   "valores": [
+    {"parametro": "B — hidrostático", "valor": "≥ 1,5 × pressão nominal a 38 °C (100 °F), arredondada para cima ao múltiplo de 25 psi (1 bar); água (com ou sem inibidor), querosene ou líquido de viscosidade ≤ à da água, a ≤ 52 °C (125 °F); ar ou gás inerte a critério do fabricante", "item": "4.2"},
+    {"parametro": "C — gás na pressão nominal", "valor": "ar ou outro gás na pressão nominal a 38 °C (100 °F)", "item": "4.2"},
+    {"parametro": "D — gás em baixa pressão", "valor": "ar ou outro gás a ≥ 5,5 bar (80 psi)", "item": "4.2"},
+    {"parametro": "F / G", "valor": "F: outro ensaio de casco (consultar o fabricante); G: sem ensaio de pressão, qualidade garantida por outros meios", "item": "4.2"}
+   ]
+  },
+  {
+   "titulo": "Ensaios do fechamento (letras W, V, T, S, R)",
+   "item": "4.3, 5.2",
+   "texto": "O vazamento admitido é o da norma do tipo de válvula ou o combinado; sem critério definido, sede resiliente (borracha, polímeros, PTFE) não pode mostrar vazamento visível. Sedes não resilientes são as metálicas, cerâmicas, de grafite/carvão e similares. Duração: a necessária para verificar o critério.",
+   "valores": [
+    {"parametro": "W — líquido na pressão nominal", "valor": "≥ pressão nominal a 38 °C (100 °F); mesmos líquidos e temperatura ≤ 52 °C do ensaio B; gás a critério do fabricante", "item": "4.3"},
+    {"parametro": "V — gás", "valor": "ar ou outro gás a ≥ 5,5 bar (80 psi)", "item": "4.3"},
+    {"parametro": "T — baixa pressão", "valor": "3,1 a 3,8 bar (45 a 55 psi), com líquido (ou gás a critério do fabricante)", "item": "4.3"},
+    {"parametro": "S / R", "valor": "S: outro ensaio (consultar o fabricante); R: sem ensaio de pressão, qualidade garantida por outros meios", "item": "4.3", "nota": "conferir: a tradução chama o ensaio S de 'pressão de camisa', mas ele está na lista de ensaios de fechamento."}
+   ]
+  }
+ ]
+}
