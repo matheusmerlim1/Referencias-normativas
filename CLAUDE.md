@@ -10,6 +10,9 @@ Página web de consulta de normas técnicas. O engenheiro busca um assunto (ex.:
 Autor: Matheus (Friplan). Projeto anterior relacionado (só busca de texto em PDF): `P:\Matheus\ferramenta_busca_pdf`.
 
 ## Regras do projeto
+- **DADOS DE TESTE (10/dez/2026, pedido do usuário):** sempre que fizer um teste, analisar o resultado e ele não for mais
+  ser usado, pode APAGAR os dados gerados (saídas, modelos, logs, temporários) sem perguntar. Antes, confirmar que nenhum
+  teste/ferramenta usa o caminho (grep). Nunca apagar entradas/fixtures dos testes, entregáveis nem pastas somente leitura.
 - **MEMÓRIA (29/out/2026, pedido do usuário):** o projeto usa no MÁXIMO 1/6 da RAM disponível. Antes de rodar algo pesado
   (OCR, extração, pools, agentes), ver `python -P ferramentas/recursos.py [MB_por_processo]`; scripts paralelos usam
   `from recursos import procs` → `mp.Pool(procs(MB))` (info_normas.py já usa). No máximo 1 agente por vez.
@@ -298,6 +301,13 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    fita-aco-armacao-cabo-arame-chato, isolamento-chapas-telhas-revestimento (+ cotas novas em spda-captacao-descidas, pintura-galvanizado-nao-ferroso).
    Com isso a troca de genéricos por família está ESGOTADA: os SVG mais citados que restam são os das fichas temáticas (parafusos-*, escada-*,
    guarda-corpo-*), já específicos. Próximo (opcional): desenhos dedicados para normas cujo resumo só usa SVG de outra norma.
+   LOTE 22 (14/dez) = início da fase "desenho dedicado por norma" (resumo com ≥ 12 cotas e ≥ 60 % delas num SVG de família usado
+   por ≥ 8 resumos): 11 SVG, 254 cotas reapontadas — tanque-petrobras-n0270-teto-fixo-fundo-costado/-teto-flutuante,
+   tanque-baixa-pressao-petrobras-n2936-caldeiraria, vaso-pressao-petrobras-n0253-projeto, vaso-petrobras-n0268-fabricacao-oficina,
+   vaso-petrobras-n0269-montagem-campo, valvula-retencao-wafer-dupla-portinhola-api594, aco-naval-a131-chapa-perfil-ensaios,
+   folha-flandres-a623-caixa-base-medicoes, cerca-alambrado-acessorios-f626, aco-ferramenta-a681-barras-forjados-chapas.
+   Tabela de tolerâncias da N-0268/0269 fica em vaso-tolerancias-fabricacao (já é o desenho dela). Próximos candidatos (mesmo
+   critério): F606, B36.19M, SSPC PA-1, N-2913, A668, A641, A109, SA-278, SSPC PS-19/20, N-0002, A764, SSPC SP-COM, N-2677/2628, A807, A48.
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
