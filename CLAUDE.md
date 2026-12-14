@@ -311,6 +311,8 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    LOTE 23 (14/dez): 14 SVG dedicados, 251 cotas em 14 resumos — F606, B36.19M, SSPC PA-1 (só temperatura/orvalho; o resto já era
    sspc-pintura-aplicacao-pa1), N-2913, N-0002, A668, A641, A764, A109, SA-278, A48, SSPC PS-19, PS-20, A807. Próximo: rodar de novo
    o ranking (resumo com ≥ 12 cotas e ≥ 60 % num SVG usado por ≥ 8 resumos) e seguir com os seguintes.
+   LOTE 24 (14/dez): 21 SVG dedicados, 270 cotas em 21 resumos — SSPC SP-COM/PS-21/PS-4, Petrobras N-2677/2628/2288/2630/1735/0442/0271,
+   ISO 7090, ASTM F1712/F1098 (letras A/S/X conferidas na Fig. 1)/A795/A416/A363/A778/A682/A653/A269, NBR 8261.
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
