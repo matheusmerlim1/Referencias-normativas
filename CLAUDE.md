@@ -308,6 +308,9 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    folha-flandres-a623-caixa-base-medicoes, cerca-alambrado-acessorios-f626, aco-ferramenta-a681-barras-forjados-chapas.
    Tabela de tolerâncias da N-0268/0269 fica em vaso-tolerancias-fabricacao (já é o desenho dela). Próximos candidatos (mesmo
    critério): F606, B36.19M, SSPC PA-1, N-2913, A668, A641, A109, SA-278, SSPC PS-19/20, N-0002, A764, SSPC SP-COM, N-2677/2628, A807, A48.
+   LOTE 23 (14/dez): 14 SVG dedicados, 251 cotas em 14 resumos — F606, B36.19M, SSPC PA-1 (só temperatura/orvalho; o resto já era
+   sspc-pintura-aplicacao-pa1), N-2913, N-0002, A668, A641, A764, A109, SA-278, A48, SSPC PS-19, PS-20, A807. Próximo: rodar de novo
+   o ranking (resumo com ≥ 12 cotas e ≥ 60 % num SVG usado por ≥ 8 resumos) e seguir com os seguintes.
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
