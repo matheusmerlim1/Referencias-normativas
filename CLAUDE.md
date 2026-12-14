@@ -320,6 +320,9 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    LOTE 26 (14/dez, usuário pediu para continuar): 46 SVG dedicados, 360 cotas em 46 resumos (normas com ≥ 7 cotas): Petrobras N-1550/0076,
    NBR 6323/15280-1, ASTM E23, API 602/526, ASTM A123/A709/A514/A536/A356/A633/A710 e mais 24 ASTM, SSPC SP-11/GPP-2.0/17.3/17.5/17.6,
    ASME A112.19.2M/19.3/19.4M. Figuras conferidas no PDF: A536, A897 (corrigido texto: C = altura da perna), A754, A436.
+   LOTE 27 (14/dez): 43 SVG dedicados, ~243 cotas em 43 resumos (normas com ≥ 5 cotas): Petrobras N-2104, SA-450, 25 ASTM (A588, A242,
+   A197, F871, A99, A922, A844…), SSPC PA-4, GPP-12.0 e 15 sistemas PS (1.04/1.07/1.09/1.11/1.12, 2.00/2.03/2.05, 3.00, 8.00, 10.01/10.02,
+   15.01/15.02 — camadas próprias de cada um). Pulados: ISO 4014, ISO 4753 (SVG já dedicado). Restam só normas com < 5 cotas → FASE ENCERRADA.
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
