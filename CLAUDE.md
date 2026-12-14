@@ -317,6 +317,9 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    A434, A438, A591, A635, A707, A817, A818, A823, A849, A853, A917, A928, A929, A953, A954). Pulados (o SVG já é o deles): ASME VIII-1 UG,
    SSPC GPP-5.1. FASE "desenho dedicado" PRATICAMENTE ESGOTADA: o que resta no ranking tem ≤ 10 cotas e desenho de família já próximo
    da peça — retomar só se o usuário pedir.
+   LOTE 26 (14/dez, usuário pediu para continuar): 46 SVG dedicados, 360 cotas em 46 resumos (normas com ≥ 7 cotas): Petrobras N-1550/0076,
+   NBR 6323/15280-1, ASTM E23, API 602/526, ASTM A123/A709/A514/A536/A356/A633/A710 e mais 24 ASTM, SSPC SP-11/GPP-2.0/17.3/17.5/17.6,
+   ASME A112.19.2M/19.3/19.4M. Figuras conferidas no PDF: A536, A897 (corrigido texto: C = altura da perna), A754, A436.
 1. **Cotas nos resumos** — faltam ~1 049 valores dimensionais sem cota em 316 resumos. Um agente por vez, por lote. O agente:
    reutiliza SVG existentes (acrescenta grupo `cota-<nome>` sem quebrar os que já existem), só cria SVG novo DO ZERO (só rótulos,
    nunca números; rodapé "Esquema ilustrativo (não é desenho da norma) — sem escala."), põe `"cota"` no valor e o SVG em `figuras`
