@@ -395,7 +395,8 @@ Lotes 1–7 feitos (30/out): todo valor geométrico tem cota e todo resumo tem d
    N-1644, N-1852, N-2860 (+6 cotas em mobiliario-recepcao-bancadas), N-2200 (marco, +3 cotas). Erros da própria norma anotados
    (N-2377 18 °C, N-2934 1200 rpm e 50,8 mm², N-2935 10.2.3 g). FECHADOS (15/dez): N-2001 "20 °C" = erro provável da norma (página renderizada, anotado),
    N-2200 placas tipo I/II/III + marco quilométrico (+25 cotas no SVG duto-faixa-sinalizacao-marcos; Fig. A.5.2 "55" = 550, erro da norma),
-   N-1728 malha tipo I alterna tiras 25/19 mm (Fig. B.1), coroa A×B. Ainda não vistos: N-2911, 2913, 2918, 2939.
+   N-1728 malha tipo I alterna tiras 25/19 mm (Fig. B.1), coroa A×B. N-2911 (tipo II ≤ 15 mm, OCR lia < 5), 2913 (Tab. A.1 por condição;
+   cond. 19 2 MPa provável erro), 2918 (itens 11.1.3.4–6), 2939 (Anexo B) conferidos no PDF → lista "conferir" ZERADA.
    ACERVO T: BLOCO A IMPORTADO (23/nov, commit e97e9eb): 215 normas (ABNT 154, API 27, NORSOK 13, NR 9, DNV 6+GLND, ISO 4,
    IEC 1) em ferramentas/docs_acervo_a.py (10 fichas-fonte); 132 com OCR (NBR-10443/11389/5884/6148/NB-1367 de texto ruim).
    No acervo há edições mais novas de ISO 4014, API RP 520 I e API 653 (não trocadas).
