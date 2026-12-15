@@ -173,7 +173,7 @@ Vários curadores podem rodar em paralelo (um tema cada); só o coordenador edit
 - Desenhos de engenharia (Equinor/Maersk) costumam ter cotas como vetor sem texto: `get_text()` volta vazio — renderize com crop.py a 200+ dpi e leia a imagem.
 
 ## ESTADO ATUAL (15/dez/2026)
-- **2 390 fichas** = 27 TEMÁTICAS (curadas, públicas) + 2 363 de NORMA (`norma-*.json`, geradas, locais); 42 459 requisitos.
+- **2 392 fichas** = 29 TEMÁTICAS (curadas, públicas) + 2 363 de NORMA (`norma-*.json`, geradas, locais); 42 771 requisitos.
 - **2 363 normas** = 2 193 públicas (normas.json) + 170 specs de cliente (normas_local.json, só local). Blocos importados:
   referencias/ (779), Petrobras N-xxxx (287), acervo T: bloco A (215 ABNT/API/NORSOK/NR/DNV/ISO), SSPC (170), ASME restante (39),
   ASTM (657), bloco B (41: ABS MVR, AISC 360, MSS, ISA, AWS, OHSAS, CNEN…), bloco D (6: MSS SP-70/71/72/82/85, NR-07 antiga),
@@ -216,7 +216,10 @@ sinônimos (conteudo/sinonimos.json, 1 grupo por linha), build, --publico, olha 
      tanque-armazenamento-atmosferico (220 req.; N-0270, API 650/653/2000, NR-13, N-1822/1888; NBR 17505 NÃO está no acervo —
      bacia/afastamentos sem valor). Agentes em 2º plano morrem quando o claude-swap troca de conta → pedir que GRAVEM A CADA GRUPO
      e relançar só para "terminar" a ficha parcial.
-   - Fila: galvanização, combate a incêndio, isolamento térmico, proteção catódica, aterramento/SPDA/área classificada,
+   - Lote T3 FEITO: galvanizacao (154 req.; A123/A153/A385/A780, NBR 6323/7397–7400, DIN 267-10, SSPC GPP-21/22, N-1021),
+     combate-incendio (158 req.; N-1203, NBR 12693/17240/9441/13434, NFPA 15, N-1756, API RP 14G). Fora do acervo: NBR 10897/
+     NFPA 13, NBR 10898, NBR 13714, ISO 1461/10684, ASTM F2329/B633/B695.
+   - Fila: isolamento térmico, proteção catódica, aterramento/SPDA/área classificada,
      andaime, tratamento térmico/pré-aquecimento, teste de pressão.
    - `referencias/` só sai depois que tudo for extraído e aproveitado ao máximo (decisão do usuário 15/dez).
    - NBR 8404/5427 ganharam páginas inteiras (conteudo/completar/nbr8404_5427.json).
