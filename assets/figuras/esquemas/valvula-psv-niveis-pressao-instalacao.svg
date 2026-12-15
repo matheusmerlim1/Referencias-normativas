@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820" role="img" aria-label="Válvula de segurança e alívio (PSV) — níveis de pressão (ajuste, acumulação, diferencial de alívio) e instalação (perda na entrada, contrapressão)">
+<title>Válvula de segurança e alívio (PSV) — níveis de pressão e instalação (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#666;stroke-width:2.2}
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.15;stroke:#666;stroke-width:1.6}
+  .w{fill:#fff;stroke:#666;stroke-width:2}
+  .p{fill:#555;fill-opacity:.55;stroke:#444;stroke-width:1.6}
+  .tl{fill:#4a7fb0;fill-opacity:.2;stroke:#2f5f8f;stroke-width:1.2}
+  .rl{fill:#c0392b;fill-opacity:.12;stroke:none}
+  .lv{fill:none;stroke:#666;stroke-width:1.6}
+  .lp{fill:none;stroke:#2f5f8f;stroke-width:2.4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .h{fill:none;stroke:#666;stroke-width:1.2;stroke-dasharray:5 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Válvula de segurança e alívio (PSV) — níveis de pressão e instalação</text>
+<text class="b m" x="390" y="62">(a) Níveis de pressão no equipamento protegido (fora de escala)</text>
+
+<!-- eixo de pressão -->
+<line class="g" x1="140" y1="740" x2="140" y2="110" marker-end="url(#a)"/>
+<text class="n en" x="132" y="118">pressão</text>
+<rect class="rl" x="160" y="300" width="400" height="170"/>
+<text class="n" x="170" y="290">faixa de acumulação admitida</text>
+
+<!-- níveis -->
+<line class="lv" x1="140" y1="620" x2="560" y2="620"/>
+<text x="570" y="625">pressão de operação</text>
+<line class="lv" x1="140" y1="520" x2="560" y2="520"/>
+<line class="lp" x1="140" y1="470" x2="560" y2="470"/>
+<text class="b" x="570" y="466">PMTA do equipamento</text>
+<text x="570" y="484">= ajuste máximo da 1ª válvula</text>
+<line class="lv" x1="140" y1="440" x2="560" y2="440"/>
+<line class="lv" x1="140" y1="400" x2="560" y2="400"/>
+<line class="lv" x1="140" y1="350" x2="560" y2="350"/>
+<line class="lv" x1="140" y1="300" x2="560" y2="300"/>
+<line class="h" x1="140" y1="210" x2="560" y2="210"/>
+
+<g id="cota-acumulacao-unica" class="cota"><line class="d" x1="200" y1="470" x2="200" y2="400" marker-end="url(#a)"/><text x="570" y="398">acumulação máx. — válvula única</text></g>
+<g id="cota-ajuste-suplementar" class="cota"><line class="d" x1="410" y1="470" x2="410" y2="400" marker-end="url(#a)"/><text x="570" y="416">ajuste da válvula suplementar (fogo)</text></g>
+<g id="cota-acumulacao-multiplas" class="cota"><line class="d" x1="250" y1="470" x2="250" y2="350" marker-end="url(#a)"/><text x="570" y="355">acumulação máx. — várias válvulas</text></g>
+<g id="cota-acumulacao-fogo" class="cota"><line class="d" x1="300" y1="470" x2="300" y2="300" marker-end="url(#a)"/><text x="570" y="305">acumulação máx. — caso de fogo</text></g>
+<g id="cota-ajuste-adicional" class="cota"><line class="d" x1="360" y1="470" x2="360" y2="440" marker-end="url(#a)"/><text x="570" y="445">ajuste das válvulas adicionais</text></g>
+<g id="cota-diferencial-alivio" class="cota"><line class="d" x1="470" y1="470" x2="470" y2="520" marker-end="url(#a)"/><text x="570" y="525">pressão de fechamento (diferencial de alívio)</text></g>
+<g id="cota-teste-recebimento" class="cota"><line class="d" x1="520" y1="470" x2="520" y2="210" marker-end="url(#a)"/><text x="570" y="214">limite do teste de recebimento</text><text x="570" y="232">(acima da pressão de ajuste a frio)</text></g>
+<g id="cota-sobrepressao" class="cota"><line class="d" x1="160" y1="470" x2="160" y2="400" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="135" y="436">sobre-</text><text class="en" x="135" y="452">pressão</text></g>
+
+<text class="n" x="160" y="680">A acumulação é medida a partir da PMTA; a sobrepressão, a partir</text>
+<text class="n" x="160" y="698">da pressão de ajuste — só coincidem quando o ajuste é igual à PMTA.</text>
+
+<!-- (b) instalação -->
+<line class="e" x1="900" y1="50" x2="900" y2="790"/>
+<text class="b m" x="1140" y="62">(b) Instalação típica</text>
+<path class="s" d="M940,760 Q940,640 1060,620 L1240,620 Q1360,640 1360,760 Z"/>
+<text class="m" x="1150" y="720">vaso protegido</text>
+<!-- bocal e linha de entrada -->
+<rect class="s" x="1030" y="440" width="40" height="180"/>
+<rect class="w" x="1040" y="440" width="20" height="180"/>
+<rect class="s" x="1015" y="425" width="70" height="15"/>
+<!-- PSV -->
+<path class="s" d="M1010,425 L1090,425 L1090,360 L1140,360 L1140,320 L1090,320 L1090,300 L1010,300 Z"/>
+<rect class="s" x="1025" y="190" width="50" height="110"/>
+<path class="g" d="M1035,200 L1065,210 L1035,220 L1065,230 L1035,240 L1065,250 L1035,260 L1065,270 L1035,280 L1065,290"/>
+<rect class="p" x="1040" y="160" width="20" height="30"/>
+<text class="n" x="935" y="250">mola</text>
+<text class="n" x="935" y="330">PSV</text>
+<!-- descarga -->
+<rect class="s" x="1140" y="325" width="200" height="30"/>
+<rect class="tl" x="1140" y="331" width="200" height="18"/>
+<text class="n" x="1220" y="315">para o coletor / flare</text>
+
+<g id="cota-perda-entrada" class="cota"><line class="e" x1="1070" y1="440" x2="1130" y2="440"/><line class="e" x1="1070" y1="620" x2="1130" y2="620"/><line class="d" x1="1122" y1="440" x2="1122" y2="620" marker-start="url(#a)" marker-end="url(#a)"/><text x="1132" y="520">perda não recuperável</text><text x="1132" y="538">entre vaso e PSV</text></g>
+<g id="cota-diametro-entrada" class="cota"><line class="e" x1="1030" y1="560" x2="980" y2="560"/><line class="e" x1="1070" y1="580" x2="980" y2="580"/><line class="d" x1="1030" y1="560" x2="1070" y2="560" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="1022" y="600">Ø nominal da linha</text><text class="en" x="1022" y="618">de entrada</text></g>
+<g id="cota-contrapressao" class="cota"><line class="d" x1="1300" y1="390" x2="1300" y2="352" marker-end="url(#a)"/><text class="m" x="1260" y="412">contrapressão na saída</text><text class="m" x="1260" y="430">(sobreposta + desenvolvida)</text></g>
+<g id="cota-teste-fole" class="cota"><line class="d" x1="1200" y1="290" x2="1150" y2="335" marker-end="url(#a)"/><text x="1150" y="270">teste de juntas e fole</text><text x="1150" y="288">pressurizando pela descarga</text></g>
+<g id="cota-ajuste-psv" class="cota"><line class="d" x1="960" y1="175" x2="1040" y2="175" marker-end="url(#a)"/><text class="en" x="955" y="170">parafuso de</text><text class="en" x="955" y="188">regulagem</text></g>
+
+<text class="n" x="20" y="808">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

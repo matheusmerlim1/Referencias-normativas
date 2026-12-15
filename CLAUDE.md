@@ -173,7 +173,7 @@ Vários curadores podem rodar em paralelo (um tema cada); só o coordenador edit
 - Desenhos de engenharia (Equinor/Maersk) costumam ter cotas como vetor sem texto: `get_text()` volta vazio — renderize com crop.py a 200+ dpi e leia a imagem.
 
 ## ESTADO ATUAL (15/dez/2026)
-- **2 386 fichas** = 23 TEMÁTICAS (curadas, públicas) + 2 363 de NORMA (`norma-*.json`, geradas, locais); 41 788 requisitos.
+- **2 390 fichas** = 27 TEMÁTICAS (curadas, públicas) + 2 363 de NORMA (`norma-*.json`, geradas, locais); 42 459 requisitos.
 - **2 363 normas** = 2 193 públicas (normas.json) + 170 specs de cliente (normas_local.json, só local). Blocos importados:
   referencias/ (779), Petrobras N-xxxx (287), acervo T: bloco A (215 ABNT/API/NORSOK/NR/DNV/ISO), SSPC (170), ASME restante (39),
   ASTM (657), bloco B (41: ABS MVR, AISC 360, MSS, ISA, AWS, OHSAS, CNEN…), bloco D (6: MSS SP-70/71/72/82/85, NR-07 antiga),
@@ -207,17 +207,30 @@ Vários curadores podem rodar em paralelo (um tema cada); só o coordenador edit
 - build.py RECUSA SVG com XML inválido ('<'/'&' solto em rótulo).
 
 ## PRÓXIMOS PASSOS (continuar daqui)
-O trabalho de cobertura está COMPLETO (tudo importado tem resumo, desenho e cota). O que resta é opcional:
+O trabalho de cobertura está COMPLETO (tudo importado tem resumo, desenho e cota).
+**FASE ATUAL (15/dez, pedido do usuário): FICHAS TEMÁTICAS NOVAS para melhorar a busca** — 1 curador-normas por tema, 2 em
+paralelo; valores conferidos com texto_norma.py (resumos = mapa), só SVG próprio, sem norma de cliente; coordenador junta
+sinônimos (conteudo/sinonimos.json, 1 grupo por linha), build, --publico, olha SVG novos, commit + push por lote.
+   - Lote T1 FEITO (7386977): pintura-revestimento-anticorrosivo (120 req.), end-inspecao-solda (129 req.).
+   - Lote T2 FEITO: valvulas (175 req.; PSV RP 520/521/526, N-2368, fogo 607/6FA, marcação; API 527 NÃO está no acervo),
+     tanque-armazenamento-atmosferico (220 req.; N-0270, API 650/653/2000, NR-13, N-1822/1888; NBR 17505 NÃO está no acervo —
+     bacia/afastamentos sem valor). Agentes em 2º plano morrem quando o claude-swap troca de conta → pedir que GRAVEM A CADA GRUPO
+     e relançar só para "terminar" a ficha parcial.
+   - Fila: galvanização, combate a incêndio, isolamento térmico, proteção catódica, aterramento/SPDA/área classificada,
+     andaime, tratamento térmico/pré-aquecimento, teste de pressão.
+   - `referencias/` só sai depois que tudo for extraído e aproveitado ao máximo (decisão do usuário 15/dez).
+   - NBR 8404/5427 ganharam páginas inteiras (conteudo/completar/nbr8404_5427.json).
+Opcional depois:
 1. **Avisos do build "coluna sem cota" (133 tabelas)** — quase todos colunas não geométricas (Schedule, Massa kg/m, Identificação,
    A/Ix/Sx/rx/J/Cw, Nº do anel) em tubulacao-processo, perfis-laminados, lingadas, flange. Fazer o build ignorar essas colunas;
    olhar as que podem ter cota ("Gabarito WGi (mm)", "t — parede de projeto (mm)").
 2. **AISC-SHAPES-15 sem texto completo** — único erro do verificador local: registrar exceção (é banco de dados) ou gerar texto
-   da planilha. Resolvido isso, `referencias/` (9,3 GB) pode ser removida — **o usuário decide**. Sem ela param as ferramentas
+   da planilha. `referencias/` (9,3 GB) só sai após extração máxima — **o usuário decide**. Sem ela param as ferramentas
    que leem PDF (gerar_docs, recortes, info_normas, extrair_textos, crop, dump, ocr).
 3. **Decisão do usuário**: importar livros e catálogos de fabricante do acervo T:? (únicos não decididos do catálogo).
 4. Backlog antigo (baixa prioridade): ficha vaso-pressao migrar de VIII-1 2001 para 2007; UCS-66, UG-37; NR-13 tubulações;
    ISO 4759/4042; MSS SP-44, API 6AF; NBR 6409/ISO 1302; IPE/W/cantoneiras; composição química das specs SA/SB; aba "Acervo"
-   no site; fichas temáticas de pintura (N-xxxx/SSPC) e andaime; trocar edições superadas pelas mais novas do acervo (ver acima).
+   no site; trocar edições superadas pelas mais novas do acervo (ver acima).
 
 
 Rotina de commit: `python ferramentas/build.py` → `python -P ferramentas/verificar_autossuficiente.py --publico` (0) →

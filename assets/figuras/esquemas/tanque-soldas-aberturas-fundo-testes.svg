@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Tanque — ligação costado-fundo, ponto de cálculo do costado, aberturas, chapa de substituição, fundo e testes">
+<!--TQ-->
+<title>Tanque — ligação costado–fundo, ponto de cálculo e aberturas do costado, chapa de substituição, fundo, nivelamento e caixa de vácuo (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#666;stroke-width:2.2}
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.18;stroke:#666;stroke-width:1.6}
+  .b2{fill:#2e86c1;fill-opacity:.22;stroke:#2e6f9e;stroke-width:1.6}
+  .y{fill:#f1c40f;fill-opacity:.35;stroke:#b7950b;stroke-width:1.6}
+  .wd{fill:#555;fill-opacity:.55;stroke:#444;stroke-width:1.4}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .f{fill:none;stroke:#2e6f9e;stroke-width:2.2}
+  .hc{fill:url(#hach);stroke:#666;stroke-width:1}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="hach" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#666" stroke-width="1"/></pattern></defs>
+
+<text class="t" x="20" y="28">Tanque — soldas, aberturas, chapa de substituição, fundo e testes</text>
+
+<!-- (a) ligação costado-fundo -->
+<text class="b" x="20" y="60">(a) Ligação costado–fundo (corte)</text>
+<rect class="hc" x="70" y="260" width="300" height="90"/>
+<text class="n" x="250" y="338">anel de concreto</text>
+<rect class="s" x="100" y="250" width="280" height="10"/>
+<rect class="s" x="190" y="80" width="16" height="170"/>
+<path class="wd" d="M190,250 L176,250 L190,236 z"/>
+<path class="wd" d="M206,250 L220,250 L206,236 z"/>
+<path class="wd" d="M104,260 L42,280 L42,285 L104,265 z"/>
+<text class="n" x="214" y="100">costado</text>
+<text class="n" x="290" y="244">fundo / anular</text>
+<g id="cota-borda-solda" class="cota"><line class="e" x1="100" y1="250" x2="100" y2="196"/><line class="e" x1="176" y1="250" x2="176" y2="196"/><line class="d" x1="100" y1="202" x2="176" y2="202" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="108" y="190">pé da solda → borda</text></g>
+<g id="cota-filete-costado-fundo" class="cota"><line class="d" x1="290" y1="170" x2="216" y2="242" marker-end="url(#a)"/><text x="232" y="164">filete (perna)</text></g>
+<g id="cota-anel-gotejamento" class="cota"><line class="e" x1="42" y1="285" x2="42" y2="316"/><line class="e" x1="70" y1="300" x2="70" y2="316"/><line class="d" x1="42" y1="310" x2="70" y2="310" marker-start="url(#a)" marker-end="url(#a)"/><text x="24" y="372">anel de gotejamento</text><text x="24" y="390">além da face do anel</text></g>
+
+<!-- (b) costado: ponto de cálculo e aberturas -->
+<text class="b" x="420" y="60">(b) Costado (elevação desenvolvida)</text>
+<rect class="sl" x="430" y="80" width="350" height="270"/>
+<line class="h" x1="430" y1="150" x2="780" y2="150"/>
+<line class="h" x1="430" y1="215" x2="780" y2="215"/>
+<line class="h" x1="430" y1="280" x2="780" y2="280"/>
+<text class="n" x="436" y="210">anel 2</text>
+<text class="n" x="436" y="344">anel 1</text>
+<line class="g" x1="420" y1="350" x2="790" y2="350"/>
+<circle class="wd" cx="500" cy="262" r="4"/>
+<g id="cota-um-pe" class="cota"><line class="e" x1="500" y1="262" x2="540" y2="262"/><line class="d" x1="534" y1="262" x2="534" y2="280" marker-start="url(#a)" marker-end="url(#a)"/><text x="544" y="250">ponto de cálculo</text><text x="544" y="268">acima da base do anel</text></g>
+<circle class="y" cx="610" cy="315" r="26"/><circle class="g" cx="610" cy="315" r="12"/>
+<circle class="y" cx="720" cy="315" r="26"/><circle class="g" cx="720" cy="315" r="12"/>
+<g id="cota-espacamento-aberturas" class="cota"><line class="e" x1="636" y1="315" x2="636" y2="372"/><line class="e" x1="694" y1="315" x2="694" y2="372"/><line class="d" x1="636" y1="366" x2="694" y2="366" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="665" y="390">entre soldas de aberturas</text></g>
+
+<!-- (c) chapa de substituição -->
+<text class="b" x="830" y="60">(c) Chapa de substituição no costado</text>
+<rect class="sl" x="840" y="80" width="340" height="270"/>
+<line class="h" x1="840" y1="170" x2="1180" y2="170"/>
+<line class="h" x1="1130" y1="170" x2="1130" y2="350"/>
+<line class="h" x1="900" y1="80" x2="900" y2="170"/>
+<line class="g" x1="830" y1="350" x2="1190" y2="350"/>
+<path class="wd" d="M872,350 L878,350 L878,358 L872,358 z"/>
+<text class="n" x="846" y="94">solda vertical existente</text>
+<text class="n" x="1000" y="164">solda horizontal existente</text>
+<rect class="y" x="950" y="220" width="120" height="80" rx="16"/>
+<text class="n m" x="1010" y="265">chapa nova</text>
+<g id="cota-substituicao-R" class="cota"><line class="d" x1="920" y1="200" x2="954" y2="226" marker-end="url(#a)"/><text class="en" x="916" y="200">R</text></g>
+<g id="cota-substituicao-H" class="cota"><line class="e" x1="990" y1="220" x2="1040" y2="220"/><line class="d" x1="1034" y1="170" x2="1034" y2="220" marker-start="url(#a)" marker-end="url(#a)"/><text x="1042" y="200">H</text></g>
+<g id="cota-substituicao-B" class="cota"><line class="e" x1="1040" y1="300" x2="1100" y2="300"/><line class="d" x1="1094" y1="300" x2="1094" y2="350" marker-start="url(#a)" marker-end="url(#a)"/><text x="1102" y="330">B</text></g>
+<g id="cota-substituicao-V" class="cota"><line class="d" x1="1070" y1="250" x2="1130" y2="250" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="1100" y="242">V</text></g>
+<g id="cota-substituicao-C" class="cota"><line class="e" x1="950" y1="300" x2="950" y2="380"/><line class="e" x1="878" y1="358" x2="878" y2="380"/><line class="d" x1="878" y1="374" x2="950" y2="374" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="914" y="396">C</text></g>
+<text class="n" x="960" y="396">solda do fundo sob o costado</text>
+
+<!-- (d) fundo em planta -->
+<text class="b" x="20" y="440">(d) Fundo (planta) — sobreposições triplas e discos</text>
+<circle class="sl" cx="210" cy="615" r="150"/>
+<circle class="h" cx="210" cy="615" r="126"/>
+<line class="e" x1="92" y1="570" x2="328" y2="570"/>
+<line class="e" x1="86" y1="660" x2="334" y2="660"/>
+<line class="e" x1="170" y1="570" x2="170" y2="660"/>
+<line class="e" x1="260" y1="570" x2="260" y2="660"/>
+<circle class="wd" cx="170" cy="570" r="4"/><circle class="wd" cx="260" cy="570" r="4"/>
+<circle class="wd" cx="170" cy="660" r="4"/><circle class="wd" cx="260" cy="660" r="4"/>
+<g id="cota-sobreposicao-tripla" class="cota"><line class="e" x1="170" y1="570" x2="170" y2="530"/><line class="e" x1="260" y1="570" x2="260" y2="530"/><line class="d" x1="170" y1="536" x2="260" y2="536" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="215" y="528">entre sobreposições triplas</text></g>
+<circle class="b2" cx="210" cy="615" r="14"/>
+<circle class="b2" cx="210" cy="502" r="14"/><circle class="b2" cx="323" cy="615" r="14"/>
+<circle class="b2" cx="210" cy="728" r="14"/><circle class="b2" cx="97" cy="615" r="14"/>
+<rect class="wd" x="52" y="603" width="10" height="24"/>
+<text class="n" x="380" y="560">anular (tracejado)</text>
+<text class="n" x="380" y="580">pontos = sobreposição tripla</text>
+<text class="n" x="380" y="600">azul = disco de varredura</text>
+<text class="n" x="380" y="620">retângulo = porta de limpeza</text>
+<g id="cota-disco-varredura" class="cota"><line class="d" x1="380" y1="680" x2="335" y2="625" marker-end="url(#a)"/><text x="384" y="690">Ø do disco</text></g>
+
+<!-- (e) montagem e testes -->
+<text class="b" x="620" y="440">(e) Nivelamento da base e caixa de vácuo</text>
+<line class="h" x1="640" y1="510" x2="1170" y2="510"/>
+<text class="n" x="1050" y="504">cota média</text>
+<path class="f" d="M640,512 C700,500 760,505 820,514 C880,522 940,520 1000,508 C1060,498 1120,506 1170,512"/>
+<text class="n" x="640" y="546">topo do anel / base ao longo do perímetro</text>
+<g id="cota-nivel-base" class="cota"><line class="e" x1="820" y1="514" x2="870" y2="514"/><line class="d" x1="864" y1="490" x2="864" y2="510" marker-end="url(#a)"/><line class="d" x1="864" y1="536" x2="864" y2="516" marker-end="url(#a)"/><line class="e" x1="760" y1="470" x2="760" y2="490"/><line class="e" x1="940" y1="470" x2="940" y2="490"/><line class="d" x1="760" y1="480" x2="940" y2="480" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="850" y="470">desvio em qualquer trecho</text></g>
+<line class="wd" x1="640" y1="680" x2="1170" y2="680"/>
+<text class="n" x="1088" y="685">solda do fundo</text>
+<rect class="b2" x="680" y="650" width="220" height="60"/>
+<rect class="y" x="860" y="650" width="220" height="60"/>
+<g id="cota-caixa-vacuo" class="cota"><line class="e" x1="680" y1="650" x2="680" y2="612"/><line class="e" x1="900" y1="650" x2="900" y2="612"/><line class="d" x1="680" y1="618" x2="900" y2="618" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="790" y="608">caixa de vácuo (comprimento × largura)</text><line class="d" x1="666" y1="650" x2="666" y2="710" marker-start="url(#a)" marker-end="url(#a)"/></g>
+<g id="cota-sobreposicao-vacuo" class="cota"><line class="e" x1="860" y1="710" x2="860" y2="746"/><line class="e" x1="900" y1="710" x2="900" y2="746"/><line class="d" x1="860" y1="740" x2="900" y2="740" marker-start="url(#a)" marker-end="url(#a)"/><text x="910" y="746">sobreposição entre aplicações</text></g>
+
+<text class="n" x="20" y="792">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

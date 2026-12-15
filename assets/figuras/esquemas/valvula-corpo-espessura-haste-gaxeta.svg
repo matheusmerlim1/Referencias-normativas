@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900" role="img" aria-label="Corpo de válvula — espessura mínima, pescoço, ponta de solda, área local, haste, gaxeta e curso de desgaste da cunha">
+<title>Corpo de válvula — espessura mínima, pescoço, ponta de solda, área local, haste, gaxeta e curso de desgaste da cunha (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#666;stroke-width:2.2}
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.15;stroke:#666;stroke-width:1.6}
+  .w{fill:#fff;stroke:#666;stroke-width:2}
+  .p{fill:#555;fill-opacity:.55;stroke:#444;stroke-width:1.6}
+  .r{fill:#c0392b;fill-opacity:.8;stroke:#b03a2e;stroke-width:1.2}
+  .gx{fill:#e0a030;fill-opacity:.55;stroke:#a87418;stroke-width:1.2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .h{fill:none;stroke:#666;stroke-width:1.2;stroke-dasharray:5 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Corpo de válvula (gaveta) — espessura mínima, pescoço, ponta de solda, haste, gaxeta e curso de desgaste</text>
+<text class="b m" x="420" y="760">(a) Corte da válvula gaveta (castelo aparafusado)</text>
+
+<!-- corpo: parede superior e inferior do trecho reto -->
+<path class="s" d="M130,420 L330,420 L330,260 L490,260 L490,420 L640,420 L700,432 L700,450 L130,450 Z"/>
+<path class="s" d="M130,570 L700,570 L700,588 L640,600 L130,600 Z"/>
+<!-- bolsa inferior da cunha -->
+<rect class="w" x="378" y="570" width="64" height="16"/>
+<!-- interior do pescoço -->
+<rect class="w" x="360" y="260" width="100" height="190"/>
+<!-- flange da extremidade esquerda -->
+<rect class="s" x="100" y="380" width="30" height="260"/>
+<text class="n m" x="115" y="660">flange</text>
+<text class="n" x="560" y="660">ponta para solda de topo</text>
+<line class="c" x1="80" y1="510" x2="730" y2="510"/>
+<line class="c" x1="410" y1="40" x2="410" y2="640"/>
+
+<!-- flange do castelo e castelo -->
+<rect class="s" x="310" y="240" width="200" height="20"/>
+<rect class="s" x="310" y="222" width="200" height="18"/>
+<path class="s" d="M350,222 L350,150 L470,150 L470,222 Z"/>
+<rect class="w" x="362" y="150" width="96" height="72"/>
+<!-- gaxeta (caixa) -->
+<rect class="gx" x="418" y="158" width="26" height="46"/>
+<rect class="gx" x="376" y="158" width="26" height="46"/>
+<rect class="sl" x="370" y="132" width="80" height="18"/>
+<text class="n" x="200" y="140">sobreposta / prensa-gaxeta</text>
+<line class="e" x1="368" y1="140" x2="330" y2="140"/>
+<!-- arcada e porca da haste -->
+<path class="g" d="M360,132 L360,100 L460,100 L460,132"/>
+<rect class="s" x="388" y="88" width="44" height="14"/>
+<ellipse class="g" cx="410" cy="82" rx="110" ry="10"/>
+<text class="n" x="530" y="78">volante (abre no anti-horário)</text>
+<!-- haste -->
+<rect class="p" x="402" y="44" width="16" height="394"/>
+<!-- cunha -->
+<path class="p" d="M382,438 L438,438 L432,560 L388,560 Z"/>
+<path class="r" d="M382,438 L386,438 L392,560 L388,560 Z"/>
+<path class="r" d="M434,438 L438,438 L432,560 L428,560 Z"/>
+<text class="n" x="150" y="490">sede do corpo</text>
+<text class="n m" x="410" y="505" style="fill:#fff;stroke:#555">cunha</text>
+
+<!-- COTAS -->
+<g id="cota-tm" class="cota"><line class="e" x1="250" y1="570" x2="250" y2="570"/><line class="d" x1="250" y1="570" x2="250" y2="600" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="250" y1="600" x2="250" y2="625"/><text x="256" y="626">tₘ — parede mínima do corpo</text></g>
+<g id="cota-d" class="cota"><line class="d" x1="190" y1="450" x2="190" y2="570" marker-start="url(#a)" marker-end="url(#a)"/><text x="196" y="530">d — Ø interno de referência</text></g>
+<g id="cota-pescoco" class="cota"><line class="e" x1="490" y1="420" x2="560" y2="420"/><line class="e" x1="490" y1="330" x2="560" y2="330"/><line class="d" x1="552" y1="330" x2="552" y2="420" marker-start="url(#a)" marker-end="url(#a)"/><text x="560" y="372">região do pescoço que</text><text x="560" y="390">mantém tₘ (função de d e tₘ)</text></g>
+<g id="cota-ponta-solda" class="cota"><line class="e" x1="640" y1="600" x2="640" y2="690"/><line class="e" x1="700" y1="588" x2="700" y2="690"/><line class="d" x1="640" y1="684" x2="700" y2="684" marker-start="url(#a)" marker-end="url(#a)"/><text x="560" y="712">espessura mínima junto à ponta de solda</text></g>
+<g id="cota-haste" class="cota"><line class="e" x1="402" y1="60" x2="300" y2="60"/><line class="e" x1="418" y1="60" x2="470" y2="60"/><line class="d" x1="380" y1="60" x2="402" y2="60" marker-end="url(#a)"/><line class="d" x1="440" y1="60" x2="418" y2="60" marker-end="url(#a)"/><text class="en" x="296" y="64">dₛ — Ø mínimo da haste</text></g>
+<g id="cota-projecao-haste" class="cota"><line class="e" x1="418" y1="44" x2="480" y2="44"/><line class="e" x1="432" y1="88" x2="480" y2="88"/><line class="d" x1="474" y1="44" x2="474" y2="88" marker-start="url(#a)" marker-end="url(#a)"/><text x="482" y="52">projeção da rosca além da porca</text></g>
+<g id="cota-gaxeta" class="cota"><line class="e" x1="418" y1="204" x2="418" y2="232"/><line class="e" x1="444" y1="204" x2="444" y2="232"/><line class="d" x1="418" y1="214" x2="444" y2="214" marker-start="url(#a)" marker-end="url(#a)"/><line class="e" x1="444" y1="214" x2="530" y2="200"/><text x="534" y="198">w — largura radial da gaxeta</text><text x="534" y="216">(caixa: Ø = dₛ + 2w + folga)</text></g>
+<g id="cota-parede-castelo" class="cota"><line class="d" x1="350" y1="185" x2="362" y2="185"/><line class="e" x1="350" y1="185" x2="280" y2="200"/><text class="en" x="276" y="206">parede do pescoço do castelo</text><text class="en" x="276" y="224">(pelo Ø interno local)</text></g>
+<g id="cota-curso-desgaste" class="cota"><line class="e" x1="432" y1="560" x2="520" y2="560"/><line class="e" x1="442" y1="580" x2="520" y2="580"/><line class="d" x1="512" y1="540" x2="512" y2="560" marker-end="url(#a)"/><line class="d" x1="512" y1="600" x2="512" y2="580" marker-end="url(#a)"/><text x="530" y="555">h — curso de desgaste</text><text x="530" y="573">(cunha ainda pode descer)</text></g>
+<g id="cota-revestimento-sede" class="cota"><line class="e" x1="386" y1="470" x2="250" y2="455"/><text class="en" x="246" y="450">face de vedação revestida</text><text class="en" x="246" y="468">(espessura acabada mínima)</text></g>
+
+<!-- (b) área local abaixo da espessura -->
+<line class="e" x1="860" y1="50" x2="860" y2="860"/>
+<text class="b m" x="1120" y="62">(b) Área local abaixo de tₘ (parede vista de frente e em corte)</text>
+<rect class="sl" x="900" y="110" width="440" height="250"/>
+<text class="n" x="910" y="130">superfície interna molhada do corpo</text>
+<circle cx="1010" cy="240" r="52" fill="#c0392b" fill-opacity=".18" stroke="#b03a2e" stroke-width="1.6"/>
+<circle cx="1245" cy="240" r="40" fill="#c0392b" fill-opacity=".18" stroke="#b03a2e" stroke-width="1.6"/>
+<g id="cota-area-local" class="cota"><line class="d" x1="958" y1="240" x2="1062" y2="240" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="1010" y="330">Ø do círculo</text><text class="m" x="1010" y="348">da área local</text><line class="e" x1="1010" y1="292" x2="1010" y2="312"/></g>
+<g id="cota-afastamento-areas" class="cota"><line class="e" x1="1062" y1="240" x2="1062" y2="190"/><line class="e" x1="1205" y1="240" x2="1205" y2="190"/><line class="d" x1="1062" y1="196" x2="1205" y2="196" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="1134" y="186">afastamento borda a borda</text></g>
+<!-- corte da parede -->
+<path class="s" d="M900,450 L1340,450 L1340,520 L1080,520 L1060,500 L960,500 L940,520 L900,520 Z"/>
+<text class="n" x="910" y="440">lado externo</text>
+<text class="n" x="910" y="545">lado interno (molhado)</text>
+<g id="cota-espessura-local" class="cota"><line class="e" x1="1010" y1="450" x2="1010" y2="450"/><line class="d" x1="1010" y1="450" x2="1010" y2="500" marker-start="url(#a)" marker-end="url(#a)"/><text x="1018" y="580">espessura medida na área local</text><line class="e" x1="1010" y1="500" x2="1016" y2="566"/></g>
+<g id="cota-tm-corte" class="cota"><line class="d" x1="1300" y1="450" x2="1300" y2="520" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="1292" y="490">tₘ</text></g>
+
+<text class="n" x="900" y="640">tₘ e d: da tabela da classe (ou da equação) — o corpo é</text>
+<text class="n" x="900" y="658">verificado pela superfície interna molhada, sem revestimentos.</text>
+<text class="n" x="900" y="690">Metal extra para esforços de montagem, acionamento e formas não</text>
+<text class="n" x="900" y="708">circulares fica a cargo do fabricante.</text>
+
+<text class="n" x="20" y="886">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>
