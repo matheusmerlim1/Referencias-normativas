@@ -1,0 +1,1686 @@
+{
+  "id": "end-inspecao-solda",
+  "titulo": "Ensaios não destrutivos e inspeção de solda (VT, PT, MT, RT, UT)",
+  "categoria": "Inspeção e ensaios não destrutivos",
+  "resumo": "Valores para executar e avaliar END em juntas soldadas — extensão de exame por código, inspeção visual, líquido penetrante, partículas magnéticas, radiografia e ultrassom — e critérios de aceitação comparados entre ASME V, VIII-1, B31.3, API 1104, AWS D1.1, NORSOK M-601 e Petrobras N-1594/1595/1596/1597/1598, além da qualificação de pessoal.",
+  "palavras_chave": [
+    "END",
+    "ensaio não destrutivo",
+    "ensaios não destrutivos",
+    "NDT",
+    "NDE",
+    "nondestructive examination",
+    "non-destructive testing",
+    "inspeção de solda",
+    "weld inspection",
+    "radiografia",
+    "radiography",
+    "RT",
+    "gamagrafia",
+    "raio X",
+    "raio gama",
+    "IQI",
+    "penetrâmetro",
+    "penetrameter",
+    "densidade radiográfica",
+    "film density",
+    "penumbra geométrica",
+    "geometric unsharpness",
+    "ultrassom",
+    "ultrasonic",
+    "UT",
+    "phased array",
+    "PAUT",
+    "TOFD",
+    "DAC",
+    "curva DAC",
+    "cabeçote angular",
+    "angle beam",
+    "bloco de calibração",
+    "calibration block",
+    "líquido penetrante",
+    "penetrant",
+    "PT",
+    "LP",
+    "tempo de penetração",
+    "dwell time",
+    "revelador",
+    "developer",
+    "luz negra",
+    "black light",
+    "partículas magnéticas",
+    "magnetic particle",
+    "MT",
+    "PM",
+    "yoke",
+    "ioque",
+    "prod",
+    "força de levantamento",
+    "lifting power",
+    "inspeção visual",
+    "visual",
+    "VT",
+    "ensaio visual",
+    "videoscópio",
+    "boroscópio",
+    "iluminância",
+    "lux",
+    "critério de aceitação",
+    "acceptance criteria",
+    "aceitação de solda",
+    "porosidade",
+    "porosity",
+    "poro",
+    "mordedura",
+    "undercut",
+    "trinca",
+    "crack",
+    "falta de fusão",
+    "lack of fusion",
+    "falta de penetração",
+    "incomplete penetration",
+    "escória",
+    "slag",
+    "indicação arredondada",
+    "rounded indication",
+    "indicação linear",
+    "reforço",
+    "reinforcement",
+    "desalinhamento",
+    "high-low",
+    "radiografia spot",
+    "spot radiography",
+    "ASME V",
+    "UW-51",
+    "UW-52",
+    "Apêndice 4",
+    "Appendix 4",
+    "Tabela 341.3.2",
+    "API 1104",
+    "NORSOK M-601",
+    "N-1594",
+    "N-1595",
+    "N-1596",
+    "N-1597",
+    "N-1598",
+    "ISO 9712",
+    "SNT-TC-1A",
+    "nível 2",
+    "CWI",
+    "inspetor de solda"
+  ],
+  "relacionadas": [
+    "solda-estrutural",
+    "tubulacao-processo",
+    "vaso-pressao-asme-viii",
+    "nr-13-caldeiras-vasos",
+    "norma-asme-v-2007"
+  ],
+  "figuras": [
+    {
+      "arquivo": "esquemas/end-solda-aceitacao-comparada.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — o que se mede nos critérios de aceitação: profundidade de mordedura, reforço, protrusão, espessura t, altura de indicação (UT), comprimento/largura/afastamento de indicações, Ø de poro, comprimento de referência, desalinhamento M, sobreposição de varredura e cabeçote",
+      "norma": "ASME-VIII-1-UW",
+      "item": "Esquema",
+      "pagina": 41,
+      "grupo": [
+        "Critérios de aceitação comparados",
+        "Inspeção visual (VT)",
+        "Ultrassom (UT)"
+      ],
+      "nota": "Desenho próprio; os valores estão nos requisitos."
+    },
+    {
+      "arquivo": "esquemas/end-visual-direto-remoto.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — exame visual direto (distância, ângulo de visada, iluminação, risco de referência) e remoto (videoscópio)",
+      "norma": "ASME-V-2007",
+      "item": "Esquema",
+      "pagina": 188,
+      "grupo": "Inspeção visual (VT)"
+    },
+    {
+      "arquivo": "esquemas/end-liquido-penetrante-etapas.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — etapas do ensaio por líquido penetrante",
+      "norma": "ASME-V-2007",
+      "item": "Esquema",
+      "pagina": 149,
+      "grupo": "Líquido penetrante (PT)"
+    },
+    {
+      "arquivo": "esquemas/end-particulas-magneticas-yoke.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — yoke, espaçamento entre polos e bloco do teste de levantamento",
+      "norma": "ASME-V-2007",
+      "item": "Esquema",
+      "pagina": 159,
+      "grupo": "Partículas magnéticas (MT)"
+    },
+    {
+      "arquivo": "esquemas/end-particulas-magneticas-tecnicas.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — técnicas de magnetização (prods, bobina, condutor central, yoke)",
+      "norma": "ASME-V-2007",
+      "item": "Esquema",
+      "pagina": 156,
+      "grupo": "Partículas magnéticas (MT)"
+    },
+    {
+      "arquivo": "esquemas/end-radiografia.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — arranjo fonte–peça–filme (F, D, d) e IQIs de furo e de fio",
+      "norma": "ASME-V-2007",
+      "item": "Esquema",
+      "pagina": 43,
+      "grupo": "Radiografia (RT)"
+    },
+    {
+      "arquivo": "esquemas/end-radiografia-arranjo-filmes.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — distância fonte-filme, comprimento do filme e sobreposição",
+      "norma": "PETROBRAS-N-1595",
+      "item": "Esquema",
+      "pagina": 10,
+      "grupo": [
+        "Radiografia (RT)",
+        "Extensão de exame por código"
+      ]
+    },
+    {
+      "arquivo": "esquemas/end-ultrassom-cabecote-angular.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — cabeçote angular, ângulo do feixe, espessura e salto",
+      "norma": "ASME-V-2007",
+      "item": "Esquema",
+      "pagina": 84,
+      "grupo": "Ultrassom (UT)"
+    },
+    {
+      "arquivo": "esquemas/end-indicacoes-aceitacao.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — indicações de PT/MT: linear × arredondada, limiar de relevância, alinhadas borda a borda",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Esquema",
+      "pagina": 425,
+      "grupo": "Critérios de aceitação comparados"
+    },
+    {
+      "arquivo": "esquemas/solda-descontinuidades-tipos.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — principais descontinuidades de solda em corte",
+      "norma": "ASME-B31.3",
+      "item": "Esquema",
+      "pagina": 114,
+      "grupo": "Critérios de aceitação comparados"
+    }
+  ],
+  "requisitos": [
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Tubulação — fluido normal: exame visual",
+      "valor": "100 % das soldas concluídas (exceto componentes de norma listada) + pelo menos 5 % da fabricação",
+      "norma": "ASME-B31.3",
+      "item": "341.4.1(a)(2)(3)",
+      "pagina": 113,
+      "nota": "Também: amostragem aleatória de materiais/componentes e de juntas roscadas/flangeadas; se o teste for pneumático, todas as juntas mecânicas."
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Tubulação — fluido normal: radiografia ou ultrassom",
+      "valor": "Não menos que 5 % das soldas circunferenciais de topo e de meia-esquadria, examinadas por inteiro (RT ou UT aleatório)",
+      "min": 5,
+      "unidade": "%",
+      "norma": "ASME-B31.3",
+      "item": "341.4.1(b)(1)",
+      "pagina": 118,
+      "nota": "O lote deve incluir o trabalho de cada soldador. Se a circunferencial cruzar solda longitudinal, examinar ao menos 38 mm de cada longitudinal adjacente. Defeito encontrado → amostragem progressiva (341.3.4: 2 amostras adicionais, depois 2 por defeito)."
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Tubulação — condição cíclica severa",
+      "valor": "100 % RT (ou 100 % UT, se o projeto especificar) das circunferenciais, meia-esquadria e derivações fabricadas; soldas de encaixe e derivações não radiografadas → MT ou PT",
+      "min": 100,
+      "unidade": "%",
+      "norma": "ASME-B31.3",
+      "item": "341.4.3(b)",
+      "pagina": 118
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Tubulação — RT spot de solda longitudinal com Ej = 0,90",
+      "valor": "Pelo menos 300 mm (1 ft) a cada 30 m (100 ft) de solda, por soldador",
+      "min": 300,
+      "unidade": "mm",
+      "norma": "ASME-B31.3",
+      "item": "341.5.1(a)",
+      "pagina": 119
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Tubulação — RT spot de circunferenciais (recomendação)",
+      "valor": "Não menos que 1 exposição em 1 de cada 20 soldas, por soldador",
+      "norma": "ASME-B31.3",
+      "item": "341.5.1(b)",
+      "pagina": 119
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Tubulação — extensão mínima de uma exposição spot",
+      "valor": "≤ DN 65: 1 exposição elíptica cobrindo toda a circunferência; > DN 65: o menor entre 25 % da circunferência interna e 152 mm; longitudinal: 152 mm",
+      "max": 152,
+      "unidade": "mm",
+      "norma": "ASME-B31.3",
+      "item": "344.5.2(c)",
+      "pagina": 121,
+      "cota": "esquemas/end-radiografia-arranjo-filmes.svg#comprimento-filme"
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Vaso — radiografia spot: frequência",
+      "valor": "1 spot por vaso a cada 50 ft (15,2 m) de solda (ou fração) com eficiência da coluna (b) da Tabela UW-12; spots suficientes para cobrir cada soldador",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-52(b)(1)(2)",
+      "pagina": 42
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Vaso — comprimento mínimo do filme spot",
+      "valor": "6 in",
+      "min": 152,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-52(c)",
+      "pagina": 42,
+      "cota": "esquemas/end-radiografia-arranjo-filmes.svg#comprimento-filme",
+      "nota": "Spot reprovado → 2 spots adicionais no mesmo incremento; se um deles reprovar, rejeita-se o incremento inteiro (refazer ou radiografar 100 %)."
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "Petrobras — comprimento do filme em RT por amostragem",
+      "valor": "≥ 150 mm",
+      "min": 150,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1595",
+      "item": "5.6.5 (T-231.1)",
+      "pagina": 9,
+      "cota": "esquemas/end-radiografia-arranjo-filmes.svg#comprimento-filme"
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "NORSOK — grupo de END 1 (topo)",
+      "valor": "Visual 100 %; volumétrico 0 %; superfície 0 %",
+      "norma": "NORSOK-M-601",
+      "item": "6.3, Tabela 4",
+      "pagina": 14,
+      "nota": "Grupo 1 = fluidos não inflamáveis e não tóxicos, Classe 150, −29 °C a 185 °C (Tabela 3)."
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "NORSOK — grupo de END 2 (topo)",
+      "valor": "Visual 100 %; RT 10 %; MT/PT 10 %",
+      "norma": "NORSOK-M-601",
+      "item": "6.3, Tabela 4",
+      "pagina": 14,
+      "nota": "Percentual calculado sobre o comprimento de solda por EPS; no mínimo 1 solda de cada diâmetro 100 % por EPS; amostragem progressiva conforme B31.3 341.3.4."
+    },
+    {
+      "grupo": "Extensão de exame por código",
+      "parametro": "NORSOK — grupo de END 3 (topo, Classe 600 e acima)",
+      "valor": "Visual 100 %; RT 100 %; MT/PT 100 %",
+      "norma": "NORSOK-M-601",
+      "item": "6.3, Tabela 4",
+      "pagina": 14,
+      "nota": "Com MIG/MAG sem corrente pulsada, UT adicional para falta de fusão lateral. Aço carbono/baixa liga: UT pode substituir RT para T > 10 mm e é preferível para T > 40 mm."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Distância olho–superfície (exame visual direto)",
+      "valor": "olho a até 24 in (600 mm) da superfície",
+      "max": 600,
+      "unidade": "mm",
+      "norma": "ASME-V-2007",
+      "item": "Art. 9, T-952",
+      "pagina": 188,
+      "cota": "esquemas/end-visual-direto-remoto.svg#distancia-olho",
+      "nota": "Espelhos e lupas podem ser usados para melhorar o ângulo/ver detalhes."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Ângulo de visada",
+      "valor": "não menor que 30° em relação à superfície",
+      "min": 30,
+      "unidade": "°",
+      "norma": "ASME-V-2007",
+      "item": "Art. 9, T-952",
+      "pagina": 188,
+      "cota": "esquemas/end-visual-direto-remoto.svg#angulo-visada"
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Iluminância na superfície (visual direto)",
+      "valor": "mínimo 100 footcandles (1000 lux)",
+      "min": 1000,
+      "unidade": "lux",
+      "norma": "ASME-V-2007",
+      "item": "Art. 9, T-952",
+      "pagina": 188,
+      "nota": "Fonte, técnica e verificação do nível de luz demonstradas uma vez, documentadas e arquivadas."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Iluminância — Petrobras (visual direto ou remoto)",
+      "valor": "no mínimo 1 076 lux",
+      "min": 1076,
+      "unidade": "lux",
+      "norma": "PETROBRAS-N-1597",
+      "item": "5.3.1.1",
+      "pagina": 5
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Exame visual remoto (espelho, boroscópio, câmera)",
+      "valor": "resolução no mínimo equivalente à da observação direta",
+      "norma": "ASME-V-2007",
+      "item": "Art. 9, T-953",
+      "pagina": 188
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Videoscópio (Petrobras) — cabo",
+      "valor": "comprimento mínimo de 5 metros (ou compatível com o objeto)",
+      "min": 5000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1597",
+      "item": "4.4 b)",
+      "pagina": 3,
+      "cota": "esquemas/end-visual-direto-remoto.svg#cabo",
+      "nota": "Demais requisitos: à prova d'água, câmera ≥ 640×480 (VGA), conexão para testemunho remoto, autonomia ≥ 4 h de gravação, medição por estereoscopia."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Videoscópio (Petrobras) — tela",
+      "valor": "resolução mínima 1280×720 (HD) e tamanho mínimo de 7\"",
+      "norma": "PETROBRAS-N-1597",
+      "item": "4.4 f)",
+      "pagina": 3,
+      "cota": "esquemas/end-visual-direto-remoto.svg#tela"
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Videoscópio (Petrobras) — iluminação e articulação",
+      "valor": "LED ou fibra óptica com iluminância mínima de 1076 lux na superfície; articulável em no mínimo 120º",
+      "min": 120,
+      "unidade": "°",
+      "norma": "PETROBRAS-N-1597",
+      "item": "4.4 g) h)",
+      "pagina": 3,
+      "cota": "esquemas/end-visual-direto-remoto.svg#articulacao"
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Qualificação do procedimento visual (Petrobras)",
+      "valor": "detectar descontinuidade (artificial ou natural) equivalente a risco de largura máxima de 0,8 mm na área menos favorável",
+      "max": 0.8,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1597",
+      "item": "5.2.4",
+      "pagina": 4,
+      "cota": "esquemas/end-visual-direto-remoto.svg#risco-referencia",
+      "nota": "Procedimento qualificado e certificado por inspetor nível 3 (5.2.1)."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Tubulação — técnica de exame visual",
+      "valor": "conforme ASME V Art. 9, técnica direta; remota e critérios adicionais só por acordo prévio",
+      "norma": "ASME-B31.3",
+      "item": "344.2.2",
+      "pagina": 120,
+      "nota": "Não exige registro individual de exame visual, exceto o exame em processo (344.7)."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Vaso — redução de espessura pela soldagem (mordedura/concavidade)",
+      "valor": "não exceder 1/32 in (0,8 mm) ou 10 % da espessura nominal, o que for menor; nunca abaixo da espessura mínima requerida",
+      "max": 0.8,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-35(b)",
+      "pagina": 36,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#mordedura",
+      "nota": "Vale também para a borda de soldas de filete (UW-36)."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Vaso — reforço máximo em solda de topo",
+      "valor": "Cat. B e C: 2,4 mm (t < 2,4) · 3,2 (2,4–4,8) · 4,0 (4,8–13) · 4,8 (13–25) · 5 (25–51) · 6 (51–127) · 8 mm (> 127). Outras soldas: 0,8 · 1,6 · 2,4 · 2,4 · 3,2 · 4 (51–76) · 6 (76–127) · 8 mm",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-35(d)",
+      "pagina": 36,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#reforco",
+      "nota": "Em junta de topo com mata-junta permanente, o limite vale só para o lado oposto ao mata-junta (UW-35(c))."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Tubulação — reforço / protrusão interna (critério L)",
+      "valor": "Tw ≤ 6 mm: ≤ 1,5 mm · 6–13 mm: ≤ 3 mm · 13–25 mm: ≤ 4 mm · > 25 mm: ≤ 5 mm",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critério L",
+      "pagina": 116,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#reforco",
+      "nota": "Altura medida a partir da superfície adjacente (menor das duas); critério M = 2 × L para as soldas/serviços em que a tabela indica M. Em alumínio, protrusão interna ≤ 1,5 mm (t ≤ 2 mm) e ≤ 2,5 mm (2–6 mm)."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Tubulação — rugosidade superficial (cíclico severo, critério J)",
+      "valor": "≤ 12,5 μm (500 μin.) Ra (ASME B46.1)",
+      "max": 0.0125,
+      "unidade": "mm",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critério J",
+      "pagina": 116
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "Tubulação — concavidade, raiz côncava, perfuração (critério K)",
+      "valor": "espessura total da junta, com reforço, ≥ Tw",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critério K",
+      "pagina": 116,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#t",
+      "nota": "Solda circunferencial autógena (sem metal de adição): concavidade externa ≤ menor entre 1 mm e 10 % da espessura (nota 3)."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "NORSOK — reforço de solda de topo",
+      "valor": "t ≤ 10: 2 mm · 10–25: 3 mm · 25–50: 4 mm · > 50: 5 mm",
+      "norma": "NORSOK-M-601",
+      "item": "Anexo A, Tabela A.3",
+      "pagina": 17,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#reforco",
+      "nota": "Reforço/protrusão interna (outra linha da tabela): t ≤ 6 mm → 1,5 mm; t > 6 mm → 3 mm, com transição suave."
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "NORSOK — desalinhamento de solda de topo",
+      "valor": "M ≤ 0,15 × t, máximo 4 mm",
+      "max": 4,
+      "unidade": "mm",
+      "norma": "NORSOK-M-601",
+      "item": "Anexo A, Tabela A.3",
+      "pagina": 17,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#desalinhamento"
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "NORSOK — cor de oxidação em inox/níquel/titânio",
+      "valor": "marrom-claro a marrom aceitável; faixa estreita marrom-escura com pontos azuis aceitável; mais escuro → remover (titânio: cortar e refazer)",
+      "norma": "NORSOK-M-601",
+      "item": "6.6",
+      "pagina": 15
+    },
+    {
+      "grupo": "Inspeção visual (VT)",
+      "parametro": "NORSOK — reparo",
+      "valor": "a mesma área não pode ser reparada mais de 2 vezes (inox 6Mo e duplex 25Cr: 1 vez)",
+      "norma": "NORSOK-M-601",
+      "item": "7",
+      "pagina": 15
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Temperatura da peça e do penetrante (técnica padrão)",
+      "valor": "40°F a 125°F (5°C a 52°C) durante todo o exame",
+      "min": 5,
+      "max": 52,
+      "unidade": "°C",
+      "norma": "ASME-V-2007",
+      "item": "Art. 6, T-652",
+      "pagina": 148,
+      "nota": "Fora da faixa: procedimento qualificado (T-653)."
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Tempo de penetração / revelação — soldas e fundidos",
+      "valor": "penetrante 5 min · revelador 10 min (mínimos)",
+      "min": 5,
+      "unidade": "min",
+      "norma": "ASME-V-2007",
+      "item": "Art. 6, Tabela T-672",
+      "pagina": 149,
+      "nota": "Válido de 10 °C a 52 °C; de 5 °C a 10 °C o tempo de penetração mínimo dobra. Laminados/forjados: 10 min / 10 min."
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Tempo de penetração — Petrobras",
+      "valor": "> 10 min e ≤ 60 min (10 °C a 52 °C); 5 °C a 10 °C: dobro; > 60 min só se demonstrado na qualificação",
+      "min": 10,
+      "max": 60,
+      "unidade": "min",
+      "norma": "PETROBRAS-N-1596",
+      "item": "5.3.2.3.1; 5.3.2.3.2",
+      "pagina": 7,
+      "nota": "Altera o Art. 6 do ASME V. Acima de 52 °C o tempo é variável essencial do procedimento qualificado."
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Remoção com água (penetrante lavável)",
+      "valor": "pressão ≤ 50 psi (350 kPa); temperatura da água ≤ 110°F (43°C)",
+      "max": 43,
+      "unidade": "°C",
+      "norma": "ASME-V-2007",
+      "item": "Art. 6, T-673.1",
+      "pagina": 149,
+      "nota": "Pré-enxágue do pós-emulsificável hidrofílico ≤ 1 min (T-673.2(b)). Solvente: proibido jatear a superfície com solvente antes do revelador (T-673.3)."
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Secagem após remoção / revelador aquoso",
+      "valor": "superfície não aquecida acima de 125°F (52°C)",
+      "max": 52,
+      "unidade": "°C",
+      "norma": "ASME-V-2007",
+      "item": "Art. 6, T-674(a); T-675.2(a)",
+      "pagina": 150,
+      "nota": "Penetrante colorido: só revelador úmido; fluorescente: úmido ou seco (T-675)."
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Momento da interpretação final",
+      "valor": "10 a 60 min após o tempo de revelação",
+      "min": 10,
+      "max": 60,
+      "unidade": "min",
+      "norma": "ASME-V-2007",
+      "item": "Art. 6, T-676.1",
+      "pagina": 150
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Iluminação — penetrante colorido",
+      "valor": "mínimo 100 fc (1000 lx) na superfície",
+      "min": 1000,
+      "unidade": "lux",
+      "norma": "ASME-V-2007",
+      "item": "Art. 6, T-676.3",
+      "pagina": 150
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Luz negra — penetrante fluorescente",
+      "valor": "mínimo 1000 μW/cm² na superfície; inspetor ≥ 5 min no escuro antes de examinar",
+      "min": 1000,
+      "unidade": "μW/cm²",
+      "norma": "ASME-V-2007",
+      "item": "Art. 6, T-676.4",
+      "pagina": 150,
+      "nota": "Medir com radiômetro antes do uso, após interrupção/troca da fonte e ao fim do exame."
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Calibração de luxímetro e radiômetro",
+      "valor": "pelo menos 1 vez por ano (ou após reparo)",
+      "norma": "ASME-V-2007",
+      "item": "Art. 6, T-660",
+      "pagina": 149
+    },
+    {
+      "grupo": "Líquido penetrante (PT)",
+      "parametro": "Sensibilidade do conjunto penetrante (Petrobras)",
+      "valor": "detectar 100 % das indicações do bloco comparador ISO 3452-3: 10 μm (fluorescente, tipo I) · 30 μm (colorido, tipo II)",
+      "norma": "PETROBRAS-N-1596",
+      "item": "5.3.2.4.1",
+      "pagina": 8,
+      "cota": "esquemas/end-liquido-penetrante-etapas.svg#trinca-comparador",
+      "nota": "Exigido na qualificação do procedimento para 5 °C a 52 °C e no recebimento de cada lote (5.3.2.1.2)."
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Limpeza da área",
+      "valor": "superfície e faixa adjacente de pelo menos 1 in (25 mm) secas e limpas",
+      "min": 25,
+      "unidade": "mm",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-741.1(b)",
+      "pagina": 156,
+      "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#faixa-exame"
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Direções de magnetização",
+      "valor": "cada área examinada ao menos 2 vezes, com fluxos aproximadamente perpendiculares",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-720",
+      "pagina": 155
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Yoke — aplicação",
+      "valor": "só para descontinuidades abertas à superfície",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-755.1",
+      "pagina": 158
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Yoke CA — força de levantamento",
+      "valor": "pelo menos 10 lb (4,5 kg) no maior espaçamento entre polos usado",
+      "min": 4.5,
+      "unidade": "kg",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-762(b)",
+      "pagina": 159,
+      "cota": "esquemas/end-particulas-magneticas-yoke.svg#espacamento-polos",
+      "nota": "Yoke eletromagnético: verificado no último ano; ímã permanente: diariamente antes do uso; e sempre após dano/reparo (T-762(a))."
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Yoke CC ou ímã permanente — força de levantamento",
+      "valor": "pelo menos 40 lb (18 kg) no maior espaçamento entre polos usado",
+      "min": 18,
+      "unidade": "kg",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-762(c)",
+      "pagina": 159,
+      "cota": "esquemas/end-particulas-magneticas-yoke.svg#espacamento-polos"
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Yoke — Petrobras",
+      "valor": "só yoke eletromagnético de corrente alternada; levantar no mínimo 5,5 kg (bloco-padrão, face de 117 mm × 240 mm) no maior espaçamento",
+      "min": 5.5,
+      "unidade": "kg",
+      "norma": "PETROBRAS-N-1598",
+      "item": "5.6.2.5; 5.6.2.8",
+      "pagina": 8,
+      "cota": "esquemas/end-particulas-magneticas-yoke.svg#face-bloco",
+      "nota": "5.6.2.5 está na pág. 7."
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Campo tangencial (sonda Hall)",
+      "valor": "30 G a 60 G (2,4 kA/m a 4,8 kA/m) com a magnetização aplicada",
+      "min": 2.4,
+      "max": 4.8,
+      "unidade": "kA/m",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-764.1.3",
+      "pagina": 160,
+      "nota": "Alternativas: indicador tipo pizza ou shims com entalhe de 30 % da espessura (T-764.1.1/.2)."
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Força magnetizante do yoke — Petrobras",
+      "valor": "17 A/cm a 65 A/cm em toda a área útil do esquema de sobreposição",
+      "min": 1.7,
+      "max": 6.5,
+      "unidade": "kA/m",
+      "norma": "PETROBRAS-N-1598",
+      "item": "5.6.2.5",
+      "pagina": 7,
+      "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#sobreposicao",
+      "nota": "Exige desenho do esquema de sobreposição para cada forma/dimensão de peça."
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Prods — corrente",
+      "valor": "seção ≥ 3/4 in (19 mm): 100 a 125 A/in (4 a 5 A/mm) de espaçamento; < 19 mm: 90 a 110 A/in (3,6 a 4,4 A/mm)",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-752.2",
+      "pagina": 156,
+      "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#espessura-peca",
+      "nota": "Corrente contínua ou retificada. O texto continua na pág. 157."
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Prods — espaçamento",
+      "valor": "máximo 8 in (200 mm); abaixo de 3 in (75 mm) em geral impraticável",
+      "max": 200,
+      "unidade": "mm",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-752.3",
+      "pagina": 157,
+      "cota": "esquemas/end-particulas-magneticas-tecnicas.svg#espacamento-prods",
+      "nota": "Petrobras: pontos com abertura de arco devem ser removidos e reensaiados por PT ou outra técnica de MT (N-1598 5.6.2.2.2)."
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Tinta de contraste (fundo branco) — Petrobras",
+      "valor": "espessura máxima de película 25 µm",
+      "max": 0.025,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1598",
+      "item": "5.6.2.1 (T-741.2)",
+      "pagina": 7,
+      "cota": "esquemas/end-superficie-pt-mt-acfm.svg#pelicula",
+      "nota": "O ASME V só exige demonstrar que as indicações aparecem através do realce, sem limite numérico."
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Iluminação — partículas visíveis",
+      "valor": "mínimo 100 fc (1000 Lx)",
+      "min": 1000,
+      "unidade": "lux",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-777.1",
+      "pagina": 164
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Luz negra — partículas fluorescentes",
+      "valor": "mínimo 1000 μW/cm²; ≥ 5 min de adaptação ao escuro",
+      "min": 1000,
+      "unidade": "μW/cm²",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-777.2",
+      "pagina": 164
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Calibração do equipamento com amperímetro",
+      "valor": "1 vez por ano; desvio ≤ ±10 % do fundo de escala",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-761.1",
+      "pagina": 159
+    },
+    {
+      "grupo": "Partículas magnéticas (MT)",
+      "parametro": "Concentração do banho úmido (decantação em 100 mL)",
+      "valor": "fluorescente 0,1 a 0,4 mL · visível 1,2 a 2,4 mL; verificar a cada 8 h",
+      "norma": "ASME-V-2007",
+      "item": "Art. 7, T-765.2",
+      "pagina": 162,
+      "nota": "Contaminação verificada ao menos 1 vez por semana (T-765.3)."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Seleção do IQI",
+      "valor": "Tabela T-276 (furo ou fio essencial por espessura, lado fonte ou filme) — ver tabela desta ficha",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-276.2; Tabela T-276",
+      "pagina": 46,
+      "cota": "esquemas/end-radiografia.svg#espessura-iqi",
+      "nota": "Tubulação: espessura p/ o IQI = Tw + reforço externo + protrusão interna (B31.3 344.5.1)."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Sensibilidade exigida",
+      "valor": "furo designado e furo 2T visíveis, ou fio essencial visível",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-283.1",
+      "pagina": 47,
+      "nota": "Petrobras: o fio essencial só conta se visível em todo o comprimento na área de interesse (N-1595 5.6.9)."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Densidade do filme — ASME",
+      "valor": "mínimo 1,8 (raio X) ou 2,0 (gama) em vista simples; composta: 1,3 em cada filme; máximo 4,0",
+      "min": 1.8,
+      "max": 4.0,
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-282.1",
+      "pagina": 47,
+      "nota": "Tolerância de 0,05 entre leituras do densitômetro."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Variação de densidade na área de interesse",
+      "valor": "−15 % a +30 % da densidade no IQI; fora disso, IQI adicional e nova exposição",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-282.2",
+      "pagina": 47
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Densidade do filme — AWS D1.1",
+      "valor": "mínimo 1,8 (raio X) / 2,0 (gama); composta de 2 filmes ≥ 2,6, cada um ≥ 1,3; máximo 4,0",
+      "min": 1.8,
+      "max": 4.0,
+      "norma": "AWS-D1.1",
+      "item": "8.17.11.1",
+      "pagina": 255,
+      "nota": "Transição de espessura ≥ 3:1: densidade 3,0–4,0 na parte fina dispensa o mínimo."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Densidade do filme — API 1104",
+      "valor": "1,8 a 4,0 (filme transparente); áreas localizadas: 1,5 a 4,2",
+      "min": 1.8,
+      "max": 4.0,
+      "norma": "API-1104",
+      "item": "11.1.10.1",
+      "pagina": 42,
+      "nota": "Filme opaco (refletido): 0,5 a 1,5."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "IQI — API 1104",
+      "valor": "fio (ASTM E747 – 6 fios, ou ISO – 7 fios), escolhido pela espessura da solda (parede + reforço interno e externo)",
+      "norma": "API-1104",
+      "item": "11.1.4; 11.1.5",
+      "pagina": 41,
+      "cota": "esquemas/end-radiografia.svg#espessura-iqi"
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Nº de IQIs em exposição panorâmica (fonte no eixo)",
+      "valor": "ASME: ≥ 3 IQIs a ~120° (circunferência completa); API 1104: ≥ 4 IQIs igualmente espaçados",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-277.2(b)(1)",
+      "pagina": 46,
+      "nota": "API 1104 11.1.6.1 a) (pág. 42)."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Calço sob IQI de furo",
+      "valor": "densidade da área de interesse no máximo 15 % mais clara que a do IQI; calço maior que o IQI (3 lados visíveis)",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-277.3",
+      "pagina": 47
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Penumbra geométrica Ug máxima (recomendada)",
+      "valor": "t < 2 in (50 mm): 0,020 in (0,51 mm) · 50–75 mm: 0,76 mm · 75–100 mm: 1,02 mm · > 100 mm: 1,78 mm",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-274.2",
+      "pagina": 43,
+      "cota": "esquemas/end-radiografia.svg#fonte",
+      "nota": "Ug = F·d/D (F = tamanho da fonte; D = fonte–objeto; d = objeto–filme). Vasos: T-285 só como guia; vale ver o IQI (UW-51(a)(4))."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Letra B (retroespalhamento)",
+      "valor": "chumbo, altura ≥ 1/2 in (13 mm) e espessura ≥ 1/16 in (1,5 mm), no verso do porta-filme",
+      "min": 13,
+      "unidade": "mm",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-223",
+      "pagina": 40
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Calibração do densitômetro",
+      "valor": "a cada 90 dias em uso; verificação no início de cada turno / após 8 h",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, T-262.1; T-262.3",
+      "pagina": 42
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Blocos de borda (AWS)",
+      "valor": "juntas > 1/2 in (12 mm); comprimento ≥ espessura da solda e ≥ 2 in (50 mm) de cada lado; largura ≥ t/2 e ≥ 1 in (25 mm)",
+      "norma": "AWS-D1.1",
+      "item": "8.17.13",
+      "pagina": 255
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Sobreposição entre filmes (Petrobras)",
+      "valor": "sobreposição nominal em circunferenciais 100 % radiografadas nunca inferior a 30 mm",
+      "min": 30,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1595",
+      "item": "5.6.8.2 (T-231)",
+      "pagina": 10,
+      "cota": "esquemas/end-radiografia-arranjo-filmes.svg#sobreposicao",
+      "nota": "A sobreposição mínima vem de uma fórmula com comprimento do filme, espessura e distância fonte-filme (texto da fórmula ilegível na extração; ver a norma)."
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "NORSOK — sensibilidade do filme",
+      "valor": "raio X: 2,0 % (t > 3 mm), 3,0 % (≤ 3 mm); gama: 2,0 % (t > 5 mm), 3,0 % (≤ 5 mm)",
+      "norma": "NORSOK-M-601",
+      "item": "6.4, Tabela 5",
+      "pagina": 14
+    },
+    {
+      "grupo": "Radiografia (RT)",
+      "parametro": "Radiografia computadorizada (Petrobras) — IQI de fio duplo",
+      "valor": "afastado pelo menos 3 mm da área de interesse",
+      "min": 3,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2821",
+      "item": "5.4.4.2",
+      "pagina": 5
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Frequência nominal — ASME",
+      "valor": "1 MHz a 5 MHz (outra se a microestrutura exigir)",
+      "min": 1,
+      "max": 5,
+      "unidade": "MHz",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-432.1",
+      "pagina": 74
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Frequência — AWS D1.1",
+      "valor": "2 a 2,5 MHz, inclusive",
+      "min": 2,
+      "max": 2.5,
+      "unidade": "MHz",
+      "norma": "AWS-D1.1",
+      "item": "8.21.7.1",
+      "pagina": 257
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Cristal do cabeçote angular — AWS",
+      "valor": "largura 15 a 25 mm × altura 15 a 20 mm; relação largura/altura de 1,0 a 1,2",
+      "min": 15,
+      "max": 25,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "8.21.7.2",
+      "pagina": 257,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#elemento"
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Distância borda frontal – ponto de índice (AWS)",
+      "valor": "não exceder 1 in (25 mm)",
+      "max": 25,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "8.21.7.6",
+      "pagina": 257,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#borda-indice"
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Ângulo do feixe — ASME",
+      "valor": "45° ou ângulo adequado à configuração",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-472.1.1",
+      "pagina": 84,
+      "cota": "esquemas/end-ultrassom-cabecote-angular.svg#angulo",
+      "nota": "Feixe a ~90° do eixo da solda, pelos dois lados; para defeitos transversais, feixe paralelo ao eixo, girando 180°."
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Ângulo do feixe — AWS",
+      "valor": "70°, 60° ou 45°, com tolerância de ±2°",
+      "norma": "AWS-D1.1",
+      "item": "8.21.7.3",
+      "pagina": 257,
+      "cota": "esquemas/end-ultrassom-cabecote-angular.svg#angulo"
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Ângulo do feixe — Petrobras",
+      "valor": "60° e 70° para espessura até 15 mm; acima: 60° e 70° ou 45° e 60°",
+      "norma": "PETROBRAS-N-1594",
+      "item": "5.5.1.1 c) d)",
+      "pagina": 6,
+      "cota": "esquemas/end-ultrassom-cabecote-angular.svg#angulo",
+      "nota": "O limite superior da faixa do item d) não saiu legível no texto extraído. Chanfro estreito: técnica tandem (5.6.3)."
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Bloco de calibração curvo",
+      "valor": "superfície com Ø ≤ 20 in (500 mm) exige bloco curvo; um bloco serve de 0,9 a 1,5 × seu diâmetro",
+      "max": 500,
+      "unidade": "mm",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-434.1.7",
+      "pagina": 76,
+      "cota": "esquemas/end-ultrassom-phased-array-tofd.svg#diametro-bloco"
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Diferença de temperatura bloco × peça",
+      "valor": "dentro de 25°F (14°C)",
+      "max": 14,
+      "unidade": "°C",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-462.6",
+      "pagina": 82
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Nível de referência primário (DAC)",
+      "valor": "maior resposta do refletor de calibração ajustada a 80 % ± 5 % da altura de tela",
+      "min": 75,
+      "max": 85,
+      "unidade": "%",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-463.1.2",
+      "pagina": 82
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Linearidade do aparelho",
+      "valor": "a cada 3 meses (analógico) / 1 ano (digital)",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-461",
+      "pagina": 81
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Verificação da calibração",
+      "valor": "ao fim de cada exame, a cada 4 h e na troca de operador",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-466.2",
+      "pagina": 83,
+      "nota": "Desvio de distância > 10 % da leitura ou 5 % da varredura → recalibrar e refazer registros; sensibilidade variou > 20 % ou 2 dB → corrigir; se caiu, reexaminar tudo desde a última verificação (T-466.3)."
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Sobreposição entre passadas",
+      "valor": "mínimo 10 % da dimensão do cristal (paralela ao avanço)",
+      "min": 10,
+      "unidade": "%",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-471.1(a)",
+      "pagina": 83,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#sobreposicao-ut"
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Velocidade de varredura",
+      "valor": "não exceder 6 in/s (150 mm/s)",
+      "max": 150,
+      "unidade": "mm/s",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-471.3",
+      "pagina": 83
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Sensibilidade de varredura",
+      "valor": "no mínimo 6 dB acima do ganho de referência",
+      "min": 6,
+      "unidade": "dB",
+      "norma": "ASME-V-2007",
+      "item": "Art. 4, T-471.4.1",
+      "pagina": 84,
+      "nota": "Se o código exigir avaliar tudo acima de 20 % da DAC, aumentar o ganho (nenhum refletor < 40 % da tela) ou usar +14 dB (nota 3)."
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "Perda por transferência (Petrobras)",
+      "valor": "não pode ser maior que 6 dB; acima disso, trocar o bloco ou retrabalhar a peça",
+      "max": 6,
+      "unidade": "dB",
+      "norma": "PETROBRAS-N-1594",
+      "item": "5.5.2.3",
+      "pagina": 7
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "API 1104 — UT manual: nível de avaliação",
+      "valor": "sensibilidade = DAC/TCG + 6 dB; avaliar toda indicação a partir de 50 % da DAC",
+      "norma": "API-1104",
+      "item": "11.4.7.2",
+      "pagina": 46
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "NORSOK — limites de uso do UT",
+      "valor": "não usar para t < 10 mm; não recomendado para tubo com OD ≤ 101,6 mm (4 in)",
+      "min": 10,
+      "unidade": "mm",
+      "norma": "NORSOK-M-601",
+      "item": "6.5",
+      "pagina": 14,
+      "cota": "esquemas/end-ultrassom.svg#espessura",
+      "nota": "Curva DAC útil até cair a 25 % da tela; investigar tudo acima de 20 % DAC; UT de inox austenítico/duplex exige procedimento e blocos próprios."
+    },
+    {
+      "grupo": "Ultrassom (UT)",
+      "parametro": "NORSOK — bloco de referência (furo lateral)",
+      "valor": "t 10–100 mm: furo Ø 3 ± 0,2 mm; t > 100 mm: Ø 6 ± 0,2 mm; furos a t/2 e t/4",
+      "norma": "NORSOK-M-601",
+      "item": "6.5, Tabela 6",
+      "pagina": 15,
+      "cota": "esquemas/end-ultrassom.svg#espessura",
+      "nota": "Espessura do bloco: 40, 75, 125, 175, 225, 275 mm ou t, conforme a faixa."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Trinca, falta de fusão, falta de penetração — vaso (RT 100 %)",
+      "valor": "inaceitável (qualquer tamanho)",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-51(b)(1)",
+      "pagina": 41
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Trinca e falta de fusão — tubulação",
+      "valor": "zero (critério A) em todos os serviços",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critério A",
+      "pagina": 115
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Falta de penetração — tubulação fluido normal (circunferencial)",
+      "valor": "comprimento acumulado ≤ 38 mm em qualquer 150 mm de solda ou 25 % do total, o menor (critério B)",
+      "max": 38,
+      "unidade": "mm",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critério B",
+      "pagina": 116,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#janela",
+      "nota": "Cíclico severo: zero (critério A). Categoria D: falta de fusão + penetração somadas ≤ 38 mm/150 mm (critério C)."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Falta de penetração — NORSOK (RT)",
+      "valor": "acumulado máximo 38 mm a cada 150 mm; densidade não pode passar a do metal de base",
+      "max": 38,
+      "unidade": "mm",
+      "norma": "NORSOK-M-601",
+      "item": "Anexo A, Tabela A.1",
+      "pagina": 16,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#janela"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Falta de penetração sem desalinhamento (IP) — dutos",
+      "valor": "individual ≤ 1 in (25 mm); soma ≤ 1 in em 12 in (300 mm); solda < 300 mm: soma ≤ 8 % do comprimento",
+      "max": 25,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "9.3.1",
+      "pagina": 31,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento",
+      "nota": "Com desalinhamento (IPD): individual 2 in (50 mm), soma 3 in (75 mm) em 12 in (9.3.2). Falta de fusão (IF): como IP (9.3.4)."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Indicação alongada (escória etc.) — vaso RT 100 %",
+      "valor": "comprimento > 1/4 in (6 mm) para t ≤ 3/4 in (19 mm); > t/3 para t de 19 a 57 mm; > 3/4 in (19 mm) para t > 57 mm → rejeita",
+      "max": 19,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-51(b)(2)",
+      "pagina": 41,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Indicações alinhadas — vaso RT 100 %",
+      "valor": "soma > t em comprimento de 12t rejeita (salvo afastamento entre elas > 6L)",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-51(b)(3)",
+      "pagina": 41,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#janela"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Escória/cavidade — vaso RT spot",
+      "valor": "rejeita se > 2/3 t; máx. 3/4 in (19 mm); < 1/4 in (6 mm) sempre aceita; soma ≤ t em 6t, separadas ≥ 3L",
+      "max": 19,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-52(c)(2)",
+      "pagina": 42,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento",
+      "nota": "Indicações arredondadas não contam em soldas sem RT total (UW-52(c)(3))."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Indicações lineares em RT — tubulação fluido normal (critério G)",
+      "valor": "individual ≤ 2Tw; largura ≤ 3 mm e ≤ Tw/2; acumulado ≤ 4Tw em 150 mm",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critério G",
+      "pagina": 116,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Indicações lineares em RT — tubulação cíclico severo (critério F)",
+      "valor": "individual ≤ Tw/3; largura ≤ 2,5 mm e ≤ Tw/3; acumulado ≤ Tw em 12Tw",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critério F",
+      "pagina": 116,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Escória/tungstênio/alongada — NORSOK (RT)",
+      "valor": "individual ≤ 2t; largura ≤ 3 mm ou t/2 (o menor); acumulado ≤ 4t a cada 150 mm",
+      "norma": "NORSOK-M-601",
+      "item": "Anexo A, Tabela A.1",
+      "pagina": 16,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Escória alongada (ESI) — dutos Ø ≥ 60,3 mm",
+      "valor": "comprimento > 2 in (50 mm), soma > 2 in em 12 in ou largura > 1/16 in (1,6 mm) → defeito",
+      "max": 50,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "9.3.8.2",
+      "pagina": 33,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#largura-indicacao",
+      "nota": "Escória isolada (ISI): soma ≤ 1/2 in (13 mm) em 12 in, largura ≤ 1/8 in (3 mm), no máx. 4 ISI de 3 mm em 12 in; ESI + ISI ≤ 8 % do comprimento."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Indicações arredondadas — vaso (Apêndice 4): limiar de relevância",
+      "valor": "t < 3 mm: t/10 · 3–6 mm: 1/64 in · 6–50 mm: 1/32 in · > 50 mm: 1/16 in",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Apêndice 4, 4-3(b)",
+      "pagina": 413,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#poro",
+      "nota": "Arredondada = comprimento ≤ 3 × largura (4-2(a)); pode ser poro, escória ou tungstênio."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Indicações arredondadas — vaso: tamanho máximo",
+      "valor": "1/4 t ou 5/32 in (4 mm), o menor; isolada (≥ 25 mm da vizinha): 1/3 t ou 1/4 in (6 mm); t > 50 mm: isolada até 3/8 in (10 mm)",
+      "max": 4,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Apêndice 4, 4-3(c)",
+      "pagina": 413,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#poro",
+      "nota": "Alinhadas: soma dos diâmetros < t em 12t (4-3(d)); agrupamento ≤ menor entre 25 mm e 2t (4-3(h)); t < 3 mm: no máx. 12 indicações em 150 mm (4-3(g)). Cartas de concentração: Figs. 4-3 a 4-8 (filme de 150 mm)."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Indicações arredondadas — tubulação",
+      "valor": "fluido normal (E): Tw ≤ 6 mm = Apêndice 4; Tw > 6 mm = 1,5 × Apêndice 4 · cíclico severo (D): Apêndice 4",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critérios D e E",
+      "pagina": 116,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#poro",
+      "nota": "NORSOK Tabela A.1 adota a mesma regra (Apêndice 4 até 6 mm; 1,5 × acima)."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Porosidade — dutos",
+      "valor": "poro individual > 1/8 in (3 mm) ou > 25 % da parede mais fina → defeito; ninho no passe final: Ø > 1/2 in (13 mm) ou soma > 13 mm em 12 in",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "9.3.9.2; 9.3.9.3",
+      "pagina": 33,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#poro",
+      "nota": "Porosidade vermiforme na raiz (HB): individual 13 mm, soma 50 mm em 300 mm (9.3.9.4)."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Trinca — dutos",
+      "valor": "defeito, exceto trinca de cratera/estrela rasa ≤ 5/32 in (4 mm)",
+      "max": 4,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "9.3.10",
+      "pagina": 37
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Acúmulo de imperfeições — dutos",
+      "valor": "soma > 2 in (50 mm) em 12 in (300 mm) ou > 8 % do comprimento → defeito",
+      "max": 50,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "9.3.12",
+      "pagina": 37,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#janela"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Mordedura — tubulação fluido normal (critério H)",
+      "valor": "profundidade ≤ 1 mm e ≤ Tw/4; acumulado ≤ 38 mm em 150 mm ou 25 % do total",
+      "max": 1,
+      "unidade": "mm",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 341.3.2, critério H",
+      "pagina": 116,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#mordedura",
+      "nota": "Cíclico severo: zero (critério A). Categoria D, circunferencial: ≤ 1,5 mm e [Tw/4 ou 1 mm] (critério I)."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Mordedura — dutos (medição visual/mecânica)",
+      "valor": "> 0,8 mm ou > 12,5 % da parede: inaceitável; 0,4–0,8 mm ou 6–12,5 %: até 2 in (50 mm) em 12 in ou 1/6 do comprimento; ≤ 0,4 mm ou ≤ 6 %: aceitável",
+      "max": 0.8,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "9.7.2, Tabela 4",
+      "pagina": 40,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#mordedura",
+      "nota": "Em RT: soma de mordedura externa + interna ≤ 2 in em 12 in e ≤ 1/6 do comprimento (9.3.11). Medida mecânica prevalece sobre a radiográfica."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "Mordedura — NORSOK (visual)",
+      "valor": "grupos 1 e 2: prof. ≤ 1 mm ou t/4 (o menor), individual ≤ t/2, acumulado ≤ t em 300 mm · grupo 3: prof. ≤ 0,3 mm",
+      "max": 1,
+      "unidade": "mm",
+      "norma": "NORSOK-M-601",
+      "item": "Anexo A, Tabela A.3",
+      "pagina": 17,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#mordedura"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "PT/MT — indicação relevante (vaso e tubulação)",
+      "valor": "só indicações com dimensão > 1/16 in (1,5 mm); linear = comprimento > 3 × largura",
+      "min": 1.5,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Apêndice 6, 6-3; Apêndice 8, 8-3",
+      "pagina": 425,
+      "cota": "esquemas/end-indicacoes-aceitacao.svg#relevancia",
+      "nota": "B31.3 344.3.2/344.4.2 (pág. 120): mesmo texto, 1,5 mm."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "PT/MT — aceitação (vaso e tubulação)",
+      "valor": "livre de: lineares relevantes; arredondadas > 3/16 in (5 mm); 4 ou mais arredondadas em linha separadas ≤ 1/16 in (1,5 mm) borda a borda",
+      "max": 5,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Apêndice 6, 6-4; Apêndice 8, 8-4",
+      "pagina": 425,
+      "cota": "esquemas/end-indicacoes-aceitacao.svg#diametro-arredondada",
+      "nota": "Apêndice 8 na pág. 430. B31.3 344.3.2 e 344.4.2 repetem os mesmos limites; NORSOK 6.6 manda usar os Apêndices 6 e 8."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "PT/MT — dutos",
+      "valor": "não relevante ≤ 1/16 in; defeito: trinca (exceto cratera ≤ 4 mm); falta de fusão > 1 in (25 mm) em 12 in ou 8 %; arredondadas pelos critérios de porosidade",
+      "norma": "API-1104",
+      "item": "9.4.1.2; 9.4.2; 9.5.2",
+      "pagina": 37,
+      "cota": "esquemas/end-indicacoes-aceitacao.svg#relevancia"
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "PT/MT — AWS D1.1",
+      "valor": "avaliadas pelos critérios de aceitação visual (Tabela 8.1 — ver ficha Solda estrutural)",
+      "norma": "AWS-D1.1",
+      "item": "8.10",
+      "pagina": 248
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "UT — vaso (Apêndice 12)",
+      "valor": "investigar acima de 20 % do nível de referência; trinca/falta de fusão/penetração: rejeita; outras acima da referência rejeitam se > 6 mm (t ≤ 19), > t/3 (19–57) ou > 19 mm (t > 57)",
+      "max": 19,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Apêndice 12, 12-3",
+      "pagina": 448,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento",
+      "nota": "Registrar respostas acima de 50 % da referência em áreas não reparadas (12-4)."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "UT — tubulação",
+      "valor": "descontinuidade linear acima do nível de referência rejeita se > 6 mm (Tw ≤ 19), > Tw/3 (19–57) ou > 19 mm (Tw > 57)",
+      "max": 19,
+      "unidade": "mm",
+      "norma": "ASME-B31.3",
+      "item": "344.6.2(a)",
+      "pagina": 121,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento",
+      "nota": "Alternativa: critério de mecânica da fratura do Apêndice R (344.6.2(b))."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "UT — dutos: altura da indicação",
+      "valor": "defeito se altura na espessura > 1/4 da parede, ou soma na mesma posição > 1/2 da parede; trinca sempre defeito",
+      "norma": "API-1104",
+      "item": "9.6.2.1",
+      "pagina": 38,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#altura-indicacao",
+      "nota": "Lineares superficiais: soma ≤ 1 in em 12 in e ≤ 8 %; enterradas: ≤ 2 in em 12 in; volumétrica individual ≤ 1/8 in (3 mm); agrupada ≤ 1/2 in (13 mm) (9.6.2.2–9.6.2.6)."
+    },
+    {
+      "grupo": "Critérios de aceitação comparados",
+      "parametro": "UT — NORSOK (eco > 100 % DAC)",
+      "valor": "escória/poro: > 6,4 mm (t ≤ 19), > t/3 (19–57), > 19 mm (t > 57) → rejeita; trinca/falta de fusão/penetração com eco > 20 % DAC → rejeita",
+      "norma": "NORSOK-M-601",
+      "item": "Anexo A, Tabela A.2",
+      "pagina": 16,
+      "cota": "esquemas/end-solda-aceitacao-comparada.svg#indicacao-comprimento",
+      "nota": "Escória/poro entre 20 % e 100 % DAC aceitos em qualquer comprimento. UT só por um lado: alturas de eco aceitáveis reduzidas em 50 %."
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "Vaso (ASME VIII-1) — pessoal de RT",
+      "valor": "qualificado e certificado pela prática escrita do empregador, tendo SNT-TC-1A como guia (ou ACCP / CP-189)",
+      "norma": "ASME-VIII-1-UW",
+      "item": "UW-51(a)(2)",
+      "pagina": 41
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "Tubulação (B31.3) — pessoal de END",
+      "valor": "qualificado e certificado por procedimento conforme ASME V Art. 1, T-120(e) ou (f); exame em processo feito por quem não executou a produção",
+      "norma": "ASME-B31.3",
+      "item": "342.1; 342.2",
+      "pagina": 119
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "Dutos (API 1104) — pessoal de END",
+      "valor": "níveis I, II ou III pela SNT-TC-1A, ACCP ou programa nacional aceito; só nível II ou III interpreta; recertificação: I e II a cada 3 anos, III a cada 5 anos",
+      "norma": "API-1104",
+      "item": "8.4.1; 8.4.2",
+      "pagina": 31
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "Estruturas (AWS D1.1) — inspetor de solda",
+      "valor": "CWI/SCWI (AWS QC1) ou alternativas aceitas pelo Engenheiro; END (exceto visual) pela SNT-TC-1A",
+      "norma": "AWS-D1.1",
+      "item": "8.1.4.2; 8.14.6.1",
+      "pagina": 246,
+      "nota": "8.14.6.1 na pág. 251. O operador de UT faz ainda exame prático específico da norma."
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "Petrobras — certificação de pessoal de END",
+      "valor": "por entidade independente acreditada, conforme ABNT NBR NM ISO 9712 / ISO 9712; autocertificação SNT-TC-1A não é aceita",
+      "norma": "PETROBRAS-N-1595",
+      "item": "5.1",
+      "pagina": 6,
+      "nota": "Mesma exigência para UT (N-1594 5.1). Procedimento qualificado e certificado por nível 3 (5.2.1)."
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "NORSOK — pessoal",
+      "valor": "responsável pelo END: EN 473 nível 3; operador: nível 2; visual: VT nível 2; UT em duplex: treinamento específico",
+      "norma": "NORSOK-M-601",
+      "item": "6.2",
+      "pagina": 13
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "ISO 9712 — acuidade visual",
+      "valor": "visão próxima: Jaeger 1 ou Times Roman N4.5 a ≥ 30 cm; distinção de cores do método; exame anual",
+      "min": 300,
+      "unidade": "mm",
+      "norma": "NBR-ISO-9712",
+      "item": "7.2.3",
+      "pagina": 15
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "ISO 9712 — nota de aprovação (níveis 1 e 2)",
+      "valor": "≥ 70 % em cada exame escrito e 80 % no prático (ou média ponderada ≥ 80 %, cada exame ≥ 70 %)",
+      "norma": "NBR-ISO-9712",
+      "item": "8.1.4.3",
+      "pagina": 18
+    },
+    {
+      "grupo": "Qualificação de pessoal",
+      "parametro": "ISO 9712 — validade e recertificação",
+      "valor": "validade máxima de 5 anos; renovação por igual período; recertificação após cada 2º período (pelo menos a cada 10 anos)",
+      "norma": "NBR-ISO-9712",
+      "item": "10.1; 10.3.1",
+      "pagina": 21,
+      "nota": "10.3.1 na pág. 22. Nota mínima no exame de recertificação: 80 % (10.3.2)."
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "end-asme-v-t276-iqi",
+      "titulo": "Seleção do IQI por espessura (ASME V, Tabela T-276)",
+      "norma": "ASME-V-2007",
+      "item": "Art. 2, Tabela T-276",
+      "pagina": 46,
+      "unidade": "mm",
+      "colunas": [
+        "Espessura nominal de parede simples (mm, acima de … até … incl.)",
+        "Lado fonte — IQI de furo (designação)",
+        "Lado fonte — fio essencial",
+        "Lado filme — IQI de furo (designação)",
+        "Lado filme — fio essencial"
+      ],
+      "linhas": [
+        [
+          "até 6,4",
+          12,
+          5,
+          10,
+          4
+        ],
+        [
+          "6,4–9,5",
+          15,
+          6,
+          12,
+          5
+        ],
+        [
+          "9,5–12,7",
+          17,
+          7,
+          15,
+          6
+        ],
+        [
+          "12,7–19,0",
+          20,
+          8,
+          17,
+          7
+        ],
+        [
+          "19,0–25,4",
+          25,
+          9,
+          20,
+          8
+        ],
+        [
+          "25,4–38,1",
+          30,
+          10,
+          25,
+          9
+        ],
+        [
+          "38,1–50,8",
+          35,
+          11,
+          30,
+          10
+        ],
+        [
+          "50,8–63,5",
+          40,
+          12,
+          35,
+          11
+        ],
+        [
+          "63,5–101,6",
+          50,
+          13,
+          40,
+          12
+        ],
+        [
+          "101,6–152,4",
+          60,
+          14,
+          50,
+          13
+        ],
+        [
+          "152,4–203,2",
+          80,
+          16,
+          60,
+          14
+        ],
+        [
+          "203,2–254,0",
+          100,
+          17,
+          80,
+          16
+        ],
+        [
+          "254,0–304,8",
+          120,
+          18,
+          100,
+          17
+        ],
+        [
+          "304,8–406,4",
+          160,
+          20,
+          120,
+          18
+        ],
+        [
+          "406,4–508,0",
+          200,
+          21,
+          160,
+          20
+        ]
+      ],
+      "consulta": false,
+      "nota": "Faixas convertidas pela norma de polegadas (até 0,25 in … até 20 in). IQI mais fino ou mais grosso pode substituir se mantiver sensibilidade equivalente (T-283.2). Material do IQI: mesmo grupo ou de menor absorção (T-276.1)."
+    }
+  ],
+  "notas": [
+    {
+      "tipo": "atencao",
+      "texto": "Tempo de penetração do PT: o ASME V (Tabela T-672) pede só 5 min de penetrante e 10 min de revelador em soldas; a Petrobras N-1596 altera para mais de 10 min e no máximo 60 min (10–52 °C). Em obra Petrobras vale o da N-1596; nos demais casos, o tempo do procedimento qualificado, nunca abaixo do ASME."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Yoke: o ASME V aceita yoke CA (levantar ≥ 4,5 kg), CC ou ímã permanente (≥ 18 kg); a Petrobras N-1598 só admite yoke eletromagnético CA, com ≥ 5,5 kg levantados pela face de 117 × 240 mm do bloco, e controla o campo em 17–65 A/cm (1,7–6,5 kA/m) em vez de 30–60 G (2,4–4,8 kA/m) da sonda Hall do ASME."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Mordedura: limites diferentes por código — vaso ASME VIII-1: 0,8 mm ou 10 % da espessura (o menor); tubulação B31.3 fluido normal: 1 mm e Tw/4, e ZERO em cíclico severo; dutos API 1104: até 0,4 mm livre, 0,4–0,8 mm com limite de comprimento, acima de 0,8 mm (ou 12,5 %) rejeita; NORSOK M-601: 1 mm ou t/4 (grupos 1–2) e só 0,3 mm no grupo 3. Estruturas (AWS D1.1): ver ficha Solda estrutural. Use o critério do código de projeto do equipamento."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Indicação alongada em radiografia: o vaso (UW-51) e o UT de tubulação usam 6 mm / t/3 / 19 mm; a B31.3 em fluido normal é bem mais tolerante (até 2Tw individual e 4Tw em 150 mm), ficando próxima do vaso só em cíclico severo (Tw/3); a API 1104 trabalha com comprimentos absolutos (escória alongada até 50 mm, soma 50 mm em 300 mm). Não misture critérios entre códigos."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Qualificação de pessoal: ASME, API 1104 e AWS aceitam certificação pelo empregador segundo a SNT-TC-1A; a Petrobras (N-1594/N-1595) exige certificação por organismo independente pela ISO 9712 (NBR NM ISO 9712) e recusa a autocertificação SNT-TC-1A; a NORSOK pede EN 473 (antecessora da ISO 9712)."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Frequência e ângulo do UT: ASME V aceita 1–5 MHz e 45° (ou ângulo adequado); AWS D1.1 fixa 2–2,5 MHz, cristal de 15–25 mm e ângulos 70°/60°/45° ± 2°; a Petrobras N-1594 pede pares 60°+70° até 15 mm de espessura."
+    },
+    {
+      "tipo": "info",
+      "texto": "Edições usadas: ASME V 2007, ASME VIII-1 2007, ASME B31.3 2018, API 1104 20ª ed. (2005), AWS D1.1:2020, NORSOK M-601. As normas Petrobras (N-1594/1595/1596/1597/1598) modificam edições mais novas (ASME V 2017/2019, API 1104 2013) — confira a edição contratual: números de item e alguns limites podem ter mudado."
+    },
+    {
+      "tipo": "info",
+      "texto": "Iluminância: o ASME pede 100 fc = 1000 lux; a Petrobras N-1597 escreve 1076 lux (conversão exata de 100 fc). Na prática é o mesmo requisito, mas o luxímetro deve indicar ≥ 1076 lux em obra Petrobras."
+    },
+    {
+      "tipo": "info",
+      "texto": "API 1104: o limite de indicação não relevante é 1/16 in nas duas técnicas, mas a norma converte como 1,6 mm no MT (9.4.1.2) e 2 mm no PT (9.5.1.2). Use 1,6 mm para ficar a favor da segurança."
+    },
+    {
+      "tipo": "dica",
+      "texto": "Ordem prática: (1) defina o código de projeto e a extensão de exame (grupo 'Extensão'); (2) faça visual em 100 % das soldas; (3) END de superfície/volumétrico conforme a extensão; (4) avalie pelo critério do MESMO código; (5) defeito em exame por amostragem dispara a amostragem progressiva (B31.3 341.3.4 / UW-52(d))."
+    }
+  ]
+}
