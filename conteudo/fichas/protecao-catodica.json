@@ -1,0 +1,2007 @@
+{
+  "id": "protecao-catodica",
+  "titulo": "Proteção catódica (anodos galvânicos e corrente impressa)",
+  "categoria": "Pintura e revestimentos",
+  "resumo": "Valores para projetar, instalar e inspecionar sistemas de proteção catódica — critério de potencial (Ag/AgCl, Cu/CuSO₄, Zn), densidade de corrente por profundidade/clima/temperatura, fator de quebra do revestimento, ligas e capacidade dos anodos de Al/Zn/Mg, cálculo de massa e número de anodos, distâncias de instalação, retificador e leito de anodos, juntas isolantes, cabos, pontos de teste, interferência/drenagem e periodicidade de medições — comparados entre DNV-RP-B401, Petrobras N-2838, N-1935, N-2298, N-2608, N-1493, SSPC GPP 16.2 e ASTM F1182.",
+  "palavras_chave": [
+    "proteção catódica",
+    "protecao catodica",
+    "PC",
+    "SPC",
+    "sistema de proteção catódica",
+    "cathodic protection",
+    "CP",
+    "anodo",
+    "ânodo",
+    "anode",
+    "anodo de sacrifício",
+    "anodo galvânico",
+    "sacrificial anode",
+    "galvanic anode",
+    "anodo de alumínio",
+    "anodo de zinco",
+    "anodo de magnésio",
+    "Al-Zn-In",
+    "aluminium anode",
+    "zinc anode",
+    "magnesium anode",
+    "anodo braçadeira",
+    "bracelet anode",
+    "anodo stand-off",
+    "stand-off anode",
+    "flush mounted anode",
+    "corrente impressa",
+    "impressed current",
+    "ICCP",
+    "anodo inerte",
+    "inert anode",
+    "MMO",
+    "titânio com óxidos mistos",
+    "ferro-silício-cromo",
+    "grafite",
+    "retificador",
+    "rectifier",
+    "transformador-retificador",
+    "leito de anodos",
+    "groundbed",
+    "ground bed",
+    "anode bed",
+    "coque",
+    "coke backfill",
+    "enchimento condutor",
+    "backfill",
+    "potencial",
+    "potencial de proteção",
+    "protection potential",
+    "potencial tubo-solo",
+    "pipe-to-soil potential",
+    "potencial ON",
+    "potencial OFF",
+    "instant off",
+    "queda IR",
+    "IR drop",
+    "sobreproteção",
+    "overprotection",
+    "subproteção",
+    "eletrodo de referência",
+    "reference electrode",
+    "Ag/AgCl",
+    "prata-cloreto de prata",
+    "Cu/CuSO4",
+    "cobre-sulfato de cobre",
+    "CSE",
+    "eletrodo de zinco",
+    "calomelano",
+    "SCE",
+    "densidade de corrente",
+    "current density",
+    "corrente inicial",
+    "corrente média",
+    "corrente final",
+    "fator de quebra do revestimento",
+    "fator de falha do revestimento",
+    "coating breakdown factor",
+    "eficiência do revestimento",
+    "fator de utilização",
+    "utilisation factor",
+    "capacidade de corrente",
+    "capacidade eletroquímica",
+    "electrochemical capacity",
+    "A.h/kg",
+    "potencial de circuito fechado",
+    "closed circuit potential",
+    "resistência do anodo",
+    "anode resistance",
+    "Dwight",
+    "resistividade",
+    "resistivity",
+    "resistividade do solo",
+    "soil resistivity",
+    "ponto de teste",
+    "test point",
+    "test station",
+    "cupom",
+    "coupon",
+    "junta isolante",
+    "insulating joint",
+    "isolating joint",
+    "monobloco",
+    "supressor de surto",
+    "spark gap",
+    "desacoplador",
+    "DC decoupler",
+    "interferência",
+    "interference",
+    "corrente de fuga",
+    "stray current",
+    "corrente parasita",
+    "drenagem elétrica",
+    "drainage bond",
+    "trilho",
+    "tração elétrica",
+    "corrente telúrica",
+    "telluric current",
+    "casco",
+    "hull",
+    "FPSO",
+    "jaqueta",
+    "jacket",
+    "duto submarino",
+    "subsea pipeline",
+    "duto terrestre",
+    "onshore pipeline",
+    "tanque de lastro",
+    "ballast tank",
+    "caixa de mar",
+    "sea chest",
+    "cofferdam",
+    "blindagem dielétrica",
+    "dielectric shield",
+    "continuidade elétrica",
+    "electrical continuity",
+    "HISC",
+    "fragilização por hidrogênio",
+    "hydrogen embrittlement",
+    "descolamento catódico",
+    "cathodic disbondment",
+    "depósito calcário",
+    "calcareous deposit",
+    "DNV-RP-B401",
+    "N-2838",
+    "N-1935",
+    "N-2298",
+    "N-2608",
+    "N-1493",
+    "ISO 15589",
+    "NACE SP0169",
+    "NACE RP0176"
+  ],
+  "relacionadas": [
+    "pintura-revestimento-anticorrosivo",
+    "galvanizacao",
+    "tanque-armazenamento-atmosferico",
+    "tubulacao-processo",
+    "solda-estrutural",
+    "end-inspecao-solda"
+  ],
+  "figuras": [
+    {
+      "arquivo": "esquemas/protecao-catodica-anodos.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — estrutura submersa com anodos de sacrifício: a corrente sai do anodo e entra no aço, que vira catodo.",
+      "norma": "DNV-RP-B401",
+      "item": "1.1, 5.7",
+      "pagina": 6,
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "nota": "Desenho próprio."
+    },
+    {
+      "arquivo": "esquemas/protecao-catodica-casco-flutuante.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — casco de unidade flutuante com corrente impressa: comprimento, profundidade dos anodos abaixo do calado, afastamentos a acessórios e a eletrodos, blindagem dielétrica e faixa de potencial.",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.2, 4.6, 8.3",
+      "pagina": 7,
+      "grupo": [
+        "Critérios de proteção (potencial)",
+        "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+        "Instalação de anodos galvânicos (distâncias, fixação, continuidade)"
+      ],
+      "nota": "Desenho próprio; os valores estão nos requisitos (o site escreve o valor na cota destacada)."
+    },
+    {
+      "arquivo": "esquemas/protecao-catodica-anodo-jaqueta.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — anodos stand-off soldados em membro de jaqueta: afastamento anodo–membro, distância da solda do suporte ao nó e às soldas estruturais, espaçamento, L e r do anodo, tolerância de posição e trecho interno 5 × D de estaca de ponta aberta.",
+      "norma": "DNV-RP-B401",
+      "item": "6.9.2, 7.10.3, 7.11, 9.5, Tab. 10-7/10-8",
+      "pagina": 23,
+      "grupo": [
+        "Dimensionamento (massa, número e resistência dos anodos)",
+        "Instalação de anodos galvânicos (distâncias, fixação, continuidade)"
+      ],
+      "nota": "Desenho próprio; os valores estão nos requisitos (o site escreve o valor na cota destacada)."
+    },
+    {
+      "arquivo": "esquemas/duto-anodo-bracelete.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — anodo tipo braçadeira (bracelete) em duto submarino: diâmetro interno, espessura e espaçamento entre anodos.",
+      "norma": "PETROBRAS-N-1935",
+      "item": "5.4, 5.6, 8.1",
+      "pagina": 5,
+      "grupo": [
+        "Dimensionamento (massa, número e resistência dos anodos)",
+        "Instalação de anodos galvânicos (distâncias, fixação, continuidade)"
+      ],
+      "nota": "Desenho próprio; os valores estão nos requisitos (o site escreve o valor na cota destacada)."
+    },
+    {
+      "arquivo": "esquemas/protecao-catodica-duto-terrestre.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — duto terrestre com corrente impressa: afastamento do leito de anodos, medição de resistividade, aproximação de linha de transmissão, enchimento de coque e extensão da inspeção específica.",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.1, 6.3, 10.1",
+      "pagina": 9,
+      "grupo": [
+        "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+        "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+        "Comissionamento, inspeção e monitoração"
+      ],
+      "nota": "Desenho próprio; os valores estão nos requisitos (o site escreve o valor na cota destacada)."
+    },
+    {
+      "arquivo": "esquemas/retificador-protecao-catodica.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — retificador de proteção catódica: gabinete, placa de identificação e grau de proteção.",
+      "norma": "PETROBRAS-N-2608",
+      "item": "5.4, 5.8",
+      "pagina": 4,
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "nota": "Desenho próprio; os valores estão nos requisitos (o site escreve o valor na cota destacada)."
+    },
+    {
+      "arquivo": "esquemas/protecao-catodica-drenagem.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — drenagem elétrica simples: diodo que deixa a corrente de interferência voltar do duto para o trilho da tração elétrica.",
+      "norma": "PETROBRAS-N-1493",
+      "item": "1.1, 6.6",
+      "pagina": 3,
+      "grupo": "Interferência e drenagem elétrica",
+      "nota": "Desenho próprio."
+    },
+    {
+      "arquivo": "esquemas/anodo-zinco-casco-trocador.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — anodos de zinco para casco e trocador de calor (ASTM F1182): placa com alma, disco segmentado e chapa.",
+      "norma": "ASTM-F1182",
+      "item": "3, 5.2, 9",
+      "pagina": 5,
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "nota": "Desenho próprio; os valores estão nos requisitos (o site escreve o valor na cota destacada)."
+    }
+  ],
+  "requisitos": [
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Sistema preferido em estrutura offshore fixa",
+      "valor": "anodos galvânicos (projeto simples, robusto, sem fonte externa); corrente impressa às vezes escolhida em estruturas flutuantes, por causa do peso e do arrasto dos anodos galvânicos",
+      "norma": "DNV-RP-B401",
+      "item": "1.1.3",
+      "pagina": 6
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Critérios para escolher corrente impressa ou galvânica",
+      "valor": "aspectos econômicos e técnicos: vida útil da instalação, dimensões, acesso para manutenção, segurança, confiabilidade, disponibilidade",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.1.1",
+      "pagina": 6
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Faixa econômica do sistema galvânico em solo",
+      "valor": "pequenas demandas, até um ou dois ampères por instalação de anodos",
+      "norma": "SSPC-GPP-16.2",
+      "item": "VIII.B.1",
+      "pagina": 9,
+      "nota": "A própria norma diz que é só uma generalização; decisão final depois de considerar todos os fatores (resistividade, interferência, energia disponível). Texto de OCR de cópia escaneada."
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Liga do anodo galvânico offshore",
+      "valor": "alumínio normalmente preferido (maior capacidade eletroquímica); zinco às vezes considerado mais confiável em sedimento marinho e compartimentos com alta atividade bacteriana (anaeróbios)",
+      "norma": "DNV-RP-B401",
+      "item": "5.6.2",
+      "pagina": 12
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Mistura de materiais de anodo",
+      "valor": "recomenda-se anodos do mesmo material/liga no mesmo sistema; outra solução só consultando a PETROBRAS",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.3.4",
+      "pagina": 6,
+      "nota": "Prática recomendada."
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Duto submarino — tipo de anodo",
+      "valor": "anodos tipo braçadeira (bracelete) de liga de Al ou Zn; materiais diferentes não podem proteger o mesmo duto ou estruturas interligadas",
+      "norma": "PETROBRAS-N-1935",
+      "item": "4.4",
+      "pagina": 5
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Tanque com atmosfera explosiva (carga, slop, combustível)",
+      "valor": "proibida corrente impressa para proteção interna",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.10.1",
+      "pagina": 9
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Tanques com proteção galvânica — ligas",
+      "valor": "só alumínio ou zinco; magnésio não deve ser usado",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.10.2",
+      "pagina": 9
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Tanques que dispensam ou não admitem PC",
+      "valor": "tanque de petróleo com possível acúmulo d'água: anodos de sacrifício no fundo; tanque só de derivados: dispensa PC; tanque de água potável: PC não aplicável (usar material/revestimento com certificado de potabilidade)",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.10.5, 4.10.6",
+      "pagina": 9
+    },
+    {
+      "grupo": "Escolha do sistema (galvânico × corrente impressa)",
+      "parametro": "Compartimento alagado fechado e selado",
+      "valor": "normalmente não precisa de PC; compartimento alagado livre ou fechado com acesso de ar usa as densidades da faixa 30–100 m",
+      "norma": "DNV-RP-B401",
+      "item": "6.3.7",
+      "pagina": 15,
+      "nota": "Em compartimento fechado sem ventilação a PC gera hidrogênio que pode formar mistura explosiva (5.5.12)."
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Faixa de potencial de proteção — aço-carbono (offshore)",
+      "valor": "−800 mV a −1 150 mV vs. Ag/AgCl, ou +250 mV a −100 mV vs. Zn",
+      "min": -1150,
+      "max": -800,
+      "unidade": "mV",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.2.1",
+      "pagina": 6,
+      "cota": "esquemas/protecao-catodica-casco-flutuante.svg#potencial"
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Conversão de leitura Zn → Ag/AgCl",
+      "valor": "P(Ag/AgCl) = P(Zn) − 1 050 (mV)",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.2.2, eq. (1)",
+      "pagina": 6
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Inox martensítico, duplex e superduplex",
+      "valor": "podem sofrer fragilização por hidrogênio em potenciais mais negativos que −800 mV (Ag/AgCl)",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.2.1, Nota",
+      "pagina": 6
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Potencial de proteção de projeto — aço-carbono e baixa liga",
+      "valor": "−0,80 V vs. Ag/AgCl/água do mar",
+      "max": -800,
+      "unidade": "mV",
+      "norma": "DNV-RP-B401",
+      "item": "5.4.1",
+      "pagina": 11,
+      "nota": "Há quem defenda −0,90 V em meio anaeróbio (sedimentos), mas no método da RP o potencial de proteção não é variável. Todos os potenciais da RP são vs. Ag/AgCl/água do mar, praticamente igual ao calomelano saturado (SCE) (6.1.5)."
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Potencial durante a vida útil (galvânico bem projetado)",
+      "valor": "−0,90 V a −1,05 V na maior parte da vida; perto do fim sobe rápido para −0,80 V (subproteção depois disso)",
+      "min": -1050,
+      "max": -900,
+      "unidade": "mV",
+      "norma": "DNV-RP-B401",
+      "item": "5.4.2",
+      "pagina": 11
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Sobreproteção (over-protection)",
+      "valor": "só para potenciais mais negativos que −1,15 V (Ag/AgCl); não ocorre com anodos galvânicos de Al ou Zn",
+      "min": -1150,
+      "unidade": "mV",
+      "norma": "DNV-RP-B401",
+      "item": "5.4.2",
+      "pagina": 11
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Critério de potencial para aço enterrado (NACE RP-01-69)",
+      "valor": "pelo menos −0,85 V vs. Cu/CuSO₄ saturado, medido com a corrente de proteção aplicada",
+      "max": -850,
+      "unidade": "mV",
+      "norma": "SSPC-GPP-16.2",
+      "item": "V",
+      "pagina": 3,
+      "nota": "Texto de OCR de cópia escaneada. A queda IR no solo está incluída nessa leitura 'ON'; ver os critérios de deslocamento."
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Critério alternativo — deslocamento com corrente aplicada",
+      "valor": "deslocamento catódico mínimo de 300 mV produzido pela corrente de proteção",
+      "min": 300,
+      "unidade": "mV",
+      "norma": "SSPC-GPP-16.2",
+      "item": "V, 1)",
+      "pagina": 4,
+      "nota": "Não vale para estruturas em contato com metais diferentes; usado quando −0,85 V não é atingido. Texto de OCR."
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Critério alternativo — despolarização (OFF)",
+      "valor": "deslocamento de polarização de no mínimo 100 mV (decaimento após desligar a corrente) vs. Cu/CuSO₄",
+      "min": 100,
+      "unidade": "mV",
+      "norma": "SSPC-GPP-16.2",
+      "item": "V, 2)",
+      "pagina": 5,
+      "nota": "Medida instantânea logo após desligar (fração de segundo); o decaimento total pode demorar muito. Texto de OCR."
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Início de evolução de hidrogênio (aço)",
+      "valor": "potencial de polarização da ordem de −1,2 V vs. Cu/CuSO₄",
+      "min": -1200,
+      "unidade": "mV",
+      "norma": "SSPC-GPP-16.2",
+      "item": "V",
+      "pagina": 4,
+      "nota": "Acima disso (mais negativo) o hidrogênio pode descolar o revestimento em volta de falhas. Texto de OCR."
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Duto com interferência de corrente contínua",
+      "valor": "além do OFF nos cupons, recomenda-se potencial médio tubo-solo ON ≤ −850 mV vs. Cu/CuSO₄ saturado, com registro contínuo",
+      "max": -850,
+      "unidade": "mV",
+      "norma": "PETROBRAS-N-2298",
+      "item": "3.1.1",
+      "pagina": 5,
+      "nota": "Prática recomendada."
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Sistema provisório durante a obra",
+      "valor": "aceitável potencial tubo-solo ON ≤ −850 mV vs. ECS",
+      "max": -850,
+      "unidade": "mV",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.6.3",
+      "pagina": 11
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Registro de potenciais ON e OFF (duto terrestre)",
+      "valor": "ON: registros gráficos de até 24 h; OFF (chaveamento de fontes ou cupons): registros de até 5 min",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.2.3",
+      "pagina": 9
+    },
+    {
+      "grupo": "Critérios de proteção (potencial)",
+      "parametro": "Potencial tubo-solo c.a.",
+      "valor": "levantar em qualquer projeto; registro de até 24 h onde o valor instantâneo passar de 15 V RMS",
+      "min": 15,
+      "unidade": "V",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.2.4",
+      "pagina": 10
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Densidade inicial/final — 0–30 m, aço nu em água do mar",
+      "valor": "tropical 0,150/0,100; subtropical 0,170/0,110; temperado 0,200/0,130; ártico 0,250/0,170 A/m²",
+      "min": 0.1,
+      "max": 0.25,
+      "unidade": "A/m²",
+      "norma": "DNV-RP-B401",
+      "item": "6.3.6, Tabela 10-1",
+      "pagina": 30,
+      "nota": "Clima pela temperatura da água na superfície: tropical > 20 °C, subtropical 12–20 °C, temperado 7–11 °C, ártico < 7 °C. Demais profundidades na tabela abaixo."
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Densidade média — 0–30 m, aço nu em água do mar",
+      "valor": "tropical 0,070; subtropical 0,080; temperado 0,100; ártico 0,120 A/m²",
+      "min": 0.07,
+      "max": 0.12,
+      "unidade": "A/m²",
+      "norma": "DNV-RP-B401",
+      "item": "6.3.6, Tabela 10-2",
+      "pagina": 30
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Aço nu enterrado em sedimento marinho",
+      "valor": "0,020 A/m² (inicial/final e média), qualquer região e profundidade",
+      "min": 0.02,
+      "max": 0.02,
+      "unidade": "A/m²",
+      "norma": "DNV-RP-B401",
+      "item": "6.3.8",
+      "pagina": 16
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Componente aquecido por fluido interno (DNV)",
+      "valor": "+0,001 A/m² por °C que a interface metal/meio passar de 25 °C (parede simples: usar a temperatura do fluido)",
+      "min": 0.001,
+      "max": 0.001,
+      "unidade": "A/m² por °C",
+      "norma": "DNV-RP-B401",
+      "item": "6.3.9",
+      "pagina": 16
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Componente aquecido (Petrobras, equipamento submarino)",
+      "valor": "+1 mA/m² por °C da parede externa acima da temperatura ambiente (pode usar a do fluido, conservador)",
+      "min": 1,
+      "max": 1,
+      "unidade": "mA/m² por °C",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.9.4",
+      "pagina": 9,
+      "nota": "Temperatura ambiente a considerar: 18 °C até 100 m de profundidade, 12 °C de 100 a 300 m e 4 °C acima de 300 m (Nota)."
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Aço de armadura em concreto",
+      "valor": "Tabela 10-3 (por área de armadura); poço normalmente vazio protegido por fora: × 1,5; relação área de armadura/volume B > 5: fator 5/B",
+      "norma": "DNV-RP-B401",
+      "item": "6.3.12, 6.3.13",
+      "pagina": 16,
+      "nota": "Ex.: 0–30 m tropical 0,0025 A/m²; > 100 m ártico 0,0006 A/m² (Tabela 10-3)."
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Duto submarino — densidade média, trecho submerso",
+      "valor": "LDA < 100 m: 55; 100–300 m: 120; 300–1 000 m: 130; > 1 000 m: 143 mA/m²",
+      "min": 55,
+      "max": 143,
+      "unidade": "mA/m²",
+      "norma": "PETROBRAS-N-1935",
+      "item": "5.2, Tabela 1",
+      "pagina": 5,
+      "nota": "Valores mínimos; corrigir pela temperatura do fluido conforme ISO 15589-2 (Nota 2). Pode-se adotar valores da experiência local (Nota 1, prática recomendada)."
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Duto submarino — densidade média, trecho enterrado",
+      "valor": "LDA < 100 m: 20; 100–300 m: 60; 300–1 000 m: 60; > 1 000 m: 66 mA/m²",
+      "min": 20,
+      "max": 66,
+      "unidade": "mA/m²",
+      "norma": "PETROBRAS-N-1935",
+      "item": "5.2, Tabela 1 (2ª emenda)",
+      "pagina": 5,
+      "nota": "A 2ª emenda (09/2013) mudou a Tabela 1: as páginas antigas que vêm anexadas no fim da norma trazem 60 mA/m² para LDA < 100 m e não devem ser usadas."
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Duto terrestre — aço sem revestimento",
+      "valor": "j = 73,73 − 13,35 log ρ (j em mA/m²; ρ = resistividade média do solo em Ω·cm)",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.3, eq. (1)",
+      "pagina": 10
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Correção pela velocidade (casco de embarcação)",
+      "valor": "multiplicar a corrente calculada pelo fator da DNVGL-RP-B101 §3.14.8, de 1,25 a 1,5",
+      "min": 1.25,
+      "max": 1.5,
+      "norma": "PETROBRAS-N-2838",
+      "item": "5.4.2",
+      "pagina": 11
+    },
+    {
+      "grupo": "Densidade de corrente de projeto",
+      "parametro": "Fator de serviço de tanques",
+      "valor": "100 % em tanques de lastro e de drenagem de plataformas de produção; 50 % em tanques de lastro e de sobras de navios de transporte",
+      "min": 50,
+      "max": 100,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-2838",
+      "item": "5.6",
+      "pagina": 12
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Fator de quebra do revestimento",
+      "valor": "fc = a + b · t (t = idade do revestimento, anos); fc = 0 → revestimento 100 % isolante; fc = 1 → sem efeito",
+      "norma": "DNV-RP-B401",
+      "item": "6.4.1, 6.4.2",
+      "pagina": 16
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Fatores médio e final de projeto",
+      "valor": "fcm = a + b · tf/2; fcf = a + b · tf (tf = vida de projeto); se fcf > 1, usar 1; fci = a (inicial, quando há grandes áreas nuas)",
+      "norma": "DNV-RP-B401",
+      "item": "6.4.4, 6.4.5",
+      "pagina": 17
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Categoria I de revestimento",
+      "valor": "uma demão de epóxi, mín. 20 µm DFT nominal (inclui shop primer); a e b na Tabela 10-4",
+      "min": 20,
+      "unidade": "µm",
+      "norma": "DNV-RP-B401",
+      "item": "6.4.6, Tabela 10-4",
+      "pagina": 17
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Categoria II de revestimento",
+      "valor": "uma ou mais demãos de tinta marítima (epóxi, PU ou vinílica), total mín. 250 µm; a e b na Tabela 10-4",
+      "min": 250,
+      "unidade": "µm",
+      "norma": "DNV-RP-B401",
+      "item": "6.4.6, Tabela 10-4",
+      "pagina": 17
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Categoria III de revestimento",
+      "valor": "duas ou mais demãos de tinta marítima, total mín. 350 µm; a e b na Tabela 10-4",
+      "min": 350,
+      "unidade": "µm",
+      "norma": "DNV-RP-B401",
+      "item": "6.4.6, Tabela 10-4",
+      "pagina": 17,
+      "nota": "NORSOK M-501 sistemas 3B e 7 atendem à categoria III (6.4.7)."
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Preparo de superfície pressuposto nas categorias",
+      "valor": "jateamento mín. Sa 2½ (ISO 8501); revestimento sem jateamento (usinado, esmerilhado, escovado, laminado): fcm = fcf = 1",
+      "norma": "DNV-RP-B401",
+      "item": "6.4.6",
+      "pagina": 17
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Eficiência × fator de falha do revestimento",
+      "valor": "E = 1 − F (Petrobras segue a DNV para o fator de falha)",
+      "norma": "PETROBRAS-N-2838",
+      "item": "5.2.1, eq. (2)",
+      "pagina": 10
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Casco de navio de transporte — fator de falha",
+      "valor": "médio 0,2 e final 0,3 para o período entre docagens",
+      "min": 0.2,
+      "max": 0.3,
+      "norma": "PETROBRAS-N-2838",
+      "item": "5.2.2",
+      "pagina": 11
+    },
+    {
+      "grupo": "Revestimento e fator de quebra (coating breakdown)",
+      "parametro": "Revestimento metálico e primer rico em zinco",
+      "valor": "metalização de Zn/Al é compatível mas não reduz a demanda; primer rico em zinco é considerado inadequado com PC (descolamento ou baixa resistividade)",
+      "norma": "DNV-RP-B401",
+      "item": "5.8.5",
+      "pagina": 13
+    },
+    {
+      "grupo": "Compatibilidade: materiais (HISC) e revestimentos (descolamento catódico)",
+      "parametro": "Aços estruturais ferríticos/ferrítico-perlíticos",
+      "valor": "compatíveis com PC marítima até SMYS de pelo menos 500 MPa; soldagem qualificada com 350 HV como limite superior absoluto",
+      "max": 350,
+      "unidade": "HV",
+      "norma": "DNV-RP-B401",
+      "item": "5.5.6",
+      "pagina": 11,
+      "nota": "Com dureza qualificada entre 300 e 350 HV: evitar escoamento local e usar revestimento confiável como barreira ao hidrogênio."
+    },
+    {
+      "grupo": "Compatibilidade: materiais (HISC) e revestimentos (descolamento catódico)",
+      "parametro": "Aço inox austenítico endurecido por precipitação",
+      "valor": "até 300 HV razoavelmente seguro; acima de 350 HV evitar em componentes com PC",
+      "max": 350,
+      "unidade": "HV",
+      "norma": "DNV-RP-B401",
+      "item": "5.5.5",
+      "pagina": 11
+    },
+    {
+      "grupo": "Compatibilidade: materiais (HISC) e revestimentos (descolamento catódico)",
+      "parametro": "Parafusos de aço martensítico (B7, L7)",
+      "valor": "compatíveis com PC se tratados para SMYS até 720 MPa; em aplicação crítica, ensaio por lote para confirmar dureza máx. 350 HV",
+      "max": 350,
+      "unidade": "HV",
+      "norma": "DNV-RP-B401",
+      "item": "5.5.7",
+      "pagina": 12
+    },
+    {
+      "grupo": "Compatibilidade: materiais (HISC) e revestimentos (descolamento catódico)",
+      "parametro": "Aço inox duplex",
+      "valor": "potencialmente suscetível a HISC qualquer que seja o SMYS; ferrita máx. tipicamente 60–70 % no metal de solda e ZTA interna",
+      "min": 60,
+      "max": 70,
+      "unidade": "%",
+      "norma": "DNV-RP-B401",
+      "item": "5.5.8",
+      "pagina": 12
+    },
+    {
+      "grupo": "Compatibilidade: materiais (HISC) e revestimentos (descolamento catódico)",
+      "parametro": "Descolamento catódico — tinta epóxi tolerante a superfície molhada",
+      "valor": "≤ 10 mm em 30 dias (ASTM G8)",
+      "max": 10,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2680",
+      "item": "Tabela 2",
+      "pagina": 6
+    },
+    {
+      "grupo": "Compatibilidade: materiais (HISC) e revestimentos (descolamento catódico)",
+      "parametro": "Descolamento catódico — condição do ensaio (Petrobras)",
+      "valor": "ASTM G8 método B; potencial −1,45 V a −1,55 V vs. Cu/CuSO₄ (corrente impressa ou anodo de Mg); eletrólito a 21–25 °C com 1 % NaCl + 1 % Na₂SO₄ + 1 % Na₂CO₃; furo central de 6,35 mm",
+      "min": -1550,
+      "max": -1450,
+      "unidade": "mV",
+      "norma": "PETROBRAS-N-2680",
+      "item": "5.2.2.8.5",
+      "pagina": 8
+    },
+    {
+      "grupo": "Compatibilidade: materiais (HISC) e revestimentos (descolamento catódico)",
+      "parametro": "Descolamento catódico — reparo de revestimento de duto (epóxi líquido)",
+      "valor": "máx. 10 mm (ASTM G8)",
+      "max": 10,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2238",
+      "item": "Tabela 1",
+      "pagina": 9
+    },
+    {
+      "grupo": "Compatibilidade: materiais (HISC) e revestimentos (descolamento catódico)",
+      "parametro": "Descolamento catódico — estaca com FBE",
+      "valor": "furo de 3 mm; NaCl 3 %; 65 ± 2 °C; 24 h; raio médio de descolamento de 3 painéis ≤ 6 mm a partir da borda do furo",
+      "max": 6,
+      "unidade": "mm",
+      "norma": "ASTM-A972",
+      "item": "A1.3.6",
+      "pagina": 3
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Alumínio em água do mar — valores de projeto (DNV)",
+      "valor": "capacidade 2 000 Ah/kg; potencial de circuito fechado −1,05 V (Ag/AgCl)",
+      "min": 2000,
+      "max": 2000,
+      "unidade": "Ah/kg",
+      "norma": "DNV-RP-B401",
+      "item": "6.5.2, 6.5.3, Tabela 10-6",
+      "pagina": 31,
+      "nota": "Válido para água do mar até 30 °C de média anual. A DNV recomenda não trocar esses valores pelos do fabricante (ensaios curtos dão ≥ 2 500 Ah/kg, não conservador)."
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Alumínio em sedimento — valores de projeto (DNV)",
+      "valor": "1 500 Ah/kg; −0,95 V",
+      "min": 1500,
+      "max": 1500,
+      "unidade": "Ah/kg",
+      "norma": "DNV-RP-B401",
+      "item": "Tabela 10-6",
+      "pagina": 31
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Zinco em água do mar — valores de projeto (DNV)",
+      "valor": "780 Ah/kg; −1,00 V",
+      "min": 780,
+      "max": 780,
+      "unidade": "Ah/kg",
+      "norma": "DNV-RP-B401",
+      "item": "Tabela 10-6",
+      "pagina": 31
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Zinco em sedimento — valores de projeto (DNV)",
+      "valor": "700 Ah/kg; −0,95 V",
+      "min": 700,
+      "max": 700,
+      "unidade": "Ah/kg",
+      "norma": "DNV-RP-B401",
+      "item": "Tabela 10-6",
+      "pagina": 31
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Alumínio imerso — por temperatura (Petrobras)",
+      "valor": "≤ 30 °C: −1 050 mV / 2 000 Ah/kg; 60 °C: −1 050 mV / 1 500 Ah/kg; 80 °C: −1 000 mV / 900 Ah/kg (Ag/AgCl)",
+      "min": 900,
+      "max": 2000,
+      "unidade": "Ah/kg",
+      "norma": "PETROBRAS-N-2838",
+      "item": "5.1.1, Tabela 1",
+      "pagina": 10,
+      "nota": "Interpolar a capacidade entre as temperaturas (Nota 1)."
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Alumínio enterrado no solo marinho — por temperatura (Petrobras)",
+      "valor": "≤ 30 °C: −1 000 mV / 1 500 Ah/kg; 60 °C: −1 000 mV / 800 Ah/kg; 80 °C: −1 000 mV / 400 Ah/kg",
+      "min": 400,
+      "max": 1500,
+      "unidade": "Ah/kg",
+      "norma": "PETROBRAS-N-2838",
+      "item": "5.1.1, Tabela 1",
+      "pagina": 10
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Zinco — por temperatura (Petrobras)",
+      "valor": "imerso (≤ 50 °C): −1 030 mV / 780 Ah/kg; enterrado ≤ 30 °C: −980 mV / 750 Ah/kg; enterrado > 30 a 50 °C: −980 mV / 580 Ah/kg",
+      "min": 580,
+      "max": 780,
+      "unidade": "Ah/kg",
+      "norma": "PETROBRAS-N-2838",
+      "item": "5.1.1, Tabela 1",
+      "pagina": 10,
+      "nota": "No texto extraído da tabela, a linha > 30 a 50 °C do zinco tem um só par de valores; confirmar na norma se vale para imerso, enterrado ou ambos."
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Temperatura máxima na superfície do anodo",
+      "valor": "alumínio ≤ 80 °C; zinco ≤ 50 °C",
+      "max": 80,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-2838",
+      "item": "Tabela 1, Notas 2 e 3",
+      "pagina": 10
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Zinco em tanques aquecidos",
+      "valor": "zinco tradicional não acima de 50 °C; entre 50 e 80 °C usar alumínio ou zinco especial para alta temperatura de fornecedor qualificado",
+      "min": 50,
+      "max": 80,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.10.3",
+      "pagina": 9
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Alumínio em tanque com atmosfera explosiva",
+      "valor": "proibido se altura de instalação (m, do fundo ao centro do anodo) × peso bruto (kgf) > 28 kgf·m",
+      "max": 28,
+      "unidade": "kgf·m",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.10.4",
+      "pagina": 9
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Composição Al-Zn-In (DNV)",
+      "valor": "Zn 2,5–5,75 %; In 0,015–0,040 %; Cd ≤ 0,002 %; Si ≤ 0,12 %; Fe ≤ 0,09 %; Cu ≤ 0,003 %; Al restante",
+      "norma": "DNV-RP-B401",
+      "item": "6.5.1, Tabela 10-5",
+      "pagina": 30
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Composição de anodo de zinco (DNV)",
+      "valor": "Al 0,10–0,50 %; Cd ≤ 0,07 %; Fe ≤ 0,005 %; Cu ≤ 0,005 %; Pb ≤ 0,006 %; Zn restante",
+      "norma": "DNV-RP-B401",
+      "item": "6.5.1, Tabela 10-5",
+      "pagina": 30
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Aceitação no controle de qualidade (ensaio do Anexo B)",
+      "valor": "Al: ≥ 2 500 Ah/kg e ≤ −1,05 V; Zn: ≥ 780 Ah/kg e ≤ −1,00 V, ao fim do 4º período de ensaio",
+      "norma": "DNV-RP-B401",
+      "item": "8.6.7",
+      "pagina": 27,
+      "nota": "Ensaio de controle de lotes; não serve para valor de projeto (11.1.1). Petrobras exige sempre o ensaio curto do Apêndice B da DNV para controle de qualidade (N-2838 7.2)."
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Massa específica para cálculo (duto submarino)",
+      "valor": "zinco 7,13 g/cm³; alumínio 2,66 g/cm³",
+      "norma": "PETROBRAS-N-1935",
+      "item": "5.5",
+      "pagina": 5
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Capacidade de corrente do anodo de duto submarino",
+      "valor": "a recomendada pela ISO 15589-2, em função da temperatura na superfície do anodo",
+      "norma": "PETROBRAS-N-1935",
+      "item": "5.3 (1ª emenda)",
+      "pagina": 5,
+      "nota": "A versão superada de 5.3 anexada no fim da norma mandava multiplicar a capacidade da ISO 15589-2 por 0,8 (DNV-RP-F103); não usar."
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Especificação dos anodos no Brasil (Petrobras)",
+      "valor": "Al: ABNT NBR 10387; Zn: ABNT NBR 9358; comprados fora do Brasil: DNVGL-RP-B401",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.3.2, 4.3.3",
+      "pagina": 6,
+      "nota": "Magnésio (duto terrestre): ABNT NBR 16460, conforme N-2298 7.2."
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Eletrodo de referência permanente (offshore)",
+      "valor": "de zinco, conforme ABNT NBR 9358 ou DNVGL-RP-B401",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.4",
+      "pagina": 7
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Material consumido por A·ano (duto enterrado)",
+      "valor": "zinco 30,8 lb; magnésio 20,6 lb; alumínio (água do mar) 8,5 lb de anodo por ampère-ano",
+      "norma": "SSPC-GPP-16.2",
+      "item": "VI.A, Tabela 1",
+      "pagina": 6,
+      "nota": "Já considera eficiência típica e troca do anodo com 85 % consumido. Texto de OCR de cópia escaneada."
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Tensão de acionamento vs. estrutura a −0,90 V (Cu/CuSO₄)",
+      "valor": "alumínio ≈ 0,15 V (água do mar); zinco ≈ 0,20 V; magnésio 0,65 a 0,90 V (conforme a liga)",
+      "norma": "SSPC-GPP-16.2",
+      "item": "VIII.A.1",
+      "pagina": 8,
+      "nota": "Texto de OCR."
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Ponto de troca do anodo galvânico",
+      "valor": "quando cerca de 85 % do material foi consumido",
+      "max": 85,
+      "unidade": "%",
+      "norma": "SSPC-GPP-16.2",
+      "item": "VIII.A.3",
+      "pagina": 8
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Enchimento (backfill) de anodo de magnésio",
+      "valor": "75 % gesso hidratado em pó + 20 % bentonita sódica ou cálcica não ativada + 5 % sulfato de sódio; seco, vibrado, em saco de aniagem",
+      "norma": "PETROBRAS-N-2298",
+      "item": "7.3 a)",
+      "pagina": 14
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Enchimento de anodo de zinco",
+      "valor": "50 % gesso hidratado em pó + 50 % bentonita sódica ou cálcica não ativada",
+      "norma": "PETROBRAS-N-2298",
+      "item": "7.3 b)",
+      "pagina": 14
+    },
+    {
+      "grupo": "Anodos galvânicos — ligas, capacidade e potencial",
+      "parametro": "Anodo de zinco para casco (ASTM F1182) — embutimento da alma",
+      "valor": "1/4 in +1/8 / −1/16 in (6 +3 / −2 mm) da face do anodo",
+      "min": 4,
+      "max": 9,
+      "unidade": "mm",
+      "norma": "ASTM-F1182",
+      "item": "5.2.2",
+      "pagina": 5,
+      "cota": "esquemas/anodo-zinco-casco-trocador.svg#embutimento"
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Demanda de corrente",
+      "valor": "Ic = Ac · ic · fc (inicial, média e final, por unidade de PC)",
+      "norma": "DNV-RP-B401",
+      "item": "7.4.1, eq. (1)",
+      "pagina": 20,
+      "nota": "Áreas com precisão −5/+10 % bastam para superfícies principais (7.3.2)."
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Massa líquida total de anodo",
+      "valor": "Ma = Icm · tf · 8 760 / (u · ε)",
+      "norma": "DNV-RP-B401",
+      "item": "7.7.1, eq. (2)",
+      "pagina": 21
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Corrente de um anodo (lei de Ohm)",
+      "valor": "Ia = (Ec° − Ea°) / Ra, com Ec° = −0,80 V (potencial de proteção de projeto)",
+      "norma": "DNV-RP-B401",
+      "item": "7.8.2, eq. (3)",
+      "pagina": 21
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Verificações do número N de anodos",
+      "valor": "N · Ca ≥ Icm · tf · 8 760; N · Iai ≥ Ici; N · Iaf ≥ Icf, com Ca = ma · ε · u",
+      "norma": "DNV-RP-B401",
+      "item": "7.8.3, 7.8.4, eq. (4)–(7)",
+      "pagina": 22,
+      "nota": "Petrobras: cada anodo com as dimensões iniciais deve injetar ao menos a corrente inicial ÷ N e, com as dimensões reduzidas, a corrente final ÷ N (N-2838 6.3.2, 6.3.3)."
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Anodos de tamanhos diferentes na mesma unidade",
+      "valor": "a relação corrente/massa de um anodo não deve superar a de outro em mais de 50 %; massa líquida/vida de projeto ≥ 0,5 kg/ano (Al) e ≥ 1,0 kg/ano (Zn)",
+      "norma": "DNV-RP-B401",
+      "item": "7.8.6",
+      "pagina": 22
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Fator de utilização (u)",
+      "valor": "stand-off longo (L ≥ 4r) 0,90; stand-off curto (L < 4r) 0,85; flush longo (L ≥ 4 × largura e ≥ 4 × espessura) 0,85; flush curto, bracelete e outros 0,80",
+      "min": 0.8,
+      "max": 0.9,
+      "norma": "DNV-RP-B401",
+      "item": "6.8.2, Tabela 10-8",
+      "pagina": 31,
+      "cota": "esquemas/protecao-catodica-anodo-jaqueta.svg#comprimento"
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Resistência — anodo stand-off longo (L ≥ 4r)",
+      "valor": "Ra = ρ / (2π L) · [ln(4L/r) − 1]",
+      "norma": "DNV-RP-B401",
+      "item": "Tabela 10-7",
+      "pagina": 31,
+      "nota": "Anodo não cilíndrico: r = c / 2π (c = perímetro da seção). Fórmulas lidas de equações gráficas na página.",
+      "cota": "esquemas/protecao-catodica-anodo-jaqueta.svg#raio"
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Resistência — flush longo / flush curto e bracelete",
+      "valor": "flush longo: Ra = ρ / (2S), S = média de comprimento e largura; flush curto, bracelete e outros: Ra = 0,315 ρ / √A (A = área exposta)",
+      "norma": "DNV-RP-B401",
+      "item": "Tabela 10-7",
+      "pagina": 31,
+      "nota": "Fórmulas lidas de equações gráficas na página."
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Dimensões finais do anodo consumido",
+      "valor": "massa final maf = mai · (1 − u); stand-off: comprimento reduzido em 10 % e seção cilíndrica; flush longo: semicilindro; flush curto/bracelete: área exposta final = área inicial voltada para a estrutura",
+      "max": 10,
+      "unidade": "%",
+      "norma": "DNV-RP-B401",
+      "item": "7.9.3 a 7.9.6",
+      "pagina": 22
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Anodo bracelete de duto — diâmetro interno",
+      "valor": "Ø externo do tubo + 2 × espessura do revestimento anticorrosivo + tolerâncias superiores do tubo e do revestimento",
+      "norma": "PETROBRAS-N-1935",
+      "item": "5.4",
+      "pagina": 5,
+      "cota": "esquemas/duto-anodo-bracelete.svg#anodo-di"
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Anodo bracelete — dimensões finais",
+      "valor": "comprimento final = inicial; espessura final reduzida pelo fator de utilização; área externa final com esses valores",
+      "norma": "PETROBRAS-N-1935",
+      "item": "5.6, 5.7",
+      "pagina": 6,
+      "cota": "esquemas/duto-anodo-bracelete.svg#anodo-espessura"
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Resistividade da água do mar e do sedimento (região temperada, 7–12 °C)",
+      "valor": "0,30 Ω·m (água) e 1,3 Ω·m (sedimento), independentes da profundidade",
+      "min": 0.3,
+      "max": 1.3,
+      "unidade": "Ω·m",
+      "norma": "DNV-RP-B401",
+      "item": "6.7.4",
+      "pagina": 18,
+      "nota": "Sedimento: 2 (argila mole) a 5 (areia) vezes a resistividade da água; sem dados locais, usar 5 para anodos enterrados (6.7.3)."
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Dreno de corrente — lama/saia/estaca enterradas",
+      "valor": "0,020 A/m² na área externa exposta ao sedimento; estaca de ponta aberta: incluir a face interna do topo numa extensão de 5 × diâmetro (como exposta à água)",
+      "norma": "DNV-RP-B401",
+      "item": "6.9.2",
+      "pagina": 19,
+      "cota": "esquemas/protecao-catodica-anodo-jaqueta.svg#estaca-5d"
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Dreno de corrente — poços, amarras e dutos flexíveis",
+      "valor": "5 A por revestimento de poço; 30 m de amarra (ponto de amarração no convés); 0,0005 A/m² na armadura de duto flexível",
+      "norma": "DNV-RP-B401",
+      "item": "6.9.3, 6.9.4",
+      "pagina": 19,
+      "nota": "Petrobras também considera 30 m de amarra ou cabo de aço não isolado no cálculo de embarcações e boias (N-2838 4.6.2, 4.7)."
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Área protegida por anodo em jaqueta",
+      "valor": "30 m² a 60 m² por anodo, proporcional às correntes das partes submersas e enterradas",
+      "min": 30,
+      "max": 60,
+      "unidade": "m²",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.8.2",
+      "pagina": 8
+    },
+    {
+      "grupo": "Dimensionamento (massa, número e resistência dos anodos)",
+      "parametro": "Vida útil de projeto do SPC galvânico",
+      "valor": "vida da instalação (ou entre docagens, conforme o caso); caixa de mar com acesso para repor anodos: até 5 anos; equipamento submarino: incluir o tempo entre instalação e início da operação",
+      "max": 5,
+      "unidade": "anos",
+      "norma": "PETROBRAS-N-2838",
+      "item": "5.3.2, Tabela 2",
+      "pagina": 11,
+      "nota": "DNV: considerar também o período em que o sistema fica ativo antes da operação (6.2.1)."
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Afastamento do anodo stand-off à estrutura",
+      "valor": "mín. 300 mm para usar a fórmula de resistência; de 150 mm a 300 mm, multiplicar a resistência por 1,3",
+      "min": 300,
+      "unidade": "mm",
+      "norma": "DNV-RP-B401",
+      "item": "7.10.3; Tabela 10-7, nota 1",
+      "pagina": 23,
+      "cota": "esquemas/protecao-catodica-anodo-jaqueta.svg#afastamento"
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Solda do suporte do anodo × soldas estruturais e nós",
+      "valor": "≥ 150 mm das soldas estruturais; em jaqueta, nenhum anodo a menos de 600 mm dos nós; nada soldado em componente com pressão ou área de alta fadiga",
+      "min": 150,
+      "unidade": "mm",
+      "norma": "DNV-RP-B401",
+      "item": "7.11.4; 9.5.3",
+      "pagina": 23,
+      "cota": "esquemas/protecao-catodica-anodo-jaqueta.svg#solda-estrutural"
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Distância do anodo ao nó da jaqueta",
+      "valor": "mín. 600 mm",
+      "min": 600,
+      "unidade": "mm",
+      "norma": "DNV-RP-B401",
+      "item": "7.11.4; 9.5.3",
+      "pagina": 23,
+      "cota": "esquemas/protecao-catodica-anodo-jaqueta.svg#no"
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Espaçamento entre anodos (interação)",
+      "valor": "efeito de blindagem e interferência desprezível a partir de cerca de 0,5 m (exceto anodos muito grandes)",
+      "min": 500,
+      "unidade": "mm",
+      "norma": "DNV-RP-B401",
+      "item": "7.11.3, guidance note",
+      "pagina": 23,
+      "nota": "Se houver interação, considerar dois anodos vizinhos como um anodo longo ou largo.",
+      "cota": "esquemas/protecao-catodica-anodo-jaqueta.svg#espacamento"
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Tolerância de posição na montagem (stand-off)",
+      "valor": "deslocamento lateral até um comprimento de anodo e circunferencial até 30°",
+      "norma": "DNV-RP-B401",
+      "item": "9.5.2",
+      "pagina": 29,
+      "cota": "esquemas/protecao-catodica-anodo-jaqueta.svg#deslocamento"
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Face do anodo flush voltada para a estrutura",
+      "valor": "pintura marítima mín. 100 µm DFT",
+      "min": 100,
+      "unidade": "µm",
+      "norma": "DNV-RP-B401",
+      "item": "7.10.5",
+      "pagina": 23
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Cabo de continuidade elétrica",
+      "valor": "seção mín. 16 mm² (cobre encordoado), por brasagem, solda por fricção/explosão ou conexão mecânica com arruela serrilhada",
+      "min": 16,
+      "unidade": "mm²",
+      "norma": "DNV-RP-B401",
+      "item": "7.12.2",
+      "pagina": 23
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Resistência da ligação anodo–estrutura",
+      "valor": "nunca > 0,1 Ω; recomenda-se R × corrente ≤ 10 % da tensão de acionamento de projeto",
+      "max": 0.1,
+      "unidade": "Ω",
+      "norma": "DNV-RP-B401",
+      "item": "7.12.3",
+      "pagina": 24,
+      "nota": "Petrobras: continuidade < 0,1 Ω medida ao fim da instalação, sem a resistência dos cabos do multímetro (N-2838 8.2.3)."
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Fixação de anodos galvânicos (Petrobras offshore)",
+      "valor": "solda, ou parafusos e porcas de inox AISI 316 em suportes soldados; com parafusos, arruelas serrilhadas",
+      "norma": "PETROBRAS-N-2838",
+      "item": "8.2.1",
+      "pagina": 13
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Profundidade de anodos e eletrodos no casco",
+      "valor": "pelo menos 1 m abaixo do calado mínimo",
+      "min": 1000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.6.3",
+      "pagina": 7,
+      "cota": "esquemas/protecao-catodica-casco-flutuante.svg#profundidade-anodo"
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Distância dos anodos a acessórios do casco",
+      "valor": "mín. 3 m de caixas de mar, embornais, sensores etc.",
+      "min": 3000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.6.3 b)",
+      "pagina": 7,
+      "cota": "esquemas/protecao-catodica-casco-flutuante.svg#anodo-acessorio"
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Anodos na popa de navios de transporte",
+      "valor": "20 % a 30 % do total (hélice e leme)",
+      "min": 20,
+      "max": 30,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.6.4",
+      "pagina": 7,
+      "nota": "Prática recomendada."
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Duto submarino — espaçamento entre anodos",
+      "valor": "nunca superior a 300 m; risers e furo direcional sem esse espaçamento: verificar atenuação (ISO 15589-2) e simulação quando pedida",
+      "max": 300000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1935",
+      "item": "8.1, 8.2",
+      "pagina": 7,
+      "cota": "esquemas/duto-anodo-bracelete.svg#anodo-espacamento"
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Duto submarino — anodos adicionais e posição",
+      "valor": "1 anodo adicional junto de cada tubo extremo com ligação flangeada; anodos de preferência no ponto médio do tubo",
+      "norma": "PETROBRAS-N-1935",
+      "item": "8.3, 9.10",
+      "pagina": 7
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Duto submarino — preenchimento entre anodo e concreto",
+      "valor": "poliuretano com densidade ≥ 900 kg/m³ ou concreto sem armadura; poliuretano entre as metades do anodo",
+      "min": 900,
+      "unidade": "kg/m³",
+      "norma": "PETROBRAS-N-1935",
+      "item": "9.7",
+      "pagina": 7
+    },
+    {
+      "grupo": "Instalação de anodos galvânicos (distâncias, fixação, continuidade)",
+      "parametro": "Trincas em anodos (fabricação)",
+      "valor": "zinco: nenhuma trinca visível a olho nu; nenhuma trinca até a alma; na região apoiada pela alma, trinca > 2 mm de largura só se o comprimento ≤ 100 mm",
+      "norma": "DNV-RP-B401",
+      "item": "8.6.3",
+      "pagina": 27
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Anodos de corrente impressa offshore",
+      "valor": "de preferência titânio com óxidos mistos de metais nobres (MMO), ABNT NBR 16294; Ti/Nb/Ta platinizados ou outros só com aprovação",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.3.1",
+      "pagina": 6
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Embarcação que exige dois sistemas de corrente impressa",
+      "valor": "comprimento total superior a 150 m: pelo menos 2 sistemas (retificador + anodos + eletrodos), ≥ 2 eletrodos ligados ao retificador para controle automático; retificador abrigado, em área não classificada",
+      "min": 150000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.6.1",
+      "pagina": 7,
+      "cota": "esquemas/protecao-catodica-casco-flutuante.svg#comprimento-total"
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Distância eletrodo de referência – anodo inerte",
+      "valor": "mín. 9 m",
+      "min": 9000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2838",
+      "item": "4.6.3 d)",
+      "pagina": 7,
+      "cota": "esquemas/protecao-catodica-casco-flutuante.svg#eletrodo-anodo"
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Blindagem dielétrica em volta do anodo inerte",
+      "valor": "revestimento isolante numa extensão mín. de 2 m ao redor do anodo (espessura do fabricante); estrutura ou acessório nesse raio também revestido",
+      "min": 2000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2838",
+      "item": "8.3.1",
+      "pagina": 14,
+      "cota": "esquemas/protecao-catodica-casco-flutuante.svg#blindagem-raio"
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Passagem de cabos de anodo e eletrodo no casco",
+      "valor": "por cofferdam; cabo externo ao casco só em revitalização aprovada; cabo de anodo suspenso não pode sustentar o anodo",
+      "norma": "PETROBRAS-N-2838",
+      "item": "8.3.2, 8.3.3, 4.3.5",
+      "pagina": 14
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Afastamento do leito de anodos ao duto (terrestre)",
+      "valor": "recomenda-se o 1º anodo a 60 m do duto",
+      "min": 60000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2298",
+      "item": "6.3.1.1",
+      "pagina": 13,
+      "nota": "Prática recomendada.",
+      "cota": "esquemas/protecao-catodica-duto-terrestre.svg#afastamento-anodo"
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Enchimento condutor de coque (leito de anodos)",
+      "valor": "resistividade máx. 50 Ω·cm com compactação mín. 1 000 kg/m³; carbono mín. 75 % (coque metalúrgico) ou 90 % (coque calcinado de petróleo); umidade máx. 5 %; 100 % passando na peneira de 1/2\"",
+      "max": 50,
+      "unidade": "Ω·cm",
+      "norma": "PETROBRAS-N-2298",
+      "item": "6.3.3.1",
+      "pagina": 13,
+      "cota": "esquemas/protecao-catodica-duto-terrestre.svg#granulometria-coque"
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Anodos de leito terrestre",
+      "valor": "ferro-silício-cromo: ABNT NBR 9240; grafite: NBR 9241; titânio: tubular, conexão interna, NBR 16294; caixa de passagem junto a cada anodo (recomendado)",
+      "norma": "PETROBRAS-N-2298",
+      "item": "6.3.2, 6.3.3.2–6.3.3.4",
+      "pagina": 13
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Consumo de anodos inertes",
+      "valor": "grafite, ferro-silício e magnetita: de fração de libra a cerca de 2 lb por A·ano; aço (sucata): cerca de 20 lb por A·ano",
+      "norma": "SSPC-GPP-16.2",
+      "item": "VI.B",
+      "pagina": 7,
+      "nota": "Texto de OCR de cópia escaneada."
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Retificador — circuito e ambiente",
+      "valor": "retificação em ponte de onda completa para plena carga em regime contínuo; 0 °C a 50 °C; umidade relativa máx. 95 % sem condensação; preferencialmente abrigado e em área não classificada",
+      "min": 0,
+      "max": 50,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-2608",
+      "item": "3.2, 4.1–4.3",
+      "pagina": 3
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Retificador — grau de proteção do gabinete",
+      "valor": "mín. IP-23 abrigado; IP-43 ao tempo (ABNT NBR IEC 60529); gabinete de aço-carbono, inox ou alumínio pintado, cinza claro N 6.5",
+      "norma": "PETROBRAS-N-2608",
+      "item": "5.4.1–5.4.3",
+      "pagina": 4,
+      "cota": "esquemas/retificador-protecao-catodica.svg#grau-protecao"
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Retificador — rendimento mínimo",
+      "valor": "≥ 60 % monofásico; ≥ 80 % trifásico, com carga de 50 % a 100 % da nominal",
+      "min": 60,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-2608",
+      "item": "6.3",
+      "pagina": 5
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Retificador — transformador e proteções",
+      "valor": "transformador de entrada seco, classe de temperatura máx. B; disjuntor termomagnético, fusíveis NH, DPS (Uc 275 V; In ≥ 30 kA, 8/20 µs), circuito RC por componente da coluna retificadora",
+      "norma": "PETROBRAS-N-2608",
+      "item": "6.4, 6.8",
+      "pagina": 5
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Retificador — instrumentos",
+      "valor": "precisão 1,5 % do fundo de escala; indicação de tensão, corrente e horas; horímetro ≥ 5 dígitos inteiros; resistor shunt para aferição",
+      "max": 1.5,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-2608",
+      "item": "6.9, 6.9.2, 6.9.3",
+      "pagina": 6
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Retificador automático e marítimo",
+      "valor": "modos manual e automático com controle do potencial por valor de referência; limitador de tensão e corrente; marítimo com alarmes de sub/superproteção, sub/sobrecorrente e falha de alimentação, e registro",
+      "norma": "PETROBRAS-N-2608",
+      "item": "6.11, 6.14",
+      "pagina": 7
+    },
+    {
+      "grupo": "Corrente impressa (retificador, anodos inertes, leito de anodos)",
+      "parametro": "Retificador — dimensionamento (offshore)",
+      "valor": "corrente e tensão nominais compatíveis com os máximos admitidos pelo anodo (fabricante); cabos compatíveis com a corrente de cada anodo; recomenda-se retificadores idênticos na mesma instalação",
+      "norma": "PETROBRAS-N-2838",
+      "item": "6.2.3, 6.2.4, 4.5.2",
+      "pagina": 12
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Junta isolante — tipo",
+      "valor": "monobloco; junta em par de flanges só em linhas de surgência < 4 pol (vedação de PTFE com núcleo de inox recomendada); existentes não precisam ser trocadas",
+      "max": 4,
+      "unidade": "pol",
+      "norma": "PETROBRAS-N-2298",
+      "item": "4.1.1, Notas 1 e 2",
+      "pagina": 5
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Junta isolante — ensaios",
+      "valor": "elétricos do Anexo F da ABNT NBR ISO 15589-1 (monobloco Classe 1; flanges Classe 2); hidrostático ≥ 1,5 × pressão de projeto por ≥ 1 h, sem vazamento",
+      "min": 1.5,
+      "norma": "PETROBRAS-N-2298",
+      "item": "4.1.4",
+      "pagina": 6
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Proteção da junta isolante contra surtos",
+      "valor": "supressor centelhador (spark gap) ou diodo de avalanche (SAD), falha fechada, fixado por cabo rígido ≥ 16 mm² o mais curto possível; varistor de ZnO não deve ser usado",
+      "min": 16,
+      "unidade": "mm²",
+      "norma": "PETROBRAS-N-2298",
+      "item": "4.3.1, 4.3.3, 4.3.4",
+      "pagina": 7,
+      "nota": "Opcional onde a densidade de descargas for < 5 descargas/km²/ano."
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Aterramento de equipamentos de PC",
+      "valor": "recomenda-se resistência de aterramento ≤ 10 Ω; todas as partes metálicas expostas aterradas",
+      "max": 10,
+      "unidade": "Ω",
+      "norma": "PETROBRAS-N-2298",
+      "item": "4.2 a), c)",
+      "pagina": 6,
+      "nota": "Prática recomendada."
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Seção mínima de cabos de PC",
+      "valor": "retificador → duto e → leito: 16 mm²; duto → anodo galvânico: 6 mm²; drenagem → duto e → trilho: 16 mm²; medição de potencial e de corrente: 6 mm²; continuidade: 10 mm²; cupom: 4 mm²",
+      "min": 4,
+      "max": 16,
+      "unidade": "mm²",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.4.1",
+      "pagina": 10
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Cabos no leito de anodos e emendas",
+      "valor": "isolação de polietileno de alto peso molecular (HMWPE); evitar emenda (se inevitável, com mufla); solda exotérmica direto no duto não recomendada",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.4.2, 5.4.3, 5.5.1",
+      "pagina": 10
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Levantamento de resistividade do solo",
+      "valor": "na faixa do duto a cada 500 m, a 1,5 m de profundidade; a cada 10 medições e em cruzamentos/aproximações com LT ≥ 69 kV também a 3,0, 4,5 e 6,0 m (ABNT NBR 7117)",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.1.2",
+      "pagina": 9,
+      "cota": "esquemas/protecao-catodica-duto-terrestre.svg#espacamento-resistividade"
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Profundidade básica da medição de resistividade",
+      "valor": "1,5 m",
+      "min": 1500,
+      "max": 1500,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.1.2 a)",
+      "pagina": 9,
+      "cota": "esquemas/protecao-catodica-duto-terrestre.svg#profundidade-basica"
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Aproximação de linha de transmissão",
+      "valor": "simular a interferência c.a. em curto-circuito em toda aproximação < 200 m com LT ≥ 69 kV",
+      "max": 200000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2298",
+      "item": "5.1.4",
+      "pagina": 9,
+      "cota": "esquemas/protecao-catodica-duto-terrestre.svg#aproximacao-lt"
+    },
+    {
+      "grupo": "Duto terrestre: isolamento elétrico, cabos e pontos de teste",
+      "parametro": "Pontos de teste",
+      "valor": "um cabo de cada duto da faixa (e do tubo-camisa, sem ligá-lo à PC); folga para ao menos mais um duto; cupons de PC em todos os pontos (recomendado), ligados por conector, nunca soldados; fora de área classificada nas juntas isolantes",
+      "norma": "PETROBRAS-N-2298",
+      "item": "8.1–8.4",
+      "pagina": 14
+    },
+    {
+      "grupo": "Interferência e drenagem elétrica",
+      "parametro": "Função da drenagem elétrica simples",
+      "valor": "devolver as correntes de interferência de tração eletrificada, com passagem unidirecional por diodo do duto para os trilhos",
+      "norma": "PETROBRAS-N-1493",
+      "item": "1.1",
+      "pagina": 3,
+      "nota": "Ligação com estrutura de terceiros sempre formalizada e aprovada antes (3.2)."
+    },
+    {
+      "grupo": "Interferência e drenagem elétrica",
+      "parametro": "Drenagem — ambiente e gabinete",
+      "valor": "0 °C a 50 °C; UR máx. 95 % sem condensação; IP-23 abrigado / IP-43 ao tempo; preferencialmente abrigada e em área não classificada",
+      "norma": "PETROBRAS-N-1493",
+      "item": "4.1–4.3, 5.4.1",
+      "pagina": 4
+    },
+    {
+      "grupo": "Interferência e drenagem elétrica",
+      "parametro": "Drenagem — proteções e instrumentos",
+      "valor": "fusível NH; DPS (ZnO ou centelhador a gás) com Uc 275 V e In ≥ 30 kA (8/20 µs); circuito RC do diodo; medidores de corrente e tensão tubo-trilho com precisão 1,5 % e shunt",
+      "norma": "PETROBRAS-N-1493",
+      "item": "6.2, 6.3",
+      "pagina": 5
+    },
+    {
+      "grupo": "Interferência e drenagem elétrica",
+      "parametro": "Drenagem com leito de anodos em paralelo",
+      "valor": "recomendável instalar leito de anodos em paralelo com a ligação direta ao trilho (mais confiabilidade)",
+      "norma": "PETROBRAS-N-1493",
+      "item": "6.6",
+      "pagina": 6,
+      "nota": "Prática recomendada."
+    },
+    {
+      "grupo": "Interferência e drenagem elétrica",
+      "parametro": "Desacoplador c.c. (interferência c.a.)",
+      "valor": "60 Hz; tensão de bloqueio −3/+1 V; 45 A RMS em regime; falta máx. (30 ciclos) 3,7 kA; impulso máx. (8/20 µs) 100 kA; recomendado em todos os afloramentos",
+      "norma": "PETROBRAS-N-2298",
+      "item": "4.6.1, 4.6.2",
+      "pagina": 8
+    },
+    {
+      "grupo": "Interferência e drenagem elétrica",
+      "parametro": "Corrente de fuga (stray current) — correções",
+      "valor": "ligação por cabo entre as estruturas, anodos galvânicos nos pontos de descarga ou revestir/melhorar o revestimento; em tração c.c., cabo de drenagem com bloqueio de corrente reversa ou retificador automático",
+      "norma": "SSPC-GPP-16.2",
+      "item": "X.D",
+      "pagina": 12,
+      "nota": "Fontes variáveis (ferrovia, mineração, solda) se identificam por registros de 24 h ou mais (X.B). Texto de OCR."
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Espera de polarização antes das medições (galvânico offshore)",
+      "valor": "≥ 14 dias após o início do funcionamento dos anodos; medir em toda a estrutura submersa (mergulho raso / ROV)",
+      "min": 14,
+      "unidade": "dias",
+      "norma": "PETROBRAS-N-2838",
+      "item": "9.2.2",
+      "pagina": 14
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Posição do eletrodo portátil no casco",
+      "valor": "aproximadamente na metade do calado, o mais perto possível da estrutura, afastamento máx. 5 m; pontos mapeados para inspeções futuras",
+      "max": 5000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2838",
+      "item": "9.3.3, Notas 1 e 2",
+      "pagina": 15
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Ensaios do SPC por corrente impressa no estaleiro (a seco)",
+      "valor": "polaridade (positivo nos anodos, negativo na estrutura), continuidade dos cabos, isolamento de anodos e eletrodos em relação ao casco, estanqueidade do cofferdam, aterramento de leme e eixo",
+      "norma": "PETROBRAS-N-2838",
+      "item": "9.4.2",
+      "pagina": 15
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Monitoração na polarização (corrente impressa, no mar)",
+      "valor": "parâmetros de 9.5.2 por no mínimo 10 dias",
+      "min": 10,
+      "unidade": "dias",
+      "norma": "PETROBRAS-N-2838",
+      "item": "9.5.3",
+      "pagina": 16
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Registros de operação (corrente impressa offshore)",
+      "valor": "a cada no máx. 15 dias: corrente e tensão do retificador, potencial nos eletrodos fixos e corrente de cada anodo",
+      "max": 15,
+      "unidade": "dias",
+      "norma": "PETROBRAS-N-2838",
+      "item": "10.3.2",
+      "pagina": 17
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Calibração dos eletrodos fixos",
+      "valor": "intervalos ≤ 1 ano, comparando com eletrodo portátil recém-calibrado posto o mais perto possível",
+      "max": 1,
+      "unidade": "ano",
+      "norma": "PETROBRAS-N-2838",
+      "item": "10.3.3",
+      "pagina": 17
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Levantamento detalhado de potencial (corrente impressa offshore)",
+      "valor": "a cada três meses ou após reparos, priorizando amassamentos, corrosão, falhas de revestimento, soldas e vizinhança dos anodos e eletrodos",
+      "max": 3,
+      "unidade": "meses",
+      "norma": "PETROBRAS-N-2838",
+      "item": "10.3.4",
+      "pagina": 17
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Docagem",
+      "valor": "trocar anodos galvânicos muito gastos ou que não durem outro período; resistência dielétrica anodo/eletrodo–casco > 1 MΩ",
+      "min": 1,
+      "unidade": "MΩ",
+      "norma": "PETROBRAS-N-2838",
+      "item": "10.4.1, 10.4.2",
+      "pagina": 17
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Periodicidade de rotina (duto terrestre)",
+      "valor": "eletrodo de referência permanente: comparação com eletrodo rastreável a cada 1 a 3 anos; pontos de teste críticos: potencial OFF anual",
+      "norma": "PETROBRAS-N-2298",
+      "item": "10.1.1, Tabela 1",
+      "pagina": 18,
+      "nota": "Altera a Tabela 9 da ABNT NBR ISO 15589-1; sistemas instáveis: OFF nos cupons (ou ON com o critério de 3.1.1)."
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Inspeção específica após pig instrumentado",
+      "valor": "quando houver corrosão externa ativa ou perda de espessura > 50 % não inspecionada: até 3 anos após o pig; extensão mín. 2 km (1 km a montante e 1 km a jusante)",
+      "min": 2000000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2298",
+      "item": "10.1.4, Notas 1 e 2",
+      "pagina": 18,
+      "cota": "esquemas/protecao-catodica-duto-terrestre.svg#extensao-inspecao"
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Disponibilidade operacional do retificador",
+      "valor": "D (%) = horas de operação / tempo decorrido × 100, calculada mensalmente; recomendado ≥ 80 %",
+      "min": 80,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-2298",
+      "item": "10.2",
+      "pagina": 19
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Rotina mínima — sistema galvânico (SSPC)",
+      "valor": "medição anual do potencial estrutura-eletrodo e da corrente de cada anodo (previsão de vida)",
+      "norma": "SSPC-GPP-16.2",
+      "item": "XII.A",
+      "pagina": 13,
+      "nota": "Texto de OCR."
+    },
+    {
+      "grupo": "Comissionamento, inspeção e monitoração",
+      "parametro": "Rotina mínima — corrente impressa (SSPC)",
+      "valor": "inspeção da fonte c.c. a intervalos de 2 meses ou menos; potencial anual; mensal onde a corrente impressa controla interferência crítica",
+      "max": 2,
+      "unidade": "meses",
+      "norma": "SSPC-GPP-16.2",
+      "item": "XII.B",
+      "pagina": 13,
+      "nota": "Texto de OCR."
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "pc-dnv-b401-densidade-inicial-final",
+      "titulo": "DNV-RP-B401 — densidade de corrente inicial / final (A/m²), aço nu em água do mar",
+      "norma": "DNV-RP-B401",
+      "item": "Tabela 10-1",
+      "pagina": 30,
+      "unidade": "A/m²",
+      "colunas": [
+        "Profundidade (m)",
+        "Tropical (> 20 °C) inicial",
+        "Tropical final",
+        "Subtropical (12–20 °C) inicial",
+        "Subtropical final",
+        "Temperado (7–11 °C) inicial",
+        "Temperado final",
+        "Ártico (< 7 °C) inicial",
+        "Ártico final"
+      ],
+      "linhas": [
+        [
+          "0–30",
+          0.15,
+          0.1,
+          0.17,
+          0.11,
+          0.2,
+          0.13,
+          0.25,
+          0.17
+        ],
+        [
+          "> 30–100",
+          0.12,
+          0.08,
+          0.14,
+          0.09,
+          0.17,
+          0.11,
+          0.2,
+          0.13
+        ],
+        [
+          "> 100–300",
+          0.14,
+          0.09,
+          0.16,
+          0.11,
+          0.19,
+          0.14,
+          0.22,
+          0.17
+        ],
+        [
+          "> 300",
+          0.18,
+          0.13,
+          0.2,
+          0.15,
+          0.22,
+          0.17,
+          0.22,
+          0.17
+        ]
+      ],
+      "consulta": false,
+      "nota": "Clima pela temperatura média da água na superfície. Valores para o potencial de proteção de −0,80 V (Ag/AgCl). Aquecido: +0,001 A/m² por °C acima de 25 °C (6.3.9)."
+    },
+    {
+      "id": "pc-dnv-b401-densidade-media",
+      "titulo": "DNV-RP-B401 — densidade de corrente média (A/m²), aço nu em água do mar",
+      "norma": "DNV-RP-B401",
+      "item": "Tabela 10-2",
+      "pagina": 30,
+      "unidade": "A/m²",
+      "colunas": [
+        "Profundidade (m)",
+        "Tropical (> 20 °C)",
+        "Subtropical (12–20 °C)",
+        "Temperado (7–12 °C)",
+        "Ártico (< 7 °C)"
+      ],
+      "linhas": [
+        [
+          "0–30",
+          0.07,
+          0.08,
+          0.1,
+          0.12
+        ],
+        [
+          "> 30–100",
+          0.06,
+          0.07,
+          0.08,
+          0.1
+        ],
+        [
+          "> 100–300",
+          0.07,
+          0.08,
+          0.09,
+          0.11
+        ],
+        [
+          "> 300",
+          0.09,
+          0.1,
+          0.11,
+          0.11
+        ]
+      ],
+      "consulta": false,
+      "nota": "A norma escreve a faixa temperada como 7–11 °C na Tabela 10-1 e 7–12 °C na 10-2."
+    },
+    {
+      "id": "pc-n1935-densidade-duto",
+      "titulo": "Petrobras N-1935 — densidade de corrente média de duto submarino (mA/m²)",
+      "norma": "PETROBRAS-N-1935",
+      "item": "Tabela 1 (2ª emenda)",
+      "pagina": 5,
+      "unidade": "mA/m²",
+      "colunas": [
+        "Lâmina d'água (LDA)",
+        "Duto submerso",
+        "Duto enterrado"
+      ],
+      "linhas": [
+        [
+          "< 100 m",
+          55,
+          20
+        ],
+        [
+          "100 a 300 m",
+          120,
+          60
+        ],
+        [
+          "300 a 1 000 m",
+          130,
+          60
+        ],
+        [
+          "> 1 000 m",
+          143,
+          66
+        ]
+      ],
+      "consulta": false,
+      "nota": "Mínimos, corrigidos pela temperatura do fluido (ISO 15589-2). Páginas superadas anexadas à norma trazem 60 mA/m² enterrado com LDA < 100 m."
+    },
+    {
+      "id": "pc-dnv-b401-quebra-revestimento",
+      "titulo": "DNV-RP-B401 — constantes a e b do fator de quebra do revestimento (fc = a + b·t)",
+      "norma": "DNV-RP-B401",
+      "item": "Tabela 10-4",
+      "pagina": 30,
+      "colunas": [
+        "Profundidade (m)",
+        "Categoria I (a = 0,10) — b",
+        "Categoria II (a = 0,05) — b",
+        "Categoria III (a = 0,02) — b"
+      ],
+      "linhas": [
+        [
+          "0–30",
+          0.1,
+          0.025,
+          0.012
+        ],
+        [
+          "> 30",
+          0.05,
+          0.015,
+          0.008
+        ]
+      ],
+      "consulta": false,
+      "nota": "Categorias em 6.4.6: I = 1 demão epóxi ≥ 20 µm; II = tinta marítima ≥ 250 µm; III = 2+ demãos ≥ 350 µm. Valores de 30–100 m servem para compartimentos alagados (6.4.8)."
+    },
+    {
+      "id": "pc-anodos-capacidade-potencial",
+      "titulo": "Anodos galvânicos — capacidade (Ah/kg) e potencial de circuito fechado (vs. Ag/AgCl): DNV × Petrobras",
+      "norma": "PETROBRAS-N-2838",
+      "item": "Tabela 1",
+      "pagina": 10,
+      "colunas": [
+        "Liga / temperatura na superfície do anodo",
+        "Imerso em água do mar — potencial / capacidade",
+        "Enterrado no solo marinho — potencial / capacidade",
+        "DNV-RP-B401 Tab. 10-6 (água / sedimento, ≤ 30 °C)"
+      ],
+      "linhas": [
+        [
+          "Alumínio ≤ 30 °C",
+          "−1 050 mV / 2 000",
+          "−1 000 mV / 1 500",
+          "−1,05 V / 2 000 ; −0,95 V / 1 500"
+        ],
+        [
+          "Alumínio 60 °C",
+          "−1 050 mV / 1 500",
+          "−1 000 mV / 800",
+          "—"
+        ],
+        [
+          "Alumínio 80 °C (máx.)",
+          "−1 000 mV / 900",
+          "−1 000 mV / 400",
+          "—"
+        ],
+        [
+          "Zinco ≤ 30 °C",
+          "−1 030 mV / 780",
+          "−980 mV / 750",
+          "−1,00 V / 780 ; −0,95 V / 700"
+        ],
+        [
+          "Zinco > 30 a 50 °C (máx.)",
+          "−1 030 mV / 780",
+          "−980 mV / 580",
+          "—"
+        ]
+      ],
+      "consulta": false,
+      "nota": "N-2838: interpolar a capacidade entre temperaturas; Al ≤ 80 °C e Zn ≤ 50 °C. Zinco imerso: a norma dá −1 030 mV / 780 Ah/kg numa célula única para as duas faixas de temperatura (≤ 30 °C e > 30 a 50 °C); no solo marinho a capacidade cai de 750 para 580 Ah/kg (conferido na imagem da tabela). Coluna DNV: Tabela 10-6 válida até 30 °C de média anual."
+    }
+  ],
+  "notas": [
+    {
+      "tipo": "dica",
+      "texto": "Como usar: 1) escolha o sistema (galvânico em estrutura fixa offshore e duto submarino; corrente impressa em casco grande e duto terrestre longo); 2) fixe o critério de potencial e o eletrodo de referência; 3) calcule a demanda Ic = A · ic · fc com a densidade de corrente (profundidade, clima, temperatura) e o fator de quebra do revestimento; 4) escolha liga e formato do anodo e verifique massa (corrente média) e número (correntes inicial e final); 5) detalhe a instalação (afastamentos, soldas, continuidade ≤ 0,1 Ω) ou o retificador e o leito; 6) planeje comissionamento e rotina de medições."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Eletrodos de referência diferentes: DNV-RP-B401 e N-2838 dão potenciais vs. Ag/AgCl/água do mar (−800 a −1 150 mV), a N-2838 também vs. zinco (+250 a −100 mV; P(Ag/AgCl) = P(Zn) − 1 050 mV), enquanto SSPC GPP 16.2 e N-2298 (dutos enterrados) usam Cu/CuSO₄ saturado (−850 mV). Converta para o mesmo eletrodo antes de comparar números de normas diferentes."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Superfície aquecida: a DNV soma 0,001 A/m² por °C acima de 25 °C; a N-2838 soma 1 mA/m² (o mesmo valor) por °C acima da temperatura AMBIENTE da água (18 °C até 100 m, 12 °C de 100 a 300 m, 4 °C abaixo de 300 m). Em águas profundas e frias a regra Petrobras dá acréscimo bem maior; em obra Petrobras ela prevalece (é requisito adicional à DNV)."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Capacidade e potencial de anodo: em água do mar até 30 °C a N-2838 e a DNV coincidem (Al 2 000 Ah/kg, Zn 780 Ah/kg). Enterrado/sedimento divergem: DNV Al 1 500 Ah/kg a −0,95 V e Zn 700 Ah/kg a −0,95 V; N-2838 Al 1 500 Ah/kg a −1 000 mV e Zn 750 Ah/kg a −980 mV. Só a N-2838 reduz a capacidade com a temperatura (Al até 80 °C, Zn até 50 °C). Os 2 500 Ah/kg da DNV 8.6.7 são critério de aceitação de lote, não valor de projeto."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "N-1935 (duto submarino): a 2ª emenda (09/2013) trocou a Tabela 1 e o texto de 5.3 e 8.2. As páginas antigas vêm anexadas no fim da norma com 60 mA/m² (enterrado, LDA < 100 m) e fator 0,8 na capacidade do anodo — não usar; vale 20 mA/m² e a capacidade da ISO 15589-2 conforme a temperatura."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Cabo de continuidade: DNV-RP-B401 pede no mínimo 16 mm² para ligar anodo ou componente não soldado à estrutura offshore; a N-2298 pede 10 mm² para continuidade entre dutos terrestres (e 6 mm² para anodo galvânico individual). São aplicações diferentes — use a norma do tipo de instalação. Resistência de ligação ≤ 0,1 Ω é comum à DNV e à N-2838."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Limite negativo: DNV e N-2838 tratam como sobreproteção o que for mais negativo que −1,15 V (Ag/AgCl); a SSPC aponta evolução de hidrogênio a cerca de −1,2 V (Cu/CuSO₄). Para inox martensítico, duplex e superduplex e aços de alta resistência o risco de fragilização por hidrogênio (HISC) começa abaixo de −800 mV (Ag/AgCl): controle de dureza, revestimento como barreira e, se preciso, isolamento elétrico."
+    },
+    {
+      "tipo": "info",
+      "texto": "Edições: a DNV-RP-B401 do acervo é de 2010 (a N-2838 cita a DNVGL-RP-B401 mais nova); a SSPC GPP 16.2 é de 1993 e cita os critérios da NACE RP-01-69 (hoje SP0169); a N-1935 e a N-2298 complementam a ISO 15589-2 e a ABNT NBR ISO 15589-1, que não estão no acervo — itens 'conforme ISO 15589' não têm valor transcrito aqui."
+    },
+    {
+      "tipo": "info",
+      "texto": "Valores da SSPC GPP 16.2 foram lidos de texto OCR de cópia escaneada (marcados na nota). Fórmulas de resistência de anodo da DNV (Tabela 10-7) e as dos fatores de quebra aparecem como equações gráficas no PDF; foram transcritas da página."
+    }
+  ]
+}
