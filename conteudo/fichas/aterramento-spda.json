@@ -1,0 +1,3390 @@
+{
+  "id": "aterramento-spda",
+  "titulo": "Aterramento, equipotencialização e SPDA (proteção contra descargas atmosféricas)",
+  "categoria": "Elétrica e instrumentação",
+  "resumo": "Valores para projetar, montar e inspecionar SPDA (nível de proteção, esfera rolante, ângulo de proteção, malha de captação, espaçamento de descidas, seções mínimas), eletrodos e malhas de aterramento (hastes, anel, profundidade, resistência), condutores de proteção e de equipotencialização, malha de subestação com tensões de passo e toque, aterramento de equipamentos, estruturas, cercas, bandejas, tanques e tubulações, eletricidade estática, requisitos de área classificada e medição da resistência de aterramento — comparados entre NBR 5419:2005, NBR 5410, NBR 14039, NBR 15749, NBR 15751, NR-10, NR-20, NBR IEC 60079-0/-14, Petrobras N-0300, N-1600, N-2039, N-1882, N-1997, N-0270, IEEE C2 (NESC), API 650, ABS MVR e DNV-OS-D101.",
+  "palavras_chave": [
+    "aterramento",
+    "aterramento elétrico",
+    "grounding",
+    "earthing",
+    "earth",
+    "ground",
+    "malha de aterramento",
+    "malha de terra",
+    "grounding grid",
+    "earthing grid",
+    "ground grid",
+    "rede de aterramento",
+    "haste de aterramento",
+    "haste de terra",
+    "ground rod",
+    "earth rod",
+    "driven rod",
+    "eletrodo de aterramento",
+    "grounding electrode",
+    "earth electrode",
+    "anel de aterramento",
+    "ring electrode",
+    "contrapeso",
+    "counterpoise",
+    "eletrodo de fundação",
+    "foundation earth electrode",
+    "concrete-encased electrode",
+    "resistência de aterramento",
+    "earth resistance",
+    "ground resistance",
+    "resistividade do solo",
+    "soil resistivity",
+    "Wenner",
+    "terrômetro",
+    "earth tester",
+    "megger de terra",
+    "queda de potencial",
+    "fall of potential",
+    "62 %",
+    "tensão de passo",
+    "step voltage",
+    "tensão de toque",
+    "touch voltage",
+    "brita",
+    "crushed rock",
+    "GPR",
+    "elevação de potencial",
+    "SPDA",
+    "para-raios",
+    "pára-raios",
+    "lightning protection",
+    "LPS",
+    "lightning protection system",
+    "descarga atmosférica",
+    "raio",
+    "lightning",
+    "captor",
+    "captação",
+    "air termination",
+    "terminal aéreo",
+    "Franklin",
+    "ângulo de proteção",
+    "protective angle",
+    "esfera rolante",
+    "rolling sphere",
+    "modelo eletrogeométrico",
+    "gaiola de Faraday",
+    "Faraday cage",
+    "malha de captação",
+    "mesh",
+    "descida",
+    "condutor de descida",
+    "down conductor",
+    "nível de proteção",
+    "classe de proteção",
+    "protection level",
+    "LPL",
+    "distância de segurança",
+    "separation distance",
+    "centelhamento perigoso",
+    "dangerous sparking",
+    "equipotencialização",
+    "eqüipotencialização",
+    "ligação equipotencial",
+    "equipotential bonding",
+    "bonding",
+    "BEP",
+    "LEP",
+    "TAP",
+    "barramento de equipotencialização",
+    "condutor de proteção",
+    "PE",
+    "PEN",
+    "protective conductor",
+    "condutor de aterramento",
+    "grounding conductor",
+    "earthing conductor",
+    "barra de terra",
+    "ground bar",
+    "earth bar",
+    "poço de inspeção",
+    "caixa de inspeção",
+    "inspection pit",
+    "conector de aterramento",
+    "solda exotérmica",
+    "exothermic welding",
+    "cadweld",
+    "jumper",
+    "cordoalha",
+    "bonding strap",
+    "bonding jumper",
+    "shunt",
+    "olhal de aterramento",
+    "grounding lug",
+    "earthing boss",
+    "eletricidade estática",
+    "static electricity",
+    "estática",
+    "electrostatic",
+    "descarga eletrostática",
+    "ESD",
+    "área classificada",
+    "hazardous area",
+    "atmosfera explosiva",
+    "explosive atmosphere",
+    "Ex",
+    "segurança intrínseca",
+    "intrinsic safety",
+    "DPS",
+    "SPD",
+    "surge protective device",
+    "supressor de surto",
+    "centelhador",
+    "spark gap",
+    "subestação",
+    "substation",
+    "cerca",
+    "fence",
+    "bandeja",
+    "cable tray",
+    "esquema TN",
+    "TN-S",
+    "TT",
+    "IT",
+    "malha de terra de referência",
+    "MTR",
+    "signal reference grid",
+    "terra de segurança intrínseca",
+    "TSI",
+    "NBR 5419",
+    "NBR 5410",
+    "NBR 14039",
+    "NBR 15749",
+    "NBR 15751",
+    "NR-10",
+    "NR-20",
+    "IEC 60079-14",
+    "N-300",
+    "N-1600",
+    "N-2039",
+    "NESC",
+    "IEEE C2",
+    "API 650"
+  ],
+  "relacionadas": [
+    "tanque-armazenamento-atmosferico",
+    "protecao-catodica",
+    "combate-incendio",
+    "tubulacao-processo"
+  ],
+  "figuras": [
+    {
+      "arquivo": "esquemas/spda-captacao-descidas.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — SPDA: esfera rolante, ângulo de proteção, malha de captação, descidas, anéis e aterramento.",
+      "norma": "NBR-5419",
+      "item": "5.1, Tabela 1, Figura 1",
+      "pagina": 12,
+      "grupo": "Captação (posicionamento dos captores)",
+      "nota": "Desenho próprio; os valores estão nos requisitos (o site escreve o valor na cota destacada)."
+    },
+    {
+      "arquivo": "esquemas/aterramento-equipamento-tanque.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — aterramento de equipamento/estrutura (chapa soldada, cabo protegido, rede enterrada, hastes), distâncias de passo e toque, camada de brita; tanque com shunts do teto flutuante, olhais de aterramento e jumper em flange.",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.4",
+      "pagina": 7,
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "nota": "Desenho próprio; os valores estão nos requisitos (o site escreve o valor na cota destacada)."
+    },
+    {
+      "arquivo": "esquemas/aterramento-poco-inspecao.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — poço de inspeção de aterramento com haste, conectores e camada de areia.",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.1",
+      "pagina": 4,
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "nota": "Desenho próprio."
+    },
+    {
+      "arquivo": "esquemas/aterramento-queda-potencial.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — medição da resistência de aterramento pelo método da queda de potencial (eletrodo em ensaio E, sonda de potencial P, eletrodo de corrente C).",
+      "norma": "NBR-15749",
+      "item": "6.1, Figura 2",
+      "pagina": 11,
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "nota": "Desenho próprio."
+    }
+  ],
+  "requisitos": [
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Nível de proteção do SPDA — como escolher",
+      "valor": "conforme a tabela B.6 (exemplos de classificação de estruturas); avaliação de risco pelo Anexo B",
+      "norma": "NBR-5419",
+      "item": "4.3; Anexo B",
+      "pagina": 10,
+      "nota": "Edição 2005 (baseada na IEC 61024-1). A série NBR 5419-1 a -4:2015 (classes I a IV, gerenciamento de risco) não está no acervo."
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Captores 'especiais' (ionizantes, radioativos, formatos especiais) para aumentar o raio de proteção",
+      "valor": "não admitidos; SPDA com esses captores deve ser redimensionado e substituído",
+      "norma": "NBR-5419",
+      "item": "4.7",
+      "pagina": 11
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Casos em que a necessidade de SPDA é evidente",
+      "valor": "grande afluência de público; serviços públicos essenciais; alta densidade de raios; estruturas isoladas ou com altura > 25 m; valor histórico/cultural",
+      "min": 25000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "B.1.2",
+      "pagina": 35,
+      "nota": "min = 25 m de altura (alínea d)."
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Densidade de descargas para a terra (Ng)",
+      "valor": "Ng = 0,04 · Td^1,25 [por km²/ano]; Td = dias de trovoada por ano (mapa isoceráunico, Fig. B.1)",
+      "norma": "NBR-5419",
+      "item": "B.2.2",
+      "pagina": 36
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Área de exposição equivalente (Ae) — estrutura retangular L × W × H",
+      "valor": "Ae = LW + 2LH + 2WH + π·H² [m²] (contorno afastado H do perímetro)",
+      "norma": "NBR-5419",
+      "item": "B.2.3",
+      "pagina": 37
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Frequência anual de descargas sobre a estrutura (Nd)",
+      "valor": "Nd = Ng · Ae · 10⁻⁶ [por ano]; Ndc = Nd × fatores A, B, C, D, E (Tabelas B.1 a B.5)",
+      "norma": "NBR-5419",
+      "item": "B.2.4; B.4.1",
+      "pagina": 38
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Critério de decisão pela frequência ponderada Ndc",
+      "valor": "Ndc ≥ 10⁻³: SPDA exigido; 10⁻³ > Ndc > 10⁻⁵: decidir por acordo projetista/usuário, com justificativa; Ndc ≤ 10⁻⁵: dispensa SPDA",
+      "norma": "NBR-5419",
+      "item": "B.4.1",
+      "pagina": 38
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Nível de proteção típico — refinarias, postos de combustível, fábricas de fogos/munição, indústrias químicas, usinas",
+      "valor": "nível I",
+      "norma": "NBR-5419",
+      "item": "Tabela B.6",
+      "pagina": 41,
+      "nota": "Estruturas com risco para os arredores ou para o meio ambiente."
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Nível de proteção típico — indústrias (estrutura comum) / residências",
+      "valor": "nível III / nível III",
+      "norma": "NBR-5419",
+      "item": "Tabela B.6",
+      "pagina": 41
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Nível de proteção típico — teatros, escolas, lojas, bancos, hospitais, museus",
+      "valor": "nível II",
+      "norma": "NBR-5419",
+      "item": "Tabela B.6",
+      "pagina": 41
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "Estruturas com líquidos/gases inflamáveis (inclui tanques e vasos de processo externos)",
+      "valor": "em geral o mais alto nível de proteção; requisitos complementares no Anexo A.2",
+      "norma": "NBR-5419",
+      "item": "B.1.1; A.2",
+      "pagina": 35
+    },
+    {
+      "grupo": "Necessidade do SPDA e nível de proteção",
+      "parametro": "SPDA de subestação Petrobras",
+      "valor": "análise de risco pela NBR 5419-2 e dimensionamento na classe I da NBR 5419-3; todos os equipamentos dentro do volume protegido; nº de descidas ≥ nº de bases/fundações das estruturas",
+      "norma": "PETROBRAS-N-2039",
+      "item": "6.1.24",
+      "pagina": 10,
+      "nota": "A N-2039 Rev. D cita a série NBR 5419:2015, que não está no acervo."
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Métodos de projeto dos captores",
+      "valor": "ângulo de proteção (Franklin), esfera rolante (eletrogeométrico) e/ou condutores em malha (Faraday), isolados ou combinados",
+      "norma": "NBR-5419",
+      "item": "5.1.1.2.2",
+      "pagina": 13
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Raio da esfera rolante R — nível I",
+      "valor": "20 m",
+      "min": 20000,
+      "max": 20000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 1; Tabela C.1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#raio-esfera"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Raio da esfera rolante R — nível II",
+      "valor": "30 m",
+      "min": 30000,
+      "max": 30000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#raio-esfera"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Raio da esfera rolante R — nível III",
+      "valor": "45 m",
+      "min": 45000,
+      "max": 45000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#raio-esfera"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Raio da esfera rolante R — nível IV",
+      "valor": "60 m",
+      "min": 60000,
+      "max": 60000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#raio-esfera"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Relação R × corrente de crista do 1º raio (modelo eletrogeométrico)",
+      "valor": "R = 10 · Imáx^0,65 (R em m, Imáx em kA); nível I/II/III/IV → Imáx = 3 / 5 / 10 / 15 kA",
+      "norma": "NBR-5419",
+      "item": "C.1.5; Tabela C.2",
+      "pagina": 46
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Ângulo de proteção α (Franklin) — captor com h de 0 a 20 m",
+      "valor": "nível I 25°; II 35°; III 45°; IV 55°",
+      "norma": "NBR-5419",
+      "item": "Tabela 1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#angulo-protecao"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Ângulo de proteção α — h de 21 a 30 m",
+      "valor": "nível I: só esfera rolante/malha; II 25°; III 35°; IV 45°",
+      "norma": "NBR-5419",
+      "item": "Tabela 1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#angulo-protecao"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Ângulo de proteção α — h de 31 a 45 m",
+      "valor": "níveis I e II: só esfera rolante/malha; III 25°; IV 35°",
+      "norma": "NBR-5419",
+      "item": "Tabela 1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#angulo-protecao"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Ângulo de proteção α — h de 46 a 60 m / h > 60 m",
+      "valor": "46–60 m: só nível IV (25°); > 60 m: só gaiola de Faraday (todos os níveis)",
+      "norma": "NBR-5419",
+      "item": "Tabela 1, notas 1) e 2)",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#angulo-protecao",
+      "nota": "Altura h em relação ao solo para escolher o nível; em relação ao plano a proteger para verificar a área protegida (Nota 1)."
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Largura máxima do módulo da malha de captação — nível I / II / III / IV",
+      "valor": "5 m / 10 m / 10 m / 20 m",
+      "norma": "NBR-5419",
+      "item": "Tabela 1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#malha"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Comprimento do módulo da malha",
+      "valor": "anel fechado com comprimento b ≤ 2 × largura a",
+      "norma": "NBR-5419",
+      "item": "Tabela 1, Nota 2; Figura 1",
+      "pagina": 12,
+      "cota": "esquemas/spda-captacao-descidas.svg#malha"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "SPDA isolado — distância do captor às instalações metálicas do volume protegido",
+      "valor": "> 2 m",
+      "min": 2000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.1.3.1",
+      "pagina": 13
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Captor em anel no topo da estrutura (recomendado, sobretudo com altura > 10 m)",
+      "valor": "ao longo de todo o perímetro, a no máximo 0,5 m da borda",
+      "max": 500,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.1.3.3",
+      "pagina": 13
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Captores naturais — elementos metálicos expostos em fachadas",
+      "valor": "estruturas de envidraçados e guarda-corpos acima de 60 m da superfície circundante contam como parte do SPDA",
+      "norma": "NBR-5419",
+      "item": "5.1.1.4.1, Nota 2 d) e e)",
+      "pagina": 13
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Captor natural (cobertura, tubo, tanque) — espessura mínima da chapa",
+      "valor": "≥ 0,5 mm, ou a da Tabela 4 quando for preciso evitar perfuração ou ponto quente; pode ser < 2,5 mm se não houver risco de perfuração/ignição",
+      "min": 0.5,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.1.4.2 a) e b)",
+      "pagina": 14,
+      "cota": "esquemas/spda-captacao-descidas.svg#cobertura-espessura"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Revestimento que não descaracteriza o captor natural como condutor",
+      "valor": "pintura de proteção, até 0,5 mm de asfalto ou 1 mm de PVC",
+      "norma": "NBR-5419",
+      "item": "5.1.1.4.2 c)",
+      "pagina": 14
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Estruturas com líquidos/gases inflamáveis — raio da esfera rolante",
+      "valor": "R = 20 m",
+      "min": 20000,
+      "max": 20000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.2.2",
+      "pagina": 32,
+      "cota": "esquemas/spda-captacao-descidas.svg#raio-esfera"
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Estruturas com inflamáveis — distância de mastro/cabo aéreo à estrutura protegida",
+      "valor": "≥ 2 m (mastros e cabos aterrados e ligados ao aterramento da estrutura)",
+      "min": 2000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.2.2.1",
+      "pagina": 32
+    },
+    {
+      "grupo": "Captação (posicionamento dos captores)",
+      "parametro": "Chapas de estruturas e tubulações usadas como captores (estruturas com inflamáveis)",
+      "valor": "espessura ≥ 4 mm, considerando a corrosão e o aquecimento no ponto de impacto",
+      "min": 4,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.2.1.1",
+      "pagina": 32
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Espaçamento médio máximo entre descidas não naturais — nível I",
+      "valor": "10 m",
+      "max": 10000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 2",
+      "pagina": 17,
+      "cota": "esquemas/spda-captacao-descidas.svg#descidas"
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Espaçamento médio máximo entre descidas — nível II",
+      "valor": "15 m",
+      "max": 15000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 2",
+      "pagina": 17,
+      "cota": "esquemas/spda-captacao-descidas.svg#descidas"
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Espaçamento médio máximo entre descidas — nível III",
+      "valor": "20 m",
+      "max": 20000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 2",
+      "pagina": 17,
+      "cota": "esquemas/spda-captacao-descidas.svg#descidas"
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Espaçamento médio máximo entre descidas — nível IV",
+      "valor": "25 m",
+      "max": 25000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 2",
+      "pagina": 17,
+      "cota": "esquemas/spda-captacao-descidas.svg#descidas"
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Número mínimo de descidas (SPDA não isolado)",
+      "valor": "perímetro ÷ espaçamento da Tabela 2; se der menos de 2, instalar 2; de preferência uma em cada vértice",
+      "norma": "NBR-5419",
+      "item": "5.1.2.3.1; Tabela 2, Nota 2",
+      "pagina": 15
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Estruturas com largura > 40 m",
+      "valor": "exigem descidas também no interior do volume protegido",
+      "min": 40000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 2, Nota 3",
+      "pagina": 17
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "SPDA isolado — quantidade de descidas",
+      "valor": "1 por mastro não condutor; 1 na extremidade de cada condutor horizontal; 1 por estrutura de suporte de rede de condutores",
+      "norma": "NBR-5419",
+      "item": "5.1.2.2.1",
+      "pagina": 14
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "SPDA isolado — afastamento das descidas às instalações metálicas",
+      "valor": "≥ 2 m",
+      "min": 2000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.2.2.2",
+      "pagina": 14
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Anéis horizontais interligando descidas não naturais",
+      "valor": "1º = anel de aterramento (ou, na impossibilidade, anel a ≤ 4 m do solo); demais a cada 20 m de altura",
+      "max": 20000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.2.3.2",
+      "pagina": 15,
+      "cota": "esquemas/spda-captacao-descidas.svg#anel"
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Captores de descargas laterais (elementos expostos aterrados/interligados)",
+      "valor": "espaçamento horizontal ≤ 6 m, mantido o vertical ≤ 20 m",
+      "max": 6000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.2.3.2",
+      "pagina": 15
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Distância das descidas não naturais a portas, janelas e aberturas",
+      "valor": "≥ 0,5 m",
+      "min": 500,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.2.3.3",
+      "pagina": 15,
+      "cota": "esquemas/spda-captacao-descidas.svg#janela"
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Fixação das descidas não naturais",
+      "valor": "a cada metro de percurso",
+      "max": 1000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.2.3.3",
+      "pagina": 15
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Descida em parede inflamável com risco de aquecimento",
+      "valor": "afastamento mínimo de 10 cm do volume protegido (suportes metálicos podem tocar a parede)",
+      "min": 100,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.2.3.4 c)",
+      "pagina": 15
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Descidas de alumínio",
+      "valor": "não instalar dentro de calhas ou tubos de águas pluviais (corrosão), mesmo com capa isolante",
+      "norma": "NBR-5419",
+      "item": "5.1.2.3.3, Nota",
+      "pagina": 15
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Traçado das descidas",
+      "valor": "retilíneas e verticais; evitar laços; emendas só no conector de medição (cabos); perfis podem ter emendas",
+      "norma": "NBR-5419",
+      "item": "5.1.2.4.1; 5.1.2.4.2",
+      "pagina": 15
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Proteção mecânica do cabo de descida",
+      "valor": "até no mínimo 2,5 m acima do solo, por eletroduto rígido de PVC ou metálico (este ligado ao cabo nas duas extremidades)",
+      "min": 2500,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.2.4.3",
+      "pagina": 15
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Descidas naturais — perfis de fachada sobrepostos",
+      "valor": "seção ≥ a da Tabela 3; alternativa: afastamento ≤ 1 mm entre superfícies sobrepostas com área ≥ 100 cm²",
+      "norma": "NBR-5419",
+      "item": "5.1.2.5.2",
+      "pagina": 16
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Armaduras de concreto como descidas naturais",
+      "valor": "≈ 50 % dos cruzamentos amarrados com arame torcido e trespasse ≥ 20 diâmetros (amarrado, soldado ou com conexão mecânica)",
+      "norma": "NBR-5419",
+      "item": "5.1.2.5.4 a)",
+      "pagina": 16
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Tubulações metálicas como descidas naturais",
+      "valor": "admitidas (exceto gás), se a continuidade não puder ser afetada por manutenção",
+      "norma": "NBR-5419",
+      "item": "5.1.2.5.3, Nota",
+      "pagina": 16
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Continuidade das armaduras em edificação existente usadas como descida",
+      "valor": "resistência medida < 1 Ω (topo–base de pilares e entre pilares diferentes)",
+      "max": 1,
+      "unidade": "Ω",
+      "norma": "NBR-5419",
+      "item": "5.1.2.5.5",
+      "pagina": 16
+    },
+    {
+      "grupo": "Descidas",
+      "parametro": "Conexão de medição em cada descida",
+      "valor": "próxima à ligação com o eletrodo; desmontável só com ferramenta; normalmente fechada (exceto descidas naturais/embutidas)",
+      "norma": "NBR-5419",
+      "item": "5.1.2.6.1",
+      "pagina": 16
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Seção mínima — cobre: captor e anéis / descida (h ≤ 20 m) / descida (h > 20 m) / eletrodo",
+      "valor": "35 / 16 / 35 / 50 mm²",
+      "norma": "NBR-5419",
+      "item": "Tabela 3",
+      "pagina": 17
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Seção mínima — alumínio: captor e anéis / descida (h ≤ 20 m) / descida (h > 20 m) / eletrodo",
+      "valor": "70 / 25 / 70 mm² / não usar como eletrodo",
+      "norma": "NBR-5419",
+      "item": "Tabela 3",
+      "pagina": 17
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Seção mínima — aço galvanizado a quente ou embutido em concreto: captor / descidas / eletrodo",
+      "valor": "50 / 50 / 80 mm²",
+      "norma": "NBR-5419",
+      "item": "Tabela 3",
+      "pagina": 17
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Espessura mínima de captor que não gera ponto quente (NPQ) — aço galv. / cobre / alumínio / inox",
+      "valor": "4 / 5 / 7 / 4 mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 4",
+      "pagina": 17
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Espessura mínima de captor que não perfura (NPF) / que pode perfurar (PPF)",
+      "valor": "2,5 mm / 0,5 mm (todos os materiais)",
+      "norma": "NBR-5419",
+      "item": "Tabela 4",
+      "pagina": 17
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Espessura mínima — descidas / aterramento",
+      "valor": "descidas 0,5 mm (todos); aterramento: aço galv. 4 mm, cobre 0,5 mm, inox 5 mm, alumínio não admitido",
+      "norma": "NBR-5419",
+      "item": "Tabela 4",
+      "pagina": 17,
+      "nota": "As seções da Tabela 3 continuam obrigatórias, qualquer que seja a espessura (Nota 1)."
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Proteção de condutores e acessórios de aço (exceto inox)",
+      "valor": "zinco a quente (NBR 6323) ou camada de cobre ≥ 254 µm (NBR 13571); aço de construção só embutido em concreto",
+      "min": 0.254,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "Tabela 4, Nota 2",
+      "pagina": 17
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Fixação de condutor chato em estrutura de aço",
+      "valor": "no mínimo 2 parafusos M8 ou 1 parafuso M10, com porcas",
+      "norma": "NBR-5419",
+      "item": "5.1.4.2.2",
+      "pagina": 21
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Conexão de condutor chato em chapa com espessura < 2 mm",
+      "valor": "contraplaca ≥ 100 cm² com no mínimo 2 parafusos M8",
+      "norma": "NBR-5419",
+      "item": "5.1.4.2.3",
+      "pagina": 21
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Conexão em chapa acessível só por um lado",
+      "valor": "4 rebites de Ø 5 mm; em chapa ≥ 2 mm, também 2 parafusos autoatarraxantes inox Ø 6,3 mm",
+      "norma": "NBR-5419",
+      "item": "5.1.4.2.4",
+      "pagina": 21
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Tipos de conexão aceitos no SPDA",
+      "valor": "solda exotérmica, oxiacetilênica ou elétrica; conectores de pressão ou compressão; rebites ou parafusos — número de conexões reduzido ao mínimo",
+      "norma": "NBR-5419",
+      "item": "5.1.4.2.1",
+      "pagina": 21
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Conexão em concreto armado para ligação externa",
+      "valor": "em armadura de Ø ≥ 8 mm, por solda ou conector com derivação",
+      "min": 8,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.4.2.1, Nota",
+      "pagina": 21
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Distância de segurança d (evitar centelhamento perigoso sem ligação equipotencial)",
+      "valor": "s ≥ d = ki · (kc / km) · l(m); l = comprimento da descida entre o ponto considerado e a ligação equipotencial mais próxima",
+      "norma": "NBR-5419",
+      "item": "5.2.2",
+      "pagina": 25,
+      "nota": "Fórmula reconstruída do texto extraído (ki, kc, km). kc nas Figuras 4 a 6 (gráficos). Válida para descidas espaçadas da ordem de 20 m."
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Coeficiente ki — nível I / II / III–IV",
+      "valor": "0,1 / 0,075 / 0,05",
+      "norma": "NBR-5419",
+      "item": "Tabela 8",
+      "pagina": 26
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Coeficiente km — separação por ar / por sólido",
+      "valor": "1 / 0,5",
+      "norma": "NBR-5419",
+      "item": "Tabela 9",
+      "pagina": 26
+    },
+    {
+      "grupo": "Materiais, seções mínimas e distância de segurança do SPDA",
+      "parametro": "Tubulações de gás próximas às descidas",
+      "valor": "afastamento ≥ 2 m; senão, ligação equipotencial a cada 20 m de altura (condutor da Tabela 7 ou DPS centelhador encapsulado)",
+      "min": 2000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.2.2, Nota 4",
+      "pagina": 25
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Aterramento único integrado",
+      "valor": "um só subsistema de aterramento para raio, potência e sinal é preferível; sistemas distintos interligados por ligação equipotencial de baixa impedância",
+      "norma": "NBR-5419",
+      "item": "5.1.3.1.1; 5.1.3.1.3",
+      "pagina": 18
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Resistência de aterramento recomendada (SPDA, eletrodos não naturais)",
+      "valor": "aproximadamente 10 Ω; arranjo e dimensões importam mais que o valor; solo rochoso/alta resistividade: justificar tecnicamente",
+      "max": 10,
+      "unidade": "Ω",
+      "norma": "NBR-5419",
+      "item": "5.1.3.1.2",
+      "pagina": 18
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Resistência de aterramento recomendada (instalação de média tensão 1–36,2 kV)",
+      "valor": "da ordem de 10 Ω (arranjo e dimensões são mais importantes que o valor)",
+      "max": 10,
+      "unidade": "Ω",
+      "norma": "NBR-14039",
+      "item": "6.4.1.2, Nota",
+      "pagina": 76
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Resistência de eletrodo individual em sistema com um só aterramento (unigrounded/delta)",
+      "valor": "≤ 25 Ω, onde praticável; se exceder, usar 2 eletrodos em paralelo",
+      "max": 25,
+      "unidade": "Ω",
+      "norma": "IEEE-C2",
+      "item": "Rule 096B",
+      "pagina": 58
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Sistema multiaterrado (neutro) — número de aterramentos",
+      "valor": "em cada transformador e no mínimo 4 aterramentos a cada 1,6 km (1 mi) de linha, sem contar os de entrada de serviço",
+      "norma": "IEEE-C2",
+      "item": "Rule 096C",
+      "pagina": 58
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Arranjo 'A' (eletrodos radiais/hastes) — quando usar",
+      "valor": "solo até 100 Ω·m e estruturas com perímetro até 25 m; no mínimo 2 eletrodos, 1 por descida; comprimento l1 (horizontal) ou 0,5·l1 (vertical) da Fig. 2",
+      "norma": "NBR-5419",
+      "item": "5.1.3.3.2",
+      "pagina": 20,
+      "nota": "Comprimento mínimo l1 lido em gráfico (Figura 2) em função do nível e da resistividade; para níveis II a IV independe da resistividade."
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Arranjo 'A' em solo muito pouco resistivo",
+      "valor": "até 30 Ω·m os comprimentos da Fig. 2 podem ser desconsiderados se R < 10 Ω",
+      "max": 10,
+      "unidade": "Ω",
+      "norma": "NBR-5419",
+      "item": "5.1.3.3.2, Nota 2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Arranjo 'B' (anel ou fundação)",
+      "valor": "obrigatório em estruturas com perímetro > 25 m; também em rocha viva quando não houver aterramento pelas fundações",
+      "min": 25000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.3.3.3; 5.1.3.5.4",
+      "pagina": 20
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Afastamento dos eletrodos não naturais às fundações",
+      "valor": "preferencialmente externos ao volume protegido, a cerca de 1 m das fundações",
+      "min": 1000,
+      "max": 1000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.3.5.1",
+      "pagina": 21,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#afastamento-fundacao"
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Profundidade de anel e de condutores radiais (SPDA)",
+      "valor": "≥ 0,5 m; ângulo entre radiais adjacentes ≥ 60°",
+      "min": 500,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.3.5.2",
+      "pagina": 21,
+      "cota": "esquemas/spda-captacao-descidas.svg#anel"
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Espaçamento entre hastes em paralelo (SPDA)",
+      "valor": "não inferior ao comprimento da haste, distribuídas no perímetro",
+      "norma": "NBR-5419",
+      "item": "5.1.3.5.3",
+      "pagina": 21,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#haste-espacamento"
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Espaçamento entre hastes múltiplas (NESC)",
+      "valor": "recomendado ≥ 1,8 m (6 ft)",
+      "min": 1800,
+      "unidade": "mm",
+      "norma": "IEEE-C2",
+      "item": "Rule 094B2b",
+      "pagina": 56,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#haste-espacamento"
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Haste cravada — comprimento e profundidade (NESC)",
+      "valor": "comprimento total ≥ 2,45 m (8 ft); cravada ≥ 2,45 m (2,3 m dentro de caixas/vaults; menos em rocha)",
+      "min": 2450,
+      "unidade": "mm",
+      "norma": "IEEE-C2",
+      "item": "Rule 094B2a, c",
+      "pagina": 56,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#haste-comprimento"
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Haste cravada — diâmetro mínimo (NESC)",
+      "valor": "ferro/aço ≥ 15 mm (5/8 in); cobreada, inox ou revestida de inox ≥ 12 mm (1/2 in)",
+      "norma": "IEEE-C2",
+      "item": "Rule 094B2a",
+      "pagina": 56
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Eletrodos convencionais de média tensão — hastes",
+      "valor": "haste de aço zincado, aço cobreado ou cobre Ø 15 mm × 2,00 m ou 2,40 m; tubo de aço zincado Ø 25 mm × 2,40 m; cantoneira 20 × 20 × 3 mm × 2,40 m — cravação vertical",
+      "norma": "NBR-14039",
+      "item": "Tabela 39",
+      "pagina": 78,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#haste-comprimento",
+      "nota": "Texto de tabela em cópia OCR."
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Eletrodos convencionais de média tensão — horizontais",
+      "valor": "fita de cobre 50 mm² × 2 mm; fita de aço galv. 100 mm² × 3 mm; cabo de cobre 50 mm²; cabo de aço zincado 95 mm²; cabo de aço cobreado 50 mm² — todos com 10 m, a ≥ 0,60 m de profundidade",
+      "min": 600,
+      "unidade": "mm",
+      "norma": "NBR-14039",
+      "item": "Tabela 39",
+      "pagina": 78,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#profundidade-cabo",
+      "nota": "Texto de tabela em cópia OCR."
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Eletrodo da edificação (baixa tensão) — opções",
+      "valor": "preferência: armaduras das fundações; ou fita/barra/cabo imerso no concreto da fundação; ou malha enterrada; no mínimo anel enterrado no perímetro (com hastes/radiais se preciso)",
+      "norma": "NBR-5410",
+      "item": "6.4.1.1.1",
+      "pagina": 150
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Canalizações metálicas de água e outras utilidades como eletrodo",
+      "valor": "não admitido (continuam obrigatórias na equipotencialização)",
+      "norma": "NBR-5410",
+      "item": "6.4.1.1.4",
+      "pagina": 151
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Anel imerso no concreto em fundação de alvenaria",
+      "valor": "fita, barra ou cabo de aço galvanizado com cobrimento de concreto ≥ 5 cm, a ≥ 0,5 m de profundidade; fita na vertical",
+      "min": 500,
+      "unidade": "mm",
+      "norma": "NBR-5410",
+      "item": "6.4.1.1.10",
+      "pagina": 152
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Eletrodo de fundação em alvenaria (SPDA)",
+      "valor": "barra de aço Ø ≥ 8 mm ou fita de aço 25 × 4 mm (largura na vertical) em anel no perímetro, cobrimento de concreto ≥ 5 cm",
+      "norma": "NBR-5419",
+      "item": "5.1.3.3.1 b)",
+      "pagina": 19
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Armaduras de fundação como eletrodo natural",
+      "valor": "≈ 50 % dos cruzamentos amarrados ou soldados; barras horizontais sobrepostas ≥ 20 diâmetros; ligação à LEP por barra Ø ≥ 8 mm ou fita 25 × 4 mm",
+      "norma": "NBR-5419",
+      "item": "5.1.3.3.1 a) e d)",
+      "pagina": 19
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Eletrodos em placas ou pequenas grades",
+      "valor": "devem ser evitados (corrosão)",
+      "norma": "NBR-5419",
+      "item": "5.1.3.2.2",
+      "pagina": 18
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Fio/contrapeso enterrado como eletrodo (NESC)",
+      "valor": "fio nu Ø ≥ 4 mm, a ≥ 450 mm de profundidade, comprimento total ≥ 30 m",
+      "min": 450,
+      "unidade": "mm",
+      "norma": "IEEE-C2",
+      "item": "Rule 094B3a",
+      "pagina": 56,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#profundidade-cabo"
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Fita enterrada como eletrodo (NESC)",
+      "valor": "comprimento ≥ 3,0 m, superfície (2 faces) ≥ 0,47 m², a ≥ 450 mm; espessura ferrosa ≥ 6 mm, não ferrosa ≥ 1,5 mm",
+      "norma": "IEEE-C2",
+      "item": "Rule 094B3b",
+      "pagina": 56
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Placa enterrada como eletrodo (NESC)",
+      "valor": "área exposta ≥ 0,185 m², a ≥ 1,5 m de profundidade; espessura ferrosa ≥ 6 mm, não ferrosa ≥ 1,5 mm",
+      "min": 1500,
+      "unidade": "mm",
+      "norma": "IEEE-C2",
+      "item": "Rule 094B3c",
+      "pagina": 56
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Eletrodo embutido em concreto (NESC)",
+      "valor": "concreto a ≥ 300 mm abaixo do nível (750 mm recomendado); fio de cobre ≥ AWG 4 ou aço Ø 9 mm / AWG 1/0; comprimento ≥ 6,1 m",
+      "norma": "IEEE-C2",
+      "item": "Rule 094B6",
+      "pagina": 57
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Afastamento de eletrodos a dutos de inflamáveis em alta pressão (≥ 1 030 kPa)",
+      "valor": "≥ 3,0 m (10 ft), salvo se interligados e protegidos catodicamente como uma unidade",
+      "min": 3000,
+      "unidade": "mm",
+      "norma": "IEEE-C2",
+      "item": "Rule 095B2",
+      "pagina": 58
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Rede de aterramento Petrobras (quando o projeto não especifica)",
+      "valor": "cabo de cobre nu trançado ≥ 70 mm² interligando hastes e barras de terra; enterrado a ≥ 50 cm",
+      "min": 500,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.1; 7.4.2",
+      "pagina": 26,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#profundidade-cabo"
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Anel de aterramento de subestação de área",
+      "valor": "cabo de cobre nu a ≥ 60 cm de profundidade, envolvendo prédio e equipamentos externos; ligado à malha geral em ≥ 2 pontos diametralmente opostos",
+      "min": 600,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2039",
+      "item": "5.6.6",
+      "pagina": 6,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#profundidade-cabo"
+    },
+    {
+      "grupo": "Eletrodos e malha de aterramento",
+      "parametro": "Profundidade da malha de subestação (> 1 kV)",
+      "valor": "≥ 0,5 m (razões mecânicas); admitido ≥ 0,25 m sob piso concretado ou com rocha superficial; condutor periférico em volta das edificações",
+      "min": 500,
+      "unidade": "mm",
+      "norma": "NBR-15751",
+      "item": "4",
+      "pagina": 10,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#profundidade-cabo"
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Condutor de aterramento enterrado — protegido contra corrosão e contra danos mecânicos",
+      "valor": "cobre 2,5 mm²; aço 10 mm²",
+      "norma": "NBR-5410",
+      "item": "Tabela 52",
+      "pagina": 153
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Condutor de aterramento enterrado — protegido contra corrosão, sem proteção mecânica",
+      "valor": "cobre 16 mm²; aço 16 mm²",
+      "norma": "NBR-5410",
+      "item": "Tabela 52",
+      "pagina": 153
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Condutor de aterramento enterrado — não protegido contra corrosão",
+      "valor": "cobre 50 mm² (solos ácidos ou alcalinos); aço 80 mm²",
+      "norma": "NBR-5410",
+      "item": "Tabela 52",
+      "pagina": 153
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Derivação de eletrodo embutido na fundação",
+      "valor": "barra de aço zincada Ø ≥ 10 mm ou fita zincada 25 × 4 mm soldada ao eletrodo; ponto de conexão de cobre por solda exotérmica; armadura no ponto de conexão ≥ 50 mm² (Ø ≥ 8 mm de preferência)",
+      "norma": "NBR-5410",
+      "item": "6.4.1.2.3",
+      "pagina": 153,
+      "nota": "Solda de estanho não assegura resistência mecânica adequada (Nota 3)."
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Seção do condutor de proteção (PE) pelo cálculo",
+      "valor": "S = √(I²·t) / k (t ≤ 5 s); k nas Tabelas 53 a 57; usar a seção padronizada imediatamente superior",
+      "norma": "NBR-5410",
+      "item": "6.4.3.1.2",
+      "pagina": 155,
+      "nota": "Fórmula reconstruída do texto extraído."
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Seção mínima do PE pela fase S (mesmo metal da fase)",
+      "valor": "S ≤ 16 mm²: S; 16 < S ≤ 35 mm²: 16 mm²; S > 35 mm²: S/2",
+      "norma": "NBR-5410",
+      "item": "Tabela 58",
+      "pagina": 158
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Seção mínima do condutor de proteção de equipamento Ex (dispositivo de conexão)",
+      "valor": "S ≤ 16 mm²: S; 16 < S ≤ 35 mm²: 16 mm²; S > 35 mm²: 0,5 S",
+      "norma": "NBR-IEC-60079-0",
+      "item": "15.3; Tabela 9",
+      "pagina": 42,
+      "nota": "Texto da tabela em cópia OCR; igual à Tabela 58 da NBR 5410."
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "PE fora do cabo/conduto dos condutores de fase",
+      "valor": "≥ 2,5 mm² Cu / 16 mm² Al com proteção mecânica; ≥ 4 mm² Cu / 16 mm² Al sem proteção mecânica",
+      "norma": "NBR-5410",
+      "item": "6.4.3.1.4",
+      "pagina": 158
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Condutor PEN",
+      "valor": "só em instalações fixas, seção ≥ 10 mm² cobre ou 16 mm² alumínio",
+      "min": 10,
+      "unidade": "mm²",
+      "norma": "NBR-5410",
+      "item": "6.4.3.4.1",
+      "pagina": 159
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Dispositivos no condutor de proteção",
+      "valor": "vedada a inserção de dispositivos de manobra; admitidas só junções desconectáveis por ferramenta, para ensaio; massa de equipamento não serve de PE de outro",
+      "norma": "NBR-5410",
+      "item": "6.4.3.3.3; 6.4.3.3.5",
+      "pagina": 159
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Equipotencialização principal — elementos ligados ao BEP",
+      "valor": "armaduras e estruturas metálicas; tubulações de água, gás, esgoto, ar-condicionado, gases industriais, ar comprimido, vapor; condutos, blindagens e PE das linhas que entram/saem; outros eletrodos; neutro (exceto TT/IT); PE principal",
+      "norma": "NBR-5410",
+      "item": "6.4.2.1.1",
+      "pagina": 153
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Construção anexa considerada integrada à edificação principal",
+      "valor": "distante não mais de 10 m, com linhas vindas da principal e aterramento estendido ou interligado",
+      "max": 10000,
+      "unidade": "mm",
+      "norma": "NBR-5410",
+      "item": "6.4.2.1.1, Nota 1",
+      "pagina": 154
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Barramento de equipotencialização principal (BEP)",
+      "valor": "junto ou próximo do ponto de entrada da alimentação; cada condutor desconectável individualmente só com ferramenta; a barra PE do quadro principal pode acumular a função",
+      "norma": "NBR-5410",
+      "item": "6.4.2.1.3; 6.4.2.1.4",
+      "pagina": 154
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Identificação nas conexões de equipotencialização",
+      "valor": "etiqueta/plaqueta não removível facilmente: 'Conexão de segurança – Não remova'",
+      "norma": "NBR-5410",
+      "item": "6.4.2.1.5",
+      "pagina": 155
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Condutor da equipotencialização principal",
+      "valor": "≥ metade do maior PE da instalação, com mínimo de 6 mm² Cu, 16 mm² Al ou 50 mm² aço; pode ser limitado a 25 mm² Cu (ou equivalente)",
+      "min": 6,
+      "max": 25,
+      "unidade": "mm²",
+      "norma": "NBR-5410",
+      "item": "6.4.4.1.1",
+      "pagina": 160
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Condutor de equipotencialização suplementar",
+      "valor": "entre 2 massas: condutância ≥ a do menor PE ligado a elas; massa × elemento estranho: ≥ metade da do PE da massa; respeitar 6.4.3.1.4",
+      "norma": "NBR-5410",
+      "item": "6.4.4.1.2",
+      "pagina": 160
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Elementos não admitidos como condutor de equipotencialização",
+      "valor": "tubulações de água; tubulações de gases/líquidos combustíveis ou inflamáveis; elementos estruturais sob esforço; eletrodutos e partes metálicas flexíveis",
+      "norma": "NBR-5410",
+      "item": "6.4.4.2",
+      "pagina": 160
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Ligação equipotencial do SPDA — condutor que leva parte substancial da corrente do raio",
+      "valor": "cobre 16 mm²; alumínio 25 mm²; aço 50 mm² (níveis I a IV)",
+      "norma": "NBR-5419",
+      "item": "Tabela 6",
+      "pagina": 24
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Ligação equipotencial do SPDA — condutor que leva parte reduzida da corrente",
+      "valor": "cobre 6 mm²; alumínio 10 mm²; aço 16 mm² (níveis I a IV)",
+      "norma": "NBR-5419",
+      "item": "Tabela 7",
+      "pagina": 24
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Barra de ligação equipotencial (LEP/TAP)",
+      "valor": "barra chata de cobre nu, largura ≥ 50 mm, espessura ≥ 6 mm, comprimento ≥ 15 cm (conforme o nº de conexões)",
+      "norma": "NBR-5419",
+      "item": "5.2.1.3.3, Nota",
+      "pagina": 24
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Ligações equipotenciais em estruturas com mais de 20 m",
+      "valor": "LEP no subsolo/entrada de BT e barras secundárias a intervalos verticais ≤ 20 m, ligadas à armadura",
+      "max": 20000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.2.1.2.1 a) e b); 5.1.2.5.7",
+      "pagina": 23,
+      "cota": "esquemas/spda-captacao-descidas.svg#equipotencializacao"
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Canalizações que entram na estrutura / luvas isolantes",
+      "valor": "ligar à equipotencialização junto ao ponto de entrada, com seção da Tabela 6; trechos com luva isolante interligados por DPS",
+      "norma": "NBR-5419",
+      "item": "5.2.1.2.4; 5.2.1.2.5",
+      "pagina": 24
+    },
+    {
+      "grupo": "Condutores de aterramento, de proteção (PE) e de equipotencialização",
+      "parametro": "Tubulação com proteção catódica por corrente impressa",
+      "valor": "ligação equipotencial direta não permitida — usar DPS",
+      "norma": "NBR-5419",
+      "item": "5.2.1.2.3 b)",
+      "pagina": 23
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Medição da resistividade do solo para o projeto da malha",
+      "valor": "curvas de resistividade aparente em vários pontos, em período seco e, se possível, com o terreno já terraplenado e compactado; descartar valores atípicos",
+      "norma": "NBR-15751",
+      "item": "4",
+      "pagina": 10
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Resistência preliminar da malha pela área",
+      "valor": "R = ρa / (4r), r = raio do círculo de mesma área",
+      "norma": "NBR-15751",
+      "item": "5.1, Eq. 1",
+      "pagina": 11
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Resistência preliminar — malha a até 0,25 m de profundidade",
+      "valor": "R = ρa/(4r) + ρa/Lt (Lt = comprimento total enterrado)",
+      "norma": "NBR-15751",
+      "item": "5.1, Eq. 2",
+      "pagina": 11,
+      "nota": "Equações 1 a 3 são conservativas para malhas com hastes verticais."
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Seção mínima mecânica do condutor da malha",
+      "valor": "cobre 50 mm²; aço protegido contra corrosão 38 mm² (5/16\")",
+      "min": 50,
+      "unidade": "mm²",
+      "norma": "NBR-15751",
+      "item": "6.1",
+      "pagina": 12
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Seção mínima dos cabos da rede de aterramento de subestação Petrobras",
+      "valor": "≥ 70 mm², dimensionada para o curto fase-terra durante a abertura da proteção de retaguarda",
+      "min": 70,
+      "unidade": "mm²",
+      "norma": "PETROBRAS-N-2039",
+      "item": "5.6.5",
+      "pagina": 6
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Dimensionamento térmico simplificado do condutor de cobre",
+      "valor": "S = If · Kf · √t (S em mm², If em kA, t em s; Ta = 40 °C)",
+      "norma": "NBR-15751",
+      "item": "6.2.2, Eq. 5",
+      "pagina": 13,
+      "nota": "Se der seção menor que a de 6.1, usar a mínima de 6.1."
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Constante Kf (cobre) por tipo de conexão",
+      "valor": "mecânica (aparafusada/pressão) 11,5; solda oxiacetilênica 9,2; solda exotérmica 7,5; compressão 7,5",
+      "norma": "NBR-15751",
+      "item": "Tabela 3",
+      "pagina": 14
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Temperatura máxima admissível da conexão (Tm)",
+      "valor": "mecânica 250 °C; solda oxiacetilênica 450 °C; solda exotérmica 850 °C; compressão (ferramenta hidráulica) 850 °C",
+      "norma": "NBR-15751",
+      "item": "Tabela 2",
+      "pagina": 14
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Distância de passo e de toque (definição)",
+      "valor": "1,0 m (passo de uma pessoa; alcance do braço)",
+      "min": 1000,
+      "max": 1000,
+      "unidade": "mm",
+      "norma": "NBR-15751",
+      "item": "3.23; 3.24",
+      "pagina": 9,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#passo"
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Distância horizontal para a tensão de toque",
+      "valor": "1,0 m do objeto metálico tocado",
+      "min": 1000,
+      "max": 1000,
+      "unidade": "mm",
+      "norma": "NBR-15751",
+      "item": "3.24",
+      "pagina": 9,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#toque"
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Corrente de choque de curta duração admissível (0,03 s ≤ t ≤ 3 s, pessoa de 50 kg)",
+      "valor": "Ichcd = 0,116 / √t (A)",
+      "norma": "NBR-15751",
+      "item": "7.2, Eq. 6",
+      "pagina": 15
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Corrente de largar de longa duração (99,5 % da população)",
+      "valor": "homens 9 mA; mulheres 6 mA (50 %: 16 mA / 10,6 mA)",
+      "norma": "NBR-15751",
+      "item": "Tabela 4",
+      "pagina": 15
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Tempo de choque com religamento automático",
+      "valor": "intervalo tr ≤ 0,5 s: t = t1 + t2 + t3; tr > 0,5 s: t = maior de (t1, t2, t3)",
+      "norma": "NBR-15751",
+      "item": "7.2; Figura 1",
+      "pagina": 16
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Resistência do corpo humano / raio do disco do pé",
+      "valor": "Rch = 1 000 Ω; b = 0,083 m; pés a 1 m",
+      "norma": "NBR-15751",
+      "item": "7.3",
+      "pagina": 17
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Tensão de passo admissível",
+      "valor": "Ep = (Rch + 6 · Cs · ρs) · Ichcd (V)",
+      "norma": "NBR-15751",
+      "item": "7.3, Eq. 10",
+      "pagina": 17,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#passo"
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Tensão de toque admissível (curta / longa duração)",
+      "valor": "Et = (Rch + 1,5 · Cs · ρs) · Ichcd (ou · Ichld) (V)",
+      "norma": "NBR-15751",
+      "item": "7.4, Eq. 11 e 12",
+      "pagina": 18,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#toque"
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Resistividade do recobrimento — brita nº 1, 2 ou 3",
+      "valor": "3 000 Ω·m",
+      "norma": "NBR-15751",
+      "item": "Tabela 5",
+      "pagina": 18,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#brita",
+      "nota": "Valor único na tabela (colunas seco/molhado não separadas no texto extraído). A espessura da camada entra no fator de redução C (Eq. 13/14, a = 0,106 m); a norma não fixa espessura mínima."
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Resistividade do recobrimento — concreto / asfalto",
+      "valor": "concreto: seco 1 200 a 280 000, molhado 21 a 100 Ω·m; asfalto: seco 2×10⁶ a 30×10⁶, molhado 10×10³ a 6×10⁶ Ω·m",
+      "norma": "NBR-15751",
+      "item": "Tabela 5",
+      "pagina": 18
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Critério de projeto da malha",
+      "valor": "garantir corrente de falta suficiente para a proteção de retaguarda e passo/toque suportáveis; resistência baixa não garante projeto seguro, nem alta significa inseguro",
+      "norma": "NBR-15751",
+      "item": "10.1",
+      "pagina": 28
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Rabichos com injeção de correntes impulsivas (pés de torre, descidas de captores, para-raios de linha)",
+      "valor": "ligados diretamente ao eletrodo de aterramento",
+      "norma": "NBR-15751",
+      "item": "10.1",
+      "pagina": 28
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Equipamentos sujeitos à corrente de falta",
+      "valor": "dois condutores de aterramento ligados em pontos distintos da malha; sob tráfego pesado, cabos lançados frouxos",
+      "norma": "NBR-15751",
+      "item": "10.2",
+      "pagina": 28
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Estudo de passo e toque em subestação de entrada",
+      "valor": "obrigatório, para verificar necessidade de proteção adicional; rede da SE de entrada e da SE ao tempo de AT projetadas pela IEEE Std 80",
+      "norma": "PETROBRAS-N-2039",
+      "item": "5.6.1; 5.6.7; 6.1.25",
+      "pagina": 6,
+      "nota": "IEEE Std 80 não está no acervo."
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Área de manobra de chave seccionadora",
+      "valor": "malha equipotencial ou placa metálica ligada à haste de operação e à rede de aterramento",
+      "norma": "PETROBRAS-N-2039",
+      "item": "6.1.28",
+      "pagina": 11
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Malha de terra de referência na casa de comando",
+      "valor": "fitas em quadrículas da ordem de 30 a 50 cm, ligada ao anel de amortecimento em um único ponto por cabo isolado",
+      "min": 300,
+      "max": 500,
+      "unidade": "mm",
+      "norma": "NBR-15751",
+      "item": "10.4.25",
+      "pagina": 45
+    },
+    {
+      "grupo": "Malha de subestação, tensões de passo e toque",
+      "parametro": "Poste de iluminação fora da malha",
+      "valor": "caixa de brita de 1 m² × 10 cm de espessura e condutor em espiral a 20 cm abaixo do solo em volta do poste",
+      "norma": "NBR-15751",
+      "item": "10.4.14",
+      "pagina": 42,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#brita"
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "O que deve ser aterrado",
+      "valor": "todas as partes metálicas sem tensão passíveis de energização: estrutura de painel, carcaça de transformador, eletrodutos, bandejas, cercas",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.10",
+      "pagina": 27
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Chapa de aterramento de estrutura/equipamento — altura acima da base",
+      "valor": "200 mm",
+      "min": 200,
+      "max": 200,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.4",
+      "pagina": 7,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#chapa-altura",
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Chapa de aterramento (barra chata de aço soldada)",
+      "valor": "100 × 50 mm, espessura 1/4\", furo Ø 1/2\" a 75 mm da borda; conector barra-cabo fornecido pelo fabricante do equipamento/estrutura",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.4, detalhe",
+      "pagina": 7,
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Cabo de aterramento de estrutura/equipamento",
+      "valor": "cobre nu encordoado 70 mm², seguindo para a rede de aterramento a ≥ 500 mm de profundidade",
+      "min": 500,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.4",
+      "pagina": 7,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#profundidade-cabo",
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Proteção do cabo no afloramento — trecho acima do solo",
+      "valor": "150 mm",
+      "min": 150,
+      "max": 150,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figuras A.4 e A.5",
+      "pagina": 7,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#protecao-acima",
+      "nota": "Lido da figura; na cerca (Fig. A.5) é eletroduto de PVC rígido Ø 1\"."
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Proteção do cabo no afloramento — trecho abaixo do solo",
+      "valor": "300 mm",
+      "min": 300,
+      "max": 300,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figuras A.4 e A.5",
+      "pagina": 7,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#protecao-abaixo",
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Proteção do cabo nos pontos de afloramento (montagem)",
+      "valor": "eletroduto metálico ou de PVC",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.9",
+      "pagina": 27
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Ramal que atende mais de um equipamento",
+      "valor": "formar malha, com no mínimo 2 caminhos para a terra",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.8",
+      "pagina": 27
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Motores e skids metálicos",
+      "valor": "aterrados em 2 pontos distintos diametralmente opostos (salvo indicação do projeto)",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.12",
+      "pagina": 27
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Preparação do ponto de aterramento",
+      "valor": "superfícies de contato limpas; após aperto, proteger contra oxidação (tinta metálica ou pasta antioxidante)",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.5",
+      "pagina": 27
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Eletrodutos metálicos em caixas subterrâneas, entradas de subestação e sob painéis",
+      "valor": "aterrados por buchas de aterramento e conectores ligados à malha geral",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.6",
+      "pagina": 27
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Descida aérea de equipamento/estrutura em subestação",
+      "valor": "conectores aparafusados e cabo de cobre nu ≥ 70 mm² até a rede; trilhos de transformador com conector aparafusado; enterrado: solda exotérmica ou compressão",
+      "min": 70,
+      "unidade": "mm²",
+      "norma": "PETROBRAS-N-2039",
+      "item": "6.1.26 c), f), g)",
+      "pagina": 10
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Cerca de subestação — espaçamento máximo entre pontos de aterramento",
+      "valor": "3 m",
+      "max": 3000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.5, Nota 2",
+      "pagina": 8
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Cerca de subestação — ligação",
+      "valor": "conector tubo-cabo no mourão, cabo de cobre nu 70 mm², eletroduto de PVC rígido Ø 1\" (150 mm acima e 300 mm abaixo do piso), rede a ≥ 500 mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.5",
+      "pagina": 8,
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Cerca metálica dentro × fora da malha",
+      "valor": "dentro: interligada à malha em vários pontos; fora: seccionada, cada seção aterrada por 2 hastes próprias (em quadrículas distintas)",
+      "norma": "NBR-15751",
+      "item": "10.3",
+      "pagina": 28,
+      "nota": "Fora da malha, a cerca ligada à malha tem tensão de toque mais alta (Fig. 13)."
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Cercas e portões (NESC)",
+      "valor": "aterrar dos dois lados de portões e aberturas; portão ligado ao condutor/cerca; jumper enterrado atravessando a abertura; arame farpado ligado",
+      "norma": "IEEE-C2",
+      "item": "Rule 092E",
+      "pagina": 52
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Condutor de aterramento de equipamentos, eletrodutos, cabos-mensageiros e estais (NESC)",
+      "valor": "ampacidade de curta duração para a falta; sem proteção contra sobrecorrente, não menor que AWG 8 de cobre; cercas: AWG 8 Cu ou aço Stl WG nº 5",
+      "norma": "IEEE-C2",
+      "item": "Rule 093C5; 093C6",
+      "pagina": 53
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Proteção mecânica do condutor de aterramento acessível ao público (NESC)",
+      "valor": "guardas até no mínimo 2,45 m (8 ft) acima do solo ou plataforma",
+      "min": 2450,
+      "unidade": "mm",
+      "norma": "IEEE-C2",
+      "item": "Rule 093D2",
+      "pagina": 54
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Bandeja metálica como condutor de proteção — limites de ajuste de falta à terra",
+      "valor": "aço: até 600 A; alumínio: até 2 000 A; bandeja aramada nunca",
+      "norma": "PETROBRAS-N-1997",
+      "item": "8.1.2; 8.1.3; 8.1.8",
+      "pagina": 15
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Bandeja como condutor de proteção — área metálica mínima (exemplos)",
+      "valor": "60 A: 130 mm² (aço e Al); 200 A: 450 / 130 mm²; 600 A: 970 / 260 mm²; 2 000 A: Al 1 290 mm²",
+      "norma": "PETROBRAS-N-1997",
+      "item": "Tabela 1",
+      "pagina": 13
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Cordoalha de cobre entre trechos de bandeja (exemplos)",
+      "valor": "até 300 A: 25 mm²; 600 A: 50 mm²; 1 000 A: 70 mm²; 2 000 A: 150 mm²; nas duas laterais",
+      "norma": "PETROBRAS-N-1997",
+      "item": "Tabela 2; 8.1.1",
+      "pagina": 16
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Interligação da bandeja (ou do cabo de aterramento) à malha",
+      "valor": "a cada 20 m e nas extremidades inicial e final (ou via estrutura-suporte condutora aterrada)",
+      "max": 20000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1997",
+      "item": "8.2.4; 8.2.5",
+      "pagina": 16
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Infraestruturas e invólucros de instrumentos",
+      "valor": "ligar à malha eletrodutos, eletrocalhas, bandejas, armários, invólucros > 50 V e invólucros ≤ 50 V em área classificada; conexões curtas, sem passar por bandejas ou eletrodutos",
+      "norma": "PETROBRAS-N-1882",
+      "item": "15.3.7",
+      "pagina": 76
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Colunas de painel de controle/automação",
+      "valor": "barras TP (proteção), TE (eletrônica, isolada) e TSI (segurança intrínseca, isolada); conectores para cabo de cobre de 50 a 70 mm²; portas ligadas por cordoalha flexível",
+      "norma": "PETROBRAS-N-1882",
+      "item": "12.1.9; 12.2.3; 12.2.7",
+      "pagina": 67
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Malha de terra de referência (MTR) da sala de controle",
+      "valor": "cabo de cobre nu encordoado ≥ 16 mm² em retículos de 60 cm de lado, ligada à malha geral (malha única)",
+      "min": 16,
+      "unidade": "mm²",
+      "norma": "PETROBRAS-N-1882",
+      "item": "7.5.2 a 7.5.4",
+      "pagina": 21
+    },
+    {
+      "grupo": "Aterramento de equipamentos, estruturas, cercas e bandejas",
+      "parametro": "Eletrocentro / subestação abrigada",
+      "valor": "estrutura metálica contínua e equipotencializada; barra de terra exclusiva para a referência de sinal, ligada ao aterramento em um único ponto; conectores mecânicos removíveis (N-0300)",
+      "norma": "PETROBRAS-N-2039",
+      "item": "6.2.15 b), c); 6.2.18 i)",
+      "pagina": 15
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Conexões e emendas enterradas",
+      "valor": "solda exotérmica ou conectores de compressão; nas caixas de inspeção, conectores de pressão (N-0300)",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.3",
+      "pagina": 26
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Conexões na parte enterrada da rede de subestação",
+      "valor": "irreversíveis: solda exotérmica ou conectores de compressão próprios",
+      "norma": "PETROBRAS-N-2039",
+      "item": "5.6.3",
+      "pagina": 6
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Conexão mecânica enterrada (SPDA e média tensão)",
+      "valor": "em caixa de inspeção com Ø ≥ 250 mm que permita usar ferramenta; dispensada em conexões cobre/cobreado com solda exotérmica (ou compressão, na NBR 5419)",
+      "min": 250,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "5.1.4.2.6",
+      "pagina": 21,
+      "nota": "NBR 14039, 6.4.2.1.3: mesmo Ø 250 mm, dispensa só com solda exotérmica."
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Poços de inspeção na subestação",
+      "valor": "conforme N-0300, para medir continuidade e resistência da rede",
+      "norma": "PETROBRAS-N-2039",
+      "item": "5.6.2",
+      "pagina": 6
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Poço de inspeção — caixa de concreto sem fundo",
+      "valor": "450 × 450 mm externo; abertura 350 mm; profundidade 550 mm (tampa 50 + 100 + 300 + 100 de areia limpa)",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.1",
+      "pagina": 4,
+      "cota": "esquemas/aterramento-poco-inspecao.svg#caixa-lado",
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Poço de inspeção — profundidade total",
+      "valor": "550 mm",
+      "min": 550,
+      "max": 550,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.1",
+      "pagina": 4,
+      "cota": "esquemas/aterramento-poco-inspecao.svg#profundidade",
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Poço de inspeção — camada de areia limpa no fundo",
+      "valor": "100 mm",
+      "min": 100,
+      "max": 100,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.1",
+      "pagina": 4,
+      "cota": "esquemas/aterramento-poco-inspecao.svg#areia",
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Poço de inspeção — haste e conectores",
+      "valor": "haste de terra de 3/4\" ou 5/8\"; no máximo 5 conectores por haste; caixa substituível por manilha de barro vidrado Ø 300 mm ou tubo de PVC",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.1, Notas 1 e 2",
+      "pagina": 4,
+      "cota": "esquemas/aterramento-poco-inspecao.svg#haste-diametro"
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Barra de terra de distribuição em parede/coluna de concreto",
+      "valor": "barra chata de cobre 1/4\" × 2\" aparafusada em barras de aço de 1/4\"; conectores barra-cabo para cabos de 16 a 70 mm²; parafusos de bronze 3/8\" × 1\" (2 por extremidade); chumbadores 3/8\" × 2\"",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.2, Notas 1 a 3",
+      "pagina": 5,
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Barra de terra — comprimento pela quantidade de conectores",
+      "valor": "2 conectores: 280 mm; 3: 350 mm; 4: 430 mm; 5: 500 mm",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.2, tabela",
+      "pagina": 5,
+      "nota": "Lido da tabela da figura."
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Barra de terra — altura sobre o piso acabado",
+      "valor": "100 mm de afastamento + 100 mm de eletroduto de PVC rígido de proteção acima do piso",
+      "norma": "PETROBRAS-N-0300",
+      "item": "Anexo A, Figura A.2",
+      "pagina": 5,
+      "nota": "Lido da figura."
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Conexão do condutor ao eletrodo (NESC)",
+      "valor": "braçadeira, conexão brasada ou soldada, ou plugue de bronze roscado; remover pintura, ferrugem ou carepa no ponto de contato",
+      "norma": "IEEE-C2",
+      "item": "Rule 095A; 095C",
+      "pagina": 57
+    },
+    {
+      "grupo": "Conexões, barras de terra e poço de inspeção",
+      "parametro": "Conexões de aterramento em área classificada",
+      "valor": "seguras contra autoafrouxamento",
+      "norma": "NBR-IEC-60079-14",
+      "item": "6.3",
+      "pagina": 22
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Tanque de teto fixo metálico considerado autoprotegido contra raios",
+      "valor": "juntas rebitadas, aparafusadas ou soldadas; tubulações ligadas ao tanque na entrada; respiros com corta-chama (ou zona protegida por captor); teto com espessura ≥ 4 mm",
+      "min": 4,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.2.3.1",
+      "pagina": 32
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Tanque com teto não metálico",
+      "valor": "não é autoprotegido; exige captores (mastros e/ou cabos aéreos)",
+      "norma": "NBR-5419",
+      "item": "A.2.3.3",
+      "pagina": 33
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Teto flutuante externo — ligação teto–costado (NBR 5419)",
+      "valor": "condutores flexíveis ou escada articulada; com vedação suspensa em atmosfera de vapor: ligações às sapatas a cada ≤ 3 m da circunferência, com fita inox 50 × 0,5 mm (ou equivalente)",
+      "max": 3000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.2.3.2; A.2.3.2.2; A.2.3.2.3",
+      "pagina": 32,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#shunt-espacamento"
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Teto flutuante externo — shunts (API 650)",
+      "valor": "acima da vedação mais alta; inox austenítico 50 mm × 0,4 mm (28 gauge) no mínimo; espaçamento ≤ 3 m; acessórios móveis do teto (escotilhas, bocas de visita, alívio) também ligados",
+      "max": 3000,
+      "unidade": "mm",
+      "norma": "API-650",
+      "item": "C.3.1.6",
+      "pagina": 192,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#shunt-espacamento"
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Teto flutuante interno — ligação ao tanque (API 650)",
+      "valor": "no mínimo 4 shunts na região da vedação, uniformemente distribuídos, ou no mínimo 2 cabos flexíveis multifilares do teto fixo ao flutuante",
+      "norma": "API-650",
+      "item": "H.4.1.6",
+      "pagina": 269
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Equalização de potencial do teto flutuante interno / dispositivo de aterramento (Petrobras)",
+      "valor": "equalização conforme API 650; dispositivo de aterramento conforme N-0300 e NBR 5419-3",
+      "norma": "PETROBRAS-N-0270",
+      "item": "28.2; 28.3",
+      "pagina": 44
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Olhais de aterramento no costado (quando pedidos)",
+      "valor": "no mínimo 4, igualmente espaçados na base; espaçamento máximo sugerido 30 m (100 ft); olhal inox austenítico quando soldado em aço-carbono, NÃO PINTAR",
+      "max": 30000,
+      "unidade": "mm",
+      "norma": "API-650",
+      "item": "5.8.11.3; Figura 5-23",
+      "pagina": 100,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#olhal-espacamento"
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Tanque considerado aterrado (NBR 5419)",
+      "valor": "ligado a aterramento conforme 5.1.3; ou acoplado a rede de tubulações contínua e aterrada; ou vertical apoiado no solo/base de concreto com Ø ≥ 6 m (ou sobre revestimento betuminoso com Ø ≥ 15 m)",
+      "min": 6000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.2.4.1",
+      "pagina": 33,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#tanque-diametro"
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Tanque apoiado no solo, asfalto ou concreto e a estática do produto (API 650)",
+      "valor": "já é aterrado para dissipar cargas; hastes adicionais não reduzem o risco eletrostático do produto armazenado",
+      "norma": "API-650",
+      "item": "5.8.11.3, Nota",
+      "pagina": 100
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Proteção catódica de tanque e corrosão galvânica com o aterramento",
+      "valor": "crítica quando Sk/Sa > 100 (área catódica/anódica); com corrente impressa, equalizar por DPS centelhador encapsulado à prova de explosão",
+      "norma": "NBR-5419",
+      "item": "A.2.4.2",
+      "pagina": 33
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Tubulação condutiva em área classificada ou com fluido que gera estática (offshore)",
+      "valor": "resistência ≤ 10⁵ Ω/m ao longo do tubo e conexões; ≤ 10⁶ Ω de qualquer ponto para a terra",
+      "norma": "DNV-OS-D101",
+      "item": "Ch.2 Sec.6 E402",
+      "pagina": 59,
+      "nota": "Expoentes lidos do texto extraído ('105', '106'); seção referida aos tubos plásticos."
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Controle de estática em tubulações de navio/unidade (ABS)",
+      "valor": "resistência entre qualquer ponto da tubulação e o casco (através de juntas, tubo–casco) ≤ 1 MΩ: tubos e tanques independentes com fluido de ponto de fulgor ≤ 60 °C e tubos em áreas perigosas",
+      "max": 1000000,
+      "unidade": "Ω",
+      "norma": "ABS-MVR-4-2022",
+      "item": "4-6-2/9.15",
+      "pagina": 542
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Quando usar cordoalha/jumper de ligação (ABS)",
+      "valor": "tanques de carga independentes, tubo isolado do casco e carretéis removíveis; ensaio de resistência ≤ 1 MΩ na presença do vistoriador; straps em locais visíveis",
+      "norma": "ABS-MVR-4-2022",
+      "item": "4-6-2/9.15; 4-6-2/7.5",
+      "pagina": 542
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Juntas com gaxeta e conexões de mangote (navio gaseiro)",
+      "valor": "ligadas eletricamente; sem cordoalha, demonstrar resistência < 1 MΩ por junta",
+      "max": 1000000,
+      "unidade": "Ω",
+      "norma": "ABS-MVR-5C2-2022",
+      "item": "5C-8-5/7.4",
+      "pagina": 291
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Processos e equipamentos que geram ou acumulam estática",
+      "valor": "devem ter proteção específica e dispositivos de descarga elétrica",
+      "norma": "NR-10",
+      "item": "10.9.3",
+      "pagina": 9
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Transferência e enchimento de recipientes/tanques de inflamáveis",
+      "valor": "projeto deve definir medidas para eliminar/minimizar vapores e controlar geração, acúmulo e descarga de eletricidade estática",
+      "norma": "NR-20",
+      "item": "20.5.6 b)",
+      "pagina": 5
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Eletricidade estática no projeto elétrico de área classificada",
+      "valor": "medidas para reduzir seus efeitos a nível seguro (normas nacionais na falta de norma IEC)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "6.4",
+      "pagina": 22
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Bandejamento de fibra de vidro (instalação terrestre) — aterramento contra estática",
+      "valor": "cabo de cobre nu ≥ 25 mm²; todos os trechos retos, via 1 a cada 2 suportes metálicos; suporte de fibra não serve; offshore não é exigido",
+      "min": 25,
+      "unidade": "mm²",
+      "norma": "PETROBRAS-N-1997",
+      "item": "8.3.1 a 8.3.7",
+      "pagina": 17
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Bandejamento de fibra de vidro offshore — resistividade superficial e resistência para a terra",
+      "valor": "< 1 MΩ",
+      "max": 1000000,
+      "unidade": "Ω",
+      "norma": "PETROBRAS-N-1997",
+      "item": "7.5.1",
+      "pagina": 12,
+      "nota": "O valor da resistividade volumétrica não saiu no texto extraído (fórmula em imagem)."
+    },
+    {
+      "grupo": "Tanques, tubulações e eletricidade estática",
+      "parametro": "Circuito intrinsecamente seguro isolado da terra — dissipação de estática",
+      "valor": "ligação por resistência de 0,2 MΩ a 1 MΩ não é considerada aterramento",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.2.4",
+      "pagina": 41
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Esquema TN em área classificada",
+      "valor": "somente TN-S: neutro e PE separados (sem PEN) na área classificada; transição TN-C → TN-S ligada à equipotencialização em área não classificada",
+      "norma": "NBR-IEC-60079-14",
+      "item": "6.2.1",
+      "pagina": 21
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Esquema TT em zona 1 / esquema IT",
+      "valor": "TT: protegido por dispositivo DR; IT: monitor de isolamento indicando a 1ª falta à terra",
+      "norma": "NBR-IEC-60079-14",
+      "item": "6.2.2; 6.2.3",
+      "pagina": 21
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Equipotencialização em área classificada",
+      "valor": "obrigatória: partes condutivas expostas e externas ligadas ao sistema equipotencial (PE, eletrodutos, capas e armaduras de cabos, estruturas), sem usar o neutro",
+      "norma": "NBR-IEC-60079-14",
+      "item": "6.3",
+      "pagina": 22
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Partes dispensadas de ligação individual",
+      "valor": "partes fixadas com contato metálico em estrutura/tubulação já ligada; portas e janelas sem risco de tensão; invólucros de equipamento Ex i (salvo exigência do fabricante ou estática)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "6.3",
+      "pagina": 22
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Instalações com proteção catódica",
+      "valor": "não ligar ao sistema equipotencial, salvo se projetadas para isso; nenhuma proteção catódica em zona 0 sem projeto específico",
+      "norma": "NBR-IEC-60079-14",
+      "item": "6.3; 6.7",
+      "pagina": 22
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Condutor de alumínio em área classificada",
+      "valor": "só com conexões adequadas e seção ≥ 16 mm² (exceto instalações intrinsecamente seguras)",
+      "min": 16,
+      "unidade": "mm²",
+      "norma": "NBR-IEC-60079-14",
+      "item": "9.1.1",
+      "pagina": 24
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Terminal externo de ligação equipotencial de equipamento Ex com invólucro metálico",
+      "valor": "obrigatório (exceto equipamento móvel com cabo com condutor de terra ou fiação por eletroduto/cabo armado); aceitar condutor de pelo menos 4 mm²",
+      "min": 4,
+      "unidade": "mm²",
+      "norma": "NBR-IEC-60079-0",
+      "item": "15.1.2; 15.3",
+      "pagina": 42
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Blindagem de circuito intrinsecamente seguro",
+      "valor": "aterrada em um único ponto (normalmente na área não classificada); com aterramento múltiplo, condutor de terra isolado ≥ 4 mm² (16 mm² para conector tipo grampo) e isolação ensaiada a 500 V",
+      "min": 4,
+      "unidade": "mm²",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.2.2.3",
+      "pagina": 37
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Condutor de ligação de equipamento intrinsecamente seguro ao terra do equipamento associado",
+      "valor": "cobre ≥ 4 mm², instalado permanentemente (sem plugue), protegido mecanicamente",
+      "min": 4,
+      "unidade": "mm²",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.2.4",
+      "pagina": 42
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Terra de barreiras Zener (sem isolação galvânica)",
+      "valor": "impedância até o ponto de terra do sistema de potência < 1 Ω (TN-S); 2 condutores ≥ 1,5 mm² Cu cada, ou 1 condutor ≥ 4 mm² Cu",
+      "max": 1,
+      "unidade": "Ω",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.2.4",
+      "pagina": 42
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "DPS em circuito Ex ia que entra em zona 0 com risco de raio",
+      "valor": "entre cada condutor não aterrado e a estrutura; ≥ 10 kA (8/20 µs, 10 operações); ligação à estrutura ≥ 4 mm² Cu; aterramento funcional fora da zona 0, o mais perto possível",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.3",
+      "pagina": 45
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Proteção contra raios no projeto elétrico de área classificada",
+      "valor": "medidas para reduzir os efeitos a nível seguro (IEC 61024-1)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "6.5",
+      "pagina": 22
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Proteções obrigatórias em áreas classificadas (NR-10)",
+      "valor": "dispositivos como alarme e seccionamento automático contra sobretensões, sobrecorrentes, falhas de isolamento e aquecimentos",
+      "norma": "NR-10",
+      "item": "10.9.4",
+      "pagina": 9
+    },
+    {
+      "grupo": "Áreas classificadas (aterramento e ligação equipotencial)",
+      "parametro": "Inspeção do SPDA em indústria com área de risco de explosão (NBR 9518) e depósitos de inflamáveis",
+      "valor": "inspeção completa a cada 3 anos (visual anual)",
+      "norma": "NBR-5419",
+      "item": "6.3.2 b)",
+      "pagina": 28
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Chaminé de grande porte (definição)",
+      "valor": "seção do topo > 0,30 m² e/ou altura > 20 m",
+      "norma": "NBR-5419",
+      "item": "A.1",
+      "pagina": 30
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Captores de chaminé — altura acima do topo e diâmetro",
+      "valor": "0,5 m a 0,8 m acima do topo; Ø ≥ 15 mm; maciços de cobre, inox ou monel",
+      "min": 500,
+      "max": 800,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.1.2; A.1.2.1",
+      "pagina": 30,
+      "cota": "esquemas/spda-captacao-descidas.svg#chamine"
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Captores de chaminé — espaçamento",
+      "valor": "≤ 2,5 m ao longo do perímetro; em seção quadrada/retangular, a ≤ 0,6 m dos cantos; interligados em anel na base",
+      "max": 2500,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.1.2; A.1.2.2",
+      "pagina": 30
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Chaminé com cobertura ou costado de chapa de aço",
+      "valor": "cobertura contínua ≥ 4 mm dispensa captores; chaminé metálica com chapa ≥ 4 mm dispensa captores e descidas (só aterramento)",
+      "min": 4,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.1.2.3; A.1.9",
+      "pagina": 30
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Descidas de chaminé",
+      "valor": "no mínimo 2, em lados opostos; anéis no solo ou a ≤ 3,5 m da base e a cada ≈ 20 m; proteção mecânica até 2,5 m",
+      "norma": "NBR-5419",
+      "item": "A.1.3; A.1.3.1; A.1.3.2",
+      "pagina": 30
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Fixação dos condutores em chaminé",
+      "valor": "verticais a cada ≤ 2 m; horizontais a cada ≤ 0,6 m; fixadores de cobre, bronze ou inox",
+      "norma": "NBR-5419",
+      "item": "A.1.4",
+      "pagina": 31
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Conectores em chaminé",
+      "valor": "sem emendas nas descidas; contato ≥ 35 mm no sentido longitudinal e ensaio de tração de 900 N",
+      "norma": "NBR-5419",
+      "item": "A.1.5",
+      "pagina": 31
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Equipotencialização em chaminé",
+      "valor": "escadas, plataformas, tubos e suportes de luz de obstáculo ligados às descidas na base, no topo e a cada 20 m; massas a até 2 m da base ligadas ao aterramento da chaminé",
+      "norma": "NBR-5419",
+      "item": "A.1.7; A.1.7.1",
+      "pagina": 31
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Chaminé metálica adjacente a estrutura",
+      "valor": "se a até 2 m, ligar ao SPDA da estrutura",
+      "max": 2000,
+      "unidade": "mm",
+      "norma": "NBR-5419",
+      "item": "A.1.9.1",
+      "pagina": 31
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Mastro de antena sobre estrutura",
+      "valor": "ligado ao SPDA por solda exotérmica ou braçadeira com 2 parafusos M8 (condutor das Tabelas 6/7); sem SPDA, condutor exclusivo ≥ 16 mm² Cu até eletrodo",
+      "min": 16,
+      "unidade": "mm²",
+      "norma": "NBR-5419",
+      "item": "A.3.1",
+      "pagina": 33
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Guindastes, gruas, elevadores e guinchos metálicos",
+      "valor": "podem ser elementos naturais do SPDA se contínuos na vertical, aterrados por malha ou ligados ao aterramento do SPDA",
+      "norma": "NBR-5419",
+      "item": "A.4",
+      "pagina": 34
+    },
+    {
+      "grupo": "Estruturas especiais (chaminés, antenas, guindastes)",
+      "parametro": "Torre de telecomunicação dentro da malha de subestação",
+      "valor": "um pé da torre e a descida do captor ligados a hastes e destas à malha",
+      "norma": "NBR-15751",
+      "item": "10.4.17.1",
+      "pagina": 43
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Método de medição da resistência de aterramento",
+      "valor": "queda de potencial com terrômetro (ou voltímetro/amperímetro); multímetro NÃO é admissível",
+      "norma": "NBR-5419",
+      "item": "6.4 d)",
+      "pagina": 29
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Distância do eletrodo de corrente (queda de potencial)",
+      "valor": "da periferia do sistema ensaiado: ≥ 3 × a maior dimensão do sistema",
+      "norma": "NBR-15749",
+      "item": "6.1.5.4",
+      "pagina": 13,
+      "cota": "esquemas/aterramento-queda-potencial.svg#dist-c",
+      "nota": "Cópia OCR."
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Passo de deslocamento da sonda de potencial",
+      "valor": "intervalos regulares de 5 % da distância d, a partir da periferia do sistema",
+      "norma": "NBR-15749",
+      "item": "6.1.4",
+      "pagina": 11,
+      "cota": "esquemas/aterramento-queda-potencial.svg#dist-p",
+      "nota": "Cópia OCR."
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Verificação do patamar",
+      "valor": "deslocar a sonda ± 5 % de d; sem sobreposição de zonas de influência se a diferença entre as leituras ≤ 10 % do valor medido",
+      "max": 10,
+      "unidade": "%",
+      "norma": "NBR-15749",
+      "item": "6.1.5.4",
+      "pagina": 13,
+      "nota": "Cópia OCR."
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Posição teórica da sonda para o valor verdadeiro",
+      "valor": "62 % de d (solo homogêneo, sistema com maior dimensão < 10 m, sonda no mesmo sentido do eletrodo de corrente)",
+      "norma": "NBR-15749",
+      "item": "6.1.7.3",
+      "pagina": 14,
+      "cota": "esquemas/aterramento-queda-potencial.svg#dist-p",
+      "nota": "Cópia OCR. Em solo de duas camadas a posição muda (Figura 5)."
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Interferências entre os eletrodos auxiliares",
+      "valor": "o eletrodo de corrente não pode ter, entre ele e o sistema ensaiado, cabos enterrados, tubulações metálicas ou contrapesos",
+      "norma": "NBR-15749",
+      "item": "6.1.6",
+      "pagina": 13
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Injeção de alta corrente — distância do eletrodo de corrente",
+      "valor": "> 5 × a maior dimensão do sistema ensaiado; sonda deslocada a 90° a 180° da direção do circuito de corrente",
+      "norma": "NBR-15749",
+      "item": "6.2.2; 6.2.3",
+      "pagina": 17,
+      "nota": "Cópia OCR."
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Injeção de alta corrente — eletrodo auxiliar remoto",
+      "valor": "outra subestação a > 20 km, ou torre aterrada a > 5 km",
+      "norma": "NBR-15749",
+      "item": "6.2.4; Figura 6",
+      "pagina": 18,
+      "nota": "Lido do texto da figura (cópia OCR)."
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Medição de tensão de toque",
+      "valor": "entre a parte metálica aterrada e o eletrodo de potencial a 1 m dela; voltímetro de alta impedância (≥ 1 MΩ/V)",
+      "norma": "NBR-15749",
+      "item": "7.3; 7.4",
+      "pagina": 20,
+      "cota": "esquemas/aterramento-equipamento-tanque.svg#toque",
+      "nota": "Cópia OCR."
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Erro máximo de operação do terrômetro",
+      "valor": "≤ 30 % do valor medido, no campo de medida",
+      "max": 30,
+      "unidade": "%",
+      "norma": "NBR-15749",
+      "item": "C.3.3",
+      "pagina": 33,
+      "nota": "Cópia OCR."
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Segurança durante a medição",
+      "valor": "calçados e luvas isolantes compatíveis; não medir sob condição atmosférica adversa (raios); afastar pessoas e animais dos eletrodos",
+      "norma": "NBR-15749",
+      "item": "5.1",
+      "pagina": 10
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Ensaio de continuidade das armaduras",
+      "valor": "corrente ≥ 1 A entre extremos, método a 4 fios (miliohmímetro/microhmímetro); resultados de mesma ordem e < 1 Ω; multímetro não serve",
+      "min": 1,
+      "unidade": "A",
+      "norma": "NBR-5419",
+      "item": "Anexo E, E.1 a E.4",
+      "pagina": 48
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Comissionamento Petrobras do aterramento",
+      "valor": "medir resistência pela NBR 15749 e conferir com o valor de projeto; em SE ao tempo de AT, medir passo e toque; continuidade entre malhas (IEEE 81) e de todos os pontos de aterramento até a malha",
+      "norma": "PETROBRAS-N-1600",
+      "item": "7.4.7; 9.2.2 a 9.2.4",
+      "pagina": 27
+    },
+    {
+      "grupo": "Medição da resistência de aterramento e de potenciais",
+      "parametro": "Inspeção visual no comissionamento",
+      "valor": "aterramento de equipamentos elétricos e mecânicos, de skids, do SPDA; alinhamento, fixação e conexão de captores e descidas",
+      "norma": "PETROBRAS-N-1600",
+      "item": "9.2.1",
+      "pagina": 35
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Inspeção visual do SPDA",
+      "valor": "anual",
+      "norma": "NBR-5419",
+      "item": "6.3.1",
+      "pagina": 28
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Inspeção completa — estruturas residenciais, comerciais, administrativas, agrícolas, industriais (sem área de risco)",
+      "valor": "a cada 5 anos",
+      "norma": "NBR-5419",
+      "item": "6.3.2 a)",
+      "pagina": 28
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Inspeção completa — grandes concentrações públicas, indústrias com área de risco de explosão, depósitos de inflamáveis",
+      "valor": "a cada 3 anos",
+      "norma": "NBR-5419",
+      "item": "6.3.2 b)",
+      "pagina": 28
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Inspeção completa — munição/explosivos ou corrosão atmosférica severa (litoral, atmosfera industrial agressiva)",
+      "valor": "a cada 1 ano",
+      "norma": "NBR-5419",
+      "item": "6.3.2 c)",
+      "pagina": 28
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Momentos de inspeção",
+      "valor": "durante a construção (eletrodos e armaduras); após a instalação; periodicamente; após modificação/reparo; após o SPDA ser atingido por raio",
+      "norma": "NBR-5419",
+      "item": "6.2",
+      "pagina": 28
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "O que a inspeção verifica",
+      "valor": "conformidade com o projeto; estado, fixação e corrosão das conexões; resistência compatível com arranjo e solo (exceto aterramento por fundações); ampliações integradas ao SPDA",
+      "norma": "NBR-5419",
+      "item": "6.1",
+      "pagina": 28
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Documentação mantida no local",
+      "valor": "estudo de necessidade e nível de proteção (Anexo B); desenhos em escala; resistividade e estratificação do solo (camadas, espessuras, resistividades); registro das resistências medidas",
+      "norma": "NBR-5419",
+      "item": "6.4",
+      "pagina": 29
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Prontuário de instalações elétricas (NR-10)",
+      "valor": "obrigatório com carga instalada > 75 kW; inclui documentação das inspeções e medições do SPDA e dos aterramentos",
+      "min": 75,
+      "unidade": "kW",
+      "norma": "NR-10",
+      "item": "10.2.4 b)",
+      "pagina": 1
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Esquemas unifilares (NR-10)",
+      "valor": "atualizados, com as especificações do sistema de aterramento e dispositivos de proteção",
+      "norma": "NR-10",
+      "item": "10.2.3",
+      "pagina": 1
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Projeto elétrico (NR-10) — aterramento",
+      "valor": "definir o esquema de aterramento, a interligação ou não de neutro e PE e o aterramento das partes condutoras; prever aterramento temporário e, quando viável, seccionadores com equipotencialização e aterramento fixos",
+      "norma": "NR-10",
+      "item": "10.3.4 a 10.3.6",
+      "pagina": 3
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Desenergização para trabalho (NR-10)",
+      "valor": "sequência: seccionamento; impedimento de reenergização; constatação de ausência de tensão; aterramento temporário com equipotencialização dos condutores; proteção dos elementos energizados; sinalização",
+      "norma": "NR-10",
+      "item": "10.5.1",
+      "pagina": 5
+    },
+    {
+      "grupo": "Inspeção, periodicidade e documentação",
+      "parametro": "Aterramento elétrico (NR-10)",
+      "valor": "conforme regulamentação dos órgãos competentes; na falta, normas internacionais vigentes",
+      "norma": "NR-10",
+      "item": "10.2.8.3",
+      "pagina": 2
+    }
+  ],
+  "notas": [
+    {
+      "tipo": "atencao",
+      "texto": "Edição da NBR 5419: o acervo tem só a NBR 5419:2005 (base IEC 61024-1), usada nesta ficha. A série NBR 5419-1 a -4:2015 (gerenciamento de risco, 'classes' I a IV do SPDA, outra tabela de distâncias e seções) a substituiu e é a citada pela Petrobras N-2039 (SPDA de subestação na classe I da NBR 5419-3) e N-0270 (dispositivo de aterramento de tanque). Confirmar a edição exigida pelo contrato antes de aplicar raios, ângulos, espaçamentos e seções."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Resistência de aterramento — não há um valor único: NBR 5419:2005 recomenda cerca de 10 Ω para SPDA com eletrodos não naturais (o arranjo importa mais que o valor; solo rochoso exige justificativa); NBR 14039 recomenda ordem de 10 Ω em média tensão; o NESC (IEEE C2) pede ≤ 25 Ω por eletrodo em sistema com um só aterramento (senão, 2 eletrodos em paralelo); NBR 15751 diz que resistência baixa não garante segurança — em subestação o critério são as tensões de passo e toque. Petrobras N-1600 manda conferir o valor indicado no projeto."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Seção mínima do cabo de aterramento varia com a função: NBR 5410 aceita 16 mm² de cobre enterrado protegido contra corrosão (50 mm² sem proteção); NBR 5419 pede 50 mm² de cobre para eletrodo do SPDA; NBR 15751 pede 50 mm² de cobre na malha de subestação; Petrobras (N-1600, N-2039, N-0300) usa 70 mm² de cobre nu para rede de aterramento e descidas de equipamentos; N-1882 usa 16 mm² na malha de terra de referência da sala de controle e N-1997 25 mm² no aterramento de bandejas de fibra."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Profundidade do condutor enterrado: 0,5 m (NBR 5419 anel/radiais; NBR 5410 anel no concreto; NBR 15751 malha, ou 0,25 m sob piso concretado/rocha; N-1600 e N-0300 rede de aterramento); 0,60 m (NBR 14039 eletrodos horizontais; N-2039 anel de subestação de área); 450 mm (NESC, fio/contrapeso). Usar a mais exigente aplicável ao projeto."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Haste de aterramento: NESC exige ≥ 2,45 m cravada, Ø ≥ 15 mm (aço) ou 12 mm (cobreada/inox) e espaçamento recomendado ≥ 1,8 m; NBR 14039 lista hastes de Ø 15 mm com 2,00 m ou 2,40 m; NBR 5419 manda espaçar hastes em paralelo no mínimo pelo seu comprimento; N-0300 usa haste de 3/4\" ou 5/8\" no poço de inspeção."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Estática em tubulações: os critérios numéricos do acervo são navais/offshore — ABS (≤ 1 MΩ entre qualquer ponto da tubulação e o casco; juntas < 1 MΩ em gaseiros) e DNV-OS-D101 (≤ 10⁵ Ω/m e ≤ 10⁶ Ω para a terra em tubulação condutiva). As normas de terra (NR-10, NR-20, NBR IEC 60079-14) só exigem controlar a estática, sem valor; API RP 2003, NFPA 77 e IEC 60079-32 não estão no acervo."
+    },
+    {
+      "tipo": "info",
+      "texto": "Área classificada: em zona 1/2 só TN-S (sem PEN), TT com DR e IT com monitor de isolamento; equipotencialização de todas as partes condutivas é obrigatória, com conexões seguras contra afrouxamento; equipamento Ex com invólucro metálico tem terminal externo para condutor ≥ 4 mm²; partes com proteção catódica não vão ao sistema equipotencial (salvo projeto específico)."
+    },
+    {
+      "tipo": "info",
+      "texto": "Tanques: o tanque metálico de teto fixo com teto ≥ 4 mm, juntas soldadas/rebitadas/aparafusadas, tubulações ligadas na entrada e respiros com corta-chama é autoprotegido contra raios (NBR 5419 A.2.3.1). Um tanque vertical apoiado no solo ou em base de concreto com Ø ≥ 6 m já é considerado aterrado; API 650 lembra que hastes extras não reduzem o risco eletrostático do produto. Teto flutuante: shunts a cada ≤ 3 m (API 650 e NBR 5419)."
+    },
+    {
+      "tipo": "dica",
+      "texto": "Medição pelo método da queda de potencial: eletrodo de corrente a ≥ 3 × a maior dimensão da malha; mover a sonda em passos de 5 % da distância e confirmar o patamar (± 5 % de d, diferença ≤ 10 %); em malha pequena e solo homogêneo, a leitura com a sonda a 62 % da distância é a verdadeira. Nunca usar multímetro (NBR 5419)."
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "spda-nbr5419-tab1-captores",
+      "titulo": "NBR 5419:2005 — posicionamento de captores por nível de proteção (esfera rolante, ângulo Franklin, malha)",
+      "norma": "NBR-5419",
+      "item": "Tabela 1",
+      "pagina": 12,
+      "consulta": false,
+      "colunas": [
+        "Nível de proteção",
+        "R — raio da esfera rolante (m)",
+        "α para h 0–20 m",
+        "α para h 21–30 m",
+        "α para h 31–45 m",
+        "α para h 46–60 m",
+        "α para h > 60 m",
+        "Largura máx. do módulo da malha (m)"
+      ],
+      "linhas": [
+        [
+          "I",
+          20,
+          "25°",
+          "só esfera/malha",
+          "só esfera/malha",
+          "só esfera/malha",
+          "só Faraday",
+          5
+        ],
+        [
+          "II",
+          30,
+          "35°",
+          "25°",
+          "só esfera/malha",
+          "só esfera/malha",
+          "só Faraday",
+          10
+        ],
+        [
+          "III",
+          45,
+          "45°",
+          "35°",
+          "25°",
+          "só esfera/malha",
+          "só Faraday",
+          10
+        ],
+        [
+          "IV",
+          60,
+          "55°",
+          "45°",
+          "35°",
+          "25°",
+          "só Faraday",
+          20
+        ]
+      ],
+      "nota": "'só esfera/malha' = aplicam-se somente o método eletrogeométrico, malha ou gaiola de Faraday (nota 1); 'só Faraday' = somente gaiola de Faraday (nota 2). Módulo da malha: anel fechado com comprimento ≤ 2 × largura.",
+      "figuras": [
+        "esquemas/spda-captacao-descidas.svg"
+      ],
+      "cotas": {
+        "R — raio da esfera rolante (m)": "esquemas/spda-captacao-descidas.svg#raio-esfera",
+        "α para h 0–20 m": "esquemas/spda-captacao-descidas.svg#angulo-protecao",
+        "α para h 21–30 m": "esquemas/spda-captacao-descidas.svg#angulo-protecao",
+        "α para h 31–45 m": "esquemas/spda-captacao-descidas.svg#angulo-protecao",
+        "α para h 46–60 m": "esquemas/spda-captacao-descidas.svg#angulo-protecao",
+        "α para h > 60 m": "esquemas/spda-captacao-descidas.svg#angulo-protecao",
+        "Largura máx. do módulo da malha (m)": "esquemas/spda-captacao-descidas.svg#malha"
+      }
+    },
+    {
+      "id": "spda-nbr5419-tab3-secoes",
+      "titulo": "NBR 5419:2005 — seções mínimas dos materiais do SPDA (mm²)",
+      "norma": "NBR-5419",
+      "item": "Tabela 3",
+      "pagina": 17,
+      "unidade": "mm²",
+      "consulta": false,
+      "colunas": [
+        "Material",
+        "Captor e anéis intermediários",
+        "Descidas (estrutura até 20 m)",
+        "Descidas (estrutura > 20 m)",
+        "Eletrodo de aterramento"
+      ],
+      "linhas": [
+        [
+          "Cobre",
+          35,
+          16,
+          35,
+          50
+        ],
+        [
+          "Alumínio",
+          70,
+          25,
+          70,
+          "não usar"
+        ],
+        [
+          "Aço galvanizado a quente ou embutido em concreto",
+          50,
+          50,
+          50,
+          80
+        ]
+      ]
+    },
+    {
+      "id": "spda-nbr5419-tab4-espessuras",
+      "titulo": "NBR 5419:2005 — espessuras mínimas dos componentes do SPDA (mm)",
+      "norma": "NBR-5419",
+      "item": "Tabela 4",
+      "pagina": 17,
+      "unidade": "mm",
+      "consulta": false,
+      "colunas": [
+        "Material",
+        "Captor — não gera ponto quente (NPQ)",
+        "Captor — não perfura (NPF)",
+        "Captor — pode perfurar (PPF)",
+        "Descidas",
+        "Aterramento"
+      ],
+      "linhas": [
+        [
+          "Aço galvanizado a quente",
+          4,
+          2.5,
+          0.5,
+          0.5,
+          4
+        ],
+        [
+          "Cobre",
+          5,
+          2.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          "Alumínio",
+          7,
+          2.5,
+          0.5,
+          0.5,
+          "não usar"
+        ],
+        [
+          "Aço inox",
+          4,
+          2.5,
+          0.5,
+          0.5,
+          5
+        ]
+      ],
+      "nota": "Independentemente da espessura, valem as seções da Tabela 3. Aço (exceto inox) galvanizado a quente (NBR 6323) ou com cobre ≥ 254 µm (NBR 13571)."
+    },
+    {
+      "id": "spda-nbr5419-tab6-7-equipotencial",
+      "titulo": "NBR 5419:2005 — seções mínimas dos condutores de ligação equipotencial (mm², níveis I a IV)",
+      "norma": "NBR-5419",
+      "item": "Tabelas 6 e 7",
+      "pagina": 24,
+      "unidade": "mm²",
+      "consulta": false,
+      "colunas": [
+        "Material",
+        "Parte substancial da corrente do raio (Tab. 6)",
+        "Parte reduzida da corrente (Tab. 7)"
+      ],
+      "linhas": [
+        [
+          "Cobre",
+          16,
+          6
+        ],
+        [
+          "Alumínio",
+          25,
+          10
+        ],
+        [
+          "Aço",
+          50,
+          16
+        ]
+      ]
+    },
+    {
+      "id": "spda-nbr5419-fatores-b",
+      "titulo": "NBR 5419:2005 — fatores de ponderação do risco (Ndc = Nd × A × B × C × D × E)",
+      "norma": "NBR-5419",
+      "item": "Tabelas B.1 a B.5",
+      "pagina": 39,
+      "consulta": false,
+      "colunas": [
+        "Fator — situação",
+        "Valor"
+      ],
+      "linhas": [
+        [
+          "A — casas e estruturas de porte equivalente",
+          0.3
+        ],
+        [
+          "A — casas com antena externa",
+          0.7
+        ],
+        [
+          "A — fábricas, oficinas e laboratórios",
+          1.0
+        ],
+        [
+          "A — escritórios, hotéis, apartamentos",
+          1.2
+        ],
+        [
+          "A — locais de afluência de público",
+          1.3
+        ],
+        [
+          "A — escolas, hospitais, creches, múltiplas atividades",
+          1.7
+        ],
+        [
+          "B — estrutura de aço revestida, cobertura não metálica",
+          0.2
+        ],
+        [
+          "B — concreto armado, cobertura não metálica",
+          0.4
+        ],
+        [
+          "B — aço revestida ou concreto armado, cobertura metálica",
+          0.8
+        ],
+        [
+          "B — alvenaria ou concreto simples (exceto cobertura metálica/palha)",
+          1.0
+        ],
+        [
+          "B — madeira ou revestida de madeira (exceto cobertura metálica/palha)",
+          1.4
+        ],
+        [
+          "B — madeira, alvenaria ou concreto simples com cobertura metálica",
+          1.7
+        ],
+        [
+          "B — qualquer estrutura com teto de palha",
+          2.0
+        ],
+        [
+          "C — residências, escritórios, fábricas sem objetos de valor",
+          0.3
+        ],
+        [
+          "C — estruturas industriais/agrícolas com objetos suscetíveis",
+          0.8
+        ],
+        [
+          "C — subestações, usinas de gás, centrais telefônicas, rádio",
+          1.0
+        ],
+        [
+          "C — indústrias estratégicas, monumentos, museus",
+          1.3
+        ],
+        [
+          "C — escolas, hospitais, creches, afluência de público",
+          1.7
+        ],
+        [
+          "D — área com estruturas/árvores de mesma altura ou mais altas",
+          0.4
+        ],
+        [
+          "D — área com poucas estruturas de altura similar",
+          1.0
+        ],
+        [
+          "D — completamente isolada ou ≥ 2 × a altura das vizinhas",
+          2.0
+        ],
+        [
+          "E — planície",
+          0.3
+        ],
+        [
+          "E — elevações moderadas, colinas",
+          1.0
+        ],
+        [
+          "E — montanhas de 300 m a 900 m",
+          1.3
+        ],
+        [
+          "E — montanhas acima de 900 m",
+          1.7
+        ]
+      ],
+      "nota": "Estruturas de metal aparente contínuas até o solo estão fora da Tabela B.2 (só precisam de aterramento). Para atividades múltiplas, usar o fator A do caso mais severo."
+    },
+    {
+      "id": "aterr-nbr5410-tab51-eletrodos",
+      "titulo": "NBR 5410:2004 — eletrodos de aterramento diretamente enterrados: dimensões mínimas (corrosão e resistência mecânica)",
+      "norma": "NBR-5410",
+      "item": "Tabela 51",
+      "pagina": 151,
+      "consulta": false,
+      "colunas": [
+        "Material / superfície — forma",
+        "Diâmetro (mm)",
+        "Seção (mm²)",
+        "Espessura do material (mm)",
+        "Espessura média do revestimento (µm)"
+      ],
+      "linhas": [
+        [
+          "Aço zincado a quente ou inox — fita (cantos arredondados)",
+          "",
+          100,
+          3,
+          70
+        ],
+        [
+          "Aço zincado a quente ou inox — perfil",
+          "",
+          120,
+          3,
+          70
+        ],
+        [
+          "Aço zincado a quente ou inox — haste circular (profundidade)",
+          15,
+          "",
+          "",
+          70
+        ],
+        [
+          "Aço zincado a quente ou inox — cabo circular",
+          "",
+          95,
+          "",
+          50
+        ],
+        [
+          "Aço zincado a quente ou inox — tubo",
+          25,
+          "",
+          2,
+          55
+        ],
+        [
+          "Aço com capa de cobre — haste circular (profundidade)",
+          15,
+          "",
+          "",
+          2000
+        ],
+        [
+          "Aço revestido de cobre por eletrodeposição — haste circular (profundidade)",
+          15,
+          "",
+          "",
+          254
+        ],
+        [
+          "Cobre nu — fita",
+          "",
+          50,
+          2,
+          ""
+        ],
+        [
+          "Cobre nu — cabo circular",
+          "",
+          50,
+          "",
+          ""
+        ],
+        [
+          "Cobre nu — cordoalha",
+          "1,8 (cada veio)",
+          50,
+          "",
+          ""
+        ],
+        [
+          "Cobre nu — tubo",
+          20,
+          "",
+          2,
+          ""
+        ],
+        [
+          "Cobre zincado — fita",
+          "",
+          50,
+          2,
+          40
+        ]
+      ],
+      "nota": "Aço zincado/inox e cobre nu podem ser embutidos no concreto. Unidade do revestimento em µm (o cabeçalho extraído é ambíguo; 254 coincide com o cobre de 254 µm da NBR 5419/NBR 13571). Tabela em duas partes."
+    },
+    {
+      "id": "aterr-nbr14039-tab39-eletrodos",
+      "titulo": "NBR 14039:2005 — eletrodos de aterramento convencionais (média tensão)",
+      "norma": "NBR-14039",
+      "item": "Tabela 39",
+      "pagina": 78,
+      "consulta": false,
+      "colunas": [
+        "Eletrodo",
+        "Dimensões mínimas",
+        "Instalação"
+      ],
+      "linhas": [
+        [
+          "Tubo de aço zincado",
+          "2,40 m de comprimento, Ø nominal 25 mm",
+          "cravação totalmente vertical"
+        ],
+        [
+          "Perfil de aço zincado",
+          "cantoneira 20 × 20 × 3 mm, 2,40 m",
+          "cravação totalmente vertical"
+        ],
+        [
+          "Haste de aço zincado",
+          "Ø 15 mm, 2,00 m ou 2,40 m",
+          "cravação totalmente vertical"
+        ],
+        [
+          "Haste de aço revestida de cobre",
+          "Ø 15 mm, 2,00 m ou 2,40 m",
+          "cravação totalmente vertical"
+        ],
+        [
+          "Haste de cobre",
+          "Ø 15 mm, 2,00 m ou 2,40 m",
+          "cravação totalmente vertical"
+        ],
+        [
+          "Fita de cobre",
+          "50 mm², 2 mm de espessura, 10 m",
+          "≥ 0,60 m de profundidade, largura na vertical"
+        ],
+        [
+          "Fita de aço galvanizado",
+          "100 mm², 3 mm de espessura, 10 m",
+          "≥ 0,60 m de profundidade, largura na vertical"
+        ],
+        [
+          "Cabo de cobre",
+          "50 mm², 10 m",
+          "≥ 0,60 m de profundidade, horizontal"
+        ],
+        [
+          "Cabo de aço zincado",
+          "95 mm², 10 m",
+          "≥ 0,60 m de profundidade, horizontal"
+        ],
+        [
+          "Cabo de aço cobreado",
+          "50 mm², 10 m",
+          "≥ 0,60 m de profundidade, horizontal"
+        ]
+      ],
+      "nota": "Texto de cópia OCR."
+    },
+    {
+      "id": "aterr-nbr15751-conexoes",
+      "titulo": "NBR 15751:2009 — conexões de malha: temperatura máxima (Tm) e constante Kf do cobre",
+      "norma": "NBR-15751",
+      "item": "Tabelas 2 e 3",
+      "pagina": 14,
+      "consulta": false,
+      "colunas": [
+        "Conexão",
+        "Tm (°C)",
+        "Kf (cobre, Ta = 40 °C)"
+      ],
+      "linhas": [
+        [
+          "Mecânica (aparafusada ou por pressão)",
+          250,
+          11.5
+        ],
+        [
+          "Solda oxiacetilênica",
+          450,
+          9.2
+        ],
+        [
+          "Solda exotérmica",
+          850,
+          7.5
+        ],
+        [
+          "Compressão (ferramenta hidráulica)",
+          850,
+          7.5
+        ]
+      ],
+      "nota": "S (mm²) = If (kA) · Kf · √t (s). Se o resultado for menor que a seção mecânica mínima (cobre 50 mm²; aço 38 mm²), usar a mínima."
+    },
+    {
+      "id": "aterr-nbr15751-tab1-condutores",
+      "titulo": "NBR 15751:2009 — parâmetros dos condutores de malha (equação de Onderdonk)",
+      "norma": "NBR-15751",
+      "item": "Tabela 1",
+      "pagina": 13,
+      "consulta": false,
+      "colunas": [
+        "Condutor",
+        "Condutância (%)",
+        "α0 (0 °C)",
+        "αr (20 °C)",
+        "Temperatura de fusão (°C)",
+        "ρr 20 °C (µΩ·cm)",
+        "TCAP (J/(cm³·°C))"
+      ],
+      "linhas": [
+        [
+          "Cobre macio",
+          100.0,
+          0.00427,
+          0.00393,
+          1083,
+          1.724,
+          3.422
+        ],
+        [
+          "Cobre duro",
+          97.0,
+          0.00413,
+          0.00381,
+          1084,
+          1.777,
+          3.422
+        ],
+        [
+          "Aço cobreado 40 %",
+          40.0,
+          0.00408,
+          0.00378,
+          1084,
+          4.397,
+          3.846
+        ],
+        [
+          "Aço cobreado 30 %",
+          30.0,
+          0.00408,
+          0.00378,
+          1084,
+          5.862,
+          3.846
+        ],
+        [
+          "Haste de aço cobreado",
+          20.0,
+          0.00408,
+          0.00378,
+          1084,
+          8.62,
+          3.846
+        ],
+        [
+          "Fio de alumínio",
+          61.0,
+          0.00439,
+          0.00403,
+          657,
+          2.862,
+          2.556
+        ],
+        [
+          "Liga de alumínio 5005",
+          53.5,
+          0.0038,
+          0.00353,
+          660,
+          3.222,
+          2.598
+        ],
+        [
+          "Liga de alumínio 6201",
+          52.5,
+          0.00373,
+          0.00347,
+          660,
+          3.284,
+          2.598
+        ],
+        [
+          "Aço-alumínio",
+          20.3,
+          0.00388,
+          0.0036,
+          660,
+          8.48,
+          2.67
+        ],
+        [
+          "Aço 1020",
+          10.8,
+          0.00165,
+          0.0016,
+          1510,
+          15.9,
+          3.28
+        ],
+        [
+          "Haste de aço (revestida de inox)",
+          9.8,
+          0.00165,
+          0.0016,
+          1400,
+          17.5,
+          4.44
+        ],
+        [
+          "Aço zincado",
+          8.5,
+          0.00341,
+          0.0032,
+          419,
+          20.1,
+          3.931
+        ],
+        [
+          "Aço inoxidável 304",
+          2.4,
+          0.00134,
+          0.0013,
+          1400,
+          72.0,
+          4.032
+        ]
+      ],
+      "nota": "Aço cobreado com 254 µm de cobre; haste de aço com 508 µm de inox 304 sobre aço 1020. Unidade de ρr: µΩ·cm (cobre macio = 1,724); o cabeçalho extraído só mostra 'ρr (20 °C)'."
+    },
+    {
+      "id": "aterr-n1997-tab1-area-bandeja",
+      "titulo": "Petrobras N-1997 — área metálica mínima da bandeja usada como condutor de proteção (mm²)",
+      "norma": "PETROBRAS-N-1997",
+      "item": "Tabela 1",
+      "pagina": 13,
+      "unidade": "mm²",
+      "consulta": false,
+      "colunas": [
+        "Maior ajuste de proteção de falta à terra (A)",
+        "Bandeja de aço",
+        "Bandeja de alumínio"
+      ],
+      "linhas": [
+        [
+          60,
+          130,
+          130
+        ],
+        [
+          100,
+          260,
+          130
+        ],
+        [
+          200,
+          450,
+          130
+        ],
+        [
+          400,
+          650,
+          260
+        ],
+        [
+          600,
+          970,
+          260
+        ],
+        [
+          1000,
+          "não admitida",
+          390
+        ],
+        [
+          1200,
+          "não admitida",
+          650
+        ],
+        [
+          1600,
+          "não admitida",
+          970
+        ],
+        [
+          2000,
+          "não admitida",
+          1290
+        ]
+      ]
+    },
+    {
+      "id": "aterr-n1997-tab2-cordoalha",
+      "titulo": "Petrobras N-1997 — seção mínima da cordoalha de cobre entre trechos de bandeja usada como condutor de proteção (mm²)",
+      "norma": "PETROBRAS-N-1997",
+      "item": "Tabela 2",
+      "pagina": 16,
+      "unidade": "mm²",
+      "consulta": false,
+      "colunas": [
+        "Ajuste máximo da proteção de sobrecorrente a montante (A)",
+        "Seção do condutor de cobre"
+      ],
+      "linhas": [
+        [
+          "15 a 300",
+          25
+        ],
+        [
+          400,
+          35
+        ],
+        [
+          500,
+          35
+        ],
+        [
+          600,
+          50
+        ],
+        [
+          800,
+          70
+        ],
+        [
+          1000,
+          70
+        ],
+        [
+          1200,
+          95
+        ],
+        [
+          1600,
+          120
+        ],
+        [
+          2000,
+          150
+        ],
+        [
+          2500,
+          185
+        ],
+        [
+          3000,
+          240
+        ],
+        [
+          4000,
+          300
+        ],
+        [
+          5000,
+          400
+        ],
+        [
+          6000,
+          400
+        ]
+      ]
+    }
+  ]
+}
