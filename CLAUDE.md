@@ -222,7 +222,17 @@ sinônimos (conteudo/sinonimos.json, 1 grupo por linha), build, --publico, olha 
    - Lote T4 FEITO (18/dez): isolamento-termico (188 req.; N-0250/0442/0550/0894/0896/1618/0013, NBR 8994, API 510/570,
      ASTM F683, ABS MVR), protecao-catodica (152 req.; DNV-RP-B401, N-1493/1935/2238/2298/2608/2680/2838, ASTM A972/F1182,
      SSPC GPP-16.2); +1 SVG, 37 grupos de sinônimos.
-   - Fila: aterramento/SPDA/área classificada, andaime, tratamento térmico/pré-aquecimento, teste de pressão.
+   - Lote T5 FEITO (22/dez): andaime (282 req.; NBR 6494/7678/9061, NR-18/34, SSPC-PA-3/GPP-5.2, N-2910; fora do acervo:
+     EN 12810/12811/74/1004/1808, BS 5973/TG20, OSHA 1926 L — sem classe de carga kN/m² nem torque de braçadeira),
+     aterramento-spda (258 req.; NBR 5419:2005, 5410, 15749/15751, 14039, IEEE C2, IEC 60079-14, N-0300/1600/1997/2039;
+     categoria nova "Elétrica e instrumentação"; fora do acervo: NBR 5419-1..4:2015, IEC 62305, IEEE 80/81/142, NFPA 780/77,
+     API RP 2003, IEC 60079-32-1, NBR 7117/13571/16254); +3 SVG, 53 grupos de sinônimos (180 no total).
+     No acervo T: há manuais de fabricante de andaime (`00 - Miscellaneous\Andaime tubular equipado\`) — aguardam decisão sobre catálogos.
+   - Lote T6 FEITO (22/dez): area-classificada (128 req.; N-2918, NBR IEC 60079-0/10/14, API RP 505, NR-10/20; fora do
+     acervo: NBR IEC 60079-10-1/-10-2/-17), tratamento-termico-solda (174 req.; B31.3, AWS D1.1, VIII-1 UCS-56/UW-40, N-0133;
+     fora do acervo: AWS D10.10, API RP 582/934; API 510/570, ASME I e B31.1 existem e não foram usados); 0 SVG novo
+     (falta esquema próprio de TTAT local SB/HB/GCB + termopares); 198 grupos de sinônimos.
+   - Fila: teste de pressão (hidrostático/pneumático); completar tratamento-termico-solda com ASME I/B31.1/API 510-570.
    - `referencias/` só sai depois que tudo for extraído e aproveitado ao máximo (decisão do usuário 15/dez).
    - NBR 8404/5427 ganharam páginas inteiras (conteudo/completar/nbr8404_5427.json).
 Opcional depois:

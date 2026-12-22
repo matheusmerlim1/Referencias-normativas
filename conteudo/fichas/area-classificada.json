@@ -1,0 +1,1353 @@
+{
+  "id": "area-classificada",
+  "titulo": "Área classificada (atmosferas explosivas)",
+  "categoria": "Elétrica e instrumentação",
+  "resumo": "Classificação de áreas com gás/vapor e poeira (zonas 0/1/2 e 20/21/22), extensões típicas por fonte de risco, ventilação, grupos de gás, classes de temperatura T1–T6, EPL Ga/Gb/Gc, tipos de proteção Ex por zona e requisitos de instalação (cabos, eletrodutos, selagem, IS), com NR-10/NR-20.",
+  "palavras_chave": [
+    "área classificada",
+    "areas classificadas",
+    "atmosfera explosiva",
+    "atmosferas explosivas",
+    "zona 0",
+    "zona 1",
+    "zona 2",
+    "zona 20",
+    "zona 21",
+    "zona 22",
+    "hazardous area",
+    "hazardous location",
+    "classified area",
+    "ATEX",
+    "IECEx",
+    "Ex d",
+    "Ex e",
+    "Ex i",
+    "Ex p",
+    "Ex n",
+    "Ex m",
+    "Ex o",
+    "Ex q",
+    "Ex t",
+    "à prova de explosão",
+    "explosion proof",
+    "flameproof",
+    "segurança aumentada",
+    "increased safety",
+    "segurança intrínseca",
+    "intrinsic safety",
+    "pressurizado",
+    "encapsulamento",
+    "EPL",
+    "Ga",
+    "Gb",
+    "Gc",
+    "classe de temperatura",
+    "temperature class",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "IIA",
+    "IIB",
+    "IIC",
+    "grupo de gás",
+    "gas group",
+    "fonte de risco",
+    "grau de liberação",
+    "source of release",
+    "grade of release",
+    "ventilação",
+    "trocas de ar",
+    "LII",
+    "LIE",
+    "ponto de fulgor",
+    "flash point",
+    "LAV",
+    "unidade seladora",
+    "sealing fitting",
+    "prensa-cabo Ex",
+    "cable gland",
+    "eletroduto",
+    "conduit",
+    "classificação de áreas",
+    "area classification",
+    "60079",
+    "RP 505",
+    "RP 500",
+    "N-2918",
+    "NR-10",
+    "NR-20",
+    "baterias",
+    "sala de baterias"
+  ],
+  "relacionadas": [
+    "aterramento-spda",
+    "combate-incendio",
+    "tanque-armazenamento-atmosferico",
+    "valvulas"
+  ],
+  "figuras": [
+    {
+      "arquivo": "esquemas/area-classificada-zonas.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — zonas 0, 1 e 2 em volta de uma fonte de risco e equipamento Ex.",
+      "norma": "NBR-IEC-60079-10",
+      "item": "2.5",
+      "pagina": 9,
+      "grupo": "Zonas e graus de fonte de risco"
+    },
+    {
+      "arquivo": "esquemas/area-classificada-extensoes.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — extensões típicas em torno de fontes de risco (gás pesado, leve, válvulas, bombas, tanques, baterias).",
+      "norma": "PETROBRAS-N-2918",
+      "item": "8.1, 11",
+      "pagina": 33,
+      "grupo": [
+        "Extensão das zonas — áreas abertas",
+        "Áreas internas, baterias e chama"
+      ]
+    },
+    {
+      "arquivo": "esquemas/area-classificada-api500-505.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — suspiros, tanques, edificações e raios de risco (API RP 505).",
+      "norma": "API-RP-505",
+      "item": "8.2.3.3.1",
+      "pagina": 43,
+      "grupo": "Extensão das zonas — áreas abertas"
+    },
+    {
+      "arquivo": "esquemas/ex-marcacao-temperatura-superficie.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — marcação Ex, grupo, classe de temperatura.",
+      "norma": "NBR-IEC-60079-0",
+      "item": "29",
+      "pagina": 70,
+      "grupo": [
+        "Grupos de gás e classes de temperatura",
+        "EPL — nível de proteção do equipamento"
+      ]
+    },
+    {
+      "arquivo": "esquemas/ex-involucro-prova-explosao.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — invólucro à prova de explosão: junta, interstício, entrada de cabos, IP.",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10",
+      "pagina": 29,
+      "grupo": "Instalação: cabos, eletrodutos e selagem"
+    }
+  ],
+  "requisitos": [
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Zona 0 — definição",
+      "valor": "atmosfera explosiva de gás presente continuamente, por longos períodos ou frequentemente",
+      "norma": "NBR-IEC-60079-10",
+      "item": "2.5.1",
+      "pagina": 9,
+      "cota": "esquemas/area-classificada-zonas.svg#extensao"
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Zona 1 — definição",
+      "valor": "atmosfera explosiva de gás que pode ocorrer ocasionalmente em condições normais de operação",
+      "norma": "NBR-IEC-60079-10",
+      "item": "2.5.2",
+      "pagina": 9
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Zona 2 — definição",
+      "valor": "atmosfera explosiva não prevista em operação normal; se ocorrer, persiste só por curto período",
+      "norma": "NBR-IEC-60079-10",
+      "item": "2.5.3",
+      "pagina": 9
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Fonte de risco de grau contínuo",
+      "valor": "liberação contínua, frequente ou por longos períodos",
+      "norma": "NBR-IEC-60079-10",
+      "item": "2.7.1",
+      "pagina": 10
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Fonte de risco de grau primário",
+      "valor": "liberação esperada periódica ou ocasionalmente durante a operação normal",
+      "norma": "NBR-IEC-60079-10",
+      "item": "2.7.2",
+      "pagina": 10
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Fonte de risco de grau secundário",
+      "valor": "liberação não esperada em operação normal; se ocorrer, rara e de curta duração",
+      "norma": "NBR-IEC-60079-10",
+      "item": "2.7.3",
+      "pagina": 10
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Grau da fonte → zona (regra usual)",
+      "valor": "contínuo → zona 0; primário → zona 1; secundário → zona 2 (ajustado pelo grau e disponibilidade da ventilação)",
+      "norma": "NBR-IEC-60079-10",
+      "item": "4.3, Nota 1",
+      "pagina": 14
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Liberação contínua (critério de tempo)",
+      "valor": "mistura inflamável presente ≥ 1 000 h/ano",
+      "norma": "API-RP-505",
+      "item": "6.5.8.2, Tabela 2",
+      "pagina": 27,
+      "nota": "Regra prática citada pela API RP 505 (texto OCR); a NBR IEC 60079-10 não fixa horas."
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Liberação primária (critério de tempo)",
+      "valor": "10 h/ano a 1 000 h/ano",
+      "norma": "API-RP-505",
+      "item": "6.5.8.2, Tabela 2",
+      "pagina": 27,
+      "nota": "Tabela em cópia OCR da API RP 505 (números lidos de \"i000\", \"lO\"); valores conferidos pela coerência com as porcentagens da nota da tabela (base 8 760 h/ano)."
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Liberação secundária (critério de tempo)",
+      "valor": "< 10 h/ano",
+      "norma": "API-RP-505",
+      "item": "6.5.8.2, Tabela 2",
+      "pagina": 27,
+      "nota": "Tabela em cópia OCR da API RP 505 (números lidos de \"i000\", \"lO\"); valores conferidos pela coerência com as porcentagens da nota da tabela (base 8 760 h/ano)."
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Zonas para poeiras combustíveis",
+      "valor": "zonas 20, 21 e 22 (análogas às zonas 0, 1 e 2 de gás)",
+      "norma": "PETROBRAS-N-2918",
+      "item": "Tabela 36",
+      "pagina": 99
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Gás/vapor mais leve que o ar",
+      "valor": "densidade relativa < 0,8",
+      "norma": "NBR-IEC-60079-10",
+      "item": "4.4.4, Nota 1",
+      "pagina": 16,
+      "max": 0.8
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Gás/vapor mais pesado que o ar",
+      "valor": "densidade relativa > 1,2 (entre 0,8 e 1,2 considerar as duas hipóteses)",
+      "norma": "NBR-IEC-60079-10",
+      "item": "4.4.4, Nota 1",
+      "pagina": 16,
+      "min": 1.2
+    },
+    {
+      "grupo": "Produtos: ponto de fulgor e definições legais",
+      "parametro": "Líquido inflamável para classificação de áreas (Petrobras)",
+      "valor": "ponto de fulgor < 37,8 °C",
+      "norma": "PETROBRAS-N-2918",
+      "item": "4.13.1",
+      "pagina": 28
+    },
+    {
+      "grupo": "Produtos: ponto de fulgor e definições legais",
+      "parametro": "Ponto de fulgor entre 37,8 °C e 60 °C (manuseado abaixo do PF)",
+      "valor": "distâncias reduzidas a 30 % das de líquidos com PF < 37,8 °C",
+      "norma": "PETROBRAS-N-2918",
+      "item": "4.13.3",
+      "pagina": 28,
+      "cota": "esquemas/area-classificada-extensoes.svg#dist-horizontal"
+    },
+    {
+      "grupo": "Produtos: ponto de fulgor e definições legais",
+      "parametro": "Ponto de fulgor ≥ 60 °C, à temperatura ambiente",
+      "valor": "não libera vapores capazes de formar mistura inflamável",
+      "norma": "PETROBRAS-N-2918",
+      "item": "4.13.5",
+      "pagina": 28
+    },
+    {
+      "grupo": "Produtos: ponto de fulgor e definições legais",
+      "parametro": "LAV (líquido altamente volátil) — pressão de vapor",
+      "valor": "> 276 kPa (2,81 kgf/cm²) absoluta a 37,8 °C",
+      "norma": "PETROBRAS-N-2918",
+      "item": "4.12",
+      "pagina": 27
+    },
+    {
+      "grupo": "Produtos: ponto de fulgor e definições legais",
+      "parametro": "Líquido inflamável (NR-20)",
+      "valor": "ponto de fulgor ≤ 60 °C",
+      "norma": "NR-20",
+      "item": "20.3.1",
+      "pagina": 2,
+      "nota": "Definição legal da NR-20 difere da faixa usada pela N-2918 para extensão de área (37,8 °C)."
+    },
+    {
+      "grupo": "Produtos: ponto de fulgor e definições legais",
+      "parametro": "Líquido com PF > 60 °C aquecido a T ≥ PF (NR-20)",
+      "valor": "equipara-se a líquido inflamável",
+      "norma": "NR-20",
+      "item": "20.3.1.1",
+      "pagina": 2
+    },
+    {
+      "grupo": "Produtos: ponto de fulgor e definições legais",
+      "parametro": "Líquido combustível (NR-20)",
+      "valor": "ponto de fulgor > 60 °C e ≤ 93 °C",
+      "norma": "NR-20",
+      "item": "20.3.3",
+      "pagina": 2
+    },
+    {
+      "grupo": "Produtos: ponto de fulgor e definições legais",
+      "parametro": "Gás inflamável (NR-20)",
+      "valor": "inflama com o ar a 20 °C e 101,3 kPa",
+      "norma": "NR-20",
+      "item": "20.3.2",
+      "pagina": 2
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Altura típica do volume de risco (gás pesado, área aberta)",
+      "valor": "da ordem de 0,60 m",
+      "norma": "PETROBRAS-N-2918",
+      "item": "8.1.1.1, Nota",
+      "pagina": 33,
+      "min": 600,
+      "max": 600,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#altura-volume"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Altura máxima de mistura inflamável acima da fonte (aberto)",
+      "valor": "não se espera acima de 7,5 m",
+      "norma": "PETROBRAS-N-2918",
+      "item": "8.1.1.2",
+      "pagina": 33,
+      "max": 7500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#altura-max"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Líquido inflamável — distância horizontal da mistura",
+      "valor": "normalmente < 3 m; não se espera > 15 m",
+      "norma": "PETROBRAS-N-2918",
+      "item": "8.1.1.3",
+      "pagina": 33,
+      "max": 15000,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#dist-horizontal"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "LAV — esferas de GLP / equipamentos de processo",
+      "valor": "da ordem de 50 m / não superior a 30 m",
+      "norma": "PETROBRAS-N-2918",
+      "item": "8.1.1.4",
+      "pagina": 33,
+      "cota": "esquemas/area-classificada-extensoes.svg#dist-horizontal"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Hidrogênio (densidade muito baixa) — horizontal / vertical",
+      "valor": "≤ 4,5 m / em torno de 7,5 m",
+      "norma": "PETROBRAS-N-2918",
+      "item": "8.1.2.2",
+      "pagina": 33,
+      "max": 4500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#dist-leve"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Densidade próxima do ar (ex.: eteno) — horizontal",
+      "valor": "≤ 7,5 m",
+      "norma": "PETROBRAS-N-2918",
+      "item": "8.1.2.3",
+      "pagina": 34,
+      "max": 7500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#dist-leve"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Bomba/compressor em área aberta, até 19,3 kgf/cm² — horizontal",
+      "valor": "3 m (acima dessa pressão aumenta, sem passar de 15 m)",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.4.1.1, Notas",
+      "pagina": 62,
+      "min": 3000,
+      "max": 15000,
+      "unidade": "mm",
+      "nota": "Distâncias das figuras de referência da N-2918 (Fig. 24/25).",
+      "cota": "esquemas/area-classificada-extensoes.svg#bomba-horizontal"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Tubulação com válvulas, flanges e roscas — líquido inflamável",
+      "valor": "zona 2, 3 m na horizontal",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.5.1",
+      "pagina": 67,
+      "min": 3000,
+      "max": 3000,
+      "unidade": "mm",
+      "nota": "Valor da Figura 30 da norma.",
+      "cota": "esquemas/area-classificada-extensoes.svg#dist-horizontal"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Tubulação com válvulas, flanges e roscas — LAV",
+      "valor": "zona 2, 6 m na horizontal, qualquer pressão",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.5.2",
+      "pagina": 68,
+      "min": 6000,
+      "max": 6000,
+      "unidade": "mm",
+      "nota": "Valor da Figura 31 da norma.",
+      "cota": "esquemas/area-classificada-extensoes.svg#dist-horizontal"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Válvula de controle em área aberta",
+      "valor": "zona 2 a 0,50 m do selo da haste",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.7.2.1",
+      "pagina": 70,
+      "min": 500,
+      "max": 500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#valvula-selo"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Atuador acionado por gás inflamável (respiros para fora)",
+      "valor": "zona 2 a 0,45 m do atuador",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.7.3.2",
+      "pagina": 70,
+      "min": 450,
+      "max": 450,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#atuador"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Atuador acionado por gás (API RP 505)",
+      "valor": "zona 2 a 0,5 m (18 in) do atuador, com respiros levados para fora",
+      "norma": "API-RP-505",
+      "item": "10.15.4.3",
+      "pagina": 78,
+      "min": 500,
+      "max": 500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#atuador"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Instrumento pneumático operado por gás inflamável (N-2918)",
+      "valor": "zona 2 a 1,0 m ao redor",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.9.2.1",
+      "pagina": 72,
+      "min": 1000,
+      "max": 1000,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#instrumento-gas"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Instrumento operado por gás (API RP 505)",
+      "valor": "zona 2 a 0,5 m (18 in) da superfície do instrumento",
+      "norma": "API-RP-505",
+      "item": "10.11",
+      "pagina": 74,
+      "min": 500,
+      "max": 500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#instrumento-gas"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Tanque em área aberta sem dique",
+      "valor": "área pode ir a 3 m do costado",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.10.1.3, Nota 3",
+      "pagina": 75,
+      "min": 3000,
+      "max": 3000,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#tanque-costado"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Área não classificada em torno de chama aberta",
+      "valor": "pode-se adotar 3 m ao redor do equipamento",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.2.1, Nota",
+      "pagina": 57,
+      "min": 3000,
+      "max": 3000,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#chama"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Poços múltiplos a < 7,5 m entre centros (aberto)",
+      "valor": "área entre os poços pode ser classificada em conjunto",
+      "norma": "PETROBRAS-N-2918",
+      "item": "Anexo (multipoços)",
+      "pagina": 118,
+      "max": 7500,
+      "unidade": "mm"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Suspiro atmosférico (Zona 0 no interior) — envoltória Zona 0",
+      "valor": "0,5 m (18 in)",
+      "norma": "API-RP-505",
+      "item": "8.2.3.3.1",
+      "pagina": 43,
+      "min": 500,
+      "max": 500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-api500-505.svg#raio-zona0"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Suspiro atmosférico — Zona 1 em volta da Zona 0",
+      "valor": "1 m (3 ft)",
+      "norma": "API-RP-505",
+      "item": "8.2.3.3.1",
+      "pagina": 43,
+      "min": 1000,
+      "max": 1000,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-api500-505.svg#raio-zona1"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Suspiro atmosférico — Zona 2 em volta da Zona 1",
+      "valor": "1,5 m (5 ft)",
+      "norma": "API-RP-505",
+      "item": "8.2.3.3.1",
+      "pagina": 43,
+      "min": 1500,
+      "max": 1500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-api500-505.svg#raio-zona2"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Bandeja de pingos com líquido inflamável (> área limite)",
+      "valor": "Zona 1 dentro; Zona 2 a 0,5 m (18 in) acima e do perímetro",
+      "norma": "API-RP-505",
+      "item": "10.10.2",
+      "pagina": 71,
+      "min": 500,
+      "max": 500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-api500-505.svg#bandeja-pingo"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Bandeja de pingos com líquido combustível",
+      "valor": "não classificada (abaixo do ponto de fulgor)",
+      "norma": "API-RP-505",
+      "item": "10.10.1",
+      "pagina": 71
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Sonda — aberturas do sistema de lama, saídas de ventilação (aberto)",
+      "valor": "Zona 1 a 1,5 m (5 ft) das bordas",
+      "norma": "API-RP-505",
+      "item": "11.6.2.1.4",
+      "pagina": 82,
+      "min": 1500,
+      "max": 1500,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-api500-505.svg#raio-zona2"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Sonda — torre acima da plataforma de perfuração",
+      "valor": "Zona 2 até 3 m (10 ft) acima do piso de perfuração",
+      "norma": "API-RP-505",
+      "item": "11.6.3.2",
+      "pagina": 82,
+      "min": 3000,
+      "max": 3000,
+      "unidade": "mm"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Sonda — abaixo do piso, em volta da fonte (bell nipple)",
+      "valor": "Zona 2 num raio de 3 m (10 ft)",
+      "norma": "API-RP-505",
+      "item": "11.6.3.4",
+      "pagina": 82,
+      "min": 3000,
+      "max": 3000,
+      "unidade": "mm"
+    },
+    {
+      "grupo": "Extensão das zonas — áreas abertas",
+      "parametro": "Sonda — faixa em volta das Zonas 1 e de saídas de ventilação de Zona 2",
+      "valor": "Zona 2 a 1,5 m (5 ft)",
+      "norma": "API-RP-505",
+      "item": "11.6.3.5 a 11.6.3.7",
+      "pagina": 82,
+      "min": 1500,
+      "max": 1500,
+      "unidade": "mm"
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Zona 0 — tempo com mistura inflamável (regra prática)",
+      "valor": "≥ 1 000 h/ano (≈ 10 % do tempo)",
+      "norma": "API-RP-505",
+      "item": "6.5.8, Tabela 3",
+      "pagina": 27,
+      "nota": "Tabela em cópia OCR da API RP 505 (números lidos de \"i000\", \"lO\"); valores conferidos pela coerência com as porcentagens da nota da tabela (base 8 760 h/ano)."
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Zona 1 — tempo com mistura inflamável",
+      "valor": "10 h/ano < t < 1 000 h/ano (0,1 % a 10 %)",
+      "norma": "API-RP-505",
+      "item": "6.5.8, Tabela 3",
+      "pagina": 27,
+      "nota": "Tabela em cópia OCR da API RP 505 (números lidos de \"i000\", \"lO\"); valores conferidos pela coerência com as porcentagens da nota da tabela (base 8 760 h/ano)."
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Zona 2 — tempo com mistura inflamável",
+      "valor": "1 h/ano < t < 10 h/ano (0,01 % a 0,1 %)",
+      "norma": "API-RP-505",
+      "item": "6.5.8, Tabela 3",
+      "pagina": 27,
+      "nota": "Tabela em cópia OCR da API RP 505 (números lidos de \"i000\", \"lO\"); valores conferidos pela coerência com as porcentagens da nota da tabela (base 8 760 h/ano)."
+    },
+    {
+      "grupo": "Zonas e graus de fonte de risco",
+      "parametro": "Local não classificado — tempo com mistura",
+      "valor": "< 1 h/ano (0,01 %)",
+      "norma": "API-RP-505",
+      "item": "6.5.8, Tabela 3",
+      "pagina": 27,
+      "nota": "Tabela em cópia OCR da API RP 505 (números lidos de \"i000\", \"lO\"); valores conferidos pela coerência com as porcentagens da nota da tabela (base 8 760 h/ano)."
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Velocidade de vento mínima para avaliar ventilação natural em área externa",
+      "valor": "0,5 m/s",
+      "norma": "NBR-IEC-60079-10",
+      "item": "4.4.3, Nota 1; Anexo B",
+      "pagina": 17
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Fator de segurança k no cálculo de (dV/dt)min — fonte contínua/primária",
+      "valor": "k = 0,25",
+      "norma": "NBR-IEC-60079-10",
+      "item": "B.4.2.1",
+      "pagina": 26
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Fator de segurança k — fonte secundária",
+      "valor": "k = 0,5",
+      "norma": "NBR-IEC-60079-10",
+      "item": "B.4.2.1",
+      "pagina": 26
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Ventilação de grau alto (extensão desprezível)",
+      "valor": "quando o volume hipotético Vz < 0,1 m³",
+      "norma": "NBR-IEC-60079-10",
+      "item": "B.4.3.2",
+      "pagina": 29,
+      "max": 0.1,
+      "unidade": "m³"
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Zonas sobrepostas",
+      "valor": "prevalece a classificação mais severa",
+      "norma": "NBR-IEC-60079-10",
+      "item": "4.3, Nota 2",
+      "pagina": 14
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Área aberta com ventilação natural (Petrobras) — manter zona 2",
+      "valor": "velocidade do ar > 0,5 m/s",
+      "norma": "PETROBRAS-N-2918",
+      "item": "9.5 a)",
+      "pagina": 35
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Área abrigada/semiconfinada com ventilação natural",
+      "valor": "> 6 trocas de ar por hora",
+      "norma": "PETROBRAS-N-2918",
+      "item": "9.5 b)",
+      "pagina": 35
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Área fechada com ventilação mecânica (para ser zona 2)",
+      "valor": "≥ 12 trocas de ar por hora, sem pontos de estagnação",
+      "norma": "PETROBRAS-N-2918",
+      "item": "9.5 c); 8.2.2",
+      "pagina": 35
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Equivalência 12 trocas/h",
+      "valor": "12 trocas/h equivalem a ambiente aberto com vento de 0,5 m/s",
+      "norma": "PETROBRAS-N-2918",
+      "item": "3.12, Nota",
+      "pagina": 21
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Ventilação adequada de edificação (API RP 505)",
+      "valor": "12 trocas de ar por hora (troca completa a cada 5 min)",
+      "norma": "API-RP-505",
+      "item": "6.6.2.4.5 (Eq. 1 e 2)",
+      "pagina": 29
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Espaços com sistema de lama aberto (sonda)",
+      "valor": "ventilação mínima de 12 trocas de ar por hora",
+      "norma": "API-RP-505",
+      "item": "11.5.2.3",
+      "pagina": 81
+    },
+    {
+      "grupo": "Ventilação",
+      "parametro": "Laboratório de inflamáveis — capelas",
+      "valor": "velocidade de extração de 0,5 m/s",
+      "norma": "PETROBRAS-N-2918",
+      "item": "13.4.1",
+      "pagina": 89
+    },
+    {
+      "grupo": "Áreas internas, baterias e chama",
+      "parametro": "Área interna com ventilação limitada/impedida — gás pesado (Fig. 4)",
+      "valor": "15 m da fonte ou 3 m do perímetro da construção, o maior (parede sólida limita)",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.1.3.4, Nota",
+      "pagina": 42,
+      "nota": "Distâncias das notas das figuras de referência.",
+      "cota": "esquemas/area-classificada-extensoes.svg#perimetro-construcao"
+    },
+    {
+      "grupo": "Áreas internas, baterias e chama",
+      "parametro": "Área interna com aberturas — gás pesado (Figs. 5 e 6)",
+      "valor": "zona 2 até 7,5 m da fonte ou 3 m do perímetro, o maior; depressões até 30 m como zona 1",
+      "norma": "PETROBRAS-N-2918",
+      "item": "11.1.3.5, 11.1.3.6, Notas",
+      "pagina": 43,
+      "cota": "esquemas/area-classificada-extensoes.svg#perimetro-construcao"
+    },
+    {
+      "grupo": "Áreas internas, baterias e chama",
+      "parametro": "Edificação mal ventilada com gás pesado (API RP 505)",
+      "valor": "15 m (50 ft) da fonte ou 3 m (10 ft) além do perímetro, o maior",
+      "norma": "API-RP-505",
+      "item": "Figura 22, nota 2",
+      "pagina": 50,
+      "nota": "Lido de nota de figura.",
+      "cota": "esquemas/area-classificada-api500-505.svg#edif-fonte"
+    },
+    {
+      "grupo": "Áreas internas, baterias e chama",
+      "parametro": "Baterias ventiladas — potência de recarga",
+      "valor": "> 2 kW: sala separada com exaustão (zona 2); 0,2–2 kW: sala com exaustão ou armário; < 0,2 kW: armário/caixa",
+      "norma": "PETROBRAS-N-2918",
+      "item": "Tabela 35",
+      "pagina": 88
+    },
+    {
+      "grupo": "Áreas internas, baterias e chama",
+      "parametro": "Baterias VRLA — potência de recarga",
+      "valor": "> 20 kW / 2–20 kW / < 2 kW (mesmos arranjos, limites 10×)",
+      "norma": "PETROBRAS-N-2918",
+      "item": "Tabela 35, 13.3.8",
+      "pagina": 88
+    },
+    {
+      "grupo": "Áreas internas, baterias e chama",
+      "parametro": "Validade da Tabela 35",
+      "valor": "temperatura ambiente máx. 25 °C e sem carga profunda",
+      "norma": "PETROBRAS-N-2918",
+      "item": "Tabela 35",
+      "pagina": 88
+    },
+    {
+      "grupo": "Áreas internas, baterias e chama",
+      "parametro": "Duto de ventilação natural de armário de baterias",
+      "valor": "termina ≥ 1,25 m acima do armário (pescoço de ganso ou cogumelo)",
+      "norma": "PETROBRAS-N-2918",
+      "item": "Tabela 35, Nota 1",
+      "pagina": 88,
+      "min": 1250,
+      "unidade": "mm",
+      "cota": "esquemas/area-classificada-extensoes.svg#bateria-duto"
+    },
+    {
+      "grupo": "Áreas internas, baterias e chama",
+      "parametro": "Unidades marítimas — detecção de H2 na sala de baterias",
+      "valor": "60 % do LIE: inibe carga profunda, liga exaustão reserva e alarma",
+      "norma": "PETROBRAS-N-2918",
+      "item": "13.3.10",
+      "pagina": 240,
+      "nota": "Texto da 1ª emenda."
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Grupo IIA — gás típico",
+      "valor": "propano",
+      "norma": "NBR-IEC-60079-0",
+      "item": "4.2",
+      "pagina": 25,
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#grupo"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Grupo IIB — gás típico",
+      "valor": "etileno",
+      "norma": "NBR-IEC-60079-0",
+      "item": "4.2",
+      "pagina": 25,
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#grupo"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Grupo IIC — gás típico",
+      "valor": "hidrogênio",
+      "norma": "NBR-IEC-60079-0",
+      "item": "4.2",
+      "pagina": 25,
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#grupo"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Grupo III (poeiras) — subdivisões",
+      "valor": "IIIA fibras combustíveis; IIIB poeira não condutora; IIIC poeira condutora",
+      "norma": "NBR-IEC-60079-0",
+      "item": "4.3",
+      "pagina": 26,
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#grupo"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Gás IIA / IIB / IIC — subgrupo de equipamento aceito",
+      "valor": "IIA: IIA, IIB ou IIC; IIB: IIB ou IIC; IIC: só IIC",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.4, Tabela 2",
+      "pagina": 19
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Energia residual de descarga antes de abrir — IIA / IIB / IIC",
+      "valor": "0,2 mJ / 0,06 mJ / 0,02 mJ (grupo III: 0,2 mJ)",
+      "norma": "NBR-IEC-60079-0",
+      "item": "6.2",
+      "pagina": 30
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Classe T1 — máxima temperatura de superfície",
+      "valor": "450 °C (gás com temperatura de ignição > 450 °C)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.3, Tabela 1",
+      "pagina": 18,
+      "max": 450,
+      "unidade": "°C",
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#classe-t"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Classe T2 — máxima temperatura de superfície",
+      "valor": "300 °C (gás com temperatura de ignição > 300 °C)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.3, Tabela 1",
+      "pagina": 18,
+      "max": 300,
+      "unidade": "°C",
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#classe-t"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Classe T3 — máxima temperatura de superfície",
+      "valor": "200 °C (gás com temperatura de ignição > 200 °C)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.3, Tabela 1",
+      "pagina": 18,
+      "max": 200,
+      "unidade": "°C",
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#classe-t"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Classe T4 — máxima temperatura de superfície",
+      "valor": "135 °C (gás com temperatura de ignição > 135 °C)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.3, Tabela 1",
+      "pagina": 18,
+      "max": 135,
+      "unidade": "°C",
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#classe-t"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Classe T5 — máxima temperatura de superfície",
+      "valor": "100 °C (gás com temperatura de ignição > 100 °C)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.3, Tabela 1",
+      "pagina": 18,
+      "max": 100,
+      "unidade": "°C",
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#classe-t"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Classe T6 — máxima temperatura de superfície",
+      "valor": "85 °C (gás com temperatura de ignição > 85 °C)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.3, Tabela 1",
+      "pagina": 18,
+      "max": 85,
+      "unidade": "°C",
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#classe-t"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Temperatura ambiente sem faixa marcada",
+      "valor": "−20 °C a +40 °C",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.3",
+      "pagina": 18,
+      "min": -20,
+      "max": 40,
+      "unidade": "°C",
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#temp-ambiente"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Temperatura ambiente de referência (classe T)",
+      "valor": "40 °C; acima disso considerar a ambiente real e marcá-la",
+      "norma": "NBR-8368",
+      "item": "5.1, 5.3–5.4",
+      "pagina": 2,
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#temp-ambiente"
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Equipamento simples em circuito IS",
+      "valor": "pode ser tratado como T4 se Po ≤ 1,3 W",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.3",
+      "pagina": 19
+    },
+    {
+      "grupo": "Grupos de gás e classes de temperatura",
+      "parametro": "Equipamento simples IS — redução com ambiente",
+      "valor": "1,3 W cai a 1,2 W a 60 °C e 1,0 W a 80 °C",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.2.5.1",
+      "pagina": 44
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL Ga",
+      "valor": "nível \"muito alto\": não é fonte de ignição em operação normal, falhas esperadas nem falhas raras",
+      "norma": "NBR-IEC-60079-0",
+      "item": "D.2.2.1",
+      "pagina": 91
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL Gb",
+      "valor": "nível \"alto\": não é fonte de ignição em operação normal nem falhas esperadas",
+      "norma": "NBR-IEC-60079-0",
+      "item": "D.2.2.2",
+      "pagina": 91
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL Gc",
+      "valor": "nível \"elevado\": não é fonte de ignição em operação normal (tipicamente Ex n)",
+      "norma": "NBR-IEC-60079-0",
+      "item": "D.2.2.3",
+      "pagina": 91
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL Da / Db / Dc (poeiras)",
+      "valor": "mesmos níveis muito alto / alto / elevado para poeiras combustíveis",
+      "norma": "NBR-IEC-60079-0",
+      "item": "D.2.3",
+      "pagina": 92
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL Ga — desempenho",
+      "valor": "dois meios de proteção independentes; funciona mesmo com 2 falhas (zonas 0, 1 e 2)",
+      "norma": "NBR-IEC-60079-0",
+      "item": "Tabela D.2",
+      "pagina": 93
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL Gb — desempenho",
+      "valor": "funciona com distúrbios frequentes/falhas normalmente consideradas (zonas 1 e 2)",
+      "norma": "NBR-IEC-60079-0",
+      "item": "Tabela D.2",
+      "pagina": 93
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL Gc — desempenho",
+      "valor": "adequado para operação normal (zona 2)",
+      "norma": "NBR-IEC-60079-0",
+      "item": "Tabela D.2",
+      "pagina": 93
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL por zona — gases",
+      "valor": "zona 0: Ga; zona 1: Ga ou Gb; zona 2: Ga, Gb ou Gc",
+      "norma": "PETROBRAS-N-2918",
+      "item": "19.1, Tabela 36",
+      "pagina": 99
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL por zona — poeiras",
+      "valor": "zona 20: Da; zona 21: Da ou Db; zona 22: Da, Db ou Dc",
+      "norma": "PETROBRAS-N-2918",
+      "item": "19.1, Tabela 36",
+      "pagina": 99
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "EPL por análise de risco",
+      "valor": "alternativa: pode exigir EPL maior ou permitir menor que o da tabela",
+      "norma": "PETROBRAS-N-2918",
+      "item": "19.1, Nota",
+      "pagina": 99
+    },
+    {
+      "grupo": "EPL — nível de proteção do equipamento",
+      "parametro": "Marcação Ex",
+      "valor": "Ex + tipo(s) de proteção + grupo + classe T + EPL (+ X/U no certificado)",
+      "norma": "NBR-IEC-60079-0",
+      "item": "29.3",
+      "pagina": 70,
+      "cota": "esquemas/ex-marcacao-temperatura-superficie.svg#tipo-protecao"
+    },
+    {
+      "grupo": "Tipos de proteção por zona",
+      "parametro": "Zona 0",
+      "valor": "segurança intrínseca \"ia\" (IEC 60079-11) com 12.3, ou equipamento conforme IEC 60079-26",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.2.1",
+      "pagina": 17
+    },
+    {
+      "grupo": "Tipos de proteção por zona",
+      "parametro": "Zona 1",
+      "valor": "equipamento de zona 0 ou tipos d, p, q, o, e, i (ib), m",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.2.2",
+      "pagina": 17
+    },
+    {
+      "grupo": "Tipos de proteção por zona",
+      "parametro": "Zona 2",
+      "valor": "equipamento de zona 0/1, tipo \"n\" (IEC 60079-15) ou industrial sem centelha/superfície quente em operação normal avaliado por pessoa competente",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.2.3",
+      "pagina": 17
+    },
+    {
+      "grupo": "Tipos de proteção por zona",
+      "parametro": "Ex n — subtipos",
+      "valor": "nA não centelhante; nC centelhante com contatos protegidos; demais (nR, nL, nP)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "14 (Nota)",
+      "pagina": 50
+    },
+    {
+      "grupo": "Tipos de proteção por zona",
+      "parametro": "Máquinas girantes em zona 2 (b, c, d)",
+      "valor": "sem centelhas na partida, salvo se garantida ausência de atmosfera explosiva",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.2.3",
+      "pagina": 18
+    },
+    {
+      "grupo": "Tipos de proteção por zona",
+      "parametro": "Tipos e, m, p, q — grupo",
+      "valor": "grupo II sem subdivisão; d, i (e o, conforme o caso) exigem IIA/IIB/IIC",
+      "norma": "NBR-IEC-60079-14",
+      "item": "5.4",
+      "pagina": 19
+    },
+    {
+      "grupo": "Tipos de proteção por zona",
+      "parametro": "Equipamento não certificado",
+      "valor": "restrito a casos excepcionais (pesquisa, desenvolvimento), exceto equipamento simples IS e 5.2.3",
+      "norma": "NBR-IEC-60079-14",
+      "item": "4.3.2",
+      "pagina": 16
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Condutor de alumínio",
+      "valor": "seção ≥ 16 mm² (exceto instalações IS), só com conexões adequadas",
+      "norma": "NBR-IEC-60079-14",
+      "item": "9.1.1",
+      "pagina": 24,
+      "min": 16,
+      "unidade": "mm²"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Aberturas em paredes entre área classificada e não classificada",
+      "valor": "seladas (areia, argamassa) para manter a classificação",
+      "norma": "NBR-IEC-60079-14",
+      "item": "9.1.9",
+      "pagina": 25
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Eletrodutos entrando/saindo de área classificada",
+      "valor": "selados para manter o grau de proteção do invólucro (ex.: IP54)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "9.4",
+      "pagina": 28
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex d — distância mínima de obstáculo à junta flangeada, IIA",
+      "valor": "10 mm",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10.2, Tabela 3",
+      "pagina": 29,
+      "min": 10,
+      "unidade": "mm",
+      "cota": "esquemas/ex-involucro-prova-explosao.svg#junta-comprimento"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex d — distância mínima de obstáculo à junta flangeada, IIB",
+      "valor": "30 mm",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10.2, Tabela 3",
+      "pagina": 29,
+      "min": 30,
+      "unidade": "mm",
+      "cota": "esquemas/ex-involucro-prova-explosao.svg#junta-comprimento"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex d — distância mínima de obstáculo à junta flangeada, IIC",
+      "valor": "40 mm",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10.2, Tabela 3",
+      "pagina": 29,
+      "min": 40,
+      "unidade": "mm",
+      "cota": "esquemas/ex-involucro-prova-explosao.svg#junta-comprimento"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex d — proteção das juntas",
+      "valor": "graxa que não cure/anticorrosivo; junta de vedação só se prevista no certificado; não pintar antes da montagem",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10.3",
+      "pagina": 29
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex d — fita impregnada em junta IIB",
+      "valor": "interstício ≤ 0,1 mm; proibida em IIC (ou IIB + H2)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10.3, Nota 3",
+      "pagina": 29,
+      "max": 0.1,
+      "unidade": "mm",
+      "cota": "esquemas/ex-involucro-prova-explosao.svg#intersticio"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex d — entrada de cabos",
+      "valor": "prensa-cabos Ex d, cabo de isolação mineral ou unidade seladora preenchida com composto (selagem por condutor)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10.4.2",
+      "pagina": 31,
+      "cota": "esquemas/ex-involucro-prova-explosao.svg#entrada"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex d — rosca do eletroduto",
+      "valor": "mínimo 5 fios de rosca engajados; tolerância 6g",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10.6",
+      "pagina": 32
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex d — unidade seladora de eletroduto",
+      "valor": "no invólucro ou a não mais de 50 mm da parede",
+      "norma": "NBR-IEC-60079-14",
+      "item": "10.6",
+      "pagina": 32,
+      "max": 50,
+      "unidade": "mm"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex e — grau de proteção",
+      "valor": "partes energizadas nuas: mín. IP54; partes isoladas: mín. IP44; máquinas em local limpo supervisionado: IP20",
+      "norma": "NBR-IEC-60079-14",
+      "item": "11.1",
+      "pagina": 32,
+      "cota": "esquemas/ex-involucro-prova-explosao.svg#ip"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Ex e — entrada em placa ≥ 6 mm",
+      "valor": "não exige vedação adicional entre prensa-cabo e placa (eixo perpendicular) para IP54",
+      "norma": "NBR-IEC-60079-14",
+      "item": "11.3.2, Nota 2",
+      "pagina": 34,
+      "min": 6,
+      "unidade": "mm"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "IS — separação entre terminais IS e não IS",
+      "valor": "placa de separação ou ≥ 50 mm",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.2.3",
+      "pagina": 41,
+      "min": 50,
+      "unidade": "mm"
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "IS — cor de identificação",
+      "valor": "azul-claro (não usar azul-claro para outras finalidades onde confunda)",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.2.2.6",
+      "pagina": 39
+    },
+    {
+      "grupo": "Instalação: cabos, eletrodutos e selagem",
+      "parametro": "Condutor de terra isolado (arranjo da Fig. 2)",
+      "valor": "normalmente ≥ 4 mm²; 16 mm² para conector tipo grampo",
+      "norma": "NBR-IEC-60079-14",
+      "item": "12.2.2.3",
+      "pagina": 37,
+      "min": 4,
+      "unidade": "mm²"
+    },
+    {
+      "grupo": "NR-10, NR-20 e documentação",
+      "parametro": "Equipamentos para atmosferas explosivas",
+      "valor": "avaliados quanto à conformidade no Sistema Brasileiro de Certificação",
+      "norma": "NR-10",
+      "item": "10.9.2",
+      "pagina": 8
+    },
+    {
+      "grupo": "NR-10, NR-20 e documentação",
+      "parametro": "Instalações em áreas classificadas",
+      "valor": "dispositivos de proteção (alarme, seccionamento automático) contra sobretensão, sobrecorrente, falha de isolamento, aquecimento",
+      "norma": "NR-10",
+      "item": "10.9.4",
+      "pagina": 9
+    },
+    {
+      "grupo": "NR-10, NR-20 e documentação",
+      "parametro": "Trabalho em área classificada",
+      "valor": "precedido de treinamento específico conforme o risco",
+      "norma": "NR-10",
+      "item": "10.8.8.4",
+      "pagina": 8
+    },
+    {
+      "grupo": "NR-10, NR-20 e documentação",
+      "parametro": "Prontuário (PIE)",
+      "valor": "inclui certificações dos equipamentos/materiais elétricos em áreas classificadas",
+      "norma": "NR-10",
+      "item": "10.2.4 f)",
+      "pagina": 2
+    },
+    {
+      "grupo": "NR-10, NR-20 e documentação",
+      "parametro": "Projeto da instalação (NR-20)",
+      "valor": "identificação das áreas classificadas para especificar equipamentos e instalações elétricas",
+      "norma": "NR-20",
+      "item": "20.5.2 f)",
+      "pagina": 4
+    },
+    {
+      "grupo": "NR-10, NR-20 e documentação",
+      "parametro": "Equipamentos usados em área classificada (NR-20)",
+      "valor": "elétricos, comunicação, ferramentas e SPDA em conformidade com a NR-10",
+      "norma": "NR-20",
+      "item": "20.13.1",
+      "pagina": 11
+    },
+    {
+      "grupo": "NR-10, NR-20 e documentação",
+      "parametro": "Estudo de classificação (Petrobras)",
+      "valor": "plantas devem indicar o EPL exigido em cada local",
+      "norma": "PETROBRAS-N-2918",
+      "item": "19.2",
+      "pagina": 99
+    }
+  ],
+  "notas": [
+    {
+      "tipo": "atencao",
+      "texto": "Instrumentos e atuadores operados por gás: a N-2918 (Petrobras) dá zona 2 a 1,0 m do instrumento e 0,45 m do atuador; a API RP 505 dá 0,5 m (18 in) para ambos. Em instalação Petrobras vale a N-2918."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Líquido inflamável: a NR-20 define ponto de fulgor ≤ 60 °C (enquadramento legal da instalação); a N-2918 usa 37,8 °C para dimensionar a área, com distâncias a 30 % entre 37,8 °C e 60 °C. São critérios com finalidades diferentes."
+    },
+    {
+      "tipo": "info",
+      "texto": "A NBR IEC 60079-10 do acervo é a edição antiga (Parte 10); a atual é a 60079-10-1 (gás) e 60079-10-2 (poeira), citadas pela N-2918. As horas por ano das zonas são regra prática da API RP 505, não critério normativo IEC."
+    },
+    {
+      "tipo": "info",
+      "texto": "Seleção 'tradicional' = tipo de proteção × zona (NBR IEC 60079-14, 5.2); seleção por EPL = Tabela 36 da N-2918 / Tabela D.1 da 60079-0. Sem análise de risco as duas coincidem."
+    },
+    {
+      "tipo": "dica",
+      "texto": "Aterramento, equipotencialização e eletricidade estática estão na ficha aterramento-spda. Inspeção periódica de instalações Ex (NBR IEC 60079-17) não está no acervo."
+    }
+  ]
+}
