@@ -45,10 +45,10 @@
    "texto": "DAF por análise específica ou modelo; na falta, mínimos da Tabela 16-1 (guindaste em terra ou flutuante) ou 16-2 (jack-up elevado) para gancho único ao ar sem tempo adverso. Itens com menos de 3 t calculados como 3 t. Fatores de terminação de lingas (Tabela 16-3) e de dobra não se somam: vale o mais severo.",
    "valores": [
     {
-     "parametro": "DAF — 3 < carga ≤ 100 t (terra)",
-     "valor": "1,10",
+     "parametro": "DAF — 3 < carga ≤ 100 t (terra / inshore / offshore)",
+     "valor": "1,10 / 1,07 + 0,05·√(100/SHL) / 1 + 0,25·√(100/SHL)",
      "item": "Tabela 16-1",
-     "nota": "colunas inshore/offshore desta faixa ilegíveis na cópia digital; conferir"
+     "nota": "inshore e offshore são fórmulas da carga estática no gancho SHL (t), lidas da imagem da tabela (o texto extraído perde as fórmulas). Crescem para peças leves: 5 t offshore → 2,12; 3 t (mínimo) → 2,44; em 100 t dão 1,12 e 1,25, emendando com a faixa seguinte"
     },
     {
      "parametro": "DAF — 100 < carga ≤ 300 t (terra / inshore / offshore)",
