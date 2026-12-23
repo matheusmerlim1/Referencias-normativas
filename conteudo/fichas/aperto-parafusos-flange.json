@@ -1,0 +1,2968 @@
+{
+  "id": "aperto-parafusos-flange",
+  "titulo": "Parafusos de flange: aperto, torque, pré-carga e montagem de junta flangeada",
+  "categoria": "Tubulação",
+  "resumo": "Estojos e porcas de junta flangeada: materiais (SA-193/194/320/453) e limites por classe de flange, comprimento do estojo e rosca (8UN), carga de parafuso no projeto (VIII-1 Apêndice 2, fatores m e y), pré-carga e torque (Apêndice S, NORSOK L-005, API 6A/TR 6AF), montagem, alinhamento, lubrificação e estágios de aperto (Petrobras N-0115 Anexo G), especificação Petrobras de estojos (N-1693) e inspeção de parafusos (N-0115, N-0268, API 510/570).",
+  "palavras_chave": [
+    "aperto",
+    "torque",
+    "torqueamento",
+    "pré-carga",
+    "pre-carga",
+    "protensão",
+    "estojo",
+    "estojos",
+    "stud bolt",
+    "stud",
+    "parafuso de flange",
+    "porca",
+    "porca pesada",
+    "heavy hex nut",
+    "bolting",
+    "flange bolting",
+    "bolt-up",
+    "bolt tightening",
+    "bolt torque",
+    "bolt preload",
+    "bolt load",
+    "tensionamento",
+    "tensionador hidráulico",
+    "hydraulic tensioner",
+    "bolt tensioning",
+    "torquímetro",
+    "chave de torque",
+    "torque wrench",
+    "sequência de aperto",
+    "padrão cruzado",
+    "aperto cruzado",
+    "aperto em estrela",
+    "crisscross",
+    "star pattern",
+    "legacy pattern",
+    "junta flangeada",
+    "ligação flangeada",
+    "flanged joint",
+    "bolted flange joint",
+    "montagem de flange",
+    "flange assembly",
+    "alinhamento de flange",
+    "lubrificante de rosca",
+    "lubrificação de estojo",
+    "bissulfeto de molibdênio",
+    "MoS2",
+    "coeficiente de atrito",
+    "nut factor",
+    "comprimento do estojo",
+    "stud length",
+    "bolt length",
+    "8UN",
+    "UNC",
+    "B7",
+    "B7M",
+    "B16",
+    "B8",
+    "B8M",
+    "L7",
+    "L43",
+    "2H",
+    "2HM",
+    "grau 7",
+    "A193",
+    "A194",
+    "A320",
+    "A453",
+    "SA-193",
+    "SA-194",
+    "SA-320",
+    "SA-453",
+    "parafuso de baixa resistência",
+    "low strength bolting",
+    "fator m",
+    "fator y",
+    "gasket factor",
+    "seating stress",
+    "Wm1",
+    "Wm2",
+    "Apêndice 2",
+    "Appendix 2",
+    "Appendix S",
+    "PCC-1",
+    "reaperto",
+    "retorque",
+    "hot bolting",
+    "afrouxamento",
+    "engajamento de rosca",
+    "thread engagement",
+    "fio além da porca",
+    "dureza de estojo",
+    "NACE estojo",
+    "juntas especiais",
+    "flange compacto",
+    "NCF5",
+    "API 6A",
+    "6BX",
+    "TR 6AF"
+  ],
+  "relacionadas": [
+    "juntas-gaxetas",
+    "flange-asme-b16-5",
+    "parafusos-porcas-arruelas",
+    "tubulacao-processo",
+    "teste-pressao",
+    "vaso-pressao-asme-viii",
+    "valvulas"
+  ],
+  "figuras": [
+    {
+      "arquivo": "esquemas/junta-flangeada-estojo-corte.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — junta flangeada em corte: estojo com porca nas duas pontas, espessura do flange (tf), ressalto (F), junta (G), altura da porca (N), Ø do estojo (d), comprimento do estojo (L, sem as pontas) e rosca além da porca.",
+      "norma": "ASME-B16.5",
+      "item": "6.10.2; Apêndice C",
+      "pagina": 222,
+      "grupo": [
+        "Estojo × parafuso com cabeça, comprimento e rosca",
+        "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)"
+      ]
+    },
+    {
+      "arquivo": "esquemas/aperto-sequencia-cruzada.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — padrão cruzado (diagonal) de aperto num flange de 8 estojos, estágios de torque 20/30/70/100 % + volta horária a 100 % (N-0115 G.10.1) e tolerâncias de alinhamento antes do aperto (eixo, paralelismo, giro dos furos, folga).",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.2; G.10.1; G.10.2",
+      "pagina": 117,
+      "grupo": [
+        "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)"
+      ]
+    }
+  ],
+  "notas": [
+    {
+      "tipo": "info",
+      "texto": "A ASME PCC-1 (montagem de junta flangeada: sequências 'legacy' e alternativas, Apêndice O de cálculo de torque, qualificação de montador, tolerâncias de face) NÃO está no acervo. Vários itens desta ficha (N-0115 Anexo G, N-0268, B31.3 335.2.5, API 510) remetem a ela — os valores dela não foram incluídos. A Tabela G.1 de alinhamento vem da N-0115, que a reproduz 'conforme a PCC-1'."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Engajamento da rosca: na MONTAGEM, B31.3 (335.2.3), B31.1 (108.5.1/135.3.4), B16.5 (Ap. C) e N-0115 (G.9.6) exigem rosca completa em toda a altura da porca — a N-0115 ainda pede a ponta chanfrada inteira fora da porca e a L-005 pede 1 a 2 fios saindo. Na INSPEÇÃO EM SERVIÇO, API 510 (5.11.3) e API 570 (5.11) aceitam falta de até 1 fio. Use o critério de montagem para junta nova."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Parafuso de baixa resistência (escoamento ≤ 30 ksi, ex. B8 classe 1, A307 B): B16.5 limita a Classes 150/300 com junta Grupo Ia e, para aço-carbono, −29 a 200 °C ('should'); B16.47 (1996) diz o mesmo com 'shall' e inclui a Classe 75; B31.3 proíbe em Classe ≥ 400 e com junta metálica (salvo cálculo) e em serviço cíclico severo; B31.1 só o admite com junta plana não metálica Grupo Ia nas Classes ≥ 300. Prevalece o código de projeto da instalação."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Pré-carga-alvo varia com a norma e o tipo de flange: flange compacto NORSOK L-005 = 75 % do escoamento (mín. 70 % após relaxação; tensionador a 95 %); API 6A Anexo H tabela torques para 50 % do escoamento (40 / 52,5 / 47,5 ksi) e limita alguns flanges a 40 ksi; o Apêndice S da VIII-1 só dá a tensão provável do aperto manual (45 000/√d psi) e alerta para excesso em parafusos finos. Para flange B16.5 com junta convencional, a N-0115 manda calcular o torque pelo método da PCC-1 (fora do acervo) — não aplicar direto as tabelas de flange compacto ou API."
+    },
+    {
+      "tipo": "info",
+      "texto": "Torque depende do atrito: L-005 adota μ = 0,12 com lubrificante; API 6A usa f = 0,13 (metal nu bem lubrificado) e f = 0,07 (fluoropolímero); a N-0115 exige lubrificante à base de molibdênio (sem zinco com inox) e recálculo do torque se o atrito mudar. A fórmula do torque da L-005 e as equações da API 6A H.3.2 estão nos requisitos."
+    },
+    {
+      "tipo": "info",
+      "texto": "Dimensões de flange e furação (nº e Ø dos estojos por NPS/classe), juntas B16.20/B16.21 e a tabela completa de pré-carga/torque do flange compacto (L-005 Tabela 8) estão na ficha flange-asme-b16-5; dimensões de parafuso/porca e classes ISO, na ficha parafusos-porcas-arruelas. Tipos e materiais de junta: ficha de juntas. Normas que faltam no acervo: ASME PCC-1, ASME B18.31.2, API 20E/20F, ABNT NBR 15827, ISO 27509, EN 1591-1."
+    }
+  ],
+  "requisitos": [
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 — aplicação",
+      "valor": "Parafusaria de aço-liga e inox para vasos, válvulas, flanges e conexões em serviço de alta temperatura; 'bolting material' abrange barras, parafusos, estojos (studs/stud bolts) e arame",
+      "norma": "ASME-SA-193",
+      "item": "1.1",
+      "pagina": 1
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 — baixa temperatura / faixa intermediária",
+      "valor": "Para baixa temperatura a própria SA-193 remete à A 320/A 320M; para a faixa mais baixa de alta temperatura, à A 354",
+      "norma": "ASME-SA-193",
+      "item": "1.2, Notas 2 e 3",
+      "pagina": 1
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B7 — estojo Cr-Mo temperado e revenido (Ø ≤ 2 1/2 in)",
+      "valor": "Rm ≥ 125 ksi; escoamento (0,2 %) ≥ 105 ksi; alongamento ≥ 16 %; estricção ≥ 50 %; dureza ≤ 321 HB ou 35 HRC; revenimento ≥ 1100 °F",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 2",
+      "pagina": 10,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d",
+      "nota": "Faixa de diâmetro nominal do estojo (cota d)."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B7 — Ø > 2 1/2 a 4 in",
+      "valor": "Rm ≥ 115 ksi; escoamento ≥ 95 ksi; dureza ≤ 302 HB ou 33 HRC",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 2",
+      "pagina": 10,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B7 — Ø > 4 a 7 in",
+      "valor": "Rm ≥ 100 ksi; escoamento ≥ 75 ksi; alongamento ≥ 18 %; dureza ≤ 277 HB ou 29 HRC",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 2",
+      "pagina": 10,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B7 métrico (SA-193M) — até M64",
+      "valor": "Rm ≥ 860 MPa; escoamento ≥ 720 MPa; dureza ≤ 321 HB ou 35 HRC; revenimento ≥ 593 °C",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 3",
+      "pagina": 12,
+      "nota": "Acima de M64 até M100: 795/655 MPa; acima de M100 até M180: 690/515 MPa."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B7M — dureza limitada (serviço com H2S)",
+      "valor": "Rm ≥ 100 ksi; escoamento ≥ 80 ksi (≥ 75 ksi acima de 4 in); dureza máx. 235 HB ou 99 HRB; revenimento ≥ 1150 °F",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 2; 10.2.2",
+      "pagina": 10,
+      "nota": "Para atingir a resistência, a dureza deve ficar acima de 200 HB (93 HRB) — Nota (1) da Tabela 2."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B7M — verificação de dureza",
+      "valor": "Faixa 200 HB (93 HRB) a 235 HB (99 HRB), verificada em TODOS os estojos/parafusos (Brinell ou Rockwell B, na ponta da peça); alternativa: ensaio eletromagnético 100 % + amostra de ≥ 100 peças por corrida e lote por dureza de penetração",
+      "norma": "ASME-SA-193",
+      "item": "10.2.2; 10.2.2.1",
+      "pagina": 4,
+      "nota": "Se uma amostra sair da faixa, o lote é rejeitado (reprocessar ou ensaiar 100 % por penetração)."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B7M — tratamento térmico final",
+      "valor": "Têmpera em meio líquido e revenimento; para B7M o tratamento final (pode ser o revenimento a ≥ 1150 °F / 620 °C) é feito depois de toda usinagem e conformação, inclusive laminação de rosca",
+      "norma": "ASME-SA-193",
+      "item": "6.5",
+      "pagina": 3
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B7M — marcação",
+      "valor": "B7M verificado 100 % leva um traço sob o símbolo do grau",
+      "norma": "ASME-SA-193",
+      "item": "19.1",
+      "pagina": 6
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B16 — Cr-Mo-V (Ø ≤ 2 1/2 in)",
+      "valor": "Rm ≥ 125 ksi; escoamento ≥ 105 ksi; alongamento ≥ 18 %; dureza ≤ 321 HB ou 35 HRC; revenimento ≥ 1200 °F",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 2",
+      "pagina": 10,
+      "nota": "Ø > 2 1/2 a 4 in: 110/95 ksi; > 4 a 7 in: 100/85 ksi."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B8 / B8M classe 1 (solubilizado)",
+      "valor": "Rm ≥ 75 ksi; escoamento ≥ 30 ksi; alongamento ≥ 30 %; dureza ≤ 223 HB ou 96 HRB (todos os diâmetros)",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 2",
+      "pagina": 11,
+      "nota": "Para Ø ≤ 3/4 in admite-se até 241 HB (100 HRB) — Nota (3). Escoamento de 30 ksi = parafuso de baixa resistência para a B16.5 (ver grupo seguinte)."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B8 classe 2 (solubilizado e encruado)",
+      "valor": "Ø ≤ 3/4 in: 125/100 ksi; > 3/4 a 1 in: 115/80 ksi; > 1 a 1 1/4 in: 105/65 ksi; > 1 1/4 a 1 1/2 in: 100/50 ksi (Rm/escoamento); dureza ≤ 321 HB ou 35 HRC",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 2",
+      "pagina": 11,
+      "nota": "Vale também para B8C, B8P, B8T e B8N classe 2. Encruado: propriedades podem não ser uniformes na seção acima de 3/4 in (Nota 2)."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B8M classe 2",
+      "valor": "Ø ≤ 3/4 in: 110/95 ksi; > 3/4 a 1 in: 100/80 ksi; > 1 a 1 1/4 in: 95/65 ksi; > 1 1/4 a 1 1/2 in: 90/50 ksi (Rm/escoamento)",
+      "norma": "ASME-SA-193",
+      "item": "Tabela 2",
+      "pagina": 11
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 B8 classe 1D — limite de temperatura",
+      "valor": "Restrito a temperaturas abaixo de 850 °F (455 °C)",
+      "norma": "ASME-SA-193",
+      "item": "6.3.2",
+      "pagina": 3
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 — rosca (série polegada)",
+      "valor": "ANSI B1.1 classe 2A; Ø ≤ 1 in: série grossa (UNC); Ø ≥ 1 1/8 in: série de 8 fios por polegada (8UN); métrico: rosca grossa B1.13M, tolerância 6G",
+      "norma": "ASME-SA-193",
+      "item": "15.1",
+      "pagina": 5,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 — pontas do estojo",
+      "valor": "Pontas planas e chanfradas ou arredondadas; comprimento da ponta de 1 a 2 fios completos; comprimento do estojo medido de primeiro fio a primeiro fio",
+      "norma": "ASME-SA-193",
+      "item": "11.1",
+      "pagina": 4,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L"
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 — marcação",
+      "valor": "Grau e fabricante numa ponta dos estojos de Ø ≥ 3/8 in (10 mm) e na cabeça de parafusos de Ø ≥ 1/4 in (6 mm)",
+      "norma": "ASME-SA-193",
+      "item": "19.1",
+      "pagina": 6
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-193 — porcas",
+      "valor": "Fornecidas só quando pedidas; devem atender à A 194/A 194M",
+      "norma": "ASME-SA-193",
+      "item": "14.1",
+      "pagina": 5
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 — faixa",
+      "valor": "Porcas de aço-carbono, liga e inox martensítico de 1/4 a 4 in e M6 a M100; austeníticas a partir de 1/4 in / M6; troca de grau só com permissão do comprador",
+      "norma": "ASME-SA-194",
+      "item": "1.1",
+      "pagina": 1
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 — série e rosca da porca",
+      "valor": "Sextavada pesada (B18.2.2) salvo indicação; até 1 in: UNC classe 2B; acima de 1 in: UNC ou 8UN classe 2B — na falta de indicação, 8UN; métrica: rosca grossa, tolerância 6H",
+      "norma": "ASME-SA-194",
+      "item": "8.1; 8.2.1; 8.2.2",
+      "pagina": 4,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#N"
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 2H — dureza",
+      "valor": "Até 1 1/2 in ou M36: 248 a 352 HB (24 a 38 HRC); acima de 1 1/2 in ou M36: 212 a 352 HB (≤ 38 HRC)",
+      "norma": "ASME-SA-194",
+      "item": "Tabela 2",
+      "pagina": 8
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 2H — revenimento mínimo",
+      "valor": "850 °F (455 °C)",
+      "norma": "ASME-SA-194",
+      "item": "6.4",
+      "pagina": 3
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 2HM e 7M — dureza (serviço com H2S)",
+      "valor": "159 a 237 HB, máx. 22 HRC",
+      "norma": "ASME-SA-194",
+      "item": "Tabela 2",
+      "pagina": 8,
+      "nota": "O item 7.1.3.1 fixa a dureza máxima em 235 HB ou 99 HRB e manda marcar com traço sob o 'M' as peças verificadas 100 %. Revenimento ≥ 1150 °F (620 °C) e alívio final depois de usinagem e roscamento (6.4)."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 graus 4 e 7 — dureza / revenimento",
+      "valor": "248 a 352 HB (24 a 38 HRC)",
+      "norma": "ASME-SA-194",
+      "item": "Tabela 2",
+      "pagina": 8,
+      "nota": "Revenimento mínimo 1100 °F (595 °C) pelo item 6.4."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 grau 8 e variantes (304, 316 etc.)",
+      "valor": "Solubilizada: 126 a 300 HB (60 a 105 HRB); série 'A' (solubilizada no estado acabado): 126 a 192 HB",
+      "norma": "ASME-SA-194",
+      "item": "Tabela 2",
+      "pagina": 8
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 — tensão de prova (porca pesada, polegada)",
+      "valor": "Grau 2H/3/4/7/16: 175 000 psi; grau 2/2HM/6/7M: 150 000 psi; grau 8: 80 000 psi",
+      "norma": "ASME-SA-194",
+      "item": "Tabela 3, Notas 2 a 8",
+      "pagina": 9,
+      "nota": "Cargas de prova não são cargas de projeto (Nota geral da Tabela 3). Porca sextavada comum tem tensões menores (2H: 150 000 psi)."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 — revestimento",
+      "valor": "Proibido salvo pedido do comprador; porca zincada leva '*' após o grau, cadmiada leva '+'",
+      "norma": "ASME-SA-194",
+      "item": "4.2; 12.2",
+      "pagina": 2
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-194 — serviço em baixa temperatura",
+      "valor": "Ver Requisito Suplementar S3 (porcas para uso com A 320/A 320M)",
+      "norma": "ASME-SA-194",
+      "item": "4.3",
+      "pagina": 2
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-320 — aplicação",
+      "valor": "Parafusaria de aço-liga ferrítico e inox austenítico para vasos, válvulas, flanges e conexões em serviço de BAIXA temperatura",
+      "norma": "ASME-SA-320",
+      "item": "1",
+      "pagina": 1
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-320 L7 (Cr-Mo, Ø ≤ 2 1/2 in / 65 mm)",
+      "valor": "Rm ≥ 125 ksi [860 MPa]; escoamento ≥ 105 ksi [725 MPa]; alongamento ≥ 16 %; estricção ≥ 50 %",
+      "norma": "ASME-SA-320",
+      "item": "Tabela 1",
+      "pagina": 6
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-320 L43 (Ni-Cr-Mo, Ø ≤ 4 in / 100 mm)",
+      "valor": "Rm ≥ 125 ksi [860 MPa]; escoamento ≥ 105 ksi [725 MPa]; alongamento ≥ 16 %; estricção ≥ 50 %",
+      "norma": "ASME-SA-320",
+      "item": "Tabela 1",
+      "pagina": 6
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-320 L7M (dureza limitada)",
+      "valor": "Rm ≥ 100 ksi [690 MPa]; escoamento ≥ 80 ksi [550 MPa]; dureza 200 a 235 HB (93 a 99 HRB), verificada em cada peça; revenimento ≥ 1150 °F [620 °C] depois da rosca",
+      "norma": "ASME-SA-320",
+      "item": "Tabela 1; 6.3.2; 4.3.4",
+      "pagina": 6
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-320 — Charpy V (10 × 10 mm), graus L7/L7M/L43 etc.",
+      "valor": "Média de 3 ≥ 20 ft·lbf [27 J]; individual ≥ 15 ft·lbf [20 J]",
+      "norma": "ASME-SA-320",
+      "item": "6.2.1.1; Tabela 2",
+      "pagina": 7,
+      "nota": "Grau L1: média 40 ft·lbf [54 J], individual 30 ft·lbf [41 J]."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-320 — temperatura de ensaio Charpy recomendada",
+      "valor": "L7, L7A, L7B, L7C e L43: −150 °F (−101 °C); L7M, L70–L73 e L1: −100 °F (−73 °C)",
+      "norma": "ASME-SA-320",
+      "item": "Tabela 4",
+      "pagina": 10,
+      "nota": "Pode-se ensaiar a outra temperatura se ela for pelo menos tão baixa quanto a de serviço, marcando a peça com a temperatura de ensaio (6.2.1.1)."
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-320 — dispensa de Charpy",
+      "valor": "Parafusaria de Ø ≤ 1/2 in (12,5 mm), ferrítica ou austenítica; B8/B8M etc. acima de −325 °F (−200 °C)",
+      "norma": "ASME-SA-320",
+      "item": "6.2.1.1; 6.2.2.3",
+      "pagina": 3,
+      "max": 12.5,
+      "unidade": "mm",
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-320 — porcas",
+      "valor": "L7, L7A, L7B, L7C, L43, L1, L70–L73: porca ferrítica de liga A 194 grau 4 ou 7 (ou aço similar ao estojo); L7M: porca 7M com dureza ≤ 235 HB; as porcas também ficam sujeitas ao Charpy da SA-320",
+      "norma": "ASME-SA-320",
+      "item": "9.1",
+      "pagina": 4
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-453 — aplicação",
+      "valor": "Parafusaria de alta temperatura com coeficiente de dilatação próximo do inox austenítico (flanges de vasos e válvulas); 4 graus e 9 classes, escoamento de 50 a 120 ksi [345 a 827 MPa]; exige processamento especial",
+      "norma": "ASME-SA-453",
+      "item": "1.1",
+      "pagina": 1
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-453 grau 660 (classes A, B, C)",
+      "valor": "Rm ≥ 130 ksi [895 MPa]; escoamento ≥ 85 ksi [585 MPa]; alongamento ≥ 15 %; estricção ≥ 18 %; 248 a 341 HB",
+      "norma": "ASME-SA-453",
+      "item": "Tabela 7",
+      "pagina": 8
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-453 — ruptura por fluência a 1200 °F (650 °C)",
+      "valor": "Grau 660: 56 ksi [385 MPa] por ≥ 100 h, alongamento ≥ 5 %; grau 651: 40 ksi [275 MPa], 100 h, ≥ 5 %",
+      "norma": "ASME-SA-453",
+      "item": "Tabela 5",
+      "pagina": 6
+    },
+    {
+      "grupo": "Materiais de estojo e porca (SA-193, SA-194, SA-320, SA-453)",
+      "parametro": "SA-453 — marcação",
+      "valor": "Grau, classe e fabricante numa ponta dos estojos de Ø ≥ 3/8 in (10 mm) e na cabeça de parafusos de Ø ≥ 1/4 in (6 mm); o tipo também aparece",
+      "norma": "ASME-SA-453",
+      "item": "14.2",
+      "pagina": 4
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — materiais recomendados",
+      "valor": "Parafusaria da Tabela 1B é a recomendada; outro material pode ser usado se o código ou regulamento aplicável permitir, sempre sujeito aos limites de 5.3.2 a 5.3.5",
+      "norma": "ASME-B16.5",
+      "item": "5.3.1",
+      "pagina": 25
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — rating vale para que junta",
+      "valor": "Os ratings P–T valem para juntas que atendem aos limites de parafusaria (5.3) e de junta (5.4) e montadas com boa prática de alinhamento e montagem; fora disso, a responsabilidade é do usuário",
+      "norma": "ASME-B16.5",
+      "item": "2.3.1",
+      "pagina": 19
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — parafuso de ALTA resistência",
+      "valor": "Tensão admissível ≥ à do A193 B7; pode ser usado em qualquer junta flangeada e com qualquer material/junta listado. Tabela 1B: A193 B7 e B16; A320 L7, L7A, L7B, L7C, L43; A354 BC e BD; A540 B21 a B24",
+      "norma": "ASME-B16.5",
+      "item": "5.3.2; Tabela 1B, Nota (2)",
+      "pagina": 26
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — parafuso de resistência INTERMEDIÁRIA",
+      "valor": "Pode ser usado em qualquer junta desde que o usuário verifique que assenta a junta escolhida e mantém a vedação nas condições de operação. Tabela 1B: A193 B5, B6, B6X, B7M; B8/B8C/B8M/B8T classe 2 (e B8, B8M classe 2B); A320 B8/B8C/B8F/B8M/B8T classe 2; A449; A453 651 e 660",
+      "norma": "ASME-B16.5",
+      "item": "5.3.3; Tabela 1B, Nota (3)",
+      "pagina": 26
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — parafuso de BAIXA resistência (definição)",
+      "valor": "Escoamento mínimo especificado ≤ 206 MPa (30 ksi). Tabela 1B: A193 B8, B8C, B8M, B8T classe 1 e B8A, B8CA, B8MA, B8TA; A320 B8/B8C/B8M/B8T classe 1; A307 B",
+      "norma": "ASME-B16.5",
+      "item": "5.3.4; Tabela 1B",
+      "pagina": 25
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — onde o parafuso de baixa resistência pode ser usado",
+      "valor": "Somente em juntas Classe 150 e 300 e somente com as juntas de 5.4.2 (Apêndice B, Tabela B-1, Grupo Ia)",
+      "norma": "ASME-B16.5",
+      "item": "5.3.4; 5.4.2; Tabela 1B, Nota (4)",
+      "pagina": 25
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — parafuso de aço-carbono de baixa resistência: temperatura",
+      "valor": "Não deveria ser usado acima de 200 °C (400 °F) nem abaixo de −29 °C (−20 °F)",
+      "norma": "ASME-B16.5",
+      "item": "5.3.4; Tabela 1B, Nota (12)",
+      "pagina": 25,
+      "nota": "A Nota (12) da Tabela 1B (A307 B) usa 'shall not' e acrescenta: parafusos com cabeça furada ou subdimensionada não devem ser usados."
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — porcas por tipo de estojo",
+      "valor": "Inox solubilizado (classe 1) ou solubilizado e encruado (classe 2): porca A194 do material correspondente; ferrítico de baixa temperatura (A320 L7…L43): porca A194 Gr. 4 ou Gr. 7; estojo temperado e revenido A449: porca A194 Gr. 2 ou 2H",
+      "norma": "ASME-B16.5",
+      "item": "Tabela 1B, Notas (6), (10), (11), (13)",
+      "pagina": 26
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — solda de reparo em parafuso",
+      "valor": "Proibida",
+      "norma": "ASME-B16.5",
+      "item": "Tabela 1B, Nota (1)",
+      "pagina": 26
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — limite de temperatura do parafuso",
+      "valor": "A parafusaria não pode ser usada além dos limites de temperatura do código que rege a instalação; materiais da Seção II do ASME podem ser usados se forem iguais ou mais restritivos que a ASTM correspondente",
+      "norma": "ASME-B16.5",
+      "item": "Tabela 1B, Notas gerais (a) e (b)",
+      "pagina": 26
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — ligas de níquel endurecidas (B164, B166, B408…)",
+      "valor": "Temperatura máxima de operação fixada em 260 °C (500 °F), salvo material recozido, solubilizado ou acabado a quente",
+      "norma": "ASME-B16.5",
+      "item": "Tabela 1B, Nota (8)",
+      "pagina": 26
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — A453 651/660",
+      "valor": "Liga especial para alta temperatura com flanges de inox austenítico",
+      "norma": "ASME-B16.5",
+      "item": "Tabela 1B, Nota (14)",
+      "pagina": 26
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — flange de aço Classe 150 com ferro fundido Classe 125",
+      "valor": "Junta do Grupo Ia, flange de aço com face plana e: (1) parafuso de baixa resistência com junta em anel até os furos, ou (2) parafuso de baixa, intermediária ou alta resistência com junta de face inteira até o Ø externo",
+      "norma": "ASME-B16.5",
+      "item": "5.3.5(b)",
+      "pagina": 25
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — flange de aço Classe 300 com ferro fundido Classe 250",
+      "valor": "Junta do Grupo Ia e: (1) parafuso de baixa resistência com junta até os furos (face com ressalto ou plana), ou (2) qualquer resistência com junta de face inteira e os dois flanges de face plana",
+      "norma": "ASME-B16.5",
+      "item": "5.3.5(c)",
+      "pagina": 25
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — ferro fundido cinzento: aperto",
+      "valor": "Alinhamento das faces é essencial e o torque de montagem deve ser controlado para não sobrecarregar o flange de ferro fundido",
+      "norma": "ASME-B16.5",
+      "item": "5.3.5(a)",
+      "pagina": 25
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — junta com flanges de ratings diferentes",
+      "valor": "O rating da junta, em cada temperatura, é o menor dos dois flanges",
+      "norma": "ASME-B16.5",
+      "item": "2.3.2",
+      "pagina": 19
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — alta temperatura (relaxação)",
+      "valor": "Na faixa de fluência a carga dos parafusos cai pela relaxação de flange, parafuso e junta; acima de 200 °C (400 °F) na Classe 150 e de 400 °C (750 °F) nas demais, há risco de vazamento se não se evitarem cargas externas e gradientes térmicos severos",
+      "norma": "ASME-B16.5",
+      "item": "2.5.2",
+      "pagina": 19
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.5 — junta para Classe 150",
+      "valor": "Recomenda-se só junta do Grupo I (Tabela B-1); com junta RTJ ou espiralada, recomenda-se flange de pescoço (WN) ou lap joint",
+      "norma": "ASME-B16.5",
+      "item": "5.4.3",
+      "pagina": 25
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.47 — parafuso de alta resistência",
+      "valor": "Tensões admissíveis ≥ às do A193 B7; pode ser usado em qualquer junta",
+      "norma": "ASME-B16.47",
+      "item": "5.3.1",
+      "pagina": 37
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.47 — parafuso de baixa resistência",
+      "valor": "Escoamento mínimo ≤ 30 ksi; usar SÓ em juntas Classes 75, 150 e 300 e só com as juntas de 5.4.1; com parafuso de aço-carbono de baixa resistência a junta não deve ser usada acima de 400 °F nem abaixo de −20 °F",
+      "norma": "ASME-B16.47",
+      "item": "5.3.3",
+      "pagina": 38,
+      "nota": "Edição 1996 (cópia escaneada): o texto usa 'shall', enquanto a B16.5-2017 usa 'should' para o limite de temperatura."
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B16.47 — ferro fundido: aperto",
+      "valor": "Alinhamento das faces é essencial, com controle do torque de montagem para não sobrecarregar o flange de ferro fundido",
+      "norma": "ASME-B16.47",
+      "item": "5.3.4(c)",
+      "pagina": 38
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.3 — critério de seleção",
+      "valor": "A parafusaria escolhida deve assentar a junta e manter a estanqueidade em todas as condições de projeto",
+      "norma": "ASME-B31.3",
+      "item": "309.1.4",
+      "pagina": 65
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.3 — parafuso de baixo escoamento (≤ 207 MPa / 30 ksi)",
+      "valor": "Proibido em juntas B16.5 Classe 400 e acima e em juntas com junta metálica, salvo cálculo que mostre resistência para manter a estanqueidade",
+      "norma": "ASME-B31.3",
+      "item": "309.2.1",
+      "pagina": 65
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.3 — parafuso de aço-carbono",
+      "valor": "Permitido com junta não metálica em flanges B16.5 Classe 300 e menores, para temperatura do metal do parafuso de −29 °C a 204 °C (−20 °F a 400 °F); se galvanizado, usar porca sextavada pesada com rosca adequada",
+      "norma": "ASME-B31.3",
+      "item": "309.2.2",
+      "pagina": 65
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.3 — flange de ferro fundido/bronze (B16.1, B16.24 de B61/B62, MSS SP-42, SP-51)",
+      "valor": "Parafuso não pode ser mais forte que o de baixo escoamento, a menos que (a) os dois flanges sejam de face plana com junta de face inteira, ou (b) se especifiquem sequência e limites de torque considerando cargas sustentadas, deslocamentos, cargas ocasionais e resistência dos flanges",
+      "norma": "ASME-B31.3",
+      "item": "309.2.3",
+      "pagina": 65
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.3 — condição cíclica severa",
+      "valor": "Parafuso de baixo escoamento não pode ser usado",
+      "norma": "ASME-B31.3",
+      "item": "309.2.4",
+      "pagina": 65
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.3 — furo roscado para parafuso de pressão",
+      "valor": "Profundidade suficiente para engajamento de rosca ≥ 7/8 do Ø nominal da rosca",
+      "norma": "ASME-B31.3",
+      "item": "309.3",
+      "pagina": 66,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.3 — flanges de ratings diferentes",
+      "valor": "Rating da junta ≤ ao do flange de menor rating; o torque deve ser limitado para não sobrecarregar o flange de menor rating",
+      "norma": "ASME-B31.3",
+      "item": "312.1",
+      "pagina": 66
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.3 — flange metálico com não metálico",
+      "valor": "Ambos de preferência com face plana e junta de face inteira; com junta só até a borda interna dos furos, o torque deve ser limitado para não sobrecarregar o flange não metálico",
+      "norma": "ASME-B31.3",
+      "item": "312.2",
+      "pagina": 66
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.1 — parafuso de baixa resistência ('low strength')",
+      "valor": "A193 B8A, B8CA, B8MA, B8TA; A193 classe 1 B8, B8C, B8M, B8T; A320 classe 1 B8, B8C, B8M, B8T; A307 B (A307 B não acima de 400 °F / 200 °C)",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 112, Nota (1)",
+      "pagina": 62
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.1 — parafuso de alta resistência ('higher strength')",
+      "valor": "A193 B5, B6, B6X, B7, B7M, B16; A193 classe 2 B8, B8C, B8M, B8T; A320 L7, L7A, L7B, L7C, L43; A320 classe 2 B8…B8T; A354 BC/BD; A437 B4B/B4C/B4D; A453 651 ou 660",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 112, Nota (4)",
+      "pagina": 62
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.1 — abaixo de −29 °C (−20 °F)",
+      "valor": "Usar parafusaria A320 (graus listados nas Notas 1 e 4); com L7, L7A, L7B, L7C e L43, porcas A194 Gr. 4 ou 7 com o Charpy da A320",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 112, Nota (3)",
+      "pagina": 62
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.1 — Classe 300 e acima, aço × aço",
+      "valor": "Baixa resistência: só com junta plana não metálica Grupo Ia; junta tipo anel (espiralada etc.) ou RTJ: parafuso de alta resistência",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 112, item (i)",
+      "pagina": 61
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.1 — Classe 150 aço × aço com RTJ",
+      "valor": "Parafuso de alta resistência ('higher strength')",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 112, item (e)",
+      "pagina": 59
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.1 — nota geral da Tabela 112",
+      "valor": "Parafusos, porcas, face e junta (material, dimensões, tensão no parafuso, fator de junta, tensão de assentamento) adequados a flanges, serviço e teste hidrostático, sem sobretensionar junta ou flanges pela carga de aperto ou por flexão externa",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 112, Nota geral (a)",
+      "pagina": 61
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.1 — junta não confinada não metálica",
+      "valor": "Não usar em flange plano/com ressalto se a pressão normal de operação passar de 720 psi (4 950 kPa) ou a temperatura de 750 °F (400 °C)",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 112, Nota geral (e)",
+      "pagina": 61
+    },
+    {
+      "grupo": "Resistência do parafuso × classe do flange e junta (B16.5, B16.47, B31.3, B31.1)",
+      "parametro": "B31.1 — materiais diferentes (ex. flange de bronze com parafuso de aço)",
+      "valor": "Acima de 300 °F (149 °C) de projeto, considerar a diferença de coeficientes de dilatação",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 112, Nota (7)",
+      "pagina": 62
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Tipo de estojo e porca",
+      "valor": "Estojo integralmente roscado; porca sextavada série pesada ('heavy semifinished'); requisitos adicionais no Anexo E da N-0076",
+      "norma": "PETROBRAS-N-1693",
+      "item": "8.6",
+      "pagina": 34,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L"
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Diâmetros",
+      "valor": "Os padronizados pela norma construtiva do flange",
+      "norma": "PETROBRAS-N-1693",
+      "item": "8.6.1",
+      "pagina": 34,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Dimensões do estojo",
+      "valor": "ASME B16.5 e ASME B18.2.1",
+      "norma": "PETROBRAS-N-1693",
+      "item": "8.6.3.1",
+      "pagina": 34
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Rosca do estojo",
+      "valor": "ASME B1.1: Ø ≤ 1\": série grossa UNC-2A; Ø ≥ 1 1/8\": série de 8 fios 8UN-2A",
+      "norma": "PETROBRAS-N-1693",
+      "item": "8.6.3.1",
+      "pagina": 34,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Porca — dimensões e rosca",
+      "valor": "ASME B18.2.2; Ø ≤ 1\": UNC-2B; Ø ≥ 1 1/8\": 8UN-2B",
+      "norma": "PETROBRAS-N-1693",
+      "item": "8.6.3.2",
+      "pagina": 34,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#N"
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Flange de ferro fundido/nodular, A105, WCB, F304, CF8",
+      "valor": "Estojo A193 B7 + porca A194 2H; faixa −29 °C a 400 °C",
+      "norma": "PETROBRAS-N-1693",
+      "item": "Tabela 15",
+      "pagina": 35
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Flange A350 LF2 cl.1 / A352 LCB",
+      "valor": "Estojo A320 L7 + porca A194 7L; faixa −45 °C a 300 °C",
+      "norma": "PETROBRAS-N-1693",
+      "item": "Tabela 15",
+      "pagina": 35,
+      "nota": "Tabela lida na imagem da página (o texto extraído mistura as linhas)."
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Flange A350 LF3 cl.1 / A352 LC3",
+      "valor": "Estojo A320 L7 + porca A194 7L; faixa −60 °C a 300 °C",
+      "norma": "PETROBRAS-N-1693",
+      "item": "Tabela 15",
+      "pagina": 35,
+      "nota": "Tabela lida na imagem da página."
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Flange Cr-Mo (F5, C5, F11 cl.2, WC6)",
+      "valor": "Estojo A193 B16 + porca A194 Gr 7; faixa 0 °C a 540 °C",
+      "norma": "PETROBRAS-N-1693",
+      "item": "Tabela 15",
+      "pagina": 35
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Flange inox F316/CF8M, F317/CG8M, F347/CF8C",
+      "valor": "−29 °C a 400 °C: estojo A193 B7 + porca A194 2H; −29 °C a 450 °C: estojo A193 B16 + porca A194 Gr 7 (recomendado acima de 400 °C)",
+      "norma": "PETROBRAS-N-1693",
+      "item": "Tabela 15, Nota 2",
+      "pagina": 35
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Base das faixas de temperatura",
+      "valor": "Faixas das padronizações da N-0076, já com a redução do código para elementos não isolados (80 % para flange e 60 % para estojos e porcas); fora delas avaliar material e integridade da ligação",
+      "norma": "PETROBRAS-N-1693",
+      "item": "Tabela 15, Nota 1",
+      "pagina": 35
+    },
+    {
+      "grupo": "Especificação Petrobras de estojos e porcas (N-1693)",
+      "parametro": "Estojos de válvulas (corpo, corpo-tampa, castelo)",
+      "valor": "Materiais conforme ABNT NBR 15827; revestimento só se pedido; dureza máxima 35 HRC nas ligações aparafusadas de válvula e redutor (fragilização por hidrogênio)",
+      "norma": "PETROBRAS-N-1693",
+      "item": "8.2.7.1 a 8.2.7.3",
+      "pagina": 23
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Estojo ou parafuso com cabeça",
+      "valor": "Estojo (stud bolt) com porca nas duas pontas é recomendado para todas as aplicações e especialmente em alta temperatura",
+      "norma": "ASME-B16.5",
+      "item": "6.10.3",
+      "pagina": 29
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Padrões dimensionais (B16.5 Tabela 1C)",
+      "valor": "Estojo: ASME B18.31.2; porca de liga: sextavada pesada B18.2.2 (carbono ≥ 3/4 in pode ser sextavada comum); parafuso de liga: cabeça sextavada pesada B18.2.1",
+      "norma": "ASME-B16.5",
+      "item": "6.10.1; Tabela 1C",
+      "pagina": 30,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#N"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Rosca — aço-carbono",
+      "valor": "ASME B1.1, classe 2A (externa) / 2B (interna), série grossa (UNC)",
+      "norma": "ASME-B16.5",
+      "item": "Tabela 1C",
+      "pagina": 30
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Rosca — aço-liga",
+      "valor": "ASME B1.1 classe 2A/2B, série grossa até 1 in; série de 8 fios por polegada (8UN) para Ø maiores",
+      "norma": "ASME-B16.5",
+      "item": "Tabela 1C",
+      "pagina": 30,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Comprimento L tabelado do estojo",
+      "valor": "Inclui a altura de duas porcas sextavadas pesadas; NÃO inclui as pontas (ponta = trecho sem rosca, como o chanfro, além da rosca); é dimensão de referência — o usuário pode escolher outro comprimento",
+      "norma": "ASME-B16.5",
+      "item": "6.10.2",
+      "pagina": 29,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Fórmula do comprimento do estojo (B16.5 Ap. C)",
+      "valor": "L_CSB = A + n, com A = 2(tf + t + d) + G + F − a",
+      "norma": "ASME-B16.5",
+      "item": "Apêndice C",
+      "pagina": 222,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L",
+      "nota": "tf = espessura mínima do flange; t = tolerância positiva da espessura (7.4); d = altura da porca pesada (= Ø nominal); G = 3,0 mm (0,12 in) de junta para face com ressalto, macho-fêmea e lingueta-ranhura, e distância aproximada entre flanges RTJ; F = altura total das faces ou profundidade do canal RTJ dos dois flanges; a = 0, exceto fêmea pequena na ponta do tubo (a = 5 mm); n = tolerância negativa do comprimento."
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Fórmula do comprimento do parafuso com cabeça (B16.5 Ap. C)",
+      "valor": "L_CMB = B + n, com B = 2(tf + t) + d + G + F + p − a (medido de baixo da cabeça até a ponta)",
+      "norma": "ASME-B16.5",
+      "item": "Apêndice C",
+      "pagina": 222,
+      "nota": "p = altura da ponta do parafuso = 1,5 × passo da rosca."
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Arredondamento do comprimento (B16.5 Ap. C)",
+      "valor": "Comprimento especificado = calculado arredondado ao incremento mais próximo de 5 mm (0,25 in)",
+      "norma": "ASME-B16.5",
+      "item": "Apêndice C",
+      "pagina": 222,
+      "min": 5,
+      "max": 5,
+      "unidade": "mm",
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Objetivo das fórmulas (B16.5 Ap. C)",
+      "valor": "Garantir engajamento total da rosca nas porcas pesadas com todas as tolerâncias no pior caso; comprimento menor é aceitável desde que se obtenha engajamento total na montagem",
+      "norma": "ASME-B16.5",
+      "item": "Apêndice C, nota 1",
+      "pagina": 222,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Espessura da junta considerada (G)",
+      "valor": "3,0 mm (0,12 in)",
+      "norma": "ASME-B16.5",
+      "item": "Apêndice C",
+      "pagina": 222,
+      "min": 3.0,
+      "max": 3.0,
+      "unidade": "mm",
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#G"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F — altura total das faces (dois flanges)",
+      "valor": "Ressalto de 2 mm: F = 4 mm (0,12 in); ressalto de 7 mm: F = 14 mm (0,50 in); macho-fêmea ou lingueta-ranhura: 7 mm (0,25 in); RTJ: 2 × profundidade do canal",
+      "norma": "ASME-B16.5",
+      "item": "Apêndice C, Tabela C-2",
+      "pagina": 223,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#F"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "n — tolerância negativa do estojo",
+      "valor": "L ≤ 305 mm (12 in): 1,5 mm (0,06 in); > 305 a 460 mm (12 a 18 in): 3,0 mm (0,12 in); > 460 mm (18 in): 7,0 mm (0,25 in)",
+      "norma": "ASME-B16.5",
+      "item": "Apêndice C, Tabela C-3",
+      "pagina": 223,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L",
+      "nota": "Para parafuso com cabeça, n segue as tolerâncias da ASME B18.2.1."
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "Lap joint — espessura a somar (Tabela C-1)",
+      "valor": "Lap × ressalto 2 mm: uma aba + 2 mm; lap × lap: as duas abas; lap × ressalto 7 mm: uma aba + 7 mm; lap × fêmea: uma aba, não menos que 7 mm",
+      "norma": "ASME-B16.5",
+      "item": "Apêndice C, Tabela C-1",
+      "pagina": 223
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B16.47 — fórmula do estojo (Anexo C, informativo)",
+      "valor": "A = 2(C + t + d) + G + F (comprimento do estojo sem a tolerância negativa n); comprimento especificado = calculado arredondado ao incremento prático mais próximo",
+      "norma": "ASME-B16.47",
+      "item": "Anexo C",
+      "pagina": 86,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L",
+      "nota": "Aqui C = espessura mínima do flange (não confundir com o círculo de furação) e G = 0,12 in de junta para face com ressalto. Cópia escaneada (texto OCR)."
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B16.47 — n (tolerância negativa)",
+      "valor": "0,06 in até 12 in, inclusive; 0,12 in acima de 12 a 18 in, inclusive; 0,25 in acima de 18 in",
+      "norma": "ASME-B16.47",
+      "item": "Anexo C, Tabela C2",
+      "pagina": 86,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L",
+      "nota": "Cópia escaneada (texto OCR)."
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — abrangência",
+      "valor": "Comprimento, quantidade e série de rosca de parafusos e estojos de juntas tubo-tubo e tubo-válvula (válvula com flange da mesma espessura), NPS 1/2 a 48 e classes 125 a 2500 psi",
+      "norma": "ASTM-F704",
+      "item": "1.1",
+      "pagina": 1
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — o que o comprimento tabelado inclui",
+      "valor": "Altura máxima da porca sextavada pesada (B18.2.2); junta de até 1/8 in (3,2 mm) (exceto válvula borboleta); ressalto de 1/4 in (6,3 mm) além da espessura tabelada para classe ≥ 400; tolerância positiva da espessura (B16.5). NÃO inclui arruela nem a ponta do estojo",
+      "norma": "ASTM-F704",
+      "item": "3.1.1 a 3.1.7",
+      "pagina": 1,
+      "max": 3.2,
+      "unidade": "mm",
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#G",
+      "nota": "Cópia OCR de baixa qualidade; valores conferidos no texto extraído."
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — série de rosca",
+      "valor": "Aço-liga de Ø ≤ 1 in e todo aço-carbono: UNC; aço-liga acima de 1 in: série 8-UN; roscas ANSI B1.1 classe 2A (estojo) e 2B (porca)",
+      "norma": "ASTM-F704",
+      "item": "3.2; 3.4",
+      "pagina": 1,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — estojo flange-flange",
+      "valor": "L_SB = 2T + 2N + G + 2t + 2F + n",
+      "norma": "ASTM-F704",
+      "item": "Anexo A1.1.1",
+      "pagina": 12,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L",
+      "nota": "T = espessura mínima do flange; N = altura máx. da porca pesada; G = junta (máx. 1/8 in); t = tolerância positiva da espessura (B16.5); F = ressalto quando não incluído na espessura; n = tolerância negativa do comprimento. Texto OCR."
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — parafuso com cabeça flange-flange",
+      "valor": "L_MB = 2T + N + G + 2t + 2F + n (medido de baixo da cabeça ao 1º fio)",
+      "norma": "ASTM-F704",
+      "item": "Anexo A1.1.1",
+      "pagina": 12
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — válvula borboleta wafer",
+      "valor": "Parafuso: L_MB = 2T + N + V + 2t + n; estojo: L_SB = 2T + 2N + V + 2t + n (V = largura da válvula)",
+      "norma": "ASTM-F704",
+      "item": "Anexo A1.1.2",
+      "pagina": 12
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — válvula borboleta tipo lug (furo roscado)",
+      "valor": "L_MB = T + V/2, arredondado para baixo ao 1/4 in",
+      "norma": "ASTM-F704",
+      "item": "Anexo A1.1.3; Nota A1.1",
+      "pagina": 12
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — arredondamento",
+      "valor": "Incrementos de 1/4 in (6,3 mm): se o calculado passar 0,10 in ou mais de um incremento, sobe; se menos de 0,10 in, desce",
+      "norma": "ASTM-F704",
+      "item": "Nota A1.1",
+      "pagina": 12,
+      "min": 6.3,
+      "max": 6.3,
+      "unidade": "mm"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "F704 — remover o ressalto",
+      "valor": "Torna a espessura do flange não padronizada (lembrar ao recalcular o comprimento)",
+      "norma": "ASTM-F704",
+      "item": "Nota A1.2",
+      "pagina": 12
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.3 — comprimento do parafuso",
+      "valor": "O parafuso deve atravessar a porca com engajamento completo da rosca em toda a altura da porca",
+      "norma": "ASME-B31.3",
+      "item": "335.2.3",
+      "pagina": 110,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.3 Cap. IX (alta pressão)",
+      "valor": "335.2 vale, mas o parafuso deve passar COMPLETAMENTE pela porca",
+      "norma": "ASME-B31.3",
+      "item": "K335.2",
+      "pagina": 175,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — estojo atravessando a porca",
+      "valor": "Parafusos e estojos devem atravessar completamente as porcas",
+      "norma": "ASME-B31.1",
+      "item": "108.5.1(A)",
+      "pagina": 56,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — engajamento na montagem",
+      "valor": "Evidência visível de rosca completa através da porca ou do furo roscado",
+      "norma": "ASME-B31.1",
+      "item": "135.3.4",
+      "pagina": 122,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — estojo de liga",
+      "valor": "Rosca em todo o comprimento ou haste rebaixada com Ø não menor que o Ø de raiz da rosca; porcas sextavadas pesadas ASME; parafuso de liga com cabeça só em flange de aço ou inox",
+      "norma": "ASME-B31.1",
+      "item": "108.5.1(D)",
+      "pagina": 57
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — rosca (polegada)",
+      "valor": "ASME B1.1 classe 2A/2B, série grossa; aço-liga de Ø ≥ 1 1/8 in: série de 8 fios (8-pitch)",
+      "norma": "ASME-B31.1",
+      "item": "108.5.1(E)",
+      "pagina": 57,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — parafuso de aço-carbono com cabeça",
+      "valor": "Cabeça quadrada, sextavada ou sextavada pesada com porca sextavada ou pesada; Ø < 3/4 in: cabeça quadrada ou pesada e porca pesada recomendadas; Ø > 1 1/2 in: recomenda-se estojo com porca nas duas pontas",
+      "norma": "ASME-B31.1",
+      "item": "108.5.1(F)",
+      "pagina": 57
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — arruelas",
+      "valor": "Quando usadas, de material forjado ou laminado; arruela de aço sob porca de aço, de bronze sob porca de bronze",
+      "norma": "ASME-B31.1",
+      "item": "108.5.1(B)",
+      "pagina": 57
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — parafusaria métrica: rosca",
+      "valor": "B1.13M perfil M, 6g/6H; série grossa até M68; passo fino de 6 mm a partir de M70; aço-liga M30 e maiores: passo fino de 3 mm",
+      "norma": "ASME-B31.1",
+      "item": "108.6.1(A)(B)",
+      "pagina": 57
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — parafusaria métrica: porca e estojo",
+      "valor": "Porca sextavada pesada B18.2.4.6M; recomenda-se estojo em vez de parafuso com cabeça a partir de M39",
+      "norma": "ASME-B31.1",
+      "item": "108.6.1(C)(D)",
+      "pagina": 57
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "B31.1 — métrico com área de raiz menor que o equivalente em polegada",
+      "valor": "O projetista deve garantir que a bitola métrica suporta o torque de montagem e gera a carga de junta necessária, e que há área de contato suficiente sob porca e cabeça; senão, usar parafuso maior ou classe de flange maior",
+      "norma": "ASME-B31.1",
+      "item": "108.6.2(C)",
+      "pagina": 57
+    },
+    {
+      "grupo": "Estojo × parafuso com cabeça, comprimento e rosca",
+      "parametro": "VIII-1 Ap. 2 — Ø mínimo recomendado",
+      "valor": "Recomenda-se parafuso/estojo de Ø nominal ≥ 1/2 in (13 mm); abaixo disso, a parafusaria ferrosa deve ser de aço-liga e deve-se evitar sobretensionar os parafusos finos",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-2(e)",
+      "pagina": 389,
+      "min": 13,
+      "unidade": "mm",
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Duas condições de projeto",
+      "valor": "Calcular para OPERAÇÃO e para ASSENTAMENTO DA JUNTA; a mais severa governa",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(a)(1)",
+      "pagina": 394
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Condição de operação",
+      "valor": "Resistir à força hidrostática de fundo da pressão de projeto e manter compressão suficiente na junta, na temperatura de projeto; define a área Am1",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(b)(1)",
+      "pagina": 394
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Condição de assentamento",
+      "valor": "Carga inicial aplicada pelos parafusos na montagem, à temperatura e pressão atmosféricas; define a área Am2",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(b)(2)",
+      "pagina": 394
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Carga mínima de operação W_m1",
+      "valor": "W_m1 = H + H_p = 0,785 G² P + (2b × 3,14 G m P)",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(c)(1), eq. (1)",
+      "pagina": 395,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#carga",
+      "nota": "H = força hidrostática no Ø G; H_p = carga de compressão da junta (múltiplo m da pressão). G = Ø de reação da junta; b = largura efetiva de assentamento; P = pressão de projeto; m = fator da junta."
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Carga mínima de assentamento W_m2",
+      "valor": "W_m2 = 3,14 b G y",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(c)(2), eq. (2)",
+      "pagina": 395,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#carga",
+      "nota": "y = tensão mínima de assentamento da junta (Tabela 2-5.1). Em baixa pressão e com juntas de assentamento alto, W_m2 costuma governar; o aperto prévio tem de atender às duas cargas."
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Junta autoenergizada (O-ring, metálica autovedante)",
+      "valor": "H_p = 0 (salvo configurações que geram carga axial) e W_m2 = 0; mesmo assim os parafusos devem ser apertados para resistir à força hidrostática H (calculada no Ø externo da junta)",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(c)(3)",
+      "pagina": 395
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Área de parafuso requerida",
+      "valor": "A_m = maior de A_m1 = W_m1/S_b e A_m2 = W_m2/S_a; a área real A_b (na raiz da rosca ou menor Ø da haste) não pode ser menor que A_m",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(d); 2-3",
+      "pagina": 395,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "S_a e S_b",
+      "valor": "S_a = tensão admissível do parafuso à temperatura atmosférica; S_b = tensão admissível do parafuso na temperatura de projeto (UG-23 / Seção II Parte D Tabela 3)",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-3",
+      "pagina": 390
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Carga de projeto do flange",
+      "valor": "Operação: W = W_m1; assentamento: W = (A_m + A_b) S_a / 2",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(e), eqs. (3) e (4)",
+      "pagina": 395,
+      "nota": "A eq. (4) dá margem contra o excesso de aperto na montagem. Se for preciso que o flange suporte toda a carga disponível dos parafusos, projetar com A_b × S_a (Nota de 2-5(e))."
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Largura efetiva b",
+      "valor": "b = b_o quando b_o ≤ 1/4 in (6 mm); b = C_b √b_o quando b_o > 1/4 in (6 mm)",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Tabela 2-5.2",
+      "pagina": 399,
+      "nota": "C_b = 0,5 em unidades US e 2,5 em SI (notação 2-3). b_o = largura básica de assentamento, pela forma da face (Tabela 2-5.2)."
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Ø G de reação da junta",
+      "valor": "b_o ≤ 1/4 in (6 mm): G = Ø médio da face de contato da junta; b_o > 1/4 in: G = Ø externo da face de contato − 2b",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-3",
+      "pagina": 389
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Validade dos fatores m e y",
+      "valor": "Valem só para juntas inteiramente dentro da borda interna dos furos dos parafusos; os valores são sugestões, não obrigatórios",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Tabela 2-5.2, Nota geral; 2-5(c)(1) Nota",
+      "pagina": 399
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Largura mínima recomendada de junta em folha/composta",
+      "valor": "24 in (600 mm) < ID ≤ 36 in (900 mm): 1 in (25 mm); 36 in < ID < 60 in (1500 mm): 1 1/4 in (32 mm); ID ≥ 60 in: 1 1/2 in (38 mm)",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-5(a)(3); Tabela 2-4",
+      "pagina": 394
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Braço h_G",
+      "valor": "Recomenda-se manter h_G = (C − G)/2 o menor possível para reduzir a rotação do flange na face de vedação",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-6",
+      "pagina": 395
+    },
+    {
+      "grupo": "Carga de parafuso no projeto da junta (ASME VIII-1 Apêndice 2)",
+      "parametro": "Flange tipo opcional calculado como solto",
+      "valor": "Permitido se g_o ≤ 5/8 in (16 mm), B/g_o ≤ 300, P ≤ 300 psi (2 MPa) e temperatura de operação ≤ 700 °F (370 °C)",
+      "norma": "ASME-VIII-1-2007",
+      "item": "2-4(a)(3)",
+      "pagina": 394
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Tensão admissível × tensão de aperto",
+      "valor": "As tensões admissíveis de parafuso (Seção II-D Tabela 3) servem para dimensionar a quantidade mínima de parafusos; o aperto inicial é uma protensão e pode — e às vezes precisa — ficar acima do valor de projeto, sem distorcer o flange nem esmagar a junta",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-1",
+      "pagina": 1,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#carga"
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Aperto para o teste hidrostático",
+      "valor": "A junta tem de ficar estanque no teste (pressão de teste em geral 1 1/2 × a de projeto); 50 % acima da tensão de projeto pode não bastar — a análise tensão-deformação da junta pode pedir protensão ainda maior",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-1",
+      "pagina": 1
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Relaxação e reaperto",
+      "valor": "A carga pode cair por fluência/relaxação da junta (sobretudo juntas macias) ou, em alta temperatura, por fluência de parafuso, flange ou junta; reapertar costuma resolver, mas reapertos repetidos têm efeito cumulativo e podem inutilizar a junta",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-1",
+      "pagina": 1
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Excesso de aperto",
+      "valor": "Pode escoar o próprio parafuso — risco maior em parafusos finos e de baixo escoamento (aço-carbono doce, inox austenítico recozido, algumas ligas não ferrosas), que escoam com esforço comum de chave",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-1",
+      "pagina": 2
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Efeito térmico",
+      "valor": "Diferença de temperatura entre flange e parafuso, ou coeficientes de dilatação diferentes, aumentam ou reduzem a carga do parafuso na partida e em transientes",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-1",
+      "pagina": 2
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Tensão provável no aperto manual com chave comum",
+      "valor": "S = 45 000 / √d  (S em psi; d = Ø nominal do parafuso em polegadas)",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-1",
+      "pagina": 2,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d",
+      "nota": "Mostra que parafusos pequenos ficam sobretensionados sem cuidado e que parafusos muito grandes não atingem a tensão desejada à mão. Fórmula aproximada da própria norma."
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Parafusos grandes — meios de aperto",
+      "valor": "Chave de impacto, pré-aquecimento do parafuso ou tensionador hidráulico; com lubrificante de rosca eficaz o controle melhora; em qualquer caso a tensão pode ser controlada medindo o alongamento do parafuso com extensômetro",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-1",
+      "pagina": 3
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Quando controlar a tensão medindo",
+      "valor": "Em geral o aperto simples sem verificação basta; controle medido só quando há razão especial ou importante",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-1",
+      "pagina": 3
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "Rigidez do flange (índice J)",
+      "valor": "J ≤ 1,0; K_L = 0,2 para flange solto e K_I = 0,3 para integral/opcional (outros valores com acordo do usuário); se J > 1, aumentar a espessura do flange",
+      "norma": "ASME-VIII-1-APP-S",
+      "item": "S-2(b)(c)",
+      "pagina": 3,
+      "nota": "Fórmulas de J em S-2(d). O uso só desses fatores não garante taxa de vazamento dentro de limites (S-2(a))."
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "B31.3 — torque de aperto",
+      "valor": "A junta deve ficar comprimida uniformemente até a carga de projeto adequada; flanges com propriedades mecânicas muito diferentes pedem cuidado especial — recomenda-se apertar a um torque predeterminado",
+      "norma": "ASME-B31.3",
+      "item": "335.2.2",
+      "pagina": 109
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "B31.3 — montagem de junta flangeada no projeto",
+      "valor": "Os requisitos de montagem e a qualificação do montador devem ser considerados no projeto; como guia, a norma remete à ASME PCC-1 e ao Apêndice S da VIII-1",
+      "norma": "ASME-B31.3",
+      "item": "335.2.5",
+      "pagina": 110,
+      "nota": "A ASME PCC-1 NÃO está no acervo do projeto."
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "B31.3 — aperto controlado",
+      "valor": "Considerar procedimentos de aperto controlado em serviço de alta, baixa ou cíclica temperatura e sob vibração ou fadiga, para reduzir vazamento por dilatação diferencial e perda de tensão por relaxação",
+      "norma": "ASME-B31.3",
+      "item": "F309.1",
+      "pagina": 456
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "B31.3 — elementos da junta",
+      "valor": "Flange, junta e parafusos têm de agir juntos; fatores: serviço (cargas externas, momentos, isolamento), rating/tipo/face/acabamento do flange, tipo/material/espessura da junta, material e resistência do parafuso (a frio e a quente) e especificação de aperto, e acesso à junta",
+      "norma": "ASME-B31.3",
+      "item": "F312.1",
+      "pagina": 456
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "B31.3 — junta de uma só gaxeta",
+      "valor": "No máximo uma junta entre as faces de contato",
+      "norma": "ASME-B31.3",
+      "item": "335.2.4",
+      "pagina": 110,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#G"
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "B31.3 — face danificada",
+      "valor": "Dano na face de assentamento que impeça a vedação deve ser reparado ou o flange substituído",
+      "norma": "ASME-B31.3",
+      "item": "335.2.1",
+      "pagina": 109
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "B31.1 — montagem",
+      "valor": "Faces de contato apoiando uniformemente na junta e aperto com tensão relativamente uniforme nos parafusos; compressão da junta conforme o princípio de projeto do tipo de junta",
+      "norma": "ASME-B31.1",
+      "item": "135.3.1; 135.3.2",
+      "pagina": 122
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 (flange compacto) — pré-carga alvo",
+      "valor": "Protensão alvo mínima de 75 % do escoamento, para restar no mínimo 70 % após as perdas por relaxação; alvo menor para parafusos mais resistentes que o exigido e para alguns métricos",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.11.1",
+      "pagina": 24,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#carga",
+      "nota": "Base de cálculo: Ø de raiz. Tabela de pré-carga e torque por bitola (Tabela 8): ver ficha flange-asme-b16-5."
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — tensionador hidráulico",
+      "valor": "Tração aplicada = 95 % do escoamento, para que reste ≥ 75 % depois da transferência da carga para a porca",
+      "norma": "NORSOK-L-005",
+      "item": "Tabela 8, nota b",
+      "pagina": 24
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — torque da Tabela 8",
+      "valor": "Calculado com lubrificante e μ = 0,12; ensaios de torque com o procedimento de lubrificação especificado devem determinar o coeficiente de atrito real; recomenda-se encher a rosca de lubrificante",
+      "norma": "NORSOK-L-005",
+      "item": "Tabela 8, nota d",
+      "pagina": 24
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — materiais da Tabela 8",
+      "valor": "ASTM A193 B7, A193 B16, A320 L7 e L43",
+      "norma": "NORSOK-L-005",
+      "item": "Tabela 8, nota",
+      "pagina": 24
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — fórmula do torque",
+      "valor": "T = (F_p / 2) × (μ_n × d_n + 1,155 × μ_t × d_t + p/π)",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.11.2.1",
+      "pagina": 25,
+      "nota": "Fórmula lida na imagem da página (o texto extraído sai embaralhado). F_p = pré-carga; μ_n, μ_t = atrito na face da porca e na rosca (Tabela 8 adota μ = μ_n = μ_t); d_n = Ø efetivo de contato da porca (média entre a medida entre faces e o furo); d_t = Ø médio da rosca; p = passo."
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — fatores que alteram o atrito",
+      "valor": "Material de parafuso/porca, revestimento, tipo/quantidade/condição/método de aplicação e contaminação do lubrificante, temperatura, dureza, acabamento, velocidade de aperto e ajuste/tolerância da rosca; trocar o lubrificante muda o torque necessário",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.11.2.1",
+      "pagina": 25
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — precisão das ferramentas",
+      "valor": "Ferramenta de pré-carga final com exatidão de ± 2 % do torque ou tração aplicada",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.6",
+      "pagina": 20,
+      "min": -2,
+      "max": 2,
+      "unidade": "%"
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — perda na transferência do tensionador",
+      "valor": "Δ = 0,9 d / l (d = Ø nominal; l = comprimento livre entre roscas engajadas); d/l não deve passar de 0,222 (perda de 0,20); pode ser preciso alongar o estojo com arruelas",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.11.3.1",
+      "pagina": 27,
+      "max": 0.222,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L"
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — qualificação do aperto por torque",
+      "valor": "5 conjuntos estojo-porca em célula de carga; mínimo = média − 1 desvio-padrão ≥ carga mínima; máximo = média + 1 desvio-padrão com von Mises (tração + torção) ≤ escoamento",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.11.2.3",
+      "pagina": 27,
+      "nota": "Célula de carga com capacidade ≥ escoamento do parafuso (de preferência ≤ 2 ×) e calibração de no máx. 12 meses (5.14.11.2.2)."
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "L-005 — aperto à mão",
+      "valor": "Procedimento especial exigido para parafusos acima de 1/2 in ou M12; abaixo disso chave comum por pessoal treinado",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.11.1",
+      "pagina": 24,
+      "min": 12.7,
+      "unidade": "mm",
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#d"
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — tensão admissível do parafuso de fechamento",
+      "valor": "S_A = 0,83 S_Y (S_Y = escoamento mínimo especificado), com tensões na menor seção do parafuso, considerando aperto inicial, operação no rating e teste hidrostático",
+      "norma": "API-6A",
+      "item": "8.1.1, eq. (2)",
+      "pagina": 66
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — padrão de aperto",
+      "valor": "Apertar gradualmente, dando voltas repetidas no padrão cruzado ('crisscross') ou estrela; alternativa: ferramentas de múltiplas cabeças pelo procedimento do fabricante",
+      "norma": "API-6A",
+      "item": "Anexo H.2",
+      "pagina": 368,
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#sequencia"
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — lubrificação do estojo",
+      "valor": "Rosca do estojo e face de apoio da porca bem lubrificadas; pintura mínima (só primer) na área de apoio das porcas — sistemas de várias demãos fluem sob a carga e causam vazamento",
+      "norma": "API-6A",
+      "item": "Anexo H.1.2",
+      "pagina": 368
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — atrito usado na tabela de torque",
+      "valor": "f = 0,13: rosca e face da porca em metal nu, bem lubrificadas; f = 0,07: rosca e face revestidas de fluoropolímero",
+      "norma": "API-6A",
+      "item": "Anexo H.3.1",
+      "pagina": 371
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — lubrificante acima de 260 °C (500 °F)",
+      "valor": "Não pode conter chumbo, estanho, antimônio nem bismuto",
+      "norma": "API-6A",
+      "item": "Anexo H.3.1",
+      "pagina": 371
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — outros materiais",
+      "valor": "Torque proporcional: multiplicar o valor tabelado pela razão entre o escoamento do novo material e o da tabela (tabelas equivalem a A193 B7 e B7M)",
+      "norma": "API-6A",
+      "item": "Anexo H.3.1",
+      "pagina": 371
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — equações da tabela de torque",
+      "valor": "A_s = ¼ π [D − 0,9743 P]²; F = σ A_s; τ conforme eq. (H.3) com Ø de passo E, atrito f, porca H = 1,5 D + 3,175 mm e chanfro K = 3,175 mm",
+      "norma": "API-6A",
+      "item": "Anexo H.3.2",
+      "pagina": 372,
+      "nota": "As tensões são sobre a área resistente (stress area), não sobre a menor seção exigida em 8.1."
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — flanges com limite de tensão de aperto",
+      "valor": "Não montar com torque que gere mais de 275 MPa (40 000 psi) no parafuso: 13 5/8 in, 16 3/4 in e 21 1/4 in de 2000 psi; 13 5/8 in de 3000 psi",
+      "norma": "API-6A",
+      "item": "Anexo H.3.3",
+      "pagina": 372
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — comprimento do estojo (Anexo I)",
+      "valor": "L = 2(T + t + d) + S + 2P, com T = espessura total do flange, t = tolerância positiva, d = altura da porca pesada (= Ø), S = afastamento entre faces (S = 0 para BX), P = altura máx. da ponta = 1,5 × passo",
+      "norma": "API-6A",
+      "item": "Anexo I.1.1, eq. (I.1)",
+      "pagina": 374,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L"
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — arredondamento e tolerância do estojo",
+      "valor": "Passos de 1/4 in: 0,010 in ou mais acima de um passo → sobe; menos → desce. Tolerância de comprimento: +0,125/−0 in até 12 in; +0,250/−0 in acima de 12 in",
+      "norma": "API-6A",
+      "item": "Anexo I.1.2; Tabela I.1, nota",
+      "pagina": 375,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#L",
+      "nota": "Note a diferença: a ASTM F704 usa 0,10 in como limiar de arredondamento; a API 6A usa 0,010 in."
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API 6A — engajamento do estojo em flange prisioneiro (studded)",
+      "valor": "Comprimento de rosca no corpo ≥ 1 × Ø externo do estojo; comprimento do estojo suficiente para engajar toda a rosca da porca",
+      "norma": "API-6A",
+      "item": "14.1.2.6.2; 14.1.2.6.3",
+      "pagina": 121,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API TR 6AF — tensões de aperto analisadas",
+      "valor": "Capacidade combinada (pressão, tração, momento) dos flanges API 6B/6BX calculada para aperto de 52,5 ksi e de 40 ksi",
+      "norma": "API-TR-6AF",
+      "item": "3.1",
+      "pagina": 10
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API TR 6AF — aperto de 40 ksi",
+      "valor": "Dez flanges 6BX de 10 000 e 15 000 psi não têm capacidade para a pressão nominal com 40 000 psi de aperto (caso de parafusos com escoamento de 80 ksi)",
+      "norma": "API-TR-6AF",
+      "item": "3.3",
+      "pagina": 12
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API TR 6AF — flanges que excedem a tensão admissível no aperto",
+      "valor": "Quatro flanges não atendem ao critério de tensão no cubo com aperto de 52,5 ksi (Tabela 2); recomenda-se considerar reduzir o rating até serem modificados",
+      "norma": "API-TR-6AF",
+      "item": "3.1; Tabela 2",
+      "pagina": 10
+    },
+    {
+      "grupo": "Pré-carga, torque e métodos de aperto (princípios)",
+      "parametro": "API TR 6AF — aumentar o aperto",
+      "valor": "Se a combinação de cargas não passar, reduzir pressão, tração ou momento, ou, em alguns casos, subir o aperto de 40 ksi para 52,5 ksi",
+      "norma": "API-TR-6AF",
+      "item": "3.2.1",
+      "pagina": 11
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Abrangência do Anexo G",
+      "valor": "Todas as ligações flangeadas (tubulação com vasos, válvulas, caldeiras, tanques, rotativos e as integrantes desses equipamentos); parâmetros de aperto para flanges ASME B16.1, B16.5 e B16.47; API 6A, compactos e abraçadeiras têm requisitos adicionais no procedimento específico",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.1",
+      "pagina": 108
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Definição de estojo no Anexo G",
+      "valor": "O que vale para estojo vale também para parafuso, prisioneiro e fixadores similares",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.2.3",
+      "pagina": 108
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Qualificação do montador",
+      "valor": "Treinamento e qualificação conforme ASME PCC-1, Apêndice A; cada equipe com pelo menos um Especialista em Aperto de Estojos qualificado e a contratada com pelo menos um Especialista Sênior supervisionando; treinamento válido por 2 anos",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.4",
+      "pagina": 109
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Classificação da junta (comum × especial)",
+      "valor": "Considerar serviço (fluido, classe, temperatura), histórico de vazamento, perda de inventário, acesso para correção, vibração/ciclos/fluxo bifásico/serviço perigoso e fadiga por cargas externas",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.5",
+      "pagina": 109
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Juntas especiais (na falta de classificação Petrobras)",
+      "valor": "a) linhas/equipamentos com gás inflamável em qualquer classe; b) classe de pressão 600 ou acima (B16.5) para os demais fluidos",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.5",
+      "pagina": 110
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Procedimento e registro",
+      "valor": "Procedimento de aperto submetido à aprovação antes do serviço; Registro de Montagem para cada junta especial (TAG, classe/Ø, verificação dimensional real, componentes, lubrificante, método e valores de torque/tração, ferramentas e calibração, data, executantes e especialista)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.6.1; G.6.2",
+      "pagina": 110
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Identificação da junta",
+      "valor": "TAG permanente afixado ou gravado de forma indelével, só com o número da junta; identificação temporária com status (classe, materiais, lubrificante, método, torque, data, especialista)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.6.3",
+      "pagina": 111
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Chave de impacto",
+      "valor": "NÃO permitida (risco inaceitável ao trabalhador)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.7.1 a)",
+      "pagina": 111
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Aperto manual sem controle de torque",
+      "valor": "Não recomendado; só com aprovação da Petrobras e apenas em serviço Categoria D (B31.3)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.7.1 b)",
+      "pagina": 111
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Torque controlado",
+      "valor": "Obrigatório para todas as ligações flangeadas, especiais e comuns (ferramenta manual calibrada ou hidráulica com manômetro calibrado); sem valor tabelado, a contratada calcula o torque de cada junta",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.7.1 c); G.7.2",
+      "pagina": 111
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Tensionamento hidráulico",
+      "valor": "Obrigatório nas ligações CRÍTICAS definidas pela Petrobras; pode ser substituído por torque controlado com sistema de verificação de carga (G.12.3); tração e pressão equivalente calculadas para cada junta",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.7.1 d); G.7.3",
+      "pagina": 111
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Cálculo da tensão de montagem — o que considerar",
+      "valor": "Vedação da junta, esmagamento da junta, dano a estojo e flange, teste hidrostático, aumento de temperatura, cargas externas, vibração, serviço cíclico, dilatação diferencial estojo × flange, gradiente térmico no perímetro, lubrificante, estado de estojos/porcas, arruelas ou molas-prato",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.8",
+      "pagina": 112
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Método de cálculo do torque",
+      "valor": "ASME PCC-1, Apêndice O ('Joint Component Approach'); tabelas de torque coerentes com o procedimento e atentas a variações de lubrificante e coeficiente de atrito",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.8",
+      "pagina": 112,
+      "nota": "A ASME PCC-1 NÃO está no acervo — o método e os valores dela não estão nesta ficha."
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Montagem prévia por pessoal não qualificado",
+      "valor": "A junta tem de ser totalmente desmontada para a inspeção antes de ser remontada e apertada pela equipe qualificada",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.1, Nota",
+      "pagina": 113
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Desalinhamento de linha de centro",
+      "valor": "Máximo 1,5 mm em qualquer ponto (medido com régua em 4 pontos a ~90°)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.2; Tabela G.1",
+      "pagina": 114,
+      "max": 1.5,
+      "unidade": "mm",
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#eixo",
+      "nota": "Tabela 'conforme ASME PCC-1' reproduzida na N-0115."
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Paralelismo das faces",
+      "valor": "Diferença máxima de 0,8 mm entre o maior e o menor afastamento, no Ø externo da superfície de vedação, obtida com força ≤ 10 % do torque/carga máxima de qualquer estojo",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Tabela G.1",
+      "pagina": 114,
+      "max": 0.8,
+      "unidade": "mm",
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#paralelismo"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Alinhamento rotacional dos furos",
+      "valor": "Furos dentro de 3 mm do alinhamento perfeito (estojo passando a 90°)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Tabela G.1",
+      "pagina": 114,
+      "max": 3,
+      "unidade": "mm",
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#furos"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Folga excessiva entre flanges",
+      "valor": "Excessiva quando os flanges em repouso ficam afastados mais de 2 × a espessura da junta e não se fecham com força razoável",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Tabela G.1",
+      "pagina": 114,
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#folga"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Força para aproximar os flanges",
+      "valor": "Sem dispositivo: encostar na junta não comprimida com < 10 % da carga-alvo total; nenhum estojo sozinho acima de 20 % do torque máximo ou da carga-alvo; com dispositivo externo: até a espessura da junta comprimida com < 20 % da carga-alvo total",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Tabela G.1",
+      "pagina": 114,
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#folga"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Alinhamento — esforço admissível",
+      "valor": "Só a força de mão ou de ferramentas comuns (chave de boca, pino de alinhamento); estojos a 90° com as porcas assentando planas; em bombas/rotativos, não deformar mancais; dispositivos de alinhamento retirados só depois do aperto",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.2",
+      "pagina": 113
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Furos e inserções (montagem)",
+      "valor": "Furos alinhados sem esforço e sem nada entre os flanges além da junta especificada (salvo peças de inserção do projeto, N-0120); parafusos passando livres depois da linha soldada",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.6.3",
+      "pagina": 48
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Solda em porca",
+      "valor": "Ponteamento de porcas com solda proibido em qualquer hipótese",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.6.5",
+      "pagina": 48
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Parafusos do projeto",
+      "valor": "Usar os parafusos/porcas especificados, identificados; proibidos fixadores temporários fora do especificado",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.1.2",
+      "pagina": 42
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Limpeza das faces",
+      "valor": "Solventes aprovados e/ou escova macia; escova de aço-carbono proibida em flange inox; inspecionar acabamento (inclusive ranhuras) — critérios do Apêndice D da PCC-1",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.3",
+      "pagina": 115
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Roscas de estojos e porcas",
+      "valor": "Sem óxido, corrosão ou rebarba; a porca tem de girar livre à mão além da posição final — senão, substituir/corrigir",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.3",
+      "pagina": 115
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Junta de vedação nova",
+      "valor": "Reutilização de junta (inclusive metálica) NÃO permitida; conferir Ø externo, Ø interno, espessura e material; concêntrica com o furo, sem invadir o fluxo; fixação só com spray adesivo na junta (nunca fita ou graxa)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.4",
+      "pagina": 115,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#G"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Lubrificação obrigatória",
+      "valor": "Nenhuma ligação montada sem lubrificante adequado, qualquer que seja o método; compatível com estojo/porca/arruela; sem zinco quando houver inox; adequado à temperatura; evitar corrosão sob tensão, galvânica e autoignição com oxigênio",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.5",
+      "pagina": 115
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Tipo de lubrificante",
+      "valor": "À base de molibdênio, salvo autorização da Petrobras; outro coeficiente de atrito obriga a corrigir os torques",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.5",
+      "pagina": 116
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Onde lubrificar",
+      "valor": "Generosamente nas faces de contato da porca e nas roscas das duas pontas do estojo, além da posição final da porca; aplicar depois de passar o estojo pelos furos; nunca na junta nem nas faces de vedação",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.5; Figura G.1",
+      "pagina": 116
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Estojos autolubrificados (PTFE etc.)",
+      "valor": "Montar como o fabricante prescreve; na 1ª montagem só verificar giro livre; da 2ª montagem em diante, lubrificar",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.5",
+      "pagina": 116
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Conferência de estojo e porca",
+      "valor": "Material, Ø, passo e porca com altura igual ao Ø nominal do estojo; só peças com gravação de tipo e norma",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.6",
+      "pagina": 117,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#N"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Comprimento do estojo (N-0115)",
+      "valor": "Considerar arruelas/molas-prato e altura das porcas para preencher no mínimo todos os fios da porca (fios da porca não visíveis); ponta chanfrada inteira para fora da porca — faceado com a porca não garante o engajamento",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.6; Figura G.2; 7.6.1",
+      "pagina": 117,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Estojo para tensionador",
+      "valor": "A parte roscada deve passar da face externa da porca no lado do tensionador; comprimento conforme o fabricante do tensionador",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.6; 7.6.2",
+      "pagina": 117,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Marcação voltada para fora",
+      "valor": "Marcas das pontas dos estojos e das porcas no mesmo lado da junta e voltadas para fora (inspeção)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.9.6",
+      "pagina": 117
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Estágios de aperto",
+      "valor": "1º: à mão, até 20 % do torque calculado; 2º: controlado até 30 % do final; 3º: até 70 %; 4º: 100 %; 5º: passar do padrão diagonal para o sentido horário, repetindo 100 % até todos os estojos igualmente apertados",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.10.1",
+      "pagina": 117,
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#estagios",
+      "nota": "Estágios 1 a 4 no padrão diagonal ('legacy' ou alternado da ASME PCC-1). O procedimento deve tabelar 30 %, 70 % e 100 % do torque."
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Sequência de aperto",
+      "valor": "Padrão cruzado ('legacy') da ASME PCC-1; sequências alternativas da PCC-1 só se incluídas no procedimento aprovado",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.10.2",
+      "pagina": 118,
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#sequencia"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Tensionador hidráulico — procedimento",
+      "valor": "Seguir o fabricante do equipamento e emitir procedimento específico (operação e controle de qualidade)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.10.3",
+      "pagina": 118
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Supervisão",
+      "valor": "Verificação diária pelo Especialista Sênior do trabalho de todas as equipes",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.10.4",
+      "pagina": 118
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Teste de estanqueidade após montagem",
+      "valor": "Juntas não submetidas a teste de pressão posterior, ou desmontadas após o teste: comuns — estanqueidade a baixa pressão (ASME V Art. 10), exceto Categoria D; especiais — gás a alta pressão ≥ 110 % da pressão de operação, com as regras do teste pneumático",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.11; G.11.1; G.11.2",
+      "pagina": 118,
+      "nota": "Detalhes de teste: ver ficha teste-pressao."
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Isolamento térmico de flange",
+      "valor": "Em geral ligações flangeadas não são isoladas (confirmar com a Petrobras); em linha quente isolada pode ser necessário reaperto de partida e novo torque (o lubrificante muda com a temperatura)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.12.1",
+      "pagina": 119
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Desmontagem",
+      "valor": "Também no padrão cruzado, com estágio intermediário de 50 % do torque calculado",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.12.2",
+      "pagina": 119,
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#sequencia"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Verificação da carga aplicada",
+      "valor": "Haste indicadora de alongamento (extensômetro mecânico), medição de alongamento por ultrassom, sensores de carga (capacitivo, fibra ótica, strain gauge, célula tipo arruela) ou estojo indicador mecânico",
+      "norma": "PETROBRAS-N-0115",
+      "item": "G.12.3",
+      "pagina": 119
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "Afrouxamento recorrente de estojos",
+      "valor": "É um dos sinais de vibração excessiva a investigar na pré-operação/operação",
+      "norma": "PETROBRAS-N-0115",
+      "item": "12.4.2 e)",
+      "pagina": 72
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — sequência de pré-carga",
+      "valor": "Diagonal (Figura 8, com 2 ou 4 ferramentas), em etapas; com uma só ferramenta a 1ª etapa ≤ 30 % da pré-carga total; começar pelo estojo onde a abertura entre flanges é maior",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.8; Figura 8",
+      "pagina": 23,
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#sequencia"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — pré-carga final",
+      "valor": "100 % da tração/torque da Tabela 8 (métricos: Anexo F); repetir até a porca não girar com a carga máxima ajustada na ferramenta; conferir que a abertura no Ø externo fechou em toda a volta",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.8",
+      "pagina": 23
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — fechamento no limite",
+      "valor": "Se a abertura só fechou no valor-alvo por desalinhamento, recomenda-se subir a pré-carga final 5 % acima do alvo",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.8",
+      "pagina": 23
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — aproximação dos flanges",
+      "valor": "Aperto cruzado com chave até fechar o afastamento do anel e haver contato face a face no 'heel'; em geral ~10 % do torque final basta (tubulação não restringida)",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.7",
+      "pagina": 22
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — desalinhamento excessivo",
+      "valor": "Sem o anel, nenhum estojo acima de 15 % da pré-carga-alvo para encostar os 'heels'; se com o anel a abertura externa não fechar dentro da pré-carga-alvo, rejeitar o alinhamento",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.7",
+      "pagina": 23
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — estojo além da porca",
+      "valor": "1 a 2 fios saindo da porca no lado em que não se usa a ferramenta",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.7",
+      "pagina": 22,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — lubrificação",
+      "valor": "Rosca da porca e face de apoio no flange lubrificadas conforme o procedimento qualificado quando se usa torque; faces de vedação sem dano não precisam de lubrificante (em remontagens, óleo fino)",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.7",
+      "pagina": 22
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — pintura",
+      "valor": "Não pintar as áreas de contato (faces do flange e apoio das porcas) para não perder pré-carga",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.5",
+      "pagina": 20
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — desmontagem",
+      "valor": "Despressurizar; afrouxar gradualmente em padrão cruzado (1/6 de volta na primeira vez) para liberar o fluido de forma controlada",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.10",
+      "pagina": 24,
+      "cota": "esquemas/aperto-sequencia-cruzada.svg#sequencia"
+    },
+    {
+      "grupo": "Montagem, sequência de aperto e torque (Petrobras N-0115, NORSOK L-005)",
+      "parametro": "L-005 — roscas e apoio da porca",
+      "valor": "Sem sinal de engripamento (galling) ou dano; havendo, descartar e substituir",
+      "norma": "NORSOK-L-005",
+      "item": "5.14.7",
+      "pagina": 21
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Rastreabilidade de estojos e porcas",
+      "valor": "Origem reconhecida, com certificado (não exige rastreabilidade total)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "4.4; Tabela 1",
+      "pagina": 21
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Dureza no recebimento",
+      "valor": "Se a dureza medida ficar mais de 10 % abaixo da do certificado, tirar amostra da corrida e refazer todos os ensaios da especificação (química, tração, dureza), mais impacto quando aplicável",
+      "norma": "PETROBRAS-N-0115",
+      "item": "5.12.4; 5.12.6",
+      "pagina": 34
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Dureza acima do máximo",
+      "valor": "Dureza de estojos, porcas e barras roscadas acima do máximo da norma rejeita o lote",
+      "norma": "PETROBRAS-N-0115",
+      "item": "5.12.7",
+      "pagina": 34
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Barra roscada",
+      "valor": "Amostra de cada corrida para todos os ensaios da especificação, independentemente da dureza; ao cortar: comprimentos da padronização, transferir a identificação a cada pedaço e repetir dureza por amostragem",
+      "norma": "PETROBRAS-N-0115",
+      "item": "5.12.5; 5.12.10",
+      "pagina": 34
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Proteção e armazenagem",
+      "valor": "Proteger contra corrosão no recebimento (graxa anticorrosiva) e armazenar abrigado das intempéries",
+      "norma": "PETROBRAS-N-0115",
+      "item": "5.12.8; 5.12.9",
+      "pagina": 34
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Revestimento de estojo",
+      "valor": "Verificação por amostragem dos revestimentos aplicados (metálicos ou não), inclusive de estojos",
+      "norma": "PETROBRAS-N-0115",
+      "item": "5.1.3 h)",
+      "pagina": 25
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Vaso de pressão — PMI de fixadores",
+      "valor": "Estojos/parafusos e porcas: PMI em 20 % do lote no recebimento (exceto aço-carbono); uma não conformidade estende para 100 %; peças não conformes descartadas",
+      "norma": "PETROBRAS-N-0268",
+      "item": "7.3.4",
+      "pagina": 10
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Vaso de pressão — dureza de fixadores tratados",
+      "valor": "Fixadores tratados termicamente: dureza em 20 % do lote no recebimento; uma não conformidade estende para 100 %",
+      "norma": "PETROBRAS-N-0268",
+      "item": "7.3.5",
+      "pagina": 10
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Vaso de pressão — certificado",
+      "valor": "Estojos/parafusos fabricados por norma aprovada exigem certificado de qualidade mesmo com a marcação do código",
+      "norma": "PETROBRAS-N-0268",
+      "item": "7.2.4",
+      "pagina": 9
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Vaso — estojos no teste hidrostático",
+      "valor": "Conforme o projeto ou com resistência compatível com o torque calculado; torque de projeto aplicado na sequência da ASME PCC-1 com torquímetro calibrado; registro do torque apresentado ao inspetor",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.1.5",
+      "pagina": 23
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Vaso — nada de aperto sob pressão",
+      "valor": "Nenhuma intervenção mecânica (ex.: aperto de flanges e estojos) com o sistema pressurizado",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.7.4",
+      "pagina": 25
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "Vaso — proteção de bocais",
+      "valor": "Faces de flanges, estojos e porcas protegidos contra dano mecânico e corrosão nas ranhuras e roscas",
+      "norma": "PETROBRAS-N-0268",
+      "item": "8.8.6",
+      "pagina": 15
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 510 — engajamento em serviço",
+      "valor": "Fixadores devem estar totalmente engajados; falta de engajamento de até 1 fio é considerada aceitável",
+      "norma": "API-510",
+      "item": "5.11.3",
+      "pagina": 30,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 510 — corrosão e vazamento",
+      "valor": "Examinar visualmente fixadores quanto a corrosão; vazamento de processo sobre os fixadores pode causar corrosão ou trinca ambiental",
+      "norma": "API-510",
+      "item": "5.11.1; 5.11.3",
+      "pagina": 30
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 510 — junta com selante injetado",
+      "valor": "Verificar vazamento nos parafusos; fixadores expostos ao vazamento podem corroer ou trincar (ex.: trinca cáustica); antes de reinjetar, trocar os fixadores afetados",
+      "norma": "API-510",
+      "item": "5.11.1",
+      "pagina": 30
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 510 — marcação de fixadores novos",
+      "valor": "Conferir em amostra representativa se a marcação atende à especificação; fixadores duvidosos verificados ou substituídos",
+      "norma": "API-510",
+      "item": "5.11.4",
+      "pagina": 30
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 510 — flange empenado",
+      "valor": "Faces acessíveis examinadas quanto a distorção e estado do assento da junta; flange muito empenado: conferir marcação e espessura antes de corrigir",
+      "norma": "API-510",
+      "item": "5.11.2",
+      "pagina": 30
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 570 — engajamento em serviço",
+      "valor": "Fixadores devem atravessar completamente as porcas; falta de até 1 fio é aceitável",
+      "norma": "API-570",
+      "item": "5.11",
+      "pagina": 28,
+      "cota": "esquemas/junta-flangeada-estojo-corte.svg#ponta"
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 570 — abrangência",
+      "valor": "Inclui fixadores de castelo de válvula e de instrumentação sujeitos a pressão/temperatura de processo; abertura de flanges: API RP 574",
+      "norma": "API-570",
+      "item": "5.11",
+      "pagina": 28
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 570 — isolamento",
+      "valor": "Flanges e parafusos de aço-carbono ou baixa liga sob isolamento em sistemas de alta liga são locais preferenciais de corrosão sob isolamento",
+      "norma": "API-570",
+      "item": "5.3.3.2 i.",
+      "pagina": 21
+    },
+    {
+      "grupo": "Recebimento, inspeção e manutenção de parafusos",
+      "parametro": "API 570 — rerating",
+      "valor": "Todos os componentes, inclusive parafusos e juntas, devem ser adequados à nova combinação de pressão e temperatura",
+      "norma": "API-570",
+      "item": "8.3 g.",
+      "pagina": 40
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "viii1-t2-5-1-m-y",
+      "titulo": "Fatores de junta m e tensão mínima de assentamento y (VIII-1 Tabela 2-5.1)",
+      "norma": "ASME-VIII-1-2007",
+      "item": "Tabela 2-5.1",
+      "pagina": 396,
+      "unidade": "—",
+      "consulta": false,
+      "colunas": [
+        "Material / tipo de junta",
+        "m",
+        "y (psi)",
+        "y (MPa)",
+        "Esboço da face / coluna (Tab. 2-5.2)"
+      ],
+      "linhas": [
+        [
+          "Autoenergizada (O-ring, metálica, elastômero autovedante)",
+          0,
+          0,
+          0,
+          "—"
+        ],
+        [
+          "Elastômero sem tela — abaixo de 75A Shore",
+          0.5,
+          0,
+          0,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Elastômero sem tela — 75A Shore ou mais",
+          1.0,
+          200,
+          1.4,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Amianto com ligante — 1/8 in (3,2 mm)",
+          2.0,
+          1600,
+          11,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Amianto com ligante — 1/16 in (1,6 mm)",
+          2.75,
+          3700,
+          26,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Amianto com ligante — 1/32 in (0,8 mm)",
+          3.5,
+          6500,
+          45,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Elastômero com tela de algodão",
+          1.25,
+          400,
+          2.8,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Elastômero com tela de amianto — 3 lonas",
+          2.25,
+          2200,
+          15,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Elastômero com tela de amianto — 2 lonas",
+          2.5,
+          2900,
+          20,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Elastômero com tela de amianto — 1 lona",
+          2.75,
+          3700,
+          26,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Fibra vegetal",
+          1.75,
+          1100,
+          7.6,
+          "(1a)(1b)(1c)(1d)(4)(5); Col. II"
+        ],
+        [
+          "Espiralada com amianto — aço-carbono",
+          2.5,
+          10000,
+          69,
+          "(1a)(1b); Col. II"
+        ],
+        [
+          "Espiralada com amianto — inox, Monel, ligas de Ni",
+          3.0,
+          10000,
+          69,
+          "(1a)(1b); Col. II"
+        ],
+        [
+          "Metal corrugado c/ amianto ou encamisado — alumínio macio",
+          2.5,
+          2900,
+          20,
+          "(1a)(1b); Col. II"
+        ],
+        [
+          "Metal corrugado c/ amianto ou encamisado — cobre/latão macio",
+          2.75,
+          3700,
+          26,
+          "(1a)(1b); Col. II"
+        ],
+        [
+          "Metal corrugado c/ amianto ou encamisado — ferro/aço macio",
+          3.0,
+          4500,
+          31,
+          "(1a)(1b); Col. II"
+        ],
+        [
+          "Metal corrugado c/ amianto ou encamisado — Monel ou 4–6 % Cr",
+          3.25,
+          5500,
+          38,
+          "(1a)(1b); Col. II"
+        ],
+        [
+          "Metal corrugado c/ amianto ou encamisado — inox e ligas de Ni",
+          3.5,
+          6500,
+          45,
+          "(1a)(1b); Col. II"
+        ],
+        [
+          "Metal corrugado — alumínio macio",
+          2.75,
+          3700,
+          26,
+          "(1a)(1b)(1c)(1d); Col. II"
+        ],
+        [
+          "Metal corrugado — cobre/latão macio",
+          3.0,
+          4500,
+          31,
+          "(1a)(1b)(1c)(1d); Col. II"
+        ],
+        [
+          "Metal corrugado — ferro/aço macio",
+          3.25,
+          5500,
+          38,
+          "(1a)(1b)(1c)(1d); Col. II"
+        ],
+        [
+          "Metal corrugado — Monel ou 4–6 % Cr",
+          3.5,
+          6500,
+          45,
+          "(1a)(1b)(1c)(1d); Col. II"
+        ],
+        [
+          "Metal corrugado — inox e ligas de Ni",
+          3.75,
+          7600,
+          52,
+          "(1a)(1b)(1c)(1d); Col. II"
+        ],
+        [
+          "Metal plano encamisado c/ amianto — alumínio macio",
+          3.25,
+          5500,
+          38,
+          "(1a)(1b)(1c)(1d)(2); Col. II"
+        ],
+        [
+          "Metal plano encamisado c/ amianto — cobre/latão macio",
+          3.5,
+          6500,
+          45,
+          "(1a)(1b)(1c)(1d)(2); Col. II"
+        ],
+        [
+          "Metal plano encamisado c/ amianto — ferro/aço macio",
+          3.75,
+          7600,
+          52,
+          "(1a)(1b)(1c)(1d)(2); Col. II"
+        ],
+        [
+          "Metal plano encamisado c/ amianto — Monel",
+          3.5,
+          8000,
+          55,
+          "(1a)(1b)(1c)(1d)(2); Col. II"
+        ],
+        [
+          "Metal plano encamisado c/ amianto — 4–6 % Cr",
+          3.75,
+          9000,
+          62,
+          "(1a)(1b)(1c)(1d)(2); Col. II"
+        ],
+        [
+          "Metal plano encamisado c/ amianto — inox e ligas de Ni",
+          3.75,
+          9000,
+          62,
+          "(1a)(1b)(1c)(1d)(2); Col. II"
+        ],
+        [
+          "Metal ranhurado — alumínio macio",
+          3.25,
+          5500,
+          38,
+          "(1a)(1b)(1c)(1d)(2)(3); Col. II"
+        ],
+        [
+          "Metal ranhurado — cobre/latão macio",
+          3.5,
+          6500,
+          45,
+          "(1a)(1b)(1c)(1d)(2)(3); Col. II"
+        ],
+        [
+          "Metal ranhurado — ferro/metal macio",
+          3.75,
+          7600,
+          52,
+          "(1a)(1b)(1c)(1d)(2)(3); Col. II"
+        ],
+        [
+          "Metal ranhurado — Monel ou 4–6 % Cr",
+          3.75,
+          9000,
+          62,
+          "(1a)(1b)(1c)(1d)(2)(3); Col. II"
+        ],
+        [
+          "Metal ranhurado — inox e ligas de Ni",
+          4.25,
+          10100,
+          70,
+          "(1a)(1b)(1c)(1d)(2)(3); Col. II"
+        ],
+        [
+          "Metal maciço plano — alumínio macio",
+          4.0,
+          8800,
+          61,
+          "(1a)…(5); Col. I"
+        ],
+        [
+          "Metal maciço plano — cobre/latão macio",
+          4.75,
+          13000,
+          90,
+          "(1a)…(5); Col. I"
+        ],
+        [
+          "Metal maciço plano — ferro/aço macio",
+          5.5,
+          18000,
+          124,
+          "(1a)…(5); Col. I"
+        ],
+        [
+          "Metal maciço plano — Monel ou 4–6 % Cr",
+          6.0,
+          21800,
+          150,
+          "(1a)…(5); Col. I"
+        ],
+        [
+          "Metal maciço plano — inox e ligas de Ni",
+          6.5,
+          26000,
+          180,
+          "(1a)…(5); Col. I"
+        ],
+        [
+          "Anel RTJ — ferro/aço macio",
+          5.5,
+          18000,
+          124,
+          "(6); Col. I"
+        ],
+        [
+          "Anel RTJ — Monel ou 4–6 % Cr",
+          6.0,
+          21800,
+          150,
+          "(6); Col. I"
+        ],
+        [
+          "Anel RTJ — inox e ligas de Ni",
+          6.5,
+          26000,
+          180,
+          "(6); Col. I"
+        ]
+      ],
+      "nota": "Valores sugeridos, não obrigatórios, que deram bom resultado em serviço com a largura efetiva b da Tabela 2-5.2 (Nota 1). A face de junta com sobreposição (lap) não deve ficar contra o 'nubbin' (Nota 2). Edição 2007 ainda lista juntas com amianto; para juntas sem amianto usar dados do fabricante. Tipos e dimensões de junta: ver a ficha de juntas."
+    },
+    {
+      "id": "api6a-h1-torque",
+      "titulo": "Torque recomendado para estojos de flange API 6B/6BX (API 6A Tabela H.1, SI)",
+      "norma": "API-6A",
+      "item": "Anexo H, Tabela H.1",
+      "pagina": 370,
+      "unidade": "kN / N·m",
+      "consulta": false,
+      "colunas": [
+        "Ø do estojo (in)",
+        "Fios por pol.",
+        "Sy 550 MPa (σ 275 MPa) — tração (kN)",
+        "Sy 550 — torque f 0,07 (N·m)",
+        "Sy 550 — torque f 0,13 (N·m)",
+        "Sy 720 MPa (σ 360 MPa) — tração (kN)",
+        "Sy 720 — torque f 0,07 (N·m)",
+        "Sy 720 — torque f 0,13 (N·m)",
+        "Sy 655 MPa (σ 327,5 MPa) — tração (kN)",
+        "Sy 655 — torque f 0,07 (N·m)",
+        "Sy 655 — torque f 0,13 (N·m)"
+      ],
+      "linhas": [
+        [
+          "0.500",
+          13,
+          25,
+          36,
+          61,
+          33,
+          48,
+          80,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "0.625",
+          11,
+          40,
+          70,
+          118,
+          52,
+          92,
+          155,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "0.750",
+          10,
+          59,
+          122,
+          206,
+          78,
+          160,
+          270,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "0.875",
+          9,
+          82,
+          193,
+          328,
+          107,
+          253,
+          429,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "1.000",
+          8,
+          107,
+          288,
+          488,
+          141,
+          376,
+          639,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "1.125",
+          8,
+          140,
+          413,
+          706,
+          184,
+          540,
+          925,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "1.250",
+          8,
+          177,
+          569,
+          981,
+          232,
+          745,
+          1285,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "1.375",
+          8,
+          219,
+          761,
+          1320,
+          286,
+          996,
+          1727,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "1.500",
+          8,
+          265,
+          991,
+          1727,
+          346,
+          1297,
+          2261,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "1.625",
+          8,
+          315,
+          1263,
+          2211,
+          412,
+          1653,
+          2894,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "1.750",
+          8,
+          369,
+          1581,
+          2777,
+          484,
+          2069,
+          3636,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "1.875",
+          8,
+          428,
+          1947,
+          3433,
+          561,
+          2549,
+          4493,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "2.000",
+          8,
+          492,
+          2366,
+          4183,
+          644,
+          3097,
+          5476,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "2.250",
+          8,
+          631,
+          3375,
+          5997,
+          826,
+          4418,
+          7851,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "2.500",
+          8,
+          788,
+          4635,
+          8271,
+          1032,
+          6068,
+          10828,
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "2.625",
+          8,
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          1040,
+          6394,
+          11429
+        ],
+        [
+          "2.750",
+          8,
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          1146,
+          7354,
+          13168
+        ],
+        [
+          "3.000",
+          8,
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          1375,
+          9555,
+          17156
+        ],
+        [
+          "3.250",
+          8,
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          1624,
+          12154,
+          21878
+        ],
+        [
+          "3.750",
+          8,
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          2185,
+          18685,
+          33766
+        ],
+        [
+          "3.875",
+          8,
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          2338,
+          20620,
+          37293
+        ],
+        [
+          "4.000",
+          8,
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          2496,
+          22683,
+          41057
+        ]
+      ],
+      "nota": "Guia INFORMATIVO para flanges API 6B/6BX (tensão = 50 % do escoamento, sobre a área resistente). f = 0,13: metal nu bem lubrificado; f = 0,07: rosca e porca com fluoropolímero. O fabricante deve confirmar torque e prática de montagem. Sy 550/720 MPa ≈ B7M/B7; versão USC na Tabela H.2 (40 / 52,5 / 47,5 ksi). Não serve automaticamente para flange ASME B16.5 (junta e rigidez diferentes)."
+    }
+  ]
+}

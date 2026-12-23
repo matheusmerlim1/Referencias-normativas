@@ -245,7 +245,13 @@ sinônimos (conteudo/sinonimos.json, 1 grupo por linha), build, --publico, olha 
      LR-MQPS, NORSOK M-101/601, DNV-OS-C401, API RP 582 — a RP 582 ESTÁ no acervo; fora: ISO 9606-1/15614-1/15609, EN 287/288,
      AWS B2.1/QC1, N-2941), suporte-tubulacao (251 req.; N-0057 Anexo B vãos (4 tabelas), B31.1 Tab. 121.5, N-1758, B31.3, N-0115,
      ASTM F708; fora: MSS SP-58/69/89/127, EN 13480-3); +2 SVG (posições 1G–6G/1F–4F, pendural/molas); 247 grupos de sinônimos.
-   - Fila (sugestão): juntas/gaxetas, parafusos de flange (torque/aperto); levar a API RP 582 para tratamento-termico-solda.
+   - Lote T9 FEITO (23/dez): juntas-gaxetas (223 req., 11 tabelas; B16.20 R/RX/BX/encamisada/kammprofile, B16.21, N-1693/0115/
+     0120/2931, API 6A, L-005 anel IX, MSS SP-6, API 602 gaxeta de haste; erro B16.20-2012 Tab. 9 "±13 mm" = ±0,13),
+     aperto-parafusos-flange (256 req.; SA-193/194/320/453, B16.5/B16.47/B31.1/B31.3, VIII-1 Ap. 2 m/y + Ap. S, F704,
+     N-0115 Anexo G, N-1693, L-005, API 6A Tab. H.1 torque, API 510/570); +3 SVG; 264 grupos de sinônimos. Fora do acervo:
+     ASME PCC-1 (N-0115 remete ao Ap. O dela), NBR 5893, EN 1514/1591-1, API 622/624, ISO 15848-1, B18.31.2.
+     Categoria "Tubulação" (flange-asme-b16-5 + estas 2) × "Tubulação e flanges" (demais) — unificar?
+   - Fila (sugestão): levar a API RP 582 para tratamento-termico-solda; N-0076 Anexo E (estojos) não saiu no texto extraído.
    - `referencias/` só sai depois que tudo for extraído e aproveitado ao máximo (decisão do usuário 15/dez).
    - NBR 8404/5427 ganharam páginas inteiras (conteudo/completar/nbr8404_5427.json).
 Opcional depois:

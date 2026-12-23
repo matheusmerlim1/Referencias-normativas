@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Sequência de aperto cruzada em flange de 8 estojos, estágios de torque e tolerâncias de alinhamento dos flanges">
+<title>Aperto de junta flangeada: padrão cruzado, estágios e alinhamento (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#666;stroke-width:2.2}
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.18;stroke:#666;stroke-width:1.6}
+  .bl{fill:#5d8fc9;fill-opacity:.25;stroke:#4a77a8;stroke-width:1.6}
+  .r{fill:#c0392b;fill-opacity:.25;stroke:#b03a2e;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .ar{fill:none;stroke:#b03a2e;stroke-width:1.6}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .num{font-size:16px;font-weight:bold}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#b03a2e"/></marker></defs>
+<text class="t" x="20" y="28">Aperto de junta flangeada — esquema ilustrativo, não é desenho da norma</text>
+
+<!-- PAINEL 1: flange com 8 estojos e padrão cruzado -->
+<text x="170" y="62" class="m b">1) Padrão cruzado (diagonal), 8 estojos</text>
+<circle class="s" cx="170" cy="230" r="140"/>
+<circle cx="170" cy="230" r="60" fill="#fff" stroke="#666" stroke-width="2"/>
+<circle class="c" cx="170" cy="230" r="105"/>
+<!-- estojos: 0 graus = topo, sentido horário -->
+<circle class="bl" cx="170" cy="125" r="11"/>
+<circle class="bl" cx="244.2" cy="155.8" r="11"/>
+<circle class="bl" cx="275" cy="230" r="11"/>
+<circle class="bl" cx="244.2" cy="304.2" r="11"/>
+<circle class="bl" cx="170" cy="335" r="11"/>
+<circle class="bl" cx="95.8" cy="304.2" r="11"/>
+<circle class="bl" cx="65" cy="230" r="11"/>
+<circle class="bl" cx="95.8" cy="155.8" r="11"/>
+<g id="cota-sequencia" class="cota">
+  <line class="ar" x1="170" y1="138" x2="170" y2="322" marker-end="url(#ar)"/>
+  <line class="ar" x1="262" y1="230" x2="78" y2="230" marker-end="url(#ar)"/>
+  <text x="170" y="104" class="m num">1</text>
+  <text x="170" y="364" class="m num">2</text>
+  <text x="298" y="236" class="num">3</text>
+  <text x="44" y="236" class="en num">4</text>
+  <text x="258" y="146" class="num">5</text>
+  <text x="82" y="322" class="en num">6</text>
+  <text x="258" y="326" class="num">7</text>
+  <text x="82" y="146" class="en num">8</text>
+  <text x="170" y="392" class="m">cada estojo seguido do oposto; depois a 90°</text>
+</g>
+<text x="170" y="412" class="m n">Ordem só ilustrativa: use a sequência do procedimento</text>
+<text x="170" y="428" class="m n">de aperto aprovado (ex.: padrão "legacy" da ASME PCC-1).</text>
+
+<!-- PAINEL 2: estágios de aperto -->
+<text x="470" y="62" class="m">2) Estágios de aperto (% do torque final)</text>
+<line class="d" x1="360" y1="380" x2="600" y2="380"/>
+<line class="d" x1="360" y1="380" x2="360" y2="90"/>
+<line class="h" x1="360" y1="110" x2="600" y2="110"/>
+<text x="352" y="115" class="en n">100 %</text>
+<g id="cota-estagios" class="cota">
+  <rect class="sl" x="372" y="326" width="36" height="54"/>
+  <rect class="sl" x="416" y="299" width="36" height="81"/>
+  <rect class="sl" x="460" y="191" width="36" height="189"/>
+  <rect class="bl" x="504" y="110" width="36" height="270"/>
+  <rect class="bl" x="548" y="110" width="36" height="270"/>
+  <text x="390" y="318" class="m n">20 %</text>
+  <text x="434" y="291" class="m n">30 %</text>
+  <text x="478" y="183" class="m n">70 %</text>
+  <text x="522" y="102" class="m n">100 %</text>
+  <text x="566" y="102" class="m n">100 %</text>
+  <text x="390" y="398" class="m n">1º</text>
+  <text x="434" y="398" class="m n">2º</text>
+  <text x="478" y="398" class="m n">3º</text>
+  <text x="522" y="398" class="m n">4º</text>
+  <text x="566" y="398" class="m n">5º</text>
+  <text x="566" y="416" class="m n">horário</text>
+</g>
+<text x="470" y="440" class="m n">1º à mão; 2º a 4º cruzado; 5º volta no sentido</text>
+<text x="470" y="456" class="m n">horário até nenhuma porca girar mais</text>
+
+<!-- PAINEL 3: alinhamento dos flanges -->
+<text x="790" y="62" class="m">3) Alinhamento antes do aperto</text>
+<!-- linha de centro desalinhada -->
+<rect class="s" x="680" y="100" width="40" height="120"/>
+<rect class="s" x="740" y="108" width="40" height="120"/>
+<line class="c" x1="660" y1="160" x2="720" y2="160"/>
+<line class="c" x1="740" y1="168" x2="800" y2="168"/>
+<g id="cota-eixo" class="cota">
+  <line class="d" x1="800" y1="160" x2="840" y2="160"/>
+  <line class="d" x1="830" y1="140" x2="830" y2="160" marker-end="url(#a)"/>
+  <line class="d" x1="830" y1="188" x2="830" y2="168" marker-end="url(#a)"/>
+  <text x="840" y="170">desvio de eixo</text>
+</g>
+<!-- paralelismo -->
+<path class="s" d="M680,270 L720,270 L720,390 L680,390 Z"/>
+<path class="s" d="M740,270 L780,270 L780,390 L748,390 Z"/>
+<g id="cota-paralelismo" class="cota">
+  <line class="d" x1="720" y1="262" x2="740" y2="262" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line class="d" x1="720" y1="398" x2="748" y2="398" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="790" y="336">paralelismo</text>
+  <text x="790" y="354" class="n">(maior − menor afastamento)</text>
+</g>
+<!-- furos girados -->
+<circle class="sl" cx="720" cy="510" r="60"/>
+<circle class="bl" cx="720" cy="462" r="9"/>
+<circle class="h" cx="733" cy="463" r="9"/>
+<g id="cota-furos" class="cota">
+  <line class="d" x1="720" y1="440" x2="720" y2="452"/><line class="d" x1="733" y1="440" x2="733" y2="452"/>
+  <line class="d" x1="700" y1="444" x2="720" y2="444" marker-end="url(#a)"/>
+  <line class="d" x1="753" y1="444" x2="733" y2="444" marker-end="url(#a)"/>
+  <text x="790" y="470">giro entre furos</text>
+</g>
+<!-- folga excessiva -->
+<g id="cota-folga" class="cota">
+  <line class="d" x1="660" y1="600" x2="900" y2="600"/>
+  <text x="780" y="590" class="m">folga entre flanges × espessura da junta</text>
+</g>
+
+<text x="20" y="628" class="n">Esquema ilustrativo (não é desenho da norma) — valores e ordem conforme o texto das normas na ficha; numeração dos estojos apenas exemplo.</text>
+</svg>
