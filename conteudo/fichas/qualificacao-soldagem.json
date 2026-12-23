@@ -1,0 +1,2821 @@
+{
+  "id": "qualificacao-soldagem",
+  "titulo": "Qualificação de soldagem (EPS/RQP, soldador e operador)",
+  "categoria": "Estruturas e fabricação",
+  "resumo": "Qualificação de procedimento de soldagem (EPS/WPS e RQP/PQR) e de soldadores/operadores: variáveis essenciais, suplementares e não essenciais, corpos de prova e critérios de aceitação (tração, dobramento, Charpy, macrografia, fratura, dureza), faixas de espessura, diâmetro e posição qualificadas, P/F/A-Number, validade e requalificação, consumíveis, documentação técnica de soldagem e inspetor de soldagem.",
+  "palavras_chave": [
+    "qualificação de soldagem",
+    "qualificação de procedimento",
+    "EPS",
+    "RQPS",
+    "RQP",
+    "WPS",
+    "PQR",
+    "pWPS",
+    "WPQR",
+    "WPQ",
+    "welding procedure specification",
+    "procedure qualification record",
+    "welder qualification",
+    "welder performance qualification",
+    "qualificação de soldador",
+    "soldador",
+    "operador de soldagem",
+    "welding operator",
+    "RQS",
+    "registro de qualificação de soldador",
+    "variável essencial",
+    "essential variable",
+    "variável suplementar",
+    "supplementary essential",
+    "variável não essencial",
+    "nonessential variable",
+    "requalificação",
+    "requalification",
+    "continuidade",
+    "validade da qualificação",
+    "renovação",
+    "6 meses",
+    "corpo de prova",
+    "test coupon",
+    "test specimen",
+    "chapa de teste",
+    "dobramento",
+    "dobramento lateral",
+    "dobramento de face",
+    "dobramento de raiz",
+    "side bend",
+    "face bend",
+    "root bend",
+    "guided bend",
+    "cutelo",
+    "mandril",
+    "plunger",
+    "tração",
+    "tension test",
+    "tensile",
+    "Charpy",
+    "impacto",
+    "macrografia",
+    "macro",
+    "fratura",
+    "nick break",
+    "nick-break",
+    "dureza",
+    "hardness",
+    "faixa de espessura qualificada",
+    "faixa de diâmetro",
+    "posição de soldagem",
+    "1G",
+    "2G",
+    "3G",
+    "4G",
+    "5G",
+    "6G",
+    "6GR",
+    "1F",
+    "2F",
+    "3F",
+    "4F",
+    "5F",
+    "P-Number",
+    "P-No",
+    "F-Number",
+    "F-No",
+    "A-Number",
+    "A-No",
+    "Group Number",
+    "ASME IX",
+    "Section IX",
+    "QW-451",
+    "QW-452",
+    "QW-461",
+    "AWS D1.1",
+    "API 1104",
+    "N-2301",
+    "N-1859",
+    "N-0133",
+    "NBR 14842",
+    "inspetor de soldagem",
+    "welding inspector",
+    "consumível",
+    "eletrodo",
+    "metal de adição"
+  ],
+  "relacionadas": [
+    "solda-estrutural",
+    "end-inspecao-solda",
+    "tratamento-termico-solda",
+    "tubulacao-processo",
+    "vaso-pressao-asme-viii",
+    "teste-pressao"
+  ],
+  "figuras": [
+    {
+      "arquivo": "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — posições de teste: chanfro em chapa 1G–4G, chanfro em tubo 1G (gira), 2G, 5G (fixo) e 6G (eixo a 45°), filete 1F–4F e tolerância de ±15° da posição especial",
+      "norma": "ASME-IX-2007",
+      "item": "Esquema",
+      "pagina": 176,
+      "grupo": "Posições de soldagem e faixas qualificadas",
+      "nota": "Rótulos e valores transcritos desta ficha (QW-461.9, QW-303.3); desenho feito para visualização."
+    },
+    {
+      "arquivo": "esquemas/dobramento-guiado-solda.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — corpos de prova de dobramento (face, raiz, lateral), gabarito com punção/matriz e avaliação da descontinuidade aberta na face convexa",
+      "norma": "ASME-IX-2007",
+      "item": "Esquema",
+      "pagina": 31,
+      "grupo": "Corpos de prova e critérios de aceitação"
+    },
+    {
+      "arquivo": "esquemas/solda-qualificacao-procedimento-cp.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — qualificação de procedimento e de soldador: posições, chapa de teste e corpos de prova",
+      "norma": "ASME-IX-2007",
+      "item": "Esquema",
+      "pagina": 164,
+      "grupo": "Corpos de prova e critérios de aceitação"
+    },
+    {
+      "arquivo": "esquemas/solda-desempenho-soldador.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — controle de desempenho de soldadores por radiografia/ultrassom (comprimento inspecionado × comprimento defeituoso)",
+      "norma": "PETROBRAS-N-0133",
+      "item": "Esquema",
+      "pagina": 1,
+      "grupo": "Qualificação de soldador e operador"
+    },
+    {
+      "arquivo": "esquemas/charpy-cp-posicao-reduzido-expansao.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — Charpy V em junta soldada: posição do entalhe (centro da solda, linha de fusão), CP reduzido e expansão lateral",
+      "norma": "ASME-IX-2007",
+      "item": "Esquema",
+      "pagina": 31,
+      "grupo": "Corpos de prova e critérios de aceitação"
+    }
+  ],
+  "requisitos": [
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "EPS (WPS) — o que é",
+      "valor": "Procedimento escrito e qualificado que orienta a soldagem de produção; descreve todas as variáveis essenciais, não essenciais e, quando exigidas, as suplementares de cada processo, e referencia o(s) RQP(s) que o suportam",
+      "norma": "ASME-IX-2007",
+      "item": "QW-200.1 (a)(b)",
+      "pagina": 38
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "RQP (PQR) — o que é",
+      "valor": "Registro dos dados de soldagem usados no corpo de prova e dos resultados dos ensaios; documenta todas as variáveis essenciais (e suplementares, quando exigidas); certificado pelo fabricante, que não pode subcontratar essa certificação",
+      "norma": "ASME-IX-2007",
+      "item": "QW-200.2 (a)(b)",
+      "pagina": 38
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Alteração de variável não essencial na EPS",
+      "valor": "Permitida sem requalificação, desde que documentada (revisão da EPS ou nova EPS)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-200.1 (c)",
+      "pagina": 38
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Alteração de variável essencial ou suplementar (quando exigida)",
+      "valor": "Exige requalificação da EPS (RQP novo ou adicional)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-200.1 (c); QW-251.2",
+      "pagina": 38
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Alteração do RQP",
+      "valor": "Não permitida, exceto correção editorial ou adendo (ex.: mudança de F-Number pelo Código); toda alteração exige nova certificação com data",
+      "norma": "ASME-IX-2007",
+      "item": "QW-200.2 (c)",
+      "pagina": 39
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Várias EPS com um RQP / uma EPS com vários RQP",
+      "valor": "Permitido; ex.: um RQP em chapa 1G pode suportar EPS para F, V, H e O; uma EPS pode cobrir 1,5 a 32 mm se houver RQP para 1,5–5 mm e 5–32 mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-200.2 (f)",
+      "pagina": 39
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Combinação de RQP para passe de raiz",
+      "valor": "RQP com corpo de prova ≥ 1/2 in (13 mm) pode ser combinado com outro RQP de maior espessura; o 1º processo deposita a raiz até 2t sobre a espessura máxima qualificada pelo outro",
+      "min": 13,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-200.4 (b)",
+      "pagina": 40,
+      "nota": "Vale para GTAW, SMAW, GMAW, PAW e SAW."
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Responsabilidade pela soldagem do corpo de prova do procedimento",
+      "valor": "Soldadores sob supervisão e controle total do fabricante; não pode ser delegada a outra organização (preparo, END e ensaios mecânicos podem ser subcontratados)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-201",
+      "pagina": 40
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Falha de um corpo de prova do procedimento",
+      "valor": "O corpo de prova (chapa/tubo de teste) é considerado reprovado; se a causa não for dos parâmetros, pode-se soldar outro com parâmetros idênticos ou retirar CP adicionais próximos ao original",
+      "norma": "ASME-IX-2007",
+      "item": "QW-202.1",
+      "pagina": 40
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Variável essencial (definição)",
+      "valor": "Mudança considerada capaz de afetar as propriedades mecânicas da junta — exige requalificação da EPS",
+      "norma": "ASME-IX-2007",
+      "item": "QW-251.2",
+      "pagina": 43
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Variável suplementar essencial (definição)",
+      "valor": "Exigida para metais em que outra Seção do Código pede ensaio de tenacidade (Charpy); soma-se às essenciais",
+      "norma": "ASME-IX-2007",
+      "item": "QW-251.2",
+      "pagina": 43
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Variável não essencial (definição)",
+      "valor": "Mudança que pode ser feita na EPS sem requalificação",
+      "norma": "ASME-IX-2007",
+      "item": "QW-251.3",
+      "pagina": 43
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Pré-aquecimento (variável essencial)",
+      "valor": "Redução de mais de 100 °F (55 °C) na temperatura de pré-aquecimento qualificada",
+      "max": 55,
+      "unidade": "°C",
+      "norma": "ASME-IX-2007",
+      "item": "QW-406.1",
+      "pagina": 91
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Interpasse máxima (variável suplementar)",
+      "valor": "Aumento de mais de 100 °F (55 °C) na interpasse máxima registrada no RQP",
+      "max": 55,
+      "unidade": "°C",
+      "norma": "ASME-IX-2007",
+      "item": "QW-406.3",
+      "pagina": 91,
+      "nota": "Não se aplica se a EPS for qualificada com TTPS acima da temperatura crítica superior ou com solubilização de austenítico."
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Condições de TTPS que exigem RQP separado (P-No. 1, 3, 4, 5, 6, 9, 10, 11)",
+      "valor": "(1) sem TTPS; (2) TTPS abaixo da crítica inferior; (3) acima da crítica superior (ex.: normalização); (4) acima da superior seguido de abaixo da inferior; (5) entre as críticas",
+      "norma": "ASME-IX-2007",
+      "item": "QW-407.1 (a)",
+      "pagina": 91
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Aporte térmico (variável suplementar)",
+      "valor": "Aumento do aporte térmico ou do volume depositado por unidade de comprimento acima do qualificado; aporte (J/mm) = tensão × corrente × 60 ÷ velocidade (mm/min)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-409.1",
+      "pagina": 93
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Passe > 1/2 in (13 mm)",
+      "valor": "Aumento da espessura do metal de base acima de 1,1 × a do corpo de prova",
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-403.9",
+      "pagina": 87
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "TTPS acima da crítica superior (ferrosos exceto P-No. 7, 8, 45)",
+      "valor": "Espessura máxima qualificada T ≤ 1,1 × espessura do corpo de prova",
+      "norma": "ASME-IX-2007",
+      "item": "QW-407.4",
+      "pagina": 92
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Progressão vertical",
+      "valor": "Mudança de ascendente para descendente (ou vice-versa) em qualquer passe; acabamento pode ser em qualquer sentido; raiz também, se removida até metal são para soldar o 2º lado",
+      "norma": "ASME-IX-2007",
+      "item": "QW-405.3",
+      "pagina": 91
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Posição de qualificação do procedimento",
+      "valor": "Qualificação em qualquer posição qualifica o procedimento para todas (salvo variável específica); o soldador do teste fica qualificado só na posição testada",
+      "norma": "ASME-IX-2007",
+      "item": "QW-203",
+      "pagina": 41
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Chapa × tubo no procedimento",
+      "valor": "Qualificação em chapa qualifica tubo e vice-versa; geometria do chanfro não é variável essencial (salvo QW-250)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-211; QW-212",
+      "pagina": 41
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "AWS D1.1 — EPS pré-qualificada × qualificada por ensaio",
+      "valor": "EPS que atende à Cláusula 5 (pré-qualificada) dispensa ensaio; as demais são qualificadas pela Cláusula 6, Parte B",
+      "norma": "AWS-D1.1",
+      "item": "6.2.1",
+      "pagina": 153
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "AWS D1.1 — EPS por outras normas (ex.: ASME IX, AWS B2.1)",
+      "valor": "Aceitação é responsabilidade do Engenheiro (estrutura/serviço)",
+      "norma": "AWS-D1.1",
+      "item": "6.2.1.2; 6.2.2.1",
+      "pagina": 153
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "AWS D1.1 — variáveis essenciais",
+      "valor": "Mudança além dos limites das variáveis essenciais do RQP (Tabela 6.5; e Tabela 6.7 quando há Charpy) exige requalificação da EPS",
+      "norma": "AWS-D1.1",
+      "item": "6.8.1",
+      "pagina": 155
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "AWS D1.1 — aporte térmico com Charpy",
+      "valor": "Aporte (J/mm) = A × V × 60 ÷ velocidade (mm/min), ou energia/potência instantânea medida (onda controlada); em EPS multiposição, o máximo é o do RQP de maior aporte",
+      "norma": "AWS-D1.1",
+      "item": "6.8.5; 6.8.5.1; 6.8.5.2",
+      "pagina": 156
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "AWS D1.1 — envelhecimento dos corpos de prova",
+      "valor": "Quando a especificação do consumível permitir: 95 °C a 105 °C por 48 ± 2 h",
+      "min": 95,
+      "max": 105,
+      "unidade": "°C",
+      "norma": "AWS-D1.1",
+      "item": "6.3.2",
+      "pagina": 154
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "AWS D1.1 — qualificação por edições anteriores",
+      "valor": "Válidas as feitas por edições anteriores da D1.1/D1.0/D2.0 enquanto vigentes; qualificações novas pela edição atual, salvo contrato",
+      "norma": "AWS-D1.1",
+      "item": "6.3.1",
+      "pagina": 154
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "API 1104 — requalificação do procedimento",
+      "valor": "Mudança de variável essencial (5.4.2) exige nova especificação totalmente requalificada; outras mudanças só exigem revisar a especificação",
+      "norma": "API-1104",
+      "item": "5.4.1",
+      "pagina": 14
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "API 1104 — grupos de material de base (variável essencial)",
+      "valor": "a) SMYS ≤ 42 000 psi (290 MPa); b) > 290 e < 448 MPa (65 000 psi); c) ≥ 448 MPa: cada grau qualificado separadamente. Entre grupos diferentes, usar o procedimento do grupo mais resistente",
+      "norma": "API-1104",
+      "item": "5.4.2.2",
+      "pagina": 17
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "API 1104 — demais variáveis essenciais do procedimento",
+      "valor": "Processo; mudança grande de junta (V → U); rolado ↔ fixo; grupo de espessura; grupo de metal de adição (Tabela 1); polaridade CC+ ↔ CC− ou CC ↔ CA; aumento do tempo entre raiz e 2º passe; ascendente ↔ descendente; gás/vazão; fluxo; faixa de velocidade; redução do pré-aquecimento mínimo; inclusão/alteração de TTPS",
+      "norma": "API-1104",
+      "item": "5.4.2.1 a 5.4.2.14",
+      "pagina": 17
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "API 1104 — metal de adição para SMYS ≥ 448 MPa",
+      "valor": "Mudança da classificação AWS do consumível é variável essencial",
+      "norma": "API-1104",
+      "item": "5.4.2.6 b",
+      "pagina": 17
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "API 1104 — grupos de metal de adição",
+      "valor": "Grupo 1: E6010/E6011, E7010/E7011; Grupo 2: E8010/E8011, E9010; Grupo 3: E7015/16/18, E8015/16/18, E9018; Grupo 4: arame + fluxo SAW (A5.17); Grupo 5: ER70S-2/-6, ER80S-D2, ER90S-G (com gás)",
+      "norma": "API-1104",
+      "item": "Tabela 1",
+      "pagina": 18
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "API 1104 — conteúdo da especificação de procedimento",
+      "valor": "Processo, material, faixas de diâmetro e espessura, croqui da junta, metal de adição e nº de passes, características elétricas, posição, sentido, tempo entre passes, acopladeira (tipo e % de raiz antes de soltar), limpeza, pré/pós-aquecimento, gás, fluxo, velocidade por passe",
+      "norma": "API-1104",
+      "item": "5.3.2",
+      "pagina": 14
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Lloyd's — aporte térmico",
+      "valor": "Não pode variar mais de ±25 % do usado no teste",
+      "max": 25,
+      "unidade": "%",
+      "norma": "LR-MQPS-0-1",
+      "item": "7.12",
+      "pagina": 13
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "Lloyd's — TTPS",
+      "valor": "Não se pode incluir nem retirar; patamar aprovado = o do teste ± 20 °C",
+      "max": 20,
+      "unidade": "°C",
+      "norma": "LR-MQPS-0-1",
+      "item": "7.13",
+      "pagina": 13
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "NORSOK M-101 — aumento de carbono equivalente (SMYS < 500 MPa)",
+      "valor": "Com Pcm > 0,21 ou C ≥ 0,13 %: aumento > 0,02 Pcm ou > 0,03 CE sobre o teste exige requalificação",
+      "norma": "NORSOK-M-101",
+      "item": "5.3.1 b)",
+      "pagina": 9
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "NORSOK M-101 — outras variáveis estruturais",
+      "valor": "Laminado ↔ fundido; condição de fornecimento (N, TMCP, Q&T); ângulo de chanfro fora de +20°/−10°; filete em chapa ≥ 30 mm qualifica todas as espessuras",
+      "norma": "NORSOK-M-101",
+      "item": "5.3.1 c), d), f), g)",
+      "pagina": 9
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "NORSOK M-601 — aporte térmico (inox)",
+      "valor": "Variação máxima de ±15 %",
+      "max": 15,
+      "unidade": "%",
+      "norma": "NORSOK-M-601",
+      "item": "4.4.4",
+      "pagina": 10
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "NORSOK M-601 — junta",
+      "valor": "Requalifica: dupla → simples face (não o inverso); redução > 10° no ângulo de chanfro quando < 60°",
+      "norma": "NORSOK-M-601",
+      "item": "4.4.7",
+      "pagina": 10
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "API RP 582 — aprovação das EPS/RQP",
+      "valor": "Todas as EPS e RQP submetidas ao comprador antes de fabricar, com mapa de soldas; estruturas por AWS D1.1/D1.6 (pré-qualificadas aceitas)",
+      "norma": "API-RP-582",
+      "item": "4.1 a 4.3",
+      "pagina": 13
+    },
+    {
+      "grupo": "EPS/RQP e variáveis de soldagem",
+      "parametro": "API RP 582 — consumível",
+      "valor": "Limitado à classificação ASME/AWS do RQP; classificação 'G': restrito à marca e tipo usados no RQP",
+      "norma": "API-RP-582",
+      "item": "5.2.5.4; 6.1.5",
+      "pagina": 15
+    },
+    {
+      "grupo": "P-Number, F-Number e A-Number",
+      "parametro": "P-Number / Group Number",
+      "valor": "Agrupam metais de base por composição, soldabilidade e propriedades para reduzir qualificações; Group Number subdivide aços quando há requisito de tenacidade",
+      "norma": "ASME-IX-2007",
+      "item": "QW-200.3",
+      "pagina": 39
+    },
+    {
+      "grupo": "P-Number, F-Number e A-Number",
+      "parametro": "P-No. 1 a 11, 34, 41 a 49 (qualificação de soldador)",
+      "valor": "Soldador qualificado em qualquer um desses metais fica qualificado para todas as combinações do grupo",
+      "norma": "ASME-IX-2007",
+      "item": "QW-423.1",
+      "pagina": 153
+    },
+    {
+      "grupo": "P-Number, F-Number e A-Number",
+      "parametro": "Procedimento — P-No. qualificados",
+      "valor": "Mesmo P-No. → qualquer metal do P-No.; P-No. 4 → 4, 3 ou 1; P-No. 5A → 5A, 4, 3 ou 1; P-No. 3 → 3 ou 1",
+      "norma": "ASME-IX-2007",
+      "item": "QW-424.1",
+      "pagina": 153
+    },
+    {
+      "grupo": "P-Number, F-Number e A-Number",
+      "parametro": "F-Number (definição)",
+      "valor": "Agrupa eletrodos e varetas pela operabilidade (capacidade do soldador de obter solda satisfatória); ex.: F-No. 4 = EXX15, EXX16, EXX18 (SFA-5.1), F-No. 6 = arames e varetas nus (SFA-5.9, 5.17, 5.18…)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-431; QW-432",
+      "pagina": 154
+    },
+    {
+      "grupo": "P-Number, F-Number e A-Number",
+      "parametro": "F-No. alternativos do soldador (aço)",
+      "valor": "Qualificado com F-No. 4 com cobre-junta → F-No. 1 a 4 com cobre-junta; sem cobre-junta → também F-No. 4 sem; F-No. 6 qualifica todo F-No. 6",
+      "norma": "ASME-IX-2007",
+      "item": "QW-433",
+      "pagina": 162
+    },
+    {
+      "grupo": "P-Number, F-Number e A-Number",
+      "parametro": "A-Number (só ferrosos)",
+      "valor": "Classifica a composição do metal depositado; A-1 = aço doce (C ≤ 0,20 %, Mn ≤ 1,60 %, Si ≤ 1,00 %); A-2 = C-Mo; A-8 = Cr-Ni austenítico",
+      "norma": "ASME-IX-2007",
+      "item": "QW-442",
+      "pagina": 163
+    },
+    {
+      "grupo": "P-Number, F-Number e A-Number",
+      "parametro": "Mudança de P-No. 5/9/10 (subgrupo)",
+      "valor": "5A ↔ 5B ↔ 5C exige requalificação; 9A → 9B exige (não o inverso); 10A ↔ 10B…",
+      "norma": "ASME-IX-2007",
+      "item": "QW-403.13",
+      "pagina": 87
+    },
+    {
+      "grupo": "P-Number, F-Number e A-Number",
+      "parametro": "Metal não listado (sem P-No.)",
+      "valor": "Identificar na EPS e no RQP por especificação, tipo/grau ou composição e propriedades; qualifica só a si mesmo (ou ao P-No. a que foi soldado)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-424.1",
+      "pagina": 153
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Procedimento — chanfro, T < 1/16 in (1,5 mm)",
+      "valor": "Metal de base: T a 2T; metal depositado máx. 2t; 2 tração + 2 face + 2 raiz",
+      "norma": "ASME-IX-2007",
+      "item": "QW-451.1",
+      "pagina": 164
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Procedimento — chanfro, T de 1/16 a 3/8 in (1,5 a 10 mm)",
+      "valor": "Metal de base: 1/16 in (1,5 mm) a 2T; depositado máx. 2t; 2 tração + 2 face + 2 raiz (ou 4 laterais se T = 10 mm)",
+      "min": 1.5,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-451.1; nota (5)",
+      "pagina": 164
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Procedimento — chanfro, T > 3/8 in (10 mm) e < 3/4 in (19 mm)",
+      "valor": "Metal de base: 3/16 in (5 mm) a 2T; depositado máx. 2t; 2 tração + 2 face + 2 raiz (ou 4 laterais)",
+      "min": 5,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-451.1",
+      "pagina": 164
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Procedimento — chanfro, T de 3/4 in (19 mm) a < 1 1/2 in (38 mm)",
+      "valor": "Metal de base: 5 mm a 2T; depositado máx. 2t se t < 19 mm, 2T se t ≥ 19 mm; 2 tração + 4 dobramentos laterais",
+      "min": 5,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-451.1",
+      "pagina": 164
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Procedimento — chanfro, T de 1 1/2 in (38 mm) a 6 in (150 mm)",
+      "valor": "Metal de base: 5 mm a 8 in (200 mm); depositado máx. 2t se t < 19 mm, 200 mm se t ≥ 19 mm; 2 tração + 4 laterais",
+      "min": 5,
+      "max": 200,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-451.1; nota (3)",
+      "pagina": 164,
+      "nota": "Limite de 200 mm só para SMAW, SAW, GMAW e GTAW; nos demais processos vale 2T ou 2t."
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Procedimento — chanfro, T > 6 in (150 mm)",
+      "valor": "Metal de base: 5 mm a 1,33T; depositado máx. 2t se t < 19 mm, 1,33T se t ≥ 19 mm; 2 tração + 4 laterais",
+      "min": 5,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-451.1; nota (3)",
+      "pagina": 164
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Espessura mínima qualificada com Charpy (suplementar)",
+      "valor": "O menor entre T do corpo de prova e 5/8 in (16 mm); se T < 1/4 in (6 mm), mínimo = T/2",
+      "max": 16,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-403.6",
+      "pagina": 87,
+      "nota": "Não se aplica com TTPS acima da crítica superior nem com solubilização de austenítico."
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Penetração parcial / reparo / espessuras diferentes — sem limite superior",
+      "valor": "Sem limite máximo de espessura do metal de base se a qualificação foi em T ≥ 1 1/2 in (38 mm)",
+      "min": 38,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-202.2 (b); QW-202.3 (b); QW-202.4 (b)(2)",
+      "pagina": 41
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Espessuras diferentes — P-No. 8, 4X, 5X, 6X",
+      "valor": "Sem limite da peça mais grossa (mesmo P-No.) se qualificado em T ≥ 1/4 in (6 mm)",
+      "min": 6,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-202.4 (b)(1)",
+      "pagina": 41
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Filete qualificado por ensaio de chanfro (procedimento)",
+      "valor": "Todos os tamanhos de filete, todas as espessuras e todos os diâmetros",
+      "norma": "ASME-IX-2007",
+      "item": "QW-202.2 (c); QW-451.4",
+      "pagina": 166
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Filete qualificado só com filete (procedimento, solda não pressurizada)",
+      "valor": "Todos os tamanhos e espessuras; 5 macrografias (chapa, QW-462.4(a)) ou 4 (tubo, QW-462.4(d))",
+      "norma": "ASME-IX-2007",
+      "item": "QW-451.3",
+      "pagina": 166
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Soldador — espessura de metal depositado qualificada",
+      "valor": "Qualquer t: até 2t; t ≥ 1/2 in (13 mm) com no mínimo 3 camadas: espessura máxima a ser soldada (ilimitada)",
+      "min": 13,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.1(b)",
+      "pagina": 167
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Soldador — diâmetro externo do tubo < 1 in (25 mm)",
+      "valor": "Qualifica do diâmetro soldado ao ilimitado",
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.3",
+      "pagina": 168,
+      "cota": "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg#diametro-tubo"
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Soldador — diâmetro externo de 1 in (25 mm) a 2 7/8 in (73 mm)",
+      "valor": "Qualifica de 1 in (25 mm) ao ilimitado",
+      "min": 25,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.3",
+      "pagina": 168,
+      "cota": "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg#diametro-tubo"
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Soldador — diâmetro externo > 2 7/8 in (73 mm)",
+      "valor": "Qualifica de 2 7/8 in (73 mm) ao ilimitado (73 mm = NPS 2 1/2, DN 65)",
+      "min": 73,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.3",
+      "pagina": 168,
+      "cota": "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg#diametro-tubo"
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Soldador — filete em T, espessura do CP 3/16 a 3/8 in (5 a 10 mm)",
+      "valor": "Todas as espessuras, tamanhos de filete e diâmetros ≥ 2 7/8 in (73 mm); 1 macro + 1 fratura",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.5",
+      "pagina": 169
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Soldador — filete em T, espessura do CP < 3/16 in (5 mm)",
+      "valor": "Metal de base de T a 2T; filete máx. T; diâmetros ≥ 73 mm; 1 macro + 1 fratura",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.5",
+      "pagina": 169
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Soldador qualificado em chanfro → filete",
+      "valor": "Qualificado para filete em todas as espessuras, tamanhos e diâmetros (dentro das variáveis essenciais)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-303.1; QW-452.6",
+      "pagina": 78
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Soldador qualificado só em filete",
+      "valor": "Só filete, nas espessuras/tamanhos de QW-452.5 e diâmetros ≥ 2 7/8 in (73 mm); abaixo disso, ensaio de filete em tubo (QW-452.4)",
+      "min": 73,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-303.2",
+      "pagina": 78
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "AWS D1.1 — EPS CJP em chapa, 3 mm < T < 10 mm",
+      "valor": "Qualifica 1/8 in (3 mm) a 2T; 2 tração + 2 raiz + 2 face (T = 10 mm: lateral pode substituir)",
+      "min": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "Tabela 6.2",
+      "pagina": 169
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "AWS D1.1 — EPS CJP em chapa, 10 mm < T < 25 mm",
+      "valor": "Qualifica 3 mm a 2T; 2 tração + 4 laterais",
+      "min": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "Tabela 6.2",
+      "pagina": 169
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "AWS D1.1 — EPS CJP em chapa, T ≥ 25 mm",
+      "valor": "Qualifica 3 mm a ilimitado; 2 tração + 4 laterais",
+      "min": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "Tabela 6.2",
+      "pagina": 169,
+      "nota": "Chanfro reto sem goivagem: espessura máxima = a do teste (nota b)."
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "AWS D1.1 — EPS eletroescória/eletrogás",
+      "valor": "2 tração + 1 tração de metal depositado + 4 laterais; qualifica 0,5T a 1,1T",
+      "norma": "AWS-D1.1",
+      "item": "Tabela 6.2 (2)",
+      "pagina": 169
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "AWS D1.1 — soldador, chanfro com chapa de 3/8 in (10 mm)",
+      "valor": "Qualifica 1/8 in (3 mm) a 3/4 in (19 mm); 1 face + 1 raiz (ou 2 laterais)",
+      "min": 3,
+      "max": 19,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "Tabela 6.11 (1)",
+      "pagina": 184
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "AWS D1.1 — soldador, chanfro 3/8 in < T < 1 in",
+      "valor": "Qualifica 1/8 in (3 mm) a 2T; 2 laterais",
+      "min": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "Tabela 6.11 (1)",
+      "pagina": 184
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "AWS D1.1 — soldador, chanfro T ≥ 1 in (25 mm)",
+      "valor": "Qualifica 1/8 in (3 mm) a ilimitado; 2 laterais",
+      "min": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "Tabela 6.11 (1)",
+      "pagina": 184
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "AWS D1.1 — soldador de ponteamento (tack welder)",
+      "valor": "Qualifica espessuras ≥ 1/8 in (3 mm); um corpo de prova por posição; ponto de 1/4 in (6 mm) máx. e ~2 in (50 mm) de comprimento, ensaio de fratura",
+      "min": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "6.16.1.2; 6.16.2.2; 6.17.2",
+      "pagina": 161
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "DNV-OS-C401 — faixa qualificada, t ≤ 12 mm",
+      "valor": "Passe único: 0,8 t a 1,1 t; multipasse e filetes: 3 mm a 2 t",
+      "norma": "DNV-OS-C401",
+      "item": "Ch.2 Sec.1, Tabela C2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "DNV-OS-C401 — faixa qualificada, 12 < t ≤ 100 mm",
+      "valor": "Passe único: 0,8 t a 1,1 t; multipasse e filetes: 0,5 t a 2 t (máx. 150 mm)",
+      "max": 150,
+      "unidade": "mm",
+      "norma": "DNV-OS-C401",
+      "item": "Ch.2 Sec.1, Tabela C2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "DNV-OS-C401 — faixa qualificada, t > 100 mm",
+      "valor": "Multipasse: 0,5 t a 1,5 t",
+      "norma": "DNV-OS-C401",
+      "item": "Ch.2 Sec.1, Tabela C2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Lloyd's — topo em um ou dois passes",
+      "valor": "0,5 t a 1,1 t",
+      "norma": "LR-MQPS-0-1",
+      "item": "7.6.2",
+      "pagina": 11
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Lloyd's — multipasse e filete",
+      "valor": "t ≤ 3 mm: t a 2t; 3 < t ≤ 12 mm: 3 mm a 2t; 12 < t ≤ 100 mm: 0,5 t a 2t (≤ 150 mm); t > 100 mm: 0,5 t a 1,5 t",
+      "norma": "LR-MQPS-0-1",
+      "item": "7.6.3",
+      "pagina": 11
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Lloyd's — diâmetro externo",
+      "valor": "D < 168,3 mm: 0,5 D a 2D; D ≥ 168,3 mm: ≥ 0,5 D e chapas (não se aplica a filete)",
+      "norma": "LR-MQPS-0-1",
+      "item": "7.6.5",
+      "pagina": 12
+    },
+    {
+      "grupo": "Faixa de espessura e diâmetro qualificada",
+      "parametro": "Lloyd's — garganta do filete",
+      "valor": "a < 10 mm: 0,75 a a 1,5 a; a ≥ 10 mm: ≥ 10 mm",
+      "norma": "LR-MQPS-0-1",
+      "item": "7.6.6",
+      "pagina": 12
+    },
+    {
+      "grupo": "Posições de soldagem e faixas qualificadas",
+      "parametro": "Chapa 1G (plana)",
+      "valor": "Chanfro em chapa e tubo > 24 in: F; tubo ≤ 24 in: F (Ø ≥ 73 mm); filete: F",
+      "norma": "ASME-IX-2007",
+      "item": "QW-461.9",
+      "pagina": 176
+    },
+    {
+      "grupo": "Posições de soldagem e faixas qualificadas",
+      "parametro": "Chapa 3G + 4G (vertical + sobrecabeça)",
+      "valor": "Chanfro em chapa/tubo > 24 in: F, V, O; tubo ≤ 24 in: F; filete: todas",
+      "norma": "ASME-IX-2007",
+      "item": "QW-461.9",
+      "pagina": 176
+    },
+    {
+      "grupo": "Posições de soldagem e faixas qualificadas",
+      "parametro": "Chapa 2G + 3G + 4G",
+      "valor": "Chanfro em chapa/tubo > 24 in: todas; tubo ≤ 24 in: F, H; filete: todas",
+      "norma": "ASME-IX-2007",
+      "item": "QW-461.9",
+      "pagina": 176
+    },
+    {
+      "grupo": "Posições de soldagem e faixas qualificadas",
+      "parametro": "Tubo 5G (eixo horizontal fixo)",
+      "valor": "Chanfro: F, V, O (chapa e tubo); filete: todas",
+      "norma": "ASME-IX-2007",
+      "item": "QW-461.9",
+      "pagina": 176
+    },
+    {
+      "grupo": "Posições de soldagem e faixas qualificadas",
+      "parametro": "Tubo 6G (eixo a 45° fixo) ou 2G + 5G",
+      "valor": "Chanfro e filete: todas as posições",
+      "norma": "ASME-IX-2007",
+      "item": "QW-461.9",
+      "pagina": 176,
+      "cota": "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg#inclinacao-6g"
+    },
+    {
+      "grupo": "Posições de soldagem e faixas qualificadas",
+      "parametro": "Posição especial (SP)",
+      "valor": "Qualifica só a plana e a posição testada, com tolerância de ±15° na inclinação do eixo e na rotação da face",
+      "unidade": "°",
+      "norma": "ASME-IX-2007",
+      "item": "QW-303.3",
+      "pagina": 78,
+      "cota": "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg#desvio-sp"
+    },
+    {
+      "grupo": "Posições de soldagem e faixas qualificadas",
+      "parametro": "Tubo 2G + 5G num só corpo de prova",
+      "valor": "Usar tubo NPS 6, 8, 10 ou maior (Fig. QW-463.2(f) para ≥ NPS 10; (g) para NPS 6 e 8)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-310.1",
+      "pagina": 79
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Procedimento — quantidade de CP em chanfro",
+      "valor": "2 tração + 4 dobramentos (2 face + 2 raiz até 19 mm; 4 laterais a partir de 19 mm; laterais opcionais a partir de 10 mm)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-451.1",
+      "pagina": 164
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Tração — CP de espessura total",
+      "valor": "Espessura até 1 in (25 mm): um CP de espessura total por ensaio; acima: espessura total ou vários CP (um conjunto representa a espessura toda)",
+      "max": 25,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-151.1 (a)(b)",
+      "pagina": 29
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Tração — CP cilíndrico (usinado) em espessura > 1 in (25 mm)",
+      "valor": "Vários CP na espessura toda, centros a ≤ 1 in (25 mm) entre si e ≤ 5/8 in (16 mm) da superfície",
+      "max": 25,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-151.3 (b)",
+      "pagina": 29
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Tração — tubo de seção total",
+      "valor": "Permitido para tubo com diâmetro externo ≤ 3 in (75 mm)",
+      "max": 75,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-151.4",
+      "pagina": 29
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Tração — aceitação",
+      "valor": "Resistência ≥ mínima especificada do metal de base (ou do mais fraco, ou do metal de solda quando permitido); se romper no metal de base fora da solda, aceita até 5 % abaixo do mínimo especificado",
+      "norma": "ASME-IX-2007",
+      "item": "QW-153.1",
+      "pagina": 29
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento lateral — espessura ≥ 1 1/2 in (38 mm)",
+      "valor": "Cortar em tiras de 3/4 in (19 mm) a 1 1/2 in (38 mm) de largura ou dobrar na largura total",
+      "min": 19,
+      "max": 38,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-161.1; QW-462.2 nota (2)",
+      "pagina": 30
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento lateral — dimensões do CP",
+      "valor": "Largura do CP (espessura y) = 3/8 in (10 mm) [1/8 in (3 mm) para P-No. 23, F-No. 23, P-No. 35]; comprimento 6 in (150 mm) ou conforme necessário; raio de canto R1 ≤ 1/8 in (3 mm)",
+      "min": 10,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-462.2",
+      "pagina": 181,
+      "cota": "esquemas/dobramento-guiado-solda.svg#lateral",
+      "nota": "Dimensões lidas do texto da figura."
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento de face/raiz transversal — dimensões do CP",
+      "valor": "Largura 1 1/2 in (38 mm); comprimento 6 in (150 mm) ou conforme necessário; espessura y: T < 3 mm → T; 3–10 mm → T; > 10 mm → 3/8 in (10 mm); raio de canto ≤ 1/8 in (3 mm)",
+      "min": 38,
+      "max": 38,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-462.3(a)",
+      "pagina": 182,
+      "cota": "esquemas/dobramento-guiado-solda.svg#largura",
+      "nota": "Dimensões lidas do texto da figura."
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento de face/raiz — largura reduzida em tubo pequeno",
+      "valor": "NPS 2 a NPS 4: 3/4 in (19 mm); < NPS 2 até NPS 3/8: 3/8 in (10 mm); ≤ NPS 1: pode ser o quarto do tubo",
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-462.3(a), nota geral (b)",
+      "pagina": 182
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento — CP de corte térmico (procedimento, exceto P-No. 1)",
+      "valor": "Remover ≥ 1/8 in (3 mm) por usinagem ou esmerilhamento da superfície cortada a gás",
+      "min": 3,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-462.2 nota (1a)",
+      "pagina": 181
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Gabarito — Ø do punção (aço com alongamento ≥ 20 %)",
+      "valor": "A = 4t (CP de 3/8 in: A = 1 1/2 in = 38,1 mm); abertura da matriz C = 6t + 1/8 in (60,4 mm)",
+      "min": 38.1,
+      "max": 38.1,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-466.1",
+      "pagina": 208,
+      "cota": "esquemas/dobramento-guiado-solda.svg#puncao",
+      "nota": "Raio do punção B = 2t (19,0 mm). Valores da tabela de dimensões do gabarito (SI)."
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Gabarito — P-No. 11 e P-No. 25",
+      "valor": "A = 6 2/3 t (63,5 mm para t = 10 mm); C = 8 2/3 t + 3,2 mm (85,8 mm)",
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-466.1",
+      "pagina": 208
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Gabarito — alongamento < 20 %",
+      "valor": "Dimensões que deem alongamento na fibra externa ≥ ao do metal de base: % = 100t ÷ (A + t)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-466.1, nota geral (b)",
+      "pagina": 208
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento — fim do ensaio no gabarito de punção",
+      "valor": "Até não passar fio de 1/8 in (3 mm) entre o CP e a matriz (ou ejeção pelo fundo no gabarito de roletes)",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-162.1",
+      "pagina": 30
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento em largura total > 1 1/2 in (38 mm)",
+      "valor": "Mandril do gabarito ao menos 1/4 in (6 mm) mais largo que o CP",
+      "min": 6,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-162.1",
+      "pagina": 30
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento — descontinuidade aberta máxima",
+      "valor": "Nenhuma descontinuidade aberta > 1/8 in (3 mm) em qualquer direção na face convexa, na solda ou ZTA; trincas de canto não contam salvo evidência de falta de fusão/escória",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-163",
+      "pagina": 31,
+      "cota": "esquemas/dobramento-guiado-solda.svg#defeito"
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Dobramento — revestimento resistente à corrosão (overlay)",
+      "valor": "Máx. 1/16 in (1,5 mm) no revestimento; máx. 1/8 in (3 mm) na interface",
+      "max": 1.5,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-163",
+      "pagina": 31
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Charpy V — quando e como",
+      "valor": "Quando exigido por outra Seção; procedimento conforme SA-370; aceitação e local do entalhe pela Seção que exige; em tubo 5G/6G retirar da região indicada na Fig. QW-463.1(f)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-171",
+      "pagina": 31
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Filete (procedimento) — macrografias",
+      "valor": "Chapa: 5 seções de ~2 in (50 mm); tubo: 4 seções; fusão completa, sem trinca; diferença entre pernas ≤ 1/8 in (3 mm)",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-181.1; QW-183",
+      "pagina": 32
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Filete (soldador) — corte do CP",
+      "valor": "Chapa: seção central de ~4 in (100 mm) para fratura e duas pontas de ~1 in (25 mm), uma para macro; tubo: dois quartos opostos (1 fratura, 1 macro)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-181.2",
+      "pagina": 31
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Filete (soldador) — ensaio de fratura",
+      "valor": "Sem trinca ou falta de fusão na raiz; soma de inclusões e poros na fratura ≤ 3/8 in (10 mm) (chapa) ou ≤ 10 % do quarto (tubo)",
+      "max": 10,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-182",
+      "pagina": 32
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Filete (soldador) — macrografia",
+      "valor": "Fusão completa; indicação linear na raiz ≤ 1/32 in (0,8 mm); concavidade/convexidade ≤ 1/16 in (1,5 mm); diferença entre pernas ≤ 1/8 in (3 mm)",
+      "max": 1.5,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-184",
+      "pagina": 32
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Pino soldado (stud) — procedimento",
+      "valor": "10 soldas: 5 dobradas a ≥ 15° e retornadas (ou marteladas até 1/4 do comprimento) + 5 em torque (ou tração)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-192.1.1",
+      "pagina": 33
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — visual do CP de chanfro",
+      "valor": "Nenhuma trinca; crateras cheias; reforço ≤ 1/8 in (3 mm); mordedura ≤ 1/32 in (1 mm); raiz sem trinca/falta de fusão/penetração",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "6.10.1.1",
+      "pagina": 157
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — raiz CJP de um lado sem cobre-junta",
+      "valor": "Concavidade da raiz ≤ 1/16 in (2 mm) (com espessura total ≥ a do metal de base); penetração excessiva ≤ 1/8 in (3 mm)",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "6.10.1.1 (6)",
+      "pagina": 157
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — END do CP da EPS antes dos ensaios mecânicos",
+      "valor": "RT ou UT de todo o comprimento (exceto descartes nas pontas), aceitação pela Cláusula 8 Parte C (ou Cláusula 10 para tubulares)",
+      "norma": "AWS-D1.1",
+      "item": "6.10.2",
+      "pagina": 157
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — dobramento: até quando",
+      "valor": "Punção força o CP até a forma de U; no gabarito envolvente, retirar quando o rolo externo girar 180°",
+      "unidade": "°",
+      "norma": "AWS-D1.1",
+      "item": "6.10.3.1",
+      "pagina": 157
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — dobramento: aceitação",
+      "valor": "Nenhuma descontinuidade > 1/8 in (3 mm); soma das > 1/32 in (1 mm) e ≤ 3 mm ≤ 3/8 in (10 mm); trinca de canto ≤ 1/4 in (6 mm) (3 mm se vier de escória/falta de fusão)",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "6.10.3.3",
+      "pagina": 158
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — tração de seção reduzida: aceitação",
+      "valor": "Resistência ≥ mínimo da faixa especificada do metal de base",
+      "norma": "AWS-D1.1",
+      "item": "6.10.3.5",
+      "pagina": 158
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — macrografia (PJP e filete)",
+      "valor": "Garganta ≥ especificada; perna ≥ especificada; sem trinca; fusão completa entre camadas; mordedura ≤ 1/32 in (1 mm)",
+      "max": 1,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "6.10.4.1",
+      "pagina": 158
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — reteste do procedimento",
+      "valor": "Se um CP falhar, o corpo de prova falha; reteste com 2 CP adicionais (ambos devem passar)",
+      "norma": "AWS-D1.1",
+      "item": "6.10.5",
+      "pagina": 158
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — Charpy: nº de CP",
+      "valor": "3 CP por corpo de prova (ou 5, descartando o maior e o menor); centro da solda e ZTA quando especificado",
+      "norma": "AWS-D1.1",
+      "item": "6.27.1; 6.27.2",
+      "pagina": 166,
+      "cota": "esquemas/charpy-cp-posicao-reduzido-expansao.svg#centro-solda"
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — Charpy: tamanho do CP",
+      "valor": "10 × 10 mm se o corpo de prova tiver ≥ 7/16 in (11 mm); abaixo, CP reduzido padronizado (Tabela 6.14), com redução da temperatura se a largura < 80 % da espessura",
+      "min": 11,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "6.27.3; 6.27.6",
+      "pagina": 166,
+      "cota": "esquemas/charpy-cp-posicao-reduzido-expansao.svg#secao-reduzida"
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — Charpy: entalhe",
+      "valor": "Eixo do CP transversal à solda; entalhe normal à superfície; ataque com nital 5 % para localizar linha de fusão/ZTA",
+      "norma": "AWS-D1.1",
+      "item": "6.27.4",
+      "pagina": 166
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — Charpy: energia de aceitação",
+      "valor": "Média e mínimo individual definidos pelo Engenheiro (documentos de contrato)",
+      "norma": "AWS-D1.1",
+      "item": "6.27.7",
+      "pagina": 166
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — fratura de filete (soldador)",
+      "valor": "CP de 6 in (150 mm) com início/fim de cordão; dobra sobre si ou fratura com fusão até a raiz, poro/inclusão ≤ 3/32 in (2,5 mm) e soma ≤ 3/8 in (10 mm)",
+      "max": 10,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "6.23.4; 6.23.4.1",
+      "pagina": 164
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "AWS D1.1 — macrografia de solda de tampão",
+      "valor": "Sem trinca; fusão ao cobre-junta e às paredes do furo; escória visível acumulada ≤ 1/4 in (6 mm)",
+      "max": 6,
+      "unidade": "mm",
+      "norma": "AWS-D1.1",
+      "item": "6.23.2.2",
+      "pagina": 163
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — CP do procedimento, parede ≤ 12,7 mm, Ø 114,3 a 323,9 mm",
+      "valor": "2 tração + 2 nick-break + 2 raiz + 2 face = 8",
+      "norma": "API-1104",
+      "item": "Tabela 2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — CP do procedimento, parede ≤ 12,7 mm, Ø > 323,9 mm",
+      "valor": "4 tração + 4 nick-break + 4 raiz + 4 face = 16",
+      "norma": "API-1104",
+      "item": "Tabela 2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — CP do procedimento, parede > 12,7 mm",
+      "valor": "Ø ≤ 114,3 mm: 2 nick-break + 2 laterais; 114,3–323,9 mm: 2 tração + 2 nick-break + 4 laterais; > 323,9 mm: 4 + 4 + 8 laterais",
+      "norma": "API-1104",
+      "item": "Tabela 2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — CP do procedimento, Ø < 60,3 mm (parede ≤ 12,7 mm)",
+      "valor": "4 CP (2 nick-break + 2 raiz) tirados de 2 soldas de teste; Ø ≤ 33,4 mm: um CP de tração de seção total pode substituir; SMYS > 290 MPa: ao menos 1 tração",
+      "norma": "API-1104",
+      "item": "Tabela 2, notas a e b; 5.6.1",
+      "pagina": 20
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — dimensões dos CP de tração, nick-break e dobramento face/raiz",
+      "valor": "~9 in (230 mm) de comprimento × ~1 in (25 mm) de largura; corte por máquina ou oxicorte",
+      "min": 230,
+      "max": 230,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "5.6.2.1; 5.6.3.1; 5.6.4.1",
+      "pagina": 18
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — CP de dobramento lateral",
+      "valor": "~230 mm × 1/2 in (13 mm) de largura (oxicorte a ~19 mm e usinado a 13 mm); reforços removidos",
+      "min": 13,
+      "max": 13,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "5.6.5.1",
+      "pagina": 19,
+      "cota": "esquemas/dobramento-guiado-solda.svg#lateral"
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — tração: aceitação",
+      "valor": "Resistência ≥ mínima especificada do tubo (não precisa atingir a real); rompendo na solda com resistência ≥ mínima, a fratura deve atender à sanidade do nick-break",
+      "norma": "API-1104",
+      "item": "5.6.2.3",
+      "pagina": 18
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — nick-break: entalhe",
+      "valor": "Entalhes de serra de ~1/8 in (3 mm) de cada lado no centro da solda; em processos mecanizados pode-se entalhar o reforço até 1/16 in (1,6 mm); fratura exposta ≥ 3/4 in (19 mm) de largura",
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "5.6.3.1; 5.6.3.2",
+      "pagina": 18
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — nick-break: aceitação",
+      "valor": "Penetração e fusão completas; poro ≤ 1/16 in (1,6 mm) e área total de poros ≤ 2 % da superfície; escória ≤ 1/32 in (0,8 mm) de profundidade e ≤ 1/8 in (3 mm) ou t/2 de comprimento (o menor); ≥ 1/2 in (13 mm) entre escórias",
+      "max": 1.6,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "5.6.3.3",
+      "pagina": 19
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — dobramento: aceitação",
+      "valor": "Nenhuma trinca ou imperfeição > 1/8 in (3 mm) ou t/2 (o menor) em qualquer direção; trincas de borda < 1/4 in (6 mm) desprezadas salvo imperfeição evidente",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "5.6.4.3; 5.6.5.3",
+      "pagina": 19,
+      "cota": "esquemas/dobramento-guiado-solda.svg#defeito"
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API 1104 — filete: CP e aceitação",
+      "valor": "≥ 4 CP de ≥ 1 in (25 mm) de largura, rompidos na solda; mesmos limites de poro/escória do nick-break",
+      "min": 25,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "5.8.1; 5.8.3",
+      "pagina": 19
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "Lloyd's — dobramento",
+      "valor": "Mandril = 4 × espessura do CP; ângulo mínimo 120°; nenhum defeito aberto > 3 mm",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "LR-MQPS-0-1",
+      "item": "6.3.3.2; 6.3.3.3; 6.3.3.5",
+      "pagina": 7,
+      "cota": "esquemas/dobramento-guiado-solda.svg#angulo"
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "NORSOK M-101 — CTOD no procedimento",
+      "valor": "Obrigatório para espessura > 50 mm (nível de qualidade I e II; nível III com SMYS > 400 MPa); > 30 mm se SMYS > 500 MPa",
+      "min": 50,
+      "unidade": "mm",
+      "norma": "NORSOK-M-101",
+      "item": "5.3.1 h); 5.3.2 b)",
+      "pagina": 9
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "NORSOK M-101 — tração transversal",
+      "valor": "Fratura fora do metal de solda (máx. 20 % da fratura no metal de solda/ZTA)",
+      "max": 20,
+      "unidade": "%",
+      "norma": "NORSOK-M-101",
+      "item": "5.4.3",
+      "pagina": 12
+    },
+    {
+      "grupo": "Corpos de prova e critérios de aceitação",
+      "parametro": "API RP 582 — dureza no RQP (quando exigida)",
+      "valor": "HV10 (ASTM E92) na seção transversal, traços a 1/16 in (1,5 mm) das superfícies e ~0,2 mm da linha de fusão; P-1 em meio que induz trinca: ≤ 248 HV10",
+      "max": 248,
+      "unidade": "HV10",
+      "norma": "API-RP-582",
+      "item": "12.6.1.1 a 12.6.1.3",
+      "pagina": 26
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Escopo da qualificação de desempenho",
+      "valor": "Cada soldador/operador qualificado para cada processo usado em produção, soldando conforme EPS qualificada (pré-aquecimento e TTPS podem ser omitidos no teste)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-301.2",
+      "pagina": 77
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Identificação do soldador",
+      "valor": "Número, letra ou símbolo atribuído pelo fabricante para identificar o trabalho de cada soldador/operador",
+      "norma": "ASME-IX-2007",
+      "item": "QW-301.3",
+      "pagina": 77
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Registro (WPQ)",
+      "valor": "Contém as variáveis essenciais (QW-350/360), tipo e resultado dos ensaios e faixas qualificadas (QW-452)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-301.4",
+      "pagina": 77
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "CP de dobramento do soldador — metal depositado < 3/8 in (10 mm)",
+      "valor": "Visual + 1 face + 1 raiz",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.1(a)",
+      "pagina": 167
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "CP de dobramento do soldador — 3/8 in (10 mm) a < 3/4 in (19 mm)",
+      "valor": "Visual + 2 laterais (ou 1 face + 1 raiz)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.1(a) nota (3)",
+      "pagina": 167
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "CP de dobramento do soldador — ≥ 3/4 in (19 mm)",
+      "valor": "Visual + 2 laterais",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.1(a)",
+      "pagina": 167
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Soldador em tubo 5G ou 6G",
+      "valor": "4 CP de dobramento (todos devem passar); 2G + 5G num só CP: 6 CP",
+      "norma": "ASME-IX-2007",
+      "item": "QW-452.1(a) nota (1); QW-302.3",
+      "pagina": 167
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Soldador em tubo 1G ou 2G",
+      "valor": "2 CP de dobramento",
+      "norma": "ASME-IX-2007",
+      "item": "QW-302.3",
+      "pagina": 78
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Qualificação por radiografia — comprimento mínimo",
+      "valor": "6 in (150 mm) do corpo de prova, incluindo toda a circunferência do tubo (tubo pequeno: até 4 corpos de prova consecutivos)",
+      "min": 150,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-302.2",
+      "pagina": 78
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Processos que admitem qualificação por radiografia",
+      "valor": "SMAW, SAW, GTAW, PAW e GMAW (exceto curto-circuito); não vale para P-No. 21–25, 51–53, 61–62 (exceto GTAW em P-No. 21–25 e 51–53)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-304",
+      "pagina": 78
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Soldador qualificado na 1ª solda de produção (radiografia)",
+      "valor": "Radiografar ≥ 6 in (150 mm) da primeira solda de produção; tubo 5G/6G: a circunferência inteira",
+      "min": 150,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-304.1",
+      "pagina": 78
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Operador qualificado na 1ª solda de produção (radiografia)",
+      "valor": "Radiografar ≥ 3 ft (1 m) da primeira solda de produção",
+      "min": 1000,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-305.1",
+      "pagina": 79
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Radiografia do soldador — escória alongada máxima",
+      "valor": "t ≤ 3/8 in (10 mm): 1/8 in (3 mm); 10 a 57 mm: t/3; t > 2 1/4 in (57 mm): 3/4 in (19 mm); qualquer trinca, falta de fusão ou penetração reprova",
+      "norma": "ASME-IX-2007",
+      "item": "QW-191.2.2 (a)",
+      "pagina": 32
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Radiografia do soldador — escória alinhada",
+      "valor": "Soma > t num comprimento de 12t reprova, salvo distância entre imperfeições > 6L",
+      "norma": "ASME-IX-2007",
+      "item": "QW-191.2.2 (a)(3)",
+      "pagina": 32
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Radiografia do soldador — indicação arredondada máxima",
+      "valor": "20 % de t ou 1/8 in (3 mm), o menor; t < 3 mm: até 12 indicações em 150 mm; desprezar < 1/32 in (0,8 mm) para t ≥ 3 mm",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-191.2.2 (b)",
+      "pagina": 33
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Visual do corpo de prova do soldador",
+      "valor": "Chapa: todas as superfícies (exceto descarte) antes de cortar; tubo: toda a circunferência, interna e externa",
+      "norma": "ASME-IX-2007",
+      "item": "QW-302.4",
+      "pagina": 78
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Combinação de processos num corpo de prova",
+      "valor": "Permitida; limites de espessura considerados por soldador e por processo; falha de qualquer parte reprova a combinação inteira",
+      "norma": "ASME-IX-2007",
+      "item": "QW-306",
+      "pagina": 79
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Reteste imediato (visual ou mecânico)",
+      "valor": "Dois corpos de prova consecutivos para cada posição reprovada; todos devem passar",
+      "norma": "ASME-IX-2007",
+      "item": "QW-321.1; QW-321.2",
+      "pagina": 80
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Reteste imediato por radiografia",
+      "valor": "Chapa: dois CP de 6 in (150 mm); tubo: dois tubos somando 12 in (300 mm) com circunferência inteira (tubo pequeno: até 8 CP)",
+      "min": 300,
+      "unidade": "mm",
+      "norma": "ASME-IX-2007",
+      "item": "QW-321.3 (a)",
+      "pagina": 80
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Reteste em solda de produção reprovada",
+      "valor": "Radiografar o dobro do comprimento (ou nº de circunferências) exigido; se reprovar, radiografar e reparar toda a produção do soldador",
+      "norma": "ASME-IX-2007",
+      "item": "QW-321.3 (b)",
+      "pagina": 80
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Validade / continuidade",
+      "valor": "Expira se não soldar com o processo por 6 meses ou mais; soldar com o processo dentro dos 6 meses (sob controle do fabricante) prorroga por mais 6 meses",
+      "max": 6,
+      "unidade": "meses",
+      "norma": "ASME-IX-2007",
+      "item": "QW-322.1 (a)",
+      "pagina": 80
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Revogação",
+      "valor": "Havendo razão específica para duvidar da capacidade, revogam-se as qualificações que suportam o trabalho em questão; requalificar com CP adequado à produção",
+      "norma": "ASME-IX-2007",
+      "item": "QW-322.1 (b); QW-322.2 (b)",
+      "pagina": 81
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Renovação de qualificação expirada",
+      "valor": "Um único corpo de prova (chapa ou tubo, qualquer material, espessura, diâmetro e posição) renova todas as qualificações anteriores do processo; pode ser em produção",
+      "norma": "ASME-IX-2007",
+      "item": "QW-322.2 (a)",
+      "pagina": 81
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "Variáveis essenciais do soldador — SMAW",
+      "valor": "Eliminação do cobre-junta; diâmetro do tubo; P-Number; F-Number; espessura depositada t; inclusão de posição; progressão vertical",
+      "norma": "ASME-IX-2007",
+      "item": "QW-353",
+      "pagina": 81
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "AWS D1.1 — quem precisa qualificar",
+      "valor": "Soldadores, operadores e ponteadores em SMAW, SAW, GMAW, GTAW, FCAW, ESW ou EGW; responsabilidade do fabricante/montador, mesmo se o teste for feito por laboratório",
+      "norma": "AWS-D1.1",
+      "item": "6.2.2; 6.2.2.2",
+      "pagina": 153
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "AWS D1.1 — validade",
+      "valor": "Indefinida, salvo se ficar mais de 6 meses sem soldar no processo ou houver razão para duvidar da capacidade",
+      "max": 6,
+      "unidade": "meses",
+      "norma": "AWS-D1.1",
+      "item": "6.2.3.1",
+      "pagina": 154
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "AWS D1.1 — RT no lugar do dobramento",
+      "valor": "Permitida, exceto em GMAW-S (curto-circuito)",
+      "norma": "AWS-D1.1",
+      "item": "6.17.1.1",
+      "pagina": 162
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "AWS D1.1 — chanfro CJP qualifica",
+      "valor": "Todas as soldas PJP, filetes e tampão/rasgo (dentro das demais variáveis)",
+      "norma": "AWS-D1.1",
+      "item": "6.22.1; 6.22.2; 6.22.3",
+      "pagina": 163
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "AWS D1.1 — reteste imediato",
+      "valor": "Duas soldas de cada tipo e posição reprovados; todos os CP devem passar",
+      "norma": "AWS-D1.1",
+      "item": "6.25.1.1",
+      "pagina": 165
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "AWS D1.1 — requalificação após vencer a validade",
+      "valor": "Novo teste; o soldador pode usar chapa de 3/8 in (10 mm) para qualificar qualquer espessura ≥ 1/8 in (3 mm)",
+      "norma": "AWS-D1.1",
+      "item": "6.25.1.3",
+      "pagina": 165
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "AWS D1.1 — falha no reteste de requalificação",
+      "valor": "Sem novo reteste imediato; só após treinamento/prática adicional",
+      "norma": "AWS-D1.1",
+      "item": "6.25.1.4",
+      "pagina": 165
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — soldador do procedimento",
+      "valor": "Quem solda o teste de procedimento aprovado fica qualificado, se os CP de 6.5 forem retirados e aprovados",
+      "norma": "API-1104",
+      "item": "6.1",
+      "pagina": 20
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — qualificação simples: posição fixa",
+      "valor": "Eixo do tubo horizontal, vertical ou inclinado até 45°; teste a 45° qualifica topo e filete sobreposto em todas as posições",
+      "max": 45,
+      "unidade": "°",
+      "norma": "API-1104",
+      "item": "6.2.1; 6.2.2 f",
+      "pagina": 20,
+      "cota": "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg#inclinacao-6g"
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — grupos de diâmetro do soldador",
+      "valor": "< 2,375 in (60,3 mm); 60,3 a 323,9 mm (12,750 in); > 323,9 mm — mudar de grupo exige requalificação",
+      "norma": "API-1104",
+      "item": "6.2.2 d",
+      "pagina": 24,
+      "cota": "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg#diametro-tubo"
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — grupos de espessura do soldador",
+      "valor": "< 0,188 in (4,8 mm); 4,8 a 19,1 mm (0,750 in); > 19,1 mm — mudar de grupo exige requalificação",
+      "norma": "API-1104",
+      "item": "6.2.2 e",
+      "pagina": 24
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — outras variáveis essenciais do soldador",
+      "valor": "Processo ou combinação; sentido ascendente ↔ descendente; metal de adição Grupo 1/2 ↔ Grupo 3; posição; projeto da junta (ex.: retirar mata-junta, V → U)",
+      "norma": "API-1104",
+      "item": "6.2.2 a, b, c, f, g",
+      "pagina": 24
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — qualificação múltipla",
+      "valor": "Topo fixo (horizontal ou ≤ 45°) em tubo Ø ≥ 6,625 in (168,3 mm), parede ≥ 0,250 in (6,4 mm), sem mata-junta + derivação em tamanho real (furo cortado no tubo, ramal para baixo)",
+      "min": 168.3,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "6.3.1",
+      "pagina": 24
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — derivação da qualificação múltipla",
+      "valor": "Penetração completa; perfuração da raiz ≤ 1/4 in (6 mm); soma das perfurações não reparadas ≤ 1/2 in (13 mm) em 12 in (300 mm); 4 nick-break",
+      "max": 6,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "6.3.1",
+      "pagina": 25
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — alcance da qualificação múltipla",
+      "valor": "Teste em Ø ≥ 323,9 mm: todas as posições, espessuras, juntas, conexões e diâmetros; em Ø < 323,9 mm: idem, mas só diâmetros ≤ o testado",
+      "norma": "API-1104",
+      "item": "6.3.2",
+      "pagina": 25
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — visual da solda de qualificação",
+      "valor": "Sem trinca, falta de penetração ou perfuração; mordedura ≤ 1/32 in (0,8 mm) ou 12,5 % da parede (o menor), e ≤ 2 in (50 mm) em 12 in (300 mm)",
+      "max": 0.8,
+      "unidade": "mm",
+      "norma": "API-1104",
+      "item": "6.4",
+      "pagina": 27
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — ensaios destrutivos do soldador",
+      "valor": "Mesmos ensaios do procedimento, sem calcular a resistência; a tração pode ser omitida (CP vão para nick-break); dobramento em tubo de alta resistência que não chega ao U: romper e avaliar como nick-break",
+      "norma": "API-1104",
+      "item": "6.5.2; 6.5.5",
+      "pagina": 27
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — radiografia no lugar dos ensaios",
+      "valor": "A critério da companhia; cada solda de teste radiografada e aceita pelo item 9.3; proibido usar RX para escolher onde retirar CP",
+      "norma": "API-1104",
+      "item": "6.6",
+      "pagina": 29
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — reteste",
+      "valor": "Uma segunda oportunidade se a falha for por condição fora do controle do soldador (acordo companhia/contratada); depois, só com comprovação de novo treinamento",
+      "norma": "API-1104",
+      "item": "6.7",
+      "pagina": 29
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "API 1104 — registros",
+      "valor": "Registro de cada teste e resultados (modelo da Fig. 2) e lista de soldadores qualificados com os procedimentos; pode-se exigir requalificação se houver dúvida sobre a competência",
+      "norma": "API-1104",
+      "item": "6.8",
+      "pagina": 29
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "N-0133 — documentos e identificação do soldador",
+      "valor": "Qualificação pela norma de projeto, documentada no RRS e no RQS; crachá com nome, CPF, sinete (visível na máscara) e qualificação; RSQ conforme N-2301",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.4.1.1 a 4.4.1.4",
+      "pagina": 26
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "N-0133 — teste do soldador",
+      "valor": "Limpeza entre passes, remoção de cratera e abertura de arco iguais aos da produção; visual da peça de teste com o critério da norma de projeto",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.4.1.6; 4.4.1.7",
+      "pagina": 26
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "N-0133 — desempenho (CDS): manutenção de oficina",
+      "valor": "RX: ≤ 5 % de filmes reprovados (1 filme) em ≥ 20 filmes; UT: ≤ 2,0 % (60 mm) em ≥ 3,0 m; desqualifica com 2 filmes reprovados",
+      "max": 5,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.4.1.8 a); NOTA 1",
+      "pagina": 27,
+      "cota": "esquemas/solda-desempenho-soldador.svg#comprimento-defeituoso"
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "N-0133 — desempenho (CDS): manutenção de campo",
+      "valor": "RX: ≤ 15 % (3 filmes) em ≥ 20 filmes; UT: ≤ 5,0 % (150 mm) em ≥ 3,0 m; desqualifica com 4 filmes reprovados",
+      "max": 15,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.4.1.8 b); NOTA 1",
+      "pagina": 27
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "N-0133 — desempenho (CDS): construção e montagem",
+      "valor": "RX: ≤ 10 % (2 filmes) em ≥ 20 filmes; UT: ≤ 2,5 % (75 mm) em ≥ 3 m",
+      "max": 10,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.4.1.8 c)",
+      "pagina": 27,
+      "cota": "esquemas/solda-desempenho-soldador.svg#comprimento-inspecionado"
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "N-0133 — desempenho (CDS): fabricação",
+      "valor": "RX: ≤ 10 % (4 filmes) em ≥ 40 filmes; UT: ≤ 2,5 % (150 mm) em ≥ 6 m",
+      "max": 10,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.4.1.8 d)",
+      "pagina": 27,
+      "nota": "A norma escreve 'quarenta filmes' por extenso."
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "N-0133 — supervisor/encarregado de soldagem",
+      "valor": "Interpretar a IEIS, conhecer controle/secagem de consumíveis e limites de qualificação dos soldadores; qualificação conforme FBTS N-008 ou ABNT NBR ISO 14731",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.4.3.1; 4.4.3.3",
+      "pagina": 27,
+      "nota": "O item 4.4.3.3 (FBTS N-008 / NBR ISO 14731) está na pág. 28."
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "N-0133 — inspetores de soldagem e de END",
+      "valor": "Qualificados e certificados conforme PETROBRAS N-2941; atribuições do inspetor conforme ABNT NBR 14842",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.4.2; 4.5.4",
+      "pagina": 27
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "NORSOK M-601 — norma de qualificação do soldador",
+      "valor": "ASME IX, EN 287-1, EN ISO 9606-3 a -5 ou EN 1418; PED categorias II e III: soldador aprovado por terceira parte reconhecida",
+      "norma": "NORSOK-M-601",
+      "item": "5.2",
+      "pagina": 11
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "DNV-OS-C401 — soldadores e operadores",
+      "valor": "Soldador manual/semimecanizado testado por norma reconhecida (EN 287, ISO 9606, ASME IX, AWS D1.1); operador de processo totalmente mecanizado em geral sem teste, mas com treinamento registrado (ref. EN 1418)",
+      "norma": "DNV-OS-C401",
+      "item": "Ch.2 Sec.1, F 101; F 201; F 202",
+      "pagina": 26
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "NORSOK M-101 — soldadores estruturais",
+      "valor": "EN 287, EN 1418 ou equivalente; junta tubular aguda de um lado com ângulo < 70°: qualificar em junta realista com o ângulo mínimo",
+      "norma": "NORSOK-M-101",
+      "item": "5.5",
+      "pagina": 13
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "ASTM A488 (fundidos) — perda da qualificação",
+      "valor": "Sem usar o processo por 3 meses ou mais; requalificação pode ser feita em uma única espessura",
+      "max": 3,
+      "unidade": "meses",
+      "norma": "ASTM-A488",
+      "item": "13.4; 13.6",
+      "pagina": 13
+    },
+    {
+      "grupo": "Qualificação de soldador e operador",
+      "parametro": "ASTM A488 — RX no lugar dos ensaios mecânicos",
+      "valor": "Aceitação pelos critérios radiográficos do ASME IX; falha em solda de produção = soldador reprovado",
+      "norma": "ASTM-A488",
+      "item": "12.6; 12.6.1; 12.6.2",
+      "pagina": 13
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Duas rotas de qualificação",
+      "valor": "Propriedade assegurada (AWS A5.01 Schedules J e K, ensaios do Anexo A — estruturas marítimas) e uso geral (certificação por OCP acreditado pelo INMETRO — Anexo B)",
+      "norma": "PETROBRAS-N-1859",
+      "item": "4.1.1; 4.2",
+      "pagina": 10
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Validade da certificação de consumível de uso geral",
+      "valor": "3 anos, sem problema de desempenho e com manutenção anual atendida; depois, recertificar",
+      "max": 3,
+      "unidade": "anos",
+      "norma": "PETROBRAS-N-1859",
+      "item": "4.2.10",
+      "pagina": 11
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Chapa de teste (propriedade assegurada com CTOD)",
+      "valor": "Espessura t ≥ 50 mm; abertura de raiz 0 a 6 mm; face de raiz 3 a 6 mm",
+      "min": 50,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1859",
+      "item": "A.1.2 (Fig. A.1)",
+      "pagina": 12,
+      "nota": "Dimensões do chanfro escritas na figura (texto extraível)."
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Pré-aquecimento / interpasse da chapa de teste",
+      "valor": "Pré-aquecer a 100 °C; interpasse máxima 250 °C",
+      "min": 100,
+      "max": 250,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-1859",
+      "item": "A.1.3",
+      "pagina": 13
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Energia mínima de soldagem da chapa de teste",
+      "valor": "SAW: 2,5 kJ/mm; demais processos: vertical ascendente com 1,5 kJ/mm; raiz totalmente removida",
+      "min": 1.5,
+      "unidade": "kJ/mm",
+      "norma": "PETROBRAS-N-1859",
+      "item": "A.1.4; A.1.5",
+      "pagina": 13
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Limite de uso do consumível de propriedade assegurada",
+      "valor": "Na qualificação de procedimentos e na produção, limitado ao gás de proteção e à energia média obtida na qualificação (sem passes de acabamento)",
+      "norma": "PETROBRAS-N-1859",
+      "item": "A.1.7",
+      "pagina": 13
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Charpy V — consumível classe 70 ksi",
+      "valor": "Média 42 J; individual ≥ 30 J; 2 conjuntos de 5 CP por condição (CS e CT), descartando maior e menor",
+      "min": 42,
+      "unidade": "J",
+      "norma": "PETROBRAS-N-1859",
+      "item": "A.3.3.2; Tabela A.1",
+      "pagina": 17
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Charpy V — consumível classe 80/90 ksi",
+      "valor": "Média 54 J; individual ≥ 38 J",
+      "min": 54,
+      "unidade": "J",
+      "norma": "PETROBRAS-N-1859",
+      "item": "Tabela A.1",
+      "pagina": 17
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Temperatura do Charpy do consumível",
+      "valor": "(Tp − 40) °C para estruturas; (Tp − 10) °C para equipamentos (Tp = temperatura mínima de projeto)",
+      "norma": "PETROBRAS-N-1859",
+      "item": "Tabela A.1, NOTA",
+      "pagina": 17
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Hidrogênio difusível — eletrodos AWS A5.1/A5.5",
+      "valor": "≤ 8 mL/100 g após abrir a embalagem; ≥ 90 ksi: ≤ 4 mL/100 g (ensaio AWS A4.3)",
+      "max": 8,
+      "unidade": "mL/100 g",
+      "norma": "PETROBRAS-N-1859",
+      "item": "B.4.9",
+      "pagina": 22
+    },
+    {
+      "grupo": "Consumíveis (N-1859)",
+      "parametro": "Hidrogênio difusível — arames e fluxos",
+      "valor": "Resistência ≤ 483 MPa (70 ksi): H16; > 483 a 587 MPa (85 ksi): H8; > 587 MPa: H4",
+      "norma": "PETROBRAS-N-1859",
+      "item": "Tabela B.1",
+      "pagina": 22
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Variáveis suplementares do ASME IX",
+      "valor": "Obrigatórias sempre, independentemente da temperatura mínima de projeto; qualificação por outros códigos deve atender às mesmas variáveis",
+      "norma": "PETROBRAS-N-0133",
+      "item": "5.3.2.1",
+      "pagina": 47
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Marca comercial do consumível",
+      "valor": "Consumíveis (eletrodo, arame, fluxo) do mesmo tipo e marca comercial usados na qualificação; com consumível qualificado pela N-1859, a marca deixa de ser variável essencial (salvo exigência do código)",
+      "norma": "PETROBRAS-N-0133",
+      "item": "5.3.2.2",
+      "pagina": 47,
+      "nota": "A dispensa da marca para consumível qualificado pela N-1859 está no item 4.3.12 (pág. 25)."
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Resistência do metal depositado",
+      "valor": "≥ mínima especificada do metal de base (dissimilar: do de menor resistência); heterogênea: deve exceder a do metal de base, senão consultar o responsável técnico Petrobras",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.3.2",
+      "pagina": 24
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Identificação dos corpos de prova",
+      "valor": "Identificados na peça de teste antes da retirada e mantidos até os ensaios; CP inspecionados visual e dimensionalmente antes do ensaio (entalhe Charpy em projetor de perfis)",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.3.1; 4.3.5",
+      "pagina": 24
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Energia de soldagem no RQPS",
+      "valor": "Quando requerida, registrar a energia de soldagem (sem considerar rendimento)",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.3.3",
+      "pagina": 25
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Dobramento",
+      "valor": "Zona fundida e ZTA contidas na porção dobrada e com deformação plástica",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.3.4",
+      "pagina": 25
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Impacto em solda heterogênea / dissimilar",
+      "valor": "Heterogênea: ZTA e zona fundida; dissimilar: as duas ZTA e a zona fundida",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.3.6",
+      "pagina": 25
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "TTPS dos CP com requisito de tenacidade",
+      "valor": "Simular todos os TTPS de fabricação e montagem + 1 TTPS adicional prevendo reparo futuro",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.3.10",
+      "pagina": 25
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Condição de fornecimento — temperado e revenido",
+      "valor": "SMYS ≥ 390 MPa com requisito de tenacidade: qualificar com material na mesma condição de fornecimento (Cr-Mo: sempre)",
+      "min": 390,
+      "unidade": "MPa",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.3.13 a)",
+      "pagina": 25
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Condição de fornecimento — termomecânico (TMCP)",
+      "valor": "Não qualifica outras condições, salvo se o CE do material TMCP for ≥ ao do material coberto; com alívio de tensões, qualificar na mesma condição",
+      "norma": "PETROBRAS-N-0133",
+      "item": "4.3.13 b), c)",
+      "pagina": 26
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Dureza na qualificação",
+      "valor": "Quando exigida pela norma de projeto: Vickers (ASTM E384/E92), durômetro de bancada com carga de 5 kgf ou 10 kgf, perfil na seção transversal (Anexo B)",
+      "norma": "PETROBRAS-N-0133",
+      "item": "B.2.3.4.1; B.2.3.4.2",
+      "pagina": 134,
+      "nota": "A exigência de dureza 'quando requerida pela norma de projeto' é do item 4.3.7 (pág. 25)."
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Duplex — Charpy adicional",
+      "valor": "−46 °C ou a temperatura mínima de projeto (a menor); 3 CP no metal de solda e 3 na linha de fusão; > 27 J ou expansão lateral ≥ 0,38 mm; individual ≥ 70 % da média; não exigido abaixo de 6 mm; CP reduzido sem redução de temperatura (fatores 1,0 / 0,83 / 0,67)",
+      "min": 27,
+      "unidade": "J",
+      "norma": "PETROBRAS-N-0133",
+      "item": "5.7.3.17; Tabela 18",
+      "pagina": 81
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Duplex — ferrita e microestrutura",
+      "valor": "Ferrita 30 % a 70 % nos passes de raiz e acabamento (ASTM E562/E1245); precipitados ≤ 0,5 % da área a 400×",
+      "min": 30,
+      "max": 70,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-0133",
+      "item": "Tabela 18",
+      "pagina": 81
+    },
+    {
+      "grupo": "Requisitos Petrobras adicionais (N-0133)",
+      "parametro": "Superduplex/hiperduplex — corrosão por pite",
+      "valor": "ASTM G48 A, 24 h a 35 °C (como soldado): sem pite a 20× e perda de massa ≤ 4,0 g/m²",
+      "max": 4,
+      "unidade": "g/m²",
+      "norma": "PETROBRAS-N-0133",
+      "item": "Tabela 18",
+      "pagina": 81
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Quem aprova os documentos",
+      "valor": "Inspetor de soldagem certificado por OPC acreditado pelo INMETRO (ABNT NBR 14842), respeitando o nível, ou engenheiro/tecnólogo em soldagem certificado (FBTS N-007); inspetor nível 2 em contrato Petrobras: técnico ou engenheiro com CREA",
+      "norma": "PETROBRAS-N-2301",
+      "item": "4.5; NOTA 2",
+      "pagina": 3
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Momento de aprovação",
+      "valor": "Documentos da Seção 5 submetidos à fiscalização Petrobras antes de soldar",
+      "norma": "PETROBRAS-N-2301",
+      "item": "5.1",
+      "pagina": 3
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Plano de Soldagem — conteúdo",
+      "valor": "Folha de rosto, índice, desenho com juntas numeradas, LJS (Anexo A), EPS inclusive de reparo (Anexo B) e RQPS (Anexo C)",
+      "norma": "PETROBRAS-N-2301",
+      "item": "5.1.1",
+      "pagina": 4
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Plano de Testes de Produção — conteúdo",
+      "valor": "Lista de testes, comprimento de solda por procedimento, fase de soldagem de cada peça de teste, plano de END e de ensaios mecânicos/macro com desenho de retirada dos CP e direção de laminação",
+      "norma": "PETROBRAS-N-2301",
+      "item": "5.1.2",
+      "pagina": 4
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Documentos de execução e controle",
+      "valor": "IEIS (Anexo E), RSQ (F), CDS (G), RQS (D), CIRO (J) — disponíveis a soldadores, operadores, supervisores e inspetores; na fabricação IEIS e Plano de Soldagem podem ser um só documento",
+      "norma": "PETROBRAS-N-2301",
+      "item": "5.2",
+      "pagina": 4
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "EPS — conteúdo mínimo além do código",
+      "valor": "Normas, croqui da junta e da sequência de passes, especificação/classificação/marca do consumível, nº da EPS e do RQPS, controle de aporte, faixa de pré-aquecimento por espessura, assinatura e nº de certificação do inspetor N2 ou engenheiro/tecnólogo",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo B, B.2",
+      "pagina": 7
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Status da EPS",
+      "valor": "Preliminar (só para soldar o RQPS) ou emitida para produção (faixas revisadas com os valores do RQPS aprovado e as tolerâncias da norma)",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo B, B.1; NOTA",
+      "pagina": 7
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Anexos do RQPS",
+      "valor": "RRS, RRTT, relatórios de END e de todos os ensaios, certificados de consumíveis e metais de base; relatórios de ensaio assinados por profissional com atribuição CREA ou CRQ",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo C, C.1",
+      "pagina": 8
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Relatório de dobramento — dados obrigatórios",
+      "valor": "Tipo de ensaio, diâmetro do cutelo e distância entre roletes, dimensões dos CP, ângulo de dobramento e dimensões das descontinuidades",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo C, C.2.3",
+      "pagina": 9
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "Relatório de impacto — dados obrigatórios",
+      "valor": "Máquina e termômetro calibrados, projetor de perfil, temperatura e tempo de imersão, orientação e entalhe, energia/expansão lateral/% de fratura (individuais e médias)",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo C, C.2.4",
+      "pagina": 9
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "RQS — conteúdo",
+      "valor": "Um RQS por teste aprovado: nome, CPF, sinete, norma e edição, EPS, processos, variáveis essenciais usadas e limites qualificados, ensaios e resultados por CP, assinatura certificada",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo D",
+      "pagina": 11
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "IEIS — conteúdo",
+      "valor": "Por junta: EPS/RQPS, croqui e simbologia AWS A2.4, parâmetros por passe (processo, consumível, corrente, tensão, gás, técnica, posição), limpeza, goivagem, pré-aquecimento, interpasse, pós-aquecimento, TT, tempo de espera para END, extensão de END e pontos de retenção",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo E",
+      "pagina": 12
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "RSQ",
+      "valor": "Uma relação por norma de qualificação; cada qualificação do soldador transcrita separadamente, com variáveis essenciais e faixas qualificadas",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo F",
+      "pagina": 14
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "CDS — cálculo",
+      "valor": "% de defeitos = (filmes reprovados ÷ filmes tirados) × 100, ou (Σ comprimentos defeituosos UT ÷ comprimento inspecionado) × 100, com valores acumulados",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo G, G.2",
+      "pagina": 15
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "RRS (relatório de registro de soldagem)",
+      "valor": "Para peças de teste de procedimento, de soldador e testes de produção: nº de série e calibração de amperímetro, voltímetro e pirômetro; valores efetivamente usados por passe",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo H",
+      "pagina": 16
+    },
+    {
+      "grupo": "Documentação técnica de soldagem (N-2301)",
+      "parametro": "CIRO (índice de reparo da obra)",
+      "valor": "Índice aceitável acordado antes entre fabricante e Petrobras; cálculo por filmes reprovados ou comprimento UT, com intervalo em dias",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo J",
+      "pagina": 18
+    },
+    {
+      "grupo": "Inspetor de soldagem (NBR 14842)",
+      "parametro": "Atribuição na qualificação de procedimento e de soldador",
+      "valor": "Inspetores N1 e N2 definem tipo, quantidade e fases das peças de teste, acompanham a execução e analisam os END",
+      "norma": "NBR-14842",
+      "item": "4.1.3",
+      "pagina": 4
+    },
+    {
+      "grupo": "Inspetor de soldagem (NBR 14842)",
+      "parametro": "Registros feitos pelo inspetor",
+      "valor": "Desempenho dos soldadores, ensaios testemunhados na qualificação, relação de soldadores qualificados com abrangência, arquivo técnico",
+      "norma": "NBR-14842",
+      "item": "4.1.15",
+      "pagina": 6
+    },
+    {
+      "grupo": "Inspetor de soldagem (NBR 14842)",
+      "parametro": "Curso de formação",
+      "valor": "Mínimo de 162 h (nível 1) e 210 h (nível 2); certificado do curso com no máximo 6 anos",
+      "min": 162,
+      "unidade": "h",
+      "norma": "NBR-14842",
+      "item": "5.2.1",
+      "pagina": 7
+    },
+    {
+      "grupo": "Inspetor de soldagem (NBR 14842)",
+      "parametro": "Nível 2 — norma principal",
+      "valor": "Escolher ao menos uma norma principal (ex.: ASME B31.1/B31.3/B31.4/B31.8, API 1104, API 650, ASME VIII Div. 1/2, AWS D1.1) com as complementares (ASME IX, API 1104, ASTM)",
+      "norma": "NBR-14842",
+      "item": "5.2.2; Tabela 1",
+      "pagina": 7
+    },
+    {
+      "grupo": "Inspetor de soldagem (NBR 14842)",
+      "parametro": "Acuidade visual",
+      "valor": "Perto: ler J-1 de Jaeger a 40 cm; longe: ≥ 20/40 de Snellen (natural ou corrigida); reavaliar anualmente e enviar ao OPC em até 30 dias",
+      "norma": "NBR-14842",
+      "item": "5.3.1; 5.3.2; 5.3.4",
+      "pagina": 7
+    },
+    {
+      "grupo": "Inspetor de soldagem (NBR 14842)",
+      "parametro": "Aprovação no exame",
+      "valor": "Nota ≥ 7 em 10 em cada prova teórica e prática; reexame até 2 vezes em 12 meses só das partes reprovadas",
+      "min": 7,
+      "unidade": "nota",
+      "norma": "NBR-14842",
+      "item": "5.4.2; 5.5",
+      "pagina": 8
+    },
+    {
+      "grupo": "Inspetor de soldagem (NBR 14842)",
+      "parametro": "Validade da certificação",
+      "valor": "60 meses a partir da emissão, atendida a manutenção da certificação",
+      "max": 60,
+      "unidade": "meses",
+      "norma": "NBR-14842",
+      "item": "5.7",
+      "pagina": 8
+    },
+    {
+      "grupo": "Inspetor de soldagem (NBR 14842)",
+      "parametro": "Recertificação",
+      "valor": "Exame simplificado ao fim dos 60 meses (pedido recomendado com ≥ 180 dias de antecedência); aproveitamento ≥ 70 % em cada prova",
+      "min": 70,
+      "unidade": "%",
+      "norma": "NBR-14842",
+      "item": "5.9.1; 5.9.3.1; 5.9.3.2",
+      "pagina": 9
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "qs-asme-ix-qw253-smaw",
+      "titulo": "ASME IX QW-253 — variáveis da EPS para eletrodo revestido (SMAW)",
+      "norma": "ASME-IX-2007",
+      "item": "QW-253",
+      "pagina": 46,
+      "colunas": [
+        "Parágrafo",
+        "Variável",
+        "Classificação"
+      ],
+      "linhas": [
+        [
+          "QW-402.1",
+          "Mudança no projeto do chanfro",
+          "Não essencial"
+        ],
+        [
+          "QW-402.4",
+          "Eliminação do cobre-junta",
+          "Não essencial"
+        ],
+        [
+          "QW-402.10",
+          "Mudança na abertura de raiz",
+          "Não essencial"
+        ],
+        [
+          "QW-402.11",
+          "Inclusão/eliminação de retentores",
+          "Não essencial"
+        ],
+        [
+          "QW-403.5",
+          "Mudança de Group Number",
+          "Suplementar"
+        ],
+        [
+          "QW-403.6",
+          "Limites de T com impacto",
+          "Suplementar"
+        ],
+        [
+          "QW-403.8",
+          "Mudança de T qualificado",
+          "Essencial"
+        ],
+        [
+          "QW-403.9",
+          "Passe com t > 13 mm",
+          "Essencial"
+        ],
+        [
+          "QW-403.11",
+          "Mudança de P-No. qualificado",
+          "Essencial"
+        ],
+        [
+          "QW-403.13",
+          "Mudança de P-No. 5/9/10 (subgrupo)",
+          "Essencial"
+        ],
+        [
+          "QW-404.4",
+          "Mudança de F-Number",
+          "Essencial"
+        ],
+        [
+          "QW-404.5",
+          "Mudança de A-Number",
+          "Essencial"
+        ],
+        [
+          "QW-404.6",
+          "Mudança de diâmetro do eletrodo",
+          "Não essencial"
+        ],
+        [
+          "QW-404.7",
+          "Diâmetro > 6 mm",
+          "Suplementar"
+        ],
+        [
+          "QW-404.12",
+          "Mudança de classificação (SFA)",
+          "Suplementar"
+        ],
+        [
+          "QW-404.30",
+          "Mudança de t depositado",
+          "Essencial"
+        ],
+        [
+          "QW-404.33",
+          "Mudança de classificação AWS",
+          "Não essencial"
+        ],
+        [
+          "QW-405.1",
+          "Inclusão de posição",
+          "Não essencial"
+        ],
+        [
+          "QW-405.2",
+          "Mudança de posição",
+          "Suplementar"
+        ],
+        [
+          "QW-405.3",
+          "Progressão vertical ↑↓",
+          "Não essencial"
+        ],
+        [
+          "QW-406.1",
+          "Redução > 55 °C no pré-aquecimento",
+          "Essencial"
+        ],
+        [
+          "QW-406.2",
+          "Manutenção do pré-aquecimento",
+          "Não essencial"
+        ],
+        [
+          "QW-406.3",
+          "Aumento > 55 °C na interpasse",
+          "Suplementar"
+        ],
+        [
+          "QW-407.1",
+          "Mudança de condição de TTPS",
+          "Essencial"
+        ],
+        [
+          "QW-407.2",
+          "TTPS (faixa de temperatura e tempo)",
+          "Suplementar"
+        ],
+        [
+          "QW-407.4",
+          "Limites de T (TTPS acima da crítica)",
+          "Essencial"
+        ],
+        [
+          "QW-409.1",
+          "Aumento do aporte térmico",
+          "Suplementar"
+        ],
+        [
+          "QW-409.4",
+          "Mudança de corrente ou polaridade",
+          "Suplementar e não essencial"
+        ],
+        [
+          "QW-409.8",
+          "Faixa de corrente e tensão",
+          "Não essencial"
+        ],
+        [
+          "QW-410.1",
+          "Filete/trançado",
+          "Não essencial"
+        ],
+        [
+          "QW-410.5",
+          "Método de limpeza",
+          "Não essencial"
+        ],
+        [
+          "QW-410.6",
+          "Método de goivagem",
+          "Não essencial"
+        ],
+        [
+          "QW-410.9",
+          "Multipasse → passe único por lado",
+          "Suplementar e não essencial"
+        ],
+        [
+          "QW-410.25",
+          "Manual ou automático",
+          "Não essencial"
+        ],
+        [
+          "QW-410.26",
+          "Martelamento",
+          "Não essencial"
+        ],
+        [
+          "QW-410.64",
+          "Uso de processos térmicos",
+          "Essencial"
+        ]
+      ],
+      "nota": "Classificação lida da tabela (colunas Essential / Supplementary Essential / Nonessential) na página do PDF — o texto extraído perde as colunas. Variável suplementar só se aplica quando outra Seção exige Charpy.",
+      "consulta": false
+    },
+    {
+      "id": "qs-asme-ix-qw461-9-posicoes",
+      "titulo": "ASME IX QW-461.9 — posições qualificadas pelo teste de soldador",
+      "norma": "ASME-IX-2007",
+      "item": "QW-461.9",
+      "pagina": 176,
+      "colunas": [
+        "Teste",
+        "Chanfro em chapa e tubo Ø > 24 in (610 mm)",
+        "Chanfro em tubo Ø ≤ 24 in (610 mm)",
+        "Filete em chapa e tubo"
+      ],
+      "linhas": [
+        [
+          "Chapa chanfro 1G",
+          "F",
+          "F (Ø ≥ 73 mm)",
+          "F"
+        ],
+        [
+          "Chapa chanfro 2G",
+          "F, H",
+          "F, H (Ø ≥ 73 mm)",
+          "F, H"
+        ],
+        [
+          "Chapa chanfro 3G",
+          "F, V",
+          "F (Ø ≥ 73 mm)",
+          "F, H, V"
+        ],
+        [
+          "Chapa chanfro 4G",
+          "F, O",
+          "F (Ø ≥ 73 mm)",
+          "F, H, O"
+        ],
+        [
+          "Chapa chanfro 3G + 4G",
+          "F, V, O",
+          "F (Ø ≥ 73 mm)",
+          "Todas"
+        ],
+        [
+          "Chapa chanfro 2G + 3G + 4G",
+          "Todas",
+          "F, H (Ø ≥ 73 mm)",
+          "Todas"
+        ],
+        [
+          "Chapa filete 1F",
+          "—",
+          "—",
+          "F (Ø ≥ 73 mm)"
+        ],
+        [
+          "Chapa filete 2F",
+          "—",
+          "—",
+          "F, H (Ø ≥ 73 mm)"
+        ],
+        [
+          "Chapa filete 3F",
+          "—",
+          "—",
+          "F, H, V (Ø ≥ 73 mm)"
+        ],
+        [
+          "Chapa filete 4F",
+          "—",
+          "—",
+          "F, H, O (Ø ≥ 73 mm)"
+        ],
+        [
+          "Chapa filete 3F + 4F",
+          "—",
+          "—",
+          "Todas (Ø ≥ 73 mm)"
+        ],
+        [
+          "Tubo chanfro 1G",
+          "F",
+          "F",
+          "F"
+        ],
+        [
+          "Tubo chanfro 2G",
+          "F, H",
+          "F, H",
+          "F, H"
+        ],
+        [
+          "Tubo chanfro 5G",
+          "F, V, O",
+          "F, V, O",
+          "Todas"
+        ],
+        [
+          "Tubo chanfro 6G",
+          "Todas",
+          "Todas",
+          "Todas"
+        ],
+        [
+          "Tubo chanfro 2G + 5G",
+          "Todas",
+          "Todas",
+          "Todas"
+        ],
+        [
+          "Tubo filete 1F",
+          "—",
+          "—",
+          "F"
+        ],
+        [
+          "Tubo filete 2F / 2FR",
+          "—",
+          "—",
+          "F, H"
+        ],
+        [
+          "Tubo filete 4F",
+          "—",
+          "—",
+          "F, H, O"
+        ],
+        [
+          "Tubo filete 5F",
+          "—",
+          "—",
+          "Todas"
+        ],
+        [
+          "Posição especial (SP)",
+          "SP, F",
+          "SP, F",
+          "SP, F"
+        ]
+      ],
+      "nota": "F = plana, H = horizontal, V = vertical, O = sobrecabeça. Limites de diâmetro do tubo em QW-452.3/452.4/452.6.",
+      "consulta": false,
+      "figuras": [
+        "esquemas/posicoes-soldagem-1g-6g-1f-4f.svg"
+      ]
+    },
+    {
+      "id": "qs-api1104-tab2-cp-procedimento",
+      "titulo": "API 1104 Tabela 2 — número de corpos de prova na qualificação de procedimento (solda de topo)",
+      "norma": "API-1104",
+      "item": "Tabela 2",
+      "pagina": 20,
+      "colunas": [
+        "Parede / Ø externo",
+        "Tração",
+        "Nick-break",
+        "Dobramento de raiz",
+        "Dobramento de face",
+        "Dobramento lateral",
+        "Total"
+      ],
+      "linhas": [
+        [
+          "≤ 12,7 mm / < 60,3 mm",
+          "0 (nota b)",
+          2,
+          2,
+          0,
+          0,
+          "4 (nota a)"
+        ],
+        [
+          "≤ 12,7 mm / 60,3 a 114,3 mm",
+          "0 (nota b)",
+          2,
+          2,
+          0,
+          0,
+          4
+        ],
+        [
+          "≤ 12,7 mm / > 114,3 a 323,9 mm",
+          2,
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          "≤ 12,7 mm / > 323,9 mm",
+          4,
+          4,
+          4,
+          4,
+          0,
+          16
+        ],
+        [
+          "> 12,7 mm / ≤ 114,3 mm",
+          "0 (nota b)",
+          2,
+          0,
+          0,
+          2,
+          4
+        ],
+        [
+          "> 12,7 mm / > 114,3 a 323,9 mm",
+          2,
+          2,
+          0,
+          0,
+          4,
+          8
+        ],
+        [
+          "> 12,7 mm / > 323,9 mm",
+          4,
+          4,
+          0,
+          0,
+          8,
+          16
+        ]
+      ],
+      "nota": "a) 1 nick-break e 1 dobramento de raiz de cada uma de duas soldas de teste (Ø ≤ 33,4 mm: um CP de tração de seção total). b) Para SMYS > 290 MPa, ao menos 1 ensaio de tração.",
+      "consulta": false
+    }
+  ],
+  "notas": [
+    {
+      "tipo": "info",
+      "texto": "Siglas: EPS = especificação de procedimento de soldagem (WPS); RQP/RQPS = registro de qualificação do procedimento (PQR); RQS = registro de qualificação de soldador/operador (WPQ). A ficha trata da QUALIFICAÇÃO; aceitação de soldas de produção está em end-inspecao-solda, pré-aquecimento/filete/tolerâncias estruturais em solda-estrutural e TTPS em tratamento-termico-solda."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Validade do soldador: ASME IX (QW-322) e AWS D1.1 (6.2.3) usam a mesma regra de continuidade (> 6 meses sem soldar no processo = perde). Mas a forma de manter difere: no ASME basta soldar com o processo sob controle do fabricante dentro dos 6 meses; na D1.1 a qualificação é 'indefinida' com a mesma condição. A API 1104 e a N-0133 têm regras próprias (ver grupo do soldador)."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Dobramento: o ASME IX (QW-163) só limita a descontinuidade aberta a 3 mm; a AWS D1.1 (6.10.3.3) acrescenta soma ≤ 10 mm das descontinuidades entre 1 e 3 mm e trinca de canto ≤ 6 mm. Use o critério da norma de projeto."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "API 1104 (dutos) não usa P/F-Number do ASME IX: agrupa o material de base pelo limite de escoamento (≤ 290 MPa / 290–448 MPa / ≥ 448 MPa grau a grau) e o consumível pela Tabela 1; usa nick-break no lugar da macrografia e qualifica o soldador por grupo de diâmetro e de espessura. Edição no acervo: 20ª (2005); a ficha não traz validade temporal do soldador porque essa edição não a define (vale a do contrato/companhia)."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Faixa de espessura qualificada difere entre famílias de normas: ASME IX/AWS D1.1 trabalham com 'até 2T' (ou ilimitado a partir de 38 mm/25 mm), enquanto DNV-OS-C401 e Lloyd's (base EN 288/ISO 15614) dão 0,5 t a 2 t para 12–100 mm e só 0,8–1,1 t (DNV) ou 0,5–1,1 t (LR) para passe único. Uma EPS ASME não é automaticamente aceita por sociedade classificadora."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Prazo de inatividade do soldador: 6 meses no ASME IX e na AWS D1.1, mas 3 meses na ASTM A488 (fundidos). Petrobras (N-0133) acrescenta o controle estatístico de desempenho (CDS) — o soldador pode ser desqualificado por índice de reparo mesmo com a qualificação válida."
+    }
+  ]
+}

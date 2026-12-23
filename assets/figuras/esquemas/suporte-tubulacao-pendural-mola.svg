@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Pendural com tirante, mola de carga variável e mola de carga constante">
+<title>Pendural com tirante e suportes de mola (esquema ilustrativo)</title>
+<style>
+  .g{fill:none;stroke:#666;stroke-width:2.2}
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .sl{fill:#8c8c8c;fill-opacity:.18;stroke:#666;stroke-width:1.6}
+  .bl{fill:#5d8fc9;fill-opacity:.25;stroke:#4a77a8;stroke-width:1.6}
+  .r{fill:#c0392b;fill-opacity:.25;stroke:#b03a2e;stroke-width:2}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .sp{fill:none;stroke:#4a77a8;stroke-width:2.4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+<pattern id="hach" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#666" stroke-width="1"/></pattern></defs>
+
+<text class="t" x="20" y="28">Pendural com tirante e suportes de mola</text>
+
+<!-- (a) pendural rígido -->
+<text class="b" x="20" y="62">(a) Pendural rígido (tirante)</text>
+<rect class="s" x="60" y="80" width="220" height="16"/>
+<rect x="60" y="80" width="220" height="16" fill="url(#hach)" stroke="none"/>
+<text class="n" x="290" y="93">viga / estrutura</text>
+<rect class="sl" x="160" y="96" width="20" height="14"/>
+<line class="g" x1="170" y1="110" x2="170" y2="215"/>
+<rect class="s" x="158" y="215" width="24" height="44"/>
+<line class="g" x1="170" y1="259" x2="170" y2="350"/>
+<g id="cota-tirante" class="cota"><line class="e" x1="166" y1="300" x2="110" y2="300"/><line class="e" x1="174" y1="300" x2="230" y2="300"/><line class="d" x1="120" y1="300" x2="166" y2="300" marker-end="url(#a)"/><line class="d" x1="220" y1="300" x2="174" y2="300" marker-end="url(#a)"/><text x="30" y="296">Ø do tirante</text><text class="n" x="30" y="314">(raiz da rosca)</text></g>
+<g id="cota-esticador" class="cota"><line class="e" x1="182" y1="237" x2="240" y2="237"/><text x="246" y="242">esticador / porcas de ajuste</text></g>
+<circle class="g" cx="170" cy="395" r="42"/>
+<path class="g" d="M128,395 A42,42 0 0 0 212,395"/>
+<line class="g" x1="128" y1="372" x2="128" y2="395"/>
+<line class="g" x1="212" y1="372" x2="212" y2="395"/>
+<line class="g" x1="128" y1="372" x2="170" y2="350"/>
+<line class="g" x1="212" y1="372" x2="170" y2="350"/>
+<text class="n" x="222" y="420">braçadeira (clamp)</text>
+<line class="c" x1="110" y1="395" x2="230" y2="395"/>
+<text class="n" x="60" y="470">peso do tubo + fluido + isolamento</text>
+
+<!-- (b) mola de carga variável -->
+<text class="b" x="360" y="62">(b) Mola de carga variável</text>
+<rect class="s" x="400" y="80" width="200" height="16"/>
+<rect x="400" y="80" width="200" height="16" fill="url(#hach)" stroke="none"/>
+<line class="g" x1="500" y1="96" x2="500" y2="120"/>
+<rect class="sl" x="455" y="120" width="90" height="150"/>
+<g id="cota-mola" class="cota"><path class="sp" d="M470,140 L530,152 L470,164 L530,176 L470,188 L530,200 L470,212 L530,224 L470,236 L530,248"/><text x="560" y="190">mola</text></g>
+<rect class="s" x="462" y="250" width="76" height="10"/>
+<g id="cota-indicador" class="cota"><line class="d" x1="545" y1="150" x2="545" y2="250"/><line class="e" x1="545" y1="170" x2="556" y2="170"/><line class="e" x1="545" y1="230" x2="556" y2="230"/><text class="n" x="560" y="174">F (fria)</text><text class="n" x="560" y="234">Q (quente)</text><text x="560" y="275">indicador de posição</text></g>
+<line class="g" x1="500" y1="270" x2="500" y2="360"/>
+<circle class="g" cx="500" cy="400" r="38"/>
+<line class="c" x1="440" y1="400" x2="560" y2="400"/>
+<g id="cota-curso" class="cota"><line class="d" x1="430" y1="360" x2="430" y2="430" marker-start="url(#a)" marker-end="url(#a)"/><text class="en" x="422" y="390">curso</text><text class="n en" x="422" y="408">(movimento</text><text class="n en" x="422" y="424">térmico)</text></g>
+<text class="n" x="380" y="470">carga varia com o curso:</text>
+<text class="n" x="380" y="488">variação ≤ limite da norma</text>
+
+<!-- (c) mola de carga constante -->
+<text class="b" x="680" y="62">(c) Mola de carga constante</text>
+<rect class="s" x="700" y="80" width="220" height="16"/>
+<rect x="700" y="80" width="220" height="16" fill="url(#hach)" stroke="none"/>
+<line class="g" x1="760" y1="96" x2="760" y2="130"/>
+<rect class="sl" x="710" y="130" width="200" height="90"/>
+<path class="sp" d="M725,160 L745,150 L765,170 L785,150 L805,170 L825,150 L845,170 L860,160"/>
+<circle class="s" cx="880" cy="175" r="12"/>
+<line class="g" x1="880" y1="175" x2="830" y2="215"/>
+<text class="n" x="720" y="240">mecanismo com braço: força quase</text>
+<text class="n" x="720" y="256">constante em todo o curso</text>
+<line class="g" x1="830" y1="215" x2="830" y2="340"/>
+<circle class="g" cx="830" cy="380" r="38"/>
+<line class="c" x1="770" y1="380" x2="890" y2="380"/>
+<text class="n" x="700" y="450">travas (limitadores) ficam até o</text>
+<text class="n" x="700" y="466">fim do teste de pressão e lavagem</text>
+
+<text class="n" x="20" y="585">Esquema ilustrativo (não é desenho da norma) — sem escala. Só rótulos; os valores estão na ficha.</text>
+</svg>

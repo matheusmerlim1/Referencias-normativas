@@ -241,8 +241,11 @@ sinônimos (conteudo/sinonimos.json, 1 grupo por linha), build, --publico, olha 
      só sumário) continua cadastrada. teste-pressao ganhou +77 req. da PCC-2 (Art. 5.1, Ap. II–IV: energia armazenada, TNT,
      distância segura, Tabela III-1) → 335 req. Erros da edição 2011 anotados nas notas (alívio pneumático "greater", "1:1",
      peso do solo 2 000 kN/m³, numeração da Tabela 1).
-   - Fila (sugestão): temas novos — soldagem de tubulação/qualificação (WPS/PQR/soldador),
-     suportes de tubulação, juntas/gaxetas, parafusos de flange (torque/aperto), içamento já tem ficha.
+   - Lote T8 FEITO (23/dez): qualificacao-soldagem (248 req.; ASME IX 2007, AWS D1.1, API 1104, N-0133/2301/1859, NBR 14842,
+     LR-MQPS, NORSOK M-101/601, DNV-OS-C401, API RP 582 — a RP 582 ESTÁ no acervo; fora: ISO 9606-1/15614-1/15609, EN 287/288,
+     AWS B2.1/QC1, N-2941), suporte-tubulacao (251 req.; N-0057 Anexo B vãos (4 tabelas), B31.1 Tab. 121.5, N-1758, B31.3, N-0115,
+     ASTM F708; fora: MSS SP-58/69/89/127, EN 13480-3); +2 SVG (posições 1G–6G/1F–4F, pendural/molas); 247 grupos de sinônimos.
+   - Fila (sugestão): juntas/gaxetas, parafusos de flange (torque/aperto); levar a API RP 582 para tratamento-termico-solda.
    - `referencias/` só sai depois que tudo for extraído e aproveitado ao máximo (decisão do usuário 15/dez).
    - NBR 8404/5427 ganharam páginas inteiras (conteudo/completar/nbr8404_5427.json).
 Opcional depois:

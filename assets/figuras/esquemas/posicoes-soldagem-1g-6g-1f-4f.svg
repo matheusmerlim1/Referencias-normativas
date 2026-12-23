@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="Posições de teste de soldagem 1G a 6G em chapa e tubo e 1F a 4F em filete">
+<title>Posições de teste de soldagem — chanfro em chapa (1G–4G), chanfro em tubo (1G, 2G, 5G, 6G) e filete (1F–4F) (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .w{fill:#c0392b;fill-opacity:.45;stroke:#b03a2e;stroke-width:1.5}
+  .tq{fill:none;stroke:#2c5f8a;stroke-width:3}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9;stroke-dasharray:5 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .b{font-weight:bold;font-size:16px}
+  .n{font-size:12px}
+  .m{text-anchor:middle}
+  .cota text{font-weight:bold}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker>
+  <marker id="tc" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#2c5f8a"/></marker>
+</defs>
+
+<text class="t" x="20" y="28">Posições de teste de soldagem (azul = tocha/eletrodo; vermelho = solda)</text>
+
+<!-- Linha 1: chanfro em chapa -->
+<text class="b" x="20" y="62">Chanfro em chapa</text>
+<!-- 1G -->
+<rect class="s" x="40" y="120" width="80" height="22"/><rect class="s" x="128" y="120" width="80" height="22"/>
+<polygon class="w" points="114,120 134,120 128,142 120,142"/>
+<line class="tq" x1="124" y1="78" x2="124" y2="114" marker-end="url(#tc)"/>
+<text class="b m" x="124" y="170">1G</text><text class="n m" x="124" y="186">plana</text>
+<!-- 2G -->
+<rect class="s" x="300" y="78" width="22" height="50"/><rect class="s" x="300" y="134" width="22" height="50"/>
+<polygon class="w" points="300,124 300,138 322,134 322,128"/>
+<line class="tq" x1="250" y1="131" x2="294" y2="131" marker-end="url(#tc)"/>
+<text class="b m" x="300" y="210">2G</text><text class="n m" x="300" y="226">horizontal (eixo da solda horizontal)</text>
+<!-- 3G -->
+<rect class="s" x="500" y="78" width="36" height="106"/><rect class="s" x="544" y="78" width="36" height="106"/>
+<rect class="w" x="536" y="78" width="8" height="106"/>
+<line class="tq" x1="540" y1="200" x2="540" y2="168" marker-end="url(#tc)"/>
+<path class="d" d="M600,170 L600,90" marker-end="url(#a)"/>
+<text class="n" x="606" y="132">progressão</text>
+<text class="b m" x="540" y="226">3G</text><text class="n m" x="540" y="242">vertical (↑ ou ↓)</text>
+<!-- 4G -->
+<rect class="s" x="700" y="100" width="80" height="22"/><rect class="s" x="788" y="100" width="80" height="22"/>
+<polygon class="w" points="780,100 788,100 794,122 774,122"/>
+<line class="tq" x1="784" y1="166" x2="784" y2="128" marker-end="url(#tc)"/>
+<text class="b m" x="784" y="190">4G</text><text class="n m" x="784" y="206">sobrecabeça</text>
+<!-- SP ±15 -->
+<g id="cota-desvio-sp" class="cota">
+  <line class="e" x1="960" y1="150" x2="1120" y2="150"/>
+  <line class="d" x1="960" y1="150" x2="1115" y2="108"/>
+  <path class="d" d="M1080,150 A120,120 0 0,0 1076,118" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="1000" y="96">desvio do plano</text><text x="1088" y="140">±15°</text>
+</g>
+<text class="n m" x="1040" y="186">posição especial / tolerância</text>
+<text class="n m" x="1040" y="202">da inclinação e rotação</text>
+
+<!-- Linha 2: chanfro em tubo -->
+<text class="b" x="20" y="282">Chanfro em tubo</text>
+<!-- 1G tubo -->
+<rect class="s" x="40" y="320" width="170" height="50" rx="6"/>
+<rect class="w" x="121" y="320" width="8" height="50"/>
+<line class="tq" x1="125" y1="290" x2="125" y2="316" marker-end="url(#tc)"/>
+<path class="d" d="M60,384 A70,18 0 0,0 190,384" marker-end="url(#a)"/>
+<text class="b m" x="125" y="420">1G</text><text class="n m" x="125" y="436">eixo horizontal, tubo GIRA</text>
+<!-- 2G tubo -->
+<rect class="s" x="285" y="300" width="50" height="110" rx="6"/>
+<rect class="w" x="285" y="351" width="50" height="8"/>
+<line class="tq" x1="245" y1="355" x2="281" y2="355" marker-end="url(#tc)"/>
+<text class="b m" x="310" y="436">2G</text><text class="n m" x="310" y="452">eixo vertical, fixo</text>
+<!-- 5G tubo -->
+<rect class="s" x="440" y="320" width="170" height="50" rx="6"/>
+<rect class="w" x="521" y="320" width="8" height="50"/>
+<path class="tq" d="M560,300 A55,55 0 0,1 560,392" marker-end="url(#tc)"/>
+<g id="cota-diametro-tubo" class="cota">
+  <line class="d" x1="430" y1="320" x2="430" y2="370" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="372" y="312">Ø externo</text>
+</g>
+<text class="b m" x="525" y="420">5G</text><text class="n m" x="525" y="436">eixo horizontal, FIXO (não gira)</text>
+<!-- 6G tubo -->
+<g transform="rotate(-45 790 350)">
+  <rect class="s" x="705" y="325" width="170" height="50" rx="6"/>
+  <rect class="w" x="786" y="325" width="8" height="50"/>
+</g>
+<g id="cota-inclinacao-6g" class="cota">
+  <line class="e" x1="700" y1="430" x2="880" y2="430"/>
+  <line class="e" x1="710" y1="430" x2="860" y2="280"/>
+  <path class="d" d="M810,430 A100,100 0 0,0 780.7,359.3" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="818" y="402">45°</text>
+</g>
+<text class="b m" x="790" y="460">6G</text><text class="n m" x="790" y="476">eixo a 45°, fixo</text>
+<!-- 2G+5G -->
+<text class="n" x="960" y="330">2G + 5G num só tubo</text>
+<text class="n" x="960" y="348"> ou 6G</text>
+<text class="n" x="960" y="366">qualificam todas as posições</text>
+
+<!-- Linha 3: filete -->
+<text class="b" x="20" y="512">Filete</text>
+<!-- 1F -->
+<g><line class="s" x1="100" y1="560" x2="140" y2="520"/><line class="s" x1="140" y1="520" x2="180" y2="560"/>
+<polygon class="w" points="132,528 148,528 140,520"/>
+<line class="tq" x1="140" y1="490" x2="140" y2="516" marker-end="url(#tc)"/>
+<text class="b" x="190" y="545">1F</text><text class="n" x="190" y="561">plana (garganta vertical)</text></g>
+<!-- 2F -->
+<g><rect class="s" x="400" y="560" width="90" height="10"/><rect class="s" x="430" y="500" width="10" height="60"/>
+<polygon class="w" points="440,560 452,560 440,548"/>
+<line class="tq" x1="480" y1="528" x2="450" y2="552" marker-end="url(#tc)"/>
+<text class="b" x="500" y="545">2F</text><text class="n" x="500" y="561">horizontal</text></g>
+<!-- 3F -->
+<g><rect class="s" x="660" y="496" width="10" height="80"/><rect class="s" x="670" y="531" width="60" height="10"/>
+<polygon class="w" points="670,531 682,531 670,519"/>
+<line class="tq" x1="700" y1="590" x2="700" y2="552" marker-end="url(#tc)"/>
+<text class="b" x="740" y="545">3F</text><text class="n" x="740" y="561">vertical</text></g>
+<!-- 4F -->
+<g><rect class="s" x="900" y="496" width="90" height="10"/><rect class="s" x="930" y="506" width="10" height="60"/>
+<polygon class="w" points="940,506 952,506 940,518"/>
+<line class="tq" x1="980" y1="560" x2="950" y2="520" marker-end="url(#tc)"/>
+<text class="b" x="1000" y="545">4F</text><text class="n" x="1000" y="561">sobrecabeça</text></g>
+
+<text class="n" x="20" y="592">Esquema ilustrativo (não é desenho da norma) — sem escala. Posições qualificadas pelo teste: ver tabela QW-461.9 da ficha.</text>
+</svg>

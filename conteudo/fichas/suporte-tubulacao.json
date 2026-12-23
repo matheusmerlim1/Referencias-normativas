@@ -1,0 +1,7160 @@
+{
+  "id": "suporte-tubulacao",
+  "titulo": "Suportes de tubulação (apoios, guias, batentes, ancoragens, pendurais e molas)",
+  "categoria": "Tubulação e flanges",
+  "resumo": "Como apoiar, guiar e ancorar tubulação industrial: tipos de suporte e restrição, vão máximo entre suportes e flecha, patins e berços sob tubo isolado, atrito e PTFE, pendurais e molas, distância a flanges e bocais, pontes de tubulação e cargas de projeto — Petrobras N-1758/N-0057, ASME B31.1/B31.3/B31.4/B31.8, ASTM F708 e outras.",
+  "palavras_chave": [
+    "suporte de tubulação",
+    "suportes de tubulação",
+    "suportação",
+    "pipe support",
+    "pipe supports",
+    "apoio simples",
+    "resting support",
+    "guia",
+    "guide",
+    "batente",
+    "stop",
+    "line stop",
+    "ancoragem",
+    "âncora",
+    "anchor",
+    "pendural",
+    "hanger",
+    "tirante",
+    "rod hanger",
+    "mola",
+    "spring hanger",
+    "mola de carga variável",
+    "variable spring",
+    "mola de carga constante",
+    "constant spring",
+    "constant load hanger",
+    "sapata",
+    "patim",
+    "shoe",
+    "pipe shoe",
+    "berço",
+    "sela",
+    "saddle",
+    "cradle",
+    "u-bolt",
+    "grampo u",
+    "braçadeira",
+    "clamp",
+    "pipe clamp",
+    "trunnion",
+    "dummy leg",
+    "munhão",
+    "vão entre suportes",
+    "vão máximo",
+    "support spacing",
+    "span",
+    "flecha",
+    "deflection",
+    "sag",
+    "PTFE",
+    "teflon",
+    "baixo atrito",
+    "low friction",
+    "coeficiente de atrito",
+    "chapa de desgaste",
+    "wear pad",
+    "chapa de reforço",
+    "pipe rack",
+    "ponte de tubulação",
+    "tubovia",
+    "dormente",
+    "sleeper",
+    "hold down",
+    "trava vertical",
+    "N-1758",
+    "N-57",
+    "N-0057",
+    "B31.1 121",
+    "Tabela 121.5",
+    "MSS SP-58",
+    "MSS SP-69",
+    "F708",
+    "vergalhão",
+    "contrapeso",
+    "snubber",
+    "amortecedor",
+    "restraint",
+    "restrição"
+  ],
+  "relacionadas": [
+    "tubulacao-processo",
+    "isolamento-termico",
+    "valvulas",
+    "flange-asme-b16-5",
+    "perfis-laminados"
+  ],
+  "notas": [
+    {
+      "tipo": "info",
+      "texto": "MSS SP-58 (materiais/projeto de suportes), MSS SP-69 (seleção e aplicação) e MSS SP-89 (fabricação e instalação) — referências usuais para pendurais e molas — NÃO estão no acervo. Também não estão: MSS SP-127 (restrições sísmicas), EN 13480-3 (seção de suportes), PIP STS/PNSM. Os valores de molas e tirantes desta ficha vêm de ASME B31.1/B31.3 e ASTM F708."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Os vãos divergem bastante entre as normas porque as premissas são diferentes: N-0057 limita a flecha a 6 mm dentro da unidade (25 mm fora) e usa Sh/2 com tubo cheio d'água e corrosão descontada; o B31.1 (Tab. 121.5) usa flecha de 2,5 mm e tensão de flexão baixa (15,86 MPa) e separa água de vapor/gás; a ASTM F708 é para bordo de navio (vibração) e dá vãos bem menores. Ex.: NPS 6 — N-0057 B.1 (Sch 40, ambiente) 7,5 m; B31.1 5,2 m (água) / 6,4 m (vapor); F708 3,65 m. Use a norma do contrato e, com cargas concentradas, calcule."
+    }
+  ],
+  "figuras": [
+    {
+      "arquivo": "esquemas/tubulacao-suportes-vaos.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — vão entre suportes e flecha no meio do vão; patim sob tubo isolado (altura e comprimento); apoio simples em vergalhão, chapa de PTFE e guias laterais.",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.7; Anexo B",
+      "pagina": 49,
+      "grupo": [
+        "Vão entre suportes e flecha",
+        "Patins, berços, chapas de reforço e tubo isolado",
+        "Atrito, baixo atrito (PTFE) e guias"
+      ]
+    },
+    {
+      "arquivo": "esquemas/suporte-tubulacao-pendural-mola.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — pendural rígido com tirante, esticador e braçadeira; mola de carga variável com indicador de posição fria/quente e curso; mola de carga constante.",
+      "norma": "ASME-B31.1",
+      "item": "121.4; 121.7",
+      "pagina": 69,
+      "grupo": [
+        "Pendurais, tirantes e braçadeiras",
+        "Molas (carga variável e constante) e contrapesos"
+      ]
+    },
+    {
+      "arquivo": "esquemas/tubulacao-ponte-tubovia.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — ponte de tubulação: espaços de instrumentação e elétrica, reserva, espaçamento entre tubos, gabaritos livres e altura mínima do tubo.",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.3–6.11",
+      "pagina": 29,
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    }
+  ],
+  "requisitos": [
+    {
+      "parametro": "Suporte (definição)",
+      "valor": "Elemento estrutural que transmite os esforços da tubulação ao solo ou a uma estrutura, edifício, vaso ou a outro tubo",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.5",
+      "pagina": 7,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Suporte direto",
+      "valor": "Transmite os esforços diretamente ao solo (metálico ou de concreto); todo topo de suporte direto leva vergalhão de Ø 3/4\" para apoio simples (cortado onde outro apoio for indicado)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.5.3",
+      "pagina": 7,
+      "nota": "Suporte em concreto: ver N-1644.",
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Suporte indireto",
+      "valor": "Em geral metálico; transmite os esforços ao solo através de outra estrutura",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.5.4",
+      "pagina": 7,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Suporte ajustável (regulável)",
+      "valor": "Permite regulagem para compensar folgas por dilatação — ex.: suportes em curvas junto a bocais de bombas e turbinas",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.5.1",
+      "pagina": 7,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Suporte de baixo atrito",
+      "valor": "Usado quando é preciso reduzir a força de atrito e permitir dilatação/movimento — ex.: suporte com rolete ou PTFE (Teflon®)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.5.2",
+      "pagina": 7,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Apoio simples",
+      "valor": "Vergalhão de Ø 3/4\" colocado entre o tubo e o suporte",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.1",
+      "pagina": 6,
+      "min": 19.05,
+      "max": 19.05,
+      "unidade": "mm",
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#vergalhao",
+      "nota": "3/4 pol = 19,05 mm (conversão nossa).",
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Berço",
+      "valor": "Chapa ou estrutura de chapa com o formato do tubo, solidária ao tubo na região do suporte, para distribuir os esforços na parede",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.2",
+      "pagina": 6,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Patim (sapata)",
+      "valor": "Perfil metálico soldado ao tubo na região do suporte para afastar o tubo do suporte (normalmente em tubo com isolamento térmico)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.3",
+      "pagina": 6,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Restrição",
+      "valor": "Elemento que impede o movimento do tubo sobre o suporte em determinadas direções",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.4",
+      "pagina": 7,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Âncora / ancoragem",
+      "valor": "Restrição que impede o movimento da tubulação em todas as direções",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.4.1",
+      "pagina": 7,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Batente (stop)",
+      "valor": "Restrição que permite o movimento em apenas uma das direções longitudinais",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.4.2",
+      "pagina": 7,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Guia",
+      "valor": "Restrição que permite apenas o movimento longitudinal ou transversal, ou uma composição determinada dos movimentos",
+      "norma": "PETROBRAS-N-1758",
+      "item": "3.4.3",
+      "pagina": 7,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#guia",
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Codificação do suporte padronizado",
+      "valor": "ZZ – XY – L – M – N: ZZ = classe (N-59/N-75); X = nº do tipo; Y = letra opcional (variante); L, M, N = dimensões",
+      "norma": "PETROBRAS-N-1758",
+      "item": "4.1",
+      "pagina": 8,
+      "nota": "Ex.: A = ancoragem, BE = berço, BR = braçadeira, G = guia, GT = guia/batente, P = patim, PU = grampo U, SD/SE/SI = suportes diretos/especiais/indiretos, SP = pendural, SC = base de concreto (índice das Figs. B.1–B.34).",
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Ancoragem tipo A-1 — faixas de diâmetro",
+      "valor": "A-1 até 4\"; A-1A 6\" a 14\"; A-1B 16\" a 24\"; A-1C 26\" a 48\"",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.1.1–B.1.4",
+      "pagina": 2,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Ancoragem tipo A-2 — faixas",
+      "valor": "A-2, A-2A e A-2B; A-2C de 24\" a 48\"",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.2.1–B.2.2",
+      "pagina": 2,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Berço tipo BE-1 — faixas",
+      "valor": "BE-1 16\" a 24\"; BE-1A 26\" a 48\"; BE-1B 20\" a 24\" (para placa de deslizamento em PTFE)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.3.1–B.3.3",
+      "pagina": 2,
+      "nota": "Uso do BE-1B com PTFE: nota 2 da Fig. B.3.3 (pág. 22).",
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Braçadeira tipos BR-1 / BR-2 / BR-3",
+      "valor": "BR-1: 1/2\" a 24\"; BR-2: 1/2\" a 1 1/2\"; BR-3: 1\" a 8\"; BR-3A: 10\" a 16\"",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.4–B.6",
+      "pagina": 3,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Guia tipo G-1 — faixas",
+      "valor": "G-1 até 4\"; G-1A 6\" a 14\"; G-1B 16\" a 24\"; G-1C 26\" a 48\"; G-2: 1\" a 48\"",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.7–B.8",
+      "pagina": 3,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Guia/batente tipo GT-1 — faixas",
+      "valor": "GT-1 1\" a 2\"; GT-1A 2 1/2\" a 10\"; GT-1B 12\" a 14\"; GT-1C 16\" a 24\"; GT-1D 26\" a 48\"; GT-2 até 12\"; GT-2A 14\" a 24\"",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.9–B.10",
+      "pagina": 3,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Patim tipo P-1 — faixas",
+      "valor": "P-1 até 8\"; P-1A 10\" a 12\"; P-1B 14\" a 24\"; P-1C 26\" a 48\"; P-1D até 8\" (com braçadeira); P-1E 16\" a 24\"",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.11.1–B.11.6",
+      "pagina": 3,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Grampo U tipo PU-1",
+      "valor": "1/2\" a 14\"; acompanham 4 porcas por suporte; rosca ASME B1.1 UNC classe 2A",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Fig. B.12",
+      "pagina": 45,
+      "nota": "Lido da figura (notas e tabela do desenho).",
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Pendural tipo SP-1",
+      "valor": "SP-1-L-M, SP-1-A-M, SP-1-B-L e SP-1-C-F (suspensão por tirante)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Fig. B.33",
+      "pagina": 96,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Base de concreto tipo SC-1",
+      "valor": "Base de concreto com inserto metálico",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Fig. B.34",
+      "pagina": 97,
+      "grupo": "Tipos de suporte, apoio e restrição"
+    },
+    {
+      "parametro": "Função da suportação",
+      "valor": "Toda tubulação deve ser suportada, apoiada, guiada e ancorada para evitar tensões excessivas no tubo e nos equipamentos ligados e para limitar deslocamentos",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.2",
+      "pagina": 48,
+      "nota": "Mesmo texto em N-1758, Seção 4 (pág. 8).",
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Terminologia e detalhes construtivos dos suportes",
+      "valor": "Conforme PETROBRAS N-1758 (inclusive a identificação/codificação)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.1; 12.4",
+      "pagina": 48,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Equipamento suportado pela tubulação",
+      "valor": "Não admitido como regra: todo equipamento ligado à rede deve ter suportação própria",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.3",
+      "pagina": 48,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Fixação do tubo no suporte",
+      "valor": "Tubo livre para se mover sobre os suportes; evitar grampos, braçadeiras e outras fixações, exceto onde o projeto prevê restrição (ancoragem, guia, batente)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.5",
+      "pagina": 48,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Pontos obrigatórios de ancoragem",
+      "valor": "a) limites de unidade e de propriedade; b) entre duas juntas de expansão; c) entre duas curvas de expansão (loops) em traçado geral retilíneo",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.6",
+      "pagina": 48,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Escopo de N-1758",
+      "valor": "Refinarias e unidades de processamento sob ASME B31.3; não se aplica a tubulação em serviço de baixa temperatura",
+      "norma": "PETROBRAS-N-1758",
+      "item": "1.3; 1.4",
+      "pagina": 6,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Verificação dos esforços no suporte padronizado",
+      "valor": "Confirmar os esforços máximos no detalhamento, em função das cargas atuantes",
+      "norma": "PETROBRAS-N-1758",
+      "item": "4.8",
+      "pagina": 9,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Carga para dimensionar suporte rígido",
+      "valor": "Todas as cargas concomitantes, incluindo o peso do fluido transportado ou do fluido de teste, o que for maior",
+      "norma": "ASME-B31.1",
+      "item": "120.2.1 (A)",
+      "pagina": 67,
+      "nota": "Exceção (B): linhas grandes de gás/ar, vapor de exaustão e descarga de válvula de alívio, quando for muito remota a chance de encher de líquido.",
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Peso de líquido em linha de gás/vapor (B31.3)",
+      "valor": "Pode ser desprezado se houver precaução contra entrada de líquido E a linha não for testada hidrostaticamente (na construção nem em inspeções)",
+      "norma": "ASME-B31.3",
+      "item": "321.1",
+      "pagina": 74,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Peso de água em linha de gás NPS ≥ 20 (N-0057)",
+      "valor": "Pode não ser considerado se a linha não for testada hidrostaticamente; se for, prever suportes adicionais para o teste e avaliar condensado na partida",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.1 a), Nota",
+      "pagina": 70,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Cargas a considerar no suporte (B31.3)",
+      "valor": "Peso, pressão e temperatura de serviço, vibração, vento, sismo, choque e deformação por deslocamento",
+      "norma": "ASME-B31.3",
+      "item": "321.1",
+      "pagina": 74,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Objetivos do arranjo de suportes (B31.3)",
+      "valor": "Evitar: tensão acima do código, vazamento em juntas, esforço excessivo em equipamento, sobretensão no suporte, ressonância, restrição à dilatação, desengate do tubo, flecha que prejudique a drenagem, fluência por ciclagem (termoplásticos), fluxo de calor excessivo para o suporte",
+      "norma": "ASME-B31.3",
+      "item": "321.1.1 (a)–(j)",
+      "pagina": 75,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Cálculo do suporte (B31.3)",
+      "valor": "Em geral cálculo simples e julgamento; se houver análise de flexibilidade (inclusive rigidez dos suportes), usar as reações dela",
+      "norma": "ASME-B31.3",
+      "item": "321.1.2",
+      "pagina": 75,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Sobrecarga concentrada no vão (N-0057)",
+      "valor": "2 000 N no centro do vão; considerada UMA vez por suporte (não por tubo)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.1 b); 5.6.1",
+      "pagina": 70,
+      "min": 2000,
+      "max": 2000,
+      "unidade": "N",
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Peso em suporte com vários tubos — condição de teste",
+      "valor": "Não é preciso somar todos cheios d'água: água só nos que podem ser testados juntos (demais vazios) ou todos cheios do fluido de operação, o maior — critério sujeito à aprovação da Petrobras",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.1",
+      "pagina": 27,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Peso simplificado por suporte",
+      "valor": "Metade do peso total (tubos + acessórios) do vão entre dois suportes consecutivos; não vale para suportes de mola e contrapeso",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.2",
+      "pagina": 27,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Vento",
+      "valor": "Considerar os esforços de vento no dimensionamento de suportes, apoios e restrições",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.6",
+      "pagina": 28,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Linha acima de 250 °C",
+      "valor": "Analisar as tensões localizadas nas atracações dos suportes considerando o gradiente térmico ao longo do suporte",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.7",
+      "pagina": 28,
+      "min": 250,
+      "unidade": "°C",
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Condições transitórias (steam-out, reação exotérmica)",
+      "valor": "Preferir a solução do regime permanente e indicar em nota de projeto suportação provisória/especial, com aprovação da Petrobras",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.8",
+      "pagina": 28,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Proteção passiva contra fogo no suporte",
+      "valor": "Dimensionar considerando a carga adicional do revestimento (N-1756), redimensionando se preciso",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.11",
+      "pagina": 49,
+      "nota": "Mesmo requisito em N-1758, 4.7 (pág. 9).",
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Aço suplementar entre vigas existentes",
+      "valor": "Projetar por AISC ou norma estrutural equivalente; sem o aumento de admissível de 121.2(J)",
+      "norma": "ASME-B31.1",
+      "item": "120.2.4",
+      "pagina": 67,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Capacidade da estrutura de apoio",
+      "valor": "Considerar a capacidade do equipamento e da estrutura; cargas muito altas podem exigir pendurais mais próximos",
+      "norma": "ASME-B31.1",
+      "item": "121.9",
+      "pagina": 70,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Ressonância com vibração ou choque",
+      "valor": "Acrescentar amortecedores, restrições, ancoragens etc. para eliminar o efeito",
+      "norma": "ASME-B31.1",
+      "item": "120.1 (C)",
+      "pagina": 67,
+      "grupo": "Critérios gerais e cargas de projeto"
+    },
+    {
+      "parametro": "Vão máximo — base (N-0057)",
+      "valor": "Tabelas B.1 a B.4 (NPS × schedule × temperatura), válidas para qualquer aço-carbono com resistência mínima do API 5L Gr. B; outros materiais: expressões do Anexo B",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.3",
+      "pagina": 20,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#vao",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Flecha máxima — dentro de unidade de processo (on site)",
+      "valor": "6 mm",
+      "min": 0,
+      "max": 6,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.4 b)",
+      "pagina": 71,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#flecha",
+      "nota": "Se a flecha calculada passar do limite, reduzir o vão.",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Flecha máxima — fora de unidade de processo (off site)",
+      "valor": "25 mm",
+      "min": 0,
+      "max": 25,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.4 a)",
+      "pagina": 71,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#flecha",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Flecha admitida na tabela de vãos do B31.1",
+      "valor": "0,1 in (2,5 mm) entre suportes",
+      "min": 0,
+      "max": 2.5,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.5, nota (c)",
+      "pagina": 68,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#flecha",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Vão só com carga distribuída",
+      "valor": "L = √(10·Z·σa / q) (unidades consistentes); σa = Sh/2",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.2; B.1",
+      "pagina": 70,
+      "nota": "Z = módulo resistente; q = soma das cargas distribuídas (tubo, fluido ou água, isolamento, tubos pequenos apoiados).",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Vão com cargas distribuídas e concentradas",
+      "valor": "σf = L·[q·L + 2·(Q + W)] / (10·Z); no vão máximo σf = σa",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.3",
+      "pagina": 71,
+      "nota": "Q = cargas concentradas (válvulas, ramais não suportados); W = sobrecarga de 2 000 N no meio do vão. Fórmula conferida na imagem da página.",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Flecha aproximada",
+      "valor": "δ = [24·L³ / (10·E·I)] · [(Q + W)/3 + q·L/4] (unidades consistentes)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.4, eq. (1)",
+      "pagina": 71,
+      "nota": "Fórmula conferida na imagem da página (o texto extraído sai embaralhado). E = módulo de elasticidade; I = momento de inércia.",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Vãos das tabelas N-0057 — premissas",
+      "valor": "Tubo cheio d'água; Sh/2; corrosão 1,6 ou 3,2 mm; tolerância de fabricação 12,5 %; pesos específicos: isolamento 2 160 N/m³, aço 76 790 N/m³, água 9 807 N/m³; sem sobrecarga no meio do vão",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.1–B.4",
+      "pagina": 70,
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Produto mais pesado que a água",
+      "valor": "Não usar as Tabelas B.1–B.4; calcular o vão por B.5",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.7",
+      "pagina": 71,
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Tubo NPS > 48 ou D/e > 100, e linhas em vácuo",
+      "valor": "Fórmulas de vão não se aplicam: verificar colapso na região de contato com o suporte",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.5; B.5.6",
+      "pagina": 71,
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Linha longa em pórticos",
+      "valor": "Estudo econômico entre aumentar a parede do tubo e reduzir o nº de suportes",
+      "norma": "PETROBRAS-N-0057",
+      "item": "B.5.7",
+      "pagina": 71,
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Vão sugerido B31.1 — premissas",
+      "valor": "Tubo standard ou mais grosso, até 400 °C (750 °F); tensão de flexão ≤ 15,86 MPa (2 300 psi); tubo isolado cheio d'água; flecha 2,5 mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.5, notas (a)–(c)",
+      "pagina": 68,
+      "nota": "Não vale com cargas concentradas entre suportes nem quando o vão é calculado.",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Vão sugerido B31.1 — NPS 2",
+      "valor": "3,0 m (10 ft) água; 4,0 m (13 ft) vapor/gás/ar",
+      "min": 3000,
+      "max": 4000,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.5",
+      "pagina": 68,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#vao",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Vão sugerido B31.1 — NPS 6",
+      "valor": "5,2 m (17 ft) água; 6,4 m (21 ft) vapor/gás/ar",
+      "min": 5200,
+      "max": 6400,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.5",
+      "pagina": 68,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#vao",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Vão sugerido B31.1 — NPS 12",
+      "valor": "7,0 m (23 ft) água; 9,1 m (30 ft) vapor/gás/ar",
+      "min": 7000,
+      "max": 9100,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.5",
+      "pagina": 68,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#vao",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Vão sugerido B31.1 — NPS 24",
+      "valor": "9,8 m (32 ft) água; 12,8 m (42 ft) vapor/gás/ar",
+      "min": 9800,
+      "max": 12800,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.5",
+      "pagina": 68,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#vao",
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Cargas concentradas entre suportes (B31.1)",
+      "valor": "Espaçar para evitar flecha, flexão e cisalhamento excessivos, com atenção especial a flanges e válvulas; suportes verticais espaçados para não sobretensionar o tubo",
+      "norma": "ASME-B31.1",
+      "item": "121.5",
+      "pagina": 68,
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Cargas concentradas (navio)",
+      "valor": "Atenção especial a risers, válvulas, grupos de conexões e configurações que gerem forças de rotação",
+      "norma": "ASTM-F708",
+      "item": "8.1",
+      "pagina": 3,
+      "grupo": "Vão entre suportes e flecha"
+    },
+    {
+      "parametro": "Tubo isolado sobre suporte",
+      "valor": "Não pode apoiar direto: usar patins ou berços para que o isolamento não encoste no suporte — qualquer tipo de isolamento, material, diâmetro ou serviço",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.7.3; 6.19",
+      "pagina": 48,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#patim-altura",
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Altura do patim/berço — linha quente > NPS 3/4",
+      "valor": "100 mm (de aço)",
+      "min": 100,
+      "max": 100,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.7.4",
+      "pagina": 49,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#patim-altura",
+      "nota": "Os tipos P-1 da N-1758 também mostram 100 mm de altura no desenho (Figs. B.11.1, pág. 39 — lido da figura).",
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Comprimento do patim/berço — linha quente",
+      "valor": "Suficiente para acomodar com folga a dilatação; mínimo 300 mm",
+      "min": 300,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.7.4",
+      "pagina": 49,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#patim-comprimento",
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Patim/berço em linha de baixa temperatura",
+      "valor": "Conforme PETROBRAS N-896",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.7.5",
+      "pagina": 49,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Peça de interferência (calço) em linha fria",
+      "valor": "Mesma espessura do isolamento; comprimento = 4 × espessura do isolante, mínimo 300 mm; barreira de vapor selada com silicone de cura neutra no contato",
+      "min": 300,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0896",
+      "item": "4.19; 4.19.1",
+      "pagina": 9,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Chapa de reforço — tubo NÃO isolado NPS 16 a 24",
+      "valor": "Obrigatória, soldada com solda integral (N-1758 Fig. B.3.1 — berço BE-1)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.7.1",
+      "pagina": 48,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Tubo NÃO isolado NPS ≥ 26",
+      "valor": "Berço conforme N-1758 Fig. B.3.2 (BE-1A)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.7.1",
+      "pagina": 48,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Sela ou patim contra desgaste/corrosão no vergalhão",
+      "valor": "Permitido, a critério do usuário, em tubos ≥ NPS 1 1/2 onde houver movimento relativo ou corrosão externa intensa no contato",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.7.2",
+      "pagina": 48,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Solda da sela/berço ao tubo",
+      "valor": "Solda de selagem em todo o contorno, para evitar corrosão por fresta",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.1.2, B.3, B.7 (notas)",
+      "pagina": 15,
+      "cota": "esquemas/suporte-tubulacao-deck-detalhes.svg#solda-selo",
+      "nota": "Nota repetida nos desenhos de ancoragem, berço, guia e patim (lida da figura; legenda com fonte embaralhada, decodificada).",
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Cavidade do berço/patim",
+      "valor": "Fechar com chapa ou massa para evitar corrosão; berço BE-1 tem furo de respiro (preencher com graxa)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.3.2, B.3.3 (notas)",
+      "pagina": 21,
+      "nota": "Lido da figura (legenda decodificada).",
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Berço/patim sobre suporte com vergalhão",
+      "valor": "Retirar o vergalhão de apoio do suporte onde o berço ou patim for instalado",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.3.2, B.11.4 (notas)",
+      "pagina": 21,
+      "nota": "Lido da figura.",
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Patim tipo P-1D com braçadeira — tubo galvanizado",
+      "valor": "A sapata deve ser galvanizada; material da braçadeira similar ao do tubo",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Fig. B.11.5 (notas)",
+      "pagina": 43,
+      "nota": "Lido da figura. Alternativa ao perfil I 8\" × 4\" (27,3 kgf/m): W200 × 22,5 kgf/m (nota 8).",
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Isolamento em suporte com vergalhão (apoio direto)",
+      "valor": "Interromper o isolamento na região do suporte",
+      "norma": "PETROBRAS-N-0250",
+      "item": "5.1.1.4",
+      "pagina": 7,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Isolamento em tubo com patim",
+      "valor": "Isolar também a região do apoio",
+      "norma": "PETROBRAS-N-0250",
+      "item": "5.1.1.5",
+      "pagina": 7,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Anel de sustentação do isolamento junto a suportes (trecho ≥ 45°)",
+      "valor": "Em ramais, instrumentos e suportes quando o trecho acima passar de 4,5 m sem anel",
+      "min": 4500,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0250",
+      "item": "5.1.1.6 d)",
+      "pagina": 7,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Furos de dreno na chapa de proteção do isolamento",
+      "valor": "Ø 10 mm na geratriz inferior, no máximo a cada 6 m, a partir do centro do vão entre suportes",
+      "norma": "PETROBRAS-N-0250",
+      "item": "4.26",
+      "pagina": 6,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Folga entre isolamento frio e superfícies vizinhas",
+      "valor": "≥ 100 mm (prática recomendada)",
+      "min": 100,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0896",
+      "item": "4.7",
+      "pagina": 8,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Patins/berços soldados em tubo de aço-liga",
+      "valor": "Patim de aço-carbono só se as tensões na solda não comprometerem o componente",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.8",
+      "pagina": 49,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Tubo que exige tratamento térmico",
+      "valor": "Patins, berços, guias e ancoragens sem solda no tubo (braçadeira aparafusada); se inevitável, componente soldado antes do tratamento térmico",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.9",
+      "pagina": 49,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Material de parte soldada ao tubo de liga/inox",
+      "valor": "Mesma liga metálica do tubo",
+      "norma": "PETROBRAS-N-1758",
+      "item": "4.2.1",
+      "pagina": 8,
+      "nota": "Repetido em N-0115, 6.5.3 (pág. 36).",
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Suporte de concreto (dormente, viga de pipe rack) — espessura",
+      "valor": "≥ 25 cm; topo com chanfro 25 × 25 mm; chapa de aço-carbono chumbada (CA-25) e barra ASTM A36 Ø 3/4\" ao longo do topo",
+      "min": 250,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1644",
+      "item": "8.4 a)–f)",
+      "pagina": 20,
+      "grupo": "Patins, berços, chapas de reforço e tubo isolado"
+    },
+    {
+      "parametro": "Quando calcular força de atrito",
+      "valor": "Em todos os suportes onde o tubo possa se mover, para tubos maiores que NPS 3",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.3",
+      "pagina": 27,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Coeficiente de atrito aço × aço",
+      "valor": "0,3",
+      "min": 0.3,
+      "max": 0.3,
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.3",
+      "pagina": 27,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Coeficiente de atrito inox × PTFE",
+      "valor": "0,1",
+      "min": 0.1,
+      "max": 0.1,
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.3",
+      "pagina": 27,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#ptfe",
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Sentido da força de atrito",
+      "valor": "Considerar agindo nos dois sentidos; com deslocamento lateral, somar também o atrito lateral",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.3",
+      "pagina": 27,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Aço sobre aço em ambiente salino",
+      "valor": "Evitar; PTFE ou grafite podem ser usados (dados do fabricante, aprovação prévia da Petrobras)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.3",
+      "pagina": 27,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Fator de simultaneidade do atrito — 1 a 3 tubos",
+      "valor": "1,00",
+      "min": 1.0,
+      "max": 1.0,
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.4, Tabela 6",
+      "pagina": 28,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Fator de simultaneidade do atrito — 4 a 7 tubos",
+      "valor": "0,75",
+      "min": 0.75,
+      "max": 0.75,
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.4, Tabela 6",
+      "pagina": 28,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Fator de simultaneidade do atrito — mais de 7 tubos",
+      "valor": "0,5",
+      "min": 0.5,
+      "max": 0.5,
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.4, Tabela 6",
+      "pagina": 28,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Reação em ancoragens/guias com atrito",
+      "valor": "Calcular sem e com atrito nos suportes e adotar o pior; se o caso com atrito governar, pode-se admitir atrito em 70 % dos suportes simultaneamente",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.6.5",
+      "pagina": 28,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Chapa de PTFE do suporte de baixo atrito",
+      "valor": "Espessura 3/8\" entre o suporte e o apoio",
+      "min": 9.5,
+      "max": 9.5,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1758",
+      "item": "4.4",
+      "pagina": 9,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#ptfe",
+      "nota": "3/8\" ≈ 9,5 mm (conversão nossa).",
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Atrito em suportes de tubos de forno",
+      "valor": "Coeficiente ≥ 0,30; atrito com todos os tubos dilatando no mesmo sentido; cargas como viga contínua sobre vários apoios (ex.: AISC)",
+      "min": 0.3,
+      "norma": "API-560",
+      "item": "10.2.1",
+      "pagina": 36,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Apoio deslizante ou rolante (B31.1)",
+      "valor": "Deve permitir o movimento livre, ou o tubo é calculado com a carga e o atrito do apoio; dimensões para o movimento esperado; material e lubrificante adequados à temperatura do contato",
+      "norma": "ASME-B31.1",
+      "item": "121.7.1 (B)",
+      "pagina": 68,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Mão-francesa (bracket)",
+      "valor": "Projetar para as forças e momentos do atrito de deslizamento, além das demais cargas",
+      "norma": "ASME-B31.1",
+      "item": "121.7.2 (E)",
+      "pagina": 69,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Sapata deslizante (B31.3)",
+      "valor": "Sapatas e mãos-francesas resistem ao atrito além da carga de apoio; dimensões para o movimento esperado",
+      "norma": "ASME-B31.3",
+      "item": "321.2.2 (c)",
+      "pagina": 75,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#patim-comprimento",
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Atrito na âncora/guia (B31.3)",
+      "valor": "Considerar o atrito dos demais suportes do sistema no projeto de âncoras e guias",
+      "norma": "ASME-B31.3",
+      "item": "321.2.1 (b)",
+      "pagina": 75,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Folga em guias e restrições (análise dinâmica)",
+      "valor": "Especificar folga mínima que reduza vibração; calços (shim plates) eliminam folga de montagem; placa de borracha amortecedora com dureza mínima 80 Shore A (respeitar a temperatura)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.5.9.1",
+      "pagina": 25,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#guia",
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Restrição não linear (um sentido ou com folga)",
+      "valor": "Modelar a condição real de contato para não mascarar resultados",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.11",
+      "pagina": 22,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Guia/batente GT-1 e GT-2 como batente (stop)",
+      "valor": "Usar só uma peça/um perfil vertical para impedir o movimento, no lado indicado no projeto",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Figs. B.9.2, B.10 (nota 2)",
+      "pagina": 33,
+      "nota": "Lido da figura. Os desenhos de guia indicam 'folga máxima' entre guia e patim (valor numérico na cota do desenho).",
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Suporte em linha que dilata",
+      "valor": "Pode ser montado centrado ou descentrado em relação à linha de centro do apoio, conforme o projeto",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.2.5",
+      "pagina": 46,
+      "cota": "esquemas/suporte-tubulacao-deck-detalhes.svg#patim-sobra",
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Folga para movimento linear em pendural de cinta (navio)",
+      "valor": "1/32 a 1/8 in (0,8 a 3,2 mm), com arruelas planas",
+      "min": 0.8,
+      "max": 3.2,
+      "unidade": "mm",
+      "norma": "ASTM-F708",
+      "item": "Fig. 2, nota 3",
+      "pagina": 2,
+      "cota": "esquemas/suporte-tubulacao-deck-detalhes.svg#guia-folga",
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Dilatação > 2,5 mm ou trecho longo afetado pela flexão do navio",
+      "valor": "Barra de desgaste (rider bar) no tubo ou tira de PTFE + pendural com folga",
+      "min": 2.5,
+      "unidade": "mm",
+      "norma": "ASTM-F708",
+      "item": "9.1.5",
+      "pagina": 3,
+      "grupo": "Atrito, baixo atrito (PTFE) e guias"
+    },
+    {
+      "parametro": "Pendural × suporte (B31.1)",
+      "valor": "'Suporte' abrange todos os meios de carregar o peso: pendural (hanger) carrega por cima, com elementos tracionados; suporte por baixo, com elementos comprimidos",
+      "norma": "ASME-B31.1",
+      "item": "120.1 (A)",
+      "pagina": 66,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Projeto dos elementos padronizados",
+      "valor": "Regras da MSS SP-58; MSS SP-69 como guia de seleção e aplicação",
+      "norma": "ASME-B31.1",
+      "item": "121.1",
+      "pagina": 67,
+      "nota": "MSS SP-58/69 não estão no acervo.",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Falha de mola ou desalinhamento",
+      "valor": "O projeto deve impedir a liberação total da carga do tubo; peças montadas de modo que o movimento do tubo não as desencaixe",
+      "norma": "ASME-B31.1",
+      "item": "121.1",
+      "pagina": 67,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Carga segura de parte roscada",
+      "valor": "Calculada pela área da raiz da rosca",
+      "norma": "ASME-B31.1",
+      "item": "121.1",
+      "pagina": 67,
+      "nota": "Mesmo critério em B31.3, 321.2.2 (b) (pág. 75).",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Tirante roscado — tensão admissível",
+      "valor": "Admissível do material reduzida em 25 % (75 %), na área da raiz da rosca",
+      "norma": "ASME-B31.1",
+      "item": "121.2 (G); 121.7.2 (A)",
+      "pagina": 69,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Tirante — Ø mínimo, tubo até NPS 2",
+      "valor": "3/8 in (9,5 mm)",
+      "min": 9.5,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "121.7.2 (A)",
+      "pagina": 69,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#tirante",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Tirante — Ø mínimo, tubo NPS 2 1/2 e maiores",
+      "valor": "1/2 in (12,5 mm)",
+      "min": 12.5,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "121.7.2 (A)",
+      "pagina": 69,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#tirante",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Substituto do tirante",
+      "valor": "Tubo, tira ou barra com resistência e área efetiva iguais às do tirante equivalente; todos devem permitir o movimento térmico",
+      "norma": "ASME-B31.1",
+      "item": "121.7.2 (A)",
+      "pagina": 69,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Carga máx. tirante A36/A575/A576 — Ø 3/8 in",
+      "valor": "730 lb (3,23 kN) a 343 °C",
+      "min": 3.23,
+      "max": 3.23,
+      "unidade": "kN",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.7.2(A)",
+      "pagina": 70,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#tirante",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Carga máx. tirante — Ø 1/2 in",
+      "valor": "1 350 lb (5,98 kN)",
+      "min": 5.98,
+      "max": 5.98,
+      "unidade": "kN",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.7.2(A)",
+      "pagina": 70,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#tirante",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Carga máx. tirante — Ø 3/4 in",
+      "valor": "3 230 lb (14,4 kN)",
+      "min": 14.4,
+      "max": 14.4,
+      "unidade": "kN",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.7.2(A)",
+      "pagina": 70,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#tirante",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Carga máx. tirante — Ø 1 in",
+      "valor": "5 900 lb (26,2 kN)",
+      "min": 26.2,
+      "max": 26.2,
+      "unidade": "kN",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.7.2(A)",
+      "pagina": 70,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#tirante",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Base da tabela de tirantes",
+      "valor": "Tração mínima 50 ksi (345 MPa) ÷ fator 3,5, reduzida em 25 % → 10,7 ksi; rosca UNC até 4 in, 4-UN acima",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.7.2(A), notas (a)–(b)",
+      "pagina": 70,
+      "nota": "Tabela métrica equivalente: MSS SP-58 (não está no acervo).",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Corrente soldada como pendural",
+      "valor": "Elo de barra ≥ 3/16 in (5,0 mm) ou área equivalente; tensão de projeto ≤ 9 000 psi (62 MPa)",
+      "min": 5.0,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "121.7.2 (B)",
+      "pagina": 69,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Ferro fundido cinzento (ASTM A48) em suportes",
+      "valor": "Só em bases, roletes, âncoras e peças comprimidas; nunca em tração",
+      "norma": "ASME-B31.1",
+      "item": "121.7.2 (C)",
+      "pagina": 69,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Ferro maleável (ASTM A47) — braçadeiras, grampos de viga, olhais",
+      "valor": "Até 450 °F (230 °C); não recomendado com carga de impacto",
+      "max": 230,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "121.7.2 (D)",
+      "pagina": 69,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Ajuste do pendural — tubo NPS ≥ 2 1/2",
+      "valor": "Pendural deve permitir ajuste após a montagem, sob carga; roscas ASME B1.1",
+      "norma": "ASME-B31.1",
+      "item": "121.4",
+      "pagina": 68,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#esticador",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Esticador e porcas de ajuste",
+      "valor": "Rosca classe 2 com todo o comprimento engajado (e meio de verificar isso); todo ajuste roscado com trava",
+      "norma": "ASME-B31.1",
+      "item": "121.4",
+      "pagina": 68,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#esticador",
+      "nota": "B31.3 321.1.5 (pág. 75): roscas ASME B1.1; ajuste roscado com contraporca, salvo outro travamento.",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Braçadeira em linha vertical",
+      "valor": "Recomenda-se soldar batentes (shear lugs) no tubo para não escorregar; braçadeira deve suportar toda a carga em um só braço se a carga se deslocar",
+      "norma": "ASME-B31.1",
+      "item": "121.8.1 (B)–(C)",
+      "pagina": 69,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Braçadeira em linha vertical (B31.3)",
+      "valor": "Recomenda-se posicioná-la abaixo de flange, conexão ou olhais soldados, para não escorregar",
+      "norma": "ASME-B31.3",
+      "item": "321.3.1",
+      "pagina": 76,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Fixação não integral (definição)",
+      "valor": "Contato sem solda: braçadeiras, lingas, berços, U-bolts, selas, cintas e garfos (clevis)",
+      "norma": "ASME-B31.3",
+      "item": "321.3.1",
+      "pagina": 76,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Pendurais inextensíveis (B31.3)",
+      "valor": "Braçadeiras de tubo e de viga, clipes, mãos-francesas, tirantes, cintas, correntes — dimensionados para todas as cargas e permitindo a dilatação",
+      "norma": "ASME-B31.3",
+      "item": "321.2.2 (a)–(b)",
+      "pagina": 75,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Admissível dos suportes (B31.1)",
+      "valor": "Tabelas da MSS SP-58 ou Apêndice A; sem valor tabelado: 25 % da tração mínima até 345 °C",
+      "norma": "ASME-B31.1",
+      "item": "121.2 (A)–(B)",
+      "pagina": 67,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Aço de especificação desconhecida (B31.1)",
+      "valor": "30 % do escoamento medido (0,2 %) a temperatura ambiente, até 345 °C, limitado a 9 500 psi (65,5 MPa)",
+      "max": 65.5,
+      "unidade": "MPa",
+      "norma": "ASME-B31.1",
+      "item": "121.2 (C)",
+      "pagina": 67,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Aço de especificação desconhecida (B31.3)",
+      "valor": "Só em peças não soldadas direto ao tubo; admissível em tração/compressão ≤ 82 MPa (12 ksi), temperatura do suporte de −29 °C a 343 °C",
+      "max": 82,
+      "unidade": "MPa",
+      "norma": "ASME-B31.3",
+      "item": "321.1.4 (c)",
+      "pagina": 75,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Admissíveis derivados (B31.1)",
+      "valor": "Cisalhamento ≤ 80 %; esmagamento ≤ 160 %; solda de filete/penetração parcial −25 %; compressão com verificação de estabilidade",
+      "norma": "ASME-B31.1",
+      "item": "121.2 (D)–(H)",
+      "pagina": 68,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Aumentos permitidos da admissível (B31.1)",
+      "valor": "+20 % em sobrecarga curta na operação; no teste hidrostático até 80 % do escoamento mínimo (aço desconhecido: ≤ 16 000 psi / 110,3 MPa)",
+      "norma": "ASME-B31.1",
+      "item": "121.2 (J)",
+      "pagina": 68,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Aço dobrado a frio em suporte (B31.3)",
+      "valor": "Raio de linha de centro < 2 × espessura → recozer ou normalizar após conformar",
+      "norma": "ASME-B31.3",
+      "item": "321.1.4 (a)",
+      "pagina": 75,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Ferro fundido/nodular/maleável (B31.3)",
+      "valor": "Roletes, bases e peças comprimidas; nodular e maleável também em braçadeiras e olhais; cinzento não recomendado com impacto por pulsação ou vibração",
+      "norma": "ASME-B31.3",
+      "item": "321.1.4 (b)",
+      "pagina": 75,
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Pendural tipo SP-1 (N-1758) — tirante (Ø d) e rosca",
+      "valor": "d de 3/8\" a 1 1/4\"; trecho roscado M ≥ 4\" com 2 porcas; garfo SP-1-C-F com A, B, C, D, E, F por d (ex. d 3/8\": A 35, B 75, C 72, D 20 mm, E 3/8\", F 11; d 1 1/4\": A 120, B 125, C 125, D 38 mm, E 3/4\", F 35)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Fig. B.33",
+      "pagina": 96,
+      "nota": "Lido da Figura B.33 (imagem da página). A tabela da figura relaciona o Ø do tirante às dimensões do garfo, não ao diâmetro do tubo; o Ø do tirante sai da carga do suporte.",
+      "grupo": "Pendurais, tirantes e braçadeiras"
+    },
+    {
+      "parametro": "Quando usar mola ou suporte móvel",
+      "valor": "Quando apoio rígido não é possível pelos movimentos previstos no ponto de apoio",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.14",
+      "pagina": 22,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#mola",
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Cálculo de cargas e movimentos da mola",
+      "valor": "Método analítico geral ou programa de computador",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.14.1",
+      "pagina": 22,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Quando usar mola de carga constante",
+      "valor": "a) variação de carga da mola variável gera esforço inaceitável no equipamento; b) mola variável não atende carga e deslocamento; c) sistemas muito complexos, com várias condições e ciclos",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.14.3",
+      "pagina": 23,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Contrapeso",
+      "valor": "Só com aprovação prévia da Petrobras",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.14.4",
+      "pagina": 23,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Carga de cálculo de mola/contrapeso",
+      "valor": "Condição de operação de projeto, SEM o peso da água de teste; mas o suporte deve aguentar a carga total do teste, salvo suporte adicional durante o teste",
+      "norma": "ASME-B31.1",
+      "item": "120.2.2",
+      "pagina": 67,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Força da mola variável",
+      "valor": "Igual à carga do balanço de pesos + peso das peças do pendural (braçadeira, tirante etc.) sustentadas pela mola",
+      "norma": "ASME-B31.1",
+      "item": "121.7.3 (A)",
+      "pagina": 69,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#mola",
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Proteção da mola variável",
+      "valor": "Meios para limitar desalinhamento, flambagem, carga excêntrica e sobretensão da mola",
+      "norma": "ASME-B31.1",
+      "item": "121.7.3 (B)",
+      "pagina": 69,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Indicador de posição (quente/fria)",
+      "valor": "Recomendado em todo pendural com mola, exceto amortecedor de choque ou linha que opera até 250 °F (120 °C)",
+      "norma": "ASME-B31.1",
+      "item": "121.7.3 (C)",
+      "pagina": 69,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#indicador",
+      "nota": "B31.3 321.2.3 (c) (pág. 76) recomenda indicador de posição em todas as molas, sem exceção de temperatura.",
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Variação máxima de carga — mola variável",
+      "valor": "25 % ao longo de todo o curso do movimento térmico (recomendação)",
+      "max": 25,
+      "unidade": "%",
+      "norma": "ASME-B31.1",
+      "item": "121.7.3 (D)",
+      "pagina": 69,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#curso",
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Variação máxima de carga — mola de carga constante",
+      "valor": "≤ 6 % em todo o curso",
+      "max": 6,
+      "unidade": "%",
+      "norma": "ASME-B31.1",
+      "item": "121.7.4 (A)",
+      "pagina": 69,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#curso",
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Uso recomendado de carga constante (B31.1)",
+      "valor": "Tubulação de alta temperatura e serviço crítico em pontos com movimento térmico apreciável",
+      "norma": "ASME-B31.1",
+      "item": "121.7.4",
+      "pagina": 69,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Molas — fabricação",
+      "valor": "Projeto e fabricação conforme MSS SP-58",
+      "norma": "ASME-B31.1",
+      "item": "121.6",
+      "pagina": 68,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Contrapeso — requisitos",
+      "valor": "Batentes de curso; pesos travados; correntes, cabos e balancins seguem as regras de pendurais rígidos",
+      "norma": "ASME-B31.1",
+      "item": "121.7.4 (B)",
+      "pagina": 69,
+      "nota": "Igual em B31.3 321.2.4 (pág. 76).",
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Suporte hidráulico",
+      "valor": "Dispositivos de segurança e batentes que sustentem a carga em falha hidráulica",
+      "norma": "ASME-B31.1",
+      "item": "121.7.4 (C)",
+      "pagina": 69,
+      "nota": "Igual em B31.3 321.2.5 (pág. 76).",
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Mola (B31.3) — força e proteção",
+      "valor": "Força igual à carga do balanço de pesos no ponto de fixação; meios contra desalinhamento, flambagem, carga excêntrica, desengate e sobredeflexão",
+      "norma": "ASME-B31.3",
+      "item": "321.2.3 (a), (c)",
+      "pagina": 76,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Curso da mola de carga constante (B31.3)",
+      "valor": "Selecionar com curso maior que o movimento esperado",
+      "norma": "ASME-B31.3",
+      "item": "321.2.3 (b)",
+      "pagina": 76,
+      "cota": "esquemas/suporte-tubulacao-pendural-mola.svg#curso",
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Admissível de molas (B31.3)",
+      "valor": "Molas ficam fora da regra de admissível de 302.3.1 aplicada aos demais elementos",
+      "norma": "ASME-B31.3",
+      "item": "321.1.3",
+      "pagina": 75,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Braço oscilante, amortecedor de choque",
+      "valor": "Sway brace/amortecedor controla vibração; amortecedor de choque (hidráulico ou mecânico) controla carga dinâmica e não sustenta peso",
+      "norma": "ASME-B31.1",
+      "item": "121.7.5; 121.7.6",
+      "pagina": 69,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Recebimento de molas",
+      "valor": "Plaqueta com código do projeto; sem corrosão, amassamento ou trinca; carga e curso da plaqueta = projeto; posições quente e fria indicadas; articulações da carga constante lubrificadas",
+      "norma": "PETROBRAS-N-0115",
+      "item": "5.13.1–5.13.5",
+      "pagina": 34,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Armazenamento de molas",
+      "valor": "Local abrigado, sem retirar os limitadores (travas) temporários",
+      "norma": "PETROBRAS-N-0115",
+      "item": "5.13.6",
+      "pagina": 35,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Rastreabilidade de suporte de mola",
+      "valor": "Rastreabilidade total (Tabela 1)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "4.4, Tabela 1",
+      "pagina": 21,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Mola durante montagem, teste e lavagem",
+      "valor": "Travada até concluir teste de pressão e lavagem (também na limpeza com água); destravar e conferir o curso de partida no pré-operação",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.2.6; 11.2.18; 12.2.2 c); 12.1.6 b)",
+      "pagina": 46,
+      "grupo": "Molas (carga variável e constante) e contrapesos"
+    },
+    {
+      "parametro": "Âncora (B31.3)",
+      "valor": "Projetada para manter posição essencialmente fixa",
+      "norma": "ASME-B31.3",
+      "item": "321.2.1 (a)",
+      "pagina": 75,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Restrições para proteger equipamento",
+      "valor": "Prever âncoras e guias para controlar o movimento ou dirigir a dilatação para os trechos que a absorvem; garantir que a junta de expansão se mova só nas direções de projeto",
+      "norma": "ASME-B31.3",
+      "item": "321.2.1 (b)",
+      "pagina": 75,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Juntas de expansão — âncoras, guias e suportes",
+      "valor": "Conforme Apêndice X, X301.2",
+      "norma": "ASME-B31.3",
+      "item": "321.2.1 (c)",
+      "pagina": 75,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Âncoras e guias (B31.1)",
+      "valor": "Fixam pontos e deixam o tubo dilatar livremente para fora deles; resistem a empuxos, momentos e demais cargas; considerar forças de pressão interna e dilatação",
+      "norma": "ASME-B31.1",
+      "item": "121.7.1 (A); 120.2.3",
+      "pagina": 68,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Âncora de junta de expansão/mangueira metálica — força desconhecida",
+      "valor": "Área interna máxima × pressão de projeto + força para defletir a junta/mangueira",
+      "norma": "ASME-B31.1",
+      "item": "121.7.1 (C)",
+      "pagina": 69,
+      "nota": "Movimentos longitudinal e transversal combinados devem ser considerados; mangueira metálica sem torção.",
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Esforços em junta de expansão (N-0057)",
+      "valor": "Calcular pela EJMA; considerar reação da pressão (permanente e transiente), rigidez do fole, mudanças de direção e atrito nos suportes sobre as âncoras e bocais vizinhos",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.13",
+      "pagina": 22,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Flexibilidade por traçado",
+      "valor": "Preferir traçado não retilíneo; junta de expansão e pré-tensionamento (cold spring) só sem outra solução e com justificativa aprovada",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.9",
+      "pagina": 22,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Esforços nas restrições (análise de flexibilidade)",
+      "valor": "Determinar obrigatoriamente os esforços em pontos fixos e em todas as restrições (batentes, guias longitudinais, transversais ou mistas)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.11",
+      "pagina": 22,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Montagem de ancoragens",
+      "valor": "Só depois de montagem, alinhamento e nivelamento, e antes do teste de pressão; só nos locais do projeto, retirando as soldas provisórias dos suportes deslizantes",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.2.3; 7.2.4",
+      "pagina": 46,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Suportes definitivos antes do teste",
+      "valor": "Todos (pendurais, guias, batentes e âncoras) montados e ligados à tubulação antes do teste de pressão",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.15",
+      "pagina": 63,
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Grampo U tipo SI-2 — ajuste das porcas",
+      "valor": "Conforme o tipo: porcas ajustadas para NÃO permitir o movimento axial (fixação) ou para PERMITIR o movimento axial (guia)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Fig. B.23 (notas 2 e 3)",
+      "pagina": 74,
+      "nota": "Lido da figura.",
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Ancoragem em coluna de suporte",
+      "valor": "Com ancoragem, verificar os suportes; em coluna metálica, soldar a chapa direto na coluna",
+      "norma": "PETROBRAS-N-1758",
+      "item": "Fig. B.27 (notas)",
+      "pagina": 85,
+      "nota": "Lido da figura (legenda decodificada).",
+      "grupo": "Ancoragens, guias e juntas de expansão"
+    },
+    {
+      "parametro": "Suporte em flange",
+      "valor": "Proibido suporte soldado, com braçadeira ou aparafusado diretamente em flange; olhal soldado na aba só para içamento na montagem/desmontagem",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.10",
+      "pagina": 49,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Fixação integral (definição)",
+      "valor": "Tampões, orelhas, sapatas, chapas, munhões (trunnions), colunas (stanchions/dummy legs), perfis e cantoneiras fundidos ou soldados ao tubo",
+      "norma": "ASME-B31.3",
+      "item": "321.3.2",
+      "pagina": 76,
+      "cota": "esquemas/suporte-tubulacao-posicao-chapas.svg#comprimento-trunnion",
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Material da fixação soldada (B31.3)",
+      "valor": "Boa soldabilidade e compatível com o tubo e o serviço; preaquecimento, soldagem e tratamento térmico pelo Capítulo V",
+      "norma": "ASME-B31.3",
+      "item": "321.3.2; 321.1.4 (e)",
+      "pagina": 76,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "TTPS da solda de fixação estrutural",
+      "valor": "Se o tubo exige TTPS (para. 331), a solda feita direto no material de pressão também é tratada; solda que não toca o material de pressão dispensa",
+      "norma": "ASME-B31.3",
+      "item": "321.3.2",
+      "pagina": 76,
+      "nota": "N-0115, 7.2.2 (pág. 46): em linhas com TT, as soldas entre apoio e tubo são tratadas termicamente.",
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Tensão na solda de fixação",
+      "valor": "Cisalhamento dentro de 302.3.1(b); com admissíveis diferentes, usar o menor",
+      "norma": "ASME-B31.3",
+      "item": "321.3.2",
+      "pagina": 76,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Chapa intermediária (pad) / reforço envolvente",
+      "valor": "Pode ser usada para reduzir contaminação/efeito térmico em tubo de liga e para distribuir tensões",
+      "norma": "ASME-B31.3",
+      "item": "321.3.2 (a)–(b)",
+      "pagina": 76,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Projeto da fixação (B31.3)",
+      "valor": "Sem achatar o tubo, sem flexão local excessiva nem gradiente térmico nocivo; minimizar concentração de tensão, sobretudo em serviço cíclico",
+      "norma": "ASME-B31.3",
+      "item": "321.3",
+      "pagina": 76,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Fixação integral (B31.1)",
+      "valor": "Usar com restrições/braços onde se quer restrição multiaxial num só membro; considerar tensões locais; olhal de pendural em alta temperatura deve acomodar a dilatação diferencial",
+      "norma": "ASME-B31.1",
+      "item": "121.8.2 (A)–(B)",
+      "pagina": 70,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Solda de fixação em linha com vibração",
+      "valor": "Penetração total em clipes, suportes e bocais (sem filete); não soldar suporte direto na parede — usar almofada (chapa intermediária)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.5.10.2; 5.5.10.3",
+      "pagina": 27,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Soldas do suporte (N-1758)",
+      "valor": "Cordões contínuos, exceto vergalhão sobre viga/chapa, que pode ser intermitente",
+      "norma": "PETROBRAS-N-1758",
+      "item": "4.6",
+      "pagina": 9,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Distância entre soldas de penetração no tubo",
+      "valor": "≥ 4 × espessura do tubo ou 100 mm, o maior",
+      "min": 100,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0115",
+      "item": "6.1.6",
+      "pagina": 35,
+      "nota": "Solda longitudinal posicionada para não cruzar soldas de derivação e de suporte (6.1.10).",
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Remoção de suporte provisório soldado",
+      "valor": "Sem arrancar material; esmerilhar e inspecionar visualmente (N-1597) antes do teste de pressão",
+      "norma": "PETROBRAS-N-0115",
+      "item": "4.3.2–4.3.3",
+      "pagina": 20,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Suportes de tubos de forno — fluência e teste",
+      "valor": "Deflexão do tubo por fluência de longo prazo ≤ 1 diâmetro nominal na condição máxima de projeto; suportes da convecção no hidrostático ≤ 90 % do escoamento especificado",
+      "norma": "PETROBRAS-N-1671",
+      "item": "6.1; 6.5",
+      "pagina": 7,
+      "grupo": "Fixações soldadas ao tubo, flanges e válvulas"
+    },
+    {
+      "parametro": "Suporte junto a bocal de máquina e bocal inferior de caldeiraria",
+      "valor": "Tipo regulável (ajustável), para montagem, teste e manutenção",
+      "norma": "PETROBRAS-N-0057",
+      "item": "12.2",
+      "pagina": 48,
+      "nota": "N-0115, 7.2.7 (pág. 46) manda verificar na montagem.",
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Esforços em bocais de bombas, turbinas e compressores",
+      "valor": "Abaixo dos limites do fabricante; API 610/611/612/617 como indicação preliminar (só para máquinas que cumprem integralmente essas normas)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.15; 7.1.2",
+      "pagina": 23,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Bocais de caldeiraria e válvulas especiais grandes",
+      "valor": "Verificar tensões no bocal por método analítico reconhecido ou elementos finitos",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.15 c)",
+      "pagina": 23,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Suportes provisórios na montagem",
+      "valor": "Prever para que a linha não transmita esforço não previsto aos equipamentos, mesmo por pouco tempo",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.2.1",
+      "pagina": 46,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Frequência natural mínima (linhas com análise dinâmica)",
+      "valor": "4 Hz",
+      "min": 4,
+      "unidade": "Hz",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.5.4",
+      "pagina": 24,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Compressor alternativo — afastamento de frequências",
+      "valor": "Sem diretriz do fabricante: 20 % acima/abaixo da frequência da máquina e dos 3 primeiros harmônicos",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.5.6",
+      "pagina": 24,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Suportes de ramais pequenos (drenos, respiros, tomadas, by-pass) sob vibração",
+      "valor": "Ligar as massas (válvulas, flanges) ao tubo principal; fixar a jusante da 1ª válvula de bloqueio; restringir em pelo menos 2 planos; evitar fixar no piso ou em estrutura vizinha",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.5.8.2–5.5.8.4",
+      "pagina": 25,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Trava vertical (hold down)",
+      "valor": "Especificar folgas, material resiliente e rigidez da restrição; restrição sem contato na operação não entra na análise dinâmica",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.5.9.2",
+      "pagina": 25,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Rigidez e massa dos suportes",
+      "valor": "Representar no modelo quando afetarem frequências e modos",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.5.9.3",
+      "pagina": 26,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Linha com vibração — onde apoiar",
+      "valor": "Suportes perto de grandes massas e mudanças de direção; não apoiar em plataformas de acesso (estrutura independente até o solo)",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.5.10.5; 5.5.10.7",
+      "pagina": 27,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Linhas ≤ NPS 2 ligadas a pontos com grande deslocamento",
+      "valor": "Verificar e projetar para absorver o deslocamento dentro do código B31",
+      "norma": "PETROBRAS-N-0057",
+      "item": "5.4.17",
+      "pagina": 23,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Instrumento sobre piso/plataforma",
+      "valor": "Altura 1,45 m a 1,55 m em suporte tubular de 2\" (coluna ou parede); instrumento nunca montado em corrimão, pipe rack ou local com vibração/choque",
+      "min": 1450,
+      "max": 1550,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-2791",
+      "item": "4.5.1; 4.5.3",
+      "pagina": 9,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Intervalo entre suportes de tubing (OD)",
+      "valor": "1/4 e 3/8 in: 1,0 m; 1/2 in: 1,5 m; 3/4 in: 2,0 m; ≥ 1 in: 2,5 m",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo H, Tabela H.1",
+      "pagina": 130,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#vao",
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Capilar/tubing < 1/4 in",
+      "valor": "Com proteção adicional; em perfilado suportado no máximo a cada 3 m",
+      "max": 3000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0115",
+      "item": "H (após Tabela H.1)",
+      "pagina": 130,
+      "grupo": "Bocais de equipamentos, ramais pequenos e vibração"
+    },
+    {
+      "parametro": "Altura mínima do tubo acima do solo/piso",
+      "valor": "300 mm medidos da geratriz inferior externa (aumentar para botas de condensado e drenos com válvula)",
+      "min": 300,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.3",
+      "pagina": 29,
+      "cota": "esquemas/tubulacao-ponte-tubovia.svg#altura-solo",
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Gabarito sob tubovia — tráfego de veículos",
+      "valor": "4,5 m de altura × 3 m de largura livres",
+      "min": 4500,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.6",
+      "pagina": 29,
+      "cota": "esquemas/tubulacao-ponte-tubovia.svg#gabarito-veiculo",
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Gabarito sob tubovia — só pessoas",
+      "valor": "3 m de altura × 1 m de largura",
+      "min": 3000,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.6",
+      "pagina": 29,
+      "cota": "esquemas/tubulacao-ponte-tubovia.svg#gabarito-pessoas",
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Arranjo dos tubos na ponte",
+      "valor": "Grupos paralelos com mesma elevação de fundo; quentes por fora e no nível mais alto (curvas de expansão); mais pesados no nível mais baixo e junto às colunas; direções diferentes em elevações diferentes",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.5",
+      "pagina": 29,
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Suporte 'carona' (tubo pequeno sobre tubo grande)",
+      "valor": "Linhas pequenas entre duas grandes para se apoiarem nelas, reduzindo suportes intermediários",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.8",
+      "pagina": 30,
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Tubo apoiado em plataforma ou passadiço",
+      "valor": "Não permitido; tubos elevados não podem obstruir acesso de pessoas",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.9",
+      "pagina": 30,
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Espaço na ponte para instrumentação",
+      "valor": "800 mm × 300 mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.10 a)",
+      "pagina": 30,
+      "cota": "esquemas/tubulacao-ponte-tubovia.svg#bandeja-instr",
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Espaço na ponte para elétrica (iluminação e força)",
+      "valor": "1 000 mm × 300 mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.10 b)",
+      "pagina": 30,
+      "cota": "esquemas/tubulacao-ponte-tubovia.svg#bandeja-eletr",
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Reserva para ampliação futura",
+      "valor": "25 % da largura da tubovia (prática recomendada)",
+      "min": 25,
+      "unidade": "%",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.10.1",
+      "pagina": 30,
+      "cota": "esquemas/tubulacao-ponte-tubovia.svg#reserva",
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Espaçamento mínimo entre tubos paralelos",
+      "valor": "Valores da Figura A.8.1 (cruzamento a 45°: Figura A.8.2), somando os deslocamentos de dilatação",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.11; Fig. A.8.1",
+      "pagina": 30,
+      "cota": "esquemas/tubulacao-ponte-tubovia.svg#espacamento",
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Folga entre tubos adotada na Figura A.8",
+      "valor": "50 mm entre tubos (as distâncias 'A' foram calculadas com ela; aumentar se precisar de folga maior)",
+      "min": 50,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "Fig. A.8.2, Nota 1",
+      "pagina": 64,
+      "cota": "esquemas/tubulacao-ponte-tubovia.svg#espacamento",
+      "nota": "Lido da nota da figura.",
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Curvas de expansão",
+      "valor": "Em elevação acima da tubulação (espaciais), em dois planos; evitar no plano vertical; linhas com caimento/sem pontos altos/tocha: no plano horizontal",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.15; 6.22",
+      "pagina": 30,
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Tubovia em trincheira (cruzamento de rua)",
+      "valor": "Profundidade mínima que permita pontilhão, passagem da derivação maior e entrada de pessoas para inspeção e pintura",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.7",
+      "pagina": 29,
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Suportes e desmontagem",
+      "valor": "Tubulações e suportes locados para permitir fácil desmontagem e retirada das peças desmontáveis",
+      "norma": "PETROBRAS-N-0057",
+      "item": "6.13",
+      "pagina": 30,
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Suporte de concreto da ponte/dormente",
+      "valor": "Espessura ≥ 25 cm, chapa de topo chumbada e barra Ø 3/4\" (ver grupo de patins/berços)",
+      "norma": "PETROBRAS-N-1644",
+      "item": "8.4",
+      "pagina": 20,
+      "grupo": "Pontes de tubulação (pipe racks), tubovias e espaçamento entre tubos"
+    },
+    {
+      "parametro": "Materiais do suporte padronizado",
+      "valor": "Perfis ASTM A36; chapas ASTM A283 Gr. C; parafusos/porcas ASTM A307 Gr. B / A563 Gr. A; tubos API 5L Gr. B; barras e vergalhões SAE 1020; arruelas ASTM A283",
+      "norma": "PETROBRAS-N-1758",
+      "item": "4.2, Tabela 1",
+      "pagina": 8,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Parafusos de suporte em instalação marítima",
+      "valor": "Zinco-níquel ASTM B841 Classe 1 Tipo B/E Grau 5 a 8, com alívio de tensões e de hidrogênio (ASTM B849 e B856)",
+      "norma": "PETROBRAS-N-1758",
+      "item": "4.2.2",
+      "pagina": 8,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Pintura dos suportes",
+      "valor": "Conforme N-442; cavidades e frestas que não puderem ser bem pintadas vedadas com solda ou massa",
+      "norma": "PETROBRAS-N-1758",
+      "item": "4.5",
+      "pagina": 9,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Material não metálico na suportação",
+      "valor": "Só com aprovação da Petrobras",
+      "norma": "PETROBRAS-N-0115",
+      "item": "6.5.2",
+      "pagina": 36,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Temperatura do material do suporte (B31.1)",
+      "valor": "Peças fletidas/tracionadas em temperatura imprópria para aço-carbono: aço-liga ou proteção que mantenha o membro na faixa do material",
+      "norma": "ASME-B31.1",
+      "item": "121.3",
+      "pagina": 68,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Madeira e outros materiais (B31.3)",
+      "valor": "Permitidos se bem projetados quanto a temperatura, resistência e durabilidade",
+      "norma": "ASME-B31.3",
+      "item": "321.1.4 (d)",
+      "pagina": 75,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Suporte em ambiente corrosivo (navio)",
+      "valor": "Em porões, tanques de lastro e áreas expostas ao tempo: zincado, ou jateado + zinco inorgânico, ou mesmo revestimento da área",
+      "norma": "ASTM-F708",
+      "item": "9.1.3",
+      "pagina": 3,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Revestimento (liner) entre tubo e pendural (navio)",
+      "valor": "Exigido com materiais diferentes ou temperatura ≥ 149 °C (300 °F) ou ≤ 10 °C (50 °F) quando o calor transmitido incomodar",
+      "norma": "ASTM-F708",
+      "item": "9.1.1",
+      "pagina": 3,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Materiais de liner (navio)",
+      "valor": "Fita de fibra de vidro ou fluoroelastômero 1/8 in (3,2 mm) até 343 °C; borracha de silicone 1/8 in até 232 °C; borracha sintética resistente a óleo 1/8 in até 82 °C; chapa de chumbo 1/16–1/8 in (1,6–3,2 mm) até 260 °C; amianto proibido",
+      "norma": "ASTM-F708",
+      "item": "Tabela 7",
+      "pagina": 11,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Aço dos pendurais (navio)",
+      "valor": "Carbono soldável, tração mín. 47 ksi (324 MPa), dobrável a 90° com raio interno = espessura sem trincar",
+      "norma": "ASTM-F708",
+      "item": "6.1",
+      "pagina": 2,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Parafusos dos pendurais (navio)",
+      "valor": "Sextavado série regular zincado, UNC classe 2, ASTM A307 Gr. B; em tanques/locais inacessíveis, com contraporca ou arruela de pressão",
+      "norma": "ASTM-F708",
+      "item": "6.4; 9.1.2",
+      "pagina": 2,
+      "grupo": "Materiais, pintura e corrosão nos apoios"
+    },
+    {
+      "parametro": "Padrão de fabricação",
+      "valor": "N-1758 ou padrão de suportes aprovado para o projeto",
+      "norma": "PETROBRAS-N-0115",
+      "item": "6.5.1",
+      "pagina": 36,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Identificação do suporte",
+      "valor": "Código do tipo (N-1758) + TAG sequencial individual, para rastrear material, soldagem e END",
+      "norma": "PETROBRAS-N-0115",
+      "item": "6.5.5",
+      "pagina": 37,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Conformação de peças do suporte",
+      "valor": "Limites de temperatura, deformação e necessidade de TTAT conforme o código de projeto da tubulação",
+      "norma": "PETROBRAS-N-0115",
+      "item": "6.5.6",
+      "pagina": 37,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Qualificação de soldagem do suporte",
+      "valor": "Soldadores e procedimentos qualificados pelo ASME IX, com os requisitos do código (preaquecimento, TT, tenacidade)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "6.5.7",
+      "pagina": 37,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Inspeção das soldas — aço-carbono",
+      "valor": "100 % exame visual",
+      "norma": "PETROBRAS-N-0115",
+      "item": "6.5.8 a)",
+      "pagina": 37,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Inspeção das soldas — aço-liga e inox",
+      "valor": "100 % visual + 100 % LP ou PM",
+      "norma": "PETROBRAS-N-0115",
+      "item": "6.5.8 b)",
+      "pagina": 37,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Conferência topográfica",
+      "valor": "Antes da montagem, verificar se suportes metálicos e de concreto estão conforme o projeto",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.1.3",
+      "pagina": 42,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Soldas de suporte no tubo",
+      "valor": "Pelos procedimentos qualificados da executante (provisórios e definitivos)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "7.2.1",
+      "pagina": 46,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Suportes provisórios antes do teste",
+      "valor": "Removidos, exceto os não soldados necessários ao hidrostático (ex.: linhas de gás)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.2",
+      "pagina": 61,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Verificação da suportação para o teste",
+      "valor": "Inspecionar o sistema de suportes para o peso do fluido de teste; sem certeza do projeto, analisar; linhas de gás/vapor testadas com água em geral pedem suportes provisórios (APR)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.16; 11.2.17",
+      "pagina": 63,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Fabricação de suportes (B31.1)",
+      "valor": "Conforme para. 130",
+      "norma": "ASME-B31.1",
+      "item": "121.10",
+      "pagina": 70,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Acabamento dos pendurais (navio)",
+      "valor": "Sem trincas; carepa, ferrugem, escória e óleo removidos antes da pintura",
+      "norma": "ASTM-F708",
+      "item": "10.1",
+      "pagina": 4,
+      "grupo": "Fabricação, montagem e inspeção"
+    },
+    {
+      "parametro": "Duto de líquidos — fixação soldada (B31.4)",
+      "valor": "Tubo operando acima de 20 % do escoamento (Sy): toda fixação soldada vai num membro cilíndrico separado que envolve o tubo, soldado com solda circunferencial contínua",
+      "min": 20,
+      "unidade": "% Sy",
+      "norma": "ASME-B31.4",
+      "item": "404.9.1",
+      "pagina": 55,
+      "nota": "Texto de cópia OCR (colunas misturadas).",
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Duto de líquidos — suportes (B31.4)",
+      "valor": "Sem tensão local excessiva nem atrito axial/lateral que impeça o movimento; MSS SP-58/SP-69 aplicáveis; braços e amortecedores contra vibração; preferir fixações não integrais (braçadeiras, anéis)",
+      "norma": "ASME-B31.4",
+      "item": "404.9.1–404.9.4",
+      "pagina": 55,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Gasoduto — tubo exposto (B31.8)",
+      "valor": "Suportado para evitar/reduzir vibração e ancorado para não sobrecarregar equipamentos; suportes não podem impedir a dilatação entre âncoras; molas e braços onde preciso",
+      "norma": "ASME-B31.8",
+      "item": "834.1; 834.2",
+      "pagina": 42,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Gasoduto — materiais dos suportes permanentes",
+      "valor": "Duráveis e incombustíveis; projetados para não se desencaixarem com o movimento",
+      "norma": "ASME-B31.8",
+      "item": "834.3",
+      "pagina": 42,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Gasoduto — fixação com tensão circunferencial < 50 % SMYS",
+      "valor": "Suporte ou âncora pode ser soldado direto no tubo (prática estrutural)",
+      "norma": "ASME-B31.8",
+      "item": "834.5 (a)",
+      "pagina": 43,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Gasoduto — tensão circunferencial ≥ 50 % SMYS",
+      "valor": "Suporte por membro que envolve totalmente o tubo; tubo soldado só a ele, com solda contínua; suporte preso no membro envolvente, não no tubo",
+      "norma": "ASME-B31.8",
+      "item": "834.5 (b)",
+      "pagina": 43,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Juntas expostas de gasoduto",
+      "valor": "Resistir à força de extremidade = pressão de projeto × área interna + dilatação e peso; acoplamentos de compressão/luva precisam de travamento",
+      "norma": "ASME-B31.8",
+      "item": "834.4",
+      "pagina": 43,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Tubo plástico em navio — espaçamento",
+      "valor": "Pela tensão admissível e flecha máxima; nunca maior que o recomendado pelo fabricante; considerar dilatação, golpe de aríete, vibração e cargas externas",
+      "norma": "ABS-MVR-4-2022",
+      "item": "4-6-3/7.1.1",
+      "pagina": 566,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Tubo plástico em navio — apoio",
+      "valor": "Distribuir a carga em toda a largura do suporte e reduzir desgaste no contato; válvulas e juntas de expansão com suporte independente; permitir movimento relativo ao casco",
+      "norma": "ABS-MVR-4-2022",
+      "item": "4-6-3/7.1.2–7.1.4",
+      "pagina": 566,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Carga de pessoa no meio do vão (tubo plástico > 100 mm)",
+      "valor": "980 N (100 kgf) no meio do vão",
+      "min": 980,
+      "max": 980,
+      "unidade": "N",
+      "norma": "ABS-MVR-4-2022",
+      "item": "4-6-3/7.3",
+      "pagina": 566,
+      "cota": "esquemas/tubulacao-suportes-vaos.svg#vao",
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Juntas de expansão em navio",
+      "valor": "Tubos adjacentes suportados para a junta não carregar peso; junta não corrige desalinhamento; o mais perto possível de uma âncora (sem âncora: tirantes de controle)",
+      "norma": "ABS-MVR-4-2022",
+      "item": "4-6-2/9.5 i)–iii)",
+      "pagina": 539,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Pendural de bordo — comprimento máx. do pé (standoff)",
+      "valor": "Barra chata 18 in; tubo 30 in; cantoneira 42 in",
+      "norma": "ASTM-F708",
+      "item": "Fig. 1, nota 4",
+      "pagina": 2,
+      "nota": "Conversão nossa: 457 / 762 / 1 067 mm.",
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Pendural soldado direto no tubo (navio)",
+      "valor": "Só em tubos ferrosos normalmente secos (ex.: tubos de sondagem) com parede ≥ 0,200 in (5,1 mm); não onde houver desmontagem, vibração alta ou local inacessível",
+      "min": 5.1,
+      "unidade": "mm",
+      "norma": "ASTM-F708",
+      "item": "Fig. 5, notas 2–3",
+      "pagina": 4,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Pé de suporte feito de tubo (navio)",
+      "valor": "Não usar dentro de tanques",
+      "norma": "ASTM-F708",
+      "item": "9.1.4",
+      "pagina": 3,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "Tipos de pendural de bordo",
+      "valor": "26 montagens: tampa bipartida, cinta, soldado em U, U-bolt (com barra de desgaste ou tira de PTFE), banda J, braçadeira com perfilado, bloco plástico duplo/simples, pino soldado",
+      "norma": "ASTM-F708",
+      "item": "4.1",
+      "pagina": 1,
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    },
+    {
+      "parametro": "U-bolt de bordo — Ø da barra (Tabela 4)",
+      "valor": "1/4 in (NPS 1/4–1/2); 3/8 in (NPS 3/4–2); 1/2 in (NPS 2 1/2–5); 3/4 in (NPS 6–8); 1 1/8 in (NPS 10–12); 1 1/2 in (NPS 14–30); 2 in (NPS 32–36)",
+      "norma": "ASTM-F708",
+      "item": "Tabela 4",
+      "pagina": 11,
+      "nota": "A própria norma avisa que as medidas de U-bolt estão em revisão (algumas excessivas ou não comerciais). Faixas agrupadas por nós a partir da tabela.",
+      "grupo": "Dutos (B31.4/B31.8) e tubulação naval/offshore"
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "n0057-vao-b1",
+      "titulo": "Vão máximo entre suportes — N-0057 Tabela B.1: Flecha 6 mm (on site) — corrosão 1,6 mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "Anexo B, Tabela B.1",
+      "pagina": 72,
+      "unidade": "m",
+      "consulta": false,
+      "colunas": [
+        "NPS / schedule",
+        "Vão — tubo + água, temp. ambiente (m)",
+        "Isolamento 35–200 °C (mm)",
+        "Vão 35–200 °C (m)",
+        "Isolamento 201–330 °C (mm)",
+        "Vão 201–330 °C (m)",
+        "Isolamento 331–400 °C (mm)",
+        "Vão 331–400 °C (m)"
+      ],
+      "linhas": [
+        [
+          "1/2 — Sch 80",
+          2.7,
+          38,
+          2.3,
+          51,
+          2.1,
+          63,
+          1.9
+        ],
+        [
+          "1/2 — Sch 160",
+          2.8,
+          38,
+          2.4,
+          51,
+          2.2,
+          63,
+          2.0
+        ],
+        [
+          "1/2 — Sch XXS",
+          2.8,
+          38,
+          2.4,
+          51,
+          2.3,
+          63,
+          2.1
+        ],
+        [
+          "3/4 — Sch 80",
+          3.0,
+          38,
+          2.6,
+          51,
+          2.4,
+          63,
+          2.3
+        ],
+        [
+          "3/4 — Sch 160",
+          3.1,
+          38,
+          2.8,
+          51,
+          2.6,
+          63,
+          2.4
+        ],
+        [
+          "3/4 — Sch XXS",
+          3.1,
+          38,
+          2.8,
+          51,
+          2.6,
+          63,
+          2.5
+        ],
+        [
+          "1 — Sch 80",
+          3.4,
+          38,
+          3.1,
+          63,
+          2.8,
+          63,
+          2.7
+        ],
+        [
+          "1 — Sch 160",
+          3.5,
+          38,
+          3.2,
+          63,
+          2.9,
+          63,
+          2.9
+        ],
+        [
+          "1 — Sch XXS",
+          3.5,
+          38,
+          3.2,
+          63,
+          3.0,
+          63,
+          2.9
+        ],
+        [
+          "1 1/2 — Sch 80",
+          4.1,
+          51,
+          3.7,
+          63,
+          3.5,
+          63,
+          3.5
+        ],
+        [
+          "1 1/2 — Sch 160",
+          4.3,
+          51,
+          3.8,
+          63,
+          3.7,
+          63,
+          3.6
+        ],
+        [
+          "1 1/2 — Sch XXS",
+          4.3,
+          51,
+          3.9,
+          63,
+          3.8,
+          63,
+          3.7
+        ],
+        [
+          "2 — Sch 40",
+          4.4,
+          51,
+          3.9,
+          63,
+          3.7,
+          63,
+          3.7
+        ],
+        [
+          "2 — Sch 80",
+          4.6,
+          51,
+          4.2,
+          63,
+          4.0,
+          63,
+          4.0
+        ],
+        [
+          "2 — Sch 160",
+          4.8,
+          51,
+          4.4,
+          63,
+          4.3,
+          63,
+          4.2
+        ],
+        [
+          "2 — Sch XXS",
+          4.8,
+          51,
+          4.5,
+          63,
+          4.3,
+          63,
+          4.3
+        ],
+        [
+          "3 — Sch 40",
+          5.5,
+          63,
+          5.0,
+          63,
+          4.9,
+          63,
+          4.8
+        ],
+        [
+          "3 — Sch 80",
+          5.7,
+          63,
+          5.2,
+          63,
+          5.2,
+          63,
+          5.1
+        ],
+        [
+          "3 — Sch 160",
+          5.9,
+          63,
+          5.5,
+          63,
+          5.4,
+          63,
+          5.3
+        ],
+        [
+          "3 — Sch XXS",
+          5.9,
+          63,
+          5.5,
+          63,
+          5.5,
+          63,
+          5.4
+        ],
+        [
+          "4 — Sch 40",
+          6.2,
+          63,
+          5.7,
+          63,
+          5.6,
+          89,
+          5.4
+        ],
+        [
+          "4 — Sch 80",
+          6.5,
+          63,
+          6.0,
+          63,
+          6.0,
+          89,
+          5.7
+        ],
+        [
+          "4 — Sch 120",
+          6.6,
+          63,
+          6.2,
+          63,
+          6.1,
+          89,
+          5.9
+        ],
+        [
+          "4 — Sch 160",
+          6.7,
+          63,
+          6.3,
+          63,
+          6.2,
+          89,
+          6.0
+        ],
+        [
+          "4 — Sch XXS",
+          6.7,
+          63,
+          6.4,
+          63,
+          6.3,
+          89,
+          6.1
+        ],
+        [
+          "6 — Sch 40",
+          7.5,
+          63,
+          7.0,
+          89,
+          6.7,
+          102,
+          6.6
+        ],
+        [
+          "6 — Sch 80",
+          7.9,
+          63,
+          7.5,
+          89,
+          7.2,
+          102,
+          7.1
+        ],
+        [
+          "6 — Sch 120",
+          8.1,
+          63,
+          7.7,
+          89,
+          7.4,
+          102,
+          7.3
+        ],
+        [
+          "6 — Sch 160",
+          8.2,
+          63,
+          7.8,
+          89,
+          7.6,
+          102,
+          7.4
+        ],
+        [
+          "6 — Sch XXS",
+          8.2,
+          63,
+          7.9,
+          89,
+          7.6,
+          102,
+          7.5
+        ],
+        [
+          "8 — Sch 20",
+          8.1,
+          63,
+          7.6,
+          102,
+          7.3,
+          102,
+          7.2
+        ],
+        [
+          "8 — Sch 40",
+          8.5,
+          63,
+          8.0,
+          102,
+          7.7,
+          102,
+          7.6
+        ],
+        [
+          "8 — Sch 60",
+          8.8,
+          63,
+          8.3,
+          102,
+          8.0,
+          102,
+          7.9
+        ],
+        [
+          "8 — Sch 80",
+          9.0,
+          63,
+          8.6,
+          102,
+          8.3,
+          102,
+          8.1
+        ],
+        [
+          "8 — Sch 100",
+          9.1,
+          63,
+          8.7,
+          102,
+          8.4,
+          102,
+          8.3
+        ],
+        [
+          "8 — Sch 120",
+          9.2,
+          63,
+          8.9,
+          102,
+          8.6,
+          102,
+          8.5
+        ],
+        [
+          "8 — Sch 140",
+          9.3,
+          63,
+          8.9,
+          102,
+          8.7,
+          102,
+          8.5
+        ],
+        [
+          "8 — Sch XXS",
+          9.3,
+          63,
+          9.0,
+          102,
+          8.7,
+          102,
+          8.6
+        ],
+        [
+          "8 — Sch 160",
+          9.3,
+          63,
+          9.0,
+          102,
+          8.7,
+          102,
+          8.6
+        ],
+        [
+          "10 — Sch 20",
+          8.8,
+          63,
+          8.3,
+          102,
+          8.0,
+          102,
+          7.9
+        ],
+        [
+          "10 — Sch 40",
+          9.4,
+          63,
+          9.0,
+          102,
+          8.7,
+          102,
+          8.6
+        ],
+        [
+          "10 — Sch 60",
+          9.8,
+          63,
+          9.4,
+          102,
+          9.1,
+          102,
+          9.0
+        ],
+        [
+          "10 — Sch 80",
+          10.0,
+          63,
+          9.6,
+          102,
+          9.4,
+          102,
+          9.2
+        ],
+        [
+          "10 — Sch 100",
+          10.2,
+          63,
+          9.8,
+          102,
+          9.6,
+          102,
+          9.4
+        ],
+        [
+          "10 — Sch 120",
+          10.3,
+          63,
+          10.0,
+          102,
+          9.7,
+          102,
+          9.5
+        ],
+        [
+          "10 — Sch 140",
+          10.4,
+          63,
+          10.1,
+          102,
+          9.8,
+          102,
+          9.6
+        ],
+        [
+          "10 — Sch 160",
+          10.4,
+          63,
+          10.1,
+          102,
+          9.9,
+          102,
+          9.7
+        ],
+        [
+          "12 — Sch 20",
+          9.3,
+          63,
+          8.9,
+          102,
+          8.6,
+          126,
+          8.3
+        ],
+        [
+          "12 — Sch S",
+          10.1,
+          63,
+          9.7,
+          102,
+          9.4,
+          126,
+          9.1
+        ],
+        [
+          "12 — Sch 40",
+          10.2,
+          63,
+          9.8,
+          102,
+          9.5,
+          126,
+          9.3
+        ],
+        [
+          "12 — Sch XS",
+          10.6,
+          63,
+          10.1,
+          102,
+          9.8,
+          126,
+          9.6
+        ],
+        [
+          "12 — Sch 60",
+          10.7,
+          63,
+          10.3,
+          102,
+          10.0,
+          126,
+          9.8
+        ],
+        [
+          "12 — Sch 80",
+          10.9,
+          63,
+          10.6,
+          102,
+          10.3,
+          126,
+          10.0
+        ],
+        [
+          "12 — Sch 100",
+          11.1,
+          63,
+          10.8,
+          102,
+          10.5,
+          126,
+          10.2
+        ],
+        [
+          "12 — Sch 120",
+          11.3,
+          63,
+          10.9,
+          102,
+          10.6,
+          126,
+          10.4
+        ],
+        [
+          "12 — Sch 140",
+          11.3,
+          63,
+          11.0,
+          102,
+          10.7,
+          126,
+          10.5
+        ],
+        [
+          "12 — Sch 160",
+          11.4,
+          63,
+          11.1,
+          102,
+          10.8,
+          126,
+          10.6
+        ],
+        [
+          "14 — Sch 10",
+          9.6,
+          63,
+          9.2,
+          114,
+          8.8,
+          140,
+          8.6
+        ],
+        [
+          "14 — Sch 20",
+          10.1,
+          63,
+          9.7,
+          114,
+          9.3,
+          140,
+          9.0
+        ],
+        [
+          "14 — Sch S",
+          10.5,
+          63,
+          10.0,
+          114,
+          9.7,
+          140,
+          9.4
+        ],
+        [
+          "14 — Sch 40",
+          10.7,
+          63,
+          10.3,
+          114,
+          10.0,
+          140,
+          9.7
+        ],
+        [
+          "14 — Sch XS",
+          10.9,
+          63,
+          10.5,
+          114,
+          10.2,
+          140,
+          9.9
+        ],
+        [
+          "14 — Sch 60",
+          11.2,
+          63,
+          10.8,
+          114,
+          10.5,
+          140,
+          10.2
+        ],
+        [
+          "14 — Sch 80",
+          11.5,
+          63,
+          11.1,
+          114,
+          10.8,
+          140,
+          10.5
+        ],
+        [
+          "14 — Sch 100",
+          11.7,
+          63,
+          11.3,
+          114,
+          11.0,
+          140,
+          10.8
+        ],
+        [
+          "14 — Sch 120",
+          11.8,
+          63,
+          11.5,
+          114,
+          11.2,
+          140,
+          10.9
+        ],
+        [
+          "14 — Sch 140",
+          11.9,
+          63,
+          11.5,
+          114,
+          11.2,
+          140,
+          11.0
+        ],
+        [
+          "14 — Sch 160",
+          11.9,
+          63,
+          11.6,
+          114,
+          11.3,
+          140,
+          11.1
+        ],
+        [
+          "16 — Sch 10",
+          10.0,
+          63,
+          9.6,
+          114,
+          9.3,
+          140,
+          9.0
+        ],
+        [
+          "16 — Sch 20",
+          10.6,
+          63,
+          10.2,
+          114,
+          9.8,
+          140,
+          9.5
+        ],
+        [
+          "16 — Sch 30",
+          11.0,
+          63,
+          10.6,
+          114,
+          10.2,
+          140,
+          9.9
+        ],
+        [
+          "16 — Sch 40",
+          11.5,
+          63,
+          11.1,
+          114,
+          10.8,
+          140,
+          10.5
+        ],
+        [
+          "16 — Sch 60",
+          12.0,
+          63,
+          11.6,
+          114,
+          11.2,
+          140,
+          11.0
+        ],
+        [
+          "16 — Sch 80",
+          12.3,
+          63,
+          11.9,
+          114,
+          11.6,
+          140,
+          11.3
+        ],
+        [
+          "16 — Sch 100",
+          12.5,
+          63,
+          12.1,
+          114,
+          11.8,
+          140,
+          11.6
+        ],
+        [
+          "16 — Sch 120",
+          12.6,
+          63,
+          12.3,
+          114,
+          12.0,
+          140,
+          11.7
+        ],
+        [
+          "16 — Sch 140",
+          12.7,
+          63,
+          12.4,
+          114,
+          12.1,
+          140,
+          11.8
+        ],
+        [
+          "16 — Sch 160",
+          12.8,
+          63,
+          12.4,
+          114,
+          12.1,
+          140,
+          11.9
+        ],
+        [
+          "18 — Sch 10",
+          10.4,
+          63,
+          10.0,
+          114,
+          9.7,
+          140,
+          9.4
+        ],
+        [
+          "18 — Sch 20",
+          11.0,
+          63,
+          10.6,
+          114,
+          10.3,
+          140,
+          10.0
+        ],
+        [
+          "18 — Sch STD",
+          11.4,
+          63,
+          11.0,
+          114,
+          10.7,
+          140,
+          10.4
+        ],
+        [
+          "18 — Sch 30",
+          11.8,
+          63,
+          11.4,
+          114,
+          11.0,
+          140,
+          10.8
+        ],
+        [
+          "18 — Sch XS",
+          12.0,
+          63,
+          11.6,
+          114,
+          11.3,
+          140,
+          11.0
+        ],
+        [
+          "18 — Sch 40",
+          12.3,
+          63,
+          11.9,
+          114,
+          11.5,
+          140,
+          11.2
+        ],
+        [
+          "18 — Sch 60",
+          12.7,
+          63,
+          12.4,
+          114,
+          12.0,
+          140,
+          11.7
+        ],
+        [
+          "18 — Sch 80",
+          13.0,
+          63,
+          12.7,
+          114,
+          12.3,
+          140,
+          12.1
+        ],
+        [
+          "18 — Sch 100",
+          13.3,
+          63,
+          12.9,
+          114,
+          12.6,
+          140,
+          12.3
+        ],
+        [
+          "18 — Sch 120",
+          13.4,
+          63,
+          13.1,
+          114,
+          12.8,
+          140,
+          12.5
+        ],
+        [
+          "18 — Sch 140",
+          13.5,
+          63,
+          13.1,
+          114,
+          12.9,
+          140,
+          12.6
+        ],
+        [
+          "18 — Sch 160",
+          13.6,
+          63,
+          13.2,
+          114,
+          12.9,
+          140,
+          12.7
+        ],
+        [
+          "20 — Sch 10",
+          10.8,
+          63,
+          10.4,
+          114,
+          10.1,
+          140,
+          9.8
+        ],
+        [
+          "20 — Sch 20",
+          11.9,
+          63,
+          11.5,
+          114,
+          11.1,
+          140,
+          10.9
+        ],
+        [
+          "20 — Sch 30",
+          12.5,
+          63,
+          12.1,
+          114,
+          11.8,
+          140,
+          11.5
+        ],
+        [
+          "20 — Sch 40",
+          12.9,
+          63,
+          12.5,
+          114,
+          12.1,
+          140,
+          11.9
+        ],
+        [
+          "20 — Sch 60",
+          13.4,
+          63,
+          13.0,
+          114,
+          12.7,
+          140,
+          12.4
+        ],
+        [
+          "20 — Sch 80",
+          13.8,
+          63,
+          13.4,
+          114,
+          13.1,
+          140,
+          12.8
+        ],
+        [
+          "20 — Sch 100",
+          14.0,
+          63,
+          13.6,
+          114,
+          13.3,
+          140,
+          13.0
+        ],
+        [
+          "20 — Sch 120",
+          14.1,
+          63,
+          13.8,
+          114,
+          13.5,
+          140,
+          13.2
+        ],
+        [
+          "20 — Sch 140",
+          14.2,
+          63,
+          13.9,
+          114,
+          13.6,
+          140,
+          13.3
+        ],
+        [
+          "20 — Sch 160",
+          14.3,
+          63,
+          14.0,
+          114,
+          13.7,
+          140,
+          13.4
+        ],
+        [
+          "24 — Sch 10",
+          11.4,
+          63,
+          11.1,
+          114,
+          10.7,
+          140,
+          10.5
+        ],
+        [
+          "24 — Sch 20",
+          12.6,
+          63,
+          12.2,
+          114,
+          11.9,
+          140,
+          11.6
+        ],
+        [
+          "24 — Sch XS",
+          13.4,
+          63,
+          13.0,
+          114,
+          12.6,
+          140,
+          12.3
+        ],
+        [
+          "24 — Sch 30",
+          13.7,
+          63,
+          13.2,
+          114,
+          12.9,
+          140,
+          12.6
+        ],
+        [
+          "24 — Sch 40",
+          14.1,
+          63,
+          13.7,
+          114,
+          13.4,
+          140,
+          13.1
+        ],
+        [
+          "24 — Sch 60",
+          14.7,
+          63,
+          14.3,
+          114,
+          14.0,
+          140,
+          13.7
+        ],
+        [
+          "24 — Sch 80",
+          15.1,
+          63,
+          14.7,
+          114,
+          14.4,
+          140,
+          14.1
+        ],
+        [
+          "24 — Sch 100",
+          15.4,
+          63,
+          15.0,
+          114,
+          14.7,
+          140,
+          14.4
+        ],
+        [
+          "24 — Sch 120",
+          15.5,
+          63,
+          15.2,
+          114,
+          14.9,
+          140,
+          14.6
+        ],
+        [
+          "24 — Sch 140",
+          15.6,
+          63,
+          15.3,
+          114,
+          15.0,
+          140,
+          14.7
+        ],
+        [
+          "24 — Sch 160",
+          15.7,
+          63,
+          15.3,
+          114,
+          15.0,
+          140,
+          14.8
+        ]
+      ],
+      "nota": "Vão máximo para aço-carbono (mín. API 5L Gr. B), tubo cheio d'água, tensão Sh/2, tolerância de fabricação 12,5 %, sem sobrecarga no meio do vão; isolamento de silicato de cálcio com espessura econômica da N-550. Produto mais pesado que a água ou outras cargas: calcular por B.5. As 3 últimas linhas de NPS 8 (Sch 140, XXS, 160) foram lidas da imagem da página (texto extraído sem as colunas de isolamento).",
+      "figuras": [
+        "esquemas/tubulacao-suportes-vaos.svg"
+      ],
+      "cotas": {
+        "Vão — tubo + água, temp. ambiente (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 35–200 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 201–330 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 331–400 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao"
+      }
+    },
+    {
+      "id": "n0057-vao-b2",
+      "titulo": "Vão máximo entre suportes — N-0057 Tabela B.2: Flecha 6 mm (on site) — corrosão 3,2 mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "Anexo B, Tabela B.2",
+      "pagina": 75,
+      "unidade": "m",
+      "consulta": false,
+      "colunas": [
+        "NPS / schedule",
+        "Vão — tubo + água, temp. ambiente (m)",
+        "Isolamento 35–200 °C (mm)",
+        "Vão 35–200 °C (m)",
+        "Isolamento 201–330 °C (mm)",
+        "Vão 201–330 °C (m)",
+        "Isolamento 331–400 °C (mm)",
+        "Vão 331–400 °C (m)"
+      ],
+      "linhas": [
+        [
+          "1/2 — Sch 80",
+          2.0,
+          38,
+          1.7,
+          51,
+          1.6,
+          63,
+          1.5
+        ],
+        [
+          "1/2 — Sch 160",
+          2.5,
+          38,
+          2.1,
+          51,
+          1.9,
+          63,
+          1.8
+        ],
+        [
+          "1/2 — Sch XXS",
+          2.7,
+          38,
+          2.4,
+          51,
+          2.2,
+          63,
+          2.1
+        ],
+        [
+          "3/4 — Sch 80",
+          2.4,
+          38,
+          2.0,
+          51,
+          1.9,
+          63,
+          1.8
+        ],
+        [
+          "3/4 — Sch 160",
+          2.9,
+          38,
+          2.5,
+          51,
+          2.4,
+          63,
+          2.2
+        ],
+        [
+          "3/4 — Sch XXS",
+          3.0,
+          38,
+          2.7,
+          51,
+          2.6,
+          63,
+          2.4
+        ],
+        [
+          "1 — Sch 80",
+          2.9,
+          38,
+          2.6,
+          63,
+          2.4,
+          63,
+          2.3
+        ],
+        [
+          "1 — Sch 160",
+          3.3,
+          38,
+          3.0,
+          63,
+          2.7,
+          63,
+          2.7
+        ],
+        [
+          "1 — Sch XXS",
+          3.4,
+          38,
+          3.1,
+          63,
+          2.9,
+          63,
+          2.9
+        ],
+        [
+          "1 1/2 — Sch 80",
+          3.6,
+          51,
+          3.2,
+          63,
+          3.1,
+          63,
+          3.0
+        ],
+        [
+          "1 1/2 — Sch 160",
+          4.0,
+          51,
+          3.6,
+          63,
+          3.5,
+          63,
+          3.4
+        ],
+        [
+          "1 1/2 — Sch XXS",
+          4.2,
+          51,
+          3.8,
+          63,
+          3.7,
+          63,
+          3.6
+        ],
+        [
+          "2 — Sch 40",
+          3.3,
+          51,
+          2.9,
+          63,
+          2.8,
+          63,
+          2.8
+        ],
+        [
+          "2 — Sch 80",
+          4.2,
+          51,
+          3.7,
+          63,
+          3.6,
+          63,
+          3.6
+        ],
+        [
+          "2 — Sch 160",
+          4.6,
+          51,
+          4.2,
+          63,
+          4.1,
+          63,
+          4.0
+        ],
+        [
+          "2 — Sch XXS",
+          4.7,
+          51,
+          4.4,
+          63,
+          4.2,
+          63,
+          4.2
+        ],
+        [
+          "3 — Sch 40",
+          4.9,
+          63,
+          4.4,
+          63,
+          4.4,
+          63,
+          4.3
+        ],
+        [
+          "3 — Sch 80",
+          5.4,
+          63,
+          4.9,
+          63,
+          4.9,
+          63,
+          4.8
+        ],
+        [
+          "3 — Sch 160",
+          5.7,
+          63,
+          5.3,
+          63,
+          5.2,
+          63,
+          5.1
+        ],
+        [
+          "3 — Sch XXS",
+          5.8,
+          63,
+          5.4,
+          63,
+          5.4,
+          63,
+          5.3
+        ],
+        [
+          "4 — Sch 40",
+          5.6,
+          63,
+          5.1,
+          63,
+          5.1,
+          89,
+          4.8
+        ],
+        [
+          "4 — Sch 80",
+          6.1,
+          63,
+          5.7,
+          63,
+          5.6,
+          89,
+          5.4
+        ],
+        [
+          "4 — Sch 120",
+          6.4,
+          63,
+          6.0,
+          63,
+          5.9,
+          89,
+          5.7
+        ],
+        [
+          "4 — Sch 160",
+          6.5,
+          63,
+          6.1,
+          63,
+          6.1,
+          89,
+          5.8
+        ],
+        [
+          "4 — Sch XXS",
+          6.6,
+          63,
+          6.3,
+          63,
+          6.2,
+          89,
+          6.0
+        ],
+        [
+          "6 — Sch 40",
+          6.9,
+          63,
+          6.5,
+          89,
+          6.2,
+          102,
+          6.1
+        ],
+        [
+          "6 — Sch 80",
+          7.6,
+          63,
+          7.2,
+          89,
+          7.0,
+          102,
+          6.8
+        ],
+        [
+          "6 — Sch 120",
+          7.9,
+          63,
+          7.5,
+          89,
+          7.3,
+          102,
+          7.1
+        ],
+        [
+          "6 — Sch 160",
+          8.0,
+          63,
+          7.7,
+          89,
+          7.4,
+          102,
+          7.3
+        ],
+        [
+          "6 — Sch XXS",
+          8.1,
+          63,
+          7.7,
+          89,
+          7.5,
+          102,
+          7.4
+        ],
+        [
+          "8 — Sch 20",
+          7.3,
+          63,
+          6.9,
+          102,
+          6.6,
+          102,
+          6.5
+        ],
+        [
+          "8 — Sch 40",
+          7.9,
+          63,
+          7.5,
+          102,
+          7.2,
+          102,
+          7.1
+        ],
+        [
+          "8 — Sch 60",
+          8.4,
+          63,
+          8.0,
+          102,
+          7.7,
+          102,
+          7.6
+        ],
+        [
+          "8 — Sch 80",
+          8.7,
+          63,
+          8.3,
+          102,
+          8.0,
+          102,
+          7.9
+        ],
+        [
+          "8 — Sch 100",
+          8.9,
+          63,
+          8.5,
+          102,
+          8.2,
+          102,
+          8.1
+        ],
+        [
+          "8 — Sch 120",
+          9.1,
+          63,
+          8.7,
+          102,
+          8.4,
+          102,
+          8.3
+        ],
+        [
+          "8 — Sch 140",
+          9.1,
+          63,
+          8.8,
+          102,
+          8.5,
+          102,
+          8.4
+        ],
+        [
+          "8 — Sch XXS",
+          9.2,
+          63,
+          8.8,
+          102,
+          8.6,
+          102,
+          8.5
+        ],
+        [
+          "8 — Sch 160",
+          9.2,
+          63,
+          8.9,
+          102,
+          8.6,
+          102,
+          8.5
+        ],
+        [
+          "10 — Sch 20",
+          7.9,
+          63,
+          7.5,
+          102,
+          7.3,
+          102,
+          7.2
+        ],
+        [
+          "10 — Sch 40",
+          8.9,
+          63,
+          8.5,
+          102,
+          8.2,
+          102,
+          8.1
+        ],
+        [
+          "10 — Sch 60",
+          9.5,
+          63,
+          9.1,
+          102,
+          8.8,
+          102,
+          8.7
+        ],
+        [
+          "10 — Sch 80",
+          9.8,
+          63,
+          9.4,
+          102,
+          9.1,
+          102,
+          9.0
+        ],
+        [
+          "10 — Sch 100",
+          10.0,
+          63,
+          9.6,
+          102,
+          9.4,
+          102,
+          9.2
+        ],
+        [
+          "10 — Sch 120",
+          10.1,
+          63,
+          9.8,
+          102,
+          9.5,
+          102,
+          9.4
+        ],
+        [
+          "10 — Sch 140",
+          10.3,
+          63,
+          9.9,
+          102,
+          9.7,
+          102,
+          9.5
+        ],
+        [
+          "10 — Sch 160",
+          10.3,
+          63,
+          10.0,
+          102,
+          9.8,
+          102,
+          9.6
+        ],
+        [
+          "12 — Sch 20",
+          8.4,
+          63,
+          8.0,
+          102,
+          7.8,
+          126,
+          7.5
+        ],
+        [
+          "12 — Sch S",
+          9.6,
+          63,
+          9.2,
+          102,
+          8.9,
+          126,
+          8.7
+        ],
+        [
+          "12 — Sch 40",
+          9.8,
+          63,
+          9.4,
+          102,
+          9.1,
+          126,
+          8.8
+        ],
+        [
+          "12 — Sch XS",
+          10.2,
+          63,
+          9.8,
+          102,
+          9.5,
+          126,
+          9.3
+        ],
+        [
+          "12 — Sch 60",
+          10.4,
+          63,
+          10.0,
+          102,
+          9.7,
+          126,
+          9.5
+        ],
+        [
+          "12 — Sch 80",
+          10.7,
+          63,
+          10.3,
+          102,
+          10.0,
+          126,
+          9.8
+        ],
+        [
+          "12 — Sch 100",
+          11.0,
+          63,
+          10.6,
+          102,
+          10.3,
+          126,
+          10.1
+        ],
+        [
+          "12 — Sch 120",
+          11.1,
+          63,
+          10.8,
+          102,
+          10.5,
+          126,
+          10.3
+        ],
+        [
+          "12 — Sch 140",
+          11.2,
+          63,
+          10.9,
+          102,
+          10.6,
+          126,
+          10.4
+        ],
+        [
+          "12 — Sch 160",
+          11.3,
+          63,
+          11.0,
+          102,
+          10.7,
+          126,
+          10.5
+        ],
+        [
+          "14 — Sch 10",
+          8.7,
+          63,
+          8.3,
+          114,
+          8.0,
+          140,
+          7.8
+        ],
+        [
+          "14 — Sch 20",
+          9.4,
+          63,
+          9.0,
+          114,
+          8.7,
+          140,
+          8.4
+        ],
+        [
+          "14 — Sch S",
+          9.9,
+          63,
+          9.5,
+          114,
+          9.2,
+          140,
+          8.9
+        ],
+        [
+          "14 — Sch 40",
+          10.3,
+          63,
+          9.9,
+          114,
+          9.6,
+          140,
+          9.3
+        ],
+        [
+          "14 — Sch XS",
+          10.6,
+          63,
+          10.2,
+          114,
+          9.8,
+          140,
+          9.6
+        ],
+        [
+          "14 — Sch 60",
+          10.9,
+          63,
+          10.5,
+          114,
+          10.2,
+          140,
+          9.9
+        ],
+        [
+          "14 — Sch 80",
+          11.3,
+          63,
+          10.9,
+          114,
+          10.6,
+          140,
+          10.3
+        ],
+        [
+          "14 — Sch 100",
+          11.5,
+          63,
+          11.2,
+          114,
+          10.9,
+          140,
+          10.6
+        ],
+        [
+          "14 — Sch 120",
+          11.7,
+          63,
+          11.3,
+          114,
+          11.0,
+          140,
+          10.8
+        ],
+        [
+          "14 — Sch 140",
+          11.8,
+          63,
+          11.4,
+          114,
+          11.1,
+          140,
+          10.9
+        ],
+        [
+          "14 — Sch 160",
+          11.8,
+          63,
+          11.5,
+          114,
+          11.2,
+          140,
+          11.0
+        ],
+        [
+          "16 — Sch 10",
+          9.1,
+          63,
+          8.7,
+          114,
+          8.4,
+          140,
+          8.2
+        ],
+        [
+          "16 — Sch 20",
+          9.9,
+          63,
+          9.5,
+          114,
+          9.1,
+          140,
+          8.9
+        ],
+        [
+          "16 — Sch 30",
+          10.4,
+          63,
+          10.0,
+          114,
+          9.7,
+          140,
+          9.4
+        ],
+        [
+          "16 — Sch 40",
+          11.1,
+          63,
+          10.7,
+          114,
+          10.4,
+          140,
+          10.1
+        ],
+        [
+          "16 — Sch 60",
+          11.7,
+          63,
+          11.3,
+          114,
+          11.0,
+          140,
+          10.7
+        ],
+        [
+          "16 — Sch 80",
+          12.1,
+          63,
+          11.7,
+          114,
+          11.4,
+          140,
+          11.1
+        ],
+        [
+          "16 — Sch 100",
+          12.3,
+          63,
+          12.0,
+          114,
+          11.7,
+          140,
+          11.4
+        ],
+        [
+          "16 — Sch 120",
+          12.5,
+          63,
+          12.1,
+          114,
+          11.8,
+          140,
+          11.6
+        ],
+        [
+          "16 — Sch 140",
+          12.6,
+          63,
+          12.3,
+          114,
+          12.0,
+          140,
+          11.7
+        ],
+        [
+          "16 — Sch 160",
+          12.7,
+          63,
+          12.3,
+          114,
+          12.1,
+          140,
+          11.8
+        ],
+        [
+          "18 — Sch 10",
+          9.4,
+          63,
+          9.1,
+          114,
+          8.8,
+          140,
+          8.5
+        ],
+        [
+          "18 — Sch 20",
+          10.3,
+          63,
+          9.9,
+          114,
+          9.6,
+          140,
+          9.3
+        ],
+        [
+          "18 — Sch STD",
+          10.8,
+          63,
+          10.5,
+          114,
+          10.1,
+          140,
+          9.9
+        ],
+        [
+          "18 — Sch 30",
+          11.3,
+          63,
+          10.9,
+          114,
+          10.6,
+          140,
+          10.3
+        ],
+        [
+          "18 — Sch XS",
+          11.6,
+          63,
+          11.2,
+          114,
+          10.9,
+          140,
+          10.6
+        ],
+        [
+          "18 — Sch 40",
+          11.9,
+          63,
+          11.5,
+          114,
+          11.2,
+          140,
+          10.9
+        ],
+        [
+          "18 — Sch 60",
+          12.5,
+          63,
+          12.1,
+          114,
+          11.8,
+          140,
+          11.5
+        ],
+        [
+          "18 — Sch 80",
+          12.8,
+          63,
+          12.5,
+          114,
+          12.1,
+          140,
+          11.9
+        ],
+        [
+          "18 — Sch 100",
+          13.1,
+          63,
+          12.7,
+          114,
+          12.4,
+          140,
+          12.2
+        ],
+        [
+          "18 — Sch 120",
+          13.3,
+          63,
+          12.9,
+          114,
+          12.6,
+          140,
+          12.4
+        ],
+        [
+          "18 — Sch 140",
+          13.4,
+          63,
+          13.0,
+          114,
+          12.7,
+          140,
+          12.5
+        ],
+        [
+          "18 — Sch 160",
+          13.5,
+          63,
+          13.1,
+          114,
+          12.8,
+          140,
+          12.6
+        ],
+        [
+          "20 — Sch 10",
+          9.8,
+          63,
+          9.4,
+          114,
+          9.1,
+          140,
+          8.9
+        ],
+        [
+          "20 — Sch 20",
+          11.2,
+          63,
+          10.9,
+          114,
+          10.5,
+          140,
+          10.3
+        ],
+        [
+          "20 — Sch 30",
+          12.1,
+          63,
+          11.7,
+          114,
+          11.4,
+          140,
+          11.1
+        ],
+        [
+          "20 — Sch 40",
+          12.5,
+          63,
+          12.1,
+          114,
+          11.8,
+          140,
+          11.5
+        ],
+        [
+          "20 — Sch 60",
+          13.2,
+          63,
+          12.8,
+          114,
+          12.5,
+          140,
+          12.2
+        ],
+        [
+          "20 — Sch 80",
+          13.6,
+          63,
+          13.2,
+          114,
+          12.9,
+          140,
+          12.6
+        ],
+        [
+          "20 — Sch 100",
+          13.9,
+          63,
+          13.5,
+          114,
+          13.2,
+          140,
+          12.9
+        ],
+        [
+          "20 — Sch 120",
+          14.0,
+          63,
+          13.7,
+          114,
+          13.4,
+          140,
+          13.1
+        ],
+        [
+          "20 — Sch 140",
+          14.1,
+          63,
+          13.8,
+          114,
+          13.5,
+          140,
+          13.2
+        ],
+        [
+          "20 — Sch 160",
+          14.2,
+          63,
+          13.9,
+          114,
+          13.6,
+          140,
+          13.3
+        ],
+        [
+          "24 — Sch 10",
+          10.4,
+          63,
+          10.0,
+          114,
+          9.7,
+          140,
+          9.5
+        ],
+        [
+          "24 — Sch 20",
+          12.0,
+          63,
+          11.6,
+          114,
+          11.3,
+          140,
+          11.0
+        ],
+        [
+          "24 — Sch XS",
+          12.9,
+          63,
+          12.5,
+          114,
+          12.2,
+          140,
+          11.9
+        ],
+        [
+          "24 — Sch 30",
+          13.2,
+          63,
+          12.8,
+          114,
+          12.5,
+          140,
+          12.2
+        ],
+        [
+          "24 — Sch 40",
+          13.8,
+          63,
+          13.4,
+          114,
+          13.0,
+          140,
+          12.7
+        ],
+        [
+          "24 — Sch 60",
+          14.5,
+          63,
+          14.1,
+          114,
+          13.8,
+          140,
+          13.5
+        ],
+        [
+          "24 — Sch 80",
+          14.9,
+          63,
+          14.5,
+          114,
+          14.2,
+          140,
+          13.9
+        ],
+        [
+          "24 — Sch 100",
+          15.2,
+          63,
+          14.9,
+          114,
+          14.6,
+          140,
+          14.3
+        ],
+        [
+          "24 — Sch 120",
+          15.4,
+          63,
+          15.0,
+          114,
+          14.7,
+          140,
+          14.5
+        ],
+        [
+          "24 — Sch 140",
+          15.5,
+          63,
+          15.2,
+          114,
+          14.9,
+          140,
+          14.6
+        ],
+        [
+          "24 — Sch 160",
+          15.6,
+          63,
+          15.2,
+          114,
+          15.0,
+          140,
+          14.7
+        ]
+      ],
+      "nota": "Vão máximo para aço-carbono (mín. API 5L Gr. B), tubo cheio d'água, tensão Sh/2, tolerância de fabricação 12,5 %, sem sobrecarga no meio do vão; isolamento de silicato de cálcio com espessura econômica da N-550. Produto mais pesado que a água ou outras cargas: calcular por B.5.",
+      "figuras": [
+        "esquemas/tubulacao-suportes-vaos.svg"
+      ],
+      "cotas": {
+        "Vão — tubo + água, temp. ambiente (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 35–200 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 201–330 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 331–400 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao"
+      }
+    },
+    {
+      "id": "n0057-vao-b3",
+      "titulo": "Vão máximo entre suportes — N-0057 Tabela B.3: Flecha 25 mm (on site) — corrosão 1,6 mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "Anexo B, Tabela B.3",
+      "pagina": 78,
+      "unidade": "m",
+      "consulta": false,
+      "colunas": [
+        "NPS / schedule",
+        "Vão — tubo + água, temp. ambiente (m)",
+        "Isolamento 35–200 °C (mm)",
+        "Vão 35–200 °C (m)",
+        "Isolamento 201–330 °C (mm)",
+        "Vão 201–330 °C (m)",
+        "Isolamento 331–400 °C (mm)",
+        "Vão 331–400 °C (m)"
+      ],
+      "linhas": [
+        [
+          "1/2 — Sch 80",
+          3.8,
+          38,
+          3.2,
+          51,
+          3.0,
+          63,
+          2.8
+        ],
+        [
+          "1/2 — Sch 160",
+          3.9,
+          38,
+          3.4,
+          51,
+          3.1,
+          63,
+          2.9
+        ],
+        [
+          "1/2 — Sch XXS",
+          3.9,
+          38,
+          3.5,
+          51,
+          3.2,
+          63,
+          3.0
+        ],
+        [
+          "3/4 — Sch 80",
+          4.3,
+          38,
+          3.7,
+          51,
+          3.5,
+          63,
+          3.3
+        ],
+        [
+          "3/4 — Sch 160",
+          4.5,
+          38,
+          3.9,
+          51,
+          3.7,
+          63,
+          3.5
+        ],
+        [
+          "3/4 — Sch XXS",
+          4.5,
+          38,
+          4.0,
+          51,
+          3.8,
+          63,
+          3.6
+        ],
+        [
+          "1 — Sch 80",
+          4.9,
+          38,
+          4.4,
+          63,
+          3.9,
+          63,
+          3.9
+        ],
+        [
+          "1 — Sch 160",
+          5.0,
+          38,
+          4.5,
+          63,
+          4.2,
+          63,
+          4.1
+        ],
+        [
+          "1 — Sch XXS",
+          5.0,
+          38,
+          4.6,
+          63,
+          4.3,
+          63,
+          4.2
+        ],
+        [
+          "1 1/2 — Sch 80",
+          5.9,
+          51,
+          5.2,
+          63,
+          5.0,
+          63,
+          4.9
+        ],
+        [
+          "1 1/2 — Sch 160",
+          6.1,
+          51,
+          5.5,
+          63,
+          5.3,
+          63,
+          5.2
+        ],
+        [
+          "1 1/2 — Sch XXS",
+          6.1,
+          51,
+          5.6,
+          63,
+          5.4,
+          63,
+          5.3
+        ],
+        [
+          "2 — Sch 40",
+          6.2,
+          51,
+          5.5,
+          63,
+          5.3,
+          63,
+          5.2
+        ],
+        [
+          "2 — Sch 80",
+          6.6,
+          51,
+          6.0,
+          63,
+          5.8,
+          63,
+          5.7
+        ],
+        [
+          "2 — Sch 160",
+          6.9,
+          51,
+          6.3,
+          63,
+          6.1,
+          63,
+          6.0
+        ],
+        [
+          "2 — Sch XXS",
+          6.9,
+          51,
+          6.4,
+          63,
+          6.2,
+          63,
+          6.1
+        ],
+        [
+          "3 — Sch 40",
+          7.8,
+          63,
+          7.1,
+          63,
+          7.0,
+          63,
+          6.9
+        ],
+        [
+          "3 — Sch 80",
+          8.2,
+          63,
+          7.5,
+          63,
+          7.4,
+          63,
+          7.3
+        ],
+        [
+          "3 — Sch 160",
+          8.4,
+          63,
+          7.8,
+          63,
+          7.7,
+          63,
+          7.6
+        ],
+        [
+          "3 — Sch XXS",
+          8.4,
+          63,
+          7.9,
+          63,
+          7.8,
+          63,
+          7.7
+        ],
+        [
+          "4 — Sch 40",
+          8.9,
+          63,
+          8.1,
+          63,
+          8.0,
+          89,
+          7.6
+        ],
+        [
+          "4 — Sch 80",
+          9.3,
+          63,
+          8.6,
+          63,
+          8.5,
+          89,
+          8.1
+        ],
+        [
+          "4 — Sch 120",
+          9.5,
+          63,
+          8.9,
+          63,
+          8.8,
+          89,
+          8.4
+        ],
+        [
+          "4 — Sch 160",
+          9.6,
+          63,
+          9.0,
+          63,
+          8.9,
+          89,
+          8.5
+        ],
+        [
+          "4 — Sch XXS",
+          9.6,
+          63,
+          9.1,
+          63,
+          9.0,
+          89,
+          8.7
+        ],
+        [
+          "6 — Sch 40",
+          10.7,
+          63,
+          10.0,
+          89,
+          9.6,
+          102,
+          9.4
+        ],
+        [
+          "6 — Sch 80",
+          11.3,
+          63,
+          10.7,
+          89,
+          10.3,
+          102,
+          10.1
+        ],
+        [
+          "6 — Sch 120",
+          11.5,
+          63,
+          11.0,
+          89,
+          10.6,
+          102,
+          10.4
+        ],
+        [
+          "6 — Sch 160",
+          11.7,
+          63,
+          11.1,
+          89,
+          10.8,
+          102,
+          10.6
+        ],
+        [
+          "6 — Sch XXS",
+          11.7,
+          63,
+          11.2,
+          89,
+          10.9,
+          102,
+          10.7
+        ],
+        [
+          "8 — Sch 20",
+          11.6,
+          63,
+          10.9,
+          102,
+          10.4,
+          102,
+          10.3
+        ],
+        [
+          "8 — Sch 40",
+          12.1,
+          63,
+          11.5,
+          102,
+          11.0,
+          102,
+          10.9
+        ],
+        [
+          "8 — Sch 60",
+          12.5,
+          63,
+          11.9,
+          102,
+          11.5,
+          102,
+          11.3
+        ],
+        [
+          "8 — Sch 80",
+          12.8,
+          63,
+          12.3,
+          102,
+          11.8,
+          102,
+          11.6
+        ],
+        [
+          "8 — Sch 100",
+          13.0,
+          63,
+          12.5,
+          102,
+          12.1,
+          102,
+          11.9
+        ],
+        [
+          "8 — Sch 120",
+          13.2,
+          63,
+          12.7,
+          102,
+          12.3,
+          102,
+          12.1
+        ],
+        [
+          "8 — Sch 140",
+          13.3,
+          63,
+          12.8,
+          102,
+          12.4,
+          102,
+          12.2
+        ],
+        [
+          "8 — Sch XXS",
+          13.3,
+          63,
+          12.8,
+          102,
+          12.4,
+          102,
+          12.3
+        ],
+        [
+          "8 — Sch 160",
+          13.3,
+          63,
+          12.8,
+          102,
+          12.5,
+          102,
+          12.3
+        ],
+        [
+          "10 — Sch 20",
+          12.5,
+          63,
+          11.9,
+          102,
+          11.5,
+          102,
+          11.3
+        ],
+        [
+          "10 — Sch 40",
+          13.5,
+          63,
+          12.9,
+          102,
+          12.4,
+          102,
+          12.2
+        ],
+        [
+          "10 — Sch 60",
+          14.1,
+          63,
+          13.5,
+          102,
+          13.1,
+          102,
+          12.9
+        ],
+        [
+          "10 — Sch 80",
+          14.3,
+          63,
+          13.8,
+          102,
+          13.4,
+          102,
+          13.2
+        ],
+        [
+          "10 — Sch 100",
+          14.6,
+          63,
+          14.0,
+          102,
+          13.6,
+          102,
+          13.4
+        ],
+        [
+          "10 — Sch 120",
+          14.7,
+          63,
+          14.2,
+          102,
+          13.8,
+          102,
+          13.6
+        ],
+        [
+          "10 — Sch 140",
+          14.9,
+          63,
+          14.4,
+          102,
+          14.0,
+          102,
+          13.8
+        ],
+        [
+          "10 — Sch 160",
+          14.9,
+          63,
+          14.4,
+          102,
+          14.1,
+          102,
+          13.9
+        ],
+        [
+          "12 — Sch 20",
+          13.3,
+          63,
+          12.7,
+          102,
+          12.3,
+          126,
+          11.9
+        ],
+        [
+          "12 — Sch S",
+          14.4,
+          63,
+          13.8,
+          102,
+          13.4,
+          126,
+          13.0
+        ],
+        [
+          "12 — Sch 40",
+          14.6,
+          63,
+          14.0,
+          102,
+          13.6,
+          126,
+          13.2
+        ],
+        [
+          "12 — Sch XS",
+          15.1,
+          63,
+          14.5,
+          102,
+          14.1,
+          126,
+          13.7
+        ],
+        [
+          "12 — Sch 60",
+          15.3,
+          63,
+          14.7,
+          102,
+          14.3,
+          126,
+          13.9
+        ],
+        [
+          "12 — Sch 80",
+          15.6,
+          63,
+          15.1,
+          102,
+          14.7,
+          126,
+          14.3
+        ],
+        [
+          "12 — Sch 100",
+          15.9,
+          63,
+          15.4,
+          102,
+          15.0,
+          126,
+          14.6
+        ],
+        [
+          "12 — Sch 120",
+          16.1,
+          63,
+          15.6,
+          102,
+          15.2,
+          126,
+          14.9
+        ],
+        [
+          "12 — Sch 140",
+          16.2,
+          63,
+          15.7,
+          102,
+          15.3,
+          126,
+          15.0
+        ],
+        [
+          "12 — Sch 160",
+          16.3,
+          63,
+          15.8,
+          102,
+          15.4,
+          126,
+          15.1
+        ],
+        [
+          "14 — Sch 10",
+          13.7,
+          63,
+          13.1,
+          114,
+          12.6,
+          140,
+          12.3
+        ],
+        [
+          "14 — Sch 20",
+          14.4,
+          63,
+          13.8,
+          114,
+          13.3,
+          140,
+          12.9
+        ],
+        [
+          "14 — Sch S",
+          14.9,
+          63,
+          14.3,
+          114,
+          13.8,
+          140,
+          13.4
+        ],
+        [
+          "14 — Sch 40",
+          15.3,
+          63,
+          14.7,
+          114,
+          14.2,
+          140,
+          13.9
+        ],
+        [
+          "14 — Sch XS",
+          15.6,
+          63,
+          15.1,
+          114,
+          14.6,
+          140,
+          14.2
+        ],
+        [
+          "14 — Sch 60",
+          16.0,
+          63,
+          15.4,
+          114,
+          14.9,
+          140,
+          14.6
+        ],
+        [
+          "14 — Sch 80",
+          16.4,
+          63,
+          15.9,
+          114,
+          15.4,
+          140,
+          15.0
+        ],
+        [
+          "14 — Sch 100",
+          16.7,
+          63,
+          16.2,
+          114,
+          15.7,
+          140,
+          15.4
+        ],
+        [
+          "14 — Sch 120",
+          16.9,
+          63,
+          16.4,
+          114,
+          15.9,
+          140,
+          15.6
+        ],
+        [
+          "14 — Sch 140",
+          17.0,
+          63,
+          16.5,
+          114,
+          16.1,
+          140,
+          15.7
+        ],
+        [
+          "14 — Sch 160",
+          17.1,
+          63,
+          16.6,
+          114,
+          16.2,
+          140,
+          15.8
+        ],
+        [
+          "16 — Sch 10",
+          14.4,
+          63,
+          13.8,
+          114,
+          13.3,
+          140,
+          12.9
+        ],
+        [
+          "16 — Sch 20",
+          15.1,
+          63,
+          14.5,
+          114,
+          14.0,
+          140,
+          13.6
+        ],
+        [
+          "16 — Sch 30",
+          15.7,
+          63,
+          15.1,
+          114,
+          14.6,
+          140,
+          14.2
+        ],
+        [
+          "16 — Sch 40",
+          16.5,
+          63,
+          15.9,
+          114,
+          15.4,
+          140,
+          15.0
+        ],
+        [
+          "16 — Sch 60",
+          17.1,
+          63,
+          16.5,
+          114,
+          16.0,
+          140,
+          15.7
+        ],
+        [
+          "16 — Sch 80",
+          17.6,
+          63,
+          17.0,
+          114,
+          16.6,
+          140,
+          16.2
+        ],
+        [
+          "16 — Sch 100",
+          17.9,
+          63,
+          17.3,
+          114,
+          16.9,
+          140,
+          16.5
+        ],
+        [
+          "16 — Sch 120",
+          18.0,
+          63,
+          17.5,
+          114,
+          17.1,
+          140,
+          16.7
+        ],
+        [
+          "16 — Sch 140",
+          18.2,
+          63,
+          17.7,
+          114,
+          17.3,
+          140,
+          16.9
+        ],
+        [
+          "16 — Sch 160",
+          18.2,
+          63,
+          17.8,
+          114,
+          17.4,
+          140,
+          17.0
+        ],
+        [
+          "18 — Sch 10",
+          14.9,
+          63,
+          14.3,
+          114,
+          13.9,
+          140,
+          13.5
+        ],
+        [
+          "18 — Sch 20",
+          15.7,
+          63,
+          15.1,
+          114,
+          14.7,
+          140,
+          14.3
+        ],
+        [
+          "18 — Sch STD",
+          16.4,
+          63,
+          15.8,
+          114,
+          15.3,
+          140,
+          14.9
+        ],
+        [
+          "18 — Sch 30",
+          16.8,
+          63,
+          16.2,
+          114,
+          15.8,
+          140,
+          15.4
+        ],
+        [
+          "18 — Sch XS",
+          17.2,
+          63,
+          16.6,
+          114,
+          16.1,
+          140,
+          15.7
+        ],
+        [
+          "18 — Sch 40",
+          17.5,
+          63,
+          16.9,
+          114,
+          16.5,
+          140,
+          16.1
+        ],
+        [
+          "18 — Sch 60",
+          18.2,
+          63,
+          17.6,
+          114,
+          17.2,
+          140,
+          16.8
+        ],
+        [
+          "18 — Sch 80",
+          18.6,
+          63,
+          18.1,
+          114,
+          17.6,
+          140,
+          17.2
+        ],
+        [
+          "18 — Sch 100",
+          19.0,
+          63,
+          18.4,
+          114,
+          18.0,
+          140,
+          17.6
+        ],
+        [
+          "18 — Sch 120",
+          19.2,
+          63,
+          18.7,
+          114,
+          18.2,
+          140,
+          17.8
+        ],
+        [
+          "18 — Sch 140",
+          19.3,
+          63,
+          18.8,
+          114,
+          18.4,
+          140,
+          18.0
+        ],
+        [
+          "18 — Sch 160",
+          19.4,
+          63,
+          18.9,
+          114,
+          18.5,
+          140,
+          18.1
+        ],
+        [
+          "20 — Sch 10",
+          15.4,
+          63,
+          14.9,
+          114,
+          14.4,
+          140,
+          14.0
+        ],
+        [
+          "20 — Sch 20",
+          17.0,
+          63,
+          16.4,
+          114,
+          15.9,
+          140,
+          15.5
+        ],
+        [
+          "20 — Sch 30",
+          17.9,
+          63,
+          17.3,
+          114,
+          16.8,
+          140,
+          16.4
+        ],
+        [
+          "20 — Sch 40",
+          18.4,
+          63,
+          17.8,
+          114,
+          17.3,
+          140,
+          16.9
+        ],
+        [
+          "20 — Sch 60",
+          19.2,
+          63,
+          18.6,
+          114,
+          18.1,
+          140,
+          17.7
+        ],
+        [
+          "20 — Sch 80",
+          19.7,
+          63,
+          19.1,
+          114,
+          18.7,
+          140,
+          18.3
+        ],
+        [
+          "20 — Sch 100",
+          20.0,
+          63,
+          19.5,
+          114,
+          19.0,
+          140,
+          18.6
+        ],
+        [
+          "20 — Sch 120",
+          20.2,
+          63,
+          19.7,
+          114,
+          19.3,
+          140,
+          18.9
+        ],
+        [
+          "20 — Sch 140",
+          20.3,
+          63,
+          19.8,
+          114,
+          19.4,
+          140,
+          19.0
+        ],
+        [
+          "20 — Sch 160",
+          20.4,
+          63,
+          19.9,
+          114,
+          19.5,
+          140,
+          19.1
+        ],
+        [
+          "24 — Sch 10",
+          16.4,
+          63,
+          15.8,
+          114,
+          15.4,
+          140,
+          15.0
+        ],
+        [
+          "24 — Sch 20",
+          18.0,
+          63,
+          17.5,
+          114,
+          17.0,
+          140,
+          16.6
+        ],
+        [
+          "24 — Sch XS",
+          19.1,
+          63,
+          18.5,
+          114,
+          18.0,
+          140,
+          17.6
+        ],
+        [
+          "24 — Sch 30",
+          19.5,
+          63,
+          18.9,
+          114,
+          18.4,
+          140,
+          18.0
+        ],
+        [
+          "24 — Sch 40",
+          20.1,
+          63,
+          19.6,
+          114,
+          19.1,
+          140,
+          18.7
+        ],
+        [
+          "24 — Sch 60",
+          21.1,
+          63,
+          20.5,
+          114,
+          20.0,
+          140,
+          19.6
+        ],
+        [
+          "24 — Sch 80",
+          21.6,
+          63,
+          21.0,
+          114,
+          20.6,
+          140,
+          20.1
+        ],
+        [
+          "24 — Sch 100",
+          22.0,
+          63,
+          21.4,
+          114,
+          21.0,
+          140,
+          20.6
+        ],
+        [
+          "24 — Sch 120",
+          22.2,
+          63,
+          21.7,
+          114,
+          21.2,
+          140,
+          20.8
+        ],
+        [
+          "24 — Sch 140",
+          22.3,
+          63,
+          21.8,
+          114,
+          21.4,
+          140,
+          21.0
+        ],
+        [
+          "24 — Sch 160",
+          22.4,
+          63,
+          21.9,
+          114,
+          21.5,
+          140,
+          21.1
+        ]
+      ],
+      "nota": "Vão máximo para aço-carbono (mín. API 5L Gr. B), tubo cheio d'água, tensão Sh/2, tolerância de fabricação 12,5 %, sem sobrecarga no meio do vão; isolamento de silicato de cálcio com espessura econômica da N-550. Produto mais pesado que a água ou outras cargas: calcular por B.5.",
+      "figuras": [
+        "esquemas/tubulacao-suportes-vaos.svg"
+      ],
+      "cotas": {
+        "Vão — tubo + água, temp. ambiente (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 35–200 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 201–330 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 331–400 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao"
+      }
+    },
+    {
+      "id": "n0057-vao-b4",
+      "titulo": "Vão máximo entre suportes — N-0057 Tabela B.4: Flecha 25 mm (off site) — corrosão 3,2 mm",
+      "norma": "PETROBRAS-N-0057",
+      "item": "Anexo B, Tabela B.4",
+      "pagina": 81,
+      "unidade": "m",
+      "consulta": false,
+      "colunas": [
+        "NPS / schedule",
+        "Vão — tubo + água, temp. ambiente (m)",
+        "Isolamento 35–200 °C (mm)",
+        "Vão 35–200 °C (m)",
+        "Isolamento 201–330 °C (mm)",
+        "Vão 201–330 °C (m)",
+        "Isolamento 331–400 °C (mm)",
+        "Vão 331–400 °C (m)"
+      ],
+      "linhas": [
+        [
+          "1/2 — Sch 80",
+          2.9,
+          38,
+          2.4,
+          51,
+          2.2,
+          63,
+          2.1
+        ],
+        [
+          "1/2 — Sch 160",
+          3.5,
+          38,
+          3.0,
+          51,
+          2.8,
+          63,
+          2.6
+        ],
+        [
+          "1/2 — Sch XXS",
+          3.9,
+          38,
+          3.4,
+          51,
+          3.2,
+          63,
+          3.0
+        ],
+        [
+          "3/4 — Sch 80",
+          3.4,
+          38,
+          2.9,
+          51,
+          2.7,
+          63,
+          2.5
+        ],
+        [
+          "3/4 — Sch 160",
+          4.1,
+          38,
+          3.6,
+          51,
+          3.4,
+          63,
+          3.2
+        ],
+        [
+          "3/4 — Sch XXS",
+          ",3 (impresso assim)",
+          38,
+          3.9,
+          51,
+          3.7,
+          63,
+          3.5
+        ],
+        [
+          "1 — Sch 80",
+          4.2,
+          38,
+          3.7,
+          63,
+          3.4,
+          63,
+          3.3
+        ],
+        [
+          "1 — Sch 160",
+          4.7,
+          38,
+          4.3,
+          63,
+          3.9,
+          63,
+          3.8
+        ],
+        [
+          "1 — Sch XXS",
+          4.9,
+          38,
+          4.5,
+          63,
+          4.2,
+          63,
+          4.1
+        ],
+        [
+          "1 1/2 — Sch 80",
+          5.2,
+          51,
+          4.6,
+          63,
+          4.4,
+          63,
+          4.3
+        ],
+        [
+          "1 1/2 — Sch 160",
+          5.7,
+          51,
+          5.2,
+          63,
+          5.0,
+          63,
+          4.9
+        ],
+        [
+          "1 1/2 — Sch XXS",
+          6.0,
+          51,
+          5.5,
+          63,
+          5.3,
+          63,
+          5.2
+        ],
+        [
+          "2 — Sch 40",
+          4.7,
+          51,
+          4.2,
+          63,
+          4.0,
+          63,
+          4.0
+        ],
+        [
+          "2 — Sch 80",
+          5.9,
+          51,
+          5.4,
+          63,
+          5.2,
+          63,
+          5.1
+        ],
+        [
+          "2 — Sch 160",
+          6.6,
+          51,
+          6.0,
+          63,
+          5.8,
+          63,
+          5.8
+        ],
+        [
+          "2 — Sch XXS",
+          6.7,
+          51,
+          6.2,
+          63,
+          6.0,
+          63,
+          5.9
+        ],
+        [
+          "3 — Sch 40",
+          7.0,
+          63,
+          6.3,
+          63,
+          6.2,
+          63,
+          6.1
+        ],
+        [
+          "3 — Sch 80",
+          7.7,
+          63,
+          7.0,
+          63,
+          6.9,
+          63,
+          6.8
+        ],
+        [
+          "3 — Sch 160",
+          8.1,
+          63,
+          7.5,
+          63,
+          7.4,
+          63,
+          7.3
+        ],
+        [
+          "3 — Sch XXS",
+          8.3,
+          63,
+          7.8,
+          63,
+          7.7,
+          63,
+          7.5
+        ],
+        [
+          "4 — Sch 40",
+          8.0,
+          63,
+          7.4,
+          63,
+          7.3,
+          89,
+          6.9
+        ],
+        [
+          "4 — Sch 80",
+          8.8,
+          63,
+          8.2,
+          63,
+          8.1,
+          89,
+          7.7
+        ],
+        [
+          "4 — Sch 120",
+          9.1,
+          63,
+          8.6,
+          63,
+          8.5,
+          89,
+          8.1
+        ],
+        [
+          "4 — Sch 160",
+          9.3,
+          63,
+          8.8,
+          63,
+          8.7,
+          89,
+          8.3
+        ],
+        [
+          "4 — Sch XXS",
+          9.4,
+          63,
+          8.9,
+          63,
+          8.8,
+          89,
+          8.5
+        ],
+        [
+          "6 — Sch 40",
+          9.9,
+          63,
+          9.2,
+          89,
+          8.9,
+          102,
+          8.7
+        ],
+        [
+          "6 — Sch 80",
+          10.8,
+          63,
+          10.3,
+          89,
+          9.9,
+          102,
+          9.7
+        ],
+        [
+          "6 — Sch 120",
+          11.2,
+          63,
+          10.7,
+          89,
+          10.4,
+          102,
+          10.1
+        ],
+        [
+          "6 — Sch 160",
+          11.4,
+          63,
+          10.9,
+          89,
+          10.6,
+          102,
+          10.4
+        ],
+        [
+          "6 — Sch XXS",
+          11.5,
+          63,
+          11.1,
+          89,
+          10.8,
+          102,
+          10.5
+        ],
+        [
+          "8 — Sch 20",
+          10.5,
+          63,
+          9.9,
+          102,
+          9.5,
+          102,
+          9.3
+        ],
+        [
+          "8 — Sch 40",
+          11.4,
+          63,
+          10.8,
+          102,
+          10.3,
+          102,
+          10.2
+        ],
+        [
+          "8 — Sch 60",
+          12.0,
+          63,
+          11.4,
+          102,
+          11.0,
+          102,
+          10.8
+        ],
+        [
+          "8 — Sch 80",
+          12.4,
+          63,
+          11.9,
+          102,
+          11.4,
+          102,
+          11.3
+        ],
+        [
+          "8 — Sch 100",
+          12.7,
+          63,
+          12.2,
+          102,
+          11.8,
+          102,
+          11.6
+        ],
+        [
+          "8 — Sch 120",
+          12.9,
+          63,
+          12.4,
+          102,
+          12.0,
+          102,
+          11.9
+        ],
+        [
+          "8 — Sch 140",
+          13.1,
+          63,
+          12.6,
+          102,
+          12.2,
+          102,
+          12.0
+        ],
+        [
+          "8 — Sch XXS",
+          13.1,
+          63,
+          12.6,
+          102,
+          12.3,
+          102,
+          12.1
+        ],
+        [
+          "8 — Sch 160",
+          13.1,
+          63,
+          12.7,
+          102,
+          12.3,
+          102,
+          12.1
+        ],
+        [
+          "10 — Sch 20",
+          11.3,
+          63,
+          10.8,
+          102,
+          10.4,
+          102,
+          10.2
+        ],
+        [
+          "10 — Sch 40",
+          12.8,
+          63,
+          12.2,
+          102,
+          11.8,
+          102,
+          11.6
+        ],
+        [
+          "10 — Sch 60",
+          13.6,
+          63,
+          13.0,
+          102,
+          12.6,
+          102,
+          12.4
+        ],
+        [
+          "10 — Sch 80",
+          14.0,
+          63,
+          13.4,
+          102,
+          13.0,
+          102,
+          12.8
+        ],
+        [
+          "10 — Sch 100",
+          14.3,
+          63,
+          13.8,
+          102,
+          13.4,
+          102,
+          13.2
+        ],
+        [
+          "10 — Sch 120",
+          14.5,
+          63,
+          14.0,
+          102,
+          13.6,
+          102,
+          13.4
+        ],
+        [
+          "10 — Sch 140",
+          14.7,
+          63,
+          14.2,
+          102,
+          13.8,
+          102,
+          13.6
+        ],
+        [
+          "10 — Sch 160",
+          14.8,
+          63,
+          14.3,
+          102,
+          13.9,
+          102,
+          13.7
+        ],
+        [
+          "12 — Sch 20",
+          12.0,
+          63,
+          11.5,
+          102,
+          11.1,
+          126,
+          10.8
+        ],
+        [
+          "12 — Sch S",
+          13.7,
+          63,
+          13.1,
+          102,
+          12.7,
+          126,
+          12.4
+        ],
+        [
+          "12 — Sch 40",
+          13.9,
+          63,
+          13.4,
+          102,
+          13.0,
+          126,
+          12.6
+        ],
+        [
+          "12 — Sch XS",
+          14.6,
+          63,
+          14.0,
+          102,
+          13.6,
+          126,
+          13.2
+        ],
+        [
+          "12 — Sch 60",
+          14.9,
+          63,
+          14.3,
+          102,
+          13.9,
+          126,
+          13.5
+        ],
+        [
+          "12 — Sch 80",
+          15.3,
+          63,
+          14.8,
+          102,
+          14.4,
+          126,
+          14.0
+        ],
+        [
+          "12 — Sch 100",
+          15.6,
+          63,
+          15.1,
+          102,
+          14.7,
+          126,
+          14.4
+        ],
+        [
+          "12 — Sch 120",
+          15.9,
+          63,
+          15.4,
+          102,
+          15.0,
+          126,
+          14.7
+        ],
+        [
+          "12 — Sch 140",
+          16.0,
+          63,
+          15.5,
+          102,
+          15.1,
+          126,
+          14.8
+        ],
+        [
+          "12 — Sch 160",
+          16.1,
+          63,
+          15.7,
+          102,
+          15.3,
+          126,
+          15.0
+        ],
+        [
+          "14 — Sch 10",
+          12.4,
+          63,
+          11.9,
+          114,
+          11.4,
+          140,
+          11.1
+        ],
+        [
+          "14 — Sch 20",
+          13.5,
+          63,
+          12.9,
+          114,
+          12.4,
+          140,
+          12.1
+        ],
+        [
+          "14 — Sch S",
+          14.2,
+          63,
+          13.6,
+          114,
+          13.1,
+          140,
+          12.8
+        ],
+        [
+          "14 — Sch 40",
+          14.7,
+          63,
+          14.1,
+          114,
+          13.6,
+          140,
+          13.3
+        ],
+        [
+          "14 — Sch XS",
+          15.1,
+          63,
+          14.5,
+          114,
+          14.1,
+          140,
+          13.7
+        ],
+        [
+          "14 — Sch 60",
+          15.6,
+          63,
+          15.0,
+          114,
+          14.5,
+          140,
+          14.2
+        ],
+        [
+          "14 — Sch 80",
+          16.1,
+          63,
+          15.5,
+          114,
+          15.1,
+          140,
+          14.7
+        ],
+        [
+          "14 — Sch 100",
+          16.5,
+          63,
+          16.0,
+          114,
+          15.5,
+          140,
+          15.1
+        ],
+        [
+          "14 — Sch 120",
+          16.7,
+          63,
+          16.2,
+          114,
+          15.7,
+          140,
+          15.4
+        ],
+        [
+          "14 — Sch 140",
+          16.8,
+          63,
+          16.3,
+          114,
+          15.9,
+          140,
+          15.6
+        ],
+        [
+          "14 — Sch 160",
+          16.9,
+          63,
+          16.4,
+          114,
+          16.0,
+          140,
+          15.7
+        ],
+        [
+          "16 — Sch 10",
+          13.0,
+          63,
+          12.5,
+          114,
+          12.0,
+          140,
+          11.7
+        ],
+        [
+          "16 — Sch 20",
+          14.1,
+          63,
+          13.5,
+          114,
+          13.1,
+          140,
+          12.7
+        ],
+        [
+          "16 — Sch 30",
+          14.9,
+          63,
+          14.3,
+          114,
+          13.8,
+          140,
+          13.5
+        ],
+        [
+          "16 — Sch 40",
+          15.9,
+          63,
+          15.3,
+          114,
+          14.8,
+          140,
+          14.5
+        ],
+        [
+          "16 — Sch 60",
+          16.7,
+          63,
+          16.1,
+          114,
+          15.6,
+          140,
+          15.3
+        ],
+        [
+          "16 — Sch 80",
+          17.2,
+          63,
+          16.7,
+          114,
+          16.3,
+          140,
+          15.9
+        ],
+        [
+          "16 — Sch 100",
+          17.6,
+          63,
+          17.1,
+          114,
+          16.7,
+          140,
+          16.3
+        ],
+        [
+          "16 — Sch 120",
+          17.8,
+          63,
+          17.3,
+          114,
+          16.9,
+          140,
+          16.5
+        ],
+        [
+          "16 — Sch 140",
+          18.0,
+          63,
+          17.5,
+          114,
+          17.1,
+          140,
+          16.8
+        ],
+        [
+          "16 — Sch 160",
+          18.1,
+          63,
+          17.6,
+          114,
+          17.2,
+          140,
+          16.9
+        ],
+        [
+          "18 — Sch 10",
+          13.5,
+          63,
+          13.0,
+          114,
+          12.5,
+          140,
+          12.2
+        ],
+        [
+          "18 — Sch 20",
+          14.7,
+          63,
+          14.1,
+          114,
+          13.7,
+          140,
+          13.3
+        ],
+        [
+          "18 — Sch STD",
+          15.5,
+          63,
+          14.9,
+          114,
+          14.5,
+          140,
+          14.1
+        ],
+        [
+          "18 — Sch 30",
+          16.1,
+          63,
+          15.6,
+          114,
+          15.1,
+          140,
+          14.7
+        ],
+        [
+          "18 — Sch XS",
+          16.6,
+          63,
+          16.0,
+          114,
+          15.6,
+          140,
+          15.2
+        ],
+        [
+          "18 — Sch 40",
+          17.0,
+          63,
+          16.4,
+          114,
+          16.0,
+          140,
+          15.6
+        ],
+        [
+          "18 — Sch 60",
+          17.8,
+          63,
+          17.3,
+          114,
+          16.8,
+          140,
+          16.4
+        ],
+        [
+          "18 — Sch 80",
+          18.3,
+          63,
+          17.8,
+          114,
+          17.4,
+          140,
+          17.0
+        ],
+        [
+          "18 — Sch 100",
+          18.7,
+          63,
+          18.2,
+          114,
+          17.8,
+          140,
+          17.4
+        ],
+        [
+          "18 — Sch 120",
+          19.0,
+          63,
+          18.5,
+          114,
+          18.1,
+          140,
+          17.7
+        ],
+        [
+          "18 — Sch 140",
+          19.1,
+          63,
+          18.6,
+          114,
+          18.2,
+          140,
+          17.8
+        ],
+        [
+          "18 — Sch 160",
+          19.2,
+          63,
+          18.8,
+          114,
+          18.3,
+          140,
+          18.0
+        ],
+        [
+          "20 — Sch 10",
+          14.0,
+          63,
+          13.5,
+          114,
+          13.0,
+          140,
+          12.7
+        ],
+        [
+          "20 — Sch 20",
+          16.1,
+          63,
+          15.5,
+          114,
+          15.1,
+          140,
+          14.7
+        ],
+        [
+          "20 — Sch 30",
+          17.3,
+          63,
+          16.7,
+          114,
+          16.2,
+          140,
+          15.8
+        ],
+        [
+          "20 — Sch 40",
+          17.9,
+          63,
+          17.3,
+          114,
+          16.8,
+          140,
+          16.4
+        ],
+        [
+          "20 — Sch 60",
+          18.8,
+          63,
+          18.3,
+          114,
+          17.8,
+          140,
+          17.4
+        ],
+        [
+          "20 — Sch 80",
+          19.4,
+          63,
+          18.8,
+          114,
+          18.4,
+          140,
+          18.0
+        ],
+        [
+          "20 — Sch 100",
+          19.8,
+          63,
+          19.3,
+          114,
+          18.8,
+          140,
+          18.4
+        ],
+        [
+          "20 — Sch 120",
+          20.0,
+          63,
+          19.5,
+          114,
+          19.1,
+          140,
+          18.7
+        ],
+        [
+          "20 — Sch 140",
+          20.2,
+          63,
+          19.7,
+          114,
+          19.3,
+          140,
+          18.9
+        ],
+        [
+          "20 — Sch 160",
+          20.3,
+          63,
+          19.8,
+          114,
+          19.4,
+          140,
+          19.0
+        ],
+        [
+          "24 — Sch 10",
+          14.8,
+          63,
+          14.3,
+          114,
+          13.9,
+          140,
+          13.5
+        ],
+        [
+          "24 — Sch 20",
+          17.1,
+          63,
+          16.5,
+          114,
+          16.1,
+          140,
+          15.7
+        ],
+        [
+          "24 — Sch XS",
+          18.4,
+          63,
+          17.9,
+          114,
+          17.4,
+          140,
+          17.0
+        ],
+        [
+          "24 — Sch 30",
+          18.9,
+          63,
+          18.3,
+          114,
+          17.9,
+          140,
+          17.5
+        ],
+        [
+          "24 — Sch 40",
+          19.7,
+          63,
+          19.1,
+          114,
+          18.6,
+          140,
+          18.2
+        ],
+        [
+          "24 — Sch 60",
+          20.7,
+          63,
+          20.2,
+          114,
+          19.7,
+          140,
+          19.3
+        ],
+        [
+          "24 — Sch 80",
+          21.3,
+          63,
+          20.8,
+          114,
+          20.3,
+          140,
+          19.9
+        ],
+        [
+          "24 — Sch 100",
+          21.8,
+          63,
+          21.2,
+          114,
+          20.8,
+          140,
+          20.4
+        ],
+        [
+          "24 — Sch 120",
+          22.0,
+          63,
+          21.5,
+          114,
+          21.1,
+          140,
+          20.7
+        ],
+        [
+          "24 — Sch 140",
+          22.2,
+          63,
+          21.7,
+          114,
+          21.2,
+          140,
+          20.8
+        ],
+        [
+          "24 — Sch 160",
+          22.3,
+          63,
+          21.8,
+          114,
+          21.4,
+          140,
+          21.0
+        ]
+      ],
+      "nota": "Vão máximo para aço-carbono (mín. API 5L Gr. B), tubo cheio d'água, tensão Sh/2, tolerância de fabricação 12,5 %, sem sobrecarga no meio do vão; isolamento de silicato de cálcio com espessura econômica da N-550. Produto mais pesado que a água ou outras cargas: calcular por B.5. NPS 3/4 Sch XXS: a norma imprime ',3' no vão à temperatura ambiente (dígito faltando; pelas linhas vizinhas deve ficar entre 4,1 e 4,2 m — não confirmado).",
+      "figuras": [
+        "esquemas/tubulacao-suportes-vaos.svg"
+      ],
+      "cotas": {
+        "Vão — tubo + água, temp. ambiente (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 35–200 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 201–330 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão 331–400 °C (m)": "esquemas/tubulacao-suportes-vaos.svg#vao"
+      }
+    },
+    {
+      "id": "b311-tab-121-5",
+      "titulo": "Vão sugerido entre suportes — ASME B31.1 Tabela 121.5",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 121.5",
+      "pagina": 68,
+      "unidade": "m",
+      "consulta": false,
+      "colunas": [
+        "NPS",
+        "Vão — serviço com água (m)",
+        "Vão — serviço com água (ft)",
+        "Vão — vapor, gás ou ar (m)",
+        "Vão — vapor, gás ou ar (ft)"
+      ],
+      "linhas": [
+        [
+          "1",
+          2.1,
+          7,
+          2.7,
+          9
+        ],
+        [
+          "2",
+          3.0,
+          10,
+          4.0,
+          13
+        ],
+        [
+          "3",
+          3.7,
+          12,
+          4.6,
+          15
+        ],
+        [
+          "4",
+          4.3,
+          14,
+          5.2,
+          17
+        ],
+        [
+          "6",
+          5.2,
+          17,
+          6.4,
+          21
+        ],
+        [
+          "8",
+          5.8,
+          19,
+          7.3,
+          24
+        ],
+        [
+          "12",
+          7.0,
+          23,
+          9.1,
+          30
+        ],
+        [
+          "16",
+          8.2,
+          27,
+          10.7,
+          35
+        ],
+        [
+          "20",
+          9.1,
+          30,
+          11.9,
+          39
+        ],
+        [
+          "24",
+          9.8,
+          32,
+          12.8,
+          42
+        ]
+      ],
+      "nota": "Trechos retos horizontais de tubo standard ou mais grosso, até 400 °C (750 °F); viga biengastada, tensão de flexão ≤ 15,86 MPa (2 300 psi), tubo isolado cheio d'água (ou peso equivalente de aço para vapor/gás/ar), flecha de 2,5 mm (0,1 in). Não vale com cargas concentradas (flanges, válvulas) nem quando o vão é calculado.",
+      "figuras": [
+        "esquemas/tubulacao-suportes-vaos.svg"
+      ],
+      "cotas": {
+        "Vão — serviço com água (m)": "esquemas/tubulacao-suportes-vaos.svg#vao",
+        "Vão — vapor, gás ou ar (m)": "esquemas/tubulacao-suportes-vaos.svg#vao"
+      }
+    },
+    {
+      "id": "f708-tab-8",
+      "titulo": "Espaçamento de pendurais rígidos (navio) — ASTM F708 Tabela 8",
+      "norma": "ASTM-F708",
+      "item": "Tabela 8",
+      "pagina": 11,
+      "unidade": "m",
+      "consulta": false,
+      "colunas": [
+        "NPS",
+        "Espaçamento (ft)",
+        "Espaçamento (m)"
+      ],
+      "linhas": [
+        [
+          "1/2",
+          5,
+          1.52
+        ],
+        [
+          "3/4",
+          5,
+          1.52
+        ],
+        [
+          "1",
+          6,
+          1.82
+        ],
+        [
+          "1 1/4",
+          6,
+          1.82
+        ],
+        [
+          "1 1/2",
+          6,
+          1.82
+        ],
+        [
+          "2",
+          8,
+          2.44
+        ],
+        [
+          "2 1/2",
+          8,
+          2.44
+        ],
+        [
+          "3",
+          8,
+          2.44
+        ],
+        [
+          "3 1/2",
+          8,
+          2.44
+        ],
+        [
+          "4",
+          8,
+          2.44
+        ],
+        [
+          "5",
+          12,
+          3.65
+        ],
+        [
+          "6",
+          12,
+          3.65
+        ],
+        [
+          "8",
+          12,
+          3.65
+        ],
+        [
+          "10",
+          15,
+          4.57
+        ],
+        [
+          "12",
+          15,
+          "4,47 (sic)"
+        ],
+        [
+          "14",
+          15,
+          "4,47 (sic)"
+        ],
+        [
+          "16",
+          15,
+          "4,47 (sic)"
+        ],
+        [
+          "18",
+          15,
+          "4,47 (sic)"
+        ],
+        [
+          "20",
+          15,
+          "4,47 (sic)"
+        ],
+        [
+          "24",
+          20,
+          6.1
+        ],
+        [
+          "26",
+          20,
+          6.1
+        ],
+        [
+          "28",
+          20,
+          6.1
+        ],
+        [
+          "30",
+          20,
+          6.1
+        ],
+        [
+          "32",
+          20,
+          6.1
+        ],
+        [
+          "34",
+          20,
+          6.1
+        ],
+        [
+          "36",
+          20,
+          6.1
+        ]
+      ],
+      "nota": "Orientação geral para tubulação de bordo (≤ 343 °C); considerar cargas concentradas (risers, válvulas, grupos de conexões). A norma imprime 4,47 m para 15 ft nos NPS 12 a 20 — 15 ft = 4,57 m (como no NPS 10).",
+      "figuras": [
+        "esquemas/tubulacao-suportes-vaos.svg"
+      ],
+      "cotas": {
+        "Espaçamento (m)": "esquemas/tubulacao-suportes-vaos.svg#vao"
+      }
+    }
+  ]
+}
