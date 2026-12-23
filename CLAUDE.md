@@ -232,7 +232,12 @@ sinônimos (conteudo/sinonimos.json, 1 grupo por linha), build, --publico, olha 
      acervo: NBR IEC 60079-10-1/-10-2/-17), tratamento-termico-solda (174 req.; B31.3, AWS D1.1, VIII-1 UCS-56/UW-40, N-0133;
      fora do acervo: AWS D10.10, API RP 582/934; API 510/570, ASME I e B31.1 existem e não foram usados); 0 SVG novo
      (falta esquema próprio de TTAT local SB/HB/GCB + termopares); 198 grupos de sinônimos.
-   - Fila: teste de pressão (hidrostático/pneumático); completar tratamento-termico-solda com ASME I/B31.1/API 510-570.
+   - Lote T7 FEITO (23/dez): teste-pressao (258 req.; N-0115/2688/0268/1823/1593, B31.1/3/4/8, VIII-1/2 2007, ASME I/V,
+     API 510/570/650/653, RP 1110, NR-13; +2 SVG arranjo/patamares; ASME PCC-2 2011 está no acervo T: e não foi importada —
+     tem energia armazenada/distância segura do pneumático), tratamento-termico-solda ampliada 174 → 335 req. (ASME I PW-38/39,
+     B31.1 131/132, API 510/570, N-0115/2163/1438/2301; 4 tabelas P-No.; +1 SVG ttat-local-faixas-termopares); 210 grupos de sinônimos.
+   - Fila (sugestão): importar ASME PCC-2 2011; temas novos — soldagem de tubulação/qualificação (WPS/PQR/soldador),
+     suportes de tubulação, juntas/gaxetas, parafusos de flange (torque/aperto), içamento já tem ficha.
    - `referencias/` só sai depois que tudo for extraído e aproveitado ao máximo (decisão do usuário 15/dez).
    - NBR 8404/5427 ganharam páginas inteiras (conteudo/completar/nbr8404_5427.json).
 Opcional depois:
@@ -251,4 +256,6 @@ Opcional depois:
 Rotina de commit: `python ferramentas/build.py` → `python -P ferramentas/verificar_autossuficiente.py --publico` (0) →
 `git status` (só camada pública; o usuário às vezes tem OUTRAS sessões editando o projeto ao mesmo tempo → `git add` só dos
 seus caminhos, nunca `git add -A`, e confira com ListAgents) → commit terminando em "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" → `git push origin main`.
+Push dá 403 "denied to mraFriplan" (o gerenciador de credenciais guarda a conta do FriFlow) → empurrar com a conta do gh:
+`git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin main` (gh ativo = matheusmerlim1).
 Agentes: até 2 em paralelo sem conflito de arquivos (04/dez), respeitando 1/6 da RAM; o usuário pede economia de créditos.

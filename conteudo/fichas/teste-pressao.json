@@ -1,0 +1,2671 @@
+{
+  "id": "teste-pressao",
+  "titulo": "Teste de pressão e estanqueidade (hidrostático, pneumático, em serviço)",
+  "categoria": "Tubulação e flanges",
+  "resumo": "Teste hidrostático, pneumático, hidropneumático, teste sensível de vazamento e teste em serviço de tubulações, vasos de pressão, caldeiras e tanques: escolha do tipo de teste, pressão de teste (fator × pressão de projeto, correção St/S, limite por escoamento), tempo de patamar, temperatura mínima do metal, qualidade da água, manômetros, etapas do pneumático e distância de segurança, inspeção, reteste após reparo e teste periódico (NR-13).",
+  "palavras_chave": [
+    "teste de pressão",
+    "teste hidrostático",
+    "TH",
+    "hidrostático",
+    "hidroteste",
+    "hydrotest",
+    "hydrostatic test",
+    "pressure test",
+    "leak test",
+    "teste pneumático",
+    "pneumatic test",
+    "teste hidropneumático",
+    "hydropneumatic test",
+    "teste de estanqueidade",
+    "estanqueidade",
+    "tightness test",
+    "sensitive leak test",
+    "teste sensível",
+    "teste de bolhas",
+    "bubble test",
+    "caixa de vácuo",
+    "vacuum box",
+    "gás traçador",
+    "hélio",
+    "initial service leak test",
+    "teste em serviço",
+    "teste operacional",
+    "pressão de teste",
+    "PT",
+    "1,5 × P",
+    "1,3 × PMTA",
+    "1,43 MAWP",
+    "St/S",
+    "fator de teste",
+    "manômetro",
+    "pressure gauge",
+    "fundo de escala",
+    "peso morto",
+    "deadweight tester",
+    "registrador",
+    "vent",
+    "suspiro",
+    "dreno",
+    "patamar",
+    "hold time",
+    "tempo de teste",
+    "energia armazenada",
+    "stored energy",
+    "área de exclusão",
+    "exclusion zone",
+    "distância segura",
+    "TNT",
+    "fratura frágil",
+    "brittle fracture",
+    "MDMT",
+    "temperatura mínima do metal",
+    "cloretos",
+    "água de teste",
+    "chloride",
+    "água potável",
+    "raquete",
+    "flange cego",
+    "blind",
+    "reteste",
+    "retest",
+    "golden weld",
+    "solda de fechamento",
+    "closure weld",
+    "recalque",
+    "settlement",
+    "enchimento do tanque",
+    "filling rate",
+    "proof test",
+    "teste de prova",
+    "PG-99",
+    "UG-99",
+    "UG-100",
+    "UG-102",
+    "345",
+    "137",
+    "437.4",
+    "841.3",
+    "N-2688",
+    "N-0115",
+    "N-0268",
+    "N-1593",
+    "API 510",
+    "API 570",
+    "API 653",
+    "NR-13"
+  ],
+  "relacionadas": [
+    "tubulacao-processo",
+    "vaso-pressao-asme-viii",
+    "nr-13-caldeiras-vasos",
+    "tanque-armazenamento-atmosferico",
+    "valvulas",
+    "end-inspecao-solda",
+    "tratamento-termico-solda"
+  ],
+  "figuras": [
+    {
+      "arquivo": "esquemas/teste-pressao-arranjo.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — arranjo de teste de pressão: vents nos pontos altos, dreno, manômetros no topo e no ponto baixo, válvula de alívio do teste, bomba e área de exclusão de raio R.",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.19; Anexo F, F.5.3",
+      "pagina": 63,
+      "grupo": [
+        "Pneumático — etapas, energia armazenada e área de exclusão",
+        "Manômetros e instrumentos",
+        "Preparação do sistema para o teste"
+      ]
+    },
+    {
+      "arquivo": "esquemas/teste-pressao-patamares.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — teste hidrostático, pressão × tempo: patamar de inspeção inicial, patamar na pressão de teste sem inspeção, inspeção final em pressão reduzida e taxas de subida/descida.",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.8, Figura 1",
+      "pagina": 26,
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção"
+    },
+    {
+      "arquivo": "esquemas/duto-teste-pressao-perfil.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — teste de pressão de duto: ponto alto, correção de cota, instrumentos e faixa de segurança.",
+      "norma": "API-RP-1110",
+      "item": "3.4; 3.6",
+      "pagina": 9,
+      "grupo": "Pressão de teste — tubulações e dutos"
+    },
+    {
+      "arquivo": "esquemas/recalque-pinos-tanque.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — pinos de recalque no teste hidrostático de tanque.",
+      "norma": "API-650",
+      "item": "7.3.6.5",
+      "pagina": 133,
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque"
+    }
+  ],
+  "requisitos": [
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (B31.3) — quando o pneumático/hidropneumático pode substituir o hidrostático",
+      "valor": "Só se o proprietário considerar o hidrostático impraticável; reconhece-se o perigo da energia armazenada no gás comprimido",
+      "norma": "ASME-B31.3",
+      "item": "345.1 (b)",
+      "pagina": 122
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (B31.3) — teste alternativo (sem hidrostático nem pneumático): condições",
+      "valor": "Hidrostático danificaria revestimento/isolamento interno, contaminaria processo sensível à umidade, exigiria grandes modificações de suporte ou traria risco de fratura frágil; E pneumático traria risco indevido de liberação de energia ou de fratura frágil",
+      "norma": "ASME-B31.3",
+      "item": "345.1 (c)",
+      "pagina": 122,
+      "nota": "As duas condições têm de valer juntas. O teste alternativo (345.9) = 100 % RT/UT das soldas de topo, LP/PM das demais, análise de flexibilidade e teste sensível (345.8)."
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (B31.3) — teste alternativo: exame das soldas",
+      "valor": "Soldas circunferenciais, longitudinais e helicoidais: 100 % RT ou 100 % UT; demais soldas (inclusive de suportes soldados): LP ou PM",
+      "norma": "ASME-B31.3",
+      "item": "345.9.1",
+      "pagina": 125
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação categoria M (fluido tóxico)",
+      "valor": "Teste sensível (345.8) obrigatório além do teste requerido; teste em serviço inicial NÃO se aplica",
+      "norma": "ASME-B31.3",
+      "item": "M345",
+      "pagina": 152
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação de alta pressão (cap. IX) — testes que NÃO substituem o requerido",
+      "valor": "Teste em serviço inicial, teste sensível e teste alternativo não podem ser usados no lugar do teste de K345.1",
+      "norma": "ASME-B31.3",
+      "item": "K345.1 (f)",
+      "pagina": 178
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação não metálica — teste pneumático",
+      "valor": "Só com aprovação do proprietário; tubulação de PVC e CPVC NÃO pode ser testada pneumaticamente",
+      "norma": "ASME-B31.3",
+      "item": "A345.5.1; A345.5.2 (b)",
+      "pagina": 146
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (B31.1) — quando usar teste pneumático",
+      "valor": "Só se o proprietário especificar ou permitir; recomendado apenas quando o sistema não pode ser cheio de água ou quando traços do fluido de teste não são tolerados",
+      "norma": "ASME-B31.1",
+      "item": "137.5.1",
+      "pagina": 128
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (B31.1) — teste com espectrômetro de massa / haleto",
+      "valor": "Quando o proprietário exigir sensibilidade maior que a do hidrostático/pneumático; usar vazamento de referência calibrado com taxa ≤ ao vazamento máximo admissível do sistema",
+      "norma": "ASME-B31.1",
+      "item": "137.6.1; 137.6.2",
+      "pagina": 129
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (B31.1) — teste em serviço inicial",
+      "valor": "Quando o proprietário especificar e outros testes não forem práticos; elevar gradualmente à pressão normal de operação e manter ≥ 10 min; NÃO vale para tubulação externa de caldeira",
+      "min": 10,
+      "unidade": "min",
+      "norma": "ASME-B31.1",
+      "item": "137.7.1; 137.7.2",
+      "pagina": 129
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Oleoduto (B31.4) — hidrostático ou teste de vazamento",
+      "valor": "Sistema operando com tensão circunferencial > 20 % do SMYS: teste hidrostático (437.4.1); ≤ 20 % do SMYS: pode ser só o teste de vazamento (437.4.3)",
+      "norma": "ASME-B31.4",
+      "item": "437.1.4 (a)",
+      "pagina": 77,
+      "nota": "Texto de cópia OCR em duas colunas (leitura conferida no trecho)."
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Vaso (VIII-2) — quando o pneumático pode substituir o hidrostático",
+      "valor": "Peso do líquido causaria distorção permanente visível; vaso não pode ser seco e o serviço não tolera traços do líquido; fratura frágil não é modo de falha crível nas condições do teste; ou pneumático monitorado por emissão acústica (Seção V, Art. 12)",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.1.1 b)",
+      "pagina": 945,
+      "nota": "Basta UMA das condições, respeitados os END adicionais exigidos. Na VIII-1 (UG-100) as condições são só as duas primeiras — ver ficha vaso-pressao-asme-viii."
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Vaso (VIII-2) — teste hidropneumático",
+      "valor": "Para vaso parcialmente cheio de líquido: regras do pneumático; a pressão total acima do líquido não pode levar a tensão de membrana geral acima de 80 % do escoamento mínimo na temperatura de teste",
+      "max": 80,
+      "unidade": "% Sy",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.4.1",
+      "pagina": 950
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Vaso (VIII-1) — teste hidropneumático",
+      "valor": "Alternativa ao pneumático com o vaso parcialmente cheio: nível de líquido tal que a tensão máxima (com a pressão pneumática) em qualquer ponto ou nos suportes ≤ 1,3 × tensão admissível × eficiência de junta",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-100, nota 35",
+      "pagina": 116
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Vaso de pressão (Petrobras, fabricação) — pneumático e hidropneumático",
+      "valor": "Só excepcionalmente, com autorização prévia da Petrobras e procedimento específico aprovado",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.6",
+      "pagina": 24
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Vaso de pressão testado pneumaticamente (projeto Petrobras)",
+      "valor": "Todas as soldas com radiografia total; soldas da saia, bocais e dispositivos de içamento 100 % PM ou LP antes do teste",
+      "norma": "PETROBRAS-N-0253",
+      "item": "15.2",
+      "pagina": 31
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Vaso (VIII-1) testado pneumaticamente — END adicional",
+      "valor": "Exame em todo o comprimento, para detectar trincas, de todas as soldas em torno de aberturas e de todas as soldas de acessórios (inclusive não pressurizados) com garganta > 1/4 in (6 mm)",
+      "min": 6,
+      "unidade": "mm",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UW-50",
+      "pagina": 181
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (Petrobras) — tipo de teste",
+      "valor": "Teste de pressão preferencialmente hidrostático; pneumático só onde houver restrição ao hidrostático (atender Anexo F); categoria M: além do teste de pressão, teste de estanqueidade (sensitive leak test, Seção V Art. 10)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11",
+      "pagina": 60
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (Petrobras) — dispensa de teste de pressão",
+      "valor": "Classe de inspeção I (fluido categoria D): teste operacional em vez de teste de pressão; linhas abertas para a atmosfera: dispensadas; linhas com limpeza química: limpar antes do teste",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11",
+      "pagina": 60
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (Petrobras) — quando o pneumático é aceito",
+      "valor": "Linhas de ar de instrumentos e de serviço; nos demais casos só com autorização da Petrobras e procedimento aprovado",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.1.1",
+      "pagina": 60
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Tubulação (Petrobras) — sistemas sem pressão ou ≤ 0,02 MPa",
+      "valor": "Drenagem e serviços de pouca responsabilidade: podem ficar cheios de água por 24 h, sem pressão aplicada, para ver vazamentos",
+      "min": 24,
+      "unidade": "h",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.5.3",
+      "pagina": 66
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Pneumático em tubulação (Petrobras) — preferível quando",
+      "valor": "Grande dificuldade de obter líquido em quantidade/qualidade; resíduo do fluido de teste prejudica a qualidade do produto; ou resíduo + produto formaria meio corrosivo",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.3",
+      "pagina": 103
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Pneumático de tubulação incorporando vaso (Petrobras)",
+      "valor": "Vaso já testado na pressão do seu código; pressão de projeto do vaso > pressão do pneumático da tubulação; temperatura do teste ≥ 17 °C acima da temperatura mínima de projeto do vaso; volume do vaso entra no cálculo da energia",
+      "min": 17,
+      "unidade": "°C acima da TMP",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.3",
+      "pagina": 104
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — pneumático ou hidropneumático",
+      "valor": "Permitido, mas restrito a quando o líquido for inviável: o vaso com gás armazena energia muito maior que no hidrostático na mesma pressão",
+      "norma": "PETROBRAS-N-2688",
+      "item": "7",
+      "pagina": 12
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "Vaso em serviço (API 510) — quando usar pneumático",
+      "valor": "Quando o hidrostático for impraticável por suporte/fundação limitados, revestimento refratário ou razões de processo; riscos avaliados por inspetor ou engenheiro; no mínimo as precauções do código ASME",
+      "norma": "API-510",
+      "item": "5.8.5",
+      "pagina": 29
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 — ST/S quando o sistema não tem tubo ou mistura materiais",
+      "valor": "Sem tubo: usar outro componente (exceto suportes e parafusos) para ST/S; vários materiais em comprimentos equivalentes: usar a MENOR razão ST/S calculada",
+      "norma": "ASME-B31.3",
+      "item": "345.4.2 (c)",
+      "pagina": 124,
+      "nota": "Fator 1,5 × P e eq. (24) PT = 1,5·P·ST/S estão na ficha tubulacao-processo."
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 — redução da pressão de teste (limite)",
+      "valor": "Se a PT levar a tensão circunferencial ou longitudinal (com espessura mínima do tubo) acima do escoamento na temperatura de teste, ou passar de 1,5 × o rating do componente, reduzir até o menor desses limites",
+      "norma": "ASME-B31.3",
+      "item": "345.2.1 (a)",
+      "pagina": 122
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 — tubulação com junta de expansão sem restrição",
+      "valor": "Testar sem restrições temporárias até 150 % da pressão de projeto da junta; acima disso, se as ancoragens não resistirem ao empuxo, remover a junta ou instalar restrição temporária",
+      "max": 150,
+      "unidade": "% da pressão de projeto da junta",
+      "norma": "ASME-B31.3",
+      "item": "345.3.3 (a)",
+      "pagina": 123
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 — junta de expansão de fole testada pelo fabricante",
+      "valor": "Se a PT do sistema passar da pressão do teste de fábrica (Apêndice X), reduzir a PT do sistema à pressão do teste do fabricante",
+      "norma": "ASME-B31.3",
+      "item": "345.3.3 (c)",
+      "pagina": 123
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 — tubulação encamisada (jacketed)",
+      "valor": "Linha interna: testar pela maior PT entre pressão interna e externa de projeto (antes de fechar a camisa, se for preciso ver as juntas); camisa: pela condição de projeto da camisa (pode ser menor se a engenharia especificar)",
+      "norma": "ASME-B31.3",
+      "item": "345.2.5",
+      "pagina": 122
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 — tubulação só para vácuo",
+      "valor": "Alternativa ao teste com pressão interna: teste de vazamento a vácuo pelo método/critério do proprietário, com procedimento escrito pela Seção V Art. 10 e pessoal qualificado (T-120)",
+      "norma": "ASME-B31.3",
+      "item": "345.2.4 (b)",
+      "pagina": 122
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 cap. IX (alta pressão) — pressão hidrostática de componentes e soldas",
+      "valor": "PT ≥ 1,25 × P; se a temperatura de projeto > temperatura de teste: PT = 1,25·P·ST/S (eq. 38, tensões da Tabela K-1)",
+      "norma": "ASME-B31.3",
+      "item": "K345.4.2",
+      "pagina": 179
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 cap. IX — teste do sistema instalado",
+      "valor": "≥ 110 % da pressão de projeto, além do teste de componentes e soldas (dispensado se esse teste já foi feito no sistema instalado)",
+      "min": 110,
+      "unidade": "% de P",
+      "norma": "ASME-B31.3",
+      "item": "K345.1 (b) (c)",
+      "pagina": 178
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 cap. IX — PSV no teste do sistema instalado",
+      "valor": "Com aprovação do proprietário, as PSV podem ficar; a PT pode ser reduzida para não abri-las, mas nunca abaixo de 90 % do menor ajuste",
+      "min": 90,
+      "unidade": "% do menor ajuste",
+      "norma": "ASME-B31.3",
+      "item": "K345.1 (d)",
+      "pagina": 178
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 cap. IX — limite por escoamento através da espessura",
+      "valor": "Se a tensão na superfície EXTERNA passar de Syt (temperatura de teste), reduzir a PT até não passar",
+      "norma": "ASME-B31.3",
+      "item": "K345.2.1 (a)",
+      "pagina": 178
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 cap. IX — pneumático",
+      "valor": "Mesma pressão do hidrostático de K345.4.2 (1,25 × P corrigido)",
+      "norma": "ASME-B31.3",
+      "item": "K345.5.4",
+      "pagina": 179
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.3 — tubulação não metálica",
+      "valor": "PT ≥ 1,5 × P e ≤ 1,5 × a pressão nominal máxima do componente de menor rating; termoplástico com temperatura de projeto acima da de teste: eq. (24) com S e ST da Tabela B-1",
+      "norma": "ASME-B31.3",
+      "item": "A345.4.2",
+      "pagina": 146
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.1 — pressão do teste hidrostático",
+      "valor": "≥ 1,5 × pressão de projeto em qualquer ponto; ≤ pressão de teste admissível de componentes não isolados (vasos, bombas, válvulas) e ≤ limites de 102.3.3(B)",
+      "min": 1.5,
+      "unidade": "× P",
+      "norma": "ASME-B31.1",
+      "item": "137.4.5",
+      "pagina": 128
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.1 — tensão máxima durante o teste",
+      "valor": "Tensão circunferencial ≤ 90 % do escoamento (0,2 %) na temperatura de teste; soma das longitudinais (pressão + pesos) ≤ 90 % do escoamento",
+      "max": 90,
+      "unidade": "% Sy",
+      "norma": "ASME-B31.1",
+      "item": "102.3.3 (B)",
+      "pagina": 35
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.1 — pressão do teste pneumático",
+      "valor": "De 1,2 a 1,5 × pressão de projeto, sem passar a pressão de teste admissível de componentes não isolados",
+      "min": 1.2,
+      "max": 1.5,
+      "unidade": "× P",
+      "norma": "ASME-B31.1",
+      "item": "137.5.5",
+      "pagina": 129,
+      "nota": "Diverge da B31.3 (1,1 a 1,33 × P): siga o código de projeto da linha."
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.1 — tubulação externa de caldeira (BEP)",
+      "valor": "Teste hidrostático conforme PG-99 da Seção I, na presença do Inspetor Autorizado",
+      "norma": "ASME-B31.1",
+      "item": "137.3.1",
+      "pagina": 128
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.4 — teste hidrostático (tensão > 20 % SMYS)",
+      "valor": "≥ 1,25 × pressão interna de projeto em qualquer ponto, por ≥ 4 h",
+      "min": 1.25,
+      "unidade": "× P",
+      "norma": "ASME-B31.4",
+      "item": "437.4.1 (a)",
+      "pagina": 78,
+      "nota": "Texto de cópia OCR em duas colunas.",
+      "cota": "esquemas/duto-teste-pressao-perfil.svg#desnivel-teste"
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.4 — trecho não inspecionado visualmente sob teste",
+      "valor": "Depois do teste de resistência, teste de vazamento a ≥ 1,1 × pressão de projeto por ≥ 4 h",
+      "min": 1.1,
+      "unidade": "× P",
+      "norma": "ASME-B31.4",
+      "item": "437.4.1 (a)(2)",
+      "pagina": 78,
+      "nota": "Texto de cópia OCR em duas colunas."
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.4 — tensão > 90 % SMYS no teste",
+      "valor": "Se a PT gerar tensão circunferencial (espessura nominal) > 90 % do SMYS: cuidado especial contra deformação excessiva do tubo",
+      "norma": "ASME-B31.4",
+      "item": "437.4.1 (a)",
+      "pagina": 78
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.4 — teste com petróleo líquido (em vez de água)",
+      "valor": "Só fora de mar, cidades e áreas povoadas; edificações a até 90 m (300 ft) desocupadas enquanto a tensão ≥ 50 % SMYS; patrulha contínua e comunicação ao longo do trecho",
+      "norma": "ASME-B31.4",
+      "item": "437.4.1 (c)",
+      "pagina": 78,
+      "cota": "esquemas/duto-teste-pressao-perfil.svg#faixa-edificacao"
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.4 — teste de vazamento (tensão ≤ 20 % SMYS)",
+      "valor": "Hidrostático ou pneumático por ≥ 1 h, a ≥ 1,25 × pressão de projeto; pneumático proibido se a pressão de teste passar de 7 bar (100 psi)",
+      "min": 1,
+      "unidade": "h",
+      "norma": "ASME-B31.4",
+      "item": "437.4.3",
+      "pagina": 78
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.8 — teste de resistência (tensão ≥ 30 % SMYS)",
+      "valor": "Mantido por ≥ 2 h, depois da construção e antes da operação",
+      "min": 2,
+      "unidade": "h",
+      "norma": "ASME-B31.8",
+      "item": "841.321",
+      "pagina": 54
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.8 — classe de locação 3 e 4",
+      "valor": "Hidrostático a ≥ 1,4 × pressão máxima de operação; ar a 1,1 × MOP só se o solo estiver a ≤ 0 °C (32 °F) ou faltar água de qualidade",
+      "norma": "ASME-B31.8",
+      "item": "841.322 (d)",
+      "pagina": 55,
+      "nota": "Tabela completa por classe de locação abaixo."
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.8 — ar em classe 3 e 4 (condições)",
+      "valor": "Tensão no teste < 50 % SMYS (classe 3) ou < 40 % SMYS (classe 4); MOP ≤ 80 % da pressão de teste; tubo novo com fator de junta E = 1,00",
+      "norma": "ASME-B31.8",
+      "item": "841.325",
+      "pagina": 55
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.8 — segurança no teste com ar ou gás",
+      "valor": "Afastar da área quem não trabalha no teste desde que a tensão sobe de 50 % SMYS até a de teste e até a pressão voltar à MOP",
+      "norma": "ASME-B31.8",
+      "item": "841.36",
+      "pagina": 56
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.8 — teste de vazamento com ar/gás antes do teste de resistência",
+      "valor": "Se o teste de resistência for a ≥ 20 % SMYS com ar/gás: teste de vazamento entre 100 psi e a pressão de 20 % SMYS, ou percorrer a linha com tensão mantida em ~20 % SMYS",
+      "norma": "ASME-B31.8",
+      "item": "841.343",
+      "pagina": 55
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.8 — linha em serviço: teste de resistência para integridade",
+      "valor": "Tensão ≥ 90 % SMYS no trecho de menor pressão de projeto; com SCC: ≥ 100 % SMYS no ponto alto; sem como calcular % SMYS: ≥ 1,10 × MAOP; teste de vazamento depois a ≥ 1,10 × MAOP",
+      "norma": "ASME-B31.8",
+      "item": "851.12.1",
+      "pagina": 87
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "B31.8 — linha em serviço: tempo do teste de resistência",
+      "valor": "≥ 1/2 h (SCC: até estabilizar, em geral 1/2 h ou menos)",
+      "min": 30,
+      "unidade": "min",
+      "norma": "ASME-B31.8",
+      "item": "851.12.2",
+      "pagina": 87
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "Oleoduto (API RP 1110) — taxa de pressurização",
+      "valor": "Ao chegar a 80–90 % da pressão de teste, reduzir a taxa, sobretudo se o teste for perto de 100 % do SMYS",
+      "norma": "API-RP-1110",
+      "item": "Seção 3 (procedimento)",
+      "pagina": 11,
+      "nota": "Texto OCR em duas colunas."
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "Oleoduto (API RP 1110) — manômetro de peso morto",
+      "valor": "Mede em incrementos ≤ 1 psi (6,7 kPa), com certificado de calibração",
+      "norma": "API-RP-1110",
+      "item": "3.4 i",
+      "pagina": 9,
+      "nota": "Texto OCR em duas colunas.",
+      "cota": "esquemas/duto-teste-pressao-perfil.svg#tomada-registro"
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "Tubulação (Petrobras) — pressão de teste",
+      "valor": "A do projeto; na falta, pelo código: em geral hidrostático = 150 % da pressão de projeto corrigida pela tensão admissível na temperatura de teste; pneumático = 110 % da pressão de projeto",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.5.1",
+      "pagina": 65
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "Tubulação (Petrobras) — coluna hidrostática",
+      "valor": "Se a coluna de líquido levar algum componente acima da sua pressão máxima admissível: tirar o componente do sistema ou reduzir a PT",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.5.2",
+      "pagina": 65
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "Tubulação (Petrobras) — equipamentos testados junto",
+      "valor": "Equipamentos já testados podem ser retestados com a linha; a PT não pode passar, em nenhum ponto, a PT permitida para o equipamento",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.6",
+      "pagina": 62
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "Tubulação classe 150 (Petrobras) — limite em válvula de bloqueio",
+      "valor": "Pode-se limitar o sistema com a válvula da linha, mas a PT não pode passar a pressão de teste de estanqueidade da válvula (certificado) e a jusante fica aberta para a atmosfera",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.10, Nota",
+      "pagina": 62
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-1 — teste por pressão calculada",
+      "valor": "Por acordo usuário × fabricante: PT no topo = menor valor, entre os elementos, de 1,3 × a pressão-base calculada (Apêndice 3-2) menos a coluna hidrostática no elemento",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(c)",
+      "pagina": 115,
+      "nota": "Fator 1,3 × PMTA × (S teste / S projeto), inspeção a PT/1,3 e pneumático 1,1 × estão na ficha vaso-pressao-asme-viii."
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-1 — limite superior da pressão hidrostática",
+      "valor": "A Divisão 1 não fixa limite superior; se a PT passar do valor de UG-99(c) e houver distorção permanente visível, o Inspetor pode rejeitar o vaso",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(d)",
+      "pagina": 115
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-1 — vaso só para vácuo",
+      "valor": "Hidrostático interno (ou pneumático, se impraticável) a ≥ 1,3 × (pressão atmosférica − pressão absoluta interna mínima de projeto)",
+      "min": 1.3,
+      "unidade": "× ΔP",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(f)",
+      "pagina": 115
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-1 — unidade combinada (câmaras com elemento comum)",
+      "valor": "Câmaras independentes: testar cada uma sem pressão na vizinha; elemento comum projetado para a diferencial: ≥ 1,3 × a pressão diferencial marcada (corrigida pela temperatura), depois as câmaras juntas limitando a diferencial",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(e)",
+      "pagina": 115
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-1 — limite do pneumático",
+      "valor": "Nunca acima de 1,1 × a pressão-base do teste calculado (Apêndice 3-2); vaso esmaltado: ≥ PMTA, sem precisar passar dela",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-100(b)",
+      "pagina": 116
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-1 — teste de prova para fixar PMTA (proof test)",
+      "valor": "Peça cuja resistência não pode ser calculada; não pode ter sido submetida antes a mais de 1,3 × a PMTA pretendida (corrigida pela temperatura); teste por escoamento só se Sy/Su ≤ 0,625",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-101(a)(2); UG-101(c)",
+      "pagina": 117
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — pressão hidrostática mínima",
+      "valor": "PT = o maior entre 1,43 × PMTA (eq. 8.1) e 1,25 × PMTA × ST/S (eq. 8.2); ST/S = menor razão dos materiais de pressão, exceto parafusos",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.2.1 a) b)",
+      "pagina": 948
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — onde vale a PT",
+      "valor": "No topo do vaso na posição de teste; PT + coluna hidrostática entram nas equações de projeto para checar o vaso em teste",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.2.1 c)",
+      "pagina": 948
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — limite de tensão no hidrostático",
+      "valor": "Pm ≤ 0,95 Sy; Pm + Pb ≤ 1,43 Sy (Pm ≤ 0,67 Sy) ou ≤ (2,43 Sy − 1,5 Pm) (0,67 Sy < Pm ≤ 0,95 Sy)",
+      "max": 95,
+      "unidade": "% Sy (membrana)",
+      "norma": "ASME-VIII-2-2007",
+      "item": "4.1.6.2 a)",
+      "pagina": 230
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — pressão pneumática mínima",
+      "valor": "PT = 1,15 × PMTA × ST/S (eq. 8.3); vaso esmaltado: ≥ PMTA",
+      "min": 1.15,
+      "unidade": "× PMTA × ST/S",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.3.1",
+      "pagina": 949
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — limite de tensão no pneumático",
+      "valor": "Pm ≤ 0,80 Sy; Pm + Pb ≤ 1,20 Sy (Pm ≤ 0,67 Sy) ou ≤ (2,20 Sy − 1,5 Pm) (0,67 Sy < Pm ≤ 0,8 Sy)",
+      "max": 80,
+      "unidade": "% Sy (membrana)",
+      "norma": "ASME-VIII-2-2007",
+      "item": "4.1.6.2 b)",
+      "pagina": 231
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — vaso só para vácuo",
+      "valor": "Pressão interna de teste ≥ 1,43 × (pressão atmosférica − pressão absoluta interna mínima de projeto)",
+      "min": 1.43,
+      "unidade": "× ΔP",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.1.3.1",
+      "pagina": 946,
+      "nota": "Na VIII-1 o fator é 1,3 (UG-99(f))."
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — vaso encamisado",
+      "valor": "Vaso interno atmosférico/vácuo: testar só a camisa, com a PMTA = diferencial camisa × vaso; camisa com pressão e vácuo: a maior das duas pressões de teste; camisa de vaso vitrificado: ≥ PMTA da camisa (sem precisar passar)",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.1.3.2",
+      "pagina": 946
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — vaso revestido (lining)",
+      "valor": "Após o hidrostático, inspecionar por dentro se há infiltração pelas juntas do revestimento; se o fluido ficar atrás do revestimento e a operação passar do seu ponto de ebulição, aquecer devagar na fábrica para expulsá-lo",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.1.3.5",
+      "pagina": 947
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "VIII-2 — vaso multicamadas",
+      "valor": "Teste pneumático proibido quando se usa o procedimento de 4.13.12.2 para medir o contato entre camadas",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.1.3.6",
+      "pagina": 947
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Caldeira (Seção I) — 1º estágio do hidrostático",
+      "valor": "Subir gradualmente até ≥ 1,5 × PMTA (da placa); nenhuma parte acima de 90 % do escoamento (0,2 %) em tensão de membrana geral; não é preciso inspeção detalhada nesse estágio",
+      "min": 1.5,
+      "unidade": "× PMTA",
+      "norma": "ASME-I-2007",
+      "item": "PG-99.1",
+      "pagina": 97
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Caldeira (Seção I) — 2º estágio (inspeção)",
+      "valor": "Reduzir para a PMTA e manter enquanto a caldeira é examinada; metal ≤ 50 °C (120 °F) durante o exame detalhado",
+      "max": 50,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "PG-99.2",
+      "pagina": 97
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Caldeira (Seção I) — onde vale a pressão",
+      "valor": "Pressões de teste (mín. e máx.) referem-se ao ponto mais alto da caldeira; válvulas de segurança não precisam entrar no teste",
+      "norma": "ASME-I-2007",
+      "item": "PG-99",
+      "pagina": 97
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Gerador de vapor de circulação forçada (Seção I)",
+      "valor": "1º estágio: ≥ 1,5 × PMTA na saída do superaquecedor, e ≥ 1,25 × PMTA de qualquer parte (exceto BEP); 2º estágio: ≥ PMTA na saída do superaquecedor",
+      "norma": "ASME-I-2007",
+      "item": "PG-99.3",
+      "pagina": 97
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Caldeira (Seção I) — tambores e partes soldadas",
+      "valor": "≥ 1,5 × PMTA (oficina ou campo)",
+      "min": 1.5,
+      "unidade": "× PMTA",
+      "norma": "ASME-I-2007",
+      "item": "PW-54.1",
+      "pagina": 142
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Vaso em serviço (API 510) — pressão do teste de código",
+      "valor": "Pelo código de projeto; VIII-1 a partir da adenda de 1999 (ou CC 2290/2278): 1,3 × PMTA × (S teste / S projeto); anterior a 1999: 1,5 × PMTA × (S teste / S projeto)",
+      "norma": "API-510",
+      "item": "5.8.2.1",
+      "pagina": 28
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Vaso em serviço (API 510) — teste após reparo sem ser de código",
+      "valor": "Pressão definida pelo proprietário/usuário",
+      "norma": "API-510",
+      "item": "5.8.2.2",
+      "pagina": 28
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Vaso Petrobras — tensão no teste (combinação de cargas II)",
+      "valor": "Pressão de teste + peso cheio d'água + cargas permanentes: tensão ≤ 90 % do limite de elasticidade na temperatura ambiente; partes não pressurizadas: admissível básica + 33,3 %",
+      "max": 90,
+      "unidade": "% Sy",
+      "norma": "PETROBRAS-N-0253",
+      "item": "Tabela 1, condição II",
+      "pagina": 9
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Vaso Petrobras — testado na horizontal",
+      "valor": "Vaso que opera vertical pode ser testado na horizontal, corrigindo a PT de fábrica para corresponder à PT da placa (calculada para a posição de operação)",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.1.3",
+      "pagina": 23
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Vaso Petrobras — o que fica indicado no desenho",
+      "valor": "PMTA, PMA (novo e frio) e pressão de teste hidrostático (pela Seção VIII)",
+      "norma": "PETROBRAS-N-0253",
+      "item": "15.1",
+      "pagina": 31
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — sistema com vários equipamentos",
+      "valor": "PT limitada pelo componente de menor pressão admissível e escolhida para atender, isoladamente, o exigido para cada equipamento",
+      "norma": "PETROBRAS-N-2688",
+      "item": "4.5",
+      "pagina": 5
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — o que considerar na PT",
+      "valor": "Código de projeto e de inspeção em serviço, condições de projeto × operação, risco e localização, qualidade da água, histórico de inspeções e testes, descontinuidades e PMTA atual",
+      "norma": "PETROBRAS-N-2688",
+      "item": "6.1.1",
+      "pagina": 9
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "Caldeira aquotubular (Petrobras) — limite",
+      "valor": "PT não pode passar dos limites da Seção I; instalar válvula de alívio ou disco de ruptura",
+      "norma": "PETROBRAS-N-1823",
+      "item": "11.8.1; 11.8.2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tubulação (Petrobras) — água do hidrostático",
+      "valor": "Água doce, cloretos ≤ 50 ppm com certificado de análise, limpa, não agressiva ao tubo e aos internos de válvulas, sem hidrocarbonetos; inibidor de corrosão e bactericida quando preciso (considerar o descarte)",
+      "max": 50,
+      "unidade": "ppm Cl⁻",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.4.1",
+      "pagina": 65
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tubulação (Petrobras) — fluidos alternativos",
+      "valor": "Água salgada, hidrocarbonetos, gás inerte ou ar só quando não houver água doce, com APR e aprovação da fiscalização",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.4.2",
+      "pagina": 65
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tubulação (Petrobras) — teste com hidrocarboneto: ponto de fulgor",
+      "valor": "≥ o maior entre 0 °C, temperatura de teste + 10 °C e temperatura ambiente + 10 °C",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.4.3.2",
+      "pagina": 65
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tubulação (Petrobras) — teste com hidrocarboneto: ponto de congelamento",
+      "valor": "≤ temperatura de teste − 25 °C",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.4.3.3",
+      "pagina": 65
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tubulação (Petrobras) — teste com hidrocarboneto: teste preliminar",
+      "valor": "Ar ou gás inerte a ≤ 0,15 MPa (1,5 kgf/cm²) antes do teste, para achar defeitos grandes",
+      "max": 0.15,
+      "unidade": "MPa",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.4.3.1",
+      "pagina": 65
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "B31.3 — microrganismos (MIC)",
+      "valor": "Considerar a corrosão induzida por microrganismos, comum em água parada; reduzir drenando e secando o sistema ou escolhendo o fluido de teste",
+      "norma": "ASME-B31.3",
+      "item": "Apêndice F, F345.4.1",
+      "pagina": 459
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "B31.1 — água de teste",
+      "valor": "Normalmente água, limpa e de qualidade que minimize a corrosão; inox austenítico (série 300) e ferrítico (série 400): água deionizada, condensado de alta pureza ou água potável, nessa ordem de preferência",
+      "norma": "ASME-B31.1",
+      "item": "137.4.3; Apêndice IV, IV-3.4",
+      "pagina": 128,
+      "nota": "A sequência de preferência está em IV-3.4 (pág. 307–308)."
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "B31.1 — 'água potável' para inox",
+      "valor": "Prática dos EUA: até 250 ppm de cloreto, sanitizada com cloro ou ozônio; depois do teste drenar (vents abertos) e secar; sem drenagem imediata, circular a água ≥ 1 h por dia",
+      "max": 250,
+      "unidade": "ppm Cl⁻",
+      "norma": "ASME-B31.1",
+      "item": "Apêndice IV, IV-3.4, Nota",
+      "pagina": 308
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tubulação em serviço (API 570) — fluido",
+      "valor": "Água, salvo risco de congelamento, efeito adverso ou descarte problemático; líquido inflamável alternativo com ponto de fulgor ≥ 49 °C (120 °F)",
+      "min": 49,
+      "unidade": "°C (fulgor)",
+      "norma": "API-570",
+      "item": "5.7",
+      "pagina": 26
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tubulação em serviço (API 570) — inox série 300",
+      "valor": "Água potável (≤ 250 ppm de cloreto) ou condensado; drenar com vents abertos e secar; sem água potável ou sem secagem imediata: água de cloreto muito baixo, pH > 10 e inibidor",
+      "norma": "API-570",
+      "item": "5.7",
+      "pagina": 26,
+      "nota": "Inox austenítico sensibilizado sujeito a CST politiônica: considerar solução alcalina (NACE RP0170)."
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Vaso em serviço (API 510) — inox série 300",
+      "valor": "Água potável ou condensado com cloreto < 50 ppm; drenar e secar após o teste; inspetor confirma a qualidade da água e a secagem",
+      "max": 50,
+      "unidade": "ppm Cl⁻",
+      "norma": "API-510",
+      "item": "5.8.4.2",
+      "pagina": 29
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Vaso (Petrobras, fabricação) — cloretos",
+      "valor": "Limite definido pelo projetista, nunca acima de 50 ppm para inox austenítico ou vaso com revestimento interno de inox austenítico",
+      "max": 50,
+      "unidade": "ppm Cl⁻",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.3.3",
+      "pagina": 24
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — cloretos",
+      "valor": "Pelo projeto, sempre ≤ 50 ppm para inox austenítico, duplex, superduplex ou revestido desses materiais",
+      "max": 50,
+      "unidade": "ppm Cl⁻",
+      "norma": "PETROBRAS-N-2688",
+      "item": "4.4, Nota",
+      "pagina": 5
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Caldeira aquotubular (Petrobras) — água",
+      "valor": "Sempre água doce; tubos de inox austenítico: cloretos ≤ 50 ppm",
+      "max": 50,
+      "unidade": "ppm Cl⁻",
+      "norma": "PETROBRAS-N-1823",
+      "item": "11.5; 11.5.2",
+      "pagina": 19
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Vaso (Petrobras, fabricação) — drenagem após o teste",
+      "valor": "Drenar logo ao fim do teste (água no vaso por no máximo 48 h); sem resíduo de água após drenar/secar/limpar; inox austenítico: não aquecer para evaporar resíduo; recomenda-se decapagem (ASTM A380)",
+      "max": 48,
+      "unidade": "h",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.9.1, Notas 1 a 4",
+      "pagina": 26
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tanque (API 650) — qualidade da água",
+      "valor": "Definida pelo comprador; água potável preferida (condensado, osmose reversa, poço, rio ou mar não são vedados); aço-carbono com contato > 14 dias: considerar sequestrante de O₂, biocida e soda para subir o pH",
+      "norma": "API-650",
+      "item": "7.3.6.3",
+      "pagina": 132,
+      "nota": "Inox: Apêndice S; alumínio: Apêndice H."
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "VIII-1 / VIII-2 — líquido de teste",
+      "valor": "Qualquer líquido não perigoso abaixo do ponto de ebulição; combustível com ponto de fulgor < 43 °C (110 °F) — ex. destilados de petróleo — só em teste perto da temperatura atmosférica",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(h)",
+      "pagina": 115,
+      "nota": "A VIII-2 (8.2.3, pág. 948) dá o mesmo limite como 45 °C (110 °F) — arredondamento diferente da conversão."
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "VIII-2 — ar comprimido no pneumático",
+      "valor": "Ar limpo, seco e sem óleo (classe 1, 2 ou 3 da ISO 8573-1), ponto de orvalho entre −20 °C e −70 °C; verificar ausência de hidrocarboneto/resíduo orgânico (mistura explosiva)",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.3.3",
+      "pagina": 949
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Gás do pneumático (B31.3 / VIII-2)",
+      "valor": "Se não for ar: não inflamável e não tóxico",
+      "norma": "ASME-B31.3",
+      "item": "345.5.3",
+      "pagina": 124
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "Tubulação (Petrobras) — pneumático: fluido",
+      "valor": "Ar ou nitrogênio",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.5.1 b)",
+      "pagina": 105
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "VIII-1 — temperatura do metal no hidrostático (recomendação)",
+      "valor": "≥ MDMT + 17 °C (30 °F), sem precisar passar de 48 °C (120 °F); aplicar pressão só com vaso e conteúdo em temperatura parecida; acima de 48 °C, adiar a inspeção até esfriar",
+      "min": 17,
+      "unidade": "°C acima da MDMT",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(h)",
+      "pagina": 116,
+      "nota": "Recomendação (não obrigatória) no hidrostático; no pneumático (UG-100(c)) os 17 °C acima da MDMT são obrigatórios."
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "VIII-2 — temperatura do metal no hidrostático",
+      "valor": "≥ MDMT + 17 °C (30 °F), sem precisar passar de 50 °C (120 °F) — obrigatório",
+      "min": 17,
+      "unidade": "°C acima da MDMT",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.2.4 a)",
+      "pagina": 948
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "VIII-2 — temperatura do metal no pneumático e no teste de estanqueidade",
+      "valor": "≥ MDMT + 17 °C (30 °F)",
+      "min": 17,
+      "unidade": "°C acima da MDMT",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.3.4 a); 8.4.2 c)",
+      "pagina": 949
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "VIII-2 — fratura frágil no pneumático (projeto)",
+      "valor": "A decisão de fazer pneumático entra no projeto: materiais escolhidos para a temperatura mínima com pressão coincidente, incluindo autorrefrigeração na despressurização",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.1.2 c)",
+      "pagina": 945
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Vaso em serviço (API 510) — temperatura do metal",
+      "valor": "Espessura > 2 in (5 cm): ≥ MDMT + 17 °C (30 °F); ≤ 2 in: ≥ MDMT + 6 °C (10 °F); sem precisar passar de 50 °C (120 °F)",
+      "norma": "API-510",
+      "item": "5.8.6.2",
+      "pagina": 29
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Vaso em serviço (API 510) — risco de fratura frágil",
+      "valor": "Falhas com aço abaixo da transição e pressão > 20 % da PT; a maioria no 1º carregamento alto; atenção especial a 2¼Cr-1Mo (fragilização ao revenido)",
+      "norma": "API-510",
+      "item": "5.8.6.1",
+      "pagina": 29
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — espessura ≥ 50,8 mm",
+      "valor": "Metal ≥ MDMT + 17 °C ou ≥ 15 °C, o maior (aço-carbono e baixa liga)",
+      "min": 15,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-2688",
+      "item": "4.12 a)",
+      "pagina": 6
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — espessura < 50,8 mm",
+      "valor": "Metal ≥ MDMT + 6 °C ou ≥ 15 °C, o maior (aço-carbono e baixa liga)",
+      "min": 15,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-2688",
+      "item": "4.12 b)",
+      "pagina": 6
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Vaso (Petrobras, fabricação) — temperatura da água",
+      "valor": "Aço-carbono e baixa liga: ≥ MDMT + 17 °C ou ≥ 15 °C, o maior — hidrostático com água abaixo de 15 °C é proibido; água perto do mínimo: termômetros na parte inferior",
+      "min": 15,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.3.2, Notas 1 e 2",
+      "pagina": 23
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Tubulação (Petrobras) — temperatura de teste",
+      "valor": "Mínima: 10 °C ou a temperatura mínima de projeto, o maior; máxima: 40 °C (hidrostático) e 50 °C (pneumático)",
+      "min": 10,
+      "max": 40,
+      "unidade": "°C (hidrostático)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.3.1",
+      "pagina": 64
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Tubulação (Petrobras) — abaixo de 10 °C",
+      "valor": "Aquecer o fluido (sem passar de 40 °C) ou comprovar por Charpy V (certificados e EPS) que tubos e soldas são dúcteis na temperatura de teste",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.3.3; 11.3.4",
+      "pagina": 64
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Tubulação (Petrobras) — pneumático: temperatura",
+      "valor": "≥ temperatura mínima de projeto + 17 °C (30 °F) ou 16 °C, o maior; material P-No. 1 ou P-No. 8",
+      "min": 16,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.5.1 a) c)",
+      "pagina": 105
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Caldeira (Seção I) — temperatura da água",
+      "valor": "Água em temperatura ≥ ambiente e nunca < 20 °C (70 °F)",
+      "min": 20,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "PG-99",
+      "pagina": 97
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Caldeira aquotubular (Petrobras) — temperatura da água",
+      "valor": "> 20 °C; perto do mínimo, termômetros na parte inferior",
+      "min": 20,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-1823",
+      "item": "11.5.1",
+      "pagina": 19
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "B31.1 — temperatura do meio de teste",
+      "valor": "A da fonte disponível, salvo especificação; aplicar pressão só com sistema e fluido em temperatura parecida; em metal frio, considerar fratura frágil",
+      "norma": "ASME-B31.1",
+      "item": "137.1.2",
+      "pagina": 127
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "B31.3 cap. IX — temperatura mínima do metal",
+      "valor": "≥ temperatura do ensaio de impacto (K323.3.4)",
+      "norma": "ASME-B31.3",
+      "item": "K345.2.2",
+      "pagina": 178
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Tanque (API 650) — temperatura do metal",
+      "valor": "Aço-carbono e baixa liga: não abaixo da temperatura de projeto do metal (Fig. 4-1), sem deixar a água congelar; aquecer a água é do fabricante, salvo indicação na folha de dados",
+      "norma": "API-650",
+      "item": "7.3.6.4",
+      "pagina": 132
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Expansão térmica do fluido (sol)",
+      "valor": "Teste mantido por tempo em que o líquido possa dilatar: aliviar o excesso de pressão (abrir respiros/válvula de alívio)",
+      "norma": "PETROBRAS-N-2688",
+      "item": "6.2.5; 7.4.2",
+      "pagina": 11,
+      "nota": "B31.3 345.2.1(b), B31.1 137.2.6 e N-0115 11.6.3 trazem a mesma exigência."
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "Válvula de alívio contra aquecimento (recomendação)",
+      "valor": "Pequena válvula de alívio de líquido ajustada a 1⅓ × a pressão de teste",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(h), CAUTION",
+      "pagina": 116,
+      "nota": "A B31.1 (137.2.6, pág. 128) recomenda o mesmo 1⅓ × PT, sem passar os limites de 137.1.4/137.4.5/137.5.5."
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "VIII-1 — manômetro indicador",
+      "valor": "Ligado diretamente ao vaso; se o operador que controla a pressão não o vê, instalar outro visível a ele durante todo o teste; vaso grande: recomenda-se também registrador",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-102(a)",
+      "pagina": 121,
+      "cota": "esquemas/teste-pressao-arranjo.svg#manometro-topo"
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "VIII-1 — faixa do manômetro de mostrador",
+      "valor": "Cerca de 2 × a pressão máxima de teste; nunca < 1,5 × nem > 4 × essa pressão (digital pode ter faixa maior se a exatidão for igual ou melhor)",
+      "min": 1.5,
+      "max": 4,
+      "unidade": "× PT",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-102(b)",
+      "pagina": 121
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "VIII-1 — calibração",
+      "valor": "Contra balança de peso morto ou manômetro-padrão calibrado; recalibrar sempre que houver suspeita de erro",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-102(c)",
+      "pagina": 121
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "VIII-2 — calibração periódica",
+      "valor": "Peso morto ou manômetro-padrão, pelo menos a cada 6 meses (ou se houver suspeita de erro); faixa: ~2 × PT, entre 1,5 × e 4 ×",
+      "max": 6,
+      "unidade": "meses",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.1.4 b) c)",
+      "pagina": 947
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Seção V Art. 10 (estanqueidade) — calibração",
+      "valor": "Mostrador e registrador calibrados contra peso morto, padrão calibrado ou coluna de mercúrio, pelo menos 1 vez por ano em uso (salvo outro prazo do código); faixa ~2 ×, entre 1,5 × e 4 ×",
+      "max": 12,
+      "unidade": "meses",
+      "norma": "ASME-V-2007",
+      "item": "T-1031(a); T-1061(a)",
+      "pagina": 191,
+      "nota": "A faixa (T-1031(a)) está na pág. 190; a calibração (T-1061(a)) na pág. 191."
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Caldeira (Seção I) — manômetro",
+      "valor": "Visível ao operador; considerar a coluna d'água sobre o manômetro para garantir a PT no topo; faixa de preferência ~2 × PT e nunca < 1,5 × PT; graduação que permita ao inspetor ver a PT atingida",
+      "min": 1.5,
+      "unidade": "× PT",
+      "norma": "ASME-I-2007",
+      "item": "PG-99.4.1; PG-99.4.2",
+      "pagina": 97
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Tubulação (Petrobras) — número e posição",
+      "valor": "No mínimo 2: um no ponto mais alto e outro no ponto mais baixo do sistema",
+      "min": 2,
+      "unidade": "manômetros",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.19",
+      "pagina": 63,
+      "cota": "esquemas/teste-pressao-arranjo.svg#manometro-base"
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Tubulação (Petrobras) — escala, divisão e mostrador",
+      "valor": "Leitura da PT entre 1/3 e 2/3 da escala; divisões ≤ 5 % da PT; mostrador com Ø ≥ 75 mm",
+      "min": 75,
+      "unidade": "mm (Ø mostrador)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.20",
+      "pagina": 63
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Tubulação (Petrobras) — validade da calibração",
+      "valor": "Testados e aferidos, validade ≤ 3 meses (construção); em manutenção pela unidade operacional: prazo do sistema de qualidade, nunca > 12 meses",
+      "max": 3,
+      "unidade": "meses",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.20; 11.7.5",
+      "pagina": 63
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Pneumático (Petrobras) — instrumentos e equipamentos",
+      "valor": "Instrumentos calibrados até 3 meses antes do teste (RBC ou laboratório com reconhecimento mútuo do INMETRO); equipamentos de pressurização e conexões inspecionados até 3 meses antes, com relatório de profissional habilitado",
+      "max": 3,
+      "unidade": "meses",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.4.1 a F.4.3",
+      "pagina": 104
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Vaso (Petrobras, fabricação) — quantidade",
+      "valor": "No mínimo 2 manômetros; registrador adicional se o teste durar mais de 6 h; um visível ao inspetor e um no topo do equipamento; bloqueio entre manômetro e vaso para troca",
+      "min": 2,
+      "unidade": "manômetros",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.5.1; 11.5.1.1; 11.5.2",
+      "pagina": 24
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Vaso (Petrobras, fabricação) — escala e calibração",
+      "valor": "PT no terço médio da escala; menor divisão ≤ 5 % da indicação máxima; calibração válida por 3 meses (RBC ou ISO 17025)",
+      "max": 3,
+      "unidade": "meses",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.5.1.2 a 11.5.1.4",
+      "pagina": 24
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — escala",
+      "valor": "Salvo digital: fundo de escala de preferência 2 × PT, ou entre 1,5 × e 4 × PT; menor divisão ≤ 5 % do fundo de escala; um manômetro em local seguro, longe do equipamento e visível ao inspetor todo o tempo",
+      "min": 1.5,
+      "max": 4,
+      "unidade": "× PT",
+      "norma": "PETROBRAS-N-2688",
+      "item": "4.9; 4.10; 4.11",
+      "pagina": 5
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Caldeira em serviço (Petrobras) — posição",
+      "valor": "Sem indicador local: manômetros no topo da caldeira; com superaquecedor, um na saída dele",
+      "norma": "PETROBRAS-N-2688",
+      "item": "8.2",
+      "pagina": 13
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Caldeira aquotubular (Petrobras) — manômetros",
+      "valor": "No mínimo 2, um registrador; um de fácil acesso ao inspetor; calibração válida por 3 meses; fundo de escala entre 1,5 × e 4 × PT (de preferência 2 ×); menor divisão ≤ 5 %",
+      "min": 1.5,
+      "max": 4,
+      "unidade": "× PT",
+      "norma": "PETROBRAS-N-1823",
+      "item": "11.7.1 a 11.7.1.4",
+      "pagina": 19
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "Oleoduto (API RP 1110) — temperatura",
+      "valor": "Termômetro do fluido com leitura em incrementos ≤ 0,05 °C (0,1 °F) e registrador contínuo de temperatura",
+      "norma": "API-RP-1110",
+      "item": "3.4",
+      "pagina": 9,
+      "nota": "Texto OCR em duas colunas."
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Vents nos pontos altos",
+      "valor": "Vents em todos os pontos altos, na posição de teste, para tirar o ar no enchimento; atenção a bocais salientes e internos",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.1.2 b)",
+      "pagina": 945,
+      "nota": "VIII-1 UG-99(i) (pág. 116) e B31.1 137.4.2 exigem o mesmo.",
+      "cota": "esquemas/teste-pressao-arranjo.svg#vent"
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "B31.1 — vent por flange afrouxado",
+      "valor": "No enchimento, pode-se ventar afrouxando flange de no mínimo 4 parafusos, ou pelos vents do equipamento",
+      "min": 4,
+      "unidade": "parafusos",
+      "norma": "ASME-B31.1",
+      "item": "137.4.2",
+      "pagina": 128
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Tubulação (Petrobras) — vents provisórios",
+      "valor": "Vents abertos no enchimento; sem válvula de vent no ponto alto, instalar válvula provisória; abrir vents antes de encher e de esvaziar (evita bolsão de ar e vácuo)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.6.2; 11.6.6",
+      "pagina": 66
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Verificação do equipamento de teste",
+      "valor": "Antes de pressurizar: conexões estanques; linhas de enchimento de baixa pressão e acessórios que não suportam a PT desconectados ou isolados",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(j)",
+      "pagina": 116,
+      "nota": "VIII-2 8.2.2/8.3.2 e B31.1 137.4.4/137.5.3 exigem o mesmo."
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Equipamento não testado com a linha",
+      "valor": "Desconectar ou isolar com raquete/flange cego; válvula só se ela (e o fechamento) suportar a PT; B31.1: equipamento e tubulação isolados devem ficar ventados",
+      "norma": "ASME-B31.1",
+      "item": "137.2.4",
+      "pagina": 128,
+      "nota": "B31.3 345.3.4 (pág. 123) idem."
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PSV e acessórios frágeis (em serviço)",
+      "valor": "Se a PT passar do ajuste: retirar a PSV ou travar o disco com grampo de teste — apertar a mola pelo parafuso de regulagem é proibido; visores, manômetros e discos de ruptura que não suportem a PT: retirar ou cegar; reinstalar tudo depois",
+      "norma": "API-510",
+      "item": "5.8.3.2",
+      "pagina": 29,
+      "nota": "API 570 5.7 (pág. 27) traz a mesma regra para tubulação (lá apertar a mola é 'não recomendado').",
+      "cota": "esquemas/teste-pressao-arranjo.svg#psv"
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Tubulação em serviço — válvula de bloqueio no limite",
+      "valor": "Não passar a pressão admissível de sede (ASME B16.34 ou dado do fabricante)",
+      "norma": "API-570",
+      "item": "5.7",
+      "pagina": 27
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Tubulação (Petrobras) — retirar antes do teste",
+      "valor": "Purgadores, separadores, instrumentos (inclusive válvulas de controle e atuadas), controladores pneumáticos e restrições (placa de orifício, bocal misturador); PSV e discos de ruptura isolados ou retirados; usar peças provisórias",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.7",
+      "pagina": 62
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Tubulação (Petrobras) — posição das válvulas",
+      "valor": "Retenção pressurizada no sentido de abertura (ou travada aberta, by-pass ou sem internos); esfera parcialmente aberta; demais totalmente abertas; bloqueios no limite raqueteados a jusante",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.12; 11.2.13",
+      "pagina": 62
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Tubulação (Petrobras) — bloqueios do limite",
+      "valor": "Flange cego, raquete (N-0120), tampão, chapa de bloqueio (dimensionada pela VIII-1) ou bujão, nos pontos do projeto",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.10",
+      "pagina": 62
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Tubulação (Petrobras) — juntas de expansão",
+      "valor": "De preferência isoladas ou trocadas por carretel; se testadas: PT de fábrica compatível e travas de transporte só se projetadas para as cargas do teste",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.14",
+      "pagina": 63
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Suportes provisórios para gás/vapor",
+      "valor": "Linha de gás ou vapor testada com água: suportes temporários adicionais se preciso, para o peso do líquido",
+      "norma": "ASME-B31.3",
+      "item": "345.3.2",
+      "pagina": 123,
+      "nota": "B31.1 137.2.2 idem; N-0115 11.2.17 manda avaliar na APR."
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Tubulação (Petrobras) — suportação",
+      "valor": "Suportes provisórios de montagem removidos (exceto não soldados necessários ao TH); toda suportação definitiva montada; molas e contrapesos travados; avaliar se a suportação aguenta o peso do líquido (senão, análise)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.2; 11.2.15 a 11.2.18",
+      "pagina": 63
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Fundação para o peso de água",
+      "valor": "Antes do hidrostático, revisar estrutura de suporte e fundação para a carga do teste",
+      "norma": "API-510",
+      "item": "5.8.4.1",
+      "pagina": 29,
+      "nota": "API 570 5.7 (pág. 27) e N-2688 6.1.2 a) idem."
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Juntas expostas (Petrobras)",
+      "valor": "Soldadas, flangeadas e roscadas sem isolamento nem revestimento; pintura só com tinta de fundo não epóxi em linha não enterrada; enterrada: juntas expostas e sem pintura; sistema com teste de estanqueidade: juntas sem pintura",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.2.21",
+      "pagina": 63
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "B31.3 — juntas já testadas e categoria D",
+      "valor": "Juntas já testadas podem estar isoladas; categoria D (hidrostático ou serviço inicial): podem ser isoladas e revestidas antes, aumentando o tempo de teste",
+      "norma": "ASME-B31.3",
+      "item": "345.3.1 (b) (c)",
+      "pagina": 123
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "B31.1 — sistema isolado antes do teste",
+      "valor": "Por acordo prévio, desde que o tempo sob pressão seja prolongado para revelar vazamento através do isolamento",
+      "norma": "ASME-B31.1",
+      "item": "137.2.1",
+      "pagina": 127
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Vaso — pintura/revestimento antes do teste",
+      "valor": "Permitido (exceto vaso de serviço letal na VIII-1), mas pode mascarar vazamentos",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(k)",
+      "pagina": 116,
+      "nota": "N-0268 11.1.6 (pág. 23) exige o hidrostático ANTES da pintura do vaso; N-1823 11.4 idem (pintura, isolamento e refratário)."
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Vaso (Petrobras) — juntas e estojos do teste",
+      "valor": "Juntas pela especificação do projeto; estojos do projeto (ou resistência compatível), torque de projeto com sequência da ASME PCC-1 e torquímetro calibrado, registro apresentado ao inspetor",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.1.4; 11.1.5",
+      "pagina": 23
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Vaso (Petrobras) — conteúdo mínimo do procedimento de TH",
+      "valor": "Escopo, documentos, preparação, qualidade e temperatura da água, ligações de enchimento/esvaziamento, manômetros, juntas/estojos, dispositivos de segurança, taxas, PT, tempo de patamar, gráfico pressão × tempo, drenagem/secagem, aceitação, segurança e modelo de certificado",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.1.1",
+      "pagina": 22
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Tubulação (Petrobras) — relatório de inspeção preliminar",
+      "valor": "Antes do TH: EV das soldas e suportes, suportes provisórios, raquetes/bloqueios, rating das válvulas de bloqueio, equipamentos testados junto, itens retirados (tags), posição das válvulas, juntas de expansão e molas travadas; assinado por PH e arquivado com a APR",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.3.2; 11.3.3",
+      "pagina": 64
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Prazo após soldagem/TT (vaso/caldeira em serviço)",
+      "valor": "Aço-carbono baixa/média resistência e inox série 300: logo após; baixa liga com Cr < 5 %: 24 h; alta resistência (C microligado): 48 h — a critério do PLH",
+      "norma": "PETROBRAS-N-2688",
+      "item": "4.3",
+      "pagina": 5
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Caldeira aquotubular (Petrobras) — prazo após solda",
+      "valor": "Teste só depois de ≥ 48 h da última soldagem em parte pressurizada ou de sustentação",
+      "min": 48,
+      "unidade": "h",
+      "norma": "PETROBRAS-N-1823",
+      "item": "11.9.1",
+      "pagina": 20
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Vaso (Petrobras) — após TTAT",
+      "valor": "Teste só com o equipamento na temperatura ambiente; resfriamento forçado com água proibido",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.2",
+      "pagina": 23
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "Seção V Art. 10 — sequência",
+      "valor": "Recomenda-se o teste de estanqueidade (sensível) ANTES do hidrostático ou hidropneumático; superfície sem óleo, graxa, tinta ou contaminante que mascare vazamento",
+      "norma": "ASME-V-2007",
+      "item": "T-1052; T-1041",
+      "pagina": 191
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Tubulação (Petrobras) — 1º patamar",
+      "valor": "Subir até 50 % da PT e fazer inspeção preliminar",
+      "min": 50,
+      "max": 50,
+      "unidade": "% PT",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.6.1 a) b)",
+      "pagina": 66,
+      "cota": "esquemas/teste-pressao-patamares.svg#patamar-50"
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Tubulação (Petrobras) — patamar na pressão de teste",
+      "valor": "Atingida e estabilizada a PT, desconectar a bomba; manter ≥ 30 min SEM inspeção, com pessoal e equipamentos em local seguro",
+      "min": 30,
+      "unidade": "min",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.6.1 c) d)",
+      "pagina": 66,
+      "cota": "esquemas/teste-pressao-patamares.svg#patamar-100"
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Tubulação (Petrobras) — inspeção final",
+      "valor": "Reduzir à pressão de projeto e inspecionar; depois reduzir gradualmente à atmosférica com vents dos pontos altos abertos (evita vácuo)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.6.1 e) f)",
+      "pagina": 66
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Tubulação (Petrobras) — taxa de pressurização",
+      "valor": "Máximo 20 % da PT por minuto, subindo ou descendo",
+      "max": 20,
+      "unidade": "% PT/min",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.6.1, Nota 2",
+      "pagina": 66,
+      "cota": "esquemas/teste-pressao-patamares.svg#taxa"
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Tubulação (Petrobras) — vazamento durante o teste",
+      "valor": "Em qualquer etapa: despressurizar, corrigir e reiniciar o teste",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.6.1, Nota 1",
+      "pagina": 66
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Tubulação (Petrobras) — proibições durante o teste",
+      "valor": "Nenhum trabalho a quente no sistema; nunca reapertar parafusos de flange com o sistema em teste; nada de martelar a tubulação",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.1.6; 11.1.7; 11.6.4",
+      "pagina": 61
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vaso (Petrobras, fabricação) — sequência",
+      "valor": "50 % da PT: inspeção inicial; subir a ≤ 20 % PT/min até a PT; manter ≥ 30 min (sem inspeção); descer a 77 % da PT na mesma taxa e fazer a inspeção final; descer à atmosférica abrindo os bocais superiores",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.8.1 a 11.8.5",
+      "pagina": 25,
+      "nota": "Trocador casco-tubo: tempo de patamar pela N-0466.",
+      "cota": "esquemas/teste-pressao-patamares.svg#inspecao-77"
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vaso (Petrobras) — nada sob pressão",
+      "valor": "Sem intervenção mecânica (aperto de flanges/estojos) com pressão; nenhuma inspeção na PT; pessoal fora da área isolada (no mínimo o alcance de um jato d'água pressurizado)",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.7.4 a 11.7.6",
+      "pagina": 25
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vaso (Petrobras) — soldagem com água dentro",
+      "valor": "Proibido soldar no vaso ou em peça em contato elétrico com ele enquanto contiver água",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.4",
+      "pagina": 24,
+      "nota": "N-1823 11.6 (caldeira) idem."
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — sequência por grupo de risco",
+      "valor": "Grupo 1: sobe 20 %/min até 50 % (inspeção inicial), 10 %/min até 80 % (estabiliza 5 min), 5 %/min até 100 %, 30 min sem inspeção, desce 20 %/min a 77 % (inspeção final); grupo 2: 20 %/min até 50 % e até 100 %; grupo 3: 20 %/min direto a 100 %",
+      "norma": "PETROBRAS-N-2688",
+      "item": "6.2, Figuras 3 a 5",
+      "pagina": 10,
+      "nota": "Valores lidos dos gráficos (Figuras 3, 4 e 5). Tabela abaixo.",
+      "cota": "esquemas/teste-pressao-patamares.svg#taxa"
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — condições",
+      "valor": "Superfície do equipamento totalmente seca; nenhuma inspeção na PT; ao final abrir drenos e respiros",
+      "norma": "PETROBRAS-N-2688",
+      "item": "6.2.2 a 6.2.4",
+      "pagina": 11,
+      "cota": "esquemas/teste-pressao-arranjo.svg#dreno"
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Caldeira em serviço (Petrobras)",
+      "valor": "Procedimento de 6.2 sempre com grupo de risco 1",
+      "norma": "PETROBRAS-N-2688",
+      "item": "8.3",
+      "pagina": 13
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Caldeira aquotubular (Petrobras) — duração",
+      "valor": "≥ 30 min na PT antes do ensaio visual; depois baixar à PMTA e inspecionar; emitir certificado",
+      "min": 30,
+      "unidade": "min",
+      "norma": "PETROBRAS-N-1823",
+      "item": "11.11.1; 11.11.2",
+      "pagina": 20
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "B31.1 — duração e inspeção",
+      "valor": "PT mantida continuamente ≥ 10 min; depois pode reduzir à pressão de projeto pelo tempo da inspeção de todas as juntas; sem sinal visual de gotejamento ou vazamento (exceto gaxetas de bomba/válvula)",
+      "min": 10,
+      "unidade": "min",
+      "norma": "ASME-B31.1",
+      "item": "137.4.5",
+      "pagina": 128
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "VIII-2 — inspeção",
+      "valor": "Pressão reduzida a ≥ PT/1,43 antes de procurar vazamento; Inspetor examina juntas, conexões e regiões de alta tensão (rebordos de tampos, junção cone-cilindro, aberturas, transições de espessura)",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.2.4 c); 8.2.5 a)",
+      "pagina": 948,
+      "nota": "Na VIII-1 a inspeção é a ≥ PT/1,3 (ficha vaso-pressao-asme-viii)."
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "VIII-2 — rejeição",
+      "valor": "Qualquer vazamento (exceto em fechamentos provisórios de bocais a soldar) é corrigido e o vaso retestado; sinal visível de deformação permanente → Inspetor pode rejeitar",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.2.5 b) c)",
+      "pagina": 949
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Dispensa da inspeção visual a PT/1,3 (VIII-1)",
+      "valor": "Só se: teste de vazamento com gás adequado, acordo fabricante × Inspetor, soldas que ficarão escondidas examinadas antes da montagem e vaso sem substância letal",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(g)",
+      "pagina": 115
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vazamento em fechamento provisório",
+      "valor": "Vazamento de vedações provisórias deve ser desviado para não mascarar outras juntas",
+      "norma": "ASME-VIII-1-2007",
+      "item": "UG-99(g)",
+      "pagina": 115
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vaso em serviço (API 510) — inspeção próxima",
+      "valor": "Inspeção visual de perto só com pressão ≤ PMTA",
+      "norma": "API-510",
+      "item": "5.8.3.1",
+      "pagina": 28
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Tubulação em serviço isolada (API 570)",
+      "valor": "Linhas isoladas retestadas após reparo/alteração: não é preciso tirar todo o isolamento se o teste tiver tempo maior com observação dos manômetros e o risco de vazamento sob o isolamento for aceitável",
+      "norma": "API-570",
+      "item": "8.2.6",
+      "pagina": 39
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Tubulação (Petrobras) — depois do teste",
+      "valor": "Identificar como 'testada'; completar proteção das juntas; remontar o que foi retirado e destravar juntas de expansão, retenções e molas; reaterro de ruas e diques só após o teste e o revestimento",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.6.8 a 11.6.11",
+      "pagina": 66
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vaso (Petrobras) — depois do teste",
+      "valor": "Proteger faces de flanges abertos; conferir faces RTJ (danos acima da PCC-1 → reparo pela PCC-2); vaso cladeado: ver empolamento; dimensional de perímetros e entre tangentes (deformação permanente); certificado com o registro gráfico do manômetro",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.9.2 a 11.9.5",
+      "pagina": 26
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Vaso em serviço (Petrobras) — inspeção após o teste",
+      "valor": "Visual de deformações, vazamentos e recalques; cladeado ou com 'strip lining': recomenda-se visual interno do revestimento",
+      "norma": "PETROBRAS-N-2688",
+      "item": "6.3.1; 6.3.2",
+      "pagina": 11
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "Trocador de calor (Petrobras, fabricação)",
+      "valor": "Todos os trocadores testados; espelhos/tampo flutuante não projetados para diferencial: sequência das Figuras A.2 a A.6; vazamento tubo-espelho visto por pelo menos um lado; remandrilagem → novo teste",
+      "norma": "PETROBRAS-N-0268",
+      "item": "11.10.2 a 11.10.4",
+      "pagina": 27
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "B31.1 — etapas do pneumático",
+      "valor": "Subir a ≤ 1/2 da PT, depois degraus de ~1/10 da PT até a PT; manter ≥ 10 min; reduzir ao menor entre pressão de projeto e 700 kPa (100 psi) para procurar vazamento com bolhas",
+      "min": 10,
+      "unidade": "min",
+      "norma": "ASME-B31.1",
+      "item": "137.5.5",
+      "pagina": 129
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "VIII-2 — etapas do pneumático",
+      "valor": "Até 1/2 da PT, depois degraus de ~1/10 da PT; reduzir a ≥ PT/1,15 para o exame visual (testemunhado pelo Inspetor)",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.3.4 c); 8.3.5 a)",
+      "pagina": 950,
+      "nota": "Na VIII-1 a inspeção é a PT/1,1 (UG-100(d))."
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Tubulação (Petrobras) — condições mínimas do pneumático",
+      "valor": "Material P-No. 1 ou 8; ar ou N₂; temperatura ≥ TMP + 17 °C ou 16 °C; requisitos do código seguidos; energia armazenada ≤ 1 677 kJ (acima disso, análise da onda de choque nas estruturas vizinhas)",
+      "max": 1677,
+      "unidade": "kJ",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.5.1",
+      "pagina": 105
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Tubulação (Petrobras) — válvula de alívio do pneumático",
+      "valor": "Ajuste = PT pneumático + o menor entre 345 kPa (50 psi) e 10 % da PT",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.5.1 f)",
+      "pagina": 105,
+      "nota": "Mesmo limite da B31.3 345.5.2 (ficha tubulacao-processo).",
+      "cota": "esquemas/teste-pressao-arranjo.svg#psv"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Energia armazenada (ar ou N₂)",
+      "valor": "E = 2,5 × Pat × V × [1 − (Pa/Pat)^0,286] (J), com Pa = 101 000 Pa (absoluta), Pat = PT absoluta (Pa), V = volume sob teste (m³); TNT equivalente (kg) = E / 4 266 920",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.5.2 (eq. F.1, F.2)",
+      "pagina": 105,
+      "nota": "Método de cálculo de referência: ASME PCC-2, Artigo 5.1 (não disponível no acervo)."
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Raio mínimo da área de exclusão",
+      "valor": "O maior entre: 30 m (energia < 135,5 MJ) ou 60 m (135,5 a 271 MJ), e R = 20 × (TNT)^(1/3)",
+      "min": 30,
+      "unidade": "m",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.5.3 (eq. F.3)",
+      "pagina": 105,
+      "nota": "R em m com TNT em kg (unidades não escritas na norma; coerentes com F.2).",
+      "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Área de exclusão menor que a calculada",
+      "valor": "Só se a onda de choque for calculada por norma internacional com sobrepressão < 0,5 psi no limite da área, ou se paredes de área confinada contiverem a onda",
+      "max": 0.5,
+      "unidade": "psi",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.5.3",
+      "pagina": 106
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Acesso à área de exclusão",
+      "valor": "Só pessoal do teste, com funções e tempo definidos no procedimento, credenciado e identificado — e nunca durante a pressurização; instrumentos de controle e monitoramento FORA da área",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.5.3",
+      "pagina": 106
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Análise de risco e aviso",
+      "valor": "Análise de risco após o procedimento (segurança, operação, manutenção/construção, execução, inspeção e todos os envolvidos); comunicar a quem não participa ≥ 1 dia útil antes: sistema, data, duração e área de exclusão",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.6; F.7",
+      "pagina": 106
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Tubulação (Petrobras) — pressurização do pneumático",
+      "valor": "Subir até o menor entre 170 kPa (25 psi) e 1/2 da PT, inspeção preliminar (vazou: despressurizar e reparar); subir em passos controlados com patamares para equalizar tensões; na PT, manter 15 min sem queda no manômetro",
+      "min": 15,
+      "unidade": "min",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.8",
+      "pagina": 107
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Despressurização e gás asfixiante",
+      "valor": "Despressurizar de forma controlada (evitar resfriamento por efeito Joule-Thomson); com N₂, calcular a pluma de gás na descarga (risco de asfixia)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "Anexo F, F.8",
+      "pagina": 107
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Mangotes e dispositivos de teste",
+      "valor": "Mangotes com dispositivo de contenção (corrente/cabo) e protegidos de pisoteio; dispositivos (inclusive provisórios) com classe ≥ à da linha, pela B31.3, roscados/encaixe pela B16.11",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.1.3; 11.1.5",
+      "pagina": 61
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "APR antes de teste de pressão (Petrobras)",
+      "valor": "Mecanismos de dano, temperatura mínima de projeto × do teste, nível de tensão, END das juntas não testadas, energia armazenada e área de isolamento",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.1.2",
+      "pagina": 60
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Vaso em serviço (Petrobras) — sistema de pressurização do pneumático",
+      "valor": "Controle de pressão a montante ajustado para a PT e válvulas de ação rápida a montante e a jusante; recomendado alívio automático",
+      "norma": "PETROBRAS-N-2688",
+      "item": "7.2",
+      "pagina": 12
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Vaso em serviço (Petrobras) — sequência do pneumático",
+      "valor": "10 %/min até 50 % (inspeção inicial); degraus de 10 % com 5 min de estabilização até 100 %; 30 min sem inspeção; descer 20 %/min até ~91 % para a inspeção final",
+      "norma": "PETROBRAS-N-2688",
+      "item": "7.4.1, Figura 6",
+      "pagina": 13,
+      "nota": "Valores lidos do gráfico (Figura 6); 91 % ≈ PT/1,1."
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Vaso em serviço (Petrobras) — emissão acústica",
+      "valor": "Recomendada no pneumático/hidropneumático de equipamento reparado ou modificado",
+      "norma": "PETROBRAS-N-2688",
+      "item": "7.5",
+      "pagina": 13
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Vaso em serviço (Petrobras) — isolamento no hidrostático",
+      "valor": "Grupo de risco 1: raio ≥ 4 m; grupo 2: ≥ 1 m; grupo 3: sem isolamento (grupo pela Figura 1: PT em bar × volume em m³)",
+      "min": 4,
+      "unidade": "m (grupo 1)",
+      "norma": "PETROBRAS-N-2688",
+      "item": "5.7.1 a 5.7.3",
+      "pagina": 7,
+      "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "Vaso em serviço (Petrobras) — isolamento no pneumático",
+      "valor": "Raio r da Figura 2 (PT em bar × volume em m³, escala log), com curvas de 2 m a 256 m; pneumático e hidropneumático = sempre grupo de risco 1",
+      "norma": "PETROBRAS-N-2688",
+      "item": "5.6.3; 5.8, Figura 2",
+      "pagina": 8,
+      "nota": "Valores das curvas lidos do gráfico. As áreas não consideram onda de choque nem projéteis (5.6.4)."
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "B31.3 — distância segura no pneumático",
+      "valor": "Considerar o risco da energia armazenada e fixar a distância mínima segura entre pessoas e o equipamento em teste (equações na ASME PCC-2, Art. 5.1)",
+      "norma": "ASME-B31.3",
+      "item": "Apêndice F, F345.5.1",
+      "pagina": 459
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "B31.3 cap. IX — proteção",
+      "valor": "Quem executa garante proteção contra fragmentos, onda de choque e outras consequências de falha durante o teste de componentes e soldas",
+      "norma": "ASME-B31.3",
+      "item": "K345.1 (a)",
+      "pagina": 178
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "B31.1 — proteção de pessoal",
+      "valor": "Precauções para eliminar o perigo a pessoas próximas em caso de ruptura",
+      "norma": "ASME-B31.1",
+      "item": "137.1.3",
+      "pagina": 127
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Bolhas por pressão direta — tempo de impregnação",
+      "valor": "Manter a pressão de teste ≥ 15 min antes do exame",
+      "min": 15,
+      "unidade": "min",
+      "norma": "ASME-V-2007",
+      "item": "Art. 10, Apêndice I, I-1071",
+      "pagina": 193
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Bolhas — temperatura da superfície",
+      "valor": "Entre 5 °C (40 °F) e 50 °C (125 °F) durante o exame (fora disso, só com técnica comprovada)",
+      "min": 5,
+      "max": 50,
+      "unidade": "°C",
+      "norma": "ASME-V-2007",
+      "item": "Art. 10, I-1072; II-1071",
+      "pagina": 193
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Bolhas — solução e aceitação",
+      "valor": "Solução própria para ensaio (sabão ou detergente doméstico NÃO); aceito quando não há formação contínua de bolhas",
+      "norma": "ASME-V-2007",
+      "item": "Art. 10, I-1032; I-1081",
+      "pagina": 193
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Pressão máxima do teste de estanqueidade",
+      "valor": "Salvo indicação do apêndice ou do código: ≤ 25 % da pressão de projeto",
+      "max": 25,
+      "unidade": "% da pressão de projeto",
+      "norma": "ASME-V-2007",
+      "item": "Art. 10, T-1044",
+      "pagina": 191
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Caixa de vácuo — vácuo, tempo e sobreposição",
+      "valor": "Vácuo parcial ≥ 15 kPa (2 psi) abaixo da atmosfera; mantido ≥ 10 s de exame; sobreposição ≥ 50 mm entre posições",
+      "norma": "ASME-V-2007",
+      "item": "Art. 10, II-1033; II-1074; II-1075",
+      "pagina": 195,
+      "nota": "A N-1593 (5.3.8) eleva a sobreposição para 100 mm em serviços Petrobras; API 650 8.6 (tanques) tem valores próprios — ver ficha tanque-armazenamento-atmosferico."
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Caixa de vácuo — sobreposição (Petrobras)",
+      "valor": "Sobreposição mínima de 100 mm entre a região ensaiada e a seguinte",
+      "min": 100,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1593",
+      "item": "5.3.8",
+      "pagina": 5
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Detector de haleto — sonda e tempo",
+      "valor": "Gás traçador ≥ 10 % em volume; impregnação ≥ 30 min; ponta da sonda a ≤ 3 mm da superfície; aceitação: vazamento ≤ 1 × 10⁻⁴ std cm³/s",
+      "max": 3,
+      "unidade": "mm",
+      "norma": "ASME-V-2007",
+      "item": "Art. 10, III-1072 a III-1074; III-1081",
+      "pagina": 198
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Teste sensível (B31.3) — método",
+      "valor": "Bolhas por pressão direta (Seção V Art. 10, Apêndice I) ou outro método com sensibilidade comprovada ≥ 10⁻³ std mL/s",
+      "norma": "ASME-B31.3",
+      "item": "345.8.2",
+      "pagina": 124,
+      "nota": "Pressão do teste sensível na ficha tubulacao-processo."
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Estanqueidade (Petrobras) — contaminantes em inox/Ti/Ni",
+      "valor": "Produtos de teste e limpeza: halogênios (Cl⁻ + F⁻) ≤ 0,1 % em peso para inox austenítico/duplex/superduplex e titânio; enxofre ≤ 0,1 % para ligas de níquel",
+      "max": 0.1,
+      "unidade": "% em peso",
+      "norma": "PETROBRAS-N-1593",
+      "item": "5.3.1.2",
+      "pagina": 4
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Estanqueidade (Petrobras) — sequência",
+      "valor": "Só depois de aprovado no ensaio visual (N-1597); requisitos de ensaio pela ABNT NBR 15571",
+      "norma": "PETROBRAS-N-1593",
+      "item": "5.3.2; 4.3",
+      "pagina": 4
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Estanqueidade (Petrobras) — niple do furo de ensaio (chapa de reforço)",
+      "valor": "Com entalhe na ponta (para não bloquear o gás) ou rosca ≥ 8 mm menor que a espessura da peça",
+      "min": 8,
+      "unidade": "mm",
+      "norma": "PETROBRAS-N-1593",
+      "item": "5.3.6",
+      "pagina": 5
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "Estanqueidade × teste de pressão (Petrobras)",
+      "valor": "Estanqueidade só detecta vazamento; não avalia resistência, deformação nem recalque",
+      "norma": "PETROBRAS-N-1593",
+      "item": "1.2, Nota",
+      "pagina": 2
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — nível de água no teste do costado",
+      "valor": "Até o nível máximo de projeto H; tanque com teto estanque: até 50 mm acima da solda teto/cantoneira; ou nível menor por acordo (ladrões, teto flutuante interno); água do mar até dar no pé do costado a mesma tensão de água doce na altura total",
+      "norma": "API-650",
+      "item": "7.3.5, item 1",
+      "pagina": 131
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — sem água suficiente",
+      "valor": "Óleo penetrante em todas as juntas internas e exame por fora; ou vácuo/pressão de ar como no teste do teto (7.3.7); ou combinação",
+      "norma": "API-650",
+      "item": "7.3.5, item 2",
+      "pagina": 131
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — fundo testado com água por baixo",
+      "valor": "Alternativa à caixa de vácuo/gás traçador: com o 1º anel soldado, bombear água sob o fundo mantendo coluna de 150 mm com dique provisório",
+      "min": 150,
+      "unidade": "mm",
+      "norma": "API-650",
+      "item": "7.3.3 c",
+      "pagina": 131
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — chapa de reforço de bocal",
+      "valor": "Antes de encher: até 100 kPa (15 psi) de ar entre costado e chapa de reforço pelo furo-testemunho, com solução de bolhas nas soldas por dentro e por fora",
+      "max": 100,
+      "unidade": "kPa",
+      "norma": "API-650",
+      "item": "7.3.4",
+      "pagina": 131
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — taxa máxima de enchimento (com medição de recalque)",
+      "valor": "1º anel < 22 mm: anel superior 300 mm/h, abaixo 460 mm/h; 1º anel ≥ 22 mm: terço superior 230 mm/h, médio 300 mm/h, inferior 460 mm/h",
+      "max": 460,
+      "unidade": "mm/h",
+      "norma": "API-650",
+      "item": "7.3.6.5",
+      "pagina": 132,
+      "nota": "Tabela abaixo."
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — leituras de recalque",
+      "valor": "Pontos a cada ≤ 10 m (mín. 8) no costado, nível a ≥ 1,5 D do tanque; 6 leituras: antes, a 1/4, 1/2 e 3/4 da altura (±600 mm), ≥ 24 h após cheio e após esvaziar; enchimento pode seguir se a água subir ≤ 300 mm por série de leituras",
+      "max": 10,
+      "unidade": "m (espaçamento)",
+      "norma": "API-650",
+      "item": "7.3.6.5",
+      "pagina": 133,
+      "cota": "esquemas/recalque-pinos-tanque.svg#espacamento-pinos"
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — recalque que interrompe o enchimento",
+      "valor": "Diferencial > 13 mm por 10 m de perímetro ou uniforme > 50 mm: comunicar o comprador e parar de encher até liberação",
+      "max": 50,
+      "unidade": "mm (uniforme)",
+      "norma": "API-650",
+      "item": "7.3.6.6",
+      "pagina": 133,
+      "cota": "esquemas/recalque-pinos-tanque.svg#leitura"
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — elevação do fundo",
+      "valor": "Antes e depois do teste, a cada ≤ 3 m ao longo de linhas diametrais (mín. 4 linhas, ≤ 10 m entre elas no perímetro)",
+      "max": 3,
+      "unidade": "m",
+      "norma": "API-650",
+      "item": "7.3.6.8",
+      "pagina": 133
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 650 — 24 h cheio (prazo maior)",
+      "valor": "O comprador pode aumentar: 1º tanque da área, maior capacidade ou maior carga unitária que os existentes, ou dúvida sobre o recalque",
+      "min": 24,
+      "unidade": "h",
+      "norma": "API-650",
+      "item": "7.3.6.5 e",
+      "pagina": 133
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 653 — o que é reparo/alteração 'grande' (exige teste de 24 h)",
+      "valor": "Bocal > NPS 12 abaixo do nível de projeto ou bocal no fundo a < 12 in do costado; chapa de costado/anular trocada > 12 in; > 12 in de solda vertical ou radial da anular removida (> 1/2 da espessura); fundo novo (com exceções); qualquer trecho da solda costado-fundo; macaqueamento do costado",
+      "norma": "API-653",
+      "item": "12.3.1.2",
+      "pagina": 58
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 653 — dispensa do teste: tensão no reparo",
+      "valor": "Material existente: API 650 (7ª ed. ou posterior), na área 'safe for use' da Fig. 5-2 ou tensão S = 2,6·H·D·G/t ≤ 7 000 psi na região do reparo; aprovação escrita de engenheiro e do proprietário",
+      "max": 7000,
+      "unidade": "psi",
+      "norma": "API-653",
+      "item": "12.3.2.1; 12.3.2.2.3",
+      "pagina": 59
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "API 653 — dispensa: solda costado-fundo",
+      "valor": "Trecho removido ≤ 50 % da seção requerida (qualquer comprimento) ou solda de um lado removida em até 12 in; reparos > 50 % afastados ≥ 12 in entre si",
+      "norma": "API-653",
+      "item": "12.3.2.4.1",
+      "pagina": 59
+    },
+    {
+      "grupo": "Tanques — teste hidrostático, enchimento e recalque",
+      "parametro": "Recalque em equipamento (Petrobras)",
+      "valor": "Teste após a montagem integral e antes de ligar as tubulações; procedimento com pinos, referência de nível, estágios de enchimento, leituras e critérios",
+      "norma": "PETROBRAS-N-1807",
+      "item": "3.1; 3.2",
+      "pagina": 4,
+      "nota": "Limites de recalque da N-0270 estão na ficha tanque-armazenamento-atmosferico."
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "NR-13 — definição de teste hidrostático (TH)",
+      "valor": "Teste de pressão com fluido incompressível para avaliar a integridade estrutural e o rearranjo de tensões residuais, conforme o código de projeto",
+      "norma": "NR-13",
+      "item": "Glossário",
+      "pagina": 33
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "NR-13 — definição de teste de estanqueidade",
+      "valor": "Teste de pressão para atestar que equipamento, tubulação e conexões retêm o fluido sem vazar, antes da entrada ou reentrada em operação",
+      "norma": "NR-13",
+      "item": "Glossário",
+      "pagina": 33
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "NR-13 — placa de identificação",
+      "valor": "Caldeira e vaso: a placa traz a pressão de teste hidrostático de fabricação",
+      "norma": "NR-13",
+      "item": "13.4.1.4 e); 13.5.1.4 e)",
+      "pagina": 17,
+      "nota": "Na caldeira o item está na pág. 6. Obrigatoriedade do TH de fabricação e regra sem comprovação documental: ficha nr-13-caldeiras-vasos."
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "NR-13 — quem assina o laudo do TH de fabricação",
+      "valor": "Não é necessariamente o PH das inspeções: no vaso nacional é o engenheiro responsável técnico do fabricante (CONFEA/CREA); no importado pode ser o do importador",
+      "norma": "NR-13-PR",
+      "item": "Pergunta 13",
+      "pagina": 13
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Teste de pressão em serviço (Petrobras) — escopo",
+      "valor": "Vasos e caldeiras nas inspeções de segurança da NR-13, na certificação/recertificação ou por decisão do PLH; não cobre teste de fábrica/montagem (N-0253/0268/0269) nem estanqueidade (N-1593)",
+      "norma": "PETROBRAS-N-2688",
+      "item": "1.3; 1.4; 1.5",
+      "pagina": 3,
+      "nota": "A NR-13 vigente no acervo não fixa TH periódico para vasos; o TH em serviço é decisão do PH."
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Inspeção de segurança inicial (Petrobras) — TH",
+      "valor": "Obrigatório na inicial para equipamento não testado em fábrica, montado no campo ou sem evidência documental do teste",
+      "norma": "PETROBRAS-N-2688",
+      "item": "3.2",
+      "pagina": 4
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Após reparo com solda em parte pressurizada",
+      "valor": "O PLH avalia a necessidade de teste de pressão; teste só depois dos END exigidos pelo código",
+      "norma": "PETROBRAS-N-2688",
+      "item": "4.1; 4.2",
+      "pagina": 5
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Vaso em serviço (API 510) — quando testar",
+      "valor": "Não é rotina; normalmente exigido após alteração; após reparo, se o inspetor julgar necessário; pode ser só de componentes (ex. bocal novo), consultando engenheiro",
+      "norma": "API-510",
+      "item": "5.8.1.1; 5.8.1.2",
+      "pagina": 28
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Vaso em serviço (API 510) — substituir teste por END",
+      "valor": "Após reparo grande ou alteração sem teste: END adequado especificado e executado; substituir o teste após alteração só com aprovação de engenheiro e inspetor",
+      "norma": "API-510",
+      "item": "5.8.7.1",
+      "pagina": 29
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Tubulação em serviço (API 570) — teste após reparo/alteração",
+      "valor": "Feito pela B31.3 se prático e julgado necessário pelo inspetor; normalmente exigido após alteração e reparo grande; senão, END no lugar (com inspetor e engenheiro de tubulação)",
+      "norma": "API-570",
+      "item": "8.2.6; 5.7",
+      "pagina": 39
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Tubulação em serviço (API 570) — solda de fechamento sem teste",
+      "valor": "Topo com penetração total entre peças alinhadas de mesmo diâmetro/espessura/material (ou SO até classe 150 e 260 °C; SW/união ≤ NPS 2 classe 150 com folga ≥ 1,6 mm e ≥ 2 passes); 100 % RT (ou UT angular); PM/LP na raiz e no acabamento",
+      "norma": "API-570",
+      "item": "8.2.6 a–d",
+      "pagina": 39
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Tubulação reclassificada (API 570)",
+      "valor": "Teste de vazamento pelo código de construção para as novas condições, salvo registro de teste anterior ≥ à nova PT; aumento de temperatura que não muda a tensão admissível dispensa",
+      "norma": "API-570",
+      "item": "8.3 d",
+      "pagina": 40
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Tubulação (Petrobras) — manutenção",
+      "valor": "Teste sempre que houver reparo, alteração ou reclassificação, com os mesmos requisitos da obra nova; dispensa fundamentada e aprovada (pode-se usar a API 570)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.7.1 a 11.7.3",
+      "pagina": 67
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Tubulação (Petrobras) — solda de campo sem reteste",
+      "valor": "Componentes já testados: topo com RT/UT pelo critério de projeto; ângulo com ≥ 2 camadas, EV/dimensional e LP na raiz e acabamento (zero indicação) e relatório dimensional; aprovação Petrobras",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.7.4",
+      "pagina": 67
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Reparo de defeito achado no teste (Petrobras)",
+      "valor": "Despressurizar, drenar e secar o local antes de reparar; em vertical, baixar o líquido abaixo do reparo só com aprovação; tubulação reparada é reinspecionada e retestada",
+      "norma": "PETROBRAS-N-0115",
+      "item": "11.6.5",
+      "pagina": 66
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "B31.1 — dispensa de reteste após pequenas soldas",
+      "valor": "Solda de selagem ou de olhal, suporte, placa: filete ≤ 10 mm (3/8 in) ou, em penetração total, peça ≤ menor entre a espessura do tubo e 12 mm; pré-aquecimento e END pela norma; solda de selagem verificada após a partida",
+      "max": 10,
+      "unidade": "mm (filete)",
+      "norma": "ASME-B31.1",
+      "item": "137.8.3",
+      "pagina": 129
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Caldeira (Seção I) — solda após o hidrostático sem novo teste",
+      "valor": "Peças não pressurizadas em P-No. 1, acessório de aço C ≤ 0,2 %, solda de pino ou filete com garganta ≤ menor de 0,70 × espessura e 6 mm; pré-aquecimento ≥ 95 °C se a parte de pressão > 19 mm",
+      "norma": "ASME-I-2007",
+      "item": "PW-54.3",
+      "pagina": 143
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Caldeira (Seção I) — reparo após o teste",
+      "valor": "A parte reparada é testada de novo normalmente",
+      "norma": "ASME-I-2007",
+      "item": "PW-54.2",
+      "pagina": 142
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Oleoduto (B31.4) — vazamento no teste",
+      "valor": "Trecho ou componente reparado ou substituído e retestado",
+      "norma": "ASME-B31.4",
+      "item": "437.1 (b)",
+      "pagina": 77
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Gasoduto (B31.8) — registros do teste",
+      "valor": "Arquivo, pela vida útil da linha, dos procedimentos e dados que fixaram a MAOP",
+      "norma": "ASME-B31.8",
+      "item": "841.326",
+      "pagina": 55
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "VIII-2 — registro mínimo do teste",
+      "valor": "Fabricante e identificação do vaso, agência de inspeção, tipo de teste, PT no topo na posição de teste, posição do vaso, fluido e temperatura, data e procedimento",
+      "norma": "ASME-VIII-2-2007",
+      "item": "8.5",
+      "pagina": 951
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "Vaso/caldeira em serviço (Petrobras) — registro",
+      "valor": "TAG, local, tipo, categoria, classe do fluido, data, tipo e fluido de teste, PT, duração, manômetros (certificados, fundo de escala, validade), procedimento, resultado e responsável; o PLH valida",
+      "norma": "PETROBRAS-N-2688",
+      "item": "9",
+      "pagina": 14
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "b318-teste-classe-locacao",
+      "titulo": "B31.8 — pressão de teste por classe de locação (tensão ≥ 30 % SMYS)",
+      "norma": "ASME-B31.8",
+      "item": "Tabela 841.322(f)",
+      "pagina": 56,
+      "colunas": [
+        "Classe de locação",
+        "Fluido",
+        "Pressão de teste mínima",
+        "Pressão de teste máxima",
+        "Pressão máx. de operação admissível (o menor)"
+      ],
+      "linhas": [
+        [
+          "1 — Divisão 1",
+          "Água",
+          "1,25 × m.o.p.",
+          "sem limite",
+          "t.p. ÷ 1,25 ou d.p."
+        ],
+        [
+          "1 — Divisão 2",
+          "Água",
+          "1,1 × m.o.p.",
+          "sem limite",
+          "t.p. ÷ 1,1 ou d.p."
+        ],
+        [
+          "1 — Divisão 2",
+          "Ar",
+          "1,1 × m.o.p.",
+          "1,1 × d.p.",
+          "t.p. ÷ 1,1 ou d.p."
+        ],
+        [
+          "1 — Divisão 2",
+          "Gás",
+          "1,1 × m.o.p.",
+          "1,1 × d.p.",
+          "t.p. ÷ 1,1 ou d.p."
+        ],
+        [
+          "2",
+          "Água",
+          "1,25 × m.o.p.",
+          "sem limite",
+          "t.p. ÷ 1,25 ou d.p."
+        ],
+        [
+          "2",
+          "Ar",
+          "1,25 × m.o.p.",
+          "1,25 × d.p.",
+          "t.p. ÷ 1,25 ou d.p."
+        ],
+        [
+          "3 e 4",
+          "Água",
+          "1,40 × m.o.p.",
+          "sem limite",
+          "t.p. ÷ 1,40 ou d.p."
+        ]
+      ],
+      "nota": "m.o.p. = pressão máxima de operação; d.p. = pressão de projeto; t.p. = pressão de teste. Exceções da classe 3 e 4 em 841.322(d)/841.325. Testar abaixo do prescrito limita a operação futura: subir a MOP exige novo teste.",
+      "consulta": false
+    },
+    {
+      "id": "b318-tensao-teste-ar-gas",
+      "titulo": "B31.8 — tensão circunferencial máxima no teste com ar ou gás (% SMYS)",
+      "norma": "ASME-B31.8",
+      "item": "Tabela 841.33",
+      "pagina": 56,
+      "colunas": [
+        "Fluido de teste",
+        "Classe 2",
+        "Classe 3",
+        "Classe 4"
+      ],
+      "linhas": [
+        [
+          "Ar",
+          "75",
+          "50",
+          "40"
+        ],
+        [
+          "Gás",
+          "30",
+          "30",
+          "30"
+        ]
+      ],
+      "unidade": "% SMYS",
+      "consulta": false
+    },
+    {
+      "id": "n2688-sequencia-hidrostatico",
+      "titulo": "N-2688 — sequência do hidrostático em serviço por grupo de risco (lida dos gráficos)",
+      "norma": "PETROBRAS-N-2688",
+      "item": "6.2, Figuras 3 a 5",
+      "pagina": 10,
+      "colunas": [
+        "Grupo de risco",
+        "Até 50 % PT",
+        "50 → 80 % PT",
+        "80 → 100 % PT",
+        "Na PT",
+        "Inspeção final",
+        "Despressurização"
+      ],
+      "linhas": [
+        [
+          "1 (maior risco)",
+          "20 %/min + inspeção inicial",
+          "10 %/min + estabilização 5 min",
+          "5 %/min",
+          "30 min sem inspeção",
+          "a 77 % PT",
+          "20 %/min"
+        ],
+        [
+          "2",
+          "20 %/min + inspeção inicial",
+          "20 %/min",
+          "20 %/min",
+          "30 min sem inspeção",
+          "a 77 % PT",
+          "20 %/min"
+        ],
+        [
+          "3",
+          "20 %/min (direto até a PT)",
+          "20 %/min",
+          "20 %/min",
+          "30 min sem inspeção",
+          "a 77 % PT",
+          "20 %/min"
+        ]
+      ],
+      "nota": "Valores lidos das Figuras 3, 4 e 5 da N-2688 (gráficos de pressão × tempo; o gráfico da Figura 3 está na pág. 10, o da Figura 5 na pág. 11). % = % da pressão de teste por minuto. Grupo de risco pela Figura 1 (pressão × volume); caldeira e teste pneumático/hidropneumático = sempre grupo 1.",
+      "consulta": false
+    },
+    {
+      "id": "api650-taxa-enchimento",
+      "titulo": "API 650 — taxa máxima de enchimento no teste hidrostático (com medição de recalque)",
+      "norma": "API-650",
+      "item": "7.3.6.5",
+      "pagina": 132,
+      "colunas": [
+        "Espessura do 1º anel",
+        "Trecho do tanque",
+        "Taxa máxima (mm/h)"
+      ],
+      "linhas": [
+        [
+          "< 22 mm (7/8 in)",
+          "Anel superior",
+          300
+        ],
+        [
+          "< 22 mm (7/8 in)",
+          "Abaixo do anel superior",
+          460
+        ],
+        [
+          "≥ 22 mm (7/8 in)",
+          "Terço superior",
+          230
+        ],
+        [
+          "≥ 22 mm (7/8 in)",
+          "Terço médio",
+          300
+        ],
+        [
+          "≥ 22 mm (7/8 in)",
+          "Terço inferior",
+          460
+        ]
+      ],
+      "unidade": "mm/h",
+      "nota": "Vale quando o comprador pede medição de recalque, salvo restrições de 5.8.5. Em pol/h: 12, 18, 9, 12, 18.",
+      "consulta": false
+    }
+  ],
+  "notas": [
+    {
+      "tipo": "info",
+      "texto": "Fatores e tempos básicos que já estão em outras fichas: B31.3 (1,5 × P × ST/S, 10 min, pneumático 1,1–1,33 × P, válvula de alívio, teste sensível) → tubulacao-processo; VIII-1 UG-99/UG-100 (1,3 × PMTA × razão de tensões, inspeção a PT/1,3, pneumático 1,1 ×) → vaso-pressao-asme-viii; teste de casco/sede de válvulas → valvulas; caixa de vácuo, limites de recalque N-0270 e teste de 24 h da API 653 → tanque-armazenamento-atmosferico; TH de fabricação na NR-13 → nr-13-caldeiras-vasos."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Fator da pressão de teste muda com o código: tubulação B31.3 e B31.1 = 1,5 × P (B31.3 corrige por ST/S); B31.4 = 1,25 × P; B31.8 = 1,25 a 1,4 × MOP conforme a classe de locação; B31.3 cap. IX = 1,25 × P; vaso VIII-1 = 1,3 × PMTA × ST/S (antes da adenda de 1999 era 1,5); VIII-2 = maior de 1,43 × PMTA e 1,25 × PMTA × ST/S; caldeira Seção I = 1,5 × PMTA. Pneumático: B31.3 1,1–1,33 × P; B31.1 1,2–1,5 × P; VIII-1 1,1 ×; VIII-2 1,15 ×. Use sempre o código de projeto do equipamento."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Temperatura mínima no teste diverge: VIII-1 recomenda (hidro) MDMT + 17 °C e exige no pneumático; VIII-2 exige MDMT + 17 °C; API 510 aceita MDMT + 6 °C para espessura ≤ 2 in; N-2688 e N-0268 pedem também mínimo absoluto de 15 °C; N-0115 (tubulação) 10 °C ou TMP (máx. 40 °C hidro/50 °C pneumático); caldeira (Seção I e N-1823) água ≥ 20 °C; N-0271 (tanque) água ≥ 10 °C."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Cloretos na água para inox divergem: N-0115 (tubulação) ≤ 50 ppm para QUALQUER material; N-0268/N-2688/N-1823 e API 510 ≤ 50 ppm para inox; API 598 (válvulas) ≤ 100 ppm; B31.1 e API 570 aceitam 'água potável' até 250 ppm de cloreto, desde que drenada e seca logo depois. Em obra Petrobras vale o mais restritivo (50 ppm)."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Onde inspecionar e por quanto tempo: B31.3/B31.1 inspecionam após 10 min, podendo baixar à pressão de projeto; VIII-1 a PT/1,3 (VIII-2 a PT/1,43); Seção I na PMTA; Petrobras (N-0115, N-0268, N-1823, N-2688) mantém 30 min na PT SEM ninguém perto e inspeciona depois, na pressão de projeto (tubulação) ou a 77 % da PT (vaso, ≈ PT/1,3). B31.4 exige 4 h, B31.8 2 h, API 653 24 h com o tanque cheio."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Manômetros: ASME (VIII-1, VIII-2, Seção V, Seção I) pede fundo de escala ≈ 2 × PT, entre 1,5 × e 4 ×; N-0115 pede a leitura da PT entre 1/3 e 2/3 da escala (ou seja, fundo entre 1,5 × e 3 × PT), divisão ≤ 5 % e Ø ≥ 75 mm; N-0268 pede a PT no terço médio. Calibração: VIII-2 6 meses, Seção V 1 ano, Petrobras 3 meses (manutenção ≤ 12 meses)."
+    },
+    {
+      "tipo": "dica",
+      "texto": "Teste pneumático: calcule a energia armazenada (N-0115 Anexo F, eq. F.1) e o raio de exclusão (maior de 30 m/60 m e 20 × TNT^(1/3)) antes de propor o teste; acima de 1 677 kJ a Petrobras exige análise de onda de choque. Na N-2688 o raio sai do gráfico pressão × volume (2 m a 256 m)."
+    },
+    {
+      "tipo": "info",
+      "texto": "Fora do acervo (não usados): ASME PCC-2 completa (Artigo 5.1, Apêndices 501-II/III — energia e distância segura; só há sumário da edição 2022; há uma PCC-2 2011 no acervo T: ainda não importada), API RP 579, ABNT NBR 15571 (estanqueidade), N-0466 (tempo de patamar de trocadores) e N-0269 (montagem de vasos)."
+    }
+  ]
+}

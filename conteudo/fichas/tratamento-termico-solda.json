@@ -2,7 +2,7 @@
   "id": "tratamento-termico-solda",
   "titulo": "Pré-aquecimento, interpasse e tratamento térmico após soldagem (TTAT/PWHT)",
   "categoria": "Estruturas e fabricação",
-  "resumo": "Temperaturas de pré-aquecimento por material, espessura e carbono equivalente, interpasse máximo, pós-aquecimento/desidrogenação e TTAT (PWHT): quando é obrigatório, faixa e tempo de patamar por P-Number, taxas de aquecimento/resfriamento, temperatura de entrada no forno, uniformidade, TTAT local (soak band) e dureza após o tratamento — ASME B31.3, ASME VIII-1, AWS D1.1 e Petrobras N-0133.",
+  "resumo": "Temperaturas de pré-aquecimento por material, espessura e carbono equivalente, interpasse máximo, pós-aquecimento/desidrogenação e TTAT (PWHT): quando é obrigatório, faixa e tempo de patamar por P-Number, taxas de aquecimento/resfriamento, TTAT local (SB, HB, GCB e termopares), reparo sem TTAT (temper bead, deposição controlada) e dureza após o tratamento — ASME B31.3, B31.1, Seção I, VIII-1, AWS D1.1, API 510/570 e Petrobras N-0133, N-0115, N-2163, N-1438, N-2301.",
   "palavras_chave": [
     "pré-aquecimento",
     "preaquecimento",
@@ -57,7 +57,36 @@
     "330.1.1",
     "331.1.1",
     "Tabela 5.8",
-    "N-0133"
+    "N-0133",
+    "ASME I",
+    "caldeira",
+    "boiler",
+    "PW-39",
+    "PW-38",
+    "B31.1",
+    "power piping",
+    "Tabela 132",
+    "API 510",
+    "API 570",
+    "temper bead",
+    "meio cordão",
+    "half bead",
+    "deposição controlada",
+    "controlled deposition",
+    "gradient control band",
+    "SB",
+    "HB",
+    "GCB",
+    "AWS D10.10",
+    "RRTT",
+    "N-0115",
+    "N-2163",
+    "N-2301",
+    "N-1438",
+    "solda em operação",
+    "hot tap",
+    "630 °C",
+    "hydrogen bake-out"
   ],
   "relacionadas": [
     "solda-estrutural",
@@ -76,9 +105,52 @@
         "Zona pré-aquecida, medição e interrupção",
         "TTAT local, forno por etapas e soak band"
       ]
+    },
+    {
+      "arquivo": "esquemas/ttat-local-faixas-termopares.svg",
+      "legenda": "Esquema ilustrativo (não é desenho da norma) — TTAT local de solda circunferencial: faixa de patamar (SB) com a solda no centro, faixa aquecida pelas mantas (HB), faixa de controle de gradiente (GCB), isolamento e termopares",
+      "norma": "ASME-B31.1",
+      "item": "132.7",
+      "pagina": 121,
+      "grupo": "TTAT local, forno por etapas e soak band"
     }
   ],
   "requisitos": [
+    {
+      "grupo": "Definições (pré/pós-aquecimento, interpasse, TTAT)",
+      "parametro": "N-1438 — preaquecimento",
+      "valor": "aplicação controlada de calor no metal de base junto à junta, imediatamente antes de soldar, brasar ou cortar; pressupõe uma temperatura mínima",
+      "norma": "PETROBRAS-N-1438",
+      "item": "3.103",
+      "pagina": 13,
+      "nota": "Preaquecimento localizado (3.104): só numa região específica do equipamento/estrutura. Temperatura de preaquecimento (3.166, pág. 20): também vale antes do passe seguinte e no reinício de junta interrompida."
+    },
+    {
+      "grupo": "Definições (pré/pós-aquecimento, interpasse, TTAT)",
+      "parametro": "N-1438 — temperatura de interpasse",
+      "valor": "em soldagem multipasse, faixa de temperatura da junta antes de iniciar o passe seguinte",
+      "norma": "PETROBRAS-N-1438",
+      "item": "3.164",
+      "pagina": 19
+    },
+    {
+      "grupo": "Definições (pré/pós-aquecimento, interpasse, TTAT)",
+      "parametro": "N-1438 — pós-aquecimento",
+      "valor": "aplicação controlada de calor na junta imediatamente após soldar, brasar, cortar ou aspergir; a temperatura de pós-aquecimento é mantida por tempo especificado",
+      "norma": "PETROBRAS-N-1438",
+      "item": "3.98; 3.165",
+      "pagina": 12,
+      "nota": "3.165 na pág. 19."
+    },
+    {
+      "grupo": "Definições (pré/pós-aquecimento, interpasse, TTAT)",
+      "parametro": "N-1438 — TTAT e TTAT localizado",
+      "valor": "aquecimento uniforme de um equipamento ou estrutura a temperatura suficiente para relaxar a maior parte das tensões residuais, seguido de resfriamento uniforme; localizado = numa região específica",
+      "norma": "PETROBRAS-N-1438",
+      "item": "3.171; 3.172",
+      "pagina": 20,
+      "nota": "'Tratamento térmico após soldagem' (3.170) é mais amplo: qualquer TT após soldar para dar ao material as propriedades requeridas."
+    },
     {
       "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
       "parametro": "B31.3 — espessura de controle para TTAT",
@@ -147,7 +219,8 @@
       "valor": "topo com mesma espessura: profundidade total da solda sem reforço; chanfro: profundidade do chanfro; filete: garganta; prisioneiro: diâmetro; espessuras diferentes: a mais fina das partes de topo",
       "norma": "ASME-VIII-1-UW",
       "item": "UW-40(f)",
-      "pagina": 38
+      "pagina": 38,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#espessura"
     },
     {
       "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
@@ -235,6 +308,305 @@
       "norma": "AWS-D1.1",
       "item": "7.8.3",
       "pagina": 221
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — regra geral do TTAT (caldeira propriamente dita)",
+      "valor": "todas as partes de pressão soldadas recebem TTAT na temperatura mínima da Tabela PW-39, salvo isenções das notas da tabela, PFT-29, PMB-9, PW-40.2 e PW-40.3",
+      "norma": "ASME-I-2007",
+      "item": "PW-39; PW-39.1",
+      "pagina": 123,
+      "nota": "Não se aplica à tubulação externa (external piping) — esta segue o B31.1."
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 1: isenção para solda de topo circunferencial",
+      "valor": "espessura nominal na junta ≤ 3/4 in. (19 mm)",
+      "max": 19,
+      "unidade": "mm",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 1), Nota Geral (a)(1)",
+      "pagina": 124
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 1: filetes de flange sobreposto/encaixe, de peças sem pressão e de bocais pequenos",
+      "valor": "garganta ≤ 1/2 in. (13 mm) (bocal: ≤ 3/8 in. (10 mm) e abertura ≤ 2 in. (50 mm)); pré-aquecer a 200 °F (95 °C) se a parte de pressão > 3/4 in. (19 mm)",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 1), Nota Geral (a)(2), (3), (8)",
+      "pagina": 124
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 1: solda de vedação, revestimento anticorrosivo e prisioneiros",
+      "valor": "vedação: garganta ≤ 3/8 in. (10 mm); overlay ≤ 1/4 in. (6 mm) em tubo ≤ NPS 5 que não seja tambor/casco; prisioneiro não estrutural ≤ 1/2 in. (13 mm) por solda automática; pré-aquecer 95 °C acima de 19 mm",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 1), Nota Geral (a)(5), (6), (10), (11)(f)",
+      "pagina": 124
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 1 Gr. 1 (e Gr. 2 com C real ≤ 0,30 %): tubos soldados em coletores",
+      "valor": "isento se tubo ≤ 2 in. (50 mm) DE, coletor ≤ NPS 8, coletor ≤ 1/2 in. (13 mm) e pré-aquecimento mín. 200 °F (95 °C)",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 1), Nota Geral (c)",
+      "pagina": 124
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 3 Gr. 1 e 2: isenção para solda de topo circunferencial",
+      "valor": "espessura nominal ≤ 5/8 in. (16 mm) E C máx. especificado ≤ 0,25 %; P-No. 3 Gr. 3: TTAT obrigatório em qualquer espessura",
+      "max": 16,
+      "unidade": "mm",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 3), Nota Geral (a)(1)",
+      "pagina": 125
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 3: filetes (encaixe, peças sem pressão) e vedação",
+      "valor": "garganta ≤ 1/2 in. (13 mm) (vedação ≤ 3/8 in. (10 mm)), C ≤ 0,25 %; pré-aquecer a 200 °F (95 °C) se a parte de pressão > 5/8 in. (16 mm)",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 3), Nota Geral (a)(2)–(5)",
+      "pagina": 125
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 4: isenção para solda de topo circunferencial",
+      "valor": "espessura nominal ≤ 5/8 in. (16 mm), C máx. especificado ≤ 0,15 % e pré-aquecimento mín. 250 °F (120 °C)",
+      "max": 16,
+      "unidade": "mm",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 4), Nota Geral (a)(1)",
+      "pagina": 126,
+      "nota": "O pré-aquecimento não é exigido para tubo SA-213 T11 com DE ≤ 1,5 in. (38 mm) e parede ≤ 0,165 in. (4,2 mm) soldado por GTAW multipasse."
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 4: filetes em encaixe e em peças sem pressão",
+      "valor": "garganta ≤ 1/2 in. (13 mm), C ≤ 0,15 %, pré-aquecimento mín. 250 °F (120 °C); com procedimento controlado (filete ≤ 4 in. (100 mm) contínuo, baixo hidrogênio, Cr ≤ 2,50 % e C ≤ 0,05 % no consumível) pode pré-aquecer menos",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 4), Nota Geral (a)(2)–(3)",
+      "pagina": 126
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 5A / 5B Gr. 1: isenção para solda de topo circunferencial",
+      "valor": "Cr máx. 3,0 %, espessura nominal ≤ 5/8 in. (16 mm), C ≤ 0,15 % e pré-aquecimento mín. 300 °F (150 °C)",
+      "max": 16,
+      "unidade": "mm",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 5A), Nota Geral (a)(1)",
+      "pagina": 127
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 5A: overlay anticorrosivo sem TTAT",
+      "valor": "GTAW/GMAW em espiral 360°, overlay ≤ 1/8 in. (3 mm), tubo ≤ NPS 5 não usado como tambor/casco; pré-aquecer 300 °F (150 °C) se > 1/2 in. (13 mm)",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 5A), Nota Geral (a)(6)",
+      "pagina": 127
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — aletas soldadas por resistência elétrica (P-Nos. 4, 5A, 5B Gr. 2, 6, 7)",
+      "valor": "sem TTAT se tubo ≤ NPS 4 (DN 100), C ≤ 0,15 % e aleta ≤ 1/8 in. (3 mm), com ZTA demonstrada fora da espessura mínima",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 5B Gr. 2), Nota Geral",
+      "pagina": 128
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 6 (tipo 410) e P-No. 7 (tipo 405) sem TTAT",
+      "valor": "C ≤ 0,08 % e eletrodo austenítico Cr-Ni ou Ni-Cr-Fe: espessura ≤ 3/8 in. (10 mm); de 3/8 a 1 1/2 in. (10 a 38 mm) com pré-aquecimento de 450 °F (230 °C) e radiografia total",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 6 e P-No. 7), Notas Gerais",
+      "pagina": 129
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — P-No. 8, P-No. 10H, P-No. 31, 45 e 51",
+      "valor": "TTAT nem exigido nem proibido",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-Nos. 8, 10H, 31, 45, 51)",
+      "pagina": 130,
+      "nota": "P-No. 8 na pág. 130; 10H na 131; 31, 45 e 51 na 132."
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — soldagem por fricção (inércia/acionamento contínuo)",
+      "valor": "TTAT obrigatório em todas as espessuras (as isenções da Nota Geral (a) não valem)",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-Nos. 3, 4, 5A, 6), Nota Geral (c)/(b)",
+      "pagina": 125
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — consumível ferrítico com Cr > 3 %",
+      "valor": "soldas de pressão e de acessórios recebem TTAT (tempo/temperatura do metal de base de análise equivalente)",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.2",
+      "pagina": 123
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "ASME I — espessura nominal para a Tabela PW-39",
+      "valor": "a menor entre a da solda, a do material de pressão ou a da parte mais fina; filete = garganta; penetração parcial e reparo = profundidade do chanfro; chanfro + filete = soma",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.3",
+      "pagina": 132
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — regra geral do TTAT",
+      "valor": "todas as soldas de materiais dos P-Nos. da Tabela 132 recebem TTAT na faixa da tabela, salvo 132.2/132.3; materiais fora da tabela: conforme a EPS",
+      "norma": "ASME-B31.1",
+      "item": "132.1.1",
+      "pagina": 114
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — espessura nominal para o TTAT",
+      "valor": "a menor entre (A) a espessura da solda e (B) a do material mais grosso na solda",
+      "norma": "ASME-B31.1",
+      "item": "132.4.1",
+      "pagina": 114
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — espessura da solda",
+      "valor": "topo: o mais grosso dos extremos após preparação (incl. usinagem interna); filete: garganta; penetração parcial: profundidade do chanfro; reparo: profundidade da cavidade; derivação: fórmulas com tc = menor entre 1/4 in. e 0,7 tnb",
+      "norma": "ASME-B31.1",
+      "item": "132.4.2",
+      "pagina": 121
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — isenções gerais",
+      "valor": "não ferrosos; soldas isentas na Tabela 132; soldas que passam acima da temperatura crítica inferior na fabricação (EPS qualificada com TTAT nessa faixa); a isenção pode usar a análise química real",
+      "norma": "ASME-B31.1",
+      "item": "132.3.1; 132.3.2",
+      "pagina": 114
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — solda por descarga de capacitor (acessórios temporários/não estruturais), P-1 a 5B e 15E",
+      "valor": "sem TTAT se energia ≤ 125 W·s e, em P-5A/5B/15E, C ≤ 0,15 %; EPS descrita (sem qualificação)",
+      "norma": "ASME-B31.1",
+      "item": "132.3.3",
+      "pagina": 114
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 1: isenção",
+      "valor": "espessura nominal ≤ 3/4 in. (19,0 mm), com pré-aquecimento mín. 200 °F (95 °C) se algum metal de base > 1 in. (25,0 mm)",
+      "max": 19,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 1), Nota Geral (a)",
+      "pagina": 115
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 1 de baixa temperabilidade, 19 a 38 mm",
+      "valor": "isento se CE ≤ 0,50 [CE = C + (Mn+Si)/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15], pré-aquecimento mín. 250 °F (121 °C) e cada passe ≤ 1/4 in. (6 mm)",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 1), Nota Geral (b)",
+      "pagina": 115,
+      "nota": "Sem análise dos dois últimos termos, pode usar CE = C + (Mn+Si)/6 + 0,1. Espessura = a do material mais grosso (132.4.3)."
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 3 Gr. 1, 2: isenção",
+      "valor": "espessura nominal ≤ 5/8 in. (16,0 mm), C especificado ≤ 0,25 %; pré-aquecimento mín. 200 °F (95 °C) se algum metal de base > 5/8 in. (16,0 mm)",
+      "max": 16,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 3), Nota Geral (a)",
+      "pagina": 115
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 4 e P-No. 5A: isenção em tubo",
+      "valor": "solda no tubo ou de acessório: espessura ≤ 1/2 in. (13,0 mm) e C ≤ 0,15 %; vedação de rosca com garganta ≤ 3/8 in. (9,0 mm); encaixe/flange sobreposto: garganta e parede ≤ 1/2 in. (13 mm), C ≤ 0,15 %",
+      "max": 13,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 4 e 5A), Nota Geral (a), (b), (d)",
+      "pagina": 116
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 4 e 5A: acessório não estrutural sem TTAT",
+      "valor": "prisioneiro ou filete por SMAW (baixo hidrogênio) ou GTAW, garganta ≤ 3/16 in., ZTA endurecida fora da espessura mínima (ZTA = dureza > 10 % acima do metal de base)",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 4 e 5A), Nota Geral (c)",
+      "pagina": 116
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 6 (tipo 410) e P-No. 7 (tipo 405): isenção",
+      "valor": "C ≤ 0,08 %, espessura ≤ 3/8 in. (10 mm) e consumível A-No. 8, A-No. 9 ou F-No. 43",
+      "max": 10,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 6 e P-No. 7), Notas Gerais",
+      "pagina": 117,
+      "nota": "P-No. 7 na pág. 118."
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 9A: isenção",
+      "valor": "espessura ≤ 1/2 in. (13,0 mm), C ≤ 0,15 % e pré-aquecimento mín. 250 °F (120 °C) mantido",
+      "max": 13,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 9A), Nota Geral (a)",
+      "pagina": 118
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 9B: isenção",
+      "valor": "espessura ≤ 5/8 in. (16,0 mm), com qualificação em chapa de espessura ≥ a de produção",
+      "max": 16,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 9B), Nota Geral (a)",
+      "pagina": 118
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — P-No. 8, P-No. 10H e P-No. 10I ≤ 13 mm",
+      "valor": "TTAT nem exigido nem proibido",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-Nos. 8, 10H, 10I)",
+      "pagina": 118,
+      "nota": "10H e 10I na pág. 119."
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "B31.1 — consumível ferrítico com Cr > 3 %",
+      "valor": "soldas de pressão e de acessórios recebem TTAT (faixa e tempo do metal de base de composição semelhante)",
+      "norma": "ASME-B31.1",
+      "item": "132.1.2",
+      "pagina": 114
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "N-0115 — quando fazer TT em tubulação",
+      "valor": "onde a norma de projeto ou o serviço especial exigir; H2S: conforme a dureza 'como soldado' (9.4); H2: quando o B31.12 exigir; soda cáustica: NACE SP0403; DEA/MDEA: API RP 945 (soldas e regiões trabalhadas a frio)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "10.1.1 a 10.1.3",
+      "pagina": 58
+    },
+    {
+      "grupo": "Quando o TTAT é obrigatório (isenções por espessura)",
+      "parametro": "N-0115 — aço-carbono em H2S: dispensa de TT pela dureza",
+      "valor": "dureza medida em 100 % das soldas; dispensa de TT se a dureza atende à norma de serviço (ISO 15156 / ISO 17945); acima do critério, TT e nova medição em 100 % das tratadas",
+      "norma": "PETROBRAS-N-0115",
+      "item": "9.4.2.1 a 9.4.2.3",
+      "pagina": 57,
+      "nota": "A dispensa não vale para TT exigido por outro código (ex. B31.3 em espessura elevada)."
     },
     {
       "grupo": "Pré-aquecimento mínimo",
@@ -772,6 +1144,211 @@
       "pagina": 72
     },
     {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I — pré-aquecimento: regra geral",
+      "valor": "não há regra obrigatória fora da Tabela PW-39; a EPS fixa o pré-aquecimento mínimo (guia em A-100)",
+      "norma": "ASME-I-2007",
+      "item": "PW-38.1; A-100.1",
+      "pagina": 123,
+      "nota": "Pré-aquecimento pode ser feito por qualquer método que não prejudique o metal de base/solda nem contamine a junta (PW-38.2)."
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I (guia A-100) — P-No. 1 Gr. 1, 2, 3",
+      "valor": "175 °F (80 °C) se C máx. especificado > 0,30 % E espessura na junta > 1 in. (25 mm); 50 °F (10 °C) nos demais",
+      "min": 10,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "A-100.4.1",
+      "pagina": 213,
+      "nota": "Apêndice não mandatório — guia geral."
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I (guia A-100) — P-No. 3 Gr. 1, 2, 3",
+      "valor": "175 °F (80 °C) se SMTS > 70 000 psi (480 MPa) OU espessura na junta > 5/8 in. (16 mm); 50 °F (10 °C) nos demais",
+      "norma": "ASME-I-2007",
+      "item": "A-100.4.2",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I (guia A-100) — P-No. 4 Gr. 1, 2",
+      "valor": "250 °F (120 °C) se SMTS > 60 000 psi (410 MPa) OU espessura na junta > 1/2 in. (13 mm); 50 °F (10 °C) nos demais",
+      "norma": "ASME-I-2007",
+      "item": "A-100.4.3",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I (guia A-100) — P-No. 5A, 5B, 5C",
+      "valor": "400 °F (205 °C) se SMTS > 60 000 psi (410 MPa) OU (Cr mín. > 6,0 % E espessura > 1/2 in. (13 mm)); 300 °F (150 °C) nos demais",
+      "norma": "ASME-I-2007",
+      "item": "A-100.4.4",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I (guia A-100) — P-No. 6 Gr. 1, 2, 3",
+      "valor": "400 °F (205 °C)",
+      "min": 205,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "A-100.4.5",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I (guia A-100) — P-No. 7 e P-No. 8",
+      "valor": "nenhum",
+      "norma": "ASME-I-2007",
+      "item": "A-100.4.6; A-100.4.7",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I (guia A-100) — P-No. 10A Gr. 1",
+      "valor": "175 °F (80 °C)",
+      "min": 80,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "A-100.4.10",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I (guia A-100) — P-No. 10I Gr. 1",
+      "valor": "300 °F (150 °C), interpasse mantido entre 350 °F e 450 °F (175 °C e 230 °C)",
+      "min": 150,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "A-100.4.11",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "ASME I — materiais de P-Nos. diferentes / espessura de referência",
+      "valor": "normalmente o pré-aquecimento do material com o maior valor na EPS; espessuras = nominais na solda",
+      "norma": "ASME-I-2007",
+      "item": "A-100.2; A-100.3",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — pré-aquecimento: caráter e mínimo geral",
+      "valor": "valores mandatórios; mínimo de 50 °F (10 °C) para todos os materiais, salvo os itens 131.4.2 a 131.4.9",
+      "min": 10,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "131.1; 131.4",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — espessura de referência do pré-aquecimento",
+      "valor": "a maior das espessuras nominais, na solda, das peças a unir",
+      "norma": "ASME-B31.1",
+      "item": "131.4.1",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — P-No. 1",
+      "valor": "175 °F (80 °C) se C máx. especificado > 0,30 % E espessura na junta > 1 in. (25,0 mm); pode usar o C real da análise de corrida/produto",
+      "norma": "ASME-B31.1",
+      "item": "131.4.2",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — P-No. 3",
+      "valor": "175 °F (80 °C) se SMTS > 60 000 psi (413,7 MPa) OU espessura na junta > 1/2 in. (13,0 mm)",
+      "norma": "ASME-B31.1",
+      "item": "131.4.3",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — P-No. 4",
+      "valor": "250 °F (120 °C) para todos os materiais",
+      "min": 120,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "131.4.4",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — P-Nos. 5A e 5B",
+      "valor": "400 °F (200 °C) se SMTS > 60 000 psi (413,7 MPa) OU (Cr mín. > 6,0 % E espessura > 1/2 in. (13,0 mm)); 300 °F (150 °C) nos demais",
+      "norma": "ASME-B31.1",
+      "item": "131.4.5",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — P-No. 6 e P-No. 15E",
+      "valor": "400 °F (200 °C) para todos os materiais",
+      "min": 200,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "131.4.6; 131.4.9",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — P-Nos. 9A e 9B",
+      "valor": "9A: 250 °F (120 °C); 9B: 300 °F (150 °C)",
+      "norma": "ASME-B31.1",
+      "item": "131.4.7",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — P-No. 10I",
+      "valor": "300 °F (150 °C), interpasse máx. 450 °F (230 °C)",
+      "min": 150,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "131.4.8",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "B31.1 — materiais de P-Nos. diferentes",
+      "valor": "usar a temperatura mais alta dos dois materiais",
+      "norma": "ASME-B31.1",
+      "item": "131.2",
+      "pagina": 113
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "API 510 — pré-aquecimento em reparo de vaso",
+      "valor": "conforme o código aplicável e a EPS qualificada; exceções aprovadas pelo engenheiro; o inspetor confere medição e manutenção do mínimo",
+      "norma": "API-510",
+      "item": "8.1.6.3",
+      "pagina": 45
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "API 570 — pré-aquecimento em reparo de tubulação",
+      "valor": "conforme o código aplicável e a EPS qualificada; exceções em reparo temporário aprovadas pelo engenheiro de tubulação",
+      "norma": "API-570",
+      "item": "8.2.2.1",
+      "pagina": 38
+    },
+    {
+      "grupo": "Pré-aquecimento mínimo",
+      "parametro": "N-2163 — soldagem em operação de aço ferrítico com umidade superficial",
+      "valor": "pré-aquecer mesmo que a EPS não peça, com chama oxidante de GLP até 60 °C máx.; maçarico chuveiro até 80 °C; indução acima de 80 °C",
+      "max": 60,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-2163",
+      "item": "6.2.2.1 a) e Notas 1–3",
+      "pagina": 19,
+      "nota": "Prática recomendada. Notas na pág. 20."
+    },
+    {
       "grupo": "Zona pré-aquecida, medição e interrupção",
       "parametro": "B31.3 — zona pré-aquecida em volta do ponto de solda",
       "valor": "maior entre 75 mm e 1,5 × a maior espessura nominal, em todas as direções",
@@ -847,6 +1424,45 @@
       "norma": "PETROBRAS-N-0133",
       "item": "5.1.5.4",
       "pagina": 43
+    },
+    {
+      "grupo": "Zona pré-aquecida, medição e interrupção",
+      "parametro": "B31.1 — zona pré-aquecida em volta do ponto de solda",
+      "valor": "maior entre 3 in. e 1,5 × a espessura do metal de base (131.4.1), em todas as direções",
+      "min": 75,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "131.1",
+      "pagina": 113,
+      "nota": "O texto dá só '3 in.' (sem mm); 75 mm é a conversão usual.",
+      "cota": "esquemas/tubulacao-processo-b31-3-zonas-aquecimento.svg#preaquec"
+    },
+    {
+      "grupo": "Zona pré-aquecida, medição e interrupção",
+      "parametro": "B31.1 — zona pré-aquecida para ponteamento",
+      "valor": "≥ 1 in. em todas as direções",
+      "min": 25,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "131.1",
+      "pagina": 113
+    },
+    {
+      "grupo": "Zona pré-aquecida, medição e interrupção",
+      "parametro": "B31.1 — verificação do pré-aquecimento",
+      "valor": "lápis térmico, pirômetro de termopar ou outro meio adequado, antes e durante a soldagem",
+      "norma": "ASME-B31.1",
+      "item": "131.3",
+      "pagina": 113
+    },
+    {
+      "grupo": "Zona pré-aquecida, medição e interrupção",
+      "parametro": "B31.1 — interrupção da soldagem (P-Nos. 3, 4, 5A, 5B, 6, 15E)",
+      "valor": "manter o pré-aquecimento até o TTAT, salvo: depositados ≥ 3/8 in. (9,5 mm) ou 25 % do chanfro (o menor); P-3/4/5A (Cr ≤ 3 %) resfriar devagar; P-5B (Cr > 3 %)/6/15E com TT intermediário; inspeção visual e novo pré-aquecimento antes de retomar",
+      "norma": "ASME-B31.1",
+      "item": "131.6.1",
+      "pagina": 113,
+      "nota": "Para exame da raiz o pré-aquecimento pode baixar a 200 °F (93 °C) sem TT intermediário (pág. 114)."
     },
     {
       "grupo": "Temperatura de interpasse",
@@ -993,6 +1609,50 @@
       "min": 300,
       "max": 400,
       "unidade": "°C"
+    },
+    {
+      "grupo": "Hidrogênio, pós-aquecimento e desidrogenação",
+      "parametro": "B31.1 — omissão do TT intermediário em P-5B/15E",
+      "valor": "eletrodos/consumíveis de baixo hidrogênio com designador H4 ou menor, controlados contra contaminação; superfície limpa",
+      "norma": "ASME-B31.1",
+      "item": "131.6.2",
+      "pagina": 114
+    },
+    {
+      "grupo": "Hidrogênio, pós-aquecimento e desidrogenação",
+      "parametro": "N-2163 — soldagem em operação: eletrodo revestido",
+      "valor": "tipo básico de baixo hidrogênio, nível máx. H4",
+      "norma": "PETROBRAS-N-2163",
+      "item": "6.2.2.1 c)",
+      "pagina": 20
+    },
+    {
+      "grupo": "Hidrogênio, pós-aquecimento e desidrogenação",
+      "parametro": "N-2163 — tempos de resfriamento usados como severidade térmica",
+      "valor": "t8/5 = de 800 °C a 500 °C; t2,5/1 (heat sink) = de 250 °C a 100 °C",
+      "norma": "PETROBRAS-N-2163",
+      "item": "3.25; 3.26; 6.2.1.3.2",
+      "pagina": 9,
+      "nota": "Na qualificação em operação, CE e t8/5 (ou t2,5/1) são variáveis essenciais (pág. 18)."
+    },
+    {
+      "grupo": "Hidrogênio, pós-aquecimento e desidrogenação",
+      "parametro": "N-2163 — medição de campo do t2,5/1",
+      "valor": "3 círculos de ~50 mm (3 ou 9 h) e 2 pontos a 12 h a ~300 mm; aquecer com maçarico chuveiro a 300–325 °C (máx. 325 °C) e cronometrar de 250 °C a 100 °C; média de 6 leituras",
+      "norma": "PETROBRAS-N-2163",
+      "item": "6.2.1.3.2 a) a e)",
+      "pagina": 18,
+      "nota": "Passos d) e e) na pág. 19."
+    },
+    {
+      "grupo": "Hidrogênio, pós-aquecimento e desidrogenação",
+      "parametro": "N-2163 — inspeção após soldagem em operação com CE extrapolado",
+      "valor": "EPS qualificada com CEq vale até +0,05 ponto percentual com análise térmica; inspeções e testes ≥ 24 h após o fim da soldagem",
+      "min": 24,
+      "unidade": "h",
+      "norma": "PETROBRAS-N-2163",
+      "item": "6.2.1.3.1, Nota",
+      "pagina": 18
     },
     {
       "grupo": "TTAT — temperatura e tempo de patamar",
@@ -1431,6 +2091,281 @@
       "pagina": 55
     },
     {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 1 Gr. 1, 2, 3 e P-No. 3 Gr. 1, 2, 3: temperatura e tempo de patamar",
+      "valor": "1 100 °F (595 °C) mín.; até 2 in. (50 mm): 1 h/in. (2 min/mm), mín. 15 min; acima de 2 in.: 2 h + 15 min por polegada (25 mm) além de 2 in.",
+      "min": 595,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 1 e P-No. 3)",
+      "pagina": 124,
+      "nota": "P-No. 3 na pág. 125."
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 4 Gr. 1, 2: temperatura e tempo de patamar",
+      "valor": "1 200 °F (650 °C) mín.; até 5 in. (125 mm): 1 h/in. (2 min/mm), mín. 15 min; acima de 5 in.: 5 h + 15 min por polegada além de 5 in.",
+      "min": 650,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 4)",
+      "pagina": 126
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 5A Gr. 1 e P-No. 5B Gr. 1: temperatura e tempo de patamar",
+      "valor": "1 250 °F (675 °C) mín.; tempo como P-No. 4",
+      "min": 675,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 5A)",
+      "pagina": 127
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 5B Gr. 2 (9Cr-1Mo-V, T91/P91): faixa e tempo de patamar",
+      "valor": "1 350 °F (730 °C) mín. a 1 425 °F (775 °C) máx.; até 5 in.: 1 h/in. (2 min/mm), mín. 30 min; acima: 5 h + 15 min por polegada além de 5 in.",
+      "min": 730,
+      "max": 775,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 5B Gr. 2)",
+      "pagina": 128
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 5B Gr. 2: ajustes de temperatura",
+      "valor": "solda ≤ 0,5 in. (13 mm): mín. 1 325 °F (720 °C); dissimilar com consumível Cr < 3 % ou de Ni/austenítico: mín. 1 300 °F (705 °C); máx. sobe para 790 °C (1,0 % ≤ Ni+Mn < 1,5 %) ou 800 °C (Ni+Mn < 1,0 %) se a composição do consumível for conhecida",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 5B Gr. 2), Notas (1)–(3)",
+      "pagina": 128,
+      "nota": "O máximo evita a zona intercrítica. Acima do máximo (Nota 4): renormalizar e revenir, trocar o metal de solda (até 800 °C) ou remover a zona superaquecida + 75 mm de cada lado."
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 6 Gr. 1, 2, 3: temperatura e tempo de patamar",
+      "valor": "1 400 °F (760 °C) mín.; tempo como P-No. 4",
+      "min": 760,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 6)",
+      "pagina": 129
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 7 Gr. 1, 2: temperatura e tempo de patamar",
+      "valor": "1 350 °F (730 °C) mín.; tempo como P-No. 4",
+      "min": 730,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 7)",
+      "pagina": 130
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 10I Gr. 1: temperatura e tempo de patamar",
+      "valor": "1 250 °F (675 °C) mín.; 1 h/in. (2 min/mm), mín. 15 min, em todas as espessuras",
+      "min": 675,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 10I)",
+      "pagina": 131
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-No. 10H (duplex S31803), se for tratado",
+      "valor": "1 870–2 010 °F (1 020–1 100 °C), seguido de têmpera em líquido ou resfriamento rápido",
+      "min": 1020,
+      "max": 1100,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 10H)",
+      "pagina": 131
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — P-Nos. diferentes na mesma junta",
+      "valor": "TTAT do material que exige a temperatura mais alta; peça sem pressão soldada em parte de pressão: vale a temperatura da parte de pressão",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.2",
+      "pagina": 123,
+      "nota": "Exceção PW-39.2.1: tubos P-No. 5A (Cr ≤ 3,0 %, ≤ NPS 4, ≤ 13 mm, C ≤ 0,15 %) em coletor de P-No. menor podem ser tratados na temperatura do material menor."
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — TTAT alternativo (Tabela PW-39.1): redução de 50 °F (28 °C) / 100 °F (56 °C)",
+      "valor": "patamar mín. 2 h/in. (4 min/mm) / 4 h/in. (8 min/mm)",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39.1",
+      "pagina": 133,
+      "nota": "Tempos por polegada até 2 in. (50 mm); acima, + 15 min por polegada. Só quando a Tabela PW-39 permitir."
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — TTAT alternativo (Tabela PW-39.1): redução de 150 °F (83 °C) / 200 °F (111 °C)",
+      "valor": "patamar mín. 10 h/in. (20 min/mm) / 20 h/in. (40 min/mm) — só P-No. 1 Gr. 1 e 2",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39.1, Nota (2)",
+      "pagina": 133
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "ASME I — tempo de patamar acumulado",
+      "valor": "não precisa ser contínuo; pode somar vários ciclos de TTAT",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.3",
+      "pagina": 132
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 1 Gr. 1–3 e P-No. 3 Gr. 1–2: faixa e tempo de patamar",
+      "valor": "1 100 a 1 200 °F (600 a 650 °C); até 2 in. (50 mm): 1 h/in. (25 mm), mín. 15 min; acima: 2 h + 15 min por polegada além de 2 in.",
+      "min": 600,
+      "max": 650,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 1 e P-No. 3)",
+      "pagina": 115
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 4 Gr. 1, 2: faixa e tempo de patamar",
+      "valor": "1 200 a 1 300 °F (650 a 700 °C); tempo como P-No. 1",
+      "min": 650,
+      "max": 700,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 4)",
+      "pagina": 116
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 5A Gr. 1 e P-No. 5B Gr. 1: faixa e tempo de patamar",
+      "valor": "1 300 a 1 400 °F (700 a 760 °C); tempo como P-No. 1",
+      "min": 700,
+      "max": 760,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 5A e 5B)",
+      "pagina": 116,
+      "nota": "P-No. 5B na pág. 117."
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 6 Gr. 1–3: faixa e tempo de patamar",
+      "valor": "1 400 a 1 475 °F (760 a 800 °C); tempo como P-No. 1",
+      "min": 760,
+      "max": 800,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 6)",
+      "pagina": 117
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 7 Gr. 1, 2: faixa e tempo de patamar",
+      "valor": "1 350 a 1 425 °F (730 a 775 °C); tempo como P-No. 1",
+      "min": 730,
+      "max": 775,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 7)",
+      "pagina": 118
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 9A / 9B: faixa e tempo de patamar",
+      "valor": "9A: 1 100 a 1 200 °F (600 a 650 °C); 9B: 1 100 a 1 175 °F (600 a 630 °C); tempo como P-No. 1; TTAT alternativo nunca abaixo de 1 000 °F (550 °C)",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 9A e 9B)",
+      "pagina": 118
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 10H (duplex), se tratado",
+      "valor": "S31803: 1 870–2 010 °F; S32550: 1 900–2 050 °F; S32750: 1 880–2 060 °F; demais: 1 800–1 900 °F; seguido de resfriamento rápido",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 10H)",
+      "pagina": 119,
+      "nota": "A norma dá só °F para o P-No. 10H."
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 10I Gr. 1: faixa e tempo de patamar",
+      "valor": "1 350 a 1 500 °F (730 a 815 °C); 1 h/in. (25 mm), mín. 15 min, em todas as espessuras",
+      "min": 730,
+      "max": 815,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 10I)",
+      "pagina": 119
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 15E Gr. 1 (9Cr-1Mo-V): faixa e tempo de patamar",
+      "valor": "1 350 a 1 425 °F (730 a 775 °C); até 5 in. (125 mm): 1 h/in., mín. 30 min; acima: 5 h + 15 min por polegada além de 5 in.",
+      "min": 730,
+      "max": 775,
+      "unidade": "°C",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 15E)",
+      "pagina": 120
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-No. 15E: ajustes de temperatura",
+      "valor": "solda ≤ 1/2 in. (13 mm): mín. 1 325 °F (720 °C); dissimilar com consumível Cr < 3 % ou Ni/austenítico: mín. 1 300 °F (700 °C); máx. 790 °C (1,0 % ≤ Ni+Mn < 1,5 %) ou 800 °C (Ni+Mn < 1,0 %) se a composição do consumível for conhecida",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 15E), Notas Gerais (a)–(d)",
+      "pagina": 120,
+      "nota": "Superaquecimento: renormalizar e revenir, trocar metal de solda (até 800 °C) ou remover a zona + 3 in. (75 mm) de cada lado."
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — limite superior da faixa da Tabela 132",
+      "valor": "é recomendado; pode ser excedido desde que não passe da temperatura crítica inferior de nenhum dos materiais (Tabela 129.3.1)",
+      "norma": "ASME-B31.1",
+      "item": "132.2(A)",
+      "pagina": 114
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — P-Nos. diferentes / peça sem pressão",
+      "valor": "TTAT do material que exige a temperatura mais alta; acessório sem pressão: a máxima não excede a aceitável pela parte de pressão",
+      "norma": "ASME-B31.1",
+      "item": "132.2(B)",
+      "pagina": 114
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — TTAT alternativo (Tabela 132.1): redução de 50 °F (28 °C) / 100 °F (56 °C)",
+      "valor": "patamar mín. 2 h / 4 h",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132.1",
+      "pagina": 120,
+      "nota": "Tempos valem até 1 in. (25 mm); acima, + 15 min por polegada. Só onde a Tabela 132 permitir."
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "B31.1 — TTAT alternativo (Tabela 132.1): redução de 150 °F (84 °C) / 200 °F (112 °C)",
+      "valor": "patamar mín. 10 h / 20 h — só P-No. 1 Gr. 1 e 2",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132.1, Nota (2)",
+      "pagina": 120
+    },
+    {
+      "grupo": "TTAT — temperatura e tempo de patamar",
+      "parametro": "N-0115 — patamar do TT de aço-carbono (P-No. 1) em serviço com H2S",
+      "valor": "630 °C ± 10 °C",
+      "min": 620,
+      "max": 640,
+      "unidade": "°C",
+      "norma": "PETROBRAS-N-0115",
+      "item": "10.1.6",
+      "pagina": 59,
+      "nota": "Nos demais casos, taxas, temperatura e tempo conforme a norma de projeto."
+    },
+    {
       "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
       "parametro": "B31.3 — taxa de aquecimento e resfriamento acima de 315 °C",
       "valor": "≤ 335 °C/h ÷ (metade da espessura máx. na solda, em pol), nunca > 335 °C/h",
@@ -1585,13 +2520,86 @@
       "pagina": 46
     },
     {
+      "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
+      "parametro": "ASME I — aquecimento e resfriamento",
+      "valor": "aquecer devagar até a temperatura da Tabela PW-39; resfriar devagar em atmosfera calma até ≤ 800 °F (425 °C)",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.3",
+      "pagina": 132,
+      "nota": "O ASME I não fixa taxa numérica de aquecimento/resfriamento, ao contrário do VIII-1 e do B31.3."
+    },
+    {
+      "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
+      "parametro": "ASME I — resfriamento P-No. 7 e P-No. 10I (TP446)",
+      "valor": "≤ 100 °F/h (60 °C/h) acima de 1 200 °F (650 °C); abaixo, rápido para evitar fragilização",
+      "max": 60,
+      "unidade": "°C/h",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39 (P-No. 7 e P-No. 10I), Notas Gerais",
+      "pagina": 130
+    },
+    {
+      "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
+      "parametro": "B31.1 — taxa de aquecimento e resfriamento acima de 600 °F (315 °C)",
+      "valor": "≤ 600 °F/h (315 °C/h) ÷ (metade da espessura máx. na solda, em pol), nunca > 600 °F/h (315 °C/h)",
+      "max": 315,
+      "unidade": "°C/h",
+      "norma": "ASME-B31.1",
+      "item": "132.5",
+      "pagina": 121
+    },
+    {
+      "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
+      "parametro": "B31.1 — resfriamento P-No. 7 e P-No. 10I",
+      "valor": "≤ 100 °F (55 °C) por hora acima de 1 200 °F (650 °C); abaixo, rápido para evitar fragilização",
+      "max": 55,
+      "unidade": "°C/h",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132 (P-No. 7 e 10I), Nota Geral (a)",
+      "pagina": 118
+    },
+    {
+      "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
+      "parametro": "B31.1 — método de aquecimento",
+      "valor": "qualquer método que dê as taxas, a temperatura do metal, a uniformidade e o controle exigidos; chama direta sobre a peça proibida no forno",
+      "norma": "ASME-B31.1",
+      "item": "132.2; 132.6(C)",
+      "pagina": 114,
+      "nota": "132.6(C) na pág. 121."
+    },
+    {
+      "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
+      "parametro": "N-0115 — meios de aquecimento",
+      "valor": "forno, indução ou resistência elétrica; proibidas reações exotérmicas sem controle de taxa e patamar (aluminotermia/termite); termopares e registradores calibrados",
+      "norma": "PETROBRAS-N-0115",
+      "item": "10.1.4; 10.1.5",
+      "pagina": 59
+    },
+    {
+      "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
+      "parametro": "N-0115 — TT em forno: termopares e preparação",
+      "valor": "1 termopar por peça, ao lado de uma junta (espessuras diferentes: dos dois lados); proteger faces de flange contra oxidação, suportar a tubulação, atmosfera controlada",
+      "min": 1,
+      "norma": "PETROBRAS-N-0115",
+      "item": "10.2.1 a 10.2.3",
+      "pagina": 59
+    },
+    {
+      "grupo": "TTAT — aquecimento, resfriamento e uniformidade",
+      "parametro": "N-0115 — spools de Cr-Mo entre soldagem e TT",
+      "valor": "não movimentar entre o fim da soldagem e o TT, salvo com pós-aquecimento; após remover termopares, LP ou PM nas áreas",
+      "norma": "PETROBRAS-N-0115",
+      "item": "10.1.7; 10.1.8",
+      "pagina": 59
+    },
+    {
       "grupo": "TTAT local, forno por etapas e soak band",
       "parametro": "B31.3 — largura da faixa aquecida (TTAT local de solda circunferencial)",
       "valor": "≥ 3 × a espessura da parede na solda (parte mais grossa), solda no centro, volta inteira",
       "norma": "ASME-B31.3",
       "item": "331.2.6",
       "pagina": 106,
-      "cota": "esquemas/tubulacao-processo-b31-3-zonas-aquecimento.svg#faixa-ttat"
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#sb"
     },
     {
       "grupo": "TTAT local, forno por etapas e soak band",
@@ -1619,7 +2627,8 @@
       "valor": "maior largura da solda + o menor entre 1t e 51 mm, de cada lado",
       "norma": "ASME-VIII-1-UW",
       "item": "UW-40(a)",
-      "pagina": 38
+      "pagina": 38,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#sb-lado"
     },
     {
       "grupo": "TTAT local, forno por etapas e soak band",
@@ -1670,6 +2679,411 @@
       "norma": "ASME-VIII-1-UCS",
       "item": "UCS-56(e)",
       "pagina": 7
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "ASME I — soak band: largura de metal de base de cada lado da solda",
+      "valor": "a menor entre a espessura do vaso/casco e 2 in. (50 mm), além da solda e das ZTAs; pode aquecer mais para controlar o gradiente",
+      "max": 50,
+      "unidade": "mm",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.3",
+      "pagina": 132,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#sb-lado"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "ASME I — forno em mais de uma etapa: sobreposição",
+      "valor": "≥ 5 ft (1,5 m); a parte fora do forno é blindada (mantas, tijolos) para gradiente não prejudicial",
+      "min": 1500,
+      "unidade": "mm",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.4.3.2",
+      "pagina": 132
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "ASME I — TTAT local de tubo, tubo de caldeira e coletor",
+      "valor": "soak band em toda a circunferência",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.6",
+      "pagina": 133,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#sb"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "ASME I — TTAT local de bocal/acessório em casco",
+      "valor": "faixa circunferencial em todo o casco com o bocal no meio; fora da soak band do bocal a faixa pode variar de largura e nem precisa atingir a temperatura, controlando o gradiente",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.5.1",
+      "pagina": 133
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "ASME I — TTAT local de bocal em tampo/esfera",
+      "valor": "círculo com raio = meia largura máx. da solda do bocal + o menor entre a espessura do casco/tampo e 2 in. (50 mm); restante isolado com mantas/tijolos",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.5.2",
+      "pagina": 133
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "ASME I — eletroescória em ferríticos",
+      "valor": "espessura na junta > 1 1/2 in. (38 mm): tratamento de refino de grão (austenitização)",
+      "norma": "ASME-I-2007",
+      "item": "PW-39.7",
+      "pagina": 133
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "B31.1 — largura da faixa aquecida no TTAT local de solda circunferencial",
+      "valor": "≥ 3 × a espessura da parede na solda da parte mais grossa, em toda a circunferência, com a solda no centro",
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "132.7",
+      "pagina": 121,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#sb"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "B31.1 — TTAT local de bocal/acessório",
+      "valor": "faixa na temperatura de TTAT além da solda, de cada lado, ≥ 2 × a espessura do coletor, em volta de todo o coletor",
+      "norma": "ASME-B31.1",
+      "item": "132.7",
+      "pagina": 121
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "B31.1 — posição dos termopares",
+      "valor": "guia em AWS D10.10 (Seções 5, 6 e 8); cuidado junto a grandes sumidouros de calor (válvulas, flanges) e espessuras diferentes para nada passar da temperatura crítica inferior (ex. aços CSEF)",
+      "norma": "ASME-B31.1",
+      "item": "132.7",
+      "pagina": 121,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#termopar"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "B31.1 — forno em mais de uma etapa: sobreposição",
+      "valor": "≥ 1 ft (300 mm), parte fora do forno blindada contra gradiente prejudicial",
+      "min": 300,
+      "unidade": "mm",
+      "norma": "ASME-B31.1",
+      "item": "132.6(B)",
+      "pagina": 121,
+      "cota": "esquemas/tubulacao-processo-b31-3-zonas-aquecimento.svg#sobreposicao"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 510 — TTAT local no lugar da faixa de 360° (reparo local de vaso)",
+      "valor": "permitido em todos os materiais com procedimento de engenheiro, avaliando espessura, gradientes, propriedades, END após TTAT e deformações da área restringida",
+      "norma": "API-510",
+      "item": "8.1.6.4.1 a., b.",
+      "pagina": 46
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 510 — TTAT local: pré-aquecimento durante a soldagem",
+      "valor": "≥ 300 °F (150 °C), ou maior se a EPS pedir",
+      "min": 150,
+      "unidade": "°C",
+      "norma": "API-510",
+      "item": "8.1.6.4.1 c.",
+      "pagina": 46,
+      "nota": "O texto extraído (OCR) traz '(lSO°C)'/'(3IS0C)' = 150 °C / 315 °C."
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 510 — TTAT local: distância mantida na temperatura",
+      "valor": "≥ 2 × a espessura do metal de base, medida a partir da margem (toe) da solda",
+      "norma": "API-510",
+      "item": "8.1.6.4.1 d.",
+      "pagina": 46,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#sb-lado"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 510 — TTAT local: termopares",
+      "valor": "número adequado, no mínimo 2, conforme tamanho e forma da área tratada",
+      "min": 2,
+      "norma": "API-510",
+      "item": "8.1.6.4.1 d.",
+      "pagina": 46,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#termopar"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 510 — TTAT local: bocais/acessórios e fissuração assistida pelo meio",
+      "valor": "aquecimento controlado em bocal ou acessório dentro da área; se o TTAT for por resistência à fissuração pelo meio, exige revisão metalúrgica",
+      "norma": "API-510",
+      "item": "8.1.6.4.1 e., f.",
+      "pagina": 46
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 570 — TTAT local no lugar da faixa de 360° (reparo local de tubulação)",
+      "valor": "permitido em todos os materiais, com procedimento do engenheiro de tubulação e TTAT feito por atendimento ao código (não por resistência à fissuração pelo meio)",
+      "norma": "API-570",
+      "item": "8.2.2.2 a., b., f.",
+      "pagina": 38,
+      "nota": "Item f. na pág. 39."
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 570 — TTAT local: pré-aquecimento durante a soldagem",
+      "valor": "300 °F (150 °C), ou maior se a EPS pedir",
+      "min": 150,
+      "unidade": "°C",
+      "norma": "API-570",
+      "item": "8.2.2.2 c.",
+      "pagina": 38
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 570 — TTAT local: distância mantida na temperatura",
+      "valor": "≥ 2 × a espessura do metal de base, medida a partir da solda",
+      "norma": "API-570",
+      "item": "8.2.2.2 d.",
+      "pagina": 38,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#sb-lado"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "API 570 — TTAT local: termopares e derivações",
+      "valor": "no mínimo 2 termopares conforme tamanho/forma da área; aquecimento controlado em derivação ou acessório dentro da área",
+      "min": 2,
+      "norma": "API-570",
+      "item": "8.2.2.2 d., e.",
+      "pagina": 38,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#termopar"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "N-0115 — TT localizado: grandezas pela AWS D10.10",
+      "valor": "largura da região tratada (SB), da região aquecida (HB) e da região de controle de gradiente (GCB); gradiente axial máximo; nº de zonas de controle e nº/posição dos termopares (tubo horizontal ou vertical, diâmetro)",
+      "norma": "PETROBRAS-N-0115",
+      "item": "10.3.2",
+      "pagina": 59,
+      "nota": "Procedimento específico aprovado por inspetor de soldagem nível 2 (10.3.1); relatório individual com todas essas grandezas (10.3.5, pág. 60). A AWS D10.10 não está no acervo.",
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#gcb"
+    },
+    {
+      "grupo": "TTAT local, forno por etapas e soak band",
+      "parametro": "N-0115 — TT localizado: cuidados",
+      "valor": "termopar protegido da resistência por isolamento; tamponar os tubos contra correntes de ar; proteger faces de flange; suportar a tubulação; válvulas abertas",
+      "norma": "PETROBRAS-N-0115",
+      "item": "10.3.3; 10.3.4",
+      "pagina": 60,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#isolamento"
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "ASME I — retrabalho de solda tubo-coletor/tubo-tambor já tratados",
+      "valor": "sem repetir TTAT se profundidade ≤ menor entre 10 % do tambor/coletor e 50 % da parede do tubo; tubo ≤ 4 in. (100 mm) DE (P-No. 1: ≤ 6 5/8 in. (170 mm))",
+      "norma": "ASME-I-2007",
+      "item": "PW-40.2(a), (c)",
+      "pagina": 133,
+      "nota": "(c) na pág. 134. EPS qualificada para a espessura e sem TTAT."
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "ASME I — pré-aquecimento mínimo do retrabalho PW-40.2",
+      "valor": "P-No. 1: 200 °F (95 °C); P-No. 3 Gr. 1 e 2: 200 °F (95 °C); P-No. 4: 250 °F (120 °C); P-No. 5A: 300 °F (150 °C)",
+      "norma": "ASME-I-2007",
+      "item": "PW-40.2(b)",
+      "pagina": 133
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "ASME I — reparo após o TTAT final (P-No. 1 Gr. 1–3, P-No. 3 Gr. 1–2): profundidade e área",
+      "valor": "profundidade total ≤ 10 % da espessura do metal de base (soma dos dois lados); área total ≤ 100 in.² (0,065 m²)",
+      "norma": "ASME-I-2007",
+      "item": "PW-40.3.3",
+      "pagina": 134,
+      "nota": "Antes do teste hidrostático final; exige aprovação do Inspetor Autorizado (PW-40.3.9)."
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "ASME I — técnica de meio cordão (half bead)",
+      "valor": "SMAW com eletrodo de baixo hidrogênio; 1ª camada com eletrodo ≤ 1/8 in. (3 mm), esmerilhar ~metade; demais ≤ 5/32 in. (4 mm); largura do cordão ≤ 4 × o diâmetro da alma; aporte ≤ o da qualificação",
+      "norma": "ASME-I-2007",
+      "item": "PW-40.3.4(b)–(d), (f)",
+      "pagina": 134
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "ASME I — pré-aquecimento e interpasse do reparo PW-40.3",
+      "valor": "faixa de 4 in. (100 mm) ou 4 × a espessura do reparo (o maior) de cada lado, mín. 350 °F (175 °C); interpasse máx. 450 °F (230 °C)",
+      "min": 175,
+      "max": 230,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "PW-40.3.4(e)",
+      "pagina": 134
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "ASME I — pós-aquecimento do reparo em material > 1 in. (25 mm)",
+      "valor": "450 °F a 550 °F (230 °C a 290 °C) por no mínimo 4 h",
+      "min": 230,
+      "max": 290,
+      "unidade": "°C",
+      "norma": "ASME-I-2007",
+      "item": "PW-40.3.5",
+      "pagina": 134
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — quando usar pré-aquecimento ou deposição controlada no lugar do TTAT",
+      "valor": "onde o TTAT é desaconselhável ou mecanicamente desnecessário, após revisão metalúrgica por engenheiro (motivo do TTAT original, corrosão sob tensão, tensões, ataque por hidrogênio a alta temperatura, fluência)",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.1.1",
+      "pagina": 46
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — aços fora dos métodos alternativos",
+      "valor": "vaso de outro aço que exigiu TTAT na construção volta a ter TTAT após reparo/alteração com solda na fronteira de pressão; com o método alternativo, pode manter a eficiência de junta com TTAT",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.1.4",
+      "pagina": 46
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — método do pré-aquecimento (sem ensaio de impacto): materiais e processos",
+      "valor": "P-No. 1 Gr. 1, 2, 3 e P-No. 3 Gr. 1 e 2 (exceto aços Mn-Mo do Gr. 2); só SMAW, GMAW e GTAW",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.2.1",
+      "pagina": 46
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — método do pré-aquecimento: temperaturas",
+      "valor": "pré-aquecimento mín. 300 °F (150 °C) mantido na soldagem; interpasse máx. 600 °F (315 °C)",
+      "min": 150,
+      "max": 315,
+      "unidade": "°C",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.2.2",
+      "pagina": 47,
+      "nota": "O texto extraído (OCR) traz '(lSO°C)'/'(3IS0C)' = 150 °C / 315 °C."
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — método do pré-aquecimento: faixa mantida aquecida",
+      "valor": "o maior entre 4 in. (100 mm) e 4 × a espessura do material, de cada lado do chanfro; solda que não atravessa a espessura: 4 in. (100 mm) ou 4 × a profundidade do reparo (o maior)",
+      "min": 100,
+      "unidade": "mm",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.2.2",
+      "pagina": 47,
+      "cota": "esquemas/tubulacao-processo-b31-3-zonas-aquecimento.svg#preaquec",
+      "nota": "O texto extraído (OCR) traz '(lSO°C)'/'(3IS0C)' = 150 °C / 315 °C."
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — deposição controlada (com ensaio de impacto): materiais, processos e EPS",
+      "valor": "P-No. 1, 3 e 4; só SMAW, GMAW e GTAW; EPS qualificada para cada aplicação, com material de teste da mesma especificação (obsoleto: resistência não menor e C ≤ 0,35 %)",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.3 b., c., d.",
+      "pagina": 47,
+      "nota": "Ensaio de impacto (UG-84/UCS-66) quando o código original o exigir; dureza no PQR se houver limite (NACE RP0472/MR0103). O texto extraído (OCR) traz '0.3S%' = 0,35 %."
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — deposição controlada: variáveis da EPS",
+      "valor": "variáveis essenciais suplementares (QW-250); aporte por camada ≤ o da qualificação; pré-aquecimento ≥ e interpasse ≤ os da qualificação; técnica de deposição controlada, temper bead ou meio cordão",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.3 f.1–4, 7",
+      "pagina": 47
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — deposição controlada: faixa pré-aquecida",
+      "valor": "o maior entre 4 in. (100 mm) e 4 × a espessura, de cada lado da junta (ou 4 × a profundidade do reparo se não atravessar)",
+      "min": 100,
+      "unidade": "mm",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.3 f.5",
+      "pagina": 47
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — deposição controlada: hidrogênio e gás de proteção",
+      "valor": "consumíveis com designador H8 ou menor; ponto de orvalho do gás ≤ −60 °F (−50 °C); superfícies secas e limpas",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.3 f.6",
+      "pagina": 47
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — deposição controlada com SMAW: desidrogenação",
+      "valor": "sem deixar cair abaixo do pré-aquecimento, elevar a 500 °F ± 50 °F (260 °C ± 30 °C) por no mínimo 2 h; dispensável com eletrodo H4 (ex. E7018-H4)",
+      "min": 230,
+      "max": 290,
+      "unidade": "°C",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.3 f.8",
+      "pagina": 47,
+      "nota": "O texto extraído traz 'E701S-H4' (erro de OCR de E7018-H4)."
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — deposição controlada: acabamento",
+      "valor": "após esfriar, remover o reforço da última camada de revenimento rente ao metal de base",
+      "norma": "API-510",
+      "item": "8.1.6.4.2.3 f.9",
+      "pagina": 47
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 510 — reparo de clad/overlay inox em P-3, P-4, P-5",
+      "valor": "ultrassom do metal de base (Seção V, Art. 4, T-473) de preferência ≥ 24 h após o reparo (trinca retardada)",
+      "min": 24,
+      "unidade": "h",
+      "norma": "API-510",
+      "item": "8.1.5.4.4",
+      "pagina": 45
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "API 570 — pré-aquecimento como alternativa ao TTAT (tubulação)",
+      "valor": "≥ 300 °F (150 °C) em tubulação de aços P-1 (B31.3) que teve TTAT por exigência de código; P-3 (exceto Mn-Mo) se a temperatura de operação der tenacidade e não houver risco no teste, parada e partida; cobrir com isolamento logo após soldar",
+      "min": 150,
+      "unidade": "°C",
+      "norma": "API-570",
+      "item": "8.2.2.1",
+      "pagina": 38,
+      "nota": "Não vale como prevenção de fissuração pelo meio (environmental cracking). Outros aços: normalmente TTAT; alternativa só com o engenheiro (ex. solda de vedação, recomposição de espessura, clipes de suporte)."
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "VIII-1 — reparo após o TTAT final (P-No. 1 e P-No. 3 Gr. 1–3): profundidade",
+      "valor": "profundidade total ≤ 1 1/2 in. (38 mm) em P-No. 1 e ≤ 5/8 in. (16 mm) em P-No. 3 (soma dos dois lados); antes do teste hidrostático final, se o TTAT não for requisito de serviço",
+      "norma": "ASME-VIII-1-UCS",
+      "item": "UCS-56(f), (f)(2)",
+      "pagina": 7,
+      "nota": "(f)(2) na pág. 8."
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "VIII-1 — reparo sem novo TTAT em P-No. 1: pré-aquecimento",
+      "valor": "200 °F (93 °C) mín. mantido durante a soldagem",
+      "min": 93,
+      "unidade": "°C",
+      "norma": "ASME-VIII-1-UCS",
+      "item": "UCS-56(f)(4)(b)",
+      "pagina": 8
+    },
+    {
+      "grupo": "Reparo sem TTAT (temper bead / deposição controlada)",
+      "parametro": "VIII-1 — reparo sem novo TTAT em P-No. 3: meio cordão e temper bead",
+      "valor": "pré-aquecimento mín. 350 °F (177 °C), interpasse máx. 450 °F (232 °C); 1ª camada com eletrodo ≤ 1/8 in. (3,2 mm), esmerilhar ~metade; demais ≤ 5/32 in. (4 mm); cordão final de revenimento sem tocar o metal de base",
+      "min": 177,
+      "max": 232,
+      "unidade": "°C",
+      "norma": "ASME-VIII-1-UCS",
+      "item": "UCS-56(f)(4)(c)",
+      "pagina": 8
     },
     {
       "grupo": "Dureza após TTAT",
@@ -1737,20 +3151,120 @@
       "norma": "ASME-B31.3",
       "item": "331.2.2",
       "pagina": 104
+    },
+    {
+      "grupo": "Dureza após TTAT",
+      "parametro": "N-0115 — dureza máxima em tubulação B31.1/B31.3 (sem critério de projeto)",
+      "valor": "P-No. 3 e 4: 225 HB; P-No. 5A, 5B, 5C e 6: 241 HB; P-No. 10H: API TR 938-C; P-No. 15E: 250 HB",
+      "norma": "PETROBRAS-N-0115",
+      "item": "9.4.1.5",
+      "pagina": 56
+    },
+    {
+      "grupo": "Dureza após TTAT",
+      "parametro": "N-0115 — extensão da medição de dureza para verificar o TT",
+      "valor": "TT localizado: todas as juntas; TT em forno: 10 % das juntas de cada fornada, incluindo as de maior espessura",
+      "norma": "PETROBRAS-N-0115",
+      "item": "9.4.1.2",
+      "pagina": 56
+    },
+    {
+      "grupo": "Dureza após TTAT",
+      "parametro": "N-0115 — junta reprovada na dureza",
+      "valor": "rejeitada; novo TT só se o tempo somado dos TTs estiver coberto pelo RQPS",
+      "norma": "PETROBRAS-N-0115",
+      "item": "9.4.1.6",
+      "pagina": 57
+    },
+    {
+      "grupo": "Dureza após TTAT",
+      "parametro": "N-0115 — pontos e preparo da medição",
+      "valor": "3 pontos no metal de solda e 3 em cada ZAC; remoção máx. 0,5 mm no preparo; ponto da ZTA a no máx. 0,5 mm da linha de fusão",
+      "norma": "PETROBRAS-N-0115",
+      "item": "9.4.1.8; 9.4.1.9",
+      "pagina": 57
+    },
+    {
+      "grupo": "Dureza após TTAT",
+      "parametro": "N-0115 — aço-carbono em H2S (ISO 17945) e em H2: dureza na qualificação/produção",
+      "valor": "H2S (ISO 17945): máx. 220 HV10 na qualificação; H2: 210 HV na qualificação e 220 HV em 100 % das soldas de produção",
+      "norma": "PETROBRAS-N-0115",
+      "item": "8.2.3; 8.3.2; 9.4.3.2",
+      "pagina": 54,
+      "nota": "9.4.3.2 na pág. 57. Em H2S o procedimento de aço-carbono é qualificado com e sem TT (8.2.2)."
+    },
+    {
+      "grupo": "Dureza após TTAT",
+      "parametro": "N-0115 — Cr-Mo (P-3, 4, 5A, 5B, 5C, 15E): dureza mesmo sem TTAT",
+      "valor": "obrigatória na qualificação e nas juntas de campo; amostra de 10 % por soldador/processo, aceitação ±15 % do valor da qualificação",
+      "norma": "PETROBRAS-N-0115",
+      "item": "8.4.1; 9.4.4.1; 9.4.4.2",
+      "pagina": 54,
+      "nota": "9.4.4.2 na pág. 58; cada solda reprovada → mais 2 do mesmo soldador (9.4.4.3)."
+    },
+    {
+      "grupo": "Dureza após TTAT",
+      "parametro": "N-0115 — END de P-3, 4, 5A, 5B, 5C e 15E",
+      "valor": "os END que aprovam a junta (US, RX, LP, PM) são feitos após o TT",
+      "norma": "PETROBRAS-N-0115",
+      "item": "9.1.5",
+      "pagina": 54
+    },
+    {
+      "grupo": "Dureza após TTAT",
+      "parametro": "N-2163 — dureza na soldagem em operação (aço-carbono)",
+      "valor": "qualificação: máx. 350 HV5/HV10 (ASME PCC-2 Art. 2.10); com histórico de dano por H (ex. H2S): < 22 HRC ou 248 HV5/HV10, senão a solda é provisória; duto com proteção catódica por corrente impressa e dano por H: ZTA máx. 280 HV5/HV10",
+      "norma": "PETROBRAS-N-2163",
+      "item": "6.2.1.3 Nota 1; 6.1.3; 6.1.4",
+      "pagina": 18,
+      "nota": "6.1.3 e 6.1.4 na pág. 16. A N-2163 não cobre equipamentos que exijam TTAT após soldagem (1.5)."
+    },
+    {
+      "grupo": "Registro e procedimento do TTAT",
+      "parametro": "N-2301 — RRTT (Relatório de Registro de Tratamento Térmico): parâmetros",
+      "valor": "temperaturas de início/fim do controle; velocidades mín./máx. de aquecimento e resfriamento; temperaturas e tempos mín./máx. de patamar; diferença máx. entre termopares",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo I, I.2 d)",
+      "pagina": 17
+    },
+    {
+      "grupo": "Registro e procedimento do TTAT",
+      "parametro": "N-2301 — RRTT: croquis e termopares",
+      "valor": "forno: posição da peça, queimadores/resistências e região de sobreposição; localizado: distribuição das resistências e largura da zona aquecida; tipo, quantidade, fixação, posição e distância entre termopares; gráfico tempo × temperatura",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo I, I.2 j) a o)",
+      "pagina": 17,
+      "cota": "esquemas/ttat-local-faixas-termopares.svg#hb"
+    },
+    {
+      "grupo": "Registro e procedimento do TTAT",
+      "parametro": "N-2301 — quem elabora o procedimento de TT",
+      "valor": "engenheiro ou tecnólogo especialista em soldagem certificado (FBTS N-007) ou inspetor de soldagem nível 2; RRTT conforme o procedimento, norma de projeto e especificação",
+      "norma": "PETROBRAS-N-2301",
+      "item": "5.3.2, Nota; Anexo I, I.1",
+      "pagina": 5
+    },
+    {
+      "grupo": "Registro e procedimento do TTAT",
+      "parametro": "N-2301 — IEIS (instrução de execução e inspeção de soldagem): dados térmicos obrigatórios",
+      "valor": "temperatura e técnica de preaquecimento; interpasse; tempo/temperatura/técnica de pós-aquecimento; exigência e parâmetros de TT; tempo de espera para os END",
+      "norma": "PETROBRAS-N-2301",
+      "item": "Anexo E, E.2.3 h) a l)",
+      "pagina": 12
     }
   ],
   "notas": [
     {
       "tipo": "atencao",
-      "texto": "Os códigos divergem nos números do TTAT: P-No. 1 tem patamar de 595–650 °C no B31.3, mínimo de 593 °C (sem máximo) no ASME VIII-1 e 600–650 °C no AWS D1.1. A entrada no forno é ≤ 427 °C no VIII-1 e ≤ 315 °C no D1.1; o B31.3 limita a taxa só acima de 315 °C (335 °C/h ÷ meia espessura). Use o código de construção do equipamento — tubulação (B31.3), vaso (VIII-1) ou estrutura (D1.1)."
+      "texto": "Os códigos divergem nos números do TTAT: P-No. 1 tem patamar de 595–650 °C no B31.3, 600–650 °C no B31.1 (máximo só recomendado), mínimo de 595 °C no ASME I e de 593 °C no ASME VIII-1 (sem máximo) e 600–650 °C no AWS D1.1. P-No. 5A: 675–760 °C no B31.3, 700–760 °C no B31.1, 675 °C mín. no ASME I, 677 °C mín. no VIII-1. Entrada no forno ≤ 427 °C no VIII-1 e ≤ 315 °C no D1.1; o B31.3 limita a taxa acima de 315 °C a 335 °C/h ÷ meia espessura, o B31.1 a 315 °C/h ÷ meia espessura, e o ASME I só pede aquecer e resfriar 'devagar' até 425 °C. Use o código de construção do equipamento — tubulação de processo (B31.3), tubulação de potência (B31.1), caldeira (ASME I), vaso (VIII-1) ou estrutura (D1.1); em reparo, API 510 (vaso) e API 570 (tubulação) remetem a esses códigos."
     },
     {
       "tipo": "atencao",
-      "texto": "Isenção de TTAT do aço-carbono: o B31.3 isenta o P-No. 1 em qualquer espessura (com pré-aquecimento de 95 °C acima de 25 mm e solda multipasse); o ASME VIII-1 obriga acima de 38 mm, e de 32 a 38 mm sem pré-aquecimento de 93 °C. Requisitos de serviço (H2S, soda cáustica, aminas, baixa temperatura — UW-2/UCS-68) podem exigir TTAT em qualquer espessura."
+      "texto": "Isenção de TTAT do aço-carbono (P-No. 1): o B31.3 isenta em qualquer espessura (pré-aquecimento de 95 °C acima de 25 mm e solda multipasse); o B31.1 isenta até 19 mm (e de 19 a 38 mm com CE ≤ 0,50, pré-aquecimento de 121 °C e passes ≤ 6 mm); o ASME I isenta a solda de topo circunferencial até 19 mm; o ASME VIII-1 obriga acima de 38 mm, e de 32 a 38 mm sem pré-aquecimento de 93 °C. Requisitos de serviço (H2S, soda cáustica, aminas, H2, baixa temperatura — UW-2/UCS-68, N-0115 10.1) podem exigir TTAT em qualquer espessura."
     },
     {
       "tipo": "atencao",
-      "texto": "Pré-aquecimento do aço-carbono: B31.3 pede só 10 °C (95 °C se > 25 mm e C > 0,30 %); a AWS D1.1 sobe com a espessura e o processo (até 150 °C acima de 65 mm); a N-0133 usa o carbono equivalente CE(IIW) e a espessura calculada da junta e vale como recomendação quando a norma de projeto não fixar."
+      "texto": "Pré-aquecimento do aço-carbono: B31.3 e B31.1 pedem 10 °C (80 °C no B31.1 / 95 °C no B31.3 se > 25 mm e C > 0,30 %); o ASME I só traz o mesmo critério como guia não mandatório (A-100, 80 °C); a AWS D1.1 sobe com a espessura e o processo (até 150 °C acima de 65 mm); a N-0133 usa o carbono equivalente CE(IIW) e a espessura calculada da junta e vale como recomendação quando a norma de projeto não fixar."
     },
     {
       "tipo": "info",
@@ -1758,11 +3272,429 @@
     },
     {
       "tipo": "info",
-      "texto": "ASME VIII-1 e API 510/570 do acervo são edições antigas (2001 e 2006/1998). API RP 582, API RP 934, AWS D10.10 (posição de termopares em TTAT local) e ASME B31.3 Apêndice F não foram usados nesta ficha (não localizados ou fora do texto extraído)."
+      "texto": "ASME VIII-1, ASME I e API 510/570 do acervo são edições antigas (2001, 2007 e 2006/1998); B31.1 é 2012. API RP 582, API RP 934, AWS D10.10 (posição de termopares e larguras SB/HB/GCB no TTAT local — citada pelo B31.1 132.7 e pela N-0115 10.3.2) e ASME B31.3 Apêndice F não estão no acervo ou não foram localizados."
     },
     {
       "tipo": "dica",
       "texto": "Ordem de projeto: (1) definir o código e o P-No.; (2) pré-aquecimento e interpasse; (3) se há TTAT obrigatório ou isenção; (4) faixa/tempo de patamar pela espessura de controle; (5) taxas e uniformidade; (6) no TTAT local, a faixa (soak band) e a proteção do gradiente; (7) dureza depois do tratamento."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Largura da faixa no TTAT local: B31.3 e B31.1 pedem faixa aquecida ≥ 3 × a espessura da parede (total, solda no centro); ASME VIII-1 (UW-40) e ASME I (PW-39.3) definem a soak band como a solda + o menor entre t e 50 mm de cada lado; API 510 e API 570 (reparo local) pedem a temperatura mantida a ≥ 2 × t a partir da margem da solda, com no mínimo 2 termopares. A N-0115 manda dimensionar SB, HB e GCB pela AWS D10.10."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Reparo sem TTAT: a API 510 permite pré-aquecimento (P-1 e P-3 sem Mn-Mo: 150 °C mín., interpasse 315 °C máx., faixa de 100 mm ou 4t) ou deposição controlada (P-1, 3, 4, com ensaio de impacto e desidrogenação 260 °C/2 h); a API 570 aceita pré-aquecimento ≥ 150 °C em P-1 (e P-3 com ressalvas); no reparo após o TTAT final de fabricação, o VIII-1 (UCS-56(f)) pede 93 °C em P-1 e meio cordão com 177 °C/interpasse 232 °C em P-3, e o ASME I (PW-40.3) meio cordão com 175 °C/interpasse 230 °C e pós-aquecimento 230–290 °C por 4 h acima de 25 mm. Nenhuma dessas alternativas substitui TTAT exigido contra fissuração pelo meio (H2S, soda, aminas)."
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "ttat-b313-331",
+      "titulo": "ASME B31.3 — TTAT por P-No. (Tabelas 331.1.1 e 331.1.3)",
+      "norma": "ASME-B31.3",
+      "item": "Tabela 331.1.1; Tabela 331.1.3",
+      "pagina": 105,
+      "consulta": false,
+      "colunas": [
+        "P-No. (Grupo)",
+        "Temperatura de patamar",
+        "Tempo mín. — até 50 mm",
+        "Tempo mín. — acima de 50 mm",
+        "Isenção de TTAT (resumo)"
+      ],
+      "nota": "Espessura de controle (331.1.3). Isenções nas págs. 107–108; nenhuma isenção vale se o projetista ou a EPS exigir TTAT. Resfriamento P-7 e P-10I ≤ 55 °C/h acima de 650 °C.",
+      "linhas": [
+        [
+          "1 (Gr. 1–3)",
+          "595 a 650 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "qualquer espessura; pré-aq. 95 °C se > 25 mm; multipasse se > 5 mm"
+        ],
+        [
+          "3 (Gr. 1 e 2)",
+          "595 a 650 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 16 mm; pré-aq. 95 °C se > 13 mm; C ≤ 0,25 %"
+        ],
+        [
+          "4 (Gr. 1 e 2)",
+          "650 a 705 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "Gr. 1: ≤ 16 mm com pré-aq. obrigatório e C ≤ 0,15 % (encaixe/filete: garganta ≤ 13 mm)"
+        ],
+        [
+          "5A (Gr. 1)",
+          "675 a 760 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 16 mm com pré-aq. obrigatório e C ≤ 0,15 % (encaixe/filete: tubo ≤ 5 mm)"
+        ],
+        [
+          "5B (Gr. 1)",
+          "675 a 760 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "sem isenção"
+        ],
+        [
+          "6 (Gr. 1–3)",
+          "760 a 800 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "C ≤ 0,08 %, ≤ 10 mm e consumível A-8, A-9 ou F-43"
+        ],
+        [
+          "7 (Gr. 1 e 2)",
+          "730 a 775 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "Gr. 1: C ≤ 0,08 %, ≤ 10 mm, consumível A-8/A-9/F-43; Gr. 2: sem isenção"
+        ],
+        [
+          "8 (Gr. 1–4)",
+          "não exigido, salvo pela EPS",
+          "—",
+          "—",
+          "nem exigido nem proibido"
+        ],
+        [
+          "9A (Gr. 1)",
+          "595 a 650 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 13 mm, C ≤ 0,15 % e pré-aq. obrigatório"
+        ],
+        [
+          "9B (Gr. 1)",
+          "595 a 650 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 16 mm com EPS qualificada em espessura ≥ a de produção"
+        ],
+        [
+          "10H (Gr. 1)",
+          "não exigido; se feito: S31803/S32205 1 020 a 1 100 °C",
+          "—",
+          "—",
+          "nem exigido nem proibido"
+        ],
+        [
+          "10I (Gr. 1)",
+          "730 a 815 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 13 mm: nem exigido nem proibido"
+        ],
+        [
+          "11A",
+          "550 a 585 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 50 mm"
+        ],
+        [
+          "15E (Gr. 1)",
+          "705 a 775 °C (675 °C se ≤ 13 mm)",
+          "1 h/25 mm; mín. 30 min",
+          "1 h/25 mm até 125 mm + 15 min por 25 mm além de 125 mm",
+          "sem isenção"
+        ],
+        [
+          "62",
+          "540 a 595 °C",
+          "Nota (8): +1,2 h por 25 mm acima de 25 mm",
+          "tratar em até 14 dias; resfriar a 425 °C a ≤ 280 °C/h",
+          "sem isenção"
+        ]
+      ]
+    },
+    {
+      "id": "ttat-b311-132",
+      "titulo": "ASME B31.1 — TTAT por P-No. (Tabela 132)",
+      "norma": "ASME-B31.1",
+      "item": "Tabela 132",
+      "pagina": 115,
+      "consulta": false,
+      "colunas": [
+        "P-No. (Grupo)",
+        "Temperatura de patamar",
+        "Tempo mín. — até 50 mm",
+        "Tempo mín. — acima de 50 mm",
+        "Isenção de TTAT (resumo)"
+      ],
+      "nota": "Espessura nominal = menor entre a da solda e a do material mais grosso (132.4.1). O limite superior da faixa é recomendado; pode ser excedido sem passar da crítica inferior (132.2). Tabela nas págs. 115–120.",
+      "linhas": [
+        [
+          "1 (Gr. 1–3)",
+          "600 a 650 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 19 mm (pré-aq. 95 °C se metal de base > 25 mm); 19–38 mm se CE ≤ 0,50, pré-aq. 121 °C e passe ≤ 6 mm"
+        ],
+        [
+          "3 (Gr. 1 e 2)",
+          "600 a 650 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 16 mm, C ≤ 0,25 %; pré-aq. 95 °C se metal de base > 16 mm"
+        ],
+        [
+          "4 (Gr. 1 e 2)",
+          "650 a 700 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "tubo ≤ 13 mm e C ≤ 0,15 %; vedação ≤ 9 mm; encaixe/sobreposto: garganta e parede ≤ 13 mm"
+        ],
+        [
+          "5A (Gr. 1)",
+          "700 a 760 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "como P-No. 4"
+        ],
+        [
+          "5B (Gr. 1)",
+          "700 a 760 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "sem isenção na tabela"
+        ],
+        [
+          "6 (Gr. 1–3)",
+          "760 a 800 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "tipo 410: C ≤ 0,08 %, ≤ 10 mm, consumível A-8/A-9/F-43"
+        ],
+        [
+          "7 (Gr. 1 e 2)",
+          "730 a 775 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "tipo 405: C ≤ 0,08 %, ≤ 10 mm, consumível A-8/A-9/F-43"
+        ],
+        [
+          "8 (Gr. 1–4)",
+          "nenhuma",
+          "—",
+          "—",
+          "nem exigido nem proibido"
+        ],
+        [
+          "9A (Gr. 1)",
+          "600 a 650 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 13 mm, C ≤ 0,15 %, pré-aq. 120 °C"
+        ],
+        [
+          "9B (Gr. 1)",
+          "600 a 630 °C",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "≤ 16 mm com qualificação em espessura ≥ a de produção"
+        ],
+        [
+          "10H (Gr. 1)",
+          "se feito: S31803 1 870–2 010 °F; demais 1 800–1 900 °F",
+          "—",
+          "—",
+          "nem exigido nem proibido"
+        ],
+        [
+          "10I (Gr. 1)",
+          "730 a 815 °C",
+          "1 h/25 mm; mín. 15 min",
+          "1 h/25 mm",
+          "≤ 13 mm: nem exigido nem proibido"
+        ],
+        [
+          "15E (Gr. 1)",
+          "730 a 775 °C (720 °C se solda ≤ 13 mm)",
+          "1 h/25 mm; mín. 30 min",
+          "1 h/25 mm até 125 mm + 15 min por 25 mm além de 125 mm",
+          "sem isenção na tabela"
+        ]
+      ]
+    },
+    {
+      "id": "ttat-asme-i-pw39",
+      "titulo": "ASME Seção I — TTAT por P-No. (Tabela PW-39)",
+      "norma": "ASME-I-2007",
+      "item": "Tabela PW-39",
+      "pagina": 124,
+      "consulta": false,
+      "colunas": [
+        "P-No. (Grupo)",
+        "Temperatura de patamar",
+        "Tempo mín. — até 50 mm",
+        "Tempo mín. — acima de 50 mm",
+        "Isenção de TTAT (resumo)"
+      ],
+      "nota": "Só temperatura mínima (P-5B Gr. 2 tem máxima). Espessura nominal de PW-39.3. Tabela nas págs. 124–132. Isenções resumidas para solda de topo circunferencial; há outras (filetes, vedação, overlay, prisioneiros) nas notas.",
+      "linhas": [
+        [
+          "1 (Gr. 1–3)",
+          "595 °C mín.",
+          "1 h/in (2 min/mm); mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "topo circunferencial ≤ 19 mm"
+        ],
+        [
+          "3 (Gr. 1–3)",
+          "595 °C mín.",
+          "1 h/in (2 min/mm); mín. 15 min",
+          "2 h + 15 min por 25 mm além de 50 mm",
+          "Gr. 1–2: topo circunferencial ≤ 16 mm e C ≤ 0,25 %; Gr. 3: sem isenção"
+        ],
+        [
+          "4 (Gr. 1 e 2)",
+          "650 °C mín.",
+          "1 h/in (2 min/mm); mín. 15 min",
+          "1 h/in até 125 mm; acima, 5 h + 15 min por 25 mm além de 125 mm",
+          "topo ≤ 16 mm, C ≤ 0,15 %, pré-aq. 120 °C"
+        ],
+        [
+          "5A (Gr. 1) e 5B (Gr. 1)",
+          "675 °C mín.",
+          "1 h/in (2 min/mm); mín. 15 min",
+          "1 h/in até 125 mm; acima, 5 h + 15 min por 25 mm além de 125 mm",
+          "topo: Cr ≤ 3 %, ≤ 16 mm, C ≤ 0,15 %, pré-aq. 150 °C"
+        ],
+        [
+          "5B (Gr. 2)",
+          "730 a 775 °C (720 °C se ≤ 13 mm)",
+          "1 h/in (2 min/mm); mín. 30 min",
+          "1 h/in até 125 mm; acima, 5 h + 15 min por 25 mm além de 125 mm",
+          "só aletas por resistência elétrica"
+        ],
+        [
+          "6 (Gr. 1–3)",
+          "760 °C mín.",
+          "1 h/in (2 min/mm); mín. 15 min",
+          "1 h/in até 125 mm; acima, 5 h + 15 min por 25 mm além de 125 mm",
+          "tipo 410 com C ≤ 0,08 % e eletrodo austenítico: ≤ 10 mm (10–38 mm com pré-aq. 230 °C e RX total)"
+        ],
+        [
+          "7 (Gr. 1 e 2)",
+          "730 °C mín.",
+          "1 h/in (2 min/mm); mín. 15 min",
+          "1 h/in até 125 mm; acima, 5 h + 15 min por 25 mm além de 125 mm",
+          "tipo 405, mesmas condições do tipo 410"
+        ],
+        [
+          "8",
+          "nenhuma",
+          "—",
+          "—",
+          "nem exigido nem proibido"
+        ],
+        [
+          "10H (Gr. 1)",
+          "nenhuma; se feito: S31803 1 020 a 1 100 °C",
+          "—",
+          "—",
+          "nem exigido nem proibido"
+        ],
+        [
+          "10I (Gr. 1)",
+          "675 °C mín.",
+          "1 h/in (2 min/mm); mín. 15 min",
+          "1 h/in (2 min/mm)",
+          "—"
+        ],
+        [
+          "31, 45, 51",
+          "nenhuma",
+          "—",
+          "—",
+          "nem exigido nem proibido"
+        ]
+      ]
+    },
+    {
+      "id": "ttat-viii1-ucs56",
+      "titulo": "ASME VIII-1 — TTAT por P-No. (Tabela UCS-56)",
+      "norma": "ASME-VIII-1-UCS",
+      "item": "Tabela UCS-56",
+      "pagina": 6,
+      "consulta": false,
+      "colunas": [
+        "P-No. (Grupo)",
+        "Temperatura de patamar",
+        "Tempo mín. — até 50 mm",
+        "Tempo mín. — acima de 50 mm",
+        "Isenção de TTAT (resumo)"
+      ],
+      "nota": "Só temperatura mínima (P-9B tem máx. 635 °C). Espessura nominal de UW-40(f). Tabela nas págs. 6–12. Isenções não valem se o TTAT for requisito de serviço (UW-2, UCS-68).",
+      "linhas": [
+        [
+          "1 (Gr. 1–3)",
+          "593 °C mín.",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 51 mm",
+          "≤ 38 mm (32–38 mm só com pré-aq. 93 °C)"
+        ],
+        [
+          "3 (Gr. 1–3)",
+          "593 °C mín.",
+          "1 h/25 mm; mín. 15 min",
+          "2 h + 15 min por 25 mm além de 51 mm",
+          "Gr. 1–2: ≤ 16 mm só com qualificação em espessura ≥ a de produção; Gr. 3: sem isenção"
+        ],
+        [
+          "4 (Gr. 1 e 2)",
+          "593 °C mín.",
+          "1 h/25 mm; mín. 15 min",
+          "1 h/25 mm até 127 mm; acima, 5 h + 15 min por 25 mm além de 127 mm",
+          "tubo ≤ DN 100, ≤ 16 mm, C ≤ 0,15 %, pré-aq. 121 °C"
+        ],
+        [
+          "5A, 5B (Gr. 1), 5C (Gr. 1)",
+          "677 °C mín.",
+          "1 h/25 mm; mín. 15 min",
+          "1 h/25 mm até 127 mm; acima, 5 h + 15 min por 25 mm além de 127 mm",
+          "tubo Cr ≤ 3 %, ≤ DN 100, ≤ 16 mm, C ≤ 0,15 %, pré-aq. 149 °C"
+        ],
+        [
+          "5B (Gr. 2)",
+          "704 °C mín.",
+          "como 5A",
+          "como 5A",
+          "Nota (2) exige Cr ≤ 3 % — na prática não se aplica"
+        ],
+        [
+          "9A (Gr. 1)",
+          "593 °C mín.",
+          "1 h mín. + 15 min por 25 mm acima de 25 mm",
+          "idem",
+          "ver notas da Tabela UCS-56"
+        ],
+        [
+          "9B (Gr. 1)",
+          "593 °C mín., 635 °C máx.",
+          "1 h mín. + 15 min por 25 mm acima de 25 mm",
+          "idem",
+          "ver notas da Tabela UCS-56"
+        ],
+        [
+          "10A, 10B (Gr. 1)",
+          "593 °C mín.",
+          "1 h mín. + 15 min por 25 mm acima de 25 mm",
+          "idem",
+          "10B: obrigatório em todas as espessuras"
+        ],
+        [
+          "10C, 10F (Gr. 1)",
+          "538 °C mín.",
+          "1 h mín. + 15 min por 25 mm acima de 25 mm",
+          "idem",
+          "10F: obrigatório em todas as espessuras"
+        ]
+      ]
     }
   ]
 }
