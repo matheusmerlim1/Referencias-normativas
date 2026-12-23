@@ -1,0 +1,2086 @@
+{
+ "id": "ASME-PCC-2-2011",
+ "titulo": "ASME PCC-2 (2011) — Reparo de equipamentos e tubulações sob pressão",
+ "secoes": [
+  {
+   "titulo": "Parte 1 — Escopo, organização e intenção",
+   "item": "Parte 1, 1 a 3",
+   "texto": "Reúne métodos de reparo (projeto, fabricação, exame e teste) para tubulações, dutos, válvulas, caldeiras, vasos, trocadores e tanques depois de entrarem em operação. Não trata da inspeção nem da avaliação do defeito — isso fica com os códigos de pós-construção (NB-23, API 510, API 570, API 653). A norma não classifica reparos como permanentes ou provisórios: cada artigo indica o que afeta a vida do reparo. Parte 2 = reparos por solda/brasagem/deposição; Parte 3 = mecânicos; Parte 4 = não metálicos e colados; Parte 5 = exame e teste. Tensão admissível, qualificação de solda e critérios de exame vêm do código de construção original ou do código de pós-construção, salvo indicação do artigo. 'shall' = obrigatório; 'should' = boa prática; 'may' = permitido.",
+   "valores": [
+    {
+     "parametro": "Tabela 1 — seleção do reparo: códigos de aplicabilidade",
+     "valor": "Y = em geral apropriado; S = aceitável mas pouco usado; R = exige cuidados especiais; N = em geral não apropriado; NA = não se aplica",
+     "item": "Parte 1, Tabela 1"
+    },
+    {
+     "parametro": "Chapa de inserção (2.1) — afinamento geral, local, pites, sulcos, bolhas, dupla laminação, trincas",
+     "valor": "Y em todas as colunas",
+     "item": "Parte 1, Tabela 1"
+    },
+    {
+     "parametro": "Luva tipo A (2.6) — trincas circunferenciais/longitudinais",
+     "valor": "N (não apropriada); sulcos = R",
+     "item": "Parte 1, Tabela 1"
+    },
+    {
+     "parametro": "Luva tipo B (2.6) — trincas longitudinais",
+     "valor": "R (cuidados especiais); demais defeitos = Y",
+     "item": "Parte 1, Tabela 1"
+    },
+    {
+     "parametro": "Leak box soldado (2.4) — trincas",
+     "valor": "R; afinamento local e pites = Y; afinamento geral = N",
+     "item": "Parte 1, Tabela 1"
+    },
+    {
+     "parametro": "Braçadeira mecânica (3.6) — vazamento de junta/gaxeta",
+     "valor": "Y",
+     "item": "Parte 1, Tabela 1, Nota (13)"
+    },
+    {
+     "parametro": "Compósito alto risco (4.1) — trincas",
+     "valor": "R; afinamento geral/local e pites = Y",
+     "item": "Parte 1, Tabela 1"
+    },
+    {
+     "parametro": "Numeração da Tabela 1 × sumário",
+     "valor": "a tabela chama de 2.12 o remendo em filete, de 2.13 o remendo com tampões e de 2.14 o tampão roscado/soldado; no corpo da norma são 2.12, 2.7 e 2.13 (2.14 = TT de campo)",
+     "item": "Parte 1, Tabela 1",
+     "nota": "Inconsistência da própria edição 2011; a tabela também cita 5.3 para o END no lugar do teste, que no corpo é o Art. 5.2."
+    }
+   ]
+  },
+  {
+   "titulo": "2.1 — Chapa de inserção soldada de topo: projeto",
+   "item": "Art. 2.1, 1 a 3",
+   "texto": "Troca-se a região danificada (trinca, perda de espessura) por uma chapa nova soldada com penetração total. Vale para cascos cilíndricos, esféricos, cônicos, peças planas e tampos (se a curvatura da chapa for a mesma). Não cobre troca do componente inteiro, de um anel completo ou de um tampo inteiro. A chapa deve ter o mesmo material (mesmo P-Number) ou outro de tenacidade e tensão admissível pelo menos iguais, e espessura não inferior à nominal da peça; chapa mais fina exige avaliação. Cantos de inserção retangular são arredondados. O tamanho deve cobrir toda a área não apta e deixar as soldas em material sadio. Em grandes recortes, avaliar apoio provisório das bordas.",
+   "valores": [
+    {
+     "parametro": "Raio de canto — chapa de 13 mm a 25 mm (1/2 in a 1 in)",
+     "valor": "≥ 75 mm (3 in)",
+     "item": "Art. 2.1, 3.4",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#raio"
+    },
+    {
+     "parametro": "Raio de canto — chapa acima de 25 mm (1 in)",
+     "valor": "≥ 150 mm (6 in)",
+     "item": "Art. 2.1, 3.4",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#raio"
+    },
+    {
+     "parametro": "Raio de canto — chapa abaixo de 13 mm (1/2 in)",
+     "valor": "pode ser menor",
+     "item": "Art. 2.1, 3.4"
+    },
+    {
+     "parametro": "Tamanho mínimo (diâmetro ou lados) — aço carbono/baixa liga sem TTAT",
+     "valor": "o menor entre 12t e 380 mm (15 in); t = espessura do metal de base",
+     "item": "Art. 2.1, 3.6.1",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#tamanho"
+    },
+    {
+     "parametro": "Chanfro do recorte em tubo (inserção rente)",
+     "valor": "25° a 35° (típico; outros detalhes de junta permitidos)",
+     "item": "Art. 2.1, Fig. 1",
+     "nota": "Valor lido da figura."
+    },
+    {
+     "parametro": "Chapa com bocal sem TTAT — distância da solda do bocal à solda de topo da chapa",
+     "valor": "≥ 150 mm (6 in)",
+     "item": "Art. 2.1, 3.8 (b)",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#bocal"
+    },
+    {
+     "parametro": "Chapa com bocal de Ø externo ≤ 300 mm (12 in) — diâmetro máximo exigido da chapa",
+     "valor": "não precisa passar de 2 × Ø externo do bocal",
+     "item": "Art. 2.1, 3.8 (b)"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-insercao-deposito.svg"
+   ]
+  },
+  {
+   "titulo": "2.1 — Chapa de inserção: fabricação, espaçamento de soldas e exame",
+   "item": "Art. 2.1, 4 a 6",
+   "texto": "Chanfros podem ser feitos por corte térmico, goivagem, usinagem ou esmerilhamento e são examinados. Chapa conformada a frio de aço carbono/baixa liga é tratada termicamente se o alongamento da fibra extrema passar do limite. Desalinhamento acima do código pede transição chanfrada. A solda é de penetração total (de preferência dos dois lados); em solda de um lado só, passe de raiz por TIG (curto-circuito MIG não recomendado). Evitar cruzar soldas existentes; se não der, cruzar com ângulo mínimo ou fazer chapa tipo 'casinha' (doghouse) cortando a solda existente. Exame por RT/UT conforme o código; superfícies acabadas por MT/PT; trinca, falta de fusão ou de penetração não são aceitas. Teste de pressão conforme o código de pós-construção (ou END no lugar); testes e inspeções antes de isolar/pintar.",
+   "valores": [
+    {
+     "parametro": "Alongamento da fibra extrema na conformação a frio que pede tratamento térmico",
+     "valor": "> 5 %",
+     "item": "Art. 2.1, 4.1.3"
+    },
+    {
+     "parametro": "Alongamento — casco cilíndrico (curvatura simples)",
+     "valor": "75t/Rf × (1 − Rf/Ro) %",
+     "item": "Art. 2.1, 4.1.3 (a)"
+    },
+    {
+     "parametro": "Alongamento — tampo/esfera (curvatura dupla)",
+     "valor": "50t/Rf × (1 − Rf/Ro) %",
+     "item": "Art. 2.1, 4.1.3 (b)"
+    },
+    {
+     "parametro": "Transição chanfrada quando a chapa é mais grossa que o desalinhamento admissível",
+     "valor": "comprimento ≥ 3 × desnível entre as superfícies",
+     "item": "Art. 2.1, 4.1.5"
+    },
+    {
+     "parametro": "Redução de espessura no esmerilhamento do cordão",
+     "valor": "≤ 0,8 mm (1/32 in) ou 10 % da espessura nominal, o menor; nunca abaixo da espessura requerida",
+     "item": "Art. 2.1, 4.2.9"
+    },
+    {
+     "parametro": "Distância mínima entre soldas de topo sem TTAT — tw ≤ 13 mm (1/2 in)",
+     "valor": "150 mm (6 in)",
+     "item": "Art. 2.1, 4.3.1 (a)",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#espacamento"
+    },
+    {
+     "parametro": "Distância mínima entre soldas de topo sem TTAT — tw > 13 mm",
+     "valor": "o maior entre 250 mm (10 in) e 8tw",
+     "item": "Art. 2.1, 4.3.1 (b)",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#espacamento"
+    },
+    {
+     "parametro": "Distância reduzida (tw ≤ 40 mm / 1 1/2 in) com soldas esmerilhadas e 100 % RT/UT + 100 % MT/PT",
+     "valor": "o menor entre 8tw e 200 mm (8 in)",
+     "item": "Art. 2.1, 4.3.2",
+     "nota": "Soldas com menos de 13 mm só precisam de MT/PT.",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#espacamento"
+    },
+    {
+     "parametro": "Distância entre soldas quando a primeira já foi aliviada de tensões",
+     "valor": "≥ 2tw",
+     "item": "Art. 2.1, 4.3.3"
+    },
+    {
+     "parametro": "Ângulo mínimo de cruzamento com solda existente",
+     "valor": "30° (alternativa: 90°, chapa tipo 'doghouse')",
+     "item": "Art. 2.1, 4.4.1; Fig. 2 e 3",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#angulo"
+    },
+    {
+     "parametro": "Exame da solda existente em cada lado do cruzamento",
+     "valor": "100 mm (4 in) com 100 % MT ou PT (salvo se o código já exige 100 % RT/UT)",
+     "item": "Art. 2.1, 4.4.2; Fig. 2 Nota (3)"
+    },
+    {
+     "parametro": "Chapa 'doghouse' — corte da solda existente em cada lado da nova solda",
+     "valor": "≥ 150 mm (6 in), rechanfrar e ressoldar",
+     "item": "Art. 2.1, Fig. 3 Notas (2) e (4)",
+     "nota": "Valor da nota da figura."
+    },
+    {
+     "parametro": "Cantos arredondados de chapa retangular (aço C/baixa liga) — exame mínimo",
+     "valor": "RT ou UT por amostragem; alternativa MT/PT na raiz, na metade do chanfro e no acabamento",
+     "item": "Art. 2.1, 5.4.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-insercao-deposito.svg"
+   ]
+  },
+  {
+   "titulo": "2.2 — Depósito de solda externo para reparar afinamento interno",
+   "item": "Art. 2.2",
+   "texto": "Repõe espessura de tubos e vasos (aço carbono, baixa liga ou inoxidável austenítico) que perderam parede por dentro (FAC, erosão-corrosão) depositando solda por fora. Não serve quando há qualquer trinca. Avaliar o fluido antes de soldar (H2, HCN, O2, cáusticos, butadieno, acetilênicos, H2S, cloro e ácidos devem ser purgados); não reparar trecho cheio de líquido bloqueado. O metal depositado tem química do metal de base e resistência à tração pelo menos igual. O projeto é pré-qualificado (condições abaixo), por análise de engenharia ou por ensaio de ruptura em protótipo. Antes de soldar: medir espessura, exame volumétrico e superficial, limpar (solvente tipo acetona), estancar vazamentos. Eletrodo fino no 1º passe; primeiros cordões pelo contorno; sobreposição de cordões ~50 %. Depois: MT/PT, medição de espessura por UT e, se exigido, exame volumétrico; teste de pressão ou END no lugar.",
+   "valores": [
+    {
+     "parametro": "Extensão do depósito em espessura plena além da área afetada (B)",
+     "valor": "B = 3/4 × √(R·tnom), em cada direção; R = raio externo",
+     "item": "Art. 2.2, 3.1.2.2",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#extensao"
+    },
+    {
+     "parametro": "Ângulo de chanfro da borda do depósito (α) — máximo",
+     "valor": "45°",
+     "item": "Art. 2.2, 3.1.2.3; 4.5.9.4",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#chanfro"
+    },
+    {
+     "parametro": "Ângulo de chanfro recomendado (e exigido no projeto pré-qualificado)",
+     "valor": "30° (máx. no pré-qualificado)",
+     "item": "Art. 2.2, 3.1.3.1 (d); 4.5.9.3",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#chanfro"
+    },
+    {
+     "parametro": "Raio dos cantos do depósito (r)",
+     "valor": "≥ espessura do depósito",
+     "item": "Art. 2.2, 3.1.2.5"
+    },
+    {
+     "parametro": "Distância mínima entre dois depósitos (pé a pé)",
+     "valor": "3/4 × √(R·tnom)",
+     "item": "Art. 2.2, 3.1.2.7"
+    },
+    {
+     "parametro": "Espessura do depósito acabado (w) — máximo",
+     "valor": "≤ espessura nominal do componente",
+     "item": "Art. 2.2, 3.1.2.8",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#espessura"
+    },
+    {
+     "parametro": "Projeto pré-qualificado — temperatura máxima de projeto",
+     "valor": "340 °C (650 °F)",
+     "item": "Art. 2.2, 3.1.3.1 (b)"
+    },
+    {
+     "parametro": "Projeto pré-qualificado — espessura nominal mínima do tubo",
+     "valor": "Schedule 40 ou Standard, o que for menor",
+     "item": "Art. 2.2, 3.1.3.1 (c)"
+    },
+    {
+     "parametro": "Projeto pré-qualificado — maior dimensão compensada (L, ao longo do eixo)",
+     "valor": "o menor entre 1/2 do Ø externo nominal e 200 mm (8 in)",
+     "item": "Art. 2.2, 3.1.3.1 (f)",
+     "cota": "esquemas/pcc2-insercao-deposito.svg#defeito"
+    },
+    {
+     "parametro": "Projeto pré-qualificado — raio das pontas de depósito oval",
+     "valor": "≥ 3/4 × √(R·tnom)",
+     "item": "Art. 2.2, 3.1.3.1 (h)"
+    },
+    {
+     "parametro": "Projeto pré-qualificado — espessura mínima do depósito",
+     "valor": "a que restaura a espessura nominal (nominal − remanescente)",
+     "item": "Art. 2.2, 3.1.3.1 (i)"
+    },
+    {
+     "parametro": "Projeto por análise — considerar fluência",
+     "valor": "temperatura de serviço acima de 340 °C (650 °F)",
+     "item": "Art. 2.2, 3.1.3.2 (f)"
+    },
+    {
+     "parametro": "Ensaio de ruptura — espessura da seção afinada do protótipo (u + w)",
+     "valor": "≤ 87,5 % da espessura nominal",
+     "item": "Art. 2.2, 3.2.1.3"
+    },
+    {
+     "parametro": "Ensaio de ruptura — pressão mínima de ruptura",
+     "valor": "P = 2 t Sact / D (Sact = resistência real do metal de base; t = espessura mínima especificada; D = Ø externo)",
+     "item": "Art. 2.2, 3.2.1.4"
+    },
+    {
+     "parametro": "Ensaio de ruptura — faixa de aplicação do protótipo",
+     "valor": "Ø nominal de 1/2 a 2 × o testado; t/D de 1/2 a 3 × o testado; L/D e C/D ≤ os testados",
+     "item": "Art. 2.2, 3.2.1.1 (g) a (j)"
+    },
+    {
+     "parametro": "Bomba do ensaio de ruptura — folga sobre a pressão calculada",
+     "valor": "≥ 25 % de sobrepressão",
+     "item": "Art. 2.2, 3.2.2.1"
+    },
+    {
+     "parametro": "Manômetro do ensaio — faixa de leitura da pressão de ruptura esperada",
+     "valor": "entre 1/4 e 2/3 do fundo de escala",
+     "item": "Art. 2.2, 3.2.2.2"
+    },
+    {
+     "parametro": "Diâmetro do eletrodo",
+     "valor": "não maior que a espessura remanescente; se a parede for menor que o Ø do eletrodo, despressurizar",
+     "item": "Art. 2.2, 4.4.4; 4.5.4"
+    },
+    {
+     "parametro": "Sobreposição entre cordões",
+     "valor": "≈ 50 %",
+     "item": "Art. 2.2, 4.5.8"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-insercao-deposito.svg"
+   ]
+  },
+  {
+   "titulo": "2.3 — Solda de selagem em conexões roscadas",
+   "item": "Art. 2.3",
+   "texto": "A rosca dá a resistência mecânica; a solda de selagem só garante estanqueidade. Usada em construção nova ou para estancar roscas que vazaram. Antes de decidir, pesar o risco (isolamento, exposição, parada não programada) — às vezes trocar o componente é melhor. Selantes, lubrificantes e fluido de processo na rosca causam trinca na solda; revestimentos (inclusive galvanização) saem da zona de solda; cuidado com sedes macias de válvulas próximas. Requisitos (de ASME I, B31.1 e B31.3): a solda não conta para resistência e todos os fios expostos ficam cobertos por solda; ao remontar, nada de fita, lubrificante ou composto; considerar dois passes. Tirar de operação, drenar e purgar (vapor, nitrogênio, inerte). Com vibração/fadiga, esmerilhar os fios expostos antes. Exame normalmente visual (MT/PT se exigido); teste em geral é o de estanqueidade na partida, ou bolha/pneumático/hidrostático antes.",
+   "valores": [
+    {
+     "parametro": "Fios de rosca expostos após a selagem",
+     "valor": "todos cobertos por metal de solda",
+     "item": "Art. 2.3, 3.1 (b)"
+    },
+    {
+     "parametro": "Número de passes a considerar sobre os fios expostos",
+     "valor": "2 passes (aumenta a confiabilidade)",
+     "item": "Art. 2.3, 3.4"
+    },
+    {
+     "parametro": "Remontagem de junta desmontada",
+     "valor": "sem fita, lubrificante ou composto de vedação",
+     "item": "Art. 2.3, 3.3"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubo-rosca-conica-luva.svg"
+   ]
+  },
+  {
+   "titulo": "2.4 — Caixa de vazamento soldada (leak box)",
+   "item": "Art. 2.4",
+   "texto": "Invólucro soldado (tubo bipartido, caps ou chapas) que envolve o ponto com vazamento ou danificado — flange, válvula, tê, bocal, dreno. O espaço anular pode ficar vazio ou receber epóxi, selante, fibra ou refratário. Pode ser não estrutural (só contém o vazamento) ou estrutural (segura o componente). Não usar sobre trincas, salvo se a causa foi eliminada, se a avaliação de integridade aceita o crescimento, se a trinca é circunferencial e a caixa foi projetada para ruptura total, ou se encapsula todo um respiro/dreno trincado. Projeto pelas condições de projeto e transientes (empuxo de separação total, vento, sismo, golpe), sobrespessura de corrosão, peso com fluido retido, dilatação diferencial. Prever respiro/dreno aberto durante a soldagem. Atenção a novos modos de falha: parafusos dentro da caixa corroídos/escoando, condensação, corrosão por ponto de orvalho. Não soldar na região de rebordo (knuckle) de caps sem análise ou ensaio. Comprimento até metal sadio, com espessura suficiente para não furar ao soldar.",
+   "valores": [
+    {
+     "parametro": "Dispensa de END de penetração total — tensão calculada baixa",
+     "valor": "abaixo de metade da tensão admissível na temperatura de operação (exemplo da norma)",
+     "item": "Art. 2.4, 5.2 (a)"
+    },
+    {
+     "parametro": "Teste hidrostático da caixa — condição",
+     "valor": "só sem risco de a água passar da temperatura de vaporização à pressão atmosférica",
+     "item": "Art. 2.4, 6.2 (b)"
+    },
+    {
+     "parametro": "Opções de teste após instalação",
+     "valor": "estanqueidade em serviço; hidrostático; pneumático; teste sensível (bolha ou hélio)",
+     "item": "Art. 2.4, 6.2"
+    },
+    {
+     "parametro": "Pressão de teste do anel",
+     "valor": "verificar colapso por pressão externa do tubo portador",
+     "item": "Art. 2.4, 6.3"
+    }
+   ]
+  },
+  {
+   "titulo": "2.5 — Selos de lábio soldados",
+   "item": "Art. 2.5",
+   "texto": "Artigo reservado nesta edição (em preparação); sem requisitos."
+  },
+  {
+   "titulo": "2.6 — Luva de reforço de encamisamento total (tipos A e B)",
+   "item": "Art. 2.6",
+   "texto": "Camisa cilíndrica de aço (tubo ou chapa calandrada) em duas metades soldadas nas costuras longitudinais em volta do tubo. Tipo A: pontas não soldadas ao tubo — só reforça, não contém pressão; para defeitos sem vazamento e que não crescem; ruim para defeito circunferencial (não resiste carga axial); vedar as pontas contra umidade. Tipo B: pontas soldadas em filete ao tubo — contém pressão, serve para defeito vazando e para reforço axial (ex. solda circunferencial defeituosa); costura longitudinal só de topo com penetração total (sem tira sobreposta). Sobre solda circunferencial saliente: esmerilhar após RT/UT ou usar luva com bojo. Defeito externo é preenchido com massa endurecível que transmita a carga; o anel do tipo B pode ser preenchido ou equalizado. Isolar o vazamento e purgar com inerte; preferir pressão reduzida mantendo o fluxo; considerar furo passante, trinca por hidrogênio e ZTA dura na soldagem em serviço.",
+   "valores": [
+    {
+     "parametro": "Espessura da luva tipo A",
+     "valor": "≥ 2/3 da espessura do tubo portador (recomendado)",
+     "item": "Art. 2.6, 3.1",
+     "cota": "esquemas/pcc2-luva-remendo.svg#espessura"
+    },
+    {
+     "parametro": "Espessura da luva tipo B",
+     "valor": "≥ a requerida para a pressão máxima de projeto (ou resistência plena do tubo, se o projeto pedir)",
+     "item": "Art. 2.6, 3.2",
+     "cota": "esquemas/pcc2-luva-remendo.svg#espessura"
+    },
+    {
+     "parametro": "Eficiência da junta longitudinal no cálculo da luva tipo B",
+     "valor": "0,8; 1,0 se a solda tiver 100 % de UT",
+     "item": "Art. 2.6, 3.2"
+    },
+    {
+     "parametro": "Comprimento mínimo da luva (A e B)",
+     "valor": "100 mm (4 in)",
+     "item": "Art. 2.6, 3.4",
+     "cota": "esquemas/pcc2-luva-remendo.svg#comprimento"
+    },
+    {
+     "parametro": "Extensão da luva além do defeito",
+     "valor": "≥ 50 mm (2 in) de cada lado",
+     "item": "Art. 2.6, 3.4",
+     "cota": "esquemas/pcc2-luva-remendo.svg#alem"
+    },
+    {
+     "parametro": "Filete de ponta da luva B — Ts ≤ 1,4 Tp",
+     "valor": "filete completo (perna ≈ Ts + G)",
+     "item": "Art. 2.6, 3.5 (a); Fig. 4",
+     "cota": "esquemas/pcc2-luva-remendo.svg#filete",
+     "nota": "Perna Ts + G lida da Fig. 4."
+    },
+    {
+     "parametro": "Filete de ponta da luva B — Ts > 1,4 Tp",
+     "valor": "chanfrar a ponta a ≈ 45° até 1,4 Tp + G",
+     "item": "Art. 2.6, 3.5 (b); Fig. 5",
+     "cota": "esquemas/pcc2-luva-remendo.svg#filete"
+    },
+    {
+     "parametro": "Folga radial luva × tubo",
+     "valor": "de preferência zero; máx. 2,5 mm (3/32 in)",
+     "item": "Art. 2.6, 4.1",
+     "cota": "esquemas/pcc2-luva-remendo.svg#folga"
+    },
+    {
+     "parametro": "Pressão recomendada durante a instalação",
+     "valor": "50 % a 80 % da pressão de operação",
+     "item": "Art. 2.6, 4.5"
+    },
+    {
+     "parametro": "Ciclos de pressão que exigem análise de fadiga (API 579/FFS-1)",
+     "valor": "> 400 ciclos com variação > 20 % da pressão de projeto",
+     "item": "Art. 2.6, 3.8 (a)"
+    },
+    {
+     "parametro": "Luva B — dispensa de análise de fadiga térmica",
+     "valor": "diferença de temperatura média luva × tubo < 100 °F (≈ 56 °C) e < 200 ciclos",
+     "item": "Art. 2.6, 3.8 (b)",
+     "nota": "A norma dá só em °F; conversão nossa."
+    },
+    {
+     "parametro": "END do filete circunferencial quando há risco de trinca retardada",
+     "valor": "≥ 24 h após o fim da soldagem (alternativa: procedimento qualificado com ensaio 48 h, API 1104 Ap. B)",
+     "item": "Art. 2.6, 5.3"
+    },
+    {
+     "parametro": "Teste de estanqueidade da luva B",
+     "valor": "hidrostático no anel (sem colapsar o tubo) ou teste sensível (B31.3, 345.8)",
+     "item": "Art. 2.6, 6"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-luva-remendo.svg"
+   ]
+  },
+  {
+   "titulo": "2.7 — Remendo soldado em filete com soldas de tampão (plug welds)",
+   "item": "Art. 2.7",
+   "texto": "Chapa de reparo moldada à curvatura do casco (por fora ou por dentro), presa por filete no perímetro e reforçada por soldas de tampão ou de rasgo (slot) — usada em perda de espessura localizada, inclusive passante, em cascos cilíndricos, esféricos, planos e cônicos. Não vale para serviço letal nem quando o dano não pode ser caracterizado; trinca só se o crescimento estiver parado/previsto e analisado. Projeto com análise de engenharia (base VIII-1): forças por unidade de comprimento na direção circunferencial (P·Dm/2) e longitudinal (P·Dm/4), somadas às de outros carregamentos; resistência do filete e dos tampões; sem crédito à sobrespessura de corrosão. Pressão externa exige análise de flambagem. Chapa com cantos arredondados, soldas em metal sadio, cobrindo também o dano futuro. Vent durante o fechamento (ou TTAT). Exame MT/PT das soldas; teste conforme o código de pós-construção.",
+   "valores": [
+    {
+     "parametro": "Temperatura máxima de projeto",
+     "valor": "345 °C (650 °F); acima, avaliar fadiga térmica e fluência; abaixo da temperatura de ductilidade nula, avaliar tenacidade",
+     "item": "Art. 2.7, 1 (e)"
+    },
+    {
+     "parametro": "Sobreposição do remendo sobre metal sadio",
+     "valor": "≥ 25 mm (1 in)",
+     "item": "Art. 2.7, 3.1 (d)",
+     "cota": "esquemas/pcc2-luva-remendo.svg#sobreposicao"
+    },
+    {
+     "parametro": "Raio de canto do remendo",
+     "valor": "≥ 75 mm (3 in)",
+     "item": "Art. 2.7, Fig. 1",
+     "nota": "Valor lido da figura.",
+     "cota": "esquemas/pcc2-luva-remendo.svg#raio"
+    },
+    {
+     "parametro": "Afastamento do remendo a bocal/descontinuidade ou a outro remendo (Lmin)",
+     "valor": "Lmin = 2 √(Rm·t)",
+     "item": "Art. 2.7, 3.3 (a)",
+     "cota": "esquemas/pcc2-luva-remendo.svg#afastamento"
+    },
+    {
+     "parametro": "Força admissível no filete de perímetro",
+     "valor": "FA = wmin · E · Sa, com E = 0,55; FA > FC e FL",
+     "item": "Art. 2.7, 3.4 (a)"
+    },
+    {
+     "parametro": "Filete de perímetro — perna máxima de projeto",
+     "valor": "≤ espessura da peça mais fina e ≤ 40 mm (1,5 in)",
+     "item": "Art. 2.7, 3.4 Nota",
+     "cota": "esquemas/pcc2-luva-remendo.svg#filete-remendo"
+    },
+    {
+     "parametro": "Parcela da carga que os tampões/rasgos podem assumir",
+     "valor": "até 30 %",
+     "item": "Art. 2.7, 3.5 (a)"
+    },
+    {
+     "parametro": "Carga admissível em solda de tampão circular",
+     "valor": "FP = 0,63 Sa (d − 6)² [SI, d em mm]",
+     "item": "Art. 2.7, 3.5 (a) Eq. (5)"
+    },
+    {
+     "parametro": "Carga admissível em solda de rasgo",
+     "valor": "Fs = 0,8 Sa [(W − 6)(L − 6) − 0,86 R²] [SI]",
+     "item": "Art. 2.7, 3.5 (a) Eq. (6)"
+    },
+    {
+     "parametro": "Diâmetro do furo do tampão",
+     "valor": "de T + 6 mm (1/4 in) a 2T + 6 mm",
+     "item": "Art. 2.7, 3.5 (b)",
+     "cota": "esquemas/pcc2-luva-remendo.svg#tampao"
+    },
+    {
+     "parametro": "Recuo do tampão em relação à borda do remendo",
+     "valor": "de 2T a 4T",
+     "item": "Art. 2.7, 3.5 (b)",
+     "cota": "esquemas/pcc2-luva-remendo.svg#recuo"
+    },
+    {
+     "parametro": "Passo (centro a centro) dos tampões",
+     "valor": "≥ 3d",
+     "item": "Art. 2.7, 3.5 (b)"
+    },
+    {
+     "parametro": "Enchimento do furo do tampão",
+     "valor": "total se T ≤ 8 mm (5/16 in); se T > 8 mm, ≥ o maior entre T/2 e 5/16 do Ø do furo, nunca < 8 mm",
+     "item": "Art. 2.7, 3.5 (c)",
+     "cota": "esquemas/pcc2-luva-remendo.svg#tampao"
+    },
+    {
+     "parametro": "Rasgo (slot) — quando usar",
+     "valor": "tampões menores que 19 mm (3/4 in) de diâmetro",
+     "item": "Art. 2.7, 3.5 (d)"
+    },
+    {
+     "parametro": "Rasgo — largura e comprimento",
+     "valor": "largura de T + 6 mm a 2T + 6 mm; comprimento ≤ 3T + 6 mm; eixo perpendicular à borda; pontas com raio = W/2",
+     "item": "Art. 2.7, 3.5 (d); 4 (b)",
+     "cota": "esquemas/pcc2-luva-remendo.svg#tampao"
+    },
+    {
+     "parametro": "Conformação a frio (aço C/baixa liga) — alongamento máximo da fibra extrema",
+     "valor": "5 % (acima disso, alívio de tensões antes de instalar)",
+     "item": "Art. 2.7, 3.6",
+     "nota": "Aqui a norma atribui 75T/Rf à curvatura dupla e 50T/Rf à simples — o inverso do Art. 2.1, 4.1.3. Conferir qual vale no código de construção."
+    },
+    {
+     "parametro": "Remoção após corte térmico de bordas/furos",
+     "valor": "≥ 1,5 mm (1/16 in) por esmerilhamento ou usinagem",
+     "item": "Art. 2.7, 4 (a) e (b)"
+    },
+    {
+     "parametro": "Chapa > 25 mm (1 in) com filete menor que a espessura",
+     "valor": "MT ou PT das bordas para dupla laminação",
+     "item": "Art. 2.7, 4 (a)"
+    },
+    {
+     "parametro": "Folga entre remendo e casco",
+     "valor": "máx. 5 mm (3/16 in); a partir de 1,5 mm (1/16 in) a perna do filete aumenta o valor da folga",
+     "item": "Art. 2.7, 4 (d)"
+    },
+    {
+     "parametro": "Faixa limpa de cada lado da solda",
+     "valor": "≥ 40 mm (1 1/2 in)",
+     "item": "Art. 2.7, 4 (f)(1)"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-luva-remendo.svg"
+   ]
+  },
+  {
+   "titulo": "2.8 — Alternativas ao preaquecimento tradicional",
+   "item": "Art. 2.8",
+   "texto": "O preaquecimento reduz tensões de contração, desacelera o resfriamento (menos dureza) e dá tempo para o hidrogênio sair. Quando ele é inviável (revestimentos, componentes próximos), pode-se reduzir ou substituir por: geometria de chanfro com menos volume, processos de baixo hidrogênio e baixa diluição (GMAW/GTAW; SMAW/FCAW/SAW com controle de aporte), consumíveis de baixo hidrogênio sem sobre-resistência, avaliação por carbono equivalente ou Pcm, e soldagem de deposição controlada (passe de revenimento — API 510 7.2.3, IX QW-290, NB-23). Não reduzir em aços de alto carbono/CE, alta temperabilidade ou junta muito restrita. Técnica: cordões curtos, passo à ré, filetes estreitos (sem trançado largo), cordões de seção arredondada, sem paradas bruscas; martelamento só em passes intermediários. Monitorar temperatura com lápis térmico ou termopar com registro.",
+   "valores": [
+    {
+     "parametro": "Carbono equivalente (CE)",
+     "valor": "CE = C + (Mn + Si)/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15 (% em massa)",
+     "item": "Art. 2.8, 3.4"
+    },
+    {
+     "parametro": "CE ≤ 0,45 %",
+     "valor": "preaquecimento normalmente opcional",
+     "item": "Art. 2.8, 3.4"
+    },
+    {
+     "parametro": "0,45 % ≤ CE ≤ 0,60 %",
+     "valor": "preaquecimento de 200 °F a 400 °F (≈ 93 °C a 204 °C)",
+     "item": "Art. 2.8, 3.4",
+     "nota": "A norma dá só em °F; conversão nossa."
+    },
+    {
+     "parametro": "CE > 0,60 %",
+     "valor": "preaquecimento de 400 °F a 700 °F (≈ 204 °C a 371 °C)",
+     "item": "Art. 2.8, 3.4",
+     "nota": "Conversão nossa."
+    },
+    {
+     "parametro": "CE > 0,5 % — END final",
+     "valor": "adiar pelo menos 24 h (trinca retardada)",
+     "item": "Art. 2.8, 3.4"
+    },
+    {
+     "parametro": "Uso do Pcm (Ito-Bessyo)",
+     "valor": "C ≤ 0,17 % ou aços de alta resistência",
+     "item": "Art. 2.8, 3.5"
+    },
+    {
+     "parametro": "Pcm ≤ 0,15 %",
+     "valor": "preaquecimento normalmente opcional",
+     "item": "Art. 2.8, 3.5"
+    },
+    {
+     "parametro": "0,15 % < Pcm < 0,26–0,28 %",
+     "valor": "preaquecimento de 200 °F a 400 °F",
+     "item": "Art. 2.8, 3.5"
+    },
+    {
+     "parametro": "Pcm > 0,26–0,28 %",
+     "valor": "preaquecimento de 400 °F a 700 °F",
+     "item": "Art. 2.8, 3.5"
+    },
+    {
+     "parametro": "Consumível — nível de hidrogênio difusível ótimo",
+     "valor": "H4 ou H5",
+     "item": "Art. 2.8, 3.3"
+    },
+    {
+     "parametro": "E7018 — exigido × típico como soldado (limite de resistência / escoamento)",
+     "valor": "72/60 ksi exigido; 87/79 ksi típico",
+     "item": "Art. 2.8, Tabela 1"
+    },
+    {
+     "parametro": "ER70S-6 — exigido × típico como soldado (GTAW)",
+     "valor": "72/60 ksi exigido; 94/75 ksi típico",
+     "item": "Art. 2.8, Tabela 1"
+    },
+    {
+     "parametro": "Depósito mínimo para não trincar por contração",
+     "valor": "10 mm (3/8 in) ou 25 % da espessura do chanfro",
+     "item": "Art. 2.8, 4.4 (c)",
+     "nota": "Regra prática citada pela norma."
+    },
+    {
+     "parametro": "Espera antes do exame final — aços ARBL ou CE > 0,5 %",
+     "valor": "24 h a 48 h",
+     "item": "Art. 2.8, 5 (c)"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-raiz-purga-reparo.svg"
+   ]
+  },
+  {
+   "titulo": "2.9 — Alternativas ao tratamento térmico pós-soldagem",
+   "item": "Art. 2.9",
+   "texto": "O TTAT reduz tensões residuais, reveste (baixa dureza) e difunde hidrogênio, sempre abaixo da temperatura crítica inferior. Quando é inviável (ex. embutido em concreto, risco ao entorno), pode ser trocado por preaquecimento elevado e/ou técnicas de soldagem controlada (passe de revenimento), desde que previstas no código, qualificadas ou justificadas por avaliação de risco. Serviço com hidrogênio, H2S ou trinca sob tensão exige prova de dureza máxima na qualificação da EPS; serviços com corrosão sob tensão (aminas, cáusticos, carbonatos) precisam de avaliação prévia. Soldas dissimilares avaliadas à parte (NB-23, Método 5). Sem código definido, usar API 510 7.2.3, IX QW-290 ou NB-23 Parte 3. A Tabela 1 indica onde cada código trata TTAT e alternativas.",
+   "valores": [
+    {
+     "parametro": "Onde está o TTAT/alternativa — API 510",
+     "valor": "7.3.2 (deposição controlada: 7.2.3)",
+     "item": "Art. 2.9, Tabela 1; 4.2.3"
+    },
+    {
+     "parametro": "Onde está — ASME VIII-1",
+     "valor": "UCS-56, UHT-56, UHA-32, UHA-105, UNF-56, UCL-34, ULW-26, ULT-56",
+     "item": "Art. 2.9, Tabela 1"
+    },
+    {
+     "parametro": "Onde está — ASME B31.3 / B31.1",
+     "valor": "B31.3 331.2.2 e Tab. 331.1.1; B31.1 132.3, Tab. 132 e 132.1",
+     "item": "Art. 2.9, Tabela 1"
+    },
+    {
+     "parametro": "Onde está — ASME I / IX / XI",
+     "valor": "I: PW-39, PW-40; IX: QW-290; XI: IWA-4600",
+     "item": "Art. 2.9, Tabela 1"
+    },
+    {
+     "parametro": "Onde está — AWS",
+     "valor": "D1.1 5.8.2 e 5.8.3; D10.8 item 6 e Tab. 4; D10.10 13.2",
+     "item": "Art. 2.9, Tabela 1"
+    }
+   ]
+  },
+  {
+   "titulo": "2.10 — Soldagem em serviço (aço carbono)",
+   "item": "Art. 2.10",
+   "texto": "Soldar em equipamento ou duto em operação (com ou sem pressão/fluxo, mas com o conteúdo tirando calor da solda). Dois riscos: furo passante (o metal sob a poça não segura a pressão) e trinca por hidrogênio (resfriamento acelerado gera microestrutura dura). É preciso equilibrar: aporte baixo evita furar, mas favorece trinca. Só aço carbono (exclui inox, Cr-Mo e não ferrosos). O dono avalia o efeito no fluido (combustão, explosão, fragilização); ajuste de pressão melhora a segurança do soldador, ajuste de vazão muda os riscos. TTAT em serviço é difícil — se exigido e inviável, escolher outro reparo. Três tipos de procedimento, qualificados à parte: filete (luvas, remendos), ligação (bocais, chanfro) e enchimento (depósito em área afinada). Variáveis essenciais adicionais: potencial de resfriamento, carbono equivalente, processo, hidrogênio do consumível, faixa de aporte e corrente, pós-aquecimento, preaquecimento, sequência de cordões. Para a trepanação (hot tap) seguir API RP 2201.",
+   "valores": [
+    {
+     "parametro": "Parede fina — soldável com precauções",
+     "valor": "≤ 4,8 mm (0,188 in) (exemplo da norma)",
+     "item": "Art. 2.10, 1",
+     "cota": "esquemas/trepanacao-hot-tap.svg#espessura"
+    },
+    {
+     "parametro": "Eletrodo de diâmetro menor quando a parede é fina",
+     "valor": "ex. 2,4 mm (0,094 in) para parede < 6,4 mm (0,250 in)",
+     "item": "Art. 2.10, 1",
+     "cota": "esquemas/trepanacao-hot-tap.svg#eletrodo"
+    },
+    {
+     "parametro": "Eletrodos de baixo hidrogênio citados",
+     "valor": "EXX18 ou EXX15 (SMAW)",
+     "item": "Art. 2.10, 1"
+    },
+    {
+     "parametro": "Potencial de resfriamento (variável essencial)",
+     "valor": "tempo de 800 °C a 500 °C (s) ou taxa a 556 °C (1 000 °F); aumento exige requalificação",
+     "item": "Art. 2.10, 4.1.1.2"
+    },
+    {
+     "parametro": "Carbono equivalente para agrupar procedimentos",
+     "valor": "CE = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15",
+     "item": "Art. 2.10, 4.1.1.3"
+    },
+    {
+     "parametro": "Corpos de prova — parede ≤ 12,7 mm, filete ou ligação",
+     "valor": "4 dobramento de face, 4 nick-break, 2 metalografia, 2 dureza",
+     "item": "Art. 2.10, Tabela 1"
+    },
+    {
+     "parametro": "Corpos de prova — enchimento, parede > 12,7 mm",
+     "valor": "2 dobramento de face, 2 lateral, 2 metalografia, 2 dureza",
+     "item": "Art. 2.10, Tabela 1"
+    },
+    {
+     "parametro": "Macrografia — mordedura máxima",
+     "valor": "0,8 mm (0,031 in) ou 10 % da parede simulada, o menor",
+     "item": "Art. 2.10, 4.2.1.1 (c)"
+    },
+    {
+     "parametro": "Dureza na ZTA de grão grosso",
+     "valor": "≥ 5 impressões Vickers, carga 10 kg (ASTM E384)",
+     "item": "Art. 2.10, 4.2.1.2"
+    },
+    {
+     "parametro": "Posição das impressões de dureza",
+     "valor": "0,2 mm da linha de fusão, espaçadas 0,6 mm; a 1ª a 0,6 mm do pé da solda",
+     "item": "Art. 2.10, Fig. 1 Notas",
+     "nota": "Valor das notas da figura."
+    },
+    {
+     "parametro": "Nick-break — poro isolado / área total de poros",
+     "valor": "≤ 1,6 mm (0,063 in); ≤ 2 % da superfície de fratura",
+     "item": "Art. 2.10, 4.2.1.3 (b)"
+    },
+    {
+     "parametro": "Nick-break — inclusão de escória",
+     "valor": "profundidade ≤ 0,8 mm; comprimento ≤ 3,2 mm ou t/2, o menor; distância entre inclusões ≥ 12,7 mm",
+     "item": "Art. 2.10, 4.2.1.3 (c)"
+    },
+    {
+     "parametro": "Dobramento — reforço remanescente antes de dobrar",
+     "valor": "≤ 1,6 mm (0,063 in)",
+     "item": "Art. 2.10, 4.2.1.4; Fig. 2"
+    },
+    {
+     "parametro": "Dobramento — descontinuidade máxima aceita",
+     "valor": "3,2 mm (0,125 in) ou t/2, o menor; trinca de borda < 6,4 mm (0,250 in) não reprova",
+     "item": "Art. 2.10, 4.2.1.4 (a) e (b)"
+    },
+    {
+     "parametro": "Prazo para o END quando há risco de trinca por hidrogênio",
+     "valor": "24 h a 72 h após terminar a solda",
+     "item": "Art. 2.10, 5.2"
+    },
+    {
+     "parametro": "Qualificação simulada (Ap. I)",
+     "valor": "tubo de CE maior com água circulando por dentro (meio que resfria mais rápido)",
+     "item": "Art. 2.10, Ap. Obrigatório I"
+    }
+   ],
+   "figuras": [
+    "esquemas/trepanacao-hot-tap.svg"
+   ]
+  },
+  {
+   "titulo": "2.11 — Enchimento por solda, revestimento soldado e restauração de clad",
+   "item": "Art. 2.11",
+   "texto": "Recompõe por solda a parede interna afinada de vasos e tubos: enchimento (metal C/baixa liga para repor espessura), revestimento anticorrosivo soldado sobre aço C/baixa liga, restauração de clad (repõe cladeamento original, mesmo de laminação ou explosão) e back cladding (recobre com liga a solda de aço C feita em chapa cladeada). Só para perda de espessura; outros defeitos superficiais seguem o Art. 3.4. Investigar a causa do dano; o metal depositado deve ter resistência ≥ à do metal de base; inox sobre aço C usa típico 309 seguido de 308. Cálculo pelo código original (ou VIII-1 UCL-23 se o clad entra na espessura). Considerar dilatação diferencial e corrosão galvânica na borda. Superfície limpa (jato sem sílica), aporte baixo no 1º passe. Aços baixa liga: desidrogenação (API RP 934), atenção a fragilização. Exames: MT/PT antes, superficial depois, volumétrico em base espessa, sulfato de cobre para confirmar remoção do inox, PT no 1º passe e no acabamento; química na profundidade efetiva, ferrita e ferricianeto.",
+   "valores": [
+    {
+     "parametro": "Espessura total mínima do revestimento/back cladding",
+     "valor": "3 mm (1/8 in), salvo especificação; revestimento + base ≥ espessura mínima do metal não danificado",
+     "item": "Art. 2.11, 3.3",
+     "cota": "esquemas/asme-ii-chapa-cladeada.svg#revestimento"
+    },
+    {
+     "parametro": "Número de camadas em produção",
+     "valor": "≥ o da qualificação; mais de uma se usar passe de revenimento",
+     "item": "Art. 2.11, 3.2"
+    },
+    {
+     "parametro": "Back cladding — enchimento do chanfro no metal de base",
+     "valor": "rente, no máximo 1,5 mm (1/16 in) abaixo da linha de fusão do clad",
+     "item": "Art. 2.11, 4.4.1; Fig. 1"
+    },
+    {
+     "parametro": "Back cladding — recuo (decapagem) do clad a partir da borda",
+     "valor": "≥ 6 mm (1/4 in)",
+     "item": "Art. 2.11, 4.4.2; Fig. 1"
+    },
+    {
+     "parametro": "Back cladding — ângulo do chanfro do clad",
+     "valor": "45°",
+     "item": "Art. 2.11, Fig. 1",
+     "nota": "Valor lido da figura."
+    },
+    {
+     "parametro": "TTAT intermediário/desidrogenação a considerar",
+     "valor": "base 2 1/4Cr ou mais ligada, ou parede > 38 mm (1 1/2 in)",
+     "item": "Art. 2.11, 4.5.3"
+    },
+    {
+     "parametro": "TTAT final em Cr-Mo — a partir de",
+     "valor": "5 mm (3/16 in) da 1ª camada anticorrosiva depositada (salvo outra profundidade qualificada)",
+     "item": "Art. 2.11, 4.7.3"
+    },
+    {
+     "parametro": "Exame volumétrico de solda em metal de base",
+     "valor": "base com mais de 9,5 mm (3/8 in)",
+     "item": "Art. 2.11, 5.1.2"
+    },
+    {
+     "parametro": "Amostras de química — revestimento à máquina / manual",
+     "valor": "1 / 2 por solda circunferencial, por componente e por costura com back cladding",
+     "item": "Art. 2.11, 6.1.3 (a)(1)"
+    },
+    {
+     "parametro": "Back cladding em costuras de Ø ≤ 600 mm (24 in)",
+     "valor": "1 amostra a cada 24 polegadas-diâmetro (cumulativo)",
+     "item": "Art. 2.11, 6.1.3 (a)(2)"
+    },
+    {
+     "parametro": "Componentes > 600 mm em operação repetitiva",
+     "valor": "2 ensaios por soldador por semana (substituto, a critério do dono)",
+     "item": "Art. 2.11, 6.1.3 (b)"
+    },
+    {
+     "parametro": "Número de ferrita (FN) — 304, 304L, 316, 316L, 317L",
+     "valor": "4 a 10",
+     "item": "Art. 2.11, 6.3 (a)(1)"
+    },
+    {
+     "parametro": "Número de ferrita (FN) — 347",
+     "valor": "3 a 10",
+     "item": "Art. 2.11, 6.3 (a)(2)"
+    },
+    {
+     "parametro": "Verificação do medidor de ferrita",
+     "valor": "≥ 2 padrões com diferença ≥ 5 FN, um deles com FN 4 a 10; calibração anual (AWS A4.2)",
+     "item": "Art. 2.11, 6.4 (a)"
+    },
+    {
+     "parametro": "Ferricianeto (Monel, Cu-Ni) — solução e leitura",
+     "valor": "90 % ferricianeto de potássio a 4 % + 10 % de HCl diluído 1:9; azul nítido em até 2 min = ferro livre",
+     "item": "Art. 2.11, 6.5 (b)"
+    },
+    {
+     "parametro": "Ferricianeto — ferro máximo no depósito",
+     "valor": "6 %",
+     "item": "Art. 2.11, 6.5 (b)(6)"
+    }
+   ],
+   "figuras": [
+    "esquemas/asme-ii-chapa-cladeada.svg"
+   ]
+  },
+  {
+   "titulo": "2.12 — Remendo soldado em filete (sem tampões)",
+   "item": "Art. 2.12",
+   "texto": "Mesma ideia do Art. 2.7, mas a chapa de reparo é presa só pelo filete de perímetro. Mesmas restrições (sem serviço letal; dano caracterizado; trinca só se parada e analisada; pressão externa pede análise de flambagem) e mesmas regras de folga, limpeza, corte térmico e sequência de campo. Além da força circunferencial/longitudinal sobre o filete, considera-se a excentricidade do caminho de carga entre casco e remendo: a tensão no filete que leva a carga circunferencial é limitada a 1,5 vez a admissível.",
+   "valores": [
+    {
+     "parametro": "Temperatura máxima de projeto",
+     "valor": "345 °C (650 °F)",
+     "item": "Art. 2.12, 1 (e)"
+    },
+    {
+     "parametro": "Sobreposição do remendo sobre metal sadio",
+     "valor": "≥ 25 mm (1 in)",
+     "item": "Art. 2.12, 3.1 (d)",
+     "cota": "esquemas/pcc2-luva-remendo.svg#sobreposicao"
+    },
+    {
+     "parametro": "Raio de canto do remendo",
+     "valor": "≥ 75 mm (3 in)",
+     "item": "Art. 2.12, Fig. 1",
+     "nota": "Valor lido da figura.",
+     "cota": "esquemas/pcc2-luva-remendo.svg#raio"
+    },
+    {
+     "parametro": "Afastamento a bocal/descontinuidade ou a outro remendo (Lmin)",
+     "valor": "Lmin = 2 √(Rm·t); dano dentro de Lmin → remendo como anel de reforço 360° soldado com penetração total",
+     "item": "Art. 2.12, 3.3",
+     "cota": "esquemas/pcc2-luva-remendo.svg#afastamento"
+    },
+    {
+     "parametro": "Força admissível no filete de perímetro",
+     "valor": "FA = wmin · E · Sa, E = 0,55; perna ≤ peça mais fina e ≤ 40 mm (1,5 in)",
+     "item": "Art. 2.12, 3.4 (a)",
+     "cota": "esquemas/pcc2-luva-remendo.svg#filete-remendo"
+    },
+    {
+     "parametro": "Tensão no filete por excentricidade",
+     "valor": "Sw = P·Dm/(2T) + 3·P·Dm·e/T², com e = (T + t)/2; Sw ≤ 1,5 Sa",
+     "item": "Art. 2.12, 3.4 (c) Eq. (5)"
+    },
+    {
+     "parametro": "Folga entre remendo e casco",
+     "valor": "máx. 5 mm (3/16 in); ≥ 1,5 mm (1/16 in) aumenta a perna do filete",
+     "item": "Art. 2.12, 4 (c)"
+    },
+    {
+     "parametro": "Conformação a frio — alongamento máximo",
+     "valor": "5 %",
+     "item": "Art. 2.12, 3.5"
+    },
+    {
+     "parametro": "Faixa limpa de cada lado da solda",
+     "valor": "≥ 40 mm (1 1/2 in)",
+     "item": "Art. 2.12, 4 (e)(1)"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-luva-remendo.svg"
+   ]
+  },
+  {
+   "titulo": "2.13 — Reparo com tampão roscado ou soldado",
+   "item": "Art. 2.13",
+   "texto": "Remove-se o defeito furando/usinando um furo circular passante e fecha-se com tampão maciço ou roscado mais solda de selagem; também serve para abrir acesso de inspeção (ex. tampão para gamagrafia). Não é para reparo rotineiro de solda nem quando basta escavar. Cria fresta — evitar onde houver corrosão em frestas. Revisão de engenharia: selagem × rosca, reforço da abertura conforme o código, rosca/engajamento ou perna da solda com resistência adequada, material do tampão parecido com o do componente. Localizar o defeito por UT; sem lubrificante/fita em serviço quente. Exame superficial e teste conforme o código (ou inspeção na partida).",
+   "valores": [
+    {
+     "parametro": "Solda de selagem do tampão (tubo de tubulão)",
+     "valor": "mínimo 2 passes",
+     "item": "Art. 2.13, Fig. 1",
+     "nota": "Valor lido da figura."
+    },
+    {
+     "parametro": "Furo do tampão com rebaixo interno",
+     "valor": "Ø do tubo + 0,250 in (+0,000/−0,031 in)",
+     "item": "Art. 2.13, Fig. 1 (b)",
+     "nota": "Valor lido da figura (só em polegadas)."
+    },
+    {
+     "parametro": "Furo do tampão sem rebaixo ou com rebaixo externo",
+     "valor": "Ø do tubo + 0,125 in (+0,000/−0,031 in)",
+     "item": "Art. 2.13, Fig. 1 (c)",
+     "nota": "Valor lido da figura."
+    },
+    {
+     "parametro": "Solda de selagem antes de soldar o rebaixo / profundidade do rebaixo",
+     "valor": "0,25 in de selagem; rebaixo de 0,31 in, depois ≥ 2 passes no rebaixo; chanfros ≈ 45°",
+     "item": "Art. 2.13, Fig. 1",
+     "nota": "Valores lidos da figura; rebaixos reduzem a restrição e a trinca da selagem."
+    }
+   ]
+  },
+  {
+   "titulo": "2.14 — Tratamento térmico de vasos no campo",
+   "item": "Art. 2.14",
+   "texto": "Orienta o TTAT (e a desidrogenação) feito no local, para não danificar o vaso. Fontes de calor: queimador externo com ar quente ducto adentro, queima interna, resistência elétrica ou indução; aquecimento do vaso inteiro, de uma faixa circunferencial ou localizado ('bull's eye' — mais tensão térmica, melhor estabilidade). Faixas de patamar, aquecida e de controle de gradiente por WRC 452 / API 510, à mão ou por elementos finitos. Liberar a dilatação: soltar estruturas internas e externas, escadas e plataformas, tubulações, eletrodutos e jaquetamento do isolamento; conferir furo oblongo da sela deslizante (posição real do chumbador, porcas soltas, chapa de inox para deslizar) e saia curta; saia sem isolamento pode escoar por gradiente — usar 'hot box'. Avaliar materiais (CSEF, clad, revestimento vítreo, refratário, pintura que solta fumaça), estabilidade com resistência reduzida, peso, vento; apoio extra por estrutura vizinha ou guindaste. Procedimento escrito do contratante aprovado pelo dono (Ap. I), termopares redundantes fora de soldas/ZTA, monitoramento contínuo, registro. Depois: visual, prumo, dureza in situ, suportes, religar tudo; corpos de prova se houver exigência de tenacidade.",
+   "valores": [
+    {
+     "parametro": "Dilatação estimada do aço C/baixa liga no TTAT a 650 °C (1 200 °F)",
+     "valor": "8 mm/m (0,1 in/ft)",
+     "item": "Art. 2.14, 3.2"
+    },
+    {
+     "parametro": "Velocidade de vento usual na avaliação de estabilidade",
+     "valor": "10 m/s a 25 m/s (25 mph a 60 mph); fixar no procedimento a máxima e como baixar a temperatura se for atingida",
+     "item": "Art. 2.14, 3.4.1"
+    },
+    {
+     "parametro": "Calibração dos termopares/sensores",
+     "valor": "registro válido de até 6 meses antes do tratamento",
+     "item": "Art. 2.14, 4.2"
+    },
+    {
+     "parametro": "Termopar soldado por resistência",
+     "valor": "nunca sobre a solda nem na ZTA",
+     "item": "Art. 2.14, 4.2",
+     "cota": "esquemas/ttat-local-faixas-termopares.svg#termopar"
+    },
+    {
+     "parametro": "Conteúdo mínimo do procedimento (Ap. I)",
+     "valor": "temperatura de patamar (alvo e tolerância), tempo de patamar, taxas máximas de aquecimento/resfriamento, posição de aquecedores e termopares, faixas, plano de contingência (energia, vento, emergência), avaliação de estabilidade",
+     "item": "Art. 2.14, Ap. Obrigatório I"
+    },
+    {
+     "parametro": "'Hot box' na saia (Ap. II)",
+     "valor": "cavidade sem isolamento e com respiros; dimensões definidas por análise de tensões térmicas",
+     "item": "Art. 2.14, Ap. II, Fig. II-1",
+     "nota": "Lido da figura."
+    }
+   ],
+   "figuras": [
+    "esquemas/ttat-local-faixas-termopares.svg"
+   ]
+  },
+  {
+   "titulo": "3.1 — Substituição de componentes de pressão",
+   "item": "Art. 3.1",
+   "texto": "Troca de componentes (válvulas, conexões, juntas, instrumentos, vasos) ou subconjuntos (carretéis, tampos, cascos), igual ao original ou com modificação. Se a troca vem de deterioração, tratar a causa; qualquer mudança de projeto exige avaliação de engenharia (requisitos funcionais, de material e mecânicos) e pode pedir suportes extras (ex. válvula mais pesada). Isolamento, bloqueio e etiquetagem, drenagem, ventilação e limpeza antes. A junta de interligação com o existente deve estar sem perda de espessura (ou justificada por avaliação de integridade); juntas flangeadas pela PCC-1. Exame e teste conforme o código; se o hidrostático for inviável: pneumático (dentro do limite do código) ou END — volumétrico (RT/UT) quando a geometria permitir, senão PT/MT antes, durante e depois. Após mudança de projeto, observar vibração e dilatação na partida.",
+   "valores": [
+    {
+     "parametro": "Ordem das alternativas ao teste hidrostático da junta de interligação",
+     "valor": "1º pneumático (pressão ≤ a do código); 2º END (RT/UT; senão PT/MT em várias etapas)",
+     "item": "Art. 3.1, 6.2; 6.2.1; 6.2.2"
+    },
+    {
+     "parametro": "Verificação de junta mecânica de interligação",
+     "valor": "processo de montagem e aperto por torquímetro ou calibre passa/não passa",
+     "item": "Art. 3.1, 5.2"
+    }
+   ],
+   "figuras": [
+    "esquemas/teste-pressao-arranjo.svg"
+   ]
+  },
+  {
+   "titulo": "3.2 — Tampão de congelamento (freeze plug)",
+   "item": "Art. 3.2",
+   "texto": "Isola um trecho resfriando a parede por fora com nitrogênio líquido ou CO2 até o líquido interno virar um tampão sólido. Serve para água, soluções, lamas, alguns hidrocarbonetos, ácidos e bases; o dono pesa o benefício contra o risco de falha. Perigos: asfixia (medir O2 com alarme visual e sonoro; espaço confinado; respiros de N2 para fora) e queimaduras pelo frio. Conhecer o ponto de congelamento (ensaio se desconhecido); hidrocarboneto tem centro mais quente e menos resistente; frações leves impedem o tampão. Tubo cheio e sem fluxo; nada de impacto (chave de impacto) durante o congelamento; cuidado com tê próximo e com extremidade fechada (a expansão do gelo eleva a pressão). Aço C, baixa liga, inox ferrítico/martensítico e duplex perdem tenacidade no frio; cobre, alumínio, austeníticos e ligas de níquel mantêm. Tampão formado sob pressão maior é mais forte. Verificação antes de abrir: temperatura nas pontas da camisa ≤ ponto de ajuste, anel de gelo completo nas duas pontas e teste na maior pressão prevista. Descongelar naturalmente.",
+   "valores": [
+    {
+     "parametro": "Pressão já suportada em campo / em ensaio",
+     "valor": "170 bar (2 500 psi) em reparos reais; até 680 bar (10 000 psi) em ensaio",
+     "item": "Art. 3.2, 1.2"
+    },
+    {
+     "parametro": "Congelamento com pequeno fluxo",
+     "valor": "possível só em tubos até DN 100 (NPS 4)",
+     "item": "Art. 3.2, 2.7"
+    },
+    {
+     "parametro": "Temperatura inicial do líquido",
+     "valor": "≤ 50 °C (120 °F), em geral",
+     "item": "Art. 3.2, 2.8"
+    },
+    {
+     "parametro": "Nitrogênio líquido — temperatura de ebulição e diâmetro máximo",
+     "valor": "−196 °C (−320 °F); tubos até DN 1 200 (NPS 48)",
+     "item": "Art. 3.2, 3.6.2"
+    },
+    {
+     "parametro": "CO2 (gelo seco) — sublimação e diâmetro máximo",
+     "valor": "−78 °C (−109 °F); tubos até DN 100 (NPS 4)",
+     "item": "Art. 3.2, 3.7.1; 3.7.3"
+    },
+    {
+     "parametro": "Comprimento da camisa de congelamento",
+     "valor": "≤ 3 diâmetros do tubo; nunca duas camisas encostadas (tampão duplo prende líquido e rompe o tubo)",
+     "item": "Art. 3.2, 3.6.4; 3.7.4"
+    },
+    {
+     "parametro": "Pressão de projeto da camisa de N2",
+     "valor": "atmosférica (gás ventilado pelo topo para local seguro)",
+     "item": "Art. 3.2, 3.6.5"
+    },
+    {
+     "parametro": "Ensaio de ponto de congelamento — pressão do carretel de amostra",
+     "valor": "1 1/2 × pressão de operação",
+     "item": "Art. 3.2, 6.2"
+    }
+   ]
+  },
+  {
+   "titulo": "3.3 — Roscas danificadas em furos roscados (estojos)",
+   "item": "Art. 3.3",
+   "texto": "Reparo de rosca em furo cego de estojo por: (a) furar e roscar em diâmetro maior e usar estojo maior; (b) furar maior e instalar inserto helicoidal; (c) encher o furo com solda, refurar e reroscar. Não cobre repassar o macho do mesmo tamanho (que pode bastar se só houver produto/corrosão na rosca) nem trocar o componente. Aumentar o furo só após análise: comprimento de engajamento (VIII-1 UG-43(g), VIII-2 AD-740, VIII-3 KD-615(b) ou B1.1 Ap. B), tensões do flange com o pré-aperto maior e a resistência do metal remanescente (Ap. II traz exemplo). Alternativa: estojo escalonado (ponta maior no furo, ponta original na porca). Trincas na boca do furo são reparadas antes. Profundidade do furo limitada pelo código (UG-43(d)). Para não estragar a rosca, a ponta do estojo é rebaixada para não chegar aos fios incompletos do fundo (Ap. I). Lubrificar conforme PCC-1.",
+   "valores": [
+    {
+     "parametro": "Insertos helicoidais disponíveis até",
+     "valor": "1 1/2 in UNC (ASME B18.29.1)",
+     "item": "Art. 3.3, 2.6"
+    },
+    {
+     "parametro": "Estojo escalonado (exemplo) — rosca original × rosca ampliada",
+     "valor": "3 in-8 UNC classe 2 na porca; 3 1/4 in-8 UNC classe 3 no furo",
+     "item": "Art. 3.3, Fig. 1",
+     "nota": "Exemplo lido da figura."
+    },
+    {
+     "parametro": "Estojo escalonado — transição entre diâmetros",
+     "valor": "conicidade 3:1 com raio de 1,5 mm (1/16 in)",
+     "item": "Art. 3.3, Fig. 1 Nota (1)",
+     "nota": "Lido da figura."
+    },
+    {
+     "parametro": "Ap. I — base das tabelas de engajamento",
+     "valor": "estojo com admissível 173 MPa (25 000 psi) e peça roscada 138 MPa (20 000 psi) — outros materiais exigem ajuste",
+     "item": "Art. 3.3, Ap. I, Notas (a)"
+    },
+    {
+     "parametro": "Ap. I — M16-2: broca / profundidade da broca E / rosca plena F / fios incompletos G / engajamento H",
+     "valor": "14 / 39 / 25 / 14 / 22 mm",
+     "item": "Art. 3.3, Ap. I, Fig. I-3"
+    },
+    {
+     "parametro": "Ap. I — M20-2,5: broca / E / F / G / H",
+     "valor": "17 / 45 / 29 / 16 / 26 mm",
+     "item": "Art. 3.3, Ap. I, Fig. I-3"
+    },
+    {
+     "parametro": "Ap. I — M24-3: broca / E / F / G / H",
+     "valor": "21 / 55 / 36 / 19 / 29 mm",
+     "item": "Art. 3.3, Ap. I, Fig. I-3"
+    },
+    {
+     "parametro": "Ap. I — M30-3: broca / E / F / G / H",
+     "valor": "28 / 61 / 42 / 19 / 35 mm",
+     "item": "Art. 3.3, Ap. I, Fig. I-3"
+    },
+    {
+     "parametro": "Ap. I — M36-3: broca / E / F / G / H",
+     "valor": "33 / 66 / 47 / 19 / 41 mm",
+     "item": "Art. 3.3, Ap. I, Fig. I-3"
+    },
+    {
+     "parametro": "Ap. I — M48-3: broca / E / F / G / H",
+     "valor": "45 / 78 / 59 / 19 / 53 mm",
+     "item": "Art. 3.3, Ap. I, Fig. I-3"
+    },
+    {
+     "parametro": "Ap. I — 1 in-8 UNC: broca / E / F / G / H",
+     "valor": "22 / 56 / 37 / 19 / 30 mm (7/8 / 2 3/16 / 1 7/16 / 3/4 / 1 3/16 in)",
+     "item": "Art. 3.3, Ap. I, Fig. I-1 e I-2"
+    },
+    {
+     "parametro": "Ap. I — chanfro na boca do furo",
+     "valor": "1,5 mm × 45° (1/16 in × 45°)",
+     "item": "Art. 3.3, Ap. I, Fig. I-2/I-3"
+    },
+    {
+     "parametro": "Ap. I — comprimento total do estojo",
+     "valor": "flange oposto + porca + junta + E + espaçador + 6 mm (1/4 in)",
+     "item": "Art. 3.3, Ap. I, Notas (b)",
+     "cota": "esquemas/flange-comprimento-estojo.svg#L-estojo"
+    }
+   ],
+   "figuras": [
+    "esquemas/flange-comprimento-estojo.svg"
+   ]
+  },
+  {
+   "titulo": "3.4 — Escavação de defeito e reparo por solda",
+   "item": "Art. 3.4",
+   "texto": "Defeitos superficiais ou internos além do aceito pelo código são removidos por esmerilhamento, usinagem, brunimento, lixa de abas ou goivagem; a cavidade fica como está (se a espessura remanescente, com corrosão futura, atende o código ou a avaliação de área fina local da API 579) com concordância suave, ou é preenchida com solda qualificada. Não forçar o rebolo (martensita não revenida, trincas rasas); rebolos usados em aço C não vão para inox austenítico; ao remover corrosão sob tensão (amina, cáustico) controlar o calor e limpar antes de soldar. Furar as pontas da trinca antes de escavar. Confirmar remoção por VT + PT/MT/ET e medir a espessura. Dano generalizado → trocar a peça. Exames finais e, se o reparo atravessou a parede, teste de estanqueidade e/ou volumétrico.",
+   "valores": [
+    {
+     "parametro": "Concordância da cavidade não preenchida",
+     "valor": "inclinação 3:1 (dispensada quando a cavidade é preenchida com solda)",
+     "item": "Art. 3.4, 3.1; Fig. 1 e 2",
+     "nota": "Relação 1:3 lida das figuras."
+    },
+    {
+     "parametro": "Remoção mecânica após goivagem térmica (arco-ar ou plasma)",
+     "valor": "≥ 1,5 mm (1/16 in) adicionais",
+     "item": "Art. 3.4, 3.3"
+    },
+    {
+     "parametro": "Lapidação — profundidade máxima de defeito removível",
+     "valor": "< 0,05 mm (0,002 in) (regra prática)",
+     "item": "Art. 3.4, Ap. I, I-4"
+    },
+    {
+     "parametro": "Amostra tipo 'barco' (boat sample) — faixa de tamanhos",
+     "valor": "de 1/8 × 2 3/8 × 3/8 in a 1 × 4 3/4 × 1 1/2 in (profundidade × comprimento × largura)",
+     "item": "Art. 3.4, Ap. I, I-7 (e)"
+    },
+    {
+     "parametro": "Teste de estanqueidade dispensado",
+     "valor": "quando a escavação não atravessa a parede",
+     "item": "Art. 3.4, 6.3"
+    }
+   ],
+   "figuras": [
+    "esquemas/solda-raiz-purga-reparo.svg"
+   ]
+  },
+  {
+   "titulo": "3.5 — Reparo e conversão de flanges",
+   "item": "Art. 3.5",
+   "texto": "Refaceamento da face de vedação (no local com torno portátil ou na oficina) para corrigir riscos, corrosão ou trocar o acabamento por outro tipo de junta. O dano pode voltar se a causa não for tratada. Se a espessura do flange ficar abaixo da exigida, recompor com solda antes de usinar ou acrescentar flange bipartido atrás; usinar enchimento não aliviado pode distorcer com o tempo. Planicidade pela PCC-1 Ap. D (API 660/TEMA admitem desvios maiores que os indicados para juntas metálicas planas); imperfeições pela TEMA Fig. F-4. Conversão de RTJ para face com ressalto enchendo o canal com solda (pode ser inox em flange Cr-Mo, avaliando dilatação) — apagar a marcação 'R' e número do anel. Exame da face pela norma do flange novo, MT/PT dos passes, conferência de espessura; teste de estanqueidade ou na partida (PCC-1 seção 13).",
+   "valores": [
+    {
+     "parametro": "Altura mínima do ressalto após refaceamento",
+     "valor": "0,8 mm (0,031 in)",
+     "item": "Art. 3.5, 3.1",
+     "cota": "esquemas/flange-asme-b16-5-faces.svg#ressalto"
+    },
+    {
+     "parametro": "Acabamento — lingueta/ranhura e macho/fêmea pequenos (B16.5)",
+     "valor": "Ra ≤ 3,2 µm (125 µin)",
+     "item": "Art. 3.5, 3.3.2 (a)",
+     "cota": "esquemas/flange-asme-b16-5-faces.svg#acabamento"
+    },
+    {
+     "parametro": "Acabamento — junta de anel (RTJ)",
+     "valor": "Ra ≤ 1,6 µm (63 µin)",
+     "item": "Art. 3.5, 3.3.2 (b)",
+     "cota": "esquemas/flange-asme-b16-5-faces.svg#acabamento"
+    },
+    {
+     "parametro": "Acabamento — demais faces (ranhurado concêntrico ou espiral)",
+     "valor": "Ra 3,2 µm a 6,4 µm (125 µin a 250 µin)",
+     "item": "Art. 3.5, 3.3.2 (c)",
+     "cota": "esquemas/flange-asme-b16-5-faces.svg#acabamento"
+    },
+    {
+     "parametro": "Ferramenta de corte do ranhurado",
+     "valor": "raio ≈ 1,5 mm (0,06 in) ou maior; 1,8 a 2,2 ranhuras/mm (45 a 55 ranhuras/in)",
+     "item": "Art. 3.5, 3.3.2 (c)",
+     "cota": "esquemas/flange-asme-b16-5-faces.svg#acabamento"
+    }
+   ],
+   "figuras": [
+    "esquemas/flange-asme-b16-5-faces.svg"
+   ]
+  },
+  {
+   "titulo": "3.6 — Braçadeira mecânica de reparo",
+   "item": "Art. 3.6",
+   "texto": "Meias-cascas aparafusadas com junta de vedação (de catálogo ou sob medida) que envolvem o ponto com vazamento ou danificado — tubo, flange, válvula, dreno; o anel pode ser vazio ou receber selante injetado, epóxi ou fibra. Não estrutural (contém vazamento) ou estrutural (segura o componente). Não usar sobre trinca, salvo causa eliminada, crescimento aceito em avaliação de integridade, ou trinca circunferencial com braçadeira estrutural para separação total (pode-se usar 'strong-back' separado). Análise de risco antes de instalar. Projeto: material compatível (o elemento de vedação pode limitar a temperatura), vida do selante, novos modos de falha (parafusos encapsulados, condensação, dilatação restringida), condições de projeto e transientes (empuxo, vento, sismo, golpe), peso com fluido retido. Se a braçadeira deve segurar esforço axial, travamento mecânico — não confiar no atrito em fluido inflamável/tóxico ou em fluência sem análise de risco. Respiros (inclusive debaixo d'água), comprimento até metal sadio, risco de colapso pela pressão do selante. Pode-se envolver antes com fibra/compósito para estancar. Soldada ao tubo → aplicar as regras da caixa soldada (Art. 2.4). Torque final conferido se o projeto pedir; teste escolhido pelo risco.",
+   "valores": [
+    {
+     "parametro": "Opções de teste após instalação",
+     "valor": "estanqueidade em serviço; hidrostático (cuidado com água que vaporiza em linha quente); pneumático; teste sensível (bolha ou hélio)",
+     "item": "Art. 3.6, 6.2"
+    },
+    {
+     "parametro": "Comprimento da braçadeira",
+     "valor": "até região sadia, com espessura capaz de suportar pressão, cargas e o aperto da braçadeira",
+     "item": "Art. 3.6, 3.11",
+     "cota": "esquemas/duto-reparo-bracadeira-calcamento.svg#bracadeira-folga"
+    }
+   ],
+   "figuras": [
+    "esquemas/duto-reparo-bracadeira-calcamento.svg"
+   ]
+  },
+  {
+   "titulo": "3.7 — Desempeno ou dobramento de alinhamento de tubos",
+   "item": "Art. 3.7",
+   "texto": "Endireitar tubo empenado ou dobrá-lo de propósito para alinhar/montar, a quente, a frio ou por aquecimento e resfriamento localizado. Investigar a causa; planejar com análise de tensões para não sobrecarregar bocais, equipamentos, suportes e juntas mecânicas. Cuidado com perda de resistência à corrosão (sensitização de inox solubilizado, tensões residuais em serviço cáustico) e com aços temperados aquecidos acima do último tratamento; revestimentos internos/externos podem se danificar. Limpar resíduos de processo antes de aquecer. Usar calços entre corrente e tubo e distribuir a força. Dobramento a quente = acima da temperatura crítica inferior; a frio pode ter aquecimento localizado em losango no lado a encurtar, com procedimento e controle de temperatura (mantas, não maçarico de corte). Depois: UT de espessura no extradorso, visual (rugas, mossas — PFI ES-24), ovalização, dureza, MT/PT das soldas, teste se exigido ou estanqueidade na partida.",
+   "valores": [
+    {
+     "parametro": "Avaliação de engenharia obrigatória antes de desempenar",
+     "valor": "tubo revestido internamente ou D/t > 100 (risco de flambagem)",
+     "item": "Art. 3.7, 2.2"
+    },
+    {
+     "parametro": "Temperatura crítica inferior aproximada — aço carbono",
+     "valor": "705 °C (1 300 °F)",
+     "item": "Art. 3.7, 4.3.1"
+    },
+    {
+     "parametro": "Aços que não devem ser dobrados a quente",
+     "valor": "ferríticos de resistência à fluência melhorada (P-No. 5B Grupo 2)",
+     "item": "Art. 3.7, 4.3.1"
+    },
+    {
+     "parametro": "Onde medir espessura após o desempeno",
+     "valor": "lado externo da curva (tracionado), nos pontos de maior dobramento",
+     "item": "Art. 3.7, 5.1.1"
+    }
+   ],
+   "figuras": [
+    "esquemas/tubo-caldeira-trocador.svg"
+   ]
+  },
+  {
+   "titulo": "3.8 — Chumbadores danificados em concreto (pós-instalados)",
+   "item": "Art. 3.8",
+   "texto": "Reparo de chumbadores de bases de coluna, saias e selas. Falham por corrosão ou falta de pré-carga (ruptura do aço, arrancamento, cone de concreto, fendilhamento). Ênfase em chumbadores mecânicos pós-instalados M6 ou maiores (tabelas até M24; adesivos no Ap. I). Embutimento suficiente para desenvolver a resistência; cortar armadura só com análise. Pré-carga acima da carga de serviço (reaperto periódico pela relaxação do concreto); chumbador não deve resistir a cisalhamento (usar atrito ou chaveta). Reparos: soldar prolongamento roscado em chumbador A36/A307 quebrado rente (nunca em material temperado e revenido; AWS D1.4), luva de emenda com prolongamento (A36, A307, A193-B7), troca por furação com coroa diamantada, ou abandonar e instalar novos. Instalação de chumbador de cunha e de camisa: furo perpendicular, limpo a ar comprimido, mais fundo que o embutimento. Tolerâncias de relocação pelos croquis (arco de raio d/2 ou d; círculo 2d). Prolongamento soldado: MT (Seção V).",
+   "valores": [
+    {
+     "parametro": "Distância mínima do furo à borda da chapa — M12 (1/2 in)",
+     "valor": "22 mm (7/8 in) em borda cisalhada; 19 mm (3/4 in) em borda laminada ou cortada a gás",
+     "item": "Art. 3.8, Tabela 1",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#borda-placa",
+     "nota": "Tabela ilustrativa — validar com o código de projeto ou o fabricante."
+    },
+    {
+     "parametro": "Distância mínima do furo à borda da chapa — M16 (5/8 in)",
+     "valor": "29 mm (1 1/8 in) cisalhada; 22 mm (7/8 in) laminada/gás",
+     "item": "Art. 3.8, Tabela 1",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#borda-placa"
+    },
+    {
+     "parametro": "Distância mínima do furo à borda da chapa — M20 (3/4 in)",
+     "valor": "32 mm (1 1/4 in) cisalhada; 25 mm (1 in) laminada/gás",
+     "item": "Art. 3.8, Tabela 1",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#borda-placa"
+    },
+    {
+     "parametro": "Distância mínima do furo à borda da chapa — M24 (1 in)",
+     "valor": "44 mm (1 3/4 in) cisalhada; 31 mm (1 1/4 in) laminada/gás",
+     "item": "Art. 3.8, Tabela 1",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#borda-placa"
+    },
+    {
+     "parametro": "Chumbador de expansão M12 — embutimento Le (4,5d / 8d)",
+     "valor": "56 mm (2 1/4 in) / 100 mm (4 in)",
+     "item": "Art. 3.8, Tabela 2",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#L",
+     "nota": "Ordem das colunas conferida na imagem da página (Le 4,5d · Le 8d · S 4,5d · S 8d · ED 4,5d · ED 8d). Tabela ilustrativa: a norma pede validar com o código de projeto ou o fabricante e não extrapolar acima de M24."
+    },
+    {
+     "parametro": "Chumbador de expansão M12 — espaçamento S (4,5d / 8d)",
+     "valor": "125 mm (5 in) / 152,4 mm (6 in)",
+     "item": "Art. 3.8, Tabela 2",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#espacamento"
+    },
+    {
+     "parametro": "Chumbador de expansão M12 — distância à borda do concreto ED (4,5d / 8d)",
+     "valor": "64 mm (2 1/2 in) / 175 mm (7 in)",
+     "item": "Art. 3.8, Tabela 2",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#borda-chumbador"
+    },
+    {
+     "parametro": "Chumbador de expansão M16 — Le / S / ED (4,5d; 8d)",
+     "valor": "Le 69 / 125 mm; S 156 / 188 mm; ED 78 / 213 mm",
+     "item": "Art. 3.8, Tabela 2",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#L"
+    },
+    {
+     "parametro": "Chumbador de expansão M20 — Le / S / ED (4,5d; 8d)",
+     "valor": "Le 81 / 150 mm; S 188 / 225 mm; ED 94 / 250 mm",
+     "item": "Art. 3.8, Tabela 2",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#L"
+    },
+    {
+     "parametro": "Chumbador de expansão M24 — Le / S / ED (4,5d; 8d)",
+     "valor": "Le 113 / 200 mm; S 250 / 300 mm; ED 125 / 325 mm (não extrapolar acima de M24)",
+     "item": "Art. 3.8, Tabela 2",
+     "cota": "esquemas/chumbador-base-concreto-petrobras.svg#L"
+    },
+    {
+     "parametro": "Espaçamento entre chumbadores de diâmetros diferentes",
+     "valor": "média dos espaçamentos mínimos de cada diâmetro",
+     "item": "Art. 3.8, Tabela 2 Nota (1)"
+    },
+    {
+     "parametro": "Furo da chapa de base — furar × cortar a maçarico",
+     "valor": "furar até 38 mm (1,5 in); acima, corte térmico aceito",
+     "item": "Art. 3.8, 4.3"
+    },
+    {
+     "parametro": "Fundo do furo do chumbador de cunha/camisa",
+     "valor": "não mais perto que 2 diâmetros da face inferior do concreto",
+     "item": "Art. 3.8, 4.3.1 (b); 4.3.2 (b)"
+    },
+    {
+     "parametro": "Aperto do chumbador de camisa",
+     "valor": "3 a 5 voltas além do aperto manual",
+     "item": "Art. 3.8, 4.3.2 (e)"
+    },
+    {
+     "parametro": "Relocação sem arco (embutimento 4,5d)",
+     "valor": "espaçamento dentro de ±3 mm (1/8 in) para M6 e M10; ±6 mm (1/4 in) para M12 e maiores",
+     "item": "Art. 3.8, 4.5.1.2"
+    },
+    {
+     "parametro": "Relocação (embutimento 8d) — inclinação do chumbador",
+     "valor": "≤ 4°: mesmo diâmetro; > 4° e < 10°: diâmetro seguinte (ex. M16 no lugar de M12)",
+     "item": "Art. 3.8, 4.6.1.3; 4.6.1.4"
+    },
+    {
+     "parametro": "Relocação (8d) — raio permitido dentro da chapa / mais de dois chumbadores",
+     "valor": "círculo de raio 2d; espaçamento ±2 diâmetros do projeto",
+     "item": "Art. 3.8, 4.6.1; 4.6.2"
+    },
+    {
+     "parametro": "Relocação de fila inteira fora da chapa de projeto",
+     "valor": "no máx. 75 mm (3 in); chapa nova 6 mm (1/4 in) mais espessa que a existente",
+     "item": "Art. 3.8, 4.6.3.1; 4.6.3.3"
+    },
+    {
+     "parametro": "Cisalhamento no chumbador com graute — braço considerado",
+     "valor": "chumbador trabalha como balanço vertical a partir de 25 mm (1 in) acima do concreto",
+     "item": "Art. 3.8, 3.2.3"
+    }
+   ],
+   "figuras": [
+    "esquemas/chumbador-base-concreto-petrobras.svg"
+   ]
+  },
+  {
+   "titulo": "3.9 e 3.10 — Válvulas com castelo de selo de pressão; aperto a quente",
+   "item": "Art. 3.9; 3.10",
+   "texto": "Artigos reservados nesta edição (em preparação); sem requisitos."
+  },
+  {
+   "titulo": "3.11 — Troca de parafusos a quente e retirada de metade dos parafusos",
+   "item": "Art. 3.11",
+   "texto": "Troca a quente (hot bolting): retirar e recolocar um parafuso por vez, em sequência cruzada, com pressão reduzida, apertando cada um antes de soltar o próximo — para limpar/lubrificar, trocar parafusos corroídos ou mudar o material. Meia-retirada (half bolting): tirar parafuso sim, parafuso não durante a despressurização, perto da pressão atmosférica. Ambos aumentam o risco de vazamento ou expulsão da junta; exigem análise de engenharia e de risco (fluido, pressão/temperatura, momento fletor na junta, estado de flange, parafusos, porcas e junta), confirmação da operação de que não haverá repressurização, EPI, rotas de fuga, válvulas de bloqueio, chuveiros. Conferir o aperto de todos antes de soltar o primeiro (sem marreta); sequência da PCC-1 marcada no flange; limpar e lubrificar; medir a abertura entre flanges com paquímetro após cada volta. Parafuso preso: corte a frio ou rachador de porca; corte térmico só se a análise permitir. Estojo em furo roscado: não recomendado, salvo se a ponta foi rebaixada.",
+   "valores": [
+    {
+     "parametro": "Número mínimo de parafusos do flange",
+     "valor": "8 (salvo se a análise aceitar vazamento/expulsão da junta)",
+     "item": "Art. 3.11, 3.2"
+    },
+    {
+     "parametro": "Flange B16.5 Classe 150 com 8 parafusos",
+     "valor": "subparafusado — só suporta momentos fletores externos modestos",
+     "item": "Art. 3.11, 3.2.1"
+    },
+    {
+     "parametro": "Pressão máxima na troca a quente",
+     "valor": "operação ≤ 50 % da pressão máxima admitida (rating P-T do flange etc.)",
+     "item": "Art. 3.11, 3.4"
+    },
+    {
+     "parametro": "Pressão máxima na meia-retirada",
+     "valor": "≤ 25 % da pressão máxima admissível ou 50 psig (≈ 345 kPa), o menor; purga com vapor de baixa pressão, ar ou nitrogênio",
+     "item": "Art. 3.11, 3.5",
+     "nota": "Conversão kPa nossa."
+    }
+   ],
+   "figuras": [
+    "esquemas/flange-comprimento-estojo.svg"
+   ]
+  },
+  {
+   "titulo": "3.12 — Inspeção e reparo de trocadores casco e tubos",
+   "item": "Art. 3.12",
+   "texto": "Avaliação e reparo de feixe tubular, espelho, juntas tubo-espelho, casco e carretel (não vale para VIII-3). Decidir com base no dano, na criticidade e em análise de falha (API 579). Tubos: tamponar (tampão cônico de atrito ou mecânico), retirar, encamisar internamente (luva) ou proteger a entrada com ferrule, ou trocar o feixe; manter mapa de tubos tamponados e curva de falhas — quando a curva dispara, trocar o feixe; acompanhar a perda de carga. Chicanas/placas suporte: sobrespessura dobrada, espaçamento contra vibração (TEMA RCB 5 e 6), estacas entre tubos. Espelho: trinca, corrosão nas duas faces (refazer por depósito e usinar), descolamento do clad, eficiência de ligamento (VIII-1). Juntas tubo-espelho: reexpandir (VIII-1 Ap. HH), solda de selagem ou de resistência (VIII-1 Ap. A). Limpeza por hidrojato ou química (nada de cáustico em tubo inox 300). Exames: IRIS, ET, RFET/MFL, PSET, RT de perfil; PT/VT dos reparos; teste conforme Art. 5.1.",
+   "valores": [
+    {
+     "parametro": "Trocador crítico — perda de parede que leva a trocar todo o feixe",
+     "valor": "≥ 40 % da espessura nominal inicial",
+     "item": "Art. 3.12, 3.2 (2)(a)"
+    },
+    {
+     "parametro": "Trocador crítico — perda que leva a trocar feixe ou tubos isolados",
+     "valor": "20 % a 40 % da espessura nominal",
+     "item": "Art. 3.12, 3.2 (2)(b)"
+    },
+    {
+     "parametro": "Sobrespessura de corrosão das placas suporte/chicanas",
+     "valor": "2 × a do lado casco; se zero, adotar 3 mm (1/8 in)",
+     "item": "Art. 3.12, 3.3 (f)(1)"
+    },
+    {
+     "parametro": "Respiro/dreno de espelho (trinca do lado casco em vertical)",
+     "valor": "bocal de 19 mm (3/4 in) na borda; furo de 16 mm (5/8 in) paralelo aos tubos até o meio do espelho",
+     "item": "Art. 3.12, 3.4 (1)"
+    },
+    {
+     "parametro": "Hidrojato de limpeza",
+     "valor": "normalmente 70 MPa (10 000 psi); ultra-alta pressão até 275 MPa (40 000 psi)",
+     "item": "Art. 3.12, 4.1 (1)"
+    },
+    {
+     "parametro": "Tampão cônico de atrito — limites de uso",
+     "valor": "lado casco ≤ 1,5 MPa (200 psi) e ≤ 205 °C (400 °F); junta só expandida (não soldada); tubo perfurado",
+     "item": "Art. 3.12, 4.2 (b)"
+    },
+    {
+     "parametro": "Tampão mecânico — serviço já usado",
+     "valor": "até 50 MPa (7 000 psi) e 595 °C (1 100 °F)",
+     "item": "Art. 3.12, 4.2 (c)"
+    },
+    {
+     "parametro": "Perfuração do tubo tamponado",
+     "valor": "vertical: nas duas pontas; horizontal: em cima e embaixo (ventila e drena, evita expulsão do tampão)",
+     "item": "Art. 3.12, 4.2 (a)"
+    },
+    {
+     "parametro": "Tubos a inspecionar — feixe com < 500 tubos",
+     "valor": "o maior entre 50 tubos e 25 %",
+     "item": "Art. 3.12, Ap. I, I-1.1 (a)"
+    },
+    {
+     "parametro": "Tubos a inspecionar — 500 a 750 / 750 a 1 000 / > 1 000 tubos",
+     "valor": "20 % / 15 % / 10 %",
+     "item": "Art. 3.12, Ap. I, I-1.1 (b) a (d)"
+    },
+    {
+     "parametro": "Regiões mínimas do feixe a inspecionar",
+     "valor": "3 primeiras fileiras junto ao bocal de entrada, 2 últimas junto à saída, um tubo sim outro não na periferia (de cada passe), amostra do interior",
+     "item": "Art. 3.12, Ap. I, I-1.2"
+    },
+    {
+     "parametro": "Ampliação da amostra",
+     "valor": "falha em 10 % dos tubos examinados → mais 10 %",
+     "item": "Art. 3.12, Ap. I, I-1.2 (f)"
+    },
+    {
+     "parametro": "Análise de valores extremos (EVA)",
+     "valor": "amostra de 20 a 30 tubos, limite inferior de confiança 99/95/90/80 %",
+     "item": "Art. 3.12, Ap. I, I-1.4 (e)"
+    },
+    {
+     "parametro": "IRIS — 'altamente eficaz' / 'usualmente eficaz' (perda de parede)",
+     "valor": "80 % a 100 % dos tubos / 60 % a 80 %",
+     "item": "Art. 3.12, Ap. I, Tabela I-1"
+    }
+   ],
+   "figuras": [
+    "esquemas/trocador-casco-tubos.svg"
+   ]
+  },
+  {
+   "titulo": "4.1 — Reparo com compósito (alto risco): escopo, temperatura e espessura",
+   "item": "Art. 4.1, 1 a 3.4.7",
+   "texto": "Reparo de tubos, dutos, tanques e vasos (B31.1/.3/.4/.8, ISO 15649/13623, API 620/650, AWWA D100/D103, PD 5500, BPVC) com 'sistema de reparo' qualificado: substrato + preparo de superfície + laminado (fibra contínua de vidro, aramida ou carbono em resina termofixa) + enchimento + adesivo + método de aplicação + cura. Mudar qualquer elemento = sistema novo, a requalificar. Defeitos: corrosão externa, mossas, sulcos, desgaste em suportes, trincas (preparadas pelo Art. 3.4), corrosão/erosão interna com ou sem vazamento, vazamentos e defeitos de fabricação. Avaliação de risco obrigatória; o reparo tende a mudar a falha de ruptura para vazamento. Dois casos de projeto: tipo A (sem vazamento, só reforço — com ou sem contribuição do tubo, admitindo ou não escoamento, ou por dados de desempenho de longo prazo) e tipo B (vazamento ou parede que chega a < 1 mm no fim da vida), adotando a maior espessura. Considerar conexões (multiplicador de tensão: tê = 2), pressão externa/solo, ciclos, fogo, condutividade, compatibilidade química (pH < 3,5, pH > 11, solventes > 25 %), descolamento catódico (ASTM G8).",
+   "valores": [
+    {
+     "parametro": "Temperatura mínima admitida sem qualificação específica",
+     "valor": "−50 °C (−58 °F)",
+     "item": "Art. 4.1, 1.2 (d)"
+    },
+    {
+     "parametro": "Temperatura máxima Tm — substrato com vazamento",
+     "valor": "Tg − 30 °C (54 °F) ou HDT − 25 °C (45 °F)",
+     "item": "Art. 4.1, Tabela 2"
+    },
+    {
+     "parametro": "Temperatura máxima Tm — substrato sem vazamento",
+     "valor": "Tg − 20 °C (36 °F) ou HDT − 15 °C (27 °F)",
+     "item": "Art. 4.1, Tabela 2"
+    },
+    {
+     "parametro": "Aplicação da Tabela 2 e do fator de temperatura fT",
+     "valor": "temperatura de projeto acima de 40 °C (104 °F); fT = 6×10⁻⁵ (Tm − Td)² + 0,001 (Tm − Td) + 0,7014 (°C), máx. 1",
+     "item": "Art. 4.1, 3.4.2; Eq. (1)"
+    },
+    {
+     "parametro": "Dureza Barcol/Shore de campo (cura)",
+     "valor": "≥ 90 % do mínimo da qualificação",
+     "item": "Art. 4.1, 3.4.2 (b)"
+    },
+    {
+     "parametro": "Ensaio HDT — carga mínima",
+     "valor": "1,8 MPa (264 psi)",
+     "item": "Art. 4.1, Tabela 1 Nota (1)"
+    },
+    {
+     "parametro": "Dado de longo prazo",
+     "valor": "≥ 1 000 h",
+     "item": "Art. 4.1, 3.2.4 (b)"
+    },
+    {
+     "parametro": "Espessura mínima — tipo A com contribuição do tubo, sem escoamento (anelar)",
+     "valor": "tmin = D/(2s) · (Es/Ec) · (P − Ps)",
+     "item": "Art. 4.1, 3.4.3.1 Eq. (3)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#espessura"
+    },
+    {
+     "parametro": "Espessura — tipo A com escoamento do tubo, aplicado sem pressão (Plive = 0)",
+     "valor": "trepair = (1/(εc·Ec)) · (P·D/2 − s·ts)",
+     "item": "Art. 4.1, 3.4.3.2 Eq. (6)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#espessura"
+    },
+    {
+     "parametro": "Deformação admissível de longo prazo — circunferencial εc0",
+     "valor": "0,40 % (eventual) / 0,25 % (contínua)",
+     "item": "Art. 4.1, Tabela 3"
+    },
+    {
+     "parametro": "Deformação admissível de longo prazo — axial εa0 (Ea < 0,5 Ec)",
+     "valor": "0,25 % (eventual) / 0,10 % (contínua); se Ea ≥ 0,5 Ec vale 0,40/0,25 %",
+     "item": "Art. 4.1, Tabela 3"
+    },
+    {
+     "parametro": "Evento 'eventual' (raro)",
+     "valor": "menos de 10 vezes na vida, cada um com menos de 30 min",
+     "item": "Art. 4.1, 3.4.4 (f)"
+    },
+    {
+     "parametro": "Uso das deformações contínuas da Tabela 3",
+     "valor": "só se a deformação de ruptura de curto prazo do laminado for ≥ 1 %",
+     "item": "Art. 4.1, 3.4.4 (g)"
+    },
+    {
+     "parametro": "Considerar dilatação diferencial laminado × substrato",
+     "valor": "variação de temperatura operação × instalação > 40 °C (72 °F)",
+     "item": "Art. 4.1, 3.4.4 (i)"
+    },
+    {
+     "parametro": "Fator de serviço f (dados de desempenho)",
+     "valor": "0,5 com dados de 1 000 h; 0,67 com dados de vida de projeto",
+     "item": "Art. 4.1, Tabela 4"
+    },
+    {
+     "parametro": "Componente considerado com vazamento",
+     "valor": "espessura < 1 mm (0,04 in) em qualquer ponto no fim da vida",
+     "item": "Art. 4.1, 3.4.6 (a); 3.4.1 (a)(2)(b)"
+    },
+    {
+     "parametro": "Tipo B — fator f na equação do furo (sem dados de desempenho)",
+     "valor": "0,333",
+     "item": "Art. 4.1, 3.4.6 (c)"
+    },
+    {
+     "parametro": "Tipo B — defeito não circular tratado como circular",
+     "valor": "razão de aspecto < 5 (d = círculo que contém o defeito)",
+     "item": "Art. 4.1, 3.4.6 (d)"
+    },
+    {
+     "parametro": "Tipo B — limite entre rasgo 'estreito' e 'largo'",
+     "valor": "W = 1,65 √(D·tmin)",
+     "item": "Art. 4.1, 3.4.6 (f) e (g)"
+    },
+    {
+     "parametro": "Impacto exigido em reparo de componente com vazamento",
+     "valor": "5 J (44,3 in-lb) a baixa velocidade (Ap. VI)",
+     "item": "Art. 4.1, 3.4.7 (a)"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-reparo-composito.svg"
+   ]
+  },
+  {
+   "titulo": "4.1 — Compósito (alto risco): comprimento, ciclos, instalação e inspeção",
+   "item": "Art. 4.1, 3.4.8 a 6; Ap. II a VIII",
+   "texto": "O laminado em espessura plena passa do dano por um comprimento de sobreposição e termina em chanfro quando a espessura é governada por carga axial; a sobreposição também transfere a carga axial por cisalhamento. Saída do projeto: número de camadas (n ≥ 2) e comprimento total. Ciclos acima de 7 000 reduzem as deformações admissíveis (fator fc). Instalação conforme declaração de método (risco, condições, projeto, materiais, saúde e segurança, pontos de espera), por instaladores qualificados no sistema; pontos de espera: cura (dureza), espessura, dimensões, inspeção externa. Defeitos aceitos/recusados pela Tabela 6; fora dela, remover tudo (ou reparo local se o fornecedor provar desempenho). Manutenção: visual periódica; em defeito interno, acompanhar o crescimento. Teste de serviço recomendado após cura completa.",
+   "valores": [
+    {
+     "parametro": "Sobreposição além da região danificada (Lover)",
+     "valor": "Lover = 2,5 √(D·t/2)",
+     "item": "Art. 4.1, 3.4.8 (a) Eq. (16)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#sobreposicao"
+    },
+    {
+     "parametro": "Sobreposição — reparo de vazamento (tipo B)",
+     "valor": "o maior entre 2,5 √(D·t/2) e Ea·εa·trepair/τ",
+     "item": "Art. 4.1, 3.4.8 (b) Eq. (17)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#sobreposicao"
+    },
+    {
+     "parametro": "Comprimento axial total do reparo",
+     "valor": "L = 2 Lover + Ldefeito + 2 Lchanfro",
+     "item": "Art. 4.1, 3.4.8 (c) Eq. (18)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#comprimento"
+    },
+    {
+     "parametro": "Chanfro das pontas (quando governa a carga axial)",
+     "valor": "≈ 5:1 no mínimo (recomendado)",
+     "item": "Art. 4.1, 3.4.8 (d)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#chanfro"
+    },
+    {
+     "parametro": "Pressão externa/vácuo — espessura mínima",
+     "valor": "tmin = D · [3(1 − ν²)·Pe/(2Ec)]^(1/3)",
+     "item": "Art. 4.1, 3.4.10.1 Eq. (19)"
+    },
+    {
+     "parametro": "Peso específico do solo na falta de dado",
+     "valor": "0,072 lb/in³ (texto em SI diz 2 000 kN/m³ — inconsistente)",
+     "item": "Art. 4.1, 3.1 (γsoil)",
+     "nota": "Erro da norma: 0,072 lb/in³ ≈ 19,6 kN/m³, não 2 000 kN/m³."
+    },
+    {
+     "parametro": "Ciclos de carga que dispensam análise de fadiga",
+     "valor": "< 7 000 na vida de projeto (ISO 14692); acima de 10⁸ usar N = 10⁸",
+     "item": "Art. 4.1, 3.4.10.2 (c) a (e)"
+    },
+    {
+     "parametro": "Número mínimo de camadas",
+     "valor": "n ≥ 2",
+     "item": "Art. 4.1, 3.4.11 (b) Eq. (23)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#espessura"
+    },
+    {
+     "parametro": "Raios na área do reparo (Tabela 6)",
+     "valor": "todos > 5 mm (0,2 in) ou mudanças bruscas suavizadas com enchimento",
+     "item": "Art. 4.1, Tabela 6",
+     "cota": "esquemas/pcc2-reparo-composito.svg#raio"
+    },
+    {
+     "parametro": "Tabela 6 — inclusões, bolhas e cavidades na camada rica em resina",
+     "valor": "máx. 10 mm (0,4 in) de largura e 2,5 mm (0,1 in) de altura",
+     "item": "Art. 4.1, Tabela 6"
+    },
+    {
+     "parametro": "Tabela 6 — rugas",
+     "valor": "sem degrau de espessura maior que 2,5 mm (0,1 in)",
+     "item": "Art. 4.1, Tabela 6"
+    },
+    {
+     "parametro": "Tabela 6 — delaminação; trincas; fibra seca; bordas cortadas expostas",
+     "valor": "nenhuma delaminação nas pontas do reparo; nenhuma trinca; nenhuma fibra seca ou exposta",
+     "item": "Art. 4.1, Tabela 6"
+    },
+    {
+     "parametro": "Teste de serviço recomendado",
+     "valor": "≥ 1,0 × pressão de operação por ≥ 60 min, registrando pressão e temperatura",
+     "item": "Art. 4.1, 6 (c)"
+    },
+    {
+     "parametro": "Qualificação — cisalhamento por sobreposição (curto prazo), substrato metálico",
+     "valor": "≥ 4 MPa (580 psi); falha com laminado em ≥ 30 % da área colada",
+     "item": "Art. 4.1, Ap. II, II-3"
+    },
+    {
+     "parametro": "Qualificação — cisalhamento após 1 000 h imerso na temperatura de projeto (mín. 40 °C)",
+     "valor": "≥ 30 % do valor de curto prazo; acima de 100 °C também 1 000 h em água a ≥ 90 °C e 1 000 h ao ar em Tm",
+     "item": "Art. 4.1, Ap. II, II-4"
+    },
+    {
+     "parametro": "Ensaio de sobrevivência do carretel (Ap. III)",
+     "valor": "tubo de aço Ø ≥ 150 mm (6 in), comprimento livre ≥ 6 × Ø além do reparo, SMYS ≥ 235 MPa (35 ksi)",
+     "item": "Art. 4.1, Ap. III"
+    },
+    {
+     "parametro": "Ensaio de γ (vazamento, Ap. IV)",
+     "valor": "tubo/chapa Ø ≥ 100 mm, e ≥ 3 mm; ≥ 9 ensaios com 3 furos (típ. 10, 15 e 25 mm)",
+     "item": "Art. 4.1, Ap. IV"
+    },
+    {
+     "parametro": "Ensaio de impacto (Ap. VI)",
+     "valor": "massa de 0,5 kg com indentador hemisférico de 12 mm caindo de 1 m",
+     "item": "Art. 4.1, Ap. VI"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-reparo-composito.svg"
+   ]
+  },
+  {
+   "titulo": "4.2 — Reparo com compósito (baixo risco)",
+   "item": "Art. 4.2",
+   "texto": "Versão simplificada do Art. 4.1 para aplicações de baixo risco (ex. água, combate a incêndio): fluido não perigoso e não IDLH, sistema não crítico para a segurança, pressão e temperatura baixas e furo pequeno. Se houver outras cargas além da pressão interna, usar o Art. 4.1; não necessariamente vale para vácuo. Mesmo conceito de sistema qualificado (inclui orientação das fibras e sobreposição entre camadas). Projeto por número de camadas a partir da resistência por camada por metro medida no ensaio (fator df = 0,2); tipo B usa o número de camadas qualificado no ensaio de vazamento (Ap. III). Conexões usam a espessura calculada; tês o dobro. Instalação, pontos de espera e defeitos (Tabela 3) como no 4.1; teste de serviço na pressão de operação.",
+   "valores": [
+    {
+     "parametro": "Baixo risco — pressão de projeto",
+     "valor": "< 150 psig (1 MPa)",
+     "item": "Art. 4.2, 1.2.2 (d)"
+    },
+    {
+     "parametro": "Baixo risco — temperatura",
+     "valor": "< 50 °C (120 °F) e > −20 °C (0 °F)",
+     "item": "Art. 4.2, 1.2.2 (e) e (f)"
+    },
+    {
+     "parametro": "Baixo risco — furo × pressão",
+     "valor": "P·√d < 0,5 MN/m^1,5 (150 psig·in^0,5); d ≤ 0,25 D",
+     "item": "Art. 4.2, 1.2.2 (g)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#defeito"
+    },
+    {
+     "parametro": "Componente considerado com vazamento",
+     "valor": "espessura < 1 mm (0,04 in) no fim da vida do reparo",
+     "item": "Art. 4.2, 3.4 (b)"
+    },
+    {
+     "parametro": "Tipo A — camadas para tensão circunferencial",
+     "valor": "nH = P·D/(2·df·Swh), df = 0,2",
+     "item": "Art. 4.2, 3.4.1 (a) Eq. (1)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#espessura"
+    },
+    {
+     "parametro": "Tipo A — camadas axiais (parede reduzida ≥ 50 %)",
+     "valor": "nA = P·D/(4·df·Swa); adotar o maior; tê = 2 ×",
+     "item": "Art. 4.2, 3.4.1 (b) a (d)"
+    },
+    {
+     "parametro": "Sobreposição além do dano",
+     "valor": "Lover = 2,5 √(D·t/2), no mínimo 0,05 m (2 in)",
+     "item": "Art. 4.2, 3.4.3 (a) e (b)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#sobreposicao"
+    },
+    {
+     "parametro": "Chanfro das pontas e comprimento total",
+     "valor": "≈ 5:1 (opcional, recomendado); L = 2 Lover + Ldefeito + 2 Lchanfro",
+     "item": "Art. 4.2, 3.4.3 (c)",
+     "cota": "esquemas/pcc2-reparo-composito.svg#comprimento"
+    },
+    {
+     "parametro": "Número mínimo de camadas",
+     "valor": "n ≥ 2",
+     "item": "Art. 4.2, 3.4.5 (a)(1)"
+    },
+    {
+     "parametro": "Laminado — módulo de tração mínimo",
+     "valor": "Ec ≥ 7 GPa (1 000 000 psi)",
+     "item": "Art. 4.2, Ap. II, II-2 (b)"
+    },
+    {
+     "parametro": "Laminado — HDT ou Tg mínimo",
+     "valor": "> 60 °C (140 °F)",
+     "item": "Art. 4.2, Ap. II, II-2 (d)"
+    },
+    {
+     "parametro": "Cisalhamento por sobreposição mínimo",
+     "valor": "4 MPa (580 psi) ou ruptura do substrato",
+     "item": "Art. 4.2, Ap. II"
+    },
+    {
+     "parametro": "Ensaio de vazamento (Ap. III)",
+     "valor": "tubo Ø ≥ 100 mm, e ≥ 3 mm, furo de 25 mm; reparo calculado para 1 MPa (150 psig), ≥ 2 camadas; não pode falhar abaixo de 3 MPa (450 psig)",
+     "item": "Art. 4.2, Ap. III"
+    },
+    {
+     "parametro": "Tabela 3 — inclusões/bolhas e rugas",
+     "valor": "máx. 10 mm × 2,5 mm de altura; sem degrau > 2,5 mm",
+     "item": "Art. 4.2, Tabela 3"
+    },
+    {
+     "parametro": "Tabela 3 — raios na área",
+     "valor": "texto da tabela diz 'todos < 5 mm' (o Art. 4.1 diz > 5 mm)",
+     "item": "Art. 4.2, Tabela 3",
+     "nota": "Provável erro de digitação da norma: o sentido é suavizar cantos vivos (raio > 5 mm, como no 4.1).",
+     "cota": "esquemas/pcc2-reparo-composito.svg#raio"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-reparo-composito.svg"
+   ]
+  },
+  {
+   "titulo": "4.3 — Revestimento interno projetado (CIPP) para tubo enterrado",
+   "item": "Art. 4.3",
+   "texto": "Revestimento interno de polímero termofixo aplicado por aspersão (com ou sem fibra de vidro, carbono ou aramida) em tubulação enterrada de aço, ferro fundido ou concreto — o 'tubo curado no local' (CIPP). Não vale para tubo aéreo. Ganha resistência estrutural, química e à abrasão e reduz infiltração e atrito. Categorias de projeto: A — só barreira contra corrosão, sem carga; B — reforça um tubo parcialmente deteriorado que ainda leva parte das cargas (resiste à pressão externa do lençol); C — o tubo velho é só forma e o CIPP leva todas as cargas. Cinco casos de degradação orientam a categoria (1: dentro da sobrespessura → A; 4: corrosão generalizada, tubo ainda forte → B ou C; 5: falha iminente → C). Considerar limites de temperatura (Tg, HDT), umidade e cura na aplicação. Superfície jateada ao metal quase branco; amostras do revestimento para ensaios; conferir geometria; teste de integridade (queda de pressão ou reposição de volume em tubo isolável; fluxo em não isolável).",
+   "valores": [
+    {
+     "parametro": "Diâmetro para o qual o método é especialmente indicado",
+     "valor": "> 600 mm (24 in) — entrada de pessoas; abaixo de DN 600 só com robô",
+     "item": "Art. 4.3, 1.1; 1.3"
+    },
+    {
+     "parametro": "Preparo de superfície do tubo de aço",
+     "valor": "SSPC-SP 10 / NACE 2 (metal quase branco); concreto pela ASTM D4258",
+     "item": "Art. 4.3, 4.1.3"
+    },
+    {
+     "parametro": "Fator de segurança de projeto NS / NE",
+     "valor": "tipicamente 2",
+     "item": "Art. 4.3, Ap. I"
+    },
+    {
+     "parametro": "Fator de empuxo da água Rw",
+     "valor": "Rw = 1 − 0,33 (Hw/H), mínimo 0,67",
+     "item": "Art. 4.3, Ap. I"
+    },
+    {
+     "parametro": "Fator de flambagem K (solo + tubo)",
+     "valor": "7,0 pode ser usado",
+     "item": "Art. 4.3, Ap. I"
+    },
+    {
+     "parametro": "Coeficiente de Poisson do CIPP",
+     "valor": "0,30 (ou medido)",
+     "item": "Art. 4.3, Ap. I"
+    },
+    {
+     "parametro": "Fator de carga ocasional k",
+     "valor": "1,2 com cargas ocasionais; senão 1; SIF do CIPP = 1",
+     "item": "Art. 4.3, Ap. I"
+    },
+    {
+     "parametro": "Ovalização do tubo hospedeiro q",
+     "valor": "q = 100 × (Ø máx. − Ø mín.)/Ø médio (%)",
+     "item": "Art. 4.3, Ap. I"
+    },
+    {
+     "parametro": "Teste de queda de pressão / reposição de volume",
+     "valor": "taxa aceitável definida sobre no mínimo 1 h",
+     "item": "Art. 4.3, 6.1.3"
+    }
+   ],
+   "figuras": [
+    "esquemas/pcc2-reparo-composito.svg"
+   ]
+  },
+  {
+   "titulo": "5.1 — Teste de pressão e de estanqueidade: escolha do teste e hidrostático",
+   "item": "Art. 5.1, 1 a 6.1",
+   "texto": "Boas práticas para escolher o tipo de teste e a pressão em vasos, trocadores e tubulações já existentes (não trata de vácuo nem de dispositivos de isolamento). Teste de pressão verifica a integridade grosseira após reparo/alteração/reclassificação; teste de estanqueidade verifica vazamentos antes de admitir o fluido; teste de vazamento em serviço usa o próprio fluido na partida. O hidrostático é o padrão; só se passa ao pneumático se o equipamento/suportes não aguentam o peso, se a água contamina ou danifica revestimento — e o pneumático, bem mais perigoso pela energia armazenada, só depois de esgotar alternativas. A Fig. 1 é um fluxograma de decisão (reparo na fronteira? consequência de vazamento? fratura frágil? alívio mecânico? energia ≤ 271 MJ? END no lugar?). Antes: revisar registros de dano, temperatura do metal, suportes, manômetro calibrado no ponto alto (PTC 19.2) corrigido pela coluna, vents nos pontos altos, retirar placas de orifício/válvulas de controle/juntas de expansão, alívio de sobrepressão, testar antes de isolar e pintar. Depois: drenar já, ventilando para não fazer vácuo; restaurar juntas, filtros, travas de mola, vents, PSV e juntas de expansão.",
+   "valores": [
+    {
+     "parametro": "Temperatura do metal no teste de vasos",
+     "valor": "≥ MDMT + 17 °C (30 °F)",
+     "item": "Art. 5.1, 6.1 (b)"
+    },
+    {
+     "parametro": "Aço baixa liga com serviço/tratamento acima de 370 °C (700 °F)",
+     "valor": "possível subida da transição dúctil-frágil — temperatura de teste por avaliação de integridade",
+     "item": "Art. 5.1, 6.1 (b)(2)"
+    },
+    {
+     "parametro": "Temperatura ambiente mínima no teste de tubulação",
+     "valor": "> 2 °C (35 °F); abaixo, considerar anticongelante mantendo o metal acima da transição",
+     "item": "Art. 5.1, 6.1 (c)"
+    },
+    {
+     "parametro": "Manômetro de registro",
+     "valor": "calibrado, no ponto mais alto, corrigido pela coluna estática",
+     "item": "Art. 5.1, 6.1 (e)",
+     "cota": "esquemas/teste-pressao-arranjo.svg#manometro-topo"
+    },
+    {
+     "parametro": "Vents",
+     "valor": "em todos os pontos altos para purgar o ar no enchimento",
+     "item": "Art. 5.1, 6.1 (f)",
+     "cota": "esquemas/teste-pressao-arranjo.svg#vent"
+    },
+    {
+     "parametro": "Ajuste da válvula de alívio — hidrostático",
+     "valor": "não mais que o menor entre Pt + 345 kPa (50 psi) e 110 % de Pt",
+     "item": "Art. 5.1, 6.1 (h)",
+     "cota": "esquemas/teste-pressao-arranjo.svg#psv"
+    },
+    {
+     "parametro": "Pressão hidrostática de vaso/trocador sem o código original",
+     "valor": "o menor entre Pt = 1,3 × P × (Sat/Sdt) (no topo) e a pressão que leva a membrana a 90 % do SMYS (aço C) ou 100 % (austenítico)",
+     "item": "Art. 5.1, 6.1 (n) Eq. (1)"
+    },
+    {
+     "parametro": "Pressão hidrostática de tubulação sem o código original",
+     "valor": "Pt ≥ 1,5 × P × (Sat/Sdt) no ponto mais alto; tensão ≤ 100 % do escoamento",
+     "item": "Art. 5.1, 6.1 (p) Eq. (2)"
+    },
+    {
+     "parametro": "Pressão de projeto desconhecida da tubulação",
+     "valor": "o menor entre a classe P-T dos flanges (B16.5) e a pressão do componente limitante",
+     "item": "Art. 5.1, 6.1 (q)"
+    },
+    {
+     "parametro": "Tubulação testada junto com o vaso",
+     "valor": "se Pt tubulação > Pt vaso, usar a do vaso desde que seja ≥ 77 % da da tubulação; senão isolar",
+     "item": "Art. 5.1, 6.1 (r)",
+     "cota": "esquemas/teste-pressao-patamares.svg#inspecao-77"
+    },
+    {
+     "parametro": "Tubulação que opera à pressão atmosférica",
+     "valor": "pode ser testada só enchendo com o líquido",
+     "item": "Art. 5.1, 6.1 (s)"
+    },
+    {
+     "parametro": "Água para inox austenítico (ou clad/overlay inox)",
+     "valor": "condensado, desmineralizada ou potável com cloretos < 50 ppm",
+     "item": "Art. 5.1, 6.1 (t)(7)"
+    },
+    {
+     "parametro": "Patamar e inspeção no hidrostático",
+     "valor": "manter ≥ 10 min, reduzir 30 % e inspecionar flanges, soldas, roscas e reparos",
+     "item": "Art. 5.1, 6.1 (t)(8)",
+     "cota": "esquemas/teste-pressao-patamares.svg#patamar-100"
+    },
+    {
+     "parametro": "Água retida mais de 10 dias",
+     "valor": "tratar com inibidor de corrosão e biocida",
+     "item": "Art. 5.1, 6.1 (t)(9)(a)"
+    },
+    {
+     "parametro": "Lavagem de inox que não drena totalmente",
+     "valor": "água com cloretos < 5 ppm",
+     "item": "Art. 5.1, 6.1 (t)(9)(c)"
+    }
+   ],
+   "figuras": [
+    "esquemas/teste-pressao-arranjo.svg",
+    "esquemas/teste-pressao-patamares.svg"
+   ]
+  },
+  {
+   "titulo": "5.1 — Teste pneumático, estanqueidade, energia armazenada e distância segura",
+   "item": "Art. 5.1, 6.2 a 6.3; Ap. II a IV",
+   "texto": "Pneumático só quando o hidrostático não é viável. Meio de teste: nitrogênio (não queima) ou ar limpo, seco e isento de óleo (ISO 8573-1 classes 1 a 3); ar só se o sistema estiver livre de hidrocarbonetos. Ferro fundido/nodular: só até a PMTA, com emissão acústica e o procedimento em etapas. Calcular a energia armazenada e o equivalente em TNT; acima do limite, dividir o sistema, impor distância mínima ou barricada. Análise de risco (Ap. IV): dano conhecido, MDMT × temperatura de teste, nível de tensão, END das soldas não testadas, emissão acústica, onda de choque e fragmentos. Área de acesso restrito com ponto de controle de pressão afastado. Pressurizar em etapas com patamares e só inspecionar de perto depois de reduzir a pressão. Teste de estanqueidade: preferir o teste sensível da B31.3; com gás e baixa pressão (bolha — Seção V Art. 10). O Ap. I traz um formulário de registro do teste.",
+   "valores": [
+    {
+     "parametro": "Ponto de orvalho do ar de teste",
+     "valor": "−20 °C a −70 °C (−4 °F a −94 °F)",
+     "item": "Art. 5.1, 6.2 (b)"
+    },
+    {
+     "parametro": "Energia armazenada máxima sem medidas extras",
+     "valor": "271 000 000 J (200 000 000 ft-lb) ≈ 127 lb (≈ 58 kg) de TNT",
+     "item": "Art. 5.1, 6.2 (e); 6.2 (l) Nota",
+     "nota": "Conversão para kg nossa."
+    },
+    {
+     "parametro": "Ajuste da válvula de alívio — pneumático",
+     "valor": "não mais que o MAIOR entre Pt + 70 kPa (10 psi) e 110 % de Pt",
+     "item": "Art. 5.1, 6.2 (h)",
+     "cota": "esquemas/teste-pressao-arranjo.svg#psv",
+     "nota": "No hidrostático a norma diz 'o menor'; no pneumático, 'o maior' — conferir no procedimento."
+    },
+    {
+     "parametro": "Pressão pneumática de vaso sem o código original",
+     "valor": "Pt = 1,1 × P × (Sat/Sdt)",
+     "item": "Art. 5.1, 6.2 (j) Eq. (3)"
+    },
+    {
+     "parametro": "Pressão pneumática de tubulação",
+     "valor": "Pt = 1,1 × P",
+     "item": "Art. 5.1, 6.2 (k) Eq. (4)"
+    },
+    {
+     "parametro": "Etapa 1",
+     "valor": "subir até o menor entre 170 kPa (25 psi) e 25 % de Pt; bloquear 10 min e inspecionar",
+     "item": "Art. 5.1, 6.2.1.1",
+     "cota": "esquemas/teste-pressao-patamares.svg#taxa"
+    },
+    {
+     "parametro": "Etapa 2",
+     "valor": "subir 350 kPa (50 psi) ou até 35 % de Pt (o maior), patamares ≥ 3 min a cada 350 kPa até 50 % de Pt; manter 10 min — perda > 10 % de Pt → baixar a 25 % e procurar vazamento",
+     "item": "Art. 5.1, 6.2.1.2",
+     "cota": "esquemas/teste-pressao-patamares.svg#patamar-50"
+    },
+    {
+     "parametro": "Etapa 3",
+     "valor": "degraus de 10 % de Pt observando 5 min cada; em Pt bloquear ≥ 10 min",
+     "item": "Art. 5.1, 6.2.1.3 (a) e (b)",
+     "cota": "esquemas/teste-pressao-patamares.svg#patamar-100"
+    },
+    {
+     "parametro": "Pressão de inspeção após o teste pneumático",
+     "valor": "vaso: Pt ÷ fator de teste (sem fator: 4/5 de Pt); tubulação: pressão de projeto",
+     "item": "Art. 5.1, 6.2.1.3 (c)",
+     "cota": "esquemas/teste-pressao-patamares.svg#inspecao-77"
+    },
+    {
+     "parametro": "Teste de estanqueidade — pressão máxima",
+     "valor": "≤ 35 % da pressão de projeto",
+     "item": "Art. 5.1, 6.3 (c); 6.3.1 (b)"
+    },
+    {
+     "parametro": "Teste de estanqueidade pneumático — pressão mínima",
+     "valor": "o menor entre 105 kPa (15 psi) e 25 % da pressão de projeto",
+     "item": "Art. 5.1, 6.3.1 (b)"
+    },
+    {
+     "parametro": "Teste de estanqueidade pneumático — subida",
+     "valor": "inspeção preliminar no menor entre 170 kPa (25 psi) e 25 % de Pt; depois degraus de 10 % com 30 s a 1 min cada; reaperto a ≤ 50 % de Pt ou 170 kPa",
+     "item": "Art. 5.1, 6.3.1 (c) a (e)"
+    },
+    {
+     "parametro": "Energia armazenada (ar/N2, k = 1,4)",
+     "valor": "E = 2,5 × Pat × V × [1 − (Pa/Pat)^0,286] (J; Pa = 101 kPa abs.)",
+     "item": "Art. 5.1, Ap. II Eq. (II-2)"
+    },
+    {
+     "parametro": "Equivalente TNT",
+     "valor": "TNT (kg) = E / 4 266 920 (lb = E[ft-lb] / 1 488 617)",
+     "item": "Art. 5.1, Ap. II Eq. (II-3) e (II-5)"
+    },
+    {
+     "parametro": "Distância mínima do pessoal — E ≤ 135 500 000 J",
+     "valor": "30 m (100 ft para E < 100 000 000 ft-lb)",
+     "item": "Art. 5.1, Ap. III (a)",
+     "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+     "parametro": "Distância mínima do pessoal — 135,5 MJ < E ≤ 271 MJ",
+     "valor": "60 m (200 ft)",
+     "item": "Art. 5.1, Ap. III (a)",
+     "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+     "parametro": "Distância por TNT (obrigatória acima de 271 MJ)",
+     "valor": "R = Rscaled × TNT^(1/3), Rscaled ≥ 20 m/kg^(1/3) (50 ft/lb^(1/3)); vale o maior entre essa e a da faixa",
+     "item": "Art. 5.1, Ap. III Eq. (III-1)",
+     "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+     "parametro": "Rscaled alternativo e efeito (Tabela III-1)",
+     "valor": "20 m/kg^(1/3): vidros; 12: ruptura de tímpano / painéis de bloco; 6: dano pulmonar / paredes de tijolo; 2: fatal",
+     "item": "Art. 5.1, Ap. III, Tabela III-1"
+    }
+   ],
+   "figuras": [
+    "esquemas/teste-pressao-arranjo.svg",
+    "esquemas/teste-pressao-patamares.svg"
+   ]
+  },
+  {
+   "titulo": "5.2 — END no lugar do teste de pressão após reparos e alterações",
+   "item": "Art. 5.2",
+   "texto": "Alternativa ao teste de pressão: em serviço cíclico ou em fluência, o END detecta defeitos que o teste deixaria passar; quando o teste é impraticável; ou quando o END dá garantia equivalente a menor custo. Um teste repetido em equipamento já testado na construção pouco acrescenta e pode provocar fratura frágil em material sem tenacidade. Teste desaconselhável: fundação que não aguenta o peso, reação do fluido de teste com resíduos, projeto governado por flexão ou por pressão externa, pintura/revestimento que mascara vazamento ou refratário que se danifica. END volumétrico (RT, UT, TOFD, phased array) e superficial (MT, PT, correntes parasitas, MFL); tipo e extensão a critério do dono conforme o risco e os defeitos prováveis. O Ap. I compara métodos.",
+   "valores": [
+    {
+     "parametro": "Reparo dispensado de teste (NB-23) — solda em face de flange",
+     "valor": "quando menos de 50 % da espessura axial é reposta com solda",
+     "item": "Art. 5.2, 2.4 (e)"
+    },
+    {
+     "parametro": "Reparo dispensado de teste (NB-23) — solda tubo-espelho",
+     "valor": "quando menos de 10 % dos tubos são trocados após um ciclo operacional completo",
+     "item": "Art. 5.2, 2.4 (f)"
+    },
+    {
+     "parametro": "Outros reparos normalmente dispensados (NB-23)",
+     "valor": "solda/brasagem que não atravessa a parede, selagem, clad, revestimento duro, tamponamento ou encamisamento de tubos, conexões de hot tap",
+     "item": "Art. 5.2, 2.4"
+    }
+   ],
+   "figuras": [
+    "esquemas/vaso-teste-pressao-servico.svg"
+   ]
+  }
+ ]
+}

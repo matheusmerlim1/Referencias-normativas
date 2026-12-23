@@ -93,7 +93,17 @@
     "API 510",
     "API 570",
     "API 653",
-    "NR-13"
+    "NR-13",
+    "PCC-2",
+    "ASME PCC-2",
+    "TNT equivalente",
+    "safe distance",
+    "Rscaled",
+    "barricada",
+    "NDE in lieu of pressure test",
+    "END no lugar do teste",
+    "leak box",
+    "freeze plug"
   ],
   "relacionadas": [
     "tubulacao-processo",
@@ -347,6 +357,75 @@
       "norma": "API-510",
       "item": "5.8.5",
       "pagina": 29
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "PCC-2 (equipamento existente) — escolha do tipo de teste quando o código não define",
+      "valor": "Usar o fluxograma da Fig. 1: houve alteração/reparo no limite de pressão? é preciso certificar a integridade estrutural? fratura frágil é uma preocupação? precisa de alívio mecânico de tensões? o equipamento suporta a carga do hidrostático? o líquido contamina o processo ou danifica revestimento? a energia armazenada é ≤ 271 MM-J? o sistema pode ser testado com segurança após todos os riscos? END no lugar do teste é aplicável? foi soldado por código de construção? a consequência de vazamento é aceitável? → hidrostático, pneumático, estanqueidade com END adicional, END pelo código, estanqueidade ou teste em serviço",
+      "norma": "ASME-PCC-2-2011",
+      "item": "3.3; Fig. 1",
+      "pagina": 209,
+      "nota": "Perguntas e saídas lidas do fluxograma (Fig. 1), não de texto corrido; a ordem exata dos ramos sim/não está só no desenho."
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "PCC-2 — quando considerar teste de pressão em equipamento existente",
+      "valor": "Após alteração ou reparo, rerating ou recertificação de integridade; pode ser dispensado no rerating por tensão admissível maior, porque o teste original pode ter sido mais alto que o exigido pelo rerating",
+      "norma": "ASME-PCC-2-2011",
+      "item": "3.4 (a) (b)",
+      "pagina": 208
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "PCC-2 — hidrostático é a regra; exceções",
+      "valor": "Testar hidrostaticamente, salvo se: equipamento/tubulação/suportes/fundação não aguentam o peso do líquido; não dá para secar e resíduo do líquido contaminaria o sistema; há revestimento interno que o meio de teste danificaria",
+      "norma": "ASME-PCC-2-2011",
+      "item": "3.4.1 (a) a (c)",
+      "pagina": 208
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "PCC-2 — pneumático só depois de esgotar alternativas",
+      "valor": "Pneumático é bem mais perigoso que o hidrostático (energia potencial maior): considerar todas as alternativas razoáveis antes de escolhê-lo; se o hidro não for possível (3.4.1), considerar o pneumático; se o pneumático trouxer perigo inaceitável (ex. fratura frágil na temperatura do metal), desenvolver um substituto do teste de pressão",
+      "norma": "ASME-PCC-2-2011",
+      "item": "2 (e); 3.4.2 (a)",
+      "pagina": 208,
+      "nota": "2 (e) está na pág. 207."
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "PCC-2 — para que serve cada teste",
+      "valor": "Teste de pressão = integridade grosseira (não substitui prova de projeto); estanqueidade = quando a integridade estrutural não precisa ser verificada mas a estanqueidade sim, antes da partida; teste em serviço (com o fluido de processo, na partida) = quando a integridade não precisa ser verificada e a consequência de vazamento na partida é aceitável, ou o código permite",
+      "norma": "ASME-PCC-2-2011",
+      "item": "3.1; 3.2 (a) (d) (e)",
+      "pagina": 208,
+      "nota": "Definições de 3.1 e 3.2 (a) na pág. 207."
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "PCC-2 — hidrostático como alívio mecânico de tensões",
+      "valor": "O escoamento local nas concentrações de tensão deixa tensão residual de compressão ao despressurizar, o que ajuda contra fratura frágil; operação posterior (sobretudo quente) reduz ou elimina o benefício; NÃO dispensa o TTAT exigido pelo código ou pelo usuário",
+      "norma": "ASME-PCC-2-2011",
+      "item": "3.2 (c)",
+      "pagina": 208
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "PCC-2 — END no lugar do teste de pressão",
+      "valor": "Pode ser considerado para verificar reparos/alterações em alguns casos, às vezes junto com teste de estanqueidade",
+      "norma": "ASME-PCC-2-2011",
+      "item": "3.4.3",
+      "pagina": 208,
+      "nota": "Detalhado no Art. 5.2 (grupo de reparo e reteste)."
+    },
+    {
+      "grupo": "Escolha do tipo de teste",
+      "parametro": "PCC-2 — registro do teste",
+      "valor": "Preparar o formulário de registro antes do teste e completá-lo na aceitação pelo proprietário (modelo no Apêndice Obrigatório I: local, equipamento, tipo e meio de teste, código, PT exigida e real, limites do teste parcial, manômetros e datas de calibração, duração do patamar, temperaturas ambiente e do metal, check-list pré-teste)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "3.5; Ap. Obrigatório I",
+      "pagina": 208,
+      "nota": "Campos do formulário na pág. 217."
     },
     {
       "grupo": "Pressão de teste — tubulações e dutos",
@@ -654,6 +733,57 @@
       "pagina": 62
     },
     {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "PCC-2 (tubulação existente) — hidrostático: pressão de teste",
+      "valor": "Especificada pelo proprietário, conforme o código de construção original; sem o código original: Pt ≥ 1,5 × P × Sat/Sdt (eq. 2), P = pressão interna de projeto, Pt medida no ponto mais alto na posição normal de operação; usar a menor razão Sat/Sdt dos materiais; tensão devida a Pt limitada a 100 % do escoamento SY",
+      "min": 1.5,
+      "unidade": "× P × Sat/Sdt",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (o) (p), eq. (2)",
+      "pagina": 211
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "PCC-2 — tubulação com pressão de projeto desconhecida",
+      "valor": "P da eq. (2) = o menor entre a pressão de trabalho dos flanges na temperatura de projeto (ASME B16.5 ou outra norma) e a pressão máxima admissível do componente limitante, referida ao ponto mais alto; PT não deve gerar tensão de membrana primária > 100 % do escoamento mínimo especificado na temperatura de teste",
+      "max": 100,
+      "unidade": "% SMYS",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (q) (1) a (3)",
+      "pagina": 211,
+      "nota": "Escoamento a temperatura ambiente na B31.3; a quente na Seção II, Parte D."
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "PCC-2 — testar tubulação junto com o vaso",
+      "valor": "Não recomendado; aceitável se isolar for impraticável, a PT da tubulação for ≤ a do vaso e o vaso e suportes aguentarem o peso do líquido. Se a PT da tubulação for maior, pode-se usar a PT do vaso desde que ≥ 77 % da PT da tubulação; senão, isolar e testar separado",
+      "min": 77,
+      "unidade": "% PT da tubulação",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (r)",
+      "pagina": 211
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "PCC-2 — tubulação que opera à pressão atmosférica",
+      "valor": "Pode ter o vazamento verificado só enchendo com o líquido de teste",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (s)",
+      "pagina": 211
+    },
+    {
+      "grupo": "Pressão de teste — tubulações e dutos",
+      "parametro": "PCC-2 — pneumático em tubulação: pressão de teste",
+      "valor": "Pt = 1,1 × P (eq. 4), P = pressão interna de projeto",
+      "min": 1.1,
+      "max": 1.1,
+      "unidade": "× P",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (k), eq. (4)",
+      "pagina": 213,
+      "nota": "O texto da norma grafa o fator como \"1:1\" na lista de símbolos (erro tipográfico de 1.1)."
+    },
+    {
       "grupo": "Pressão de teste — vasos e caldeiras",
       "parametro": "VIII-1 — teste por pressão calculada",
       "valor": "Por acordo usuário × fabricante: PT no topo = menor valor, entre os elementos, de 1,3 × a pressão-base calculada (Apêndice 3-2) menos a coluna hidrostática no elemento",
@@ -898,6 +1028,29 @@
       "pagina": 20
     },
     {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "PCC-2 (vaso/trocador existente) — hidrostático: pressão de teste",
+      "valor": "Conforme o código de construção original (com análise de engenharia posterior, se preciso); sem o código original, o MENOR entre: Pt = 1,3 × P × Sat/Sdt (eq. 1) e a pressão que gera tensão de membrana primária geral = 90 % do escoamento mínimo especificado (aço-carbono) ou 100 % (austenítico) na temperatura de teste",
+      "min": 1.3,
+      "max": 1.3,
+      "unidade": "× P × Sat/Sdt",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (m) (n), eq. (1)",
+      "pagina": 210,
+      "nota": "P = PMTA do Data Report do fabricante, ou a nova PMTA do rerating; Pt medida no topo do vaso na posição normal de operação; usar a menor razão Sat/Sdt. O limite de 90 %/100 % do escoamento (6.1(n)(2)) está na pág. 211."
+    },
+    {
+      "grupo": "Pressão de teste — vasos e caldeiras",
+      "parametro": "PCC-2 — pneumático em vaso: pressão de teste",
+      "valor": "Conforme o código original; sem ele, Pt = 1,1 × P × Sat/Sdt (eq. 3), P = PMTA do Data Report (se desconhecida, pressão de projeto ou nominal do vaso)",
+      "min": 1.1,
+      "max": 1.1,
+      "unidade": "× P × Sat/Sdt",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (i) (j), eq. (3)",
+      "pagina": 213
+    },
+    {
       "grupo": "Fluido de teste e qualidade da água",
       "parametro": "Tubulação (Petrobras) — água do hidrostático",
       "valor": "Água doce, cloretos ≤ 50 ppm com certificado de análise, limpa, não agressiva ao tubo e aos internos de válvulas, sem hidrocarbonetos; inibidor de corrosão e bactericida quando preciso (considerar o descarte)",
@@ -1080,6 +1233,73 @@
       "pagina": 105
     },
     {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "PCC-2 — água de teste (geral)",
+      "valor": "Evitar água salgada ou salobra; água sem sedimentos nem substâncias corrosivas; verificar microrganismos e desinfetar se o nível for inaceitável",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (t) (5) (6)",
+      "pagina": 211
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "PCC-2 — água para aço inoxidável austenítico (ou cladeado/revestido com inox)",
+      "valor": "Condensado, desmineralizada ou potável, com cloreto verificado < 50 ppm",
+      "max": 50,
+      "unidade": "ppm Cl",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (t) (7)",
+      "pagina": 211,
+      "nota": "O check-list do Ap. Obrigatório I (pág. 217) repete < 50 ppm para inox e ligas altas."
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "PCC-2 — água parada no sistema",
+      "valor": "Se a água ficar > 10 dias (pressurizada ou não): tratar com inibidor de corrosão e biocida, consultando um engenheiro de corrosão",
+      "min": 10,
+      "unidade": "dias",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (t) (9) (a)",
+      "pagina": 212
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "PCC-2 — inox que não drena por completo",
+      "valor": "Lavar com água de baixo cloreto (< 5 ppm)",
+      "max": 5,
+      "unidade": "ppm Cl",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (t) (9) (c)",
+      "pagina": 212
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "PCC-2 — descarte e secagem",
+      "valor": "Prever o descarte da água de teste (pode conter resíduos do conteúdo do sistema); se precisar secar mais, considerar ar ou nitrogênio quente",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (i); 6.1 (t) (9) (b)",
+      "pagina": 210,
+      "nota": "6.1 (t) (9) (b) na pág. 212."
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "PCC-2 — gás do teste pneumático",
+      "valor": "Nitrogênio de preferência (não sustenta combustão); alternativa: ar limpo, seco e sem óleo, Classe 1, 2 ou 3 da ISO 8573-1:2001, com ponto de orvalho de −20 °C a −70 °C (−4 °F a −94 °F); cuidado com ar em sistema que pode ter hidrocarboneto (mistura explosiva); se necessário, o próprio fluido de serviço pode ser usado",
+      "min": -70,
+      "max": -20,
+      "unidade": "°C (ponto de orvalho do ar)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (b)",
+      "pagina": 212
+    },
+    {
+      "grupo": "Fluido de teste e qualidade da água",
+      "parametro": "PCC-2 — gás do teste pneumático de estanqueidade",
+      "valor": "Ar limpo, seco e sem óleo; nitrogênio se o sistema não puder ser verificado livre de hidrocarbonetos",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.3.1 (a)",
+      "pagina": 214
+    },
+    {
       "grupo": "Temperatura do teste e fratura frágil",
       "parametro": "VIII-1 — temperatura do metal no hidrostático (recomendação)",
       "valor": "≥ MDMT + 17 °C (30 °F), sem precisar passar de 48 °C (120 °F); aplicar pressão só com vaso e conteúdo em temperatura parecida; acima de 48 °C, adiar a inspeção até esfriar",
@@ -1256,6 +1476,52 @@
       "nota": "A B31.1 (137.2.6, pág. 128) recomenda o mesmo 1⅓ × PT, sem passar os limites de 137.1.4/137.4.5/137.5.5."
     },
     {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "PCC-2 — temperatura do metal no teste de vaso",
+      "valor": "Manter no mínimo 17 °C (30 °F) acima da MDMT do Data Report, para reduzir o risco de fratura frágil",
+      "min": 17,
+      "unidade": "°C acima da MDMT",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (b)",
+      "pagina": 210
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "PCC-2 — MDMT desconhecida ou aço baixa liga envelhecido",
+      "valor": "MDMT desconhecida: determinar a temperatura mínima admissível (MAT) por avaliação de adequação ao uso (FFS); aço baixa liga com tratamento térmico ou serviço acima de 370 °C (700 °F) pode ter a transição dúctil-frágil deslocada para cima — temperatura de teste por FFS",
+      "min": 370,
+      "unidade": "°C (serviço que exige FFS)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (b) (1) (2)",
+      "pagina": 210
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "PCC-2 — temperatura ambiente no teste de tubulação",
+      "valor": "Ambiente acima de 2 °C (35 °F); mais frio: considerar anticongelante como meio de teste, mantendo o metal acima da temperatura de transição dúctil-frágil",
+      "min": 2,
+      "unidade": "°C (ambiente)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (c)",
+      "pagina": 210
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "PCC-2 — reteste hidrostático em equipamento em serviço",
+      "valor": "Depois do hidrostático único de construção, testes hidrostáticos adicionais pouco acrescentam à integridade estrutural ou à redistribuição de tensões; testar acima da pressão normal de trabalho um componente em serviço expõe a risco relevante de fratura frágil",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 5.2, 1.7",
+      "pagina": 222
+    },
+    {
+      "grupo": "Temperatura do teste e fratura frágil",
+      "parametro": "PCC-2 — tenacidade antes de testar componente reparado",
+      "valor": "Considerar degradação e fragilização do serviço anterior; pessoal a distância segura na primeira pressurização; cuidados extras contra fratura frágil no pneumático; considerar perigos do meio de teste (toxicidade, inflamabilidade, explosividade)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 2.1, 6.2 (a) a (c)",
+      "pagina": 20
+    },
+    {
       "grupo": "Manômetros e instrumentos",
       "parametro": "VIII-1 — manômetro indicador",
       "valor": "Ligado diretamente ao vaso; se o operador que controla a pressão não o vê, instalar outro visível a ele durante todo o teste; vaso grande: recomenda-se também registrador",
@@ -1413,6 +1679,27 @@
       "item": "3.4",
       "pagina": 9,
       "nota": "Texto OCR em duas colunas."
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "PCC-2 — manômetros do teste",
+      "valor": "Calibrados e instalados no ponto mais alto do vaso ou da tubulação; atender ASME PTC 19.2 (ou norma similar de desempenho de manômetros) e corrigidos para a coluna estática do sistema",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (e)",
+      "pagina": 210,
+      "cota": "esquemas/teste-pressao-arranjo.svg#manometro-topo"
+    },
+    {
+      "grupo": "Manômetros e instrumentos",
+      "parametro": "PCC-2 — faixa do manômetro/registrador",
+      "valor": "Faixa > 1,5 e < 4 vezes a pressão de teste exigida (item do check-list pré-teste)",
+      "min": 1.5,
+      "max": 4,
+      "unidade": "× PT",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório I (Test Record, item 7)",
+      "pagina": 217,
+      "cota": "esquemas/teste-pressao-arranjo.svg#manometro-topo"
     },
     {
       "grupo": "Preparação do sistema para o teste",
@@ -1628,6 +1915,77 @@
       "pagina": 191
     },
     {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PCC-2 — revisão de registros antes do teste",
+      "valor": "Rever registros de fabricação, inspeção em serviço e operação para achar mecanismos de dano críveis; afinamento além da sobreespessura de corrosão ou dano por temperatura/processo: avaliação de engenharia com dados atuais; dano mecânico (ex. vibração): inspecionar as regiões suspeitas antes",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (a) (1) a (3)",
+      "pagina": 208,
+      "nota": "6.1 (a) (2) e (3) na pág. 210; para o pneumático, mesma revisão em 6.2 (c) (pág. 212)."
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PCC-2 — suportes e fundação",
+      "valor": "Avaliar se vaso, tubulação, suportes, estruturas e fundação aguentam o peso do meio de teste; suportes provisórios onde o projeto não previu o peso do líquido; suportes de mola em linhas de vapor/gás com travas de curso adequadas",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (d); 6.1 (t) (3) (4)",
+      "pagina": 210,
+      "nota": "6.1 (t) (3) (4) na pág. 211."
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PCC-2 — vents",
+      "valor": "Vents nos pontos altos do vaso e/ou da tubulação para purgar o ar no enchimento",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (f)",
+      "pagina": 210,
+      "cota": "esquemas/teste-pressao-arranjo.svg#vent"
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PCC-2 — componentes que não suportam a PT",
+      "valor": "Avaliar e retirar o que não aguenta a PT ou interfere no teste: placas de orifício, bocais de vazão, válvulas de controle, juntas de expansão etc.; sistema limpo de sujeira, escória e detritos",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (g); 6.1 (t) (1) (2)",
+      "pagina": 210
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PCC-2 — válvula de alívio do hidrostático",
+      "valor": "Avaliar a necessidade; ajuste não mais que o MENOR entre PT + 345 kPa (50 psi) e 110 % da PT",
+      "max": 110,
+      "unidade": "% PT",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (h)",
+      "pagina": 210,
+      "nota": "No pneumático a mesma norma diz o MAIOR entre PT + 70 kPa e 110 % (6.2 (h)) — ver nota de atenção.",
+      "cota": "esquemas/teste-pressao-arranjo.svg#psv"
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PCC-2 — isolamento térmico e pintura antes do teste",
+      "valor": "Testar antes de isolar e antes de pintar as soldas, salvo juntas já testadas (isolar/cobrir só com acordo do proprietário); tinta pode reter a pressão num furo passante — pesar o sistema de pintura, se o fluido dissolve a tinta, efeito de vazamento em pessoas/equipamentos e custo de reparo em campo",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (j) (k)",
+      "pagina": 210
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PCC-2 — inspetor do teste",
+      "valor": "Não precisa ser certificado SNT-TC-1A em estanqueidade ou visual, mas deve ter autoridade para parar o teste; linhas de comunicação dedicadas entre o inspetor e todo o pessoal do teste",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (l)",
+      "pagina": 210
+    },
+    {
+      "grupo": "Preparação do sistema para o teste",
+      "parametro": "PCC-2 — check-list pré-teste (Ap. I)",
+      "valor": "Fonte do meio de teste aprovada; cloreto < 50 ppm (inox); itens que não aguentam a PT isolados; suportes e travas de mola; raquetes com tamanho/espessura corretos; desvios aprovados; faixa do manômetro 1,5–4 × PT; proteção contra sobrepressão instalada; soldagem e END concluídos; temperatura do equipamento e do meio estabilizadas e temperatura mínima verificada",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório I (Test Record)",
+      "pagina": 217
+    },
+    {
       "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
       "parametro": "Tubulação (Petrobras) — 1º patamar",
       "valor": "Subir até 50 % da PT e fazer inspeção preliminar",
@@ -1841,6 +2199,43 @@
       "pagina": 27
     },
     {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "PCC-2 — patamar e inspeção do hidrostático",
+      "valor": "Manter a PT por no mínimo 10 min, reduzir a pressão em 30 % e fazer o exame visual de vazamentos em flanges, soldas, roscas e regiões reparadas",
+      "min": 10,
+      "unidade": "min",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (t) (8)",
+      "pagina": 212,
+      "nota": "Inspeção a 70 % da PT — Petrobras inspeciona a 77 % (vaso) ou na pressão de projeto (tubulação).",
+      "cota": "esquemas/teste-pressao-patamares.svg#patamar-100"
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "PCC-2 — exame durante o teste",
+      "valor": "Exame visual durante o teste de pressão, estanqueidade ou em serviço; onde não dá para ver (ex. tubulação enterrada), monitorar a queda de pressão, com aprovação do proprietário",
+      "norma": "ASME-PCC-2-2011",
+      "item": "5",
+      "pagina": 208
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "PCC-2 — drenagem",
+      "valor": "Drenar logo após o teste, com ventilação suficiente para não criar vácuo interno",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (t) (9)",
+      "pagina": 212,
+      "cota": "esquemas/teste-pressao-arranjo.svg#dreno"
+    },
+    {
+      "grupo": "Execução do hidrostático — patamares, tempo e inspeção",
+      "parametro": "PCC-2 — devolução à condição de operação",
+      "valor": "Flanges raqueteados remontados com juntas novas e aperto pela especificação (considerar ASME PCC-1); filtros retirados, limpos e recolocados; travas de suportes de mola retiradas; vents/drenos só de teste plugados (considerar solda de selagem); bloqueios de PSV (gags, raquetes) retirados; juntas de expansão destravadas",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.1 (t) (10) (a) a (f)",
+      "pagina": 212
+    },
+    {
       "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
       "parametro": "B31.1 — etapas do pneumático",
       "valor": "Subir a ≤ 1/2 da PT, depois degraus de ~1/10 da PT até a PT; manter ≥ 10 min; reduzir ao menor entre pressão de projeto e 700 kPa (100 psi) para procurar vazamento com bolhas",
@@ -1886,7 +2281,7 @@
       "norma": "PETROBRAS-N-0115",
       "item": "Anexo F, F.5.2 (eq. F.1, F.2)",
       "pagina": 105,
-      "nota": "Método de cálculo de referência: ASME PCC-2, Artigo 5.1 (não disponível no acervo)."
+      "nota": "Mesmas equações da ASME PCC-2 2011, Art. 5.1, Ap. Obrigatório II (eq. II-2 e II-3), listadas abaixo."
     },
     {
       "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
@@ -2011,7 +2406,8 @@
       "valor": "Considerar o risco da energia armazenada e fixar a distância mínima segura entre pessoas e o equipamento em teste (equações na ASME PCC-2, Art. 5.1)",
       "norma": "ASME-B31.3",
       "item": "Apêndice F, F345.5.1",
-      "pagina": 459
+      "pagina": 459,
+      "nota": "Equações da PCC-2 (2011) nesta ficha: Ap. Obrigatório II (energia) e III (distância)."
     },
     {
       "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
@@ -2028,6 +2424,172 @@
       "norma": "ASME-B31.1",
       "item": "137.1.3",
       "pagina": 127
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — materiais frágeis no pneumático",
+      "valor": "Ferro fundido e ferro dúctil só podem ter teste pneumático se: PT ≤ PMTA; END adicional (ex. emissão acústica) durante o teste; procedimento de 6.2.1 seguido",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (d)",
+      "pagina": 212
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — energia armazenada máxima no pneumático",
+      "valor": "Não maior que 271 000 000 J (200,000,000 ft-lb); acima disso, uma das três: dividir o sistema em volumes menores (cada um ≤ 271 000 000 J); calcular e respeitar a distância mínima da eq. (III-1); ou instalar barricada (6.2 (g))",
+      "max": 271000000,
+      "unidade": "J",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (e)",
+      "pagina": 212,
+      "nota": "271 000 000 J equivalem a 127 lb de TNT (6.2 (l), Nota, pág. 213). Comparar com o limite de 1 677 kJ da N-0115 (ver nota de atenção)."
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — análise de perigos do pneumático",
+      "valor": "Análise detalhada do risco de liberação da energia (Ap. Obrigatório IV), considerando: mecanismos de dano dos registros; MDMT × temperatura de teste (fratura frágil); nível de tensão no teste; quanto END foi feito nas soldas ainda não testadas; inspeção simultânea (ex. emissão acústica); onda de pressão da explosão; tamanho e alcance dos fragmentos",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (f) (1) a (7)",
+      "pagina": 212,
+      "nota": "Itens (5) a (7) na pág. 213."
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — energia armazenada (fórmula geral)",
+      "valor": "E = [1/(k − 1)] × Pat × V × [1 − (Pa/Pat)^((k − 1)/k)] (eq. II-1); E em J (ft-lb), k = razão de calores específicos do gás, Pa = pressão atmosférica absoluta 101 kPa (14.7 psia), Pat = pressão de teste absoluta em Pa (psia), V = volume total sob pressão em m³ (ft³)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório II, eq. (II-1)",
+      "pagina": 218
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — energia armazenada e TNT com ar ou N₂ (k = 1,4), SI",
+      "valor": "E = 2,5 × Pat × V × [1 − (Pa/Pat)^0,286] (eq. II-2), E em J, Pa = 101 000 Pa, Pat em Pa absoluta, V em m³; TNT (kg) = E / 4 266 920 (eq. II-3)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório II, eq. (II-2) (II-3)",
+      "pagina": 218,
+      "nota": "Mesmas equações da N-0115 Anexo F (F.1, F.2)."
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — energia armazenada e TNT com ar ou N₂, unidades US",
+      "valor": "E = 360 × Pat × V × [1 − (Pa/Pat)^0,286] (eq. II-4), E em ft-lb, Pa = 14.7 psia, Pat em psia, V em ft³; TNT (lb) = E / 1,488,617 (eq. II-5)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório II, eq. (II-4) (II-5)",
+      "pagina": 218
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — distância mínima de todo o pessoal ao equipamento (valor fixo por faixa de energia)",
+      "valor": "R = 30 m para E ≤ 135 500 000 J; R = 60 m para 135 500 000 J < E ≤ 271 000 000 J (em US: 100 ft para E < 100,000,000 ft-lb; 200 ft até 200,000,000 ft-lb) — vale o MAIOR entre este valor e a eq. (III-1)",
+      "min": 30000,
+      "max": 60000,
+      "unidade": "mm",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório III (a)",
+      "pagina": 219,
+      "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — distância segura pela energia (eq. III-1)",
+      "valor": "R = Rscaled × (TNT)^(1/3), com Rscaled ≥ 20 m/kg^(1/3) (50 ft/lb^(1/3)) e TNT em kg (lb) da eq. (II-3) ou (II-5); para E > 271 000 000 J (200,000,000 ft-lb) a distância é obrigatoriamente pela eq. (III-1)",
+      "min": 20,
+      "unidade": "m/kg^(1/3) (Rscaled)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório III (b), eq. (III-1)",
+      "pagina": 219,
+      "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — Rscaled menor que 20 (distância não alcançável)",
+      "valor": "Pode-se escolher outro Rscaled da Tabela III-1 conforme o efeito tolerado: ex. para evitar dano pulmonar, a pessoa deve ficar onde Rscaled > 6 m/kg^(1/3) (15 ft/lb^(1/3)); considerar também o dano estrutural correspondente",
+      "min": 6,
+      "unidade": "m/kg^(1/3)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório III, Tabela III-1",
+      "pagina": 219,
+      "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — área de acesso restrito e barricada",
+      "valor": "Se o risco de fragmentos, onda de choque etc. for inaceitável: área de acesso limitado e ponto de controle da pressão, com o limite da área à distância mínima do Ap. III; se o espaçamento não for possível, projetar, fabricar e instalar barricada capaz de suportar a explosão da energia armazenada",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (g)",
+      "pagina": 213,
+      "cota": "esquemas/teste-pressao-arranjo.svg#exclusao"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — válvula de alívio do pneumático",
+      "valor": "Obrigatória; ajuste não mais que o MAIOR entre PT + 70 kPa (10 psi) e 110 % da PT",
+      "max": 110,
+      "unidade": "% PT",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (h)",
+      "pagina": 213,
+      "nota": "Assim no texto (\"greater\"); no hidrostático a mesma norma usa o MENOR entre PT + 345 kPa e 110 % (6.1 (h)).",
+      "cota": "esquemas/teste-pressao-arranjo.svg#psv"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — conversão para TNT",
+      "valor": "Calcular a energia armazenada e convertê-la em TNT equivalente (Ap. II) — usada no cálculo alternativo de distância segura (Ap. III); 271 000 000 J (200,000,000 ft-lb) ≈ 127 lb de TNT",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2 (l) e Nota",
+      "pagina": 213
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — avaliação de risco (Ap. IV)",
+      "valor": "Risco = Probabilidade × Consequência (eq. IV-1), ou matriz qualitativa; níveis aceitáveis pela API RP 580. Exemplos aceitáveis acima de 271 000 000 J sem dividir o sistema nem barricada: tubulação inox nova já testada em fábrica, com 4 soldas de campo examinadas por UT/RT sem indicação; vaso de aço-carbono (MDMT −45 °C) com bocal novo, solda examinada por UT e vaso como novo",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Ap. Obrigatório IV, eq. (IV-1)",
+      "pagina": 220
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — pneumático passo 1",
+      "valor": "Subir até o menor entre 170 kPa (25 psi) e 25 % da PT; bloquear a alimentação e manter 10 min; inspeção visual; vazou: aliviar, reparar e recomeçar o passo 1",
+      "min": 10,
+      "unidade": "min",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2.1.1",
+      "pagina": 213,
+      "cota": "esquemas/teste-pressao-patamares.svg#patamar-50"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — pneumático passo 2 (até 50 % da PT)",
+      "valor": "Subir em degraus de 350 kPa (50 psi) ou até 35 % da PT, o que for maior, mantendo ≥ 3 min em cada um para equalizar deformações, até 50 % da PT; manter ≥ 10 min em 50 % observando o manômetro; perda > 10 % da PT: baixar a 25 % da PT e procurar vazamento; sem perda: seguir ao passo 3 com aprovação do inspetor",
+      "min": 10,
+      "unidade": "min (em 50 % PT)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2.1.2 (a) a (c)",
+      "pagina": 213,
+      "cota": "esquemas/teste-pressao-patamares.svg#patamar-50"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — pneumático passo 3 (até a PT)",
+      "valor": "Degraus de 10 % da PT, bloqueando a alimentação e observando o manômetro 5 min em cada; com perda: baixar a 25 % da PT, procurar vazamento, reparar e voltar ao passo 1; na PT, bloquear e observar ≥ 10 min; depois reduzir a PT/fator de teste (vaso; sem fator, 4/5 da PT) ou à pressão de projeto (tubulação)",
+      "min": 10,
+      "unidade": "min (na PT)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2.1.3 (a) a (c)",
+      "pagina": 213,
+      "nota": "6.2.1.3 (c) (pressão reduzida) na pág. 214.",
+      "cota": "esquemas/teste-pressao-patamares.svg#patamar-100"
+    },
+    {
+      "grupo": "Pneumático — etapas, energia armazenada e área de exclusão",
+      "parametro": "PCC-2 — pneumático passos 4 e 5 (inspeção e devolução)",
+      "valor": "Na pressão reduzida, inspeção completa de flanges, soldas e roscas (a integridade já foi provada no passo 3, as barricadas podem ser passadas); sem vazamento, aliviar; vazamento inaceitável: aliviar tudo, reparar e repetir passos 2 e 3; depois remontar flanges com juntas novas (PCC-1) e plugar vents/drenos de teste",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.2.1.4; 6.2.1.5",
+      "pagina": 214
     },
     {
       "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
@@ -2141,6 +2703,57 @@
       "norma": "PETROBRAS-N-1593",
       "item": "1.2, Nota",
       "pagina": 2
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "PCC-2 — quando usar teste de estanqueidade",
+      "valor": "Para achar vazamentos em sistema já testado à pressão, soldas de fechamento (closure welds) de tubulação, juntas tubo-espelho e sistemas isentos de hidro/pneumático; métodos na Seção V, Art. 10; o preferido é o teste sensível de vazamento da B31.3",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.3 (a) (b)",
+      "pagina": 214
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "PCC-2 — pressão do teste de estanqueidade",
+      "valor": "Não mais que 35 % da pressão de projeto (vaso e tubulação); no pneumático de estanqueidade, não menos que o menor entre 105 kPa (15 psi) e 25 % da pressão de projeto; especificar a mínima que atenda à sensibilidade exigida",
+      "max": 35,
+      "unidade": "% P projeto",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.3 (c); 6.3.1 (b)",
+      "pagina": 214
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "PCC-2 — pressurização do pneumático de estanqueidade",
+      "valor": "Subir aos poucos até o menor entre 170 kPa (25 psi) e 25 % da PT e fazer a inspeção preliminar; depois degraus de 10 % da PT, mantendo 30 s a 1 min em cada; na PT, inspeção completa por bolhas (Seção V, Art. 10) ou método de sensibilidade igual ou melhor",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.3.1 (c) (d)",
+      "pagina": 214
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "PCC-2 — reaperto de junta com vazamento",
+      "valor": "Antes de apertar, reduzir a pressão ao menor entre 50 % da PT e 170 kPa (25 psi); terminado o teste, devolver o sistema à condição de operação",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.3.1 (e) (f)",
+      "pagina": 214
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "PCC-2 — teste em serviço como estanqueidade",
+      "valor": "Se a consequência de vazar o fluido de processo for aceitável, pode ser feito na partida, com o próprio fluido",
+      "norma": "ASME-PCC-2-2011",
+      "item": "6.3 (d)",
+      "pagina": 214
+    },
+    {
+      "grupo": "Teste de estanqueidade (bolhas, vácuo, gás traçador)",
+      "parametro": "PCC-2 — juntas tubo-espelho de trocador",
+      "valor": "Considerar teste de pressão (ou de estanqueidade) em inspeções de rotina e após limpeza quando a integridade das juntas tubo-espelho for duvidosa; depois do teste, inspecionar os tubos quanto a flambagem",
+      "norma": "ASME-PCC-2-2011",
+      "item": "3.4 (c)",
+      "pagina": 208,
+      "nota": "Art. 3.12 (pág. 144) remete ao Art. 5.1 para o mesmo caso."
     },
     {
       "grupo": "Tanques — teste hidrostático, enchimento e recalque",
@@ -2445,6 +3058,116 @@
       "norma": "PETROBRAS-N-2688",
       "item": "9",
       "pagina": 14
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — reparo por chapa inserida (insert plate)",
+      "valor": "Se der para isolar e for prático, testar todas as soldas da chapa pelo código pós-construção; senão, END no lugar do teste, se o código permitir; teste de vazamento à parte (visual, bolhas, sniffer) em pressão bem menor que a PT, chegando a ela por redução; testar e inspecionar antes de isolar ou pintar",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 2.1, 6.1; 6.3; 6.4",
+      "pagina": 20
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — leak box soldado",
+      "valor": "O projetista escolhe o teste pelo risco ao pressurizar o anular entre a caixa e o componente: teste em serviço (se vazar para fora da caixa for aceitável), hidrostático (se não houver risco de a água passar da temperatura de flash à pressão atmosférica), pneumático ou teste sensível (ar com bolhas, hélio); considerar o colapso por pressão externa do tubo no teste",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 2.4, 6.1 a 6.3",
+      "pagina": 32
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — braçadeira mecânica (clamp)",
+      "valor": "Mesma escolha pelo risco ao pressurizar o anular braçadeira × componente: teste em serviço (se vazar para fora for aceitável), hidrostático (em sistema quente, cuidado com a descarga de água em flash), pneumático ou teste sensível (ar com bolhas, hélio)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 3.6, 6.1; 6.2",
+      "pagina": 118
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — luva soldada Tipo B",
+      "valor": "Teste de vazamento conforme o proprietário: hidrostático pressurizando o anular luva × tubo, com PT escolhida para o tubo interno não colapsar por pressão externa; ou teste sensível (B31.3 345.8)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 2.6, 6 (a) (b)",
+      "pagina": 39
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — selagem de rosca (seal weld)",
+      "valor": "Na maioria dos casos basta o teste em serviço (juntas observadas no retorno à operação); se vazar na partida for inaceitável, END adicional ou teste hidrostático/pneumático/bolhas antes",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 2.3, 6.1; 6.2",
+      "pagina": 28
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — escavação de defeito e reparo por solda",
+      "valor": "Reparo que atravessou a parede: teste de vazamento (hidro, pneumático, sensível ou em serviço) e/ou exame volumétrico após o reparo e o TTAT; escavação que não atravessou: o teste de vazamento pode ser dispensado",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 3.4, 6.1; 6.2",
+      "pagina": 109
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — substituição de componente (tie-in)",
+      "valor": "Testar conforme o código; hidro impraticável: teste que verifique a estanqueidade da junta (ex. pneumático, sem passar da pressão do código e com as precauções do código); sem condição de teste: END volumétrico (RT/UT) ou, se impossível, PT/MT antes, durante ou depois da soldagem",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 3.1, 6.1; 6.2",
+      "pagina": 90
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — tampão de congelamento (freeze plug)",
+      "valor": "Testar o tampão a pressão ≥ a mais alta que vai encontrar (aliviando o lado de jusante), pelo tempo do procedimento — mais longo com hidrocarbonetos; o tampão pode servir para testar os componentes novos antes do retorno à operação",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 3.2, 4.10 (c); 4.14",
+      "pagina": 95
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — reparo em compósito (alto risco)",
+      "valor": "Teste do sistema, se exigido, definido pelo proprietário; só após a cura; recomenda-se teste de serviço ≥ 1,0 × pressão de operação por ≥ 60 min, registrando pressão e temperatura; vazamento ou falha do laminado reprova; PT acima da pressão de projeto do reparo = caso de carga à parte (ocasional)",
+      "min": 60,
+      "unidade": "min",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 4.1, 6 (a) a (d)",
+      "pagina": 161,
+      "nota": "No Art. 4.2 (baixo risco, pág. 185), PT acima da de projeto exige reprojetar o reparo."
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — revestimento interno curado (CIPP) de tubo enterrado",
+      "valor": "Isolável: teste de queda de pressão ou de reposição de volume, com taxa aceitável fixada em no mínimo 1 h; não isolável: teste de vazão (não obstrução ou diferença de vazão entre as pontas)",
+      "min": 1,
+      "unidade": "h",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 4.3, 6.1; 6.2",
+      "pagina": 199
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — END no lugar do teste (Art. 5.2)",
+      "valor": "Aplicável quando o END dá melhor garantia (serviço cíclico ou a quente, com risco de trinca), quando o teste não é prático ou quando dá garantia equivalente; tipo e extensão do END a critério do proprietário, pelo risco; métodos volumétricos (RT, UT, TOFD, phased array) e de superfície (MT, PT, correntes parasitas, fuga de fluxo)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 5.2, 1.2; 1.6; 5",
+      "pagina": 221,
+      "nota": "1.6.1 (c) e seção 5 na pág. 222."
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — reparos que normalmente dispensam teste (NB-23)",
+      "valor": "Solda/brasagem que não atravessa o limite de pressão; soldas de selagem; cladeamento; revestimento duro; solda na face de assentamento de flange com < 50 % da espessura axial substituída; solda tubo-espelho com < 10 % dos tubos trocados após um ciclo operacional completo; tamponamento/encamisamento de tubos; conexões de hot tap",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 5.2, 2.4 (a) a (h)",
+      "pagina": 222
+    },
+    {
+      "grupo": "Teste em serviço, reparo e reteste",
+      "parametro": "PCC-2 — quando o teste pode ser desaconselhável",
+      "valor": "Fundação/suporte não projetados para o peso do líquido; reação indesejável do fluido de teste com resíduos; projeto governado por flexão ou por pressão externa (flambagem); pintura/revestimento que mascara vazamento ou refratário/revestimento interno que seria danificado",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 5.2, 2.3",
+      "pagina": 222
     }
   ],
   "tabelas": [
@@ -2632,6 +3355,47 @@
       "unidade": "mm/h",
       "nota": "Vale quando o comprador pede medição de recalque, salvo restrições de 5.8.5. Em pol/h: 12, 18, 9, 12, 18.",
       "consulta": false
+    },
+    {
+      "id": "pcc2-rscaled",
+      "titulo": "PCC-2 — valores alternativos de Rscaled para a distância R = Rscaled × TNT^(1/3)",
+      "norma": "ASME-PCC-2-2011",
+      "item": "Art. 5.1, Ap. Obrigatório III, Tabela III-1",
+      "pagina": 219,
+      "colunas": [
+        "Rscaled (m/kg^1/3)",
+        "Rscaled (ft/lb^1/3)",
+        "Efeito biológico",
+        "Falha estrutural"
+      ],
+      "linhas": [
+        [
+          20,
+          50,
+          "—",
+          "Vidros de janela"
+        ],
+        [
+          12,
+          30,
+          "Ruptura do tímpano",
+          "Painéis de bloco de concreto"
+        ],
+        [
+          6,
+          15,
+          "Dano pulmonar",
+          "Paredes de tijolo"
+        ],
+        [
+          2,
+          5,
+          "Fatal",
+          "—"
+        ]
+      ],
+      "nota": "Padrão: Rscaled ≥ 20 m/kg^(1/3) (50 ft/lb^(1/3)). Valores menores só quando a distância calculada não for alcançável, escolhendo o efeito tolerado e considerando o dano estrutural correspondente.",
+      "consulta": false
     }
   ],
   "notas": [
@@ -2641,11 +3405,11 @@
     },
     {
       "tipo": "atencao",
-      "texto": "Fator da pressão de teste muda com o código: tubulação B31.3 e B31.1 = 1,5 × P (B31.3 corrige por ST/S); B31.4 = 1,25 × P; B31.8 = 1,25 a 1,4 × MOP conforme a classe de locação; B31.3 cap. IX = 1,25 × P; vaso VIII-1 = 1,3 × PMTA × ST/S (antes da adenda de 1999 era 1,5); VIII-2 = maior de 1,43 × PMTA e 1,25 × PMTA × ST/S; caldeira Seção I = 1,5 × PMTA. Pneumático: B31.3 1,1–1,33 × P; B31.1 1,2–1,5 × P; VIII-1 1,1 ×; VIII-2 1,15 ×. Use sempre o código de projeto do equipamento."
+      "texto": "Fator da pressão de teste muda com o código: tubulação B31.3 e B31.1 = 1,5 × P (B31.3 corrige por ST/S); B31.4 = 1,25 × P; B31.8 = 1,25 a 1,4 × MOP conforme a classe de locação; B31.3 cap. IX = 1,25 × P; vaso VIII-1 = 1,3 × PMTA × ST/S (antes da adenda de 1999 era 1,5); VIII-2 = maior de 1,43 × PMTA e 1,25 × PMTA × ST/S; caldeira Seção I = 1,5 × PMTA. Pneumático: B31.3 1,1–1,33 × P; B31.1 1,2–1,5 × P; VIII-1 1,1 ×; VIII-2 1,15 ×. Use sempre o código de projeto do equipamento. Equipamento EXISTENTE sem o código original à mão (ASME PCC-2, Art. 5.1): vaso hidro = menor entre 1,3 × P × Sat/Sdt e a pressão que leva a 90 % do escoamento (aço-carbono) ou 100 % (austenítico); tubulação hidro ≥ 1,5 × P × Sat/Sdt, limitado a 100 % do escoamento; pneumático 1,1 × P × Sat/Sdt (vaso) e 1,1 × P (tubulação)."
     },
     {
       "tipo": "atencao",
-      "texto": "Temperatura mínima no teste diverge: VIII-1 recomenda (hidro) MDMT + 17 °C e exige no pneumático; VIII-2 exige MDMT + 17 °C; API 510 aceita MDMT + 6 °C para espessura ≤ 2 in; N-2688 e N-0268 pedem também mínimo absoluto de 15 °C; N-0115 (tubulação) 10 °C ou TMP (máx. 40 °C hidro/50 °C pneumático); caldeira (Seção I e N-1823) água ≥ 20 °C; N-0271 (tanque) água ≥ 10 °C."
+      "texto": "Temperatura mínima no teste diverge: VIII-1 recomenda (hidro) MDMT + 17 °C e exige no pneumático; VIII-2 exige MDMT + 17 °C; API 510 aceita MDMT + 6 °C para espessura ≤ 2 in; N-2688 e N-0268 pedem também mínimo absoluto de 15 °C; N-0115 (tubulação) 10 °C ou TMP (máx. 40 °C hidro/50 °C pneumático); caldeira (Seção I e N-1823) água ≥ 20 °C; N-0271 (tanque) água ≥ 10 °C. ASME PCC-2 (equipamento existente): vaso ≥ MDMT + 17 °C; tubulação com ambiente > 2 °C (ou anticongelante); MDMT desconhecida ou baixa liga que trabalhou acima de 370 °C → temperatura por avaliação FFS."
     },
     {
       "tipo": "atencao",
@@ -2653,19 +3417,27 @@
     },
     {
       "tipo": "atencao",
-      "texto": "Onde inspecionar e por quanto tempo: B31.3/B31.1 inspecionam após 10 min, podendo baixar à pressão de projeto; VIII-1 a PT/1,3 (VIII-2 a PT/1,43); Seção I na PMTA; Petrobras (N-0115, N-0268, N-1823, N-2688) mantém 30 min na PT SEM ninguém perto e inspeciona depois, na pressão de projeto (tubulação) ou a 77 % da PT (vaso, ≈ PT/1,3). B31.4 exige 4 h, B31.8 2 h, API 653 24 h com o tanque cheio."
+      "texto": "Onde inspecionar e por quanto tempo: B31.3/B31.1 inspecionam após 10 min, podendo baixar à pressão de projeto; VIII-1 a PT/1,3 (VIII-2 a PT/1,43); Seção I na PMTA; Petrobras (N-0115, N-0268, N-1823, N-2688) mantém 30 min na PT SEM ninguém perto e inspeciona depois, na pressão de projeto (tubulação) ou a 77 % da PT (vaso, ≈ PT/1,3). B31.4 exige 4 h, B31.8 2 h, API 653 24 h com o tanque cheio. ASME PCC-2: hidro ≥ 10 min na PT e inspeção após reduzir 30 % (70 % da PT); pneumático ≥ 10 min na PT e inspeção a PT/fator de teste (vaso; sem fator, 4/5 da PT) ou na pressão de projeto (tubulação)."
     },
     {
       "tipo": "atencao",
-      "texto": "Manômetros: ASME (VIII-1, VIII-2, Seção V, Seção I) pede fundo de escala ≈ 2 × PT, entre 1,5 × e 4 ×; N-0115 pede a leitura da PT entre 1/3 e 2/3 da escala (ou seja, fundo entre 1,5 × e 3 × PT), divisão ≤ 5 % e Ø ≥ 75 mm; N-0268 pede a PT no terço médio. Calibração: VIII-2 6 meses, Seção V 1 ano, Petrobras 3 meses (manutenção ≤ 12 meses)."
+      "texto": "Manômetros: ASME (VIII-1, VIII-2, Seção V, Seção I) pede fundo de escala ≈ 2 × PT, entre 1,5 × e 4 ×; N-0115 pede a leitura da PT entre 1/3 e 2/3 da escala (ou seja, fundo entre 1,5 × e 3 × PT), divisão ≤ 5 % e Ø ≥ 75 mm; N-0268 pede a PT no terço médio. Calibração: VIII-2 6 meses, Seção V 1 ano, Petrobras 3 meses (manutenção ≤ 12 meses). ASME PCC-2: manômetro no ponto mais alto, pela ASME PTC 19.2, corrigido pela coluna estática, faixa entre 1,5 × e 4 × PT (check-list do Ap. I)."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Ajuste da válvula de alívio do teste diverge: ASME PCC-2 hidro = no máximo o MENOR entre PT + 345 kPa (50 psi) e 110 % da PT; PCC-2 pneumático = no máximo o MAIOR entre PT + 70 kPa (10 psi) e 110 % da PT (assim no texto, 6.2 (h)); B31.3 345.5.2 e N-0115 F.5.1 f) = PT + o menor entre 345 kPa e 10 % da PT. Em PT alta, \"maior de 70 kPa e 10 %\" da PCC-2 deixa o alívio mais alto que o da B31.3/N-0115 — em obra Petrobras use o da N-0115."
+    },
+    {
+      "tipo": "atencao",
+      "texto": "Limite de energia armazenada no pneumático diverge muito: ASME PCC-2 = 271 000 000 J (≈ 127 lb de TNT) por sistema — acima disso dividir o volume, respeitar a distância da eq. (III-1) ou barricada; N-0115 (Petrobras) = 1 677 kJ — acima disso análise de onda de choque nas estruturas vizinhas. A distância mínima (30 m até 135,5 MJ, 60 m até 271 MJ, e 20 × TNT^(1/3)) é a mesma nas duas; a N-2688 (vaso em serviço) usa outro critério (gráfico pressão × volume) e não considera onda de choque nem projéteis."
     },
     {
       "tipo": "dica",
-      "texto": "Teste pneumático: calcule a energia armazenada (N-0115 Anexo F, eq. F.1) e o raio de exclusão (maior de 30 m/60 m e 20 × TNT^(1/3)) antes de propor o teste; acima de 1 677 kJ a Petrobras exige análise de onda de choque. Na N-2688 o raio sai do gráfico pressão × volume (2 m a 256 m)."
+      "texto": "Teste pneumático: calcule a energia armazenada (ASME PCC-2 Ap. II = N-0115 Anexo F, eq. F.1: E = 2,5 × Pat × V × [1 − (Pa/Pat)^0,286]) e o raio de exclusão (maior de 30 m/60 m e 20 × TNT^(1/3), PCC-2 Ap. III = N-0115 F.5.3) antes de propor o teste; se a distância não couber, a PCC-2 deixa reduzir Rscaled pela Tabela III-1 (efeito tolerado) ou usar barricada; acima de 1 677 kJ a Petrobras exige análise de onda de choque. Na N-2688 o raio sai do gráfico pressão × volume (2 m a 256 m)."
     },
     {
       "tipo": "info",
-      "texto": "Fora do acervo (não usados): ASME PCC-2 completa (Artigo 5.1, Apêndices 501-II/III — energia e distância segura; só há sumário da edição 2022; há uma PCC-2 2011 no acervo T: ainda não importada), API RP 579, ABNT NBR 15571 (estanqueidade), N-0466 (tempo de patamar de trocadores) e N-0269 (montagem de vasos)."
+      "texto": "Fora do acervo (não usados): API RP 579, ABNT NBR 15571 (estanqueidade), N-0466 (tempo de patamar de trocadores) e N-0269 (montagem de vasos). A ASME PCC-2 usada é a edição 2011 (Art. 5.1 e 5.2 e testes dos artigos de reparo); da edição 2022 há só o sumário."
     }
   ]
 }

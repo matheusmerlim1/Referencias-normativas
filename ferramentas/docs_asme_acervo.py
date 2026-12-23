@@ -80,4 +80,10 @@ FICHAS = [
          doc("ASME-3287", f"{OCR}/ASME-3287-2001.pdf", "Powered Industrial Trucks: Symbols for Operator Controls and Other Displays (idêntica à ISO 3287:1999)", "2001"),
          doc("ASME-VV-10", "T:/ENG/Literature/01 - Books/asme-vampv-10-2006.pdf", "Guide for Verification and Validation in Computational Solid Mechanics (V&V 10)", "2006"),
      ]},
+    {"id": "asme-acervo-pcc2", "titulo": "ASME PCC-2 (2011) — reparo de equipamentos de pressão e tubulação", "categoria": "Tubulação e flanges", "agrupar": "documento",
+     "resumo": "Tabelas e figuras recortadas da ASME PCC-2-2011 (edição completa; a PCC-2-2022 do acervo tem só o sumário): reparos por solda, "
+               "mecânicos e não metálicos, ensaios e teste de pressão (energia armazenada e distância segura do teste pneumático).",
+     "docs": [
+         doc("ASME-PCC-2-2011", f"{T}/Ansi-Asme/ASME PCC-2 - 2011.pdf", "Repair of Pressure Equipment and Piping (revisão da PCC-2-2008)", "2011"),
+     ]},
 ]

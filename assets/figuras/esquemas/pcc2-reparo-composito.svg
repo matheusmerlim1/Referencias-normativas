@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Reparo com envoltório compósito — corte longitudinal">
+<title>Reparo com envoltório compósito sobre defeito externo — corte longitudinal (esquema ilustrativo)</title>
+<style>
+  .s{fill:#8c8c8c;fill-opacity:.35;stroke:#666;stroke-width:2}
+  .y{fill:#f1c40f;fill-opacity:.35;stroke:#b7950b;stroke-width:1.6}
+  .cp{fill:#27ae60;fill-opacity:.22;stroke:#1e8449;stroke-width:2}
+  .ly{fill:none;stroke:#1e8449;stroke-width:.9}
+  .d{fill:none;stroke:#666;stroke-width:1.2}
+  .e{fill:none;stroke:#666;stroke-width:.9}
+  .h{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:6 4}
+  .c{fill:none;stroke:#666;stroke-width:1.1;stroke-dasharray:12 4 2 4}
+  text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#333;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+  .t{font-size:17px;font-weight:bold}
+  .n{font-size:13px}
+  .b{font-weight:bold}
+  .m{text-anchor:middle}
+  .en{text-anchor:end}
+  .cota text{font-weight:bold}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.5 L10,5 L0,8.5 z" fill="#666"/></marker></defs>
+
+<text class="t" x="20" y="28">Reparo com envoltório compósito — corte longitudinal da parede</text>
+
+<path class="cp" d="M80,300 L230,270 L670,270 L820,300 z"/>
+<path class="ly" d="M155,285 L745,285"/>
+<path class="ly" d="M195,277 L705,277"/>
+<path class="ly" d="M117,293 L783,293"/>
+<path class="s" d="M40,300 L380,300 L392,316 L508,316 L520,300 L860,300 L860,340 L40,340 z"/>
+<path class="y" d="M380,300 L392,316 L508,316 L520,300 z"/>
+<line class="c" x1="30" y1="470" x2="870" y2="470"/>
+<text class="n" x="40" y="488">eixo do tubo</text>
+<text class="n" x="45" y="360">tubo (substrato), espessura t</text>
+<text class="n m" x="450" y="262">laminado compósito (n camadas)</text>
+<text class="n" x="455" y="360">defeito externo com enchimento</text>
+<line class="e" x1="450" y1="347" x2="450" y2="312"/>
+<line class="h" x1="380" y1="300" x2="380" y2="222"/>
+<line class="h" x1="520" y1="300" x2="520" y2="222"/>
+
+<g id="cota-espessura" class="cota"><line class="d" x1="580" y1="236" x2="580" y2="270" marker-end="url(#a)"/><line class="d" x1="580" y1="338" x2="580" y2="300" marker-end="url(#a)"/><text x="588" y="250">trepair</text></g>
+<g id="cota-sobreposicao" class="cota"><line class="e" x1="230" y1="270" x2="230" y2="222"/><line class="d" x1="230" y1="229" x2="380" y2="229" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="305" y="219">Lover</text></g>
+<g id="cota-chanfro" class="cota"><line class="e" x1="670" y1="270" x2="670" y2="222"/><line class="e" x1="820" y1="300" x2="820" y2="222"/><line class="d" x1="670" y1="229" x2="820" y2="229" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="745" y="219">Ltaper (5:1)</text></g>
+<g id="cota-defeito" class="cota"><line class="e" x1="380" y1="340" x2="380" y2="405"/><line class="e" x1="520" y1="340" x2="520" y2="405"/><line class="d" x1="380" y1="398" x2="520" y2="398" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="450" y="390">Ldefect</text></g>
+<g id="cota-comprimento" class="cota"><line class="e" x1="80" y1="300" x2="80" y2="440"/><line class="e" x1="820" y1="340" x2="820" y2="440"/><line class="d" x1="80" y1="433" x2="820" y2="433" marker-start="url(#a)" marker-end="url(#a)"/><text class="m" x="450" y="455">L = 2 Lover + Ldefect + 2 Ltaper</text></g>
+<g id="cota-raio" class="cota"><line class="d" x1="330" y1="390" x2="386" y2="309" marker-end="url(#a)"/><text class="en" x="335" y="403">raios no enchimento</text></g>
+
+<text class="n" x="40" y="525">Lover = sobreposição do laminado em espessura plena além do dano; Ltaper = chanfro das pontas.</text>
+<text class="n" x="20" y="588">Esquema ilustrativo (não é desenho da norma) — sem escala.</text>
+</svg>

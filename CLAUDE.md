@@ -236,7 +236,12 @@ sinônimos (conteudo/sinonimos.json, 1 grupo por linha), build, --publico, olha 
      API 510/570/650/653, RP 1110, NR-13; +2 SVG arranjo/patamares; ASME PCC-2 2011 está no acervo T: e não foi importada —
      tem energia armazenada/distância segura do pneumático), tratamento-termico-solda ampliada 174 → 335 req. (ASME I PW-38/39,
      B31.1 131/132, API 510/570, N-0115/2163/1438/2301; 4 tabelas P-No.; +1 SVG ttat-local-faixas-termopares); 210 grupos de sinônimos.
-   - Fila (sugestão): importar ASME PCC-2 2011; temas novos — soldagem de tubulação/qualificação (WPS/PQR/soldador),
+   - ASME PCC-2-2011 IMPORTADA (23/dez; ficha-fonte asme-acervo-pcc2 em docs_asme_acervo.py, id ASME-PCC-2-2011, lida direto
+     do T:; 84 figuras; texto completo; resumo 34 seções/331 valores + 3 SVG pcc2-*; 59 dispensas de cota). A ASME-PCC-2 (2022,
+     só sumário) continua cadastrada. teste-pressao ganhou +77 req. da PCC-2 (Art. 5.1, Ap. II–IV: energia armazenada, TNT,
+     distância segura, Tabela III-1) → 335 req. Erros da edição 2011 anotados nas notas (alívio pneumático "greater", "1:1",
+     peso do solo 2 000 kN/m³, numeração da Tabela 1).
+   - Fila (sugestão): temas novos — soldagem de tubulação/qualificação (WPS/PQR/soldador),
      suportes de tubulação, juntas/gaxetas, parafusos de flange (torque/aperto), içamento já tem ficha.
    - `referencias/` só sai depois que tudo for extraído e aproveitado ao máximo (decisão do usuário 15/dez).
    - NBR 8404/5427 ganharam páginas inteiras (conteudo/completar/nbr8404_5427.json).
